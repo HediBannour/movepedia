@@ -1304,3 +1304,9 @@ msgstr "Instrucciones en lengua de signos"
 msgctxt "roadmap/ideas/sign-language/text"
 msgid "This needs signers and reviewers in each country."
 msgstr "Esto necesita personas que signen y que revisen en cada país."
+
+#. French: Movepedia ouvre.
+#, fuzzy
+msgctxt "roadmap/changes/0/text"
+msgid "Movepedia opens."
+msgstr "Movepedia abre."
