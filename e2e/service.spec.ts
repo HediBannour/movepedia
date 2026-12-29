@@ -109,8 +109,12 @@ test('an account follows a person from one device to another, then disappears', 
   await expect(page.locator('.collection input.title')).toHaveValue('Au bureau')
 
   // One vote for one person, from both devices.
+  // What the server knew before the vote arrives late: it must not undo the vote on the screen.
+  await page.route('**/api/votes/mine', async (r) => { const before = await r.fetch(); await new Promise((later) => setTimeout(later, 1500)); await r.fulfill({ response: before }) })
+  const known = page.waitForResponse((r) => r.url().endsWith('/api/votes/mine'))
   await page.goto('/fr/roadmap/')
   await page.getByRole('button', { name: /Voter pour « Des fiches relues/ }).click()
+  await known
   await expect(page.getByRole('button', { name: /Retirer mon vote pour « Des fiches relues/ })).toHaveAttribute('aria-pressed', 'true')
   await second.page.goto('/fr/roadmap/')
   await expect(second.page.getByRole('button', { name: /Retirer mon vote pour « Des fiches relues/ })).toBeVisible()

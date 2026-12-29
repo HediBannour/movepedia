@@ -15,19 +15,21 @@ export default function Votes({ language, ideas, wanted, propose }: Props) {
   const [count, setCount] = useState<Record<string, number> | null>(null)
   const [mine, setMine] = useState<Set<string>>(new Set())
   const [open, setOpen] = useState(false)
+  /** The buttons wait for both answers: one that arrives after a vote would undo it on the screen. */
+  const [ready, setReady] = useState(false)
   const [error, setError] = useState('')
   useEffect(() => {
-    api<{ votes: Record<string, number> }>('GET', '/votes').then((x) => setCount(x.votes), () => setError(t.noVotes))
+    const all = api<{ votes: Record<string, number> }>('GET', '/votes').then((x) => setCount(x.votes), () => setError(t.noVotes))
     if (signed()) {
       setOpen(true)
-      api<{ ideas: string[] }>('GET', '/votes/mine').then((x) => setMine(new Set(x.ideas)), () => setOpen(false))
+      api<{ ideas: string[] }>('GET', '/votes/mine').then(async (x) => { setMine(new Set(x.ideas)); await all; setReady(true) }, () => setOpen(false))
     }
   }, [])
   const toggle = async (id: string) => {
     const on = !mine.has(id)
     const change = (yes: boolean) => {
       setMine((m) => { const next = new Set(m); if (yes) next.add(id); else next.delete(id); return next })
-      setCount((c) => ({ ...c, [id]: Math.max(0, (c?.[id] ?? 0) + (yes ? 1 : -1)) }))
+      setCount((c) => c && { ...c, [id]: Math.max(0, (c[id] ?? 0) + (yes ? 1 : -1)) })
     }
     change(on)
     setError('')
@@ -43,7 +45,7 @@ export default function Votes({ language, ideas, wanted, propose }: Props) {
     return (
       <div class="votes">
         {count && <span class="soft">{fill(n === 1 ? t.votes.one : t.votes.other, { n })}</span>}
-        {open && <button type="button" class="button quiet" aria-pressed={mine.has(id)} aria-label={fill(mine.has(id) ? t.unvote : t.vote, { x: title })} onClick={() => void toggle(id)}>{mine.has(id) ? t.voted : t.voteShort}</button>}
+        {open && <button type="button" class="button quiet" disabled={!ready} aria-pressed={mine.has(id)} aria-label={fill(mine.has(id) ? t.unvote : t.vote, { x: title })} onClick={() => void toggle(id)}>{mine.has(id) ? t.voted : t.voteShort}</button>}
       </div>
     )
   }
