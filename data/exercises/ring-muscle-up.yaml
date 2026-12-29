@@ -1,0 +1,61 @@
+id: mv-1038
+slug: ring-muscle-up
+name: {en: Ring Muscle-Up, fr: Passage en force aux anneaux}
+aliases:
+  en: [Muscle-Up on Rings]
+  fr: [Muscle-up aux anneaux]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength, power]
+practices: [calisthenics]
+equipment: [rings]
+muscles:
+  - {id: lats, role: primary}
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the rings with the base of your hands on top of them.
+    - Pull hard, keeping the rings close to your chest.
+    - Lean forward and pass your shoulders over your hands.
+    - Push up to straight arms, then come down slowly.
+  fr:
+    - Suspendez-vous, base des mains posée sur les anneaux.
+    - Tirez fort en gardant les anneaux près de la poitrine.
+    - Penchez-vous et passez les épaules au-dessus des mains.
+    - Repoussez jusqu'à tendre les bras, puis redescendez lentement.
+breathing: sharp
+cautions: [hard, anchor, shoulder]
+mistakes:
+  - {id: legs-kick-to-help, form: kick}
+  - {id: chin-reaches-for-the-rings, form: neck}
+  - {id: speed-without-control, form: tempo}
+  - {id: elbows-flare-out}
+easier: [ring-dip]
+harder: []
+animation:
+  file: ring-muscle-up
+  seconds: 4.8
+  angles:
+    knee: [10, 35]
+    hip: [-5, 30]
+    shoulder: [25, 165]
+    elbow: [15, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

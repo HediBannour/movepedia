@@ -1,0 +1,62 @@
+id: mv-0937
+slug: dumbbell-swing
+name: {en: Dumbbell Swing, fr: Balancier à l'haltère}
+aliases:
+  en: [Two-Hand Dumbbell Swing]
+  fr: [Swing haltère]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold one end of a dumbbell with both hands, feet wider than your hips.
+    - Push your hips back and let the weight swing between your legs.
+    - Stand up quickly by driving your hips forward.
+    - Let the weight float to chest height, then guide it back down.
+  fr:
+    - Tenez un haltère par une extrémité, à deux mains, pieds plus larges que les hanches.
+    - Reculez les hanches et laissez passer la charge entre les jambes.
+    - Redressez-vous vite en avançant les hanches.
+    - Laissez la charge monter à hauteur de poitrine, puis guidez-la vers le bas.
+breathing: sharp
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: lower-back-arches, form: arch}
+  - {id: swinging-the-weight-with-the-arms}
+easier: []
+harder: [dumbbell-hang-clean]
+animation:
+  file: dumbbell-swing
+  seconds: 2
+  angles:
+    knee: [5, 55]
+    hip: [0, 105]
+    ankle: [-5, 10]
+    shoulder: [30, 75]
+    elbow: [20, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

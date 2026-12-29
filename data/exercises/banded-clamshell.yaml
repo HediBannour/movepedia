@@ -1,0 +1,56 @@
+id: mv-0160
+slug: banded-clamshell
+name: {en: Banded Clamshell, fr: Coquillage avec élastique}
+aliases:
+  en: [Banded Hip Clamshell, Side-Lying Band Clamshell, Band Clamshells]
+  fr: [Ouverture de hanche]
+pattern: hip_abduction
+position: side
+level: beginner
+goals: [strength, warmup]
+practices: []
+equipment: [band, mat]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: glutes, role: primary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side with your hips and knees bent and a band above your knees.
+    - Keep your feet together and your hips stacked.
+    - Open the upper knee as far as you can without rolling back.
+    - Close slowly. Change sides.
+  fr:
+    - Allongez-vous sur le côté, hanches et genoux pliés, élastique au-dessus des genoux.
+    - Gardez les pieds joints et le bassin bien empilé.
+    - Ouvrez le genou du dessus sans rouler en arrière.
+    - Refermez lentement. Changez de côté.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: legs-open-only-halfway, form: half}
+  - {id: hips-roll-back, form: roll}
+  - {id: rushing-the-reps, form: tempo}
+easier: [clamshell]
+harder: [bodyweight-hip-abduction, side-lying-leg-raise]
+animation:
+  file: banded-clamshell
+  seconds: 3
+  angles:
+    hip: [25, 50]
+    hip_side: [0, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

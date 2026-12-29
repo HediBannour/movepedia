@@ -1,0 +1,58 @@
+id: mv-1010
+slug: heel-elevated-bodyweight-squat
+name: {en: Heels-Raised Squat, fr: Squat talons surélevés}
+aliases:
+  en: [Cyclist Squat, Heel-Elevated Squat]
+  fr: [Squat cycliste]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, warmup]
+practices: []
+equipment: [plate]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your heels on a small wedge or a plate, feet close.
+    - Squat down with your chest up.
+    - Let your knees move forward over your toes.
+    - Push up through the whole foot.
+  fr:
+    - Debout, talons sur une petite cale ou un disque, pieds rapprochés.
+    - Descendez, poitrine haute.
+    - Laissez les genoux avancer au-dessus des orteils.
+    - Remontez en poussant dans tout le pied.
+breathing: lower
+cautions: [knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-leave-the-wedge, form: heels}
+  - {id: back-rounds, form: back}
+  - {id: rushing-the-reps}
+easier: [bodyweight-squat]
+harder: []
+animation:
+  file: heel-elevated-bodyweight-squat
+  seconds: 4
+  angles:
+    knee: [35, 130]
+    hip: [15, 110]
+    ankle: [10, 30]
+    shoulder: [15, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,62 @@
+id: mv-1033
+slug: hollow-body-roll
+name: {en: Hollow Body Roll, fr: Roulade corps creux}
+aliases:
+  en: [Log Roll in Hollow, Hollow to Superman Roll]
+  fr: [Rouleau gainé]
+pattern: trunk_stability
+position: supine
+level: intermediate
+goals: [strength, coordination]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - "Lie on your back in a hollow shape: arms and legs just off the floor."
+    - Roll onto your stomach without letting hands or feet touch.
+    - Hold the arched shape for a moment.
+    - Roll back the other way.
+  fr:
+    - "Sur le dos en position creuse : bras et jambes à peine décollés."
+    - Roulez sur le ventre sans que les mains ni les pieds touchent.
+    - Tenez un instant la position cambrée.
+    - Roulez dans l'autre sens.
+breathing: hold
+cautions: [lowback]
+mistakes:
+  - {id: feet-and-hands-touch-the-floor, form: touch}
+  - {id: knees-bend, form: knees}
+  - {id: stages-run-together, form: tempo}
+  - {id: lower-back-lifts-off-the-floor}
+  - {id: shape-is-lost}
+easier: []
+harder: []
+animation:
+  file: hollow-body-roll
+  seconds: 7.6
+  angles:
+    hip: [-15, 15]
+    elbow: [5, 20]
+    spine: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

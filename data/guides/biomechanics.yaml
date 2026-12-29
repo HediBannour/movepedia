@@ -1,0 +1,27 @@
+slug: biomechanics
+title: { en: Why an exercise is hard, fr: Pourquoi un exercice est difficile }
+short:
+  en: 'What counts is not only the weight, but how far it is from the joint. Moving a load away, or changing an angle, changes the exercise more than adding a plate.'
+  fr: 'Ce qui compte n''est pas seulement le poids, mais sa distance à l''articulation. Éloigner une charge ou changer un angle modifie davantage l''exercice qu''ajouter un disque.'
+parts:
+  - title: { en: The lever, fr: Le levier }
+    text:
+      - { en: 'Hold a bottle close to you, then with a straight arm. Same bottle, but the shoulder works much harder: the load is farther from the joint. This distance is called the lever arm.', fr: 'Tenez une bouteille près de vous, puis bras tendu. Même bouteille, mais l''épaule travaille bien plus : la charge est plus loin de l''articulation. Cette distance s''appelle le bras de levier.' }
+      - { en: 'That is why a push-up on the knees is easier, and why a plank gets harder as the elbows move forward.', fr: 'C''est pour cela qu''une pompe sur les genoux est plus facile, et qu''une planche devient plus dure quand les coudes avancent.' }
+  - title: { en: Full or partial range?, fr: Amplitude complète ou partielle ? }
+    text:
+      - en: 'Across 16 studies, moving through the full range gave more strength, and more muscle in the legs, than partial movements.'
+        fr: 'Sur 16 études, travailler sur toute l''amplitude donnait plus de force, et plus de muscle dans les jambes, que des mouvements partiels.'
+        by: [{ ref: pallares-2021, passage: 'Full ROM resistance training is more effective than partial ROM to maximize muscle strength and lower-limb muscle hypertrophy.' }]
+      - { en: 'Full range means the range that you control without pain. It is not the same for everyone.', fr: 'L''amplitude complète est celle que vous contrôlez sans douleur. Elle n''est pas la même pour tout le monde.' }
+  - title: { en: There is no single right squat, fr: Il n'y a pas un seul bon squat }
+    text:
+      - { en: 'A squat moves the ankles, knees, hips and spine together. Two people with good form do not look the same.', fr: 'Un squat fait bouger ensemble les chevilles, les genoux, les hanches et la colonne. Deux personnes au geste correct ne se ressemblent pas.' }
+      - en: 'In a small study of 11 men, those whose ankles bent further kept the trunk more upright. The length of the thighs did not clearly explain the difference.'
+        fr: 'Dans une petite étude sur 11 hommes, ceux dont les chevilles se pliaient davantage gardaient le tronc plus droit. La longueur des cuisses n''expliquait pas nettement la différence.'
+        by: [{ ref: fuglsang-2017, passage: 'a subject with greater ankle ROM had a more upright torso in the PS position. This study was unable to find a significant correlation between the segment ratios and trunk angle.' }]
+practice:
+  - { en: 'Too hard? Shorten the lever before you give up: bend the knees, bring the load closer, raise the hands.', fr: 'Trop dur ? Raccourcissez le levier avant d''abandonner : pliez les genoux, rapprochez la charge, surélevez les mains.' }
+  - { en: 'Slow the figure down on an exercise page and watch the angles: the hardest point is often where the load is farthest from the joint.', fr: 'Ralentissez la figure sur une fiche et observez les angles : le point le plus dur est souvent celui où la charge est la plus éloignée de l''articulation.' }
+exercises: [bodyweight-knee-push-ups, push-up, bodyweight-squat, hand-plank]
+reviews: []

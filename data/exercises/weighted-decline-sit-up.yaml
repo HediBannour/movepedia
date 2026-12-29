@@ -1,0 +1,55 @@
+id: mv-1739
+slug: weighted-decline-sit-up
+name: {en: Weighted Decline Sit-Up, fr: Redressement lesté sur banc décliné}
+aliases:
+  en: [Decline Sit-Up with Weight, Decline Dumbbell Sit-Up, Loaded Decline Sit-Up]
+  fr: [Sit-up décliné lesté]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [decline_bench, dumbbell]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock your feet on the declined bench, lie on your back and hold a dumbbell above your chest.
+    - Curl up, first your head, then your shoulders and your back.
+    - Sit up tall.
+    - Roll back down slowly and keep the weight over your chest all the way.
+  fr:
+    - Bloquez les pieds sur le banc décliné, allongez-vous sur le dos et tenez un haltère au-dessus de la poitrine.
+    - "Enroulez-vous : la tête, puis les épaules, puis le dos."
+    - Asseyez-vous bien droit.
+    - Redescendez lentement en déroulant le dos, la charge toujours au-dessus de la poitrine.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: only-half-of-the-way-torso, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [decline-sit-up]
+harder: []
+animation:
+  file: weighted-decline-sit-up
+  seconds: 3.6
+  angles:
+    hip: [35, 105]
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

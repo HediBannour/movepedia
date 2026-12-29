@@ -1,0 +1,60 @@
+id: mv-1286
+slug: bob-and-weave
+name: {en: Bob and Weave, fr: Esquive en U}
+aliases:
+  en: [Ducking Weave, Slip and Roll]
+  fr: [Esquive rotative]
+pattern: squat
+position: standing
+level: beginner
+goals: [conditioning, coordination]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand in your guard.
+    - Bend your knees to drop under an imaginary punch.
+    - Move your weight to the other side, drawing a U with your head.
+    - Come up with your hands still by your face.
+  fr:
+    - En garde.
+    - Pliez les genoux pour passer sous un coup imaginaire.
+    - Passez le poids de l'autre côté en dessinant un U avec la tête.
+    - Remontez, mains toujours près du visage.
+breathing: rhythm
+cautions: [knee]
+mistakes:
+  - {id: folding-over-yourself, form: slouch}
+  - {id: hands-drop-from-the-face, form: arms}
+  - {id: speed-without-control, form: tempo}
+  - {id: eyes-go-to-the-floor}
+easier: []
+harder: []
+animation:
+  file: bob-and-weave
+  seconds: 3.4
+  angles:
+    knee: [30, 90]
+    hip: [30, 75]
+    hip_side: [15, 30]
+    ankle: [10, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

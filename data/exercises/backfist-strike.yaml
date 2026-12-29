@@ -1,0 +1,56 @@
+id: mv-1635
+slug: backfist-strike
+name: {en: Backfist Strike, fr: Revers du poing}
+aliases:
+  en: [Back Fist, Uraken, Uraken Uchi]
+  fr: [Uraken]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, power]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in your guard, your side slightly turned to the target.
+    - Lift the front elbow and point it at the target.
+    - Snap your forearm out so that the back of the fist arrives first.
+    - Pull your hand back to your guard at once.
+  fr:
+    - En garde, légèrement de profil.
+    - Montez le coude avant et pointez-le vers la cible.
+    - "Détendez l'avant-bras d'un coup sec : le dos du poing arrive en premier."
+    - Ramenez aussitôt la main en garde.
+breathing: sharp
+cautions: [strike]
+mistakes:
+  - {id: guard-hand-drops, form: guard}
+  - {id: body-falls-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: backfist-strike
+  seconds: 2.2
+  angles:
+    hip: [15, 30]
+    shoulder: [50, 110]
+    elbow: [15, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

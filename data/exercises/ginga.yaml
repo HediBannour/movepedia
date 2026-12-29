@@ -1,0 +1,63 @@
+id: mv-1277
+slug: ginga
+name: {en: Ginga, fr: Ginga}
+aliases:
+  en: [Capoeira Base Step]
+  fr: [Pas de base de la capoeira]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, conditioning]
+practices: [dance, martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet wide and your knees bent.
+    - Step one foot back diagonally and bring the arm on the same side in front of your face.
+    - Return to the wide stance.
+    - Go to the other side with a steady swing.
+  fr:
+    - Debout, pieds écartés, genoux pliés.
+    - Reculez un pied en diagonale et amenez le bras du même côté devant le visage.
+    - Revenez pieds écartés.
+    - Passez de l'autre côté dans un balancement régulier.
+breathing: rhythm
+cautions: [space]
+mistakes:
+  - {id: legs-stay-too-straight, form: tall}
+  - {id: face-is-not-covered, form: guard}
+  - {id: looking-at-the-feet, form: neck}
+  - {id: torso-tips-over-the-front-leg}
+  - {id: hands-drop-from-the-face}
+easier: []
+harder: []
+animation:
+  file: ginga
+  seconds: 3.2
+  angles:
+    knee: [65, 90]
+    hip: [25, 85]
+    hip_side: [15, 35]
+    shoulder: [35, 110]
+    elbow: [100, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,60 @@
+id: mv-0114
+slug: barbell-spinal-jefferson-curl
+name: {en: Barbell Spinal Jefferson Curl, fr: Enroulement du dos avec barre}
+aliases:
+  en: [Barbell Jefferson Curl, BB Spinal Jefferson Curl, Jefferson Curl with Barbell]
+  fr: [Jefferson curl]
+pattern: stretch
+position: standing
+level: intermediate
+goals: [mobility]
+practices: []
+equipment: [barbell, box]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall, legs straight. Hold the barbell in front of your thighs, palms facing you.
+    - Tuck your chin and roll down very slowly, one part of your spine after the other.
+    - Let your arms hang and stop where the stretch is comfortable.
+    - Roll back up in the reverse order. Use little or no weight.
+  fr:
+    - Debout, jambes tendues. Tenez la barre devant les cuisses, paumes vers vous.
+    - Rentrez le menton et enroulez-vous très lentement, une partie du dos après l'autre.
+    - Laissez pendre les bras et arrêtez-vous là où l'étirement reste confortable.
+    - Déroulez dans l'ordre inverse. Peu ou pas de charge.
+breathing: calm
+cautions: [spine, hard]
+mistakes:
+  - {id: back-stays-straight, form: straight}
+  - {id: knees-bend, form: soft}
+  - {id: rolling-down-too-fast, form: tempo}
+easier: [dumbbell-spinal-jefferson-curl]
+harder: []
+animation:
+  file: barbell-spinal-jefferson-curl
+  seconds: 6.4
+  angles:
+    hip: [0, 95]
+    ankle: [-5, 10]
+    shoulder: [15, 90]
+    spine: [0, 45]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,64 @@
+id: mv-0528
+slug: single-arm-dumbbell-snatch
+name: {en: Single-Arm Dumbbell Snatch, fr: Arraché à un bras avec haltère}
+aliases:
+  en: [One-Arm Dumbbell Snatch, Unilateral DB Snatch]
+  fr: []
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand over one dumbbell with a flat back and one straight arm.
+    - Stand up fast and keep the weight close to your body.
+    - Pull your elbow high and punch your hand up.
+    - Catch the weight overhead with a straight arm, then lower it. Change arms after your set.
+  fr:
+    - Au-dessus d'un haltère, dos plat, un bras tendu.
+    - Redressez-vous vite en gardant la charge près du corps.
+    - Montez le coude et poussez la main vers le haut.
+    - Réceptionnez la charge au-dessus de la tête, bras tendu, puis redescendez-la. Changez de bras après la série.
+breathing: brace
+cautions: [technique, overhead]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: []
+harder: [double-dumbbell-snatch]
+animation:
+  file: single-arm-dumbbell-snatch
+  seconds: 3.4
+  angles:
+    knee: [5, 115]
+    hip: [-5, 155]
+    ankle: [-15, 25]
+    shoulder: [35, 170]
+    elbow: [15, 135]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-1657
+slug: jogging-in-place
+name: {en: Jogging in Place, fr: Course sur place}
+aliases:
+  en: [Jog in Place, Running in Place, Jogging on the Spot]
+  fr: [Trottiner sur place]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [warmup, conditioning, endurance]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall with your elbows bent.
+    - Run on the spot and lift each foot a little off the floor.
+    - Land softly on the front of your foot, knee bent.
+    - Let your arms swing and stay relaxed. March if it becomes too hard.
+  fr:
+    - Debout, bien droit, coudes pliés.
+    - Courez sur place en décollant un peu chaque pied.
+    - Retombez en souplesse sur l'avant du pied, genou plié.
+    - Laissez balancer les bras, sans vous crisper. Marchez si cela devient trop dur.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: landing-on-the-whole-foot, form: heavy}
+  - {id: torso-leans-forward, form: forward}
+easier: []
+harder: [high-knees-running]
+animation:
+  file: jogging-in-place
+  seconds: 0.7
+  angles:
+    knee: [45, 80]
+    ankle: [-15, 25]
+    shoulder: [10, 45]
+    elbow: [80, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

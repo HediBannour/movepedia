@@ -1,0 +1,56 @@
+id: mv-1616
+slug: pilates-rocking
+name: {en: Pilates Rocking, fr: "Pilates : la bascule sur le ventre"}
+aliases:
+  en: [Rocking, Rocking Bow]
+  fr: [Rocking]
+pattern: trunk_extension
+position: prone
+level: advanced
+goals: [mobility, coordination]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your stomach, bend your knees and hold your ankles.
+    - Press your feet into your hands to lift your chest and thighs.
+    - Keep this shape and rock gently forward and back, breathing with the movement.
+    - Look ahead without throwing your head back. Stop if your lower back or your knees hurt.
+  fr:
+    - Sur le ventre, pliez les genoux et attrapez les chevilles.
+    - Poussez les pieds dans les mains pour lever la poitrine et les cuisses.
+    - Gardez cette forme et basculez doucement d'avant en arrière, en respirant avec le mouvement.
+    - Regardez devant vous sans jeter la tête en arrière. Arrêtez si le bas du dos ou les genoux font mal.
+breathing: rhythm
+cautions: [spine, knee, hard]
+mistakes:
+  - {id: knees-spread-apart, form: knees}
+  - {id: neck-folds-back, form: neck}
+  - {id: chest-stays-low, form: half}
+easier: [bow-pose]
+harder: []
+animation:
+  file: pilates-rocking
+  seconds: 1.9
+  angles:
+    hip: [-35, -20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

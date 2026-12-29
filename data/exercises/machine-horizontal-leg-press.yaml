@@ -1,0 +1,60 @@
+id: mv-0074
+slug: machine-horizontal-leg-press
+name: {en: Machine Horizontal Leg Press, fr: Presse à cuisses horizontale}
+aliases:
+  en: [Horizontal Leg Press, Seated Horizontal Leg Press, Horizontal Leg Press Machine]
+  fr: [Leg press assise]
+pattern: squat
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your back and hips flat against the pads, feet shoulder-width apart on the platform.
+    - Release the safety and bend your knees slowly towards your chest.
+    - Stop before your lower back lifts off the pad.
+    - Push the platform away without locking your knees hard.
+  fr:
+    - Installez-vous dos et bassin plaqués aux coussins, pieds à largeur d'épaules sur la plateforme.
+    - Libérez la sécurité et fléchissez lentement les genoux vers la poitrine.
+    - Arrêtez-vous avant que le bas du dos ne décolle.
+    - Poussez la plateforme sans verrouiller brutalement les genoux.
+breathing: lower
+cautions: [machine]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: only-half-of-the-way-down-knees, form: half}
+easier: []
+harder: [machine-leg-press, single-leg-press]
+animation:
+  file: machine-horizontal-leg-press
+  seconds: 3.8
+  angles:
+    knee: [35, 115]
+    hip: [85, 130]
+    hip_side: [5, 20]
+    ankle: [15, 50]
+    elbow: [15, 30]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

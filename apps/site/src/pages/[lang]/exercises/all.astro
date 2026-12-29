@@ -1,0 +1,36 @@
+---
+import type { Language } from '@movepedia/data'
+import { ui } from '@/i18n/ui'
+import Page from '@/layouts/Page.astro'
+import { entries, languages, library } from '@/lib/library'
+
+export const getStaticPaths = () => languages.map((lang) => ({ params: { lang } }))
+const language = Astro.params.lang as Language
+const t = ui[language].list
+const all = entries(language)
+const groups = Object.entries(library.terms.patterns)
+  .map(([id, name]) => ({ id, name: name[language], items: all.filter((e) => e.pattern === id).sort((a, b) => a.name.localeCompare(b.name, language)) }))
+  .filter((g) => g.items.length)
+---
+
+<Page language={language} title={t.everything} description={t.lead} path="/exercises/all/" section="exercises">
+  <div class="wrap page">
+    <h1>{t.everything}</h1>
+    <nav class="row jump" aria-label={t.groups}>{groups.map((g) => <a href={`#${g.id}`}>{g.name}</a>)}</nav>
+    {groups.map((g) => (
+      <section>
+        <h2 id={g.id}>{g.name}</h2>
+        <ul>{g.items.map((e) => <li><a href={`../${e.slug}/`}>{e.name}</a></li>)}</ul>
+      </section>
+    ))}
+  </div>
+</Page>
+<style>
+  .page { padding-block: var(--s5) var(--s6); }
+  .jump { margin-top: var(--s4); gap: 0 var(--s5); }
+  .jump a { display: inline-flex; align-items: center; min-height: var(--tap); }
+  section { margin-top: var(--s6); }
+  h2 { margin-bottom: var(--s3); }
+  ul { columns: 18rem; column-gap: var(--s5); }
+  li { break-inside: avoid; padding-block: 0.3rem; }
+</style>

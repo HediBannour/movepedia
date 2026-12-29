@@ -1,0 +1,57 @@
+id: mv-0216
+slug: cable-bench-chest-fly
+name: {en: Cable Bench Chest Fly, fr: Écarté couché aux poulies}
+aliases:
+  en: [Bench Cable Fly, Flat Bench Cable Fly]
+  fr: []
+pattern: chest_fly
+position: supine
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [cable, bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench with your feet flat. Hold the low handles of both pulleys.
+    - Bend your elbows a little and keep that bend.
+    - Open your arms in a wide arc until you feel your chest stretch.
+    - Bring the weights together above you in the same arc.
+  fr:
+    - Allongez-vous sur le banc, pieds à plat. Tenez les poignées basses des deux poulies.
+    - Pliez légèrement les coudes et gardez cet angle.
+    - Ouvrez les bras en un grand arc jusqu'à sentir la poitrine s'étirer.
+    - Ramenez les charges au-dessus de vous par le même arc.
+breathing: lower
+cautions: [shoulder]
+mistakes:
+  - {id: elbows-bend-into-a-press, form: bent}
+  - {id: arms-go-too-low, form: far}
+  - {id: hips-come-off-the-bench, form: hips}
+easier: []
+harder: []
+animation:
+  file: cable-bench-chest-fly
+  seconds: 3.8
+  angles:
+    shoulder: [80, 95]
+    elbow: [15, 30]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,63 @@
+id: mv-0184
+slug: machine-seated-calf-raise
+name: {en: Machine Seated Calf Raise, fr: Mollets assis à la machine}
+aliases:
+  en: []
+  fr: []
+pattern: ankle
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: calves, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your knees bent and the balls of your feet on a step, the weight on your thighs.
+    - Let your heels sink until you feel a stretch.
+    - Push up onto your toes as high as you can.
+    - Lower slowly.
+  fr:
+    - Asseyez-vous, genoux pliés, avant des pieds sur une marche, charge sur les cuisses.
+    - Laissez descendre les talons jusqu'à l'étirement.
+    - Montez sur la pointe des pieds le plus haut possible.
+    - Redescendez lentement.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: heels-rise-only-half-of-the-way, form: half}
+  - {id: body-rocks-forward, form: soft}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: machine-seated-calf-raise
+  seconds: 2.8
+  angles:
+    hip: [95, 110]
+    ankle: [-30, 20]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+evidence:
+  - doi: 10.3389/fphys.2023.1272106
+    authors: Kinoshita et al.
+    title: Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training
+    year: 2023
+    read: abstract
+    claim:
+      en: Over twelve weeks, the standing version made the calf grow more than the seated version. The deep calf muscle grew about as much with both.
+      fr: Sur douze semaines, la version debout a fait grossir le mollet plus que la version assise. Le muscle profond du mollet a grossi à peu près autant avec les deux.
+    passage: The changes in muscle volume were significantly greater for the standing than seated condition leg in the lateral gastrocnemius (12.4% vs. 1.7%), medial gastrocnemius (9.2% vs. 0.6%), and whole triceps surae (5.6% vs. 2.1%) (p ≤ 0.011), but similar between legs in the soleus
+    level: trial
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

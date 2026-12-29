@@ -1,0 +1,56 @@
+id: mv-1627
+slug: supine-iron-cross-stretch
+name: {en: Supine Iron Cross Stretch, fr: "Croix au sol, jambe croisée"}
+aliases:
+  en: [Iron Cross Stretch, Supine Iron Cross, Lying Leg Crossover]
+  fr: [Croix de fer au sol]
+pattern: rotation
+position: supine
+level: beginner
+goals: [mobility, warmup]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: obliques, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your back with your legs straight and your arms out to the sides.
+    - Lift one straight leg and take it across your body, towards the opposite hand.
+    - Let your hips turn, but keep both shoulders on the floor.
+    - Come back slowly and change sides.
+  fr:
+    - Allongez-vous sur le dos, jambes tendues, bras écartés.
+    - Levez une jambe tendue et croisez-la vers la main opposée.
+    - Laissez tourner les hanches, mais gardez les deux épaules au sol.
+    - Revenez lentement et changez de côté.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: shoulder-lifts-off-the-floor, form: roll}
+  - {id: knees-bend, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: supine-iron-cross-stretch
+  seconds: 6
+  angles:
+    hip: [5, 90]
+    hip_side: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

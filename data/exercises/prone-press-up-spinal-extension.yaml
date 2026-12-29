@@ -1,0 +1,57 @@
+id: mv-0615
+slug: prone-press-up-spinal-extension
+name: {en: Prone Press-Up Spinal Extension, fr: Extension du dos bras tendus}
+aliases:
+  en: [McKenzie Prone Press-Up, Prone Lumbar Extension Press-Up]
+  fr: [Cobra]
+pattern: mobility
+position: prone
+level: beginner
+goals: [mobility, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your stomach with your hands beside your shoulders. Straighten your arms as far as your hips stay down.
+    - Press gently and lift your chest; your hips stay down.
+    - Keep your shoulders away from your ears.
+    - Stay as long as it is comfortable and lower slowly.
+  fr:
+    - Allongez-vous sur le ventre, mains à côté des épaules. Tendez les bras tant que le bassin reste au sol.
+    - Appuyez doucement et relevez la poitrine ; le bassin reste au sol.
+    - Gardez les épaules loin des oreilles.
+    - Restez tant que c'est confortable et redescendez lentement.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: shoulders-sink-to-the-ears, form: shrug}
+  - {id: head-is-thrown-back, form: neck}
+easier: [abdominals-stretch-variation-three]
+harder: [abdominals-stretch-variation-one]
+animation:
+  file: prone-press-up-spinal-extension
+  seconds: 4.6
+  angles:
+    hip: [-10, 10]
+    elbow: [35, 125]
+    spine: [5, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

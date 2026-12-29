@@ -1,0 +1,53 @@
+id: mv-1922
+slug: prone-incline-dumbbell-curl
+name: {en: Prone Incline Dumbbell Curl, fr: "Flexion avec haltères, poitrine sur banc incliné"}
+aliases:
+  en: [Dumbbell Spider Curl, Chest-Supported Dumbbell Curl]
+  fr: [Spider curl avec haltères]
+pattern: elbow_flexion
+position: prone
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell, incline_bench]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie face down on an inclined bench and let your arms hang with a light dumbbell in each hand.
+    - Keep your upper arms vertical and still.
+    - Bend your elbows and lift the weights, turning your palms up.
+    - Lower slowly until your arms are straight.
+  fr:
+    - À plat ventre sur un banc incliné, laissez pendre les bras, un haltère léger dans chaque main.
+    - Gardez le haut des bras vertical et immobile.
+    - Pliez les coudes et montez les charges en tournant les paumes vers le haut.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [elbow]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: wrists-bend-back, form: wrists}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: prone-incline-dumbbell-curl
+  seconds: 3.2
+  angles:
+    elbow: [10, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

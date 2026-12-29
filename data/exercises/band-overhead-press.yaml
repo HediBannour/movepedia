@@ -1,0 +1,58 @@
+id: mv-0285
+slug: band-overhead-press
+name: {en: Band Overhead Press, fr: Développé au-dessus de la tête avec élastique}
+aliases:
+  en: [Banded Overhead Press, Band Shoulder Press, Resistance Band Overhead Press]
+  fr: []
+pattern: vertical_push
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [band]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand on the band with your feet hip-width apart. Hold its ends at shoulder height.
+    - Tighten your belly and buttocks.
+    - Push your hands straight up until your arms are straight above your head.
+    - Bring them back slowly to your shoulders.
+  fr:
+    - Debout sur l'élastique, pieds à largeur de hanches. Tenez ses extrémités à hauteur d'épaules.
+    - Serrez le ventre et les fessiers.
+    - Poussez les mains à la verticale jusqu'à tendre les bras au-dessus de la tête.
+    - Ramenez-les lentement aux épaules.
+breathing: lift
+cautions: [overhead, band]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: weight-drifts-forward, form: front}
+easier: []
+harder: [dumbbell-seated-overhead-press]
+animation:
+  file: band-overhead-press
+  seconds: 3.4
+  angles:
+    shoulder: [30, 170]
+    elbow: [25, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

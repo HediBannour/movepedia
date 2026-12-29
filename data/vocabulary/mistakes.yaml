@@ -1,0 +1,3809 @@
+# Common mistakes, shared by the exercises. `region` is where to look.
+rushing-the-reps:
+  region: torso
+  label:
+    en: Rushing the reps
+    fr: Aller trop vite
+  fix:
+    en: "Slow down: count two seconds each way."
+    fr: "Ralentissez : comptez deux secondes dans chaque sens."
+knees-cave-in:
+  region: knees
+  label:
+    en: Knees cave in
+    fr: Genoux qui rentrent
+  fix:
+    en: Push your knees out, in line with your toes.
+    fr: Poussez les genoux vers l'extérieur, dans l'axe des orteils.
+upper-back-slouches:
+  region: back
+  label:
+    en: Upper back slouches
+    fr: Haut du dos affaissé
+  fix:
+    en: Lift your chest and draw your shoulders back.
+    fr: Redressez la poitrine et ramenez les épaules en arrière.
+back-rounds:
+  region: back
+  label:
+    en: Back rounds
+    fr: Dos qui s'arrondit
+  fix:
+    en: Brace your belly and keep your chest open. Go lighter or easier if needed.
+    fr: Gainez le ventre et gardez la poitrine ouverte. Prenez plus léger ou plus facile si besoin.
+shoulders-creep-up-to-the-ears:
+  region: shoulders
+  label:
+    en: Shoulders creep up to the ears
+    fr: Épaules qui montent vers les oreilles
+  fix:
+    en: Lower your shoulders and keep your neck long.
+    fr: Baissez les épaules et gardez la nuque longue.
+lower-back-arches:
+  region: back
+  label:
+    en: Lower back arches
+    fr: Bas du dos qui se creuse
+  fix:
+    en: Tuck your pelvis slightly and squeeze your belly.
+    fr: Rentrez légèrement le bassin et contractez le ventre.
+hips-sag:
+  region: hips
+  label:
+    en: Hips sag
+    fr: Hanches qui s'affaissent
+  fix:
+    en: Squeeze your buttocks and belly to form a straight line.
+    fr: Contractez les fesses et le ventre pour former une ligne droite.
+head-drops-forward:
+  region: neck
+  label:
+    en: Head drops forward
+    fr: Tête qui tombe vers l'avant
+  fix:
+    en: Keep your neck in line with your back.
+    fr: Gardez la nuque dans le prolongement du dos.
+body-swings-to-help:
+  region: back
+  label:
+    en: Body swings to help
+    fr: Corps qui se balance pour aider
+  fix:
+    en: Keep your trunk still and go more slowly. Go lighter or easier if needed.
+    fr: Gardez le buste immobile et ralentissez. Prenez plus léger ou plus facile si besoin.
+elbows-flare-out:
+  region: elbows
+  label:
+    en: Elbows flare out
+    fr: Coudes trop ouverts
+  fix:
+    en: Bring your elbows a little closer to your body.
+    fr: Rapprochez un peu les coudes du corps.
+elbows-stop-too-early:
+  region: elbows
+  label:
+    en: Elbows stop too early
+    fr: Tirage arrêté trop tôt
+  fix:
+    en: Pull until your elbows pass your trunk.
+    fr: Tirez jusqu'à ce que les coudes dépassent le buste.
+only-half-of-the-way-elbows:
+  region: elbows
+  label:
+    en: Only half of the way
+    fr: Mouvement à moitié
+  fix:
+    en: Use the full range that you can control.
+    fr: Utilisez toute l'amplitude que vous contrôlez.
+torso-tips-over-the-front-leg:
+  region: torso
+  label:
+    en: Torso tips over the front leg
+    fr: Buste qui bascule sur la jambe avant
+  fix:
+    en: Keep your trunk tall and your weight over the middle of the foot.
+    fr: Gardez le buste droit et le poids au milieu du pied.
+leaning-back-at-the-top:
+  region: back
+  label:
+    en: Leaning back at the top
+    fr: Se pencher en arrière en haut
+  fix:
+    en: Finish standing tall, buttocks tight, without leaning back.
+    fr: Finissez debout bien droit, fesses contractées, sans vous cambrer.
+wrists-bend-back:
+  region: wrists
+  label:
+    en: Wrists bend back
+    fr: Poignets cassés vers l'arrière
+  fix:
+    en: Keep your wrists straight, in line with your forearms.
+    fr: Gardez les poignets droits, dans l'axe des avant-bras.
+elbows-drift-forward:
+  region: elbows
+  label:
+    en: Elbows drift forward
+    fr: Coudes qui avancent
+  fix:
+    en: Keep your elbows still, close to your body.
+    fr: Gardez les coudes immobiles, près du corps.
+hips-are-too-high:
+  region: hips
+  label:
+    en: Hips are too high
+    fr: Hanches trop hautes
+  fix:
+    en: Lower your hips until your body forms a straight line.
+    fr: Baissez les hanches jusqu'à former une ligne droite.
+chest-falls-forward:
+  region: torso
+  label:
+    en: Chest falls forward
+    fr: Poitrine qui tombe vers l'avant
+  fix:
+    en: Lift your chest and push evenly with your whole foot.
+    fr: Redressez la poitrine et poussez avec tout le pied.
+squatting-instead-of-hinging:
+  region: knees
+  label:
+    en: Squatting instead of hinging
+    fr: Plier les genoux au lieu des hanches
+  fix:
+    en: Push your hips back and keep your knees only slightly bent.
+    fr: Reculez les hanches et gardez les genoux à peine fléchis.
+only-half-of-the-way-down-chest:
+  region: chest
+  label:
+    en: Only half of the way down
+    fr: Descente à moitié
+  fix:
+    en: Lower until your elbows are about level with your trunk.
+    fr: Descendez jusqu'à avoir les coudes à peu près au niveau du buste.
+back-knee-stays-too-high:
+  region: knees
+  label:
+    en: Back knee stays too high
+    fr: Genou arrière trop haut
+  fix:
+    en: Lower until your back knee is close to the floor.
+    fr: Descendez jusqu'à approcher le genou arrière du sol.
+body-jerks-up:
+  region: back
+  label:
+    en: Body jerks up
+    fr: Corps qui se redresse d'un coup
+  fix:
+    en: Keep your trunk still from start to finish.
+    fr: Gardez le buste immobile du début à la fin.
+arms-stop-short:
+  region: elbows
+  label:
+    en: Arms stop short
+    fr: Bras pas assez tendus
+  fix:
+    en: Push until your arms are straight above your shoulders.
+    fr: Poussez jusqu'à tendre les bras au-dessus des épaules.
+head-is-thrown-back:
+  region: neck
+  label:
+    en: Head is thrown back
+    fr: Tête rejetée en arrière
+  fix:
+    en: Look at the floor in front of you and keep your neck long.
+    fr: Regardez le sol devant vous et gardez la nuque longue.
+hips-come-off-the-bench:
+  region: hips
+  label:
+    en: Hips come off the bench
+    fr: Fesses qui décollent du banc
+  fix:
+    en: Keep your buttocks on the bench and your feet on the floor.
+    fr: Gardez les fesses sur le banc et les pieds au sol.
+only-half-of-the-way-down-elbows:
+  region: elbows
+  label:
+    en: Only half of the way down
+    fr: Descente à moitié
+  fix:
+    en: Go lower, or raise your hands to make it easier.
+    fr: Descendez plus bas, ou surélevez les mains pour faciliter.
+arms-go-too-high:
+  region: shoulders
+  label:
+    en: Arms go too high
+    fr: Bras trop hauts
+  fix:
+    en: Stop at shoulder height.
+    fr: Arrêtez-vous à hauteur d'épaules.
+hips-stop-too-low:
+  region: hips
+  label:
+    en: Hips stop too low
+    fr: Hanches arrêtées trop bas
+  fix:
+    en: Push until your shoulders, hips and knees are in line.
+    fr: Poussez jusqu'à aligner épaules, hanches et genoux.
+weight-drifts-forward:
+  region: arms
+  label:
+    en: Weight drifts forward
+    fr: Charge qui part vers l'avant
+  fix:
+    en: Keep the weight straight above your shoulders.
+    fr: Gardez la charge juste au-dessus des épaules.
+elbows-bend-too-much:
+  region: elbows
+  label:
+    en: Elbows bend too much
+    fr: Coudes trop pliés
+  fix:
+    en: Keep your arms almost straight.
+    fr: Gardez les bras presque tendus.
+squat-is-too-shallow:
+  region: hips
+  label:
+    en: Squat is too shallow
+    fr: Squat trop peu profond
+  fix:
+    en: Go lower as long as your back stays straight.
+    fr: Descendez davantage tant que le dos reste droit.
+arms-do-not-straighten:
+  region: elbows
+  label:
+    en: Arms do not straighten
+    fr: Bras pas tendus à la fin
+  fix:
+    en: Finish with straight arms, without locking hard.
+    fr: Finissez bras tendus, sans verrouiller brutalement.
+catching-with-stiff-legs:
+  region: knees
+  label:
+    en: Catching with stiff legs
+    fr: Réception jambes raides
+  fix:
+    en: Bend your knees as the weight reaches your shoulders or hands.
+    fr: Pliez les genoux au moment où la charge arrive aux épaules ou aux mains.
+heels-come-off-the-floor:
+  region: feet
+  label:
+    en: Heels come off the floor
+    fr: Talons qui décollent
+  fix:
+    en: Keep your heels down and go a little less deep.
+    fr: Gardez les talons au sol et descendez un peu moins.
+back-rounds-in-the-pull:
+  region: back
+  label:
+    en: Back rounds in the pull
+    fr: Dos rond pendant le tirage
+  fix:
+    en: Set your back flat before you lift, chest open.
+    fr: Placez le dos droit avant de tirer, poitrine ouverte.
+not-deep-enough:
+  region: hips
+  label:
+    en: Not deep enough
+    fr: Pas assez profond
+  fix:
+    en: Go lower little by little, with support if you need it.
+    fr: Descendez un peu plus chaque fois, avec un appui si besoin.
+leaning-far-back:
+  region: back
+  label:
+    en: Leaning far back
+    fr: Se pencher trop en arrière
+  fix:
+    en: Keep your trunk almost upright as you pull.
+    fr: Gardez le buste presque droit en tirant.
+landing-on-stiff-legs:
+  region: knees
+  label:
+    en: Landing on stiff legs
+    fr: Atterrir jambes raides
+  fix:
+    en: Land softly, knees and hips bent.
+    fr: Atterrissez en douceur, genoux et hanches fléchis.
+only-half-of-the-way-shoulders:
+  region: shoulders
+  label:
+    en: Only half of the way
+    fr: Mouvement à moitié
+  fix:
+    en: Go as far as your shoulders allow without discomfort.
+    fr: Allez aussi loin que les épaules le permettent sans gêne.
+elbows-bend-into-a-press:
+  region: elbows
+  label:
+    en: Elbows bend into a press
+    fr: Coudes qui plient comme en développé
+  fix:
+    en: Keep the same slight bend in your elbows all the way.
+    fr: Gardez le même léger pli des coudes tout le long.
+body-rocks-forward:
+  region: torso
+  label:
+    en: Body rocks forward
+    fr: Corps qui bascule vers l'avant
+  fix:
+    en: Keep your trunk still and let only your ankles work.
+    fr: Gardez le buste immobile et laissez travailler seulement les chevilles.
+shoulders-roll-forward:
+  region: shoulders
+  label:
+    en: Shoulders roll forward
+    fr: Épaules qui roulent vers l'avant
+  fix:
+    en: Lift straight up, chest open.
+    fr: Montez à la verticale, poitrine ouverte.
+shoulders-rise-only-a-little:
+  region: shoulders
+  label:
+    en: Shoulders rise only a little
+    fr: Épaules trop peu levées
+  fix:
+    en: Lift as high as you can and pause. Use less weight if needed.
+    fr: Montez le plus haut possible et marquez une pause. Allégez si besoin.
+head-pushes-forward:
+  region: neck
+  label:
+    en: Head pushes forward
+    fr: Tête qui avance
+  fix:
+    en: Keep your ears above your shoulders.
+    fr: Gardez les oreilles au-dessus des épaules.
+chin-reaches-for-the-bar:
+  region: neck
+  label:
+    en: Chin reaches for the bar
+    fr: Menton tendu vers la barre
+  fix:
+    en: Bring your chest to the bar and keep your neck long.
+    fr: Amenez la poitrine vers la barre et gardez la nuque longue.
+knee-caves-in:
+  region: knees
+  label:
+    en: Knee caves in
+    fr: Genou qui rentre
+  fix:
+    en: Keep your knee in line with your toes.
+    fr: Gardez le genou dans l'axe des orteils.
+hips-start-too-low:
+  region: hips
+  label:
+    en: Hips start too low
+    fr: Hanches trop basses au départ
+  fix:
+    en: Start with your hips between your knees and your shoulders.
+    fr: Partez hanches entre la hauteur des genoux et celle des épaules.
+only-half-of-the-way-torso:
+  region: torso
+  label:
+    en: Only half of the way
+    fr: Mouvement à moitié
+  fix:
+    en: Use the full range that you can control.
+    fr: Utilisez toute l'amplitude que vous contrôlez.
+heels-rise-only-half-of-the-way:
+  region: feet
+  label:
+    en: Heels rise only half of the way
+    fr: Talons levés à moitié
+  fix:
+    en: Rise as high as you can and pause for one second.
+    fr: Montez le plus haut possible et tenez une seconde.
+elbows-drop:
+  region: elbows
+  label:
+    en: Elbows drop
+    fr: Coudes qui tombent
+  fix:
+    en: Keep your elbows at shoulder height.
+    fr: Gardez les coudes à hauteur d'épaules.
+chin-stays-below-the-bar:
+  region: elbows
+  label:
+    en: Chin stays below the bar
+    fr: Menton sous la barre
+  fix:
+    en: Pull until your chin passes the bar, with help if you need it.
+    fr: Tirez jusqu'à passer le menton, avec une aide si besoin.
+foot-lands-too-far-in-front:
+  region: feet
+  label:
+    en: Foot lands too far in front
+    fr: Pied posé trop loin devant
+  fix:
+    en: Shorten your step so that your foot lands under your body.
+    fr: Raccourcissez le pas pour poser le pied sous le corps.
+going-up-too-far:
+  region: back
+  label:
+    en: Going up too far
+    fr: Monter trop haut
+  fix:
+    en: Stop when your body is in a straight line.
+    fr: Arrêtez-vous quand le corps est aligné.
+only-half-of-the-way-wrists:
+  region: wrists
+  label:
+    en: Only half of the way
+    fr: Mouvement à moitié
+  fix:
+    en: Lower fully, then lift as high as you can.
+    fr: Descendez complètement, puis montez le plus haut possible.
+pulling-on-the-neck:
+  region: neck
+  label:
+    en: Pulling on the neck
+    fr: Tirer sur la nuque
+  fix:
+    en: Rest your fingers lightly and lift with your belly.
+    fr: Posez les doigts légèrement et montez avec le ventre.
+chin-is-pulled-to-the-chest:
+  region: neck
+  label:
+    en: Chin is pulled to the chest
+    fr: Menton collé à la poitrine
+  fix:
+    en: Leave a fist of space under your chin.
+    fr: Laissez la place d'un poing sous le menton.
+not-far-enough-torso:
+  region: torso
+  label:
+    en: Not far enough
+    fr: Pas assez loin
+  fix:
+    en: Go a little further with each breath, without forcing.
+    fr: Allez un peu plus loin à chaque expiration, sans forcer.
+hips-drop:
+  region: hips
+  label:
+    en: Hips drop
+    fr: Hanches qui tombent
+  fix:
+    en: Lift your hips and keep them in line with your body.
+    fr: Remontez les hanches et gardez-les dans l'axe du corps.
+forearms-lift-off-the-legs:
+  region: elbows
+  label:
+    en: Forearms lift off the legs
+    fr: Avant-bras qui décollent
+  fix:
+    en: Keep your forearms on their support and move only your hands.
+    fr: Gardez les avant-bras sur leur appui et ne bougez que les mains.
+leaning-back-to-pull:
+  region: back
+  label:
+    en: Leaning back to pull
+    fr: Se pencher en arrière pour tirer
+  fix:
+    en: Use less weight and keep your body upright.
+    fr: Allégez la charge et gardez le corps droit.
+only-the-arms-move:
+  region: torso
+  label:
+    en: Only the arms move
+    fr: Seuls les bras bougent
+  fix:
+    en: Turn your chest and let your arms follow.
+    fr: Tournez la poitrine, les bras suivent.
+too-much-up-and-down:
+  region: hips
+  label:
+    en: Too much up and down
+    fr: Trop de rebond vertical
+  fix:
+    en: Run lightly, with short and quick steps.
+    fr: Courez léger, avec des pas courts et rapides.
+knees-point-outwards:
+  region: knees
+  label:
+    en: Knees point outwards
+    fr: Genoux vers l'extérieur
+  fix:
+    en: Keep your knees in line with the pedals.
+    fr: Gardez les genoux dans l'axe des pédales.
+head-lifts-out-of-the-water:
+  region: neck
+  label:
+    en: Head lifts out of the water
+    fr: Tête sortie de l'eau
+  fix:
+    en: "Look at the bottom of the pool; to breathe, turn your head without lifting it."
+    fr: "Regardez le fond du bassin ; pour respirer, tournez la tête sans la lever."
+legs-sink:
+  region: hips
+  label:
+    en: Legs sink
+    fr: Jambes qui coulent
+  fix:
+    en: Press your chest down slightly and keep your head low.
+    fr: Appuyez légèrement la poitrine vers le bas et gardez la tête basse.
+leaning-over-to-push-off:
+  region: torso
+  label:
+    en: Leaning over to push off
+    fr: Se pencher pour prendre de l'élan
+  fix:
+    en: Use a lower step and push with the leg on it.
+    fr: Prenez une marche plus basse et poussez avec la jambe posée.
+back-leaves-the-pad:
+  region: back
+  label:
+    en: Back leaves the pad
+    fr: Dos qui quitte le dossier
+  fix:
+    en: Keep your back against the pad. Go lighter or less far if needed.
+    fr: Gardez le dos contre le dossier. Allégez ou allez moins loin si besoin.
+only-half-of-the-way-knees:
+  region: knees
+  label:
+    en: Only half of the way
+    fr: Mouvement à moitié
+  fix:
+    en: Bend the knee as far as you can control.
+    fr: Pliez le genou aussi loin que vous le contrôlez.
+body-leans-away:
+  region: torso
+  label:
+    en: Body leans away
+    fr: Corps penché à l'opposé
+  fix:
+    en: Lift the leg less high and keep your trunk still.
+    fr: Levez la jambe moins haut et gardez le buste immobile.
+hips-roll-open:
+  region: hips
+  label:
+    en: Hips roll open
+    fr: Bassin qui s'ouvre
+  fix:
+    en: Keep both hips facing the same way.
+    fr: Gardez les deux hanches orientées du même côté.
+elbows-bend-into-a-row:
+  region: elbows
+  label:
+    en: Elbows bend into a row
+    fr: Coudes qui plient comme en tirage
+  fix:
+    en: Keep your arms almost straight. Go lighter or easier if you cannot.
+    fr: Gardez les bras presque tendus. Prenez plus léger ou plus facile si vous n'y arrivez pas.
+elbows-go-too-high:
+  region: elbows
+  label:
+    en: Elbows go too high
+    fr: Coudes trop hauts
+  fix:
+    en: Stop when your elbows reach shoulder height.
+    fr: Arrêtez-vous quand les coudes arrivent à hauteur d'épaules.
+leaning-on-the-weight:
+  region: torso
+  label:
+    en: Pushing with your body weight
+    fr: Pousser avec le poids du corps
+  fix:
+    en: Stand tall and keep your trunk still.
+    fr: Tenez-vous droit et gardez le buste immobile.
+lower-back-lifts-off-the-floor:
+  region: back
+  label:
+    en: Lower back lifts off the floor
+    fr: Bas du dos qui décolle
+  fix:
+    en: Press your lower back down and lower your legs less far.
+    fr: Plaquez le bas du dos et descendez moins les jambes.
+legs-lift-only-a-little:
+  region: hips
+  label:
+    en: Legs lift only a little
+    fr: Jambes trop peu levées
+  fix:
+    en: Curl your pelvis up to bring your legs higher.
+    fr: Enroulez le bassin pour amener les jambes plus haut.
+body-tips-to-one-side:
+  region: torso
+  label:
+    en: Body tips to one side
+    fr: Corps qui penche d'un côté
+  fix:
+    en: Stand tall, shoulders level.
+    fr: Tenez-vous bien droit, épaules à la même hauteur.
+leg-stops-halfway:
+  region: hips
+  label:
+    en: Leg stops halfway
+    fr: Jambe arrêtée à mi-chemin
+  fix:
+    en: Push further back until your buttock is tight.
+    fr: Poussez plus loin en arrière jusqu'à contracter la fesse.
+arms-go-too-low:
+  region: shoulders
+  label:
+    en: Arms go too low
+    fr: Bras trop bas
+  fix:
+    en: Stop when your hands are about level with your chest.
+    fr: Arrêtez-vous quand les mains sont à peu près au niveau de la poitrine.
+elbows-spread-apart:
+  region: elbows
+  label:
+    en: Elbows spread apart
+    fr: Coudes qui s'écartent
+  fix:
+    en: Keep your elbows at shoulder width.
+    fr: Gardez les coudes à largeur d'épaules.
+legs-kick-to-help:
+  region: hips
+  label:
+    en: Legs kick to help
+    fr: Jambes qui donnent de l'élan
+  fix:
+    en: 'Keep your legs still; choose an easier version if you cannot.'
+    fr: 'Gardez les jambes immobiles ; prenez une version plus facile si vous n''y arrivez pas.'
+body-swings:
+  region: torso
+  label:
+    en: Body swings
+    fr: Corps qui se balance
+  fix:
+    en: Pause at the bottom and start again without momentum.
+    fr: Marquez un arrêt en bas et repartez sans élan.
+not-far-enough-hips:
+  region: hips
+  label:
+    en: Not far enough
+    fr: Pas assez loin
+  fix:
+    en: Go a little further with each breath, without forcing.
+    fr: Allez un peu plus loin à chaque expiration, sans forcer.
+only-half-of-the-way-down-knees:
+  region: knees
+  label:
+    en: Only half of the way down
+    fr: Descente à moitié
+  fix:
+    en: Go lower as long as your back stays on the pad.
+    fr: Descendez davantage tant que le dos reste contre le dossier.
+hips-lift-to-help:
+  region: hips
+  label:
+    en: Hips lift to help
+    fr: Hanches qui se lèvent pour aider
+  fix:
+    en: Press your hips into the bench and use less weight.
+    fr: Plaquez les hanches sur le banc et allégez la charge.
+back-stays-straight:
+  region: back
+  label:
+    en: Back stays straight
+    fr: Dos qui reste droit
+  fix:
+    en: Roll down one part of the spine at a time, chin first.
+    fr: Enroulez la colonne peu à peu, menton en premier.
+knees-bend:
+  region: knees
+  label:
+    en: Knees bend
+    fr: Genoux qui plient
+  fix:
+    en: Keep your legs long, knees straight or almost.
+    fr: Gardez les jambes longues, genoux tendus ou presque.
+ribs-lift-and-the-back-arches:
+  region: back
+  label:
+    en: Ribs lift and the back arches
+    fr: Côtes qui montent et dos cambré
+  fix:
+    en: Keep your ribs down and stop earlier behind your head.
+    fr: Gardez les côtes basses et arrêtez-vous plus tôt derrière la tête.
+arm-stops-short:
+  region: elbows
+  label:
+    en: Arm stops short
+    fr: Bras pas assez tendu
+  fix:
+    en: Push until your arm is straight.
+    fr: Poussez jusqu'à tendre le bras.
+hands-stop-too-high:
+  region: elbows
+  label:
+    en: Hands stop too high
+    fr: Mains arrêtées trop haut
+  fix:
+    en: Pull until your hands reach the top of your chest.
+    fr: Tirez jusqu'à amener les mains au haut de la poitrine.
+chest-rolls-forward:
+  region: torso
+  label:
+    en: Chest rolls forward
+    fr: Poitrine qui bascule vers l'avant
+  fix:
+    en: Stack your shoulders one above the other.
+    fr: Empilez les épaules l'une au-dessus de l'autre.
+hanging-on-the-straps:
+  region: torso
+  label:
+    en: Hanging on the straps
+    fr: Se suspendre aux sangles
+  fix:
+    en: Push with your legs and use the straps only for balance.
+    fr: Poussez avec les jambes, les sangles servent à l'équilibre.
+only-half-of-the-way-hips:
+  region: hips
+  label:
+    en: Only half of the way
+    fr: Mouvement à moitié
+  fix:
+    en: Lift your hips or knees higher, slowly.
+    fr: Montez plus haut les hanches ou les genoux, lentement.
+shoulders-sink-to-the-ears:
+  region: shoulders
+  label:
+    en: Shoulders sink to the ears
+    fr: Épaules enfoncées vers les oreilles
+  fix:
+    en: Push the floor away and make your neck long.
+    fr: Repoussez le sol et allongez la nuque.
+hanging-on-the-handles:
+  region: back
+  label:
+    en: Hanging on the handles
+    fr: Se suspendre aux poignées
+  fix:
+    en: Stand tall and let your legs carry you.
+    fr: Tenez-vous droit et laissez les jambes vous porter.
+trunk-twists:
+  region: torso
+  label:
+    en: Trunk twists
+    fr: Buste qui tourne
+  fix:
+    en: Bend straight to the side, as if between two walls.
+    fr: Penchez-vous bien sur le côté, comme entre deux murs.
+elbow-leaves-the-side:
+  region: elbows
+  label:
+    en: Elbow leaves the side
+    fr: Coude qui s'écarte
+  fix:
+    en: Keep your elbow against your side; a rolled towel helps.
+    fr: Gardez le coude contre le flanc ; une serviette roulée aide.
+only-half-of-the-way-arms:
+  region: arms
+  label:
+    en: Only half of the way
+    fr: Mouvement à moitié
+  fix:
+    en: Turn as far as you can without discomfort, with less resistance.
+    fr: Tournez aussi loin que possible sans gêne, avec moins de résistance.
+elbow-drops:
+  region: elbows
+  label:
+    en: Elbow drops
+    fr: Coude qui tombe
+  fix:
+    en: Keep your upper arm in line with your trunk.
+    fr: Gardez le haut du bras dans l'axe du buste.
+arm-does-not-straighten:
+  region: elbows
+  label:
+    en: Arm does not straighten
+    fr: Bras pas tendu à la fin
+  fix:
+    en: Straighten your arm fully and pause.
+    fr: Tendez complètement le bras et marquez une pause.
+head-pokes-forward:
+  region: neck
+  label:
+    en: Head pokes forward
+    fr: Tête qui avance
+  fix:
+    en: Keep your head between your arms, neck long.
+    fr: Gardez la tête entre les bras, nuque longue.
+knees-pull-up:
+  region: hips
+  label:
+    en: Knees pull up
+    fr: Genoux qui remontent
+  fix:
+    en: Let your legs hang long under you.
+    fr: Laissez pendre les jambes, bien longues.
+bar-stops-too-high:
+  region: elbows
+  label:
+    en: Bar stops too high
+    fr: Barre arrêtée trop haut
+  fix:
+    en: Pull the bar to the top of your chest.
+    fr: Tirez la barre jusqu'au haut de la poitrine.
+chest-caves-in:
+  region: chest
+  label:
+    en: Chest caves in
+    fr: Poitrine creusée
+  fix:
+    en: Lift your chest as you pull.
+    fr: Montez la poitrine en tirant.
+knees-stay-too-low:
+  region: knees
+  label:
+    en: Knees stay too low
+    fr: Genoux trop bas
+  fix:
+    en: Drive your knee up to hip height at least.
+    fr: Montez le genou au moins à hauteur de hanche.
+leaning-too-far-back:
+  region: back
+  label:
+    en: Leaning too far back
+    fr: Se pencher trop en arrière
+  fix:
+    en: Finish with your trunk just behind vertical.
+    fr: Finissez avec le buste juste en arrière de la verticale.
+knees-do-not-straighten:
+  region: knees
+  label:
+    en: Knees do not straighten
+    fr: Genoux pas tendus
+  fix:
+    en: Straighten your knees fully, without a jerk.
+    fr: Tendez complètement les genoux, sans à-coup.
+hips-bend:
+  region: hips
+  label:
+    en: Hips bend
+    fr: Hanches qui plient
+  fix:
+    en: Keep a straight line from your knees to your head.
+    fr: Gardez une ligne droite des genoux à la tête.
+stopping-too-early:
+  region: knees
+  label:
+    en: Stopping too early
+    fr: S'arrêter trop tôt
+  fix:
+    en: Lower as slowly and as far as you can hold.
+    fr: Descendez aussi lentement et aussi loin que vous tenez.
+legs-open-only-halfway:
+  region: knees
+  label:
+    en: Legs open only halfway
+    fr: Jambes ouvertes à moitié
+  fix:
+    en: Open further, or use less resistance.
+    fr: Ouvrez davantage, ou réduisez la résistance.
+hips-roll-back:
+  region: hips
+  label:
+    en: Hips roll back
+    fr: Bassin qui roule en arrière
+  fix:
+    en: Stack your hips one above the other and move less far.
+    fr: Empilez les hanches l'une au-dessus de l'autre et bougez moins loin.
+toes-lift-only-half-of-the-way:
+  region: feet
+  label:
+    en: Toes lift only half of the way
+    fr: Pointes levées à moitié
+  fix:
+    en: Pull your toes as high as you can.
+    fr: Montez les orteils le plus haut possible.
+chest-swings-up:
+  region: back
+  label:
+    en: Chest swings up
+    fr: Poitrine qui se redresse
+  fix:
+    en: Keep your trunk leaning forward and still.
+    fr: Gardez le buste penché et immobile.
+handles-stop-too-high:
+  region: elbows
+  label:
+    en: Handles stop too high
+    fr: Poignées arrêtées trop haut
+  fix:
+    en: Pull until your elbows are beside your body.
+    fr: Tirez jusqu'à avoir les coudes le long du corps.
+elbows-bend-it-becomes-a-pushdown:
+  region: elbows
+  label:
+    en: Elbows bend, it becomes a pushdown
+    fr: "Coudes qui plient : cela devient un autre geste"
+  fix:
+    en: Keep your arms almost straight and move from the shoulders.
+    fr: Gardez les bras presque tendus et bougez depuis les épaules.
+trunk-gives-way-to-the-pull:
+  region: torso
+  label:
+    en: Trunk gives way to the pull
+    fr: Buste qui cède à la traction
+  fix:
+    en: Squeeze your belly and move a little closer to the anchor.
+    fr: Contractez le ventre et rapprochez-vous un peu de l'attache.
+bending-forward-as-well:
+  region: torso
+  label:
+    en: Bending forward as well
+    fr: Se pencher aussi vers l'avant
+  fix:
+    en: Bend only to the side.
+    fr: Penchez-vous uniquement sur le côté.
+eyes-leave-the-weight:
+  region: neck
+  label:
+    en: Eyes leave the weight
+    fr: Regard qui quitte la charge
+  fix:
+    en: Watch the weight until you are standing.
+    fr: Regardez la charge jusqu'à être debout.
+knees-bend-too-much:
+  region: knees
+  label:
+    en: Knees bend too much
+    fr: Genoux trop pliés
+  fix:
+    en: Keep the back leg straight and push your hip to the side.
+    fr: Gardez la jambe arrière tendue et poussez la hanche sur le côté.
+arms-stop-too-early:
+  region: shoulders
+  label:
+    en: Arms stop too early
+    fr: Bras arrêtés trop tôt
+  fix:
+    en: Move your arms all the way, as far as is comfortable.
+    fr: 'Allez au bout du mouvement des bras, tant que c''est confortable.'
+heel-comes-off-the-floor:
+  region: feet
+  label:
+    en: Heel comes off the floor
+    fr: Talon qui décolle
+  fix:
+    en: Move your foot closer and keep the heel down.
+    fr: Rapprochez le pied et gardez le talon au sol.
+hip-drops-to-the-side:
+  region: hips
+  label:
+    en: Hip drops to the side
+    fr: Hanche qui tombe sur le côté
+  fix:
+    en: Squeeze the buttock of the supporting leg and keep your hips level.
+    fr: Contractez la fesse de la jambe d'appui et gardez le bassin horizontal.
+shoulders-lift:
+  region: shoulders
+  label:
+    en: Shoulders lift
+    fr: Épaules qui se lèvent
+  fix:
+    en: Let your shoulders drop and move only your head.
+    fr: Relâchez les épaules et ne bougez que la tête.
+movement-is-too-small-hips:
+  region: hips
+  label:
+    en: Movement is too small
+    fr: Mouvement trop petit
+  fix:
+    en: Move slowly through all the range that feels easy.
+    fr: Bougez lentement dans toute l'amplitude confortable.
+not-far-enough-wrists:
+  region: wrists
+  label:
+    en: Not far enough
+    fr: Pas assez loin
+  fix:
+    en: Keep your elbow straight and pull a little more.
+    fr: Gardez le coude tendu et tirez un peu plus.
+shoulders-lift-to-help:
+  region: shoulders
+  label:
+    en: Shoulders lift to help
+    fr: Épaules qui aident
+  fix:
+    en: Keep your shoulders on the bench.
+    fr: Gardez les épaules sur le banc.
+head-moves-only-a-little:
+  region: neck
+  label:
+    en: Head moves only a little
+    fr: Tête qui bouge trop peu
+  fix:
+    en: Move slowly through all the range that feels easy.
+    fr: Bougez lentement dans toute l'amplitude confortable.
+legs-stay-too-straight:
+  region: knees
+  label:
+    en: Legs stay too straight
+    fr: Jambes trop tendues
+  fix:
+    en: Bend your knees and lower your hips a little.
+    fr: Pliez les genoux et baissez un peu les hanches.
+sitting-too-high:
+  region: hips
+  label:
+    en: Sitting too high
+    fr: Position trop haute
+  fix:
+    en: Slide down until your thighs are level, if you can hold it.
+    fr: Descendez jusqu'à avoir les cuisses à l'horizontale, si vous tenez.
+back-leaves-the-wall:
+  region: torso
+  label:
+    en: Back leaves the wall
+    fr: Dos qui quitte le mur
+  fix:
+    en: Press your whole back against the wall.
+    fr: Plaquez tout le dos contre le mur.
+only-half-of-the-way-feet:
+  region: feet
+  label:
+    en: Only half of the way
+    fr: Mouvement à moitié
+  fix:
+    en: Let your feet come all the way back, then push as far as you can.
+    fr: Laissez les pieds revenir complètement, puis poussez à fond.
+body-leans-forward-to-help:
+  region: torso
+  label:
+    en: Body leans forward to help
+    fr: Buste qui avance pour aider
+  fix:
+    en: Keep your back against the pad.
+    fr: Gardez le dos contre le dossier.
+body-tips-forward-to-help:
+  region: torso
+  label:
+    en: Body tips forward to help
+    fr: Corps qui bascule pour aider
+  fix:
+    en: Keep your hips against the pad and move only your lower leg.
+    fr: Gardez les hanches contre le coussin et ne bougez que la jambe.
+feet-stay-too-far-out:
+  region: knees
+  label:
+    en: Feet stay too far out
+    fr: Pieds qui restent trop loin
+  fix:
+    en: Pull your heels closer to your buttocks.
+    fr: Ramenez les talons plus près des fesses.
+legs-close-only-halfway:
+  region: knees
+  label:
+    en: Legs close only halfway
+    fr: Jambes refermées à moitié
+  fix:
+    en: Bring your knees together, or use less weight.
+    fr: Rapprochez les genoux jusqu'au bout, ou allégez.
+leg-slides-only-halfway:
+  region: knees
+  label:
+    en: Leg slides only halfway
+    fr: Jambe glissée à moitié
+  fix:
+    en: Slide a little further each time, slowly.
+    fr: Glissez un peu plus loin à chaque fois, lentement.
+heels-sink-only-half-of-the-way:
+  region: feet
+  label:
+    en: Heels sink only half of the way
+    fr: Talons descendus à moitié
+  fix:
+    en: Lower your heels below the step, slowly.
+    fr: Descendez lentement les talons sous la marche.
+feet-move-only-half-of-the-way:
+  region: feet
+  label:
+    en: Feet move only half of the way
+    fr: Pieds qui bougent à moitié
+  fix:
+    en: Pull your toes fully towards you, then lower slowly.
+    fr: Ramenez complètement les orteils vers vous, puis relâchez lentement.
+arms-go-too-far-back:
+  region: shoulders
+  label:
+    en: Arms go too far back
+    fr: Bras trop en arrière
+  fix:
+    en: Stop when your arms are in line with your shoulders.
+    fr: Arrêtez-vous quand les bras sont alignés avec les épaules.
+leaning-back-to-help:
+  region: back
+  label:
+    en: Leaning back to help
+    fr: Se pencher en arrière pour aider
+  fix:
+    en: Stand tall and use less weight, or a lighter band.
+    fr: Tenez-vous droit et prenez plus léger, ou un élastique plus souple.
+chest-stays-far-from-the-bar:
+  region: chest
+  label:
+    en: Chest stays far from the bar
+    fr: Poitrine loin de la barre
+  fix:
+    en: Pull until your chest almost touches the bar.
+    fr: Tirez jusqu'à toucher presque la barre avec la poitrine.
+chest-stays-far-from-the-door:
+  region: chest
+  label:
+    en: Chest stays far from the door
+    fr: Poitrine loin de la porte
+  fix:
+    en: Pull until your hands reach your ribs.
+    fr: Tirez jusqu'à amener les mains aux côtes.
+hips-turn-with-the-row:
+  region: hips
+  label:
+    en: Hips turn with the row
+    fr: Hanches qui tournent
+  fix:
+    en: Spread your feet wider and keep your hips level.
+    fr: Écartez davantage les pieds et gardez le bassin à plat.
+legs-drop:
+  region: hips
+  label:
+    en: Legs drop
+    fr: Jambes qui descendent
+  fix:
+    en: 'Keep your legs up; rest as soon as they go down.'
+    fr: 'Gardez les jambes levées ; reposez-vous dès qu''elles descendent.'
+hips-sit-back-to-pull:
+  region: hips
+  label:
+    en: Hips sit back to pull
+    fr: Fesses qui reculent pour tirer
+  fix:
+    en: Keep your hips still and curl your trunk.
+    fr: Gardez les hanches immobiles et enroulez le buste.
+back-stays-flat:
+  region: back
+  label:
+    en: Back stays flat
+    fr: Dos qui reste plat
+  fix:
+    en: Curl your ribs towards your pelvis.
+    fr: Enroulez les côtes vers le bassin.
+arms-do-not-lock-out:
+  region: elbows
+  label:
+    en: Arms do not lock out
+    fr: Bras pas verrouillés
+  fix:
+    en: Get under the bar with straight arms before you stand up.
+    fr: Passez sous la barre bras tendus avant de vous redresser.
+head-lifts-off-the-mat:
+  region: neck
+  label:
+    en: Head lifts off the mat
+    fr: Tête qui décolle du tapis
+  fix:
+    en: Rest your head and relax your neck.
+    fr: Posez la tête et relâchez la nuque.
+knee-bends-only-a-little:
+  region: knees
+  label:
+    en: Knee bends only a little
+    fr: Genou à peine plié
+  fix:
+    en: Slide your heel closer, without forcing.
+    fr: Rapprochez le talon, sans forcer.
+lower-back-arches-too-much:
+  region: back
+  label:
+    en: Lower back arches too much
+    fr: Bas du dos trop cambré
+  fix:
+    en: Bend your knees slightly to release your back.
+    fr: Pliez légèrement les genoux pour relâcher le dos.
+leg-does-not-reach-down:
+  region: hips
+  label:
+    en: Leg does not reach down
+    fr: Jambe qui ne descend pas
+  fix:
+    en: Relax the hanging leg completely.
+    fr: Relâchez complètement la jambe pendante.
+head-hangs-back:
+  region: neck
+  label:
+    en: Head hangs back
+    fr: Tête qui pend en arrière
+  fix:
+    en: Support your head with your hands.
+    fr: Soutenez la tête avec les mains.
+hips-roll-back-with-the-chest:
+  region: hips
+  label:
+    en: Hips roll back with the chest
+    fr: Bassin qui tourne avec la poitrine
+  fix:
+    en: Keep your knees stacked and turn only your chest.
+    fr: Gardez les genoux l'un sur l'autre et ne tournez que la poitrine.
+back-moves-only-a-little:
+  region: back
+  label:
+    en: Back moves only a little
+    fr: Dos qui bouge trop peu
+  fix:
+    en: Exaggerate gently, rounding then hollowing.
+    fr: Accentuez doucement, dos rond puis dos creux.
+movement-is-too-small-feet:
+  region: feet
+  label:
+    en: Movement is too small
+    fr: Mouvement trop petit
+  fix:
+    en: Draw the largest circle that feels easy.
+    fr: Tracez le plus grand cercle confortable.
+movement-is-too-small-shoulders:
+  region: shoulders
+  label:
+    en: Movement is too small
+    fr: Mouvement trop petit
+  fix:
+    en: Lift, roll back and lower your shoulders fully.
+    fr: Montez, reculez et baissez complètement les épaules.
+hands-drop-from-the-face:
+  region: arms
+  label:
+    en: Hands drop from the face
+    fr: Mains qui descendent
+  fix:
+    en: Bring each hand back beside your cheek.
+    fr: Ramenez chaque main près de la joue.
+hips-rotate:
+  region: hips
+  label:
+    en: Hips rotate
+    fr: Bassin qui tourne
+  fix:
+    en: Widen your base and move more slowly.
+    fr: Écartez davantage les appuis et bougez plus lentement.
+dropping-down:
+  region: hips
+  label:
+    en: Dropping onto the seat
+    fr: Se laisser tomber sur l'assise
+  fix:
+    en: Lower yourself slowly until you touch the seat.
+    fr: Descendez lentement jusqu'à toucher l'assise.
+dropping-onto-the-box:
+  region: hips
+  label:
+    en: Dropping onto the box
+    fr: Se laisser tomber sur la caisse
+  fix:
+    en: Lower yourself slowly; use a higher box if you cannot.
+    fr: Descendez lentement ; prenez une caisse plus haute si vous n'y arrivez pas.
+only-the-hips-move:
+  region: hips
+  label:
+    en: Only the hips move
+    fr: Seules les hanches bougent
+  fix:
+    en: Bend your elbows; your hips only follow.
+    fr: Pliez les coudes ; les hanches ne font que suivre.
+knees-roll-forwards:
+  region: knees
+  label:
+    en: Knees roll forwards
+    fr: Genoux qui roulent vers l'avant
+  fix:
+    en: Keep your kneecaps pointing up and go less far.
+    fr: Gardez les rotules vers le haut et allez moins loin.
+knee-swings-forward:
+  region: knees
+  label:
+    en: Knee swings forward
+    fr: Genou qui part vers l'avant
+  fix:
+    en: Keep your thigh still and bend only your knee.
+    fr: Gardez la cuisse immobile et ne pliez que le genou.
+knee-drifts-out:
+  region: knees
+  label:
+    en: Knee drifts out to the side
+    fr: Genou qui part sur le côté
+  fix:
+    en: Bring your knees side by side.
+    fr: Gardez les genoux côte à côte.
+knees-spread-apart:
+  region: knees
+  label:
+    en: Knees spread apart
+    fr: Genoux qui s'écartent
+  fix:
+    en: Keep your knees in line with your hips.
+    fr: Gardez les genoux dans l'axe des hanches.
+hips-stay-behind:
+  region: hips
+  label:
+    en: Hips stay behind
+    fr: Hanches qui restent en arrière
+  fix:
+    en: Let your hips move forward together with your arms.
+    fr: Laissez les hanches avancer en même temps que les bras.
+hips-stay-off-the-heels:
+  region: hips
+  label:
+    en: Hips stay off the heels
+    fr: Fesses loin des talons
+  fix:
+    en: Open your knees wider or put a cushion under your hips.
+    fr: Écartez davantage les genoux ou glissez un coussin sous les fesses.
+hips-leave-the-knees:
+  region: hips
+  label:
+    en: Hips move away from above the knees
+    fr: Hanches qui quittent l'aplomb des genoux
+  fix:
+    en: Keep your hips above your knees.
+    fr: Gardez les hanches au-dessus des genoux.
+bending-from-the-hips:
+  region: hips
+  label:
+    en: Bending from the hips
+    fr: Se pencher à partir des hanches
+  fix:
+    en: Keep your pelvis still and round only your back.
+    fr: Gardez le bassin immobile et n'arrondissez que le dos.
+hips-come-off-the-seat:
+  region: hips
+  label:
+    en: Hips lift on one side
+    fr: Fesse qui se décolle
+  fix:
+    en: Keep both hips down and go a little less far.
+    fr: Gardez les deux fesses posées et allez un peu moins loin.
+neck-folds-back:
+  region: neck
+  label:
+    en: Neck folds back
+    fr: Nuque cassée en arrière
+  fix:
+    en: Keep your neck long and lift your chest instead.
+    fr: Gardez la nuque longue et montez plutôt la poitrine.
+neck-stays-tense:
+  region: neck
+  label:
+    en: Neck stays tense
+    fr: Nuque qui reste crispée
+  fix:
+    en: Let your head hang and relax your neck.
+    fr: Laissez pendre la tête et relâchez la nuque.
+head-falls-back:
+  region: neck
+  label:
+    en: Head falls back
+    fr: Tête qui part en arrière
+  fix:
+    en: Keep your chin tucked and never roll onto your neck.
+    fr: Gardez le menton rentré et ne roulez jamais sur la nuque.
+back-loses-its-length:
+  region: back
+  label:
+    en: Back rounds
+    fr: Dos qui s'arrondit
+  fix:
+    en: Lengthen your back first and go a little less far.
+    fr: 'Allongez d''abord le dos et allez un peu moins loin.'
+using-momentum:
+  region: back
+  label:
+    en: Using momentum
+    fr: Prendre de l'élan
+  fix:
+    en: Go slower, one part of your back at a time.
+    fr: 'Allez plus lentement, une partie du dos après l''autre.'
+hips-stay-too-low:
+  region: hips
+  label:
+    en: Hips stay too low
+    fr: Hanches trop basses
+  fix:
+    en: Push the floor away and lift your hips higher.
+    fr: Repoussez le sol et montez davantage les hanches.
+arms-sink:
+  region: shoulders
+  label:
+    en: Arms sink
+    fr: Bras qui descendent
+  fix:
+    en: Keep your hands at shoulder height.
+    fr: Gardez les mains à hauteur d'épaules.
+elbows-bend:
+  region: elbows
+  label:
+    en: Elbows bend
+    fr: Coudes qui plient
+  fix:
+    en: Keep your arms straight; choose an easier version if you cannot.
+    fr: Gardez les bras tendus ; prenez une version plus facile si vous n'y arrivez pas.
+torso-turns-as-well:
+  region: torso
+  label:
+    en: Torso turns as well
+    fr: Buste qui tourne aussi
+  fix:
+    en: Keep your chest facing forward and move only the arm or the head.
+    fr: Gardez la poitrine vers l'avant et ne bougez que le bras ou la tête.
+body-twists-open:
+  region: torso
+  label:
+    en: Body twists open
+    fr: Corps qui se tord
+  fix:
+    en: Spread your feet wider and keep your shoulders level.
+    fr: Écartez davantage les pieds et gardez les épaules à l'horizontale.
+shoulder-lifts-off-the-floor:
+  region: shoulders
+  label:
+    en: Shoulder lifts off the floor
+    fr: Épaule qui se décolle du sol
+  fix:
+    en: Go a little less far and press both shoulders into the floor.
+    fr: Allez un peu moins loin et appuyez les deux épaules au sol.
+shoulders-rest-on-the-floor:
+  region: shoulders
+  label:
+    en: Shoulders stay on the floor
+    fr: Épaules qui restent au sol
+  fix:
+    en: Round your upper back until your shoulder blades leave the mat.
+    fr: Arrondissez le haut du dos jusqu'à décoller les omoplates.
+legs-swing-to-help:
+  region: hips
+  label:
+    en: Legs swing to help
+    fr: Jambes qui se balancent pour aider
+  fix:
+    en: Stop the swing, then start again more slowly.
+    fr: 'Arrêtez l''élan, puis repartez plus lentement.'
+shape-is-lost:
+  region: hips
+  label:
+    en: Body folds at the hips
+    fr: Corps qui se plie aux hanches
+  fix:
+    en: Keep the same shape and make the rocks smaller.
+    fr: Gardez la même forme et réduisez le balancement.
+torso-leans-back:
+  region: torso
+  label:
+    en: Torso leans back
+    fr: Buste qui part en arrière
+  fix:
+    en: Stay tall, and make the movement smaller if needed.
+    fr: 'Tenez-vous bien droit ; réduisez le mouvement si besoin.'
+hips-move-away-from-the-wall:
+  region: hips
+  label:
+    en: Hips move away from the wall
+    fr: Hanches qui s'éloignent du mur
+  fix:
+    en: Bring your hands closer and squeeze your buttocks.
+    fr: Rapprochez les mains et serrez les fessiers.
+swinging-from-the-hips:
+  region: hips
+  label:
+    en: Swinging from the hips
+    fr: Balancement qui part des hanches
+  fix:
+    en: Start the swing from your shoulders, legs straight.
+    fr: Lancez le balancement avec les épaules, jambes tendues.
+torso-follows-the-push:
+  region: torso
+  label:
+    en: Torso falls forward with each push
+    fr: Buste qui tombe à chaque poussée
+  fix:
+    en: Keep your back long and let your arms do the work.
+    fr: Gardez le dos long et laissez travailler les bras.
+only-the-head-turns:
+  region: neck
+  label:
+    en: Only the head turns
+    fr: Seule la tête tourne
+  fix:
+    en: Turn your chest first; your head follows.
+    fr: Tournez d'abord la poitrine ; la tête suit.
+head-tilts-as-it-turns:
+  region: neck
+  label:
+    en: Head tilts as it turns
+    fr: Tête qui s'incline en tournant
+  fix:
+    en: Keep your chin level and turn less far.
+    fr: Gardez le menton à l'horizontale et tournez moins loin.
+whole-torso-leans:
+  region: torso
+  label:
+    en: Whole torso leans
+    fr: Tout le buste s'incline
+  fix:
+    en: Keep both hips heavy and move only your head.
+    fr: Gardez les deux fesses lourdes et ne bougez que la tête.
+feet-roll-onto-their-edges:
+  region: feet
+  label:
+    en: Feet roll onto their edges
+    fr: Pieds qui basculent sur le bord
+  fix:
+    en: Keep both soles flat and open your knees less.
+    fr: Gardez les deux plantes à plat et ouvrez moins les genoux.
+leaning-on-the-hands:
+  region: torso
+  label:
+    en: Leaning on the hands
+    fr: S'appuyer sur les mains
+  fix:
+    en: Touch the support with your fingertips only.
+    fr: N'effleurez l'appui que du bout des doigts.
+back-foot-turns-out:
+  region: feet
+  label:
+    en: Back foot turns out
+    fr: Pied arrière qui s'ouvre
+  fix:
+    en: Point your back toes straight at the wall.
+    fr: Dirigez les orteils arrière droit vers le mur.
+shoulders-swing-instead:
+  region: torso
+  label:
+    en: Shoulders swing instead of the hips
+    fr: Épaules qui bougent à la place du bassin
+  fix:
+    en: Keep your head still and move only your hips.
+    fr: Gardez la tête immobile et ne bougez que le bassin.
+shoulders-sink:
+  region: shoulders
+  label:
+    en: Shoulders sink
+    fr: Épaules qui s'affaissent
+  fix:
+    en: Push the floor away and bring your shoulders towards your ears.
+    fr: Repoussez le sol et rapprochez les épaules des oreilles.
+rolling-too-fast:
+  region: torso
+  label:
+    en: Rolling too fast
+    fr: Rouler trop vite
+  fix:
+    en: Move slowly and stop a few breaths where it feels tight.
+    fr: Avancez lentement et arrêtez-vous quelques respirations là où ça tire.
+rolling-over-a-joint:
+  region: torso
+  label:
+    en: Rolling over a joint or the spine
+    fr: Rouler sur une articulation ou la colonne
+  fix:
+    en: Stay on the soft part of the muscle.
+    fr: Restez sur la partie molle du muscle.
+pressing-too-hard:
+  region: torso
+  label:
+    en: Pressing until it hurts
+    fr: Appuyer jusqu'à avoir mal
+  fix:
+    en: Take some weight on your hands or on the other leg.
+    fr: Reprenez une partie du poids sur les mains ou sur l'autre jambe.
+bouncing:
+  region: torso
+  label:
+    en: Bouncing in the stretch
+    fr: Donner des à-coups dans l'étirement
+  fix:
+    en: Hold still and let the muscle relax.
+    fr: Restez immobile et laissez le muscle se relâcher.
+holding-the-breath:
+  region: torso
+  label:
+    en: Holding the breath
+    fr: Bloquer la respiration
+  fix:
+    en: Keep breathing quietly from start to finish.
+    fr: Continuez à respirer calmement du début à la fin.
+looking-at-the-feet:
+  region: neck
+  label:
+    en: Looking at the feet
+    fr: Regarder ses pieds
+  fix:
+    en: Lift your eyes and slow down until the steps are familiar.
+    fr: Levez les yeux et ralentissez jusqu'à connaître les pas.
+steps-are-too-long:
+  region: feet
+  label:
+    en: Steps are too long
+    fr: Pas trop longs
+  fix:
+    en: Take shorter steps, under your hips.
+    fr: Faites des pas plus courts, sous les hanches.
+load-drifts-away:
+  region: arms
+  label:
+    en: The weight drifts away from the body
+    fr: La charge s'éloigne du corps
+  fix:
+    en: Keep the weight close to you all the way.
+    fr: Gardez la charge près de vous tout du long.
+grip-gives-up-first:
+  region: wrists
+  label:
+    en: The grip opens too early
+    fr: La prise lâche trop tôt
+  fix:
+    en: Make shorter sets, or choose a lighter weight or an easier version.
+    fr: Faites des séries plus courtes, ou choisissez une charge plus légère ou une version plus facile.
+throwing-with-the-arms-only:
+  region: arms
+  label:
+    en: Throwing with the arms only
+    fr: Lancer seulement avec les bras
+  fix:
+    en: Start the throw from your legs and your hips.
+    fr: Faites partir le lancer des jambes et des hanches.
+hips-do-not-turn:
+  region: hips
+  label:
+    en: Hips do not turn
+    fr: Bassin qui ne tourne pas
+  fix:
+    en: Turn your hips and let your foot turn with them.
+    fr: Tournez le bassin et laissez le pied tourner avec lui.
+arm-stays-out:
+  region: arms
+  label:
+    en: The arm stays out after the strike
+    fr: Bras qui reste tendu après le coup
+  fix:
+    en: Bring your hand back to your face as fast as it left.
+    fr: Ramenez la main au visage aussi vite qu'elle est partie.
+feet-cross:
+  region: feet
+  label:
+    en: Feet cross
+    fr: Pieds qui se croisent
+  fix:
+    en: Move the foot on the side you are going to first.
+    fr: Bougez d'abord le pied du côté où vous allez.
+rushing-the-steps:
+  region: feet
+  label:
+    en: Rushing before the steps are known
+    fr: Accélérer avant de connaître les pas
+  fix:
+    en: Walk through it first, then speed up.
+    fr: Faites-le d'abord en marchant, puis accélérez.
+knee-turns-in:
+  region: knees
+  label:
+    en: Knee does not follow the foot
+    fr: Genou qui ne suit pas le pied
+  fix:
+    en: Turn out from your hip, less far, and keep your knee above your toes.
+    fr: Ouvrez depuis la hanche, moins loin, et gardez le genou au-dessus des orteils.
+body-tilts-with-the-weight:
+  region: torso
+  label:
+    en: The body leans with the weight
+    fr: Corps qui penche avec la charge
+  fix:
+    en: Stay tall with level shoulders, or take a lighter weight.
+    fr: Gardez le dos droit et les épaules à la même hauteur, ou prenez moins lourd.
+swinging-the-weight-with-the-arms:
+  region: arms
+  label:
+    en: Lifting with the arms
+    fr: Tirer avec les bras
+  fix:
+    en: Let your legs and hips start the weight; your arms only guide it.
+    fr: Laissez les jambes et les hanches lancer la charge ; les bras ne font que guider.
+weight-crashes-on-the-forearm:
+  region: wrists
+  label:
+    en: The weight bangs on the forearm
+    fr: La charge cogne l'avant-bras
+  fix:
+    en: Turn your hand around the handle early, close to your body.
+    fr: Tournez tôt la main autour de la poignée, près du corps.
+body-sinks-in-the-water:
+  region: hips
+  label:
+    en: The body sinks
+    fr: Corps qui s'enfonce
+  fix:
+    en: Lie long near the surface and keep your legs moving.
+    fr: Allongez-vous près de la surface et gardez les jambes en mouvement.
+chest-lifts-with-the-breath:
+  region: chest
+  label:
+    en: Only the chest moves
+    fr: Seule la poitrine bouge
+  fix:
+    en: Let your belly rise first, without forcing.
+    fr: Laissez d'abord le ventre se gonfler, sans forcer.
+forcing-the-breath:
+  region: chest
+  label:
+    en: Forcing the breath
+    fr: Forcer la respiration
+  fix:
+    en: Take smaller, quieter breaths; go back to normal breathing if you feel dizzy.
+    fr: Faites des respirations plus petites et silencieuses ; reprenez une respiration normale en cas de vertige.
+knees-stay-locked:
+  region: knees
+  label:
+    en: Knees stay locked
+    fr: Genoux verrouillés
+  fix:
+    en: Keep your knees soft, never locked.
+    fr: Gardez les genoux souples, jamais verrouillés.
+only-the-arm-works:
+  region: torso
+  label:
+    en: Only the arm works
+    fr: Seul le bras travaille
+  fix:
+    en: Start from your legs and hips, and let your arm follow.
+    fr: Partez des jambes et des hanches, et laissez le bras suivre.
+arms-pull-too-early:
+  region: elbows
+  label:
+    en: Arms pull too early
+    fr: Bras qui tirent trop tôt
+  fix:
+    en: Keep your arms long until your legs and hips are straight.
+    fr: Gardez les bras longs jusqu'à ce que les jambes et les hanches soient tendues.
+standing-too-tall:
+  region: hips
+  label:
+    en: Standing too tall
+    fr: Position trop haute
+  fix:
+    en: Bend your knees and sit lower.
+    fr: Pliez les genoux et descendez davantage le bassin.
+landing-on-the-whole-foot:
+  region: feet
+  label:
+    en: Landing on the whole foot
+    fr: Tout le pied tape le sol
+  fix:
+    en: Stay on the balls of your feet and touch the floor lightly.
+    fr: Restez sur l'avant des pieds et touchez le sol légèrement.
+head-lifts-on-the-back:
+  region: neck
+  label:
+    en: Head is lifted
+    fr: Tête relevée
+  fix:
+    en: Rest your head in the water, ears under, and look straight up.
+    fr: Posez la tête dans l'eau, oreilles immergées, et regardez vers le haut.
+leaning-back:
+  region: back
+  label:
+    en: Leaning back
+    fr: Buste en arrière
+  fix:
+    en: Stand tall, ribs above your hips.
+    fr: Tenez-vous droit, côtes au-dessus du bassin.
+torso-leans-forward:
+  region: torso
+  label:
+    en: Torso leans forward
+    fr: Buste penché en avant
+  fix:
+    en: Stay tall, with your chest above your hips.
+    fr: Grandissez-vous, la poitrine au-dessus du bassin.
+torso-leans-too-far-forward:
+  region: torso
+  label:
+    en: Torso leans too far forward
+    fr: Buste trop penché en avant
+  fix:
+    en: Lean a little from your ankles, not from your waist.
+    fr: Penchez-vous un peu depuis les chevilles, pas depuis la taille.
+guard-hand-drops:
+  region: wrists
+  label:
+    en: Other hand drops
+    fr: L'autre main descend
+  fix:
+    en: Keep your free hand beside your cheek.
+    fr: Gardez la main libre contre la joue.
+kicking-from-the-knees:
+  region: knees
+  label:
+    en: Kicking from the knees
+    fr: Battre depuis les genoux
+  fix:
+    en: Kick from your hips with long, loose legs.
+    fr: Battez depuis les hanches, jambes longues et souples.
+hips-rise-first:
+  region: hips
+  label:
+    en: Hips rise first
+    fr: Hanches qui montent en premier
+  fix:
+    en: Push the floor away and raise your chest and hips together.
+    fr: Repoussez le sol et montez la poitrine et les hanches ensemble.
+body-falls-forward:
+  region: torso
+  label:
+    en: Body falls forward
+    fr: Corps qui tombe en avant
+  fix:
+    en: Keep your weight between your two feet.
+    fr: Gardez le poids entre les deux pieds.
+hip-lifts-to-help:
+  region: hips
+  label:
+    en: Hip lifts to help
+    fr: Hanche qui monte pour aider
+  fix:
+    en: Keep both hips level and lift your leg less high.
+    fr: Gardez les deux hanches à la même hauteur et levez la jambe moins haut.
+body-falls-back:
+  region: back
+  label:
+    en: Body falls back
+    fr: Corps qui part en arrière
+  fix:
+    en: Stay tall on your standing leg and kick less high.
+    fr: 'Grandissez-vous sur la jambe d''appui et frappez moins haut.'
+standing-foot-does-not-turn:
+  region: feet
+  label:
+    en: Standing foot does not turn
+    fr: Pied d'appui qui ne tourne pas
+  fix:
+    en: Turn on the ball of your standing foot, heel towards the target.
+    fr: Pivotez sur l'avant du pied d'appui, talon vers la cible.
+hips-stay-stiff:
+  region: hips
+  label:
+    en: Hips stay stiff
+    fr: Hanches raides
+  fix:
+    en: Let one knee bend and the hip drops on its own.
+    fr: "Laissez un genou se plier : la hanche suit d'elle-même."
+arms-hang-still:
+  region: shoulders
+  label:
+    en: Arms hang still
+    fr: Bras immobiles
+  fix:
+    en: Bend your elbows and swing your arms with your legs.
+    fr: Pliez les coudes et balancez les bras avec les jambes.
+hips-lift-off-the-seat:
+  region: hips
+  label:
+    en: Hips lift off the seat
+    fr: Fesses qui décollent du siège
+  fix:
+    en: Stay seated, back tall, and use less resistance.
+    fr: Gardez les fesses sur le siège, dos droit, et prenez moins de résistance.
+hips-turn-as-well:
+  region: hips
+  label:
+    en: Hips turn as well
+    fr: Bassin qui tourne aussi
+  fix:
+    en: Keep your hips still and turn only your chest.
+    fr: Gardez le bassin immobile et ne tournez que la poitrine.
+back-rounds-or-sags:
+  region: back
+  label:
+    en: Back rounds or sags
+    fr: Dos rond ou creusé
+  fix:
+    en: Keep your belly firm and your back long in every pose.
+    fr: Gardez le ventre ferme et le dos long dans chaque posture.
+hips-turn-with-the-leg:
+  region: hips
+  label:
+    en: Hips turn with the leg
+    fr: Bassin qui tourne avec la jambe
+  fix:
+    en: Keep your hips square to the front and move only your leg.
+    fr: Gardez le bassin de face et ne bougez que la jambe.
+hips-drop-as-if-sitting:
+  region: hips
+  label:
+    en: Hips drop as if sitting
+    fr: Bassin qui s'enfonce, comme assis
+  fix:
+    en: Push your hips and belly up towards the surface.
+    fr: Poussez les hanches et le ventre vers la surface.
+leg-lifts-only-a-little:
+  region: hips
+  label:
+    en: Leg barely moves
+    fr: Jambe qui bouge à peine
+  fix:
+    en: Go a little further, slowly, without moving your hips.
+    fr: Allez un peu plus loin, lentement, sans bouger le bassin.
+chest-leaves-the-pad:
+  region: torso
+  label:
+    en: Chest leaves the pad
+    fr: Poitrine qui décolle du dossier
+  fix:
+    en: Press your chest into the pad and use less weight.
+    fr: Gardez la poitrine contre le dossier et prenez moins lourd.
+body-leans-to-the-side:
+  region: torso
+  label:
+    en: Body leans to the side
+    fr: Corps qui penche sur le côté
+  fix:
+    en: Keep your shoulders level, above your hips.
+    fr: Gardez les épaules à la même hauteur, au-dessus du bassin.
+raised-leg-drops:
+  region: hips
+  label:
+    en: Raised leg drops
+    fr: Jambe levée qui descend
+  fix:
+    en: Lift from your hip and reach through your heel.
+    fr: Levez depuis la hanche et étirez-vous jusqu'au talon.
+legs-fall-over-the-head:
+  region: hips
+  label:
+    en: Legs fall behind the head
+    fr: Jambes qui passent derrière la tête
+  fix:
+    en: Keep your ribs in and your legs above your hips; practise near a wall.
+    fr: Rentrez les côtes et gardez les jambes au-dessus du bassin ; entraînez-vous près d'un mur.
+feet-on-one-line:
+  region: feet
+  label:
+    en: Feet on one line
+    fr: Pieds sur une même ligne
+  fix:
+    en: Leave the width of your hips between your feet.
+    fr: Laissez la largeur du bassin entre les pieds.
+face-is-not-covered:
+  region: wrists
+  label:
+    en: Face is not covered
+    fr: Visage non protégé
+  fix:
+    en: Keep one arm in front of your face.
+    fr: Gardez un bras devant le visage.
+heels-do-not-come-down:
+  region: feet
+  label:
+    en: Heels do not come down
+    fr: Talons qui ne se posent pas
+  fix:
+    en: Roll through your foot and put your heels down after each jump.
+    fr: Déroulez le pied et posez les talons après chaque saut.
+toes-hang-down:
+  region: feet
+  label:
+    en: Toes hang down
+    fr: Pointe du pied qui pend
+  fix:
+    en: Pull your toes up towards your shin.
+    fr: Ramenez les orteils vers le tibia.
+torso-comes-up-too-early:
+  region: torso
+  label:
+    en: Torso comes up too early
+    fr: Buste qui se redresse trop tôt
+  fix:
+    en: Stay leaning forward and push the floor back for the first steps.
+    fr: 'Gardez le corps penché en avant et poussez le sol vers l''arrière pendant les premiers pas.'
+torso-too-upright:
+  region: torso
+  label:
+    en: Torso too upright
+    fr: Buste trop droit
+  fix:
+    en: Lean forward more, with a long back.
+    fr: Penchez-vous davantage, le dos long.
+pushing-off-the-lower-foot:
+  region: feet
+  label:
+    en: Pushing off the lower foot
+    fr: Pousser avec le pied du bas
+  fix:
+    en: Put your weight on the foot on the step and let the other one follow.
+    fr: Mettez votre poids sur le pied de la marche et laissez l'autre suivre.
+hands-stop-too-early:
+  region: shoulders
+  label:
+    en: Hands stop too early
+    fr: Mains qui s'arrêtent trop tôt
+  fix:
+    en: Open your arms until they are in line with your shoulders.
+    fr: Ouvrez les bras jusqu'à la ligne des épaules.
+trunk-stays-on-the-floor:
+  region: torso
+  label:
+    en: Trunk stays on the floor
+    fr: Buste qui reste au sol
+  fix:
+    en: Lift your shoulder blades at the same time as your legs.
+    fr: Décollez les omoplates en même temps que les jambes.
+lower-back-lifts-off-the-bench:
+  region: back
+  label:
+    en: Lower back lifts off the bench
+    fr: Bas du dos qui décolle du banc
+  fix:
+    en: Press your lower back down and lower your legs less far.
+    fr: Appuyez le bas du dos et descendez moins les jambes.
+hips-push-out-to-the-side:
+  region: hips
+  label:
+    en: Hips push out to the side
+    fr: Bassin qui part sur le côté
+  fix:
+    en: Keep your hips still and bend only at the waist.
+    fr: Gardez le bassin immobile et ne pliez que la taille.
+hip-lifts-off-the-floor:
+  region: hips
+  label:
+    en: Hip lifts off the floor
+    fr: Hanche qui décolle du sol
+  fix:
+    en: Press your hip into the floor and pull your foot less.
+    fr: Appuyez la hanche au sol et tirez moins le pied.
+lying-leg-bends:
+  region: knees
+  label:
+    en: Lying leg bends
+    fr: Jambe au sol qui se plie
+  fix:
+    en: Press the back of the lying thigh into the floor.
+    fr: Appuyez l'arrière de la cuisse au sol.
+hips-lift-off-the-floor:
+  region: hips
+  label:
+    en: Hips lift off the floor
+    fr: Bassin qui décolle du sol
+  fix:
+    en: Keep your hips heavy on the floor and make the movement smaller.
+    fr: Gardez le bassin lourd au sol et faites un mouvement plus petit.
+eyes-go-to-the-floor:
+  region: neck
+  label:
+    en: Eyes go to the floor
+    fr: Regard vers le sol
+  fix:
+    en: Keep looking straight ahead.
+    fr: Continuez à regarder devant vous.
+feet-come-together:
+  region: feet
+  label:
+    en: Feet come together
+    fr: Pieds qui se rejoignent
+  fix:
+    en: Move one foot, then the other, and keep the same distance between them.
+    fr: Bougez un pied puis l'autre, en gardant le même écart.
+leg-stays-low:
+  region: hips
+  label:
+    en: Leg stays low
+    fr: Jambe trop basse
+  fix:
+    en: Swing your leg from the hip, a little higher each time.
+    fr: Lancez la jambe depuis la hanche, un peu plus haut à chaque fois.
+too-much-weight-on-the-front-foot:
+  region: hips
+  label:
+    en: Too much weight on the front foot
+    fr: Trop de poids sur le pied avant
+  fix:
+    en: Sit on your back leg; your front foot only touches the floor.
+    fr: Asseyez-vous sur la jambe arrière ; le pied avant ne fait que toucher le sol.
+standing-heel-lifts:
+  region: feet
+  label:
+    en: Heel of the standing leg lifts
+    fr: Talon d'appui qui décolle
+  fix:
+    en: Press your standing heel down and lift the other leg less high.
+    fr: Appuyez le talon d'appui au sol et levez l'autre jambe moins haut.
+knee-drops-forward:
+  region: knees
+  label:
+    en: Knee drops forward
+    fr: Genou qui tombe vers l'avant
+  fix:
+    en: Open your thigh from the hip and point your knee to the side.
+    fr: Ouvrez la cuisse depuis la hanche et dirigez le genou sur le côté.
+shoulders-move-with-the-hips:
+  region: shoulders
+  label:
+    en: Shoulders move with the hips
+    fr: Épaules qui suivent les hanches
+  fix:
+    en: Keep your chest still and let only your hips move.
+    fr: Gardez la poitrine immobile et ne bougez que les hanches.
+hips-turn-sideways:
+  region: hips
+  label:
+    en: Hips turn sideways
+    fr: Bassin qui se tourne
+  fix:
+    en: Keep facing forward and let your legs go to the side.
+    fr: Restez de face et laissez les jambes aller sur le côté.
+feet-land-side-by-side:
+  region: feet
+  label:
+    en: Feet land side by side
+    fr: Pieds posés côte à côte
+  fix:
+    en: Put your heel just in front of your other toes, near a wall.
+    fr: Posez le talon juste devant les orteils de l'autre pied, près d'un mur.
+landing-with-a-thud:
+  region: feet
+  label:
+    en: Landing with a thud
+    fr: Réception bruyante
+  fix:
+    en: Put more weight on your hands and land softly on your toes.
+    fr: Mettez plus de poids sur les mains et posez les pieds en douceur.
+pushing-straight-back:
+  region: feet
+  label:
+    en: Pushing straight back
+    fr: Pousser droit vers l'arrière
+  fix:
+    en: Push out to the side with the whole blade or all the wheels.
+    fr: Poussez sur le côté avec toute la lame ou toutes les roues.
+hips-stay-behind-the-hands:
+  region: hips
+  label:
+    en: Hips stay behind the hands
+    fr: Bassin qui ne passe pas au-dessus des mains
+  fix:
+    en: Kick up harder and bring your hips above your hands.
+    fr: Lancez la jambe plus fort et amenez le bassin au-dessus des mains.
+body-does-not-roll:
+  region: torso
+  label:
+    en: Body stays flat, no roll
+    fr: Corps qui reste à plat
+  fix:
+    en: Roll your body a little to each side as the arm reaches.
+    fr: Faites rouler un peu le corps de chaque côté quand le bras s'allonge.
+body-rolls-onto-the-front:
+  region: torso
+  label:
+    en: Body rolls onto the front
+    fr: Corps qui bascule sur le ventre
+  fix:
+    en: Keep your top hip above the lower one.
+    fr: Gardez la hanche du dessus à l'aplomb de l'autre.
+legs-open-too-little:
+  region: hips
+  label:
+    en: Legs open too little
+    fr: Jambes trop peu ouvertes
+  fix:
+    en: Take one leg well forward and the other well back.
+    fr: Envoyez une jambe loin devant et l'autre loin derrière.
+elbow-drops-below-the-shoulder:
+  region: elbows
+  label:
+    en: Elbow drops below the shoulder
+    fr: Coude sous l'épaule
+  fix:
+    en: Keep your elbow at shoulder height.
+    fr: 'Gardez le coude à hauteur d''épaule.'
+step-is-too-short:
+  region: feet
+  label:
+    en: Step is too short
+    fr: Pas trop court
+  fix:
+    en: Take a long step towards the target.
+    fr: Faites un grand pas vers la cible.
+pulling-with-bent-arms:
+  region: elbows
+  label:
+    en: Pulling with bent arms
+    fr: Tirer avec les bras pliés
+  fix:
+    en: Keep your arms straight and lift with your legs.
+    fr: Gardez les bras tendus et soulevez avec les jambes.
+whole-leg-turns:
+  region: knees
+  label:
+    en: Whole leg turns
+    fr: Toute la jambe tourne
+  fix:
+    en: Keep your knee still and move only your foot.
+    fr: Gardez le genou immobile et ne bougez que le pied.
+only-the-chest-turns:
+  region: hips
+  label:
+    en: Only the chest turns
+    fr: Seule la poitrine tourne
+  fix:
+    en: Turn your hips and your chest together around the standing leg.
+    fr: Tournez ensemble le bassin et la poitrine autour de la jambe d'appui.
+trunk-drops:
+  region: back
+  label:
+    en: Trunk drops
+    fr: Buste qui descend
+  fix:
+    en: Shorten the hold and keep your body in one line.
+    fr: Tenez moins longtemps et gardez le corps en ligne.
+hips-move-back:
+  region: hips
+  label:
+    en: Hips move back
+    fr: Bassin qui recule
+  fix:
+    en: Keep your hips above your feet.
+    fr: Gardez le bassin au-dessus des pieds.
+hardly-any-pressure:
+  region: knees
+  label:
+    en: Hardly any pressure
+    fr: Pression trop faible
+  fix:
+    en: Squeeze slowly and firmly, and hold for a few seconds.
+    fr: Serrez lentement et fermement, et tenez quelques secondes.
+bar-tips:
+  region: wrists
+  label:
+    en: Bar tips forward
+    fr: Barre qui bascule
+  fix:
+    en: Hold the middle of the bar and keep your wrist straight.
+    fr: Tenez le milieu de la barre et gardez le poignet droit.
+elbow-leaves-the-knee:
+  region: elbows
+  label:
+    en: Elbow leaves the knee
+    fr: Coude qui quitte le genou
+  fix:
+    en: Keep your elbow resting on your knee and turn only your forearm.
+    fr: Gardez le coude posé sur le genou et ne tournez que l'avant-bras.
+upper-arms-leave-the-pad:
+  region: elbows
+  label:
+    en: Upper arms leave the pad
+    fr: Bras qui décollent du pupitre
+  fix:
+    en: Keep the back of your arms on the pad and use less weight.
+    fr: Gardez l'arrière des bras sur le pupitre et prenez moins lourd.
+upper-arms-move:
+  region: elbows
+  label:
+    en: Upper arms move
+    fr: Bras qui bougent
+  fix:
+    en: Keep your upper arms pointing at the ceiling and move only your forearms.
+    fr: Gardez les bras dirigés vers le plafond et ne bougez que les avant-bras.
+shoulders-leave-the-floor:
+  region: shoulders
+  label:
+    en: Shoulders leave the floor
+    fr: Épaules qui décollent du sol
+  fix:
+    en: Keep your shoulders on the floor; go less far or use less weight.
+    fr: Gardez les épaules au sol ; allez moins loin ou prenez moins lourd.
+body-turns:
+  region: torso
+  label:
+    en: Body turns
+    fr: Corps qui tourne
+  fix:
+    en: Squeeze your belly and legs to stay facing forward.
+    fr: Serrez le ventre et les jambes pour rester de face.
+knees-bend-in-the-swing:
+  region: knees
+  label:
+    en: Knees bend and kick
+    fr: Genoux qui se plient dans l'élan
+  fix:
+    en: Keep your legs long and start the swing from your shoulders.
+    fr: Gardez les jambes longues et lancez l'élan avec les épaules.
+legs-do-the-work:
+  region: hips
+  label:
+    en: Legs do the work
+    fr: Jambes qui font le travail
+  fix:
+    en: Rest your legs lightly and pull with your arms.
+    fr: Posez les jambes légèrement et tirez avec les bras.
+climbing-with-the-arms-only:
+  region: knees
+  label:
+    en: Climbing with the arms only
+    fr: Grimper seulement avec les bras
+  fix:
+    en: Clamp the rope between your feet and push with your legs.
+    fr: Pincez la corde entre les pieds et poussez avec les jambes.
+swinging-the-arms:
+  region: arms
+  label:
+    en: Swinging the arms
+    fr: Élan avec les bras
+  fix:
+    en: Keep your arms beside your ears and lift with your belly.
+    fr: Gardez les bras près des oreilles et montez avec le ventre.
+knees-close-to-help:
+  region: knees
+  label:
+    en: Knees close to help
+    fr: Genoux qui se referment
+  fix:
+    en: Let your knees stay open and lift with your belly.
+    fr: Laissez les genoux ouverts et montez avec le ventre.
+arm-falls-forward:
+  region: arms
+  label:
+    en: Arm leaves the vertical
+    fr: Bras qui quitte la verticale
+  fix:
+    en: Keep your arm straight up and the weight above your shoulder.
+    fr: Gardez le bras à la verticale, la charge au-dessus de l'épaule.
+turning-too-far:
+  region: torso
+  label:
+    en: Turning too far
+    fr: Tourner trop loin
+  fix:
+    en: Turn slowly, only as far as your chest goes without forcing.
+    fr: Tournez lentement, jusqu'où la poitrine va sans forcer.
+arms-pull-instead:
+  region: arms
+  label:
+    en: Arms pull instead
+    fr: Bras qui tirent à la place du ventre
+  fix:
+    en: Keep your hands still beside your head and curl your trunk.
+    fr: Gardez les mains fixes près de la tête et enroulez le buste.
+legs-barely-go-to-the-side:
+  region: hips
+  label:
+    en: Legs barely go to the side
+    fr: Jambes qui vont à peine sur le côté
+  fix:
+    en: Lower your legs a little further each time, under control.
+    fr: Descendez les jambes un peu plus à chaque fois, en contrôlant.
+hands-cross-too-high:
+  region: wrists
+  label:
+    en: Hands cross too high
+    fr: Mains croisées trop haut
+  fix:
+    en: Cross your arms at hip height, hands well past your sides.
+    fr: Croisez les bras à hauteur des hanches, mains bien au-delà du corps.
+feet-lift-off-the-floor:
+  region: feet
+  label:
+    en: Feet lift off the floor
+    fr: Pieds qui décollent du sol
+  fix:
+    en: Keep your feet on the floor and make the movement smaller.
+    fr: Gardez les pieds au sol et faites un mouvement plus petit.
+knees-lift-off-the-floor:
+  region: knees
+  label:
+    en: Knees lift off the floor
+    fr: Genoux qui décollent du sol
+  fix:
+    en: Lean back less far, or put cushions under your back.
+    fr: Penchez-vous moins en arrière, ou glissez des coussins sous le dos.
+top-elbow-drops:
+  region: elbows
+  label:
+    en: Top elbow drops to the side
+    fr: Coude du haut qui s'écarte
+  fix:
+    en: Point your top elbow to the ceiling; hold a strap if your hands do not meet.
+    fr: Dirigez le coude du haut vers le plafond ; tenez une sangle si les mains ne se rejoignent pas.
+hips-roll-to-the-side:
+  region: hips
+  label:
+    en: Hips roll to the side
+    fr: Bassin qui bascule sur le côté
+  fix:
+    en: Keep both buttocks heavy on the floor and curve less.
+    fr: Gardez les deux fesses lourdes au sol et courbez-vous moins.
+knee-opens-as-the-foot-lowers:
+  region: knees
+  label:
+    en: Knee opens as the foot lowers
+    fr: Genou qui s'ouvre quand le pied descend
+  fix:
+    en: Keep your knee bent at a right angle and move from your hip.
+    fr: Gardez le genou plié à angle droit et bougez depuis la hanche.
+back-lifts-in-one-block:
+  region: back
+  label:
+    en: Back lifts in one block
+    fr: Dos qui monte d'un bloc
+  fix:
+    en: Tuck your pelvis, then peel your back off the mat bit by bit.
+    fr: Basculez le bassin, puis décollez le dos petit à petit.
+hips-leave-the-wall:
+  region: hips
+  label:
+    en: Hips leave the wall
+    fr: Bassin qui quitte le mur
+  fix:
+    en: Keep your hips against the wall and bend your knees a little.
+    fr: Gardez le bassin contre le mur et pliez un peu les genoux.
+chest-stays-low:
+  region: torso
+  label:
+    en: Chest stays low
+    fr: Poitrine trop basse
+  fix:
+    en: Lift your chest by pushing your feet into your hands.
+    fr: Montez la poitrine en poussant les pieds dans les mains.
+hands-stay-too-high:
+  region: wrists
+  label:
+    en: Hands stay too high
+    fr: Mains trop hautes
+  fix:
+    en: Lower your hands towards your belly, palms still touching.
+    fr: Descendez les mains vers le ventre, paumes toujours jointes.
+hips-stay-back:
+  region: hips
+  label:
+    en: Hips stay back
+    fr: Bassin qui reste en arrière
+  fix:
+    en: Squeeze your buttocks and bring your hips forward.
+    fr: 'Contractez les fesses et amenez le bassin vers l''avant.'
+crossed-knee-closes:
+  region: knees
+  label:
+    en: Crossed knee closes
+    fr: Genou croisé qui se referme
+  fix:
+    en: Push the crossed knee gently away from you.
+    fr: Poussez doucement le genou croisé loin de vous.
+arms-leave-the-wall:
+  region: shoulders
+  label:
+    en: Arms leave the wall
+    fr: Bras qui quittent le mur
+  fix:
+    en: Go only as high as your arms stay against the wall.
+    fr: Ne montez que tant que les bras restent contre le mur.
+forearm-is-forced-down:
+  region: shoulders
+  label:
+    en: Forearm is forced to the floor
+    fr: Avant-bras forcé vers le sol
+  fix:
+    en: Press lightly and stop at the first gentle pull.
+    fr: Appuyez légèrement et arrêtez-vous à la première tension douce.
+head-rolls-backwards:
+  region: neck
+  label:
+    en: Head rolls backwards
+    fr: Tête qui roule en arrière
+  fix:
+    en: Draw only the front half of the circle, from shoulder to shoulder.
+    fr: Ne dessinez que la moitié avant du cercle, d'une épaule à l'autre.
+circles-are-too-small:
+  region: wrists
+  label:
+    en: Circles are too small
+    fr: Cercles trop petits
+  fix:
+    en: Draw the largest circle that stays comfortable.
+    fr: Dessinez le plus grand cercle qui reste confortable.
+hand-pulls-on-the-head:
+  region: neck
+  label:
+    en: Hand pulls hard on the head
+    fr: Main qui tire fort sur la tête
+  fix:
+    en: Let only the weight of your hand rest on your head.
+    fr: Ne laissez peser que le poids de la main sur la tête.
+palms-come-off-the-floor:
+  region: wrists
+  label:
+    en: Palms come off the floor
+    fr: Paumes qui décollent du sol
+  fix:
+    en: Move back less far and keep your whole palm down.
+    fr: Reculez moins et gardez toute la paume au sol.
+heel-stays-high:
+  region: feet
+  label:
+    en: Heel stays high
+    fr: Talon qui reste haut
+  fix:
+    en: Push your heel gently towards the floor, knee straight.
+    fr: Poussez doucement le talon vers le sol, genou tendu.
+elbow-swings-out:
+  region: elbows
+  label:
+    en: Elbow swings out
+    fr: Coude qui s'écarte
+  fix:
+    en: Send your fist straight, elbow under it.
+    fr: Envoyez le poing tout droit, le coude dessous.
+bending-at-the-waist-only:
+  region: back
+  label:
+    en: Bending at the waist only
+    fr: Se pencher seulement à la taille
+  fix:
+    en: Bend your knees and keep your back straight.
+    fr: Pliez les genoux et gardez le dos droit.
+elbow-snaps-straight:
+  region: elbows
+  label:
+    en: Elbow snaps straight
+    fr: Coude qui claque en bout de course
+  fix:
+    en: Stop just before your arm is fully straight.
+    fr: Arrêtez-vous juste avant que le bras soit tendu.
+knee-does-not-lift-first:
+  region: knees
+  label:
+    en: Knee does not lift first
+    fr: Genou qui ne monte pas d'abord
+  fix:
+    en: Lift your knee first, then extend your leg.
+    fr: Montez d'abord le genou, puis tendez la jambe.
+toes-point-up:
+  region: feet
+  label:
+    en: Toes point up
+    fr: Orteils vers le haut
+  fix:
+    en: Turn your foot flat and push with the heel.
+    fr: Tournez le pied à l'horizontale et poussez avec le talon.
+standing-leg-stays-bent:
+  region: knees
+  label:
+    en: Standing leg stays bent
+    fr: Jambe d'appui qui reste pliée
+  fix:
+    en: Rise on the ball of your standing foot and push your hips forward.
+    fr: Montez sur l'avant du pied d'appui et poussez le bassin vers l'avant.
+block-stays-too-low:
+  region: arms
+  label:
+    en: Forearm stays in front of the face
+    fr: Avant-bras qui reste devant le visage
+  fix:
+    en: Finish with your forearm above your forehead.
+    fr: Terminez avec l'avant-bras au-dessus du front.
+back-leg-stays-bent:
+  region: knees
+  label:
+    en: Back leg stays bent
+    fr: Jambe arrière pliée
+  fix:
+    en: Push your back heel down and straighten your back leg.
+    fr: Appuyez le talon arrière et tendez la jambe arrière.
+feet-too-close-together:
+  region: feet
+  label:
+    en: Feet too close together
+    fr: Pieds trop rapprochés
+  fix:
+    en: Spread your feet wider than your hips.
+    fr: Écartez les pieds plus que la largeur du bassin.
+knees-hit-the-floor:
+  region: knees
+  label:
+    en: Knees hit the floor
+    fr: Genoux qui tapent le sol
+  fix:
+    en: Land on your feet with your knees off the floor.
+    fr: Arrivez sur les pieds, genoux décollés du sol.
+weight-goes-onto-the-neck:
+  region: neck
+  label:
+    en: Weight goes onto the neck
+    fr: Poids sur le cou
+  fix:
+    en: Keep the weight on your shoulders, never on your head or neck.
+    fr: Gardez le poids sur les épaules, jamais sur la tête ni le cou.
+hips-do-not-slide-away:
+  region: hips
+  label:
+    en: Hips do not slide away
+    fr: Bassin qui ne recule pas
+  fix:
+    en: Push with your foot and send your hips far behind you.
+    fr: Poussez avec le pied et envoyez le bassin loin derrière.
+staying-flat-on-the-back:
+  region: torso
+  label:
+    en: Staying flat on the back
+    fr: Rester à plat sur le dos
+  fix:
+    en: Turn onto your side before you move your hips.
+    fr: Tournez-vous sur le côté avant de bouger le bassin.
+reaching-back-with-the-hands:
+  region: wrists
+  label:
+    en: Reaching back with the hands
+    fr: Mains qui cherchent le sol derrière
+  fix:
+    en: Keep your arms in front, then slap the floor beside you.
+    fr: Gardez les bras devant, puis frappez le sol à côté de vous.
+arm-lands-behind-the-shoulder:
+  region: shoulders
+  label:
+    en: Arm lands behind the shoulder
+    fr: Bras posé derrière l'épaule
+  fix:
+    en: Slap the floor beside your hip, palm down.
+    fr: Frappez le sol près de la hanche, paume vers le bas.
+heels-drop-hard-on-locked-knees:
+  region: knees
+  label:
+    en: Heels drop hard on locked knees
+    fr: Talons qui tombent, genoux verrouillés
+  fix:
+    en: Keep your knees soft and let your heels down gently.
+    fr: Gardez les genoux souples et posez les talons en douceur.
+knees-do-not-work-together:
+  region: knees
+  label:
+    en: The two knees do not work together
+    fr: Les deux genoux ne vont pas ensemble
+  fix:
+    en: Bend and straighten both legs at the same time.
+    fr: Pliez et tendez les deux jambes en même temps.
+whole-leg-swings:
+  region: hips
+  label:
+    en: Whole leg swings
+    fr: Toute la jambe balance
+  fix:
+    en: Keep your thigh still and extend from the knee.
+    fr: Gardez la cuisse immobile et tendez depuis le genou.
+knee-points-to-the-floor:
+  region: knees
+  label:
+    en: Knee points to the floor
+    fr: Genou qui pointe vers le sol
+  fix:
+    en: Lift your knee to the height of your foot.
+    fr: Montez le genou à la hauteur du pied.
+hips-slide-forward:
+  region: hips
+  label:
+    en: Hips slide forward
+    fr: Bassin qui part en avant
+  fix:
+    en: Keep your hips above your feet and bend from your upper back.
+    fr: Gardez le bassin au-dessus des pieds et courbez le haut du dos.
+feet-do-not-cross-again:
+  region: feet
+  label:
+    en: Feet do not cross again
+    fr: Pieds qui ne se recroisent pas
+  fix:
+    en: Open your legs just enough to change feet, then close them one foot in front of the other.
+    fr: 'Ouvrez juste assez les jambes pour changer de pied, puis refermez un pied devant l''autre.'
+heel-stays-low:
+  region: feet
+  label:
+    en: Heel stays low
+    fr: Talon trop bas
+  fix:
+    en: Rise higher on the ball of your foot.
+    fr: Montez davantage sur l'avant du pied.
+heel-hangs-off-the-step:
+  region: feet
+  label:
+    en: Heel hangs off the step
+    fr: Talon dans le vide
+  fix:
+    en: Put your whole foot on the step.
+    fr: Posez tout le pied sur la marche.
+back-moves-in-one-piece:
+  region: back
+  label:
+    en: Back moves in one piece
+    fr: Dos raide, d'un bloc
+  fix:
+    en: Start from your chest and let the wave travel down to your hips.
+    fr: Partez de la poitrine et laissez la vague descendre jusqu'aux hanches.
+sliding-foot-leaves-the-floor:
+  region: feet
+  label:
+    en: Sliding foot leaves the floor
+    fr: Pied qui décolle au lieu de glisser
+  fix:
+    en: Keep the sliding foot flat and light on the floor.
+    fr: Gardez le pied qui glisse à plat et léger au sol.
+no-lean-into-the-turn:
+  region: torso
+  label:
+    en: No lean into the turn
+    fr: Pas d'inclinaison dans le virage
+  fix:
+    en: Lean your whole body slightly towards the inside of the turn.
+    fr: Penchez légèrement tout le corps vers l'intérieur du virage.
+knee-bent-at-landing:
+  region: knees
+  label:
+    en: Knee is bent when the foot lands
+    fr: Genou plié à la pose du pied
+  fix:
+    en: Land on your heel with a straight knee, with a shorter step.
+    fr: Posez le talon genou tendu, avec un pas plus court.
+both-feet-leave-the-ground:
+  region: feet
+  label:
+    en: Both feet leave the ground
+    fr: Les deux pieds quittent le sol
+  fix:
+    en: Slow down until one foot always touches the ground.
+    fr: Ralentissez jusqu'à garder toujours un pied au sol.
+heels-sink:
+  region: feet
+  label:
+    en: Heels sink
+    fr: Talons qui redescendent
+  fix:
+    en: Stay high on the balls of your feet; walk less far if needed.
+    fr: Restez haut sur l'avant des pieds ; marchez moins loin si besoin.
+steps-get-shorter:
+  region: feet
+  label:
+    en: Steps get shorter and wider
+    fr: Pas plus courts et plus larges
+  fix:
+    en: Slow down and keep your usual step; stay near a wall.
+    fr: Ralentissez et gardez votre pas habituel ; restez près d'un mur.
+foot-does-not-clear-the-bar:
+  region: feet
+  label:
+    en: Foot does not clear the bar
+    fr: Pied trop bas au-dessus de l'obstacle
+  fix:
+    en: Lift your knee higher before you step over.
+    fr: Montez davantage le genou avant d'enjamber.
+leg-swings-round-the-side:
+  region: hips
+  label:
+    en: Leg swings round the side
+    fr: Jambe qui passe par le côté
+  fix:
+    en: Lift your knee straight in front of you.
+    fr: Montez le genou droit devant vous.
+running-parts-are-too-fast:
+  region: torso
+  label:
+    en: Running parts are too fast
+    fr: Parties courues trop rapides
+  fix:
+    en: Run at a pace at which you can still talk.
+    fr: Courez à une allure où vous pouvez encore parler.
+arms-stay-bent-and-still:
+  region: elbows
+  label:
+    en: Arms stay bent and still
+    fr: Bras pliés et immobiles
+  fix:
+    en: Swing your arms long from the shoulder and push on the pole behind you.
+    fr: Balancez les bras longs depuis l'épaule et poussez sur le bâton derrière vous.
+hips-rock-from-side-to-side:
+  region: hips
+  label:
+    en: Hips rock from side to side
+    fr: Bassin qui balance d'un côté à l'autre
+  fix:
+    en: Take smaller steps and keep your hips level.
+    fr: Faites de plus petits pas et gardez le bassin stable.
+hands-cross:
+  region: shoulders
+  label:
+    en: Hands cross
+    fr: Mains qui se croisent
+  fix:
+    en: Move the hand on the side you are going to first.
+    fr: Bougez d'abord la main du côté où vous allez.
+legs-do-not-push:
+  region: hips
+  label:
+    en: Legs do not push
+    fr: Jambes qui ne poussent pas
+  fix:
+    en: Push with the inside of your knee and foot as you pull.
+    fr: Poussez avec l'intérieur du genou et du pied pendant que vous tirez.
+legs-help:
+  region: knees
+  label:
+    en: Knees bend and push
+    fr: Genoux qui se plient et poussent
+  fix:
+    en: Let your legs drag behind you, long and relaxed.
+    fr: Laissez les jambes traîner derrière vous, longues et relâchées.
+weight-on-the-heels:
+  region: torso
+  label:
+    en: Weight on the heels
+    fr: Poids sur les talons
+  fix:
+    en: Press your shins against the front of your boots, hands in front.
+    fr: Appuyez les tibias contre l'avant des chaussures, les mains devant.
+whole-body-leans-into-the-turn:
+  region: torso
+  label:
+    en: Whole body leans into the turn
+    fr: Tout le corps penche dans le virage
+  fix:
+    en: Tilt your legs and keep your chest above the outside ski.
+    fr: Inclinez les jambes et gardez la poitrine au-dessus du ski extérieur.
+circles-are-too-big:
+  region: hips
+  label:
+    en: Circles are too big
+    fr: Cercles trop grands
+  fix:
+    en: Make small, quick movements forward and back.
+    fr: Faites de petits mouvements rapides d'avant en arrière.
+bouncing-too-high:
+  region: feet
+  label:
+    en: Bouncing too high
+    fr: Rebonds trop hauts
+  fix:
+    en: Press down into the mat instead of jumping up.
+    fr: Appuyez dans la toile au lieu de sauter.
+legs-come-apart:
+  region: hips
+  label:
+    en: Legs come apart and swing
+    fr: Jambes qui s'écartent et balancent
+  fix:
+    en: Squeeze your legs together and point your toes.
+    fr: Serrez les jambes et tendez les pointes de pied.
+arms-apart:
+  region: shoulders
+  label:
+    en: Arms apart
+    fr: Bras écartés
+  fix:
+    en: Put one hand on the other and squeeze your ears between your arms.
+    fr: Posez une main sur l'autre et serrez les oreilles entre les bras.
+knees-open-too-wide:
+  region: knees
+  label:
+    en: Knees open wider than the feet
+    fr: Genoux plus écartés que les pieds
+  fix:
+    en: Keep your knees inside the line of your feet.
+    fr: Gardez les genoux à l'intérieur de la ligne des pieds.
+feet-stay-pointed:
+  region: feet
+  label:
+    en: Feet stay pointed
+    fr: Pieds tendus
+  fix:
+    en: Bend your ankles and turn your toes out before you push.
+    fr: Pliez les chevilles et tournez les orteils vers l'extérieur avant de pousser.
+arms-press-instead-of-sweeping:
+  region: elbows
+  label:
+    en: Arms press instead of sweeping
+    fr: Bras qui appuient au lieu de balayer
+  fix:
+    en: Sweep your hands in and out, palms slightly tilted.
+    fr: Balayez avec les mains vers l'intérieur puis l'extérieur, paumes un peu inclinées.
+paddling-with-the-hands:
+  region: shoulders
+  label:
+    en: Paddling with cupped hands
+    fr: Pagayer avec les mains
+  fix:
+    en: Close your hands loosely and move your arms as in running.
+    fr: Fermez les mains sans serrer et bougez les bras comme en courant.
+walking-on-tiptoe:
+  region: feet
+  label:
+    en: Walking on tiptoe
+    fr: Marcher sur la pointe des pieds
+  fix:
+    en: Put your heel down first, then the whole foot.
+    fr: Posez d'abord le talon, puis tout le pied.
+body-rises-before-contact:
+  region: hips
+  label:
+    en: Body rises before contact
+    fr: Corps qui se redresse avant l'impact
+  fix:
+    en: Keep the same height until the ball is gone.
+    fr: Gardez la même hauteur jusqu'au départ de la balle.
+hips-slide-sideways:
+  region: hips
+  label:
+    en: Hips slide sideways
+    fr: Bassin qui glisse sur le côté
+  fix:
+    en: Turn your hips on the spot, as if you stood in a barrel.
+    fr: Tournez le bassin sur place, comme dans un tonneau.
+back-shoulder-drops:
+  region: shoulders
+  label:
+    en: Back shoulder drops
+    fr: Épaule arrière qui tombe
+  fix:
+    en: Keep your shoulders level and turn around your spine.
+    fr: Gardez les épaules à la même hauteur et tournez autour de la colonne.
+weight-stays-on-the-back-foot:
+  region: hips
+  label:
+    en: Weight stays on the back foot
+    fr: Poids qui reste sur le pied arrière
+  fix:
+    en: Push from your back foot and finish on your front leg.
+    fr: Poussez avec le pied arrière et terminez sur la jambe avant.
+contact-is-too-late:
+  region: wrists
+  label:
+    en: Contact is too late
+    fr: Frappe trop tardive
+  fix:
+    en: Meet the ball in front of you.
+    fr: Frappez la balle devant vous.
+contact-is-too-low:
+  region: elbows
+  label:
+    en: Contact is too low
+    fr: Frappe trop basse
+  fix:
+    en: Reach up and strike with a long arm, in front of you.
+    fr: Allongez le bras et frappez haut, devant vous.
+arm-drops-below-the-shoulder:
+  region: shoulders
+  label:
+    en: Arm drops below the shoulder
+    fr: Bras sous la hauteur d'épaule
+  fix:
+    en: Keep your arm long, at shoulder height.
+    fr: Gardez le bras long, à hauteur d'épaule.
+elbow-drops-and-throws:
+  region: elbows
+  label:
+    en: Elbow drops and throws
+    fr: "Coude qui tombe : le poids est lancé"
+  fix:
+    en: Keep your elbow behind the shot and push it from your neck.
+    fr: Gardez le coude derrière le poids et poussez-le depuis le cou.
+arm-bends-in-the-swing:
+  region: elbows
+  label:
+    en: Arm bends in the swing
+    fr: Bras qui se plie dans l'élan
+  fix:
+    en: Let your arm swing like a pendulum, straight and relaxed.
+    fr: Laissez le bras balancer comme un pendule, tendu et relâché.
+elbow-points-out:
+  region: elbows
+  label:
+    en: Elbow points out
+    fr: Coude vers l'extérieur
+  fix:
+    en: Keep your elbow under the ball, pointing at the hoop.
+    fr: Gardez le coude sous le ballon, dirigé vers le panier.
+ball-is-shot-from-the-chest:
+  region: wrists
+  label:
+    en: Ball is shot from the chest
+    fr: Ballon lancé depuis la poitrine
+  fix:
+    en: Bring the ball above your forehead before you release it.
+    fr: Amenez le ballon au-dessus du front avant de le lâcher.
+slapping-the-ball:
+  region: elbows
+  label:
+    en: Slapping the ball with a flat arm
+    fr: Taper le ballon, bras raide
+  fix:
+    en: Push the ball with your fingers and let your wrist follow.
+    fr: Poussez le ballon avec les doigts et laissez le poignet suivre.
+arms-swing-above-the-shoulders:
+  region: shoulders
+  label:
+    en: Arms swing above the shoulders
+    fr: Bras qui montent au-dessus des épaules
+  fix:
+    en: Lift with your legs and stop your arms at shoulder height.
+    fr: Poussez avec les jambes et arrêtez les bras à hauteur d'épaule.
+ball-is-taken-too-low:
+  region: wrists
+  label:
+    en: Ball is taken at the chest
+    fr: Ballon pris à la poitrine
+  fix:
+    en: Move under the ball and take it above your forehead.
+    fr: Placez-vous sous le ballon et prenez-le au-dessus du front.
+leaning-back-when-kicking:
+  region: torso
+  label:
+    en: Leaning back when kicking
+    fr: Buste en arrière au moment du tir
+  fix:
+    en: Keep your chest above the ball.
+    fr: Gardez la poitrine au-dessus du ballon.
+foot-is-loose:
+  region: feet
+  label:
+    en: Foot is loose
+    fr: Pied relâché
+  fix:
+    en: Point your toes and lock your ankle.
+    fr: Tendez la pointe du pied et verrouillez la cheville.
+standing-foot-too-far-behind:
+  region: feet
+  label:
+    en: Standing foot is too far behind the ball
+    fr: Pied d'appui trop loin derrière le ballon
+  fix:
+    en: Place your standing foot beside the ball.
+    fr: Placez le pied d'appui à côté du ballon.
+ball-runs-too-far-ahead:
+  region: feet
+  label:
+    en: Ball runs too far ahead
+    fr: Ballon qui part trop loin
+  fix:
+    en: Touch the ball lightly at every step.
+    fr: Touchez le ballon légèrement à chaque pas.
+feet-do-not-meet:
+  region: feet
+  label:
+    en: Feet do not meet at the top
+    fr: Pieds qui ne se rejoignent pas
+  fix:
+    en: Bring your legs together above your hands before you land.
+    fr: Réunissez les jambes au-dessus des mains avant de redescendre.
+legs-stay-together:
+  region: hips
+  label:
+    en: Legs stay together
+    fr: Jambes qui restent serrées
+  fix:
+    en: Keep your legs wide in the split, one after the other.
+    fr: Gardez les jambes en grand écart, l'une après l'autre.
+jumping-up-instead-of-back:
+  region: hips
+  label:
+    en: Jumping straight up instead of back
+    fr: Sauter vers le haut et non vers l'arrière
+  fix:
+    en: Sit back as if on a chair, then push backwards, with a spotter.
+    fr: Asseyez-vous comme sur une chaise, puis poussez vers l'arrière, avec un pareur.
+kick-goes-forwards:
+  region: hips
+  label:
+    en: Kick goes forwards, not up
+    fr: Jambes lancées devant et non vers le haut
+  fix:
+    en: Kick your legs up and push with your hands.
+    fr: Lancez les jambes vers le haut et poussez avec les mains.
+pushing-off-with-a-jump:
+  region: feet
+  label:
+    en: Feet push off with a jump
+    fr: Départ en sautant
+  fix:
+    en: Lean your shoulders forward until your feet float off the floor.
+    fr: Avancez les épaules jusqu'à ce que les pieds décollent seuls.
+jumping-over-instead-of-running-over:
+  region: hips
+  label:
+    en: Jumping over instead of running over
+    fr: Sauter la haie au lieu de la courir
+  fix:
+    en: Attack the hurdle from further away and stay low.
+    fr: Attaquez la haie de plus loin et restez bas.
+trail-knee-stays-down:
+  region: hips
+  label:
+    en: Back knee stays down
+    fr: Genou arrière trop bas
+  fix:
+    en: Bring your back knee up and round to the side.
+    fr: Montez le genou arrière et ramenez-le par le côté.
+last-step-is-too-long:
+  region: feet
+  label:
+    en: Last step is too long
+    fr: Dernier pas trop long
+  fix:
+    en: Take a slightly shorter last step and push up.
+    fr: Raccourcissez un peu le dernier pas et poussez vers le haut.
+feet-drop-before-landing:
+  region: feet
+  label:
+    en: Feet drop before landing
+    fr: Pieds qui tombent trop tôt
+  fix:
+    en: Reach your heels far in front before you land.
+    fr: Envoyez les talons loin devant avant de vous poser.
+kicking-without-looking:
+  region: neck
+  label:
+    en: Kicking without looking
+    fr: Frapper sans regarder
+  fix:
+    en: Turn your head first and find the target over your shoulder.
+    fr: Tournez d'abord la tête et cherchez la cible par-dessus l'épaule.
+knees-touch-first:
+  region: knees
+  label:
+    en: Knees touch the board first
+    fr: Genoux posés en premier
+  fix:
+    en: Push hard with your hands and bring both feet under you at once.
+    fr: Poussez fort avec les mains et ramenez les deux pieds d'un coup.
+hand-rises-at-release:
+  region: wrists
+  label:
+    en: Hand rises at release
+    fr: Main qui monte au lâcher
+  fix:
+    en: Finish with your hand at waist height and the disc flat.
+    fr: Terminez la main à hauteur de taille, le disque à plat.
+ankles-roll-inwards:
+  region: feet
+  label:
+    en: Ankles roll inwards
+    fr: Chevilles qui s'affaissent
+  fix:
+    en: Press your big toe, little toe and heel down evenly.
+    fr: Appuyez autant le gros orteil, le petit orteil et le talon.
+platform-tilts:
+  region: wrists
+  label:
+    en: The platform tilts
+    fr: Plateau qui penche
+  fix:
+    en: Press evenly with both hands and go more slowly.
+    fr: Appuyez autant avec les deux mains et allez plus lentement.
+step-back-is-too-short:
+  region: knees
+  label:
+    en: Step back is too short
+    fr: Pas arrière trop court
+  fix:
+    en: Step back far enough for both knees to bend to about a right angle.
+    fr: Reculez assez pour que les deux genoux plient à angle droit environ.
+hips-circle-instead-of-the-ankles:
+  region: hips
+  label:
+    en: Hips circle instead of the ankles
+    fr: Bassin qui tourne à la place des chevilles
+  fix:
+    en: Keep your hips still above the board and move from your ankles.
+    fr: Gardez le bassin immobile au-dessus du plateau et bougez depuis les chevilles.
+weight-goes-onto-the-free-foot:
+  region: hips
+  label:
+    en: Weight goes onto the free foot
+    fr: Poids sur le pied libre
+  fix:
+    en: Touch the floor only lightly with your free foot.
+    fr: Ne faites qu'effleurer le sol avec le pied libre.
+back-twists-to-lift:
+  region: back
+  label:
+    en: Back twists to lift the load
+    fr: Dos qui se tord pour soulever
+  fix:
+    en: Lift straight up with your legs, then turn the load onto your shoulder.
+    fr: Soulevez droit avec les jambes, puis amenez la charge sur l'épaule.
+bending-the-back-legs-straight:
+  region: back
+  label:
+    en: Bending the back, legs straight
+    fr: Dos plié, jambes tendues
+  fix:
+    en: Bend your knees and hips and keep your back long.
+    fr: Pliez les genoux et les hanches et gardez le dos long.
+hanging-on-bent-arms:
+  region: elbows
+  label:
+    en: Hanging on bent arms
+    fr: Suspendu bras pliés
+  fix:
+    en: Hang on straight arms and push with your legs.
+    fr: Gardez les bras tendus et poussez avec les jambes.
+hips-far-from-the-wall:
+  region: hips
+  label:
+    en: Hips far from the wall
+    fr: Bassin loin du mur
+  fix:
+    en: Turn one hip towards the wall and stand on your toes.
+    fr: Tournez une hanche vers le mur et poussez sur la pointe des pieds.
+dropping-onto-the-floor:
+  region: hips
+  label:
+    en: Dropping onto the floor
+    fr: Se laisser tomber au sol
+  fix:
+    en: Lower your hips close to your heels before you roll back.
+    fr: Descendez le bassin près des talons avant de rouler en arrière.
+feet-and-hands-touch-the-floor:
+  region: feet
+  label:
+    en: Feet and hands touch the floor
+    fr: Pieds et mains qui touchent le sol
+  fix:
+    en: Keep your belly tight and roll in one block.
+    fr: Gardez le ventre serré et roulez d'un seul bloc.
+head-moves:
+  region: neck
+  label:
+    en: Head moves
+    fr: Tête qui bouge
+  fix:
+    en: "Push more gently: your head must not move at all."
+    fr: "Poussez moins fort : la tête ne doit pas bouger du tout."
+head-swings:
+  region: neck
+  label:
+    en: Head swings
+    fr: Tête lancée avec élan
+  fix:
+    en: Move slowly, with a light weight.
+    fr: Bougez lentement, avec une charge légère.
+arms-cross-in-front:
+  region: arms
+  label:
+    en: Arms cross in front
+    fr: Bras qui se croisent devant
+  fix:
+    en: Swing your hands from hip to cheek, straight forward and back.
+    fr: Balancez les mains de la hanche à la joue, droit d'avant en arrière.
+knees-bend-on-each-bounce:
+  region: knees
+  label:
+    en: Knees bend on each bounce
+    fr: Genoux qui plient à chaque rebond
+  fix:
+    en: Stay tall and bounce from your ankles.
+    fr: Gardez le corps droit et rebondissez avec les chevilles.
+hips-sit-back-on-the-heels:
+  region: hips
+  label:
+    en: Hips sit back on the heels
+    fr: Fesses qui s'assoient sur les talons
+  fix:
+    en: Stay tall on your knees and squeeze your buttocks.
+    fr: Grandissez-vous sur les genoux et serrez les fesses.
+arms-lock-out-at-each-pass:
+  region: elbows
+  label:
+    en: Arms lock out at each pass
+    fr: Bras tendus à chaque passage
+  fix:
+    en: Lift just enough to clear your head and keep your elbows bent.
+    fr: Montez juste assez pour passer au-dessus de la tête, coudes fléchis.
+legs-pedal-instead-of-kicking:
+  region: knees
+  label:
+    en: Legs pedal instead of kicking
+    fr: Les jambes pédalent au lieu de battre
+  fix:
+    en: Keep your legs long. The movement starts at the hips, not at the knees.
+    fr: Gardez les jambes longues. Le mouvement part des hanches, pas des genoux.
+forcing-until-it-hurts:
+  region: torso
+  label:
+    en: Forcing until it hurts
+    fr: Forcer jusqu'à la douleur
+  fix:
+    en: Ease off as soon as it hurts. The effort must stay gentle.
+    fr: Relâchez dès que cela fait mal. L'effort doit rester doux.
+speed-without-control:
+  region: torso
+  label:
+    en: Speed without control
+    fr: Vitesse sans contrôle
+  fix:
+    en: Slow down until every repetition looks the same, then speed up.
+    fr: Ralentissez jusqu'à ce que toutes les répétitions se ressemblent, puis accélérez.
+dropping-instead-of-lowering:
+  region: hips
+  label:
+    en: Dropping instead of lowering
+    fr: Se laisser tomber
+  fix:
+    en: Lower yourself slowly, under control, all the way down.
+    fr: Descendez lentement, en contrôlant jusqu'en bas.
+hips-rise-above-the-shoulders:
+  region: hips
+  label:
+    en: Hips rise above the shoulders
+    fr: Hanches plus hautes que les épaules
+  fix:
+    en: Lower your hips until they are level with your shoulders.
+    fr: Baissez les hanches jusqu'à la hauteur des épaules.
+foot-rolls-to-the-side:
+  region: feet
+  label:
+    en: Foot rolls to the side
+    fr: Pied qui roule sur le côté
+  fix:
+    en: Keep the base of your big toe and of your little toe on the floor.
+    fr: Gardez au sol la base du gros orteil et celle du petit orteil.
+toes-curl:
+  region: feet
+  label:
+    en: Toes curl
+    fr: Orteils qui se crispent
+  fix:
+    en: Keep your toes long and flat on the floor.
+    fr: Gardez les orteils longs et à plat au sol.
+toes-do-not-open:
+  region: feet
+  label:
+    en: Toes do not open again
+    fr: Orteils qui ne se rouvrent pas
+  fix:
+    en: Spread and straighten your toes before the next pull.
+    fr: Écartez et tendez les orteils avant de tirer de nouveau.
+shoulders-round-forward:
+  region: shoulders
+  label:
+    en: Shoulders come forward
+    fr: Épaules qui partent vers l'avant
+  fix:
+    en: Keep your shoulder blades drawn back and your chest open.
+    fr: Gardez les omoplates serrées et la poitrine ouverte.
+shoulders-drop-below-the-elbows:
+  region: shoulders
+  label:
+    en: Shoulders drop below the elbows
+    fr: Épaules plus basses que les coudes
+  fix:
+    en: Stop when your upper arms are level with the floor.
+    fr: Arrêtez-vous quand les bras sont parallèles au sol.
+going-in-too-fast:
+  region: torso
+  label:
+    en: Going in too fast
+    fr: Entrer trop vite dans la position
+  fix:
+    en: Ease into the position over a few seconds, then stay.
+    fr: Entrez dans la position en quelques secondes, puis restez-y.
+steps-too-quick:
+  region: feet
+  label:
+    en: Steps too quick
+    fr: Pas trop rapides
+  fix:
+    en: Take one calm, controlled step at a time.
+    fr: Faites un pas après l'autre, calmement, en contrôlant.
+bar-stops-above-the-boards:
+  region: chest
+  label:
+    en: Bar stops above the boards
+    fr: Barre arrêtée au-dessus des planches
+  fix:
+    en: Lower the bar until it touches the boards, without bouncing.
+    fr: Descendez la barre jusqu'à toucher les planches, sans rebondir.
+elbows-fold-too-much:
+  region: elbows
+  label:
+    en: Elbows fold too much
+    fr: Coudes trop pliés
+  fix:
+    en: Keep your elbows at a right angle all the way.
+    fr: Gardez les coudes à angle droit pendant tout le mouvement.
+arm-goes-past-the-vertical:
+  region: shoulders
+  label:
+    en: Arm goes past the vertical
+    fr: Bras au-delà de la verticale
+  fix:
+    en: Stop when your arm points at the ceiling.
+    fr: Arrêtez-vous quand le bras pointe vers le plafond.
+lifting-too-high:
+  region: back
+  label:
+    en: Lifting too high
+    fr: Monter trop haut
+  fix:
+    en: Lift just enough to clear the floor and stretch out long.
+    fr: Décollez à peine du sol et étirez-vous de tout votre long.
+folding-over-yourself:
+  region: back
+  label:
+    en: Folding over yourself
+    fr: Se replier sur soi
+  fix:
+    en: Stay tall behind your guard, eyes on the target.
+    fr: Gardez le buste droit derrière votre garde, les yeux sur la cible.
+elbow-opens-to-the-side:
+  region: elbows
+  label:
+    en: Elbow opens to the side
+    fr: Coude qui s'ouvre sur le côté
+  fix:
+    en: Keep your elbow pointing up, close to your head.
+    fr: Gardez le coude pointé vers le haut, près de la tête.
+knees-stay-far-from-the-ears:
+  region: knees
+  label:
+    en: Knees stay far from the ears
+    fr: Genoux loin des oreilles
+  fix:
+    en: Bring your knees in beside your ears, without forcing.
+    fr: Rapprochez les genoux des oreilles, sans forcer.
+foot-does-not-pivot:
+  region: feet
+  label:
+    en: Foot does not pivot
+    fr: Pied qui ne pivote pas
+  fix:
+    en: Turn the toes of your standing foot in, then out, at every step.
+    fr: Tournez la pointe du pied d'appui vers l'intérieur, puis vers l'extérieur, à chaque pas.
+head-lifts-on-the-side:
+  region: neck
+  label:
+    en: Head is lifted
+    fr: Tête relevée
+  fix:
+    en: Rest the side of your head in the water, lower ear under.
+    fr: Posez le côté de la tête dans l'eau, oreille du bas immergée.
+head-drops-back:
+  region: neck
+  label:
+    en: Head drops back
+    fr: Tête qui part en arrière
+  fix:
+    en: Keep your chin slightly tucked all the way.
+    fr: Gardez le menton légèrement rentré tout du long.
+foot-turns-only-a-little:
+  region: feet
+  label:
+    en: Foot turns only a little
+    fr: Pied qui tourne à peine
+  fix:
+    en: Turn your sole as far as you can, then come back slowly.
+    fr: Tournez la plante du pied aussi loin que possible, puis revenez lentement.
+body-bends-at-the-hips:
+  region: hips
+  label:
+    en: Body bends at the hips
+    fr: Corps cassé aux hanches
+  fix:
+    en: Keep one straight line from your head to your heels.
+    fr: Gardez une ligne droite de la tête aux talons.
+heels-leave-the-wedge:
+  region: feet
+  label:
+    en: Heels leave the wedge
+    fr: Talons qui quittent la cale
+  fix:
+    en: Keep your heels on the wedge and go a little less deep.
+    fr: Gardez les talons sur la cale et descendez un peu moins.
+palm-turns-only-halfway:
+  region: wrists
+  label:
+    en: Palm turns only halfway
+    fr: Paume tournée à moitié
+  fix:
+    en: Turn your palm fully down, then fully up, without forcing.
+    fr: Tournez la paume complètement vers le bas, puis vers le haut, sans forcer.
+chin-stays-below-the-rings:
+  region: elbows
+  label:
+    en: Chin stays below the rings
+    fr: Menton sous les anneaux
+  fix:
+    en: Pull until your chin passes the rings, with help if you need it.
+    fr: Tirez jusqu'à ce que le menton dépasse les anneaux, avec une aide si besoin.
+chin-reaches-for-the-rings:
+  region: neck
+  label:
+    en: Chin reaches for the rings
+    fr: Menton tendu vers les anneaux
+  fix:
+    en: Bring your chest to the rings and keep your neck long.
+    fr: Amenez la poitrine vers les anneaux et gardez la nuque longue.
+arms-lift-off-the-floor:
+  region: shoulders
+  label:
+    en: Arms lift off the floor
+    fr: Bras qui décollent du sol
+  fix:
+    en: Slide only as far as your arms stay on the floor.
+    fr: Ne glissez que tant que les bras restent au sol.
+head-lifts-too-high-to-breathe:
+  region: neck
+  label:
+    en: Head lifts too high to breathe
+    fr: Tête trop levée pour respirer
+  fix:
+    en: Lift only your mouth out of the water, then look down again.
+    fr: Sortez seulement la bouche de l'eau, puis regardez de nouveau vers le fond.
+head-lifts-off-the-arms:
+  region: neck
+  label:
+    en: Head lifts off the arms
+    fr: Tête qui quitte les bras
+  fix:
+    en: Rest your forehead on your arms and let your neck go loose.
+    fr: Posez le front sur les bras et laissez la nuque se relâcher.
+stretched-leg-stays-bent:
+  region: knees
+  label:
+    en: Long leg stays bent
+    fr: Jambe tendue qui reste pliée
+  fix:
+    en: Straighten this leg as far as you can, without forcing.
+    fr: Tendez cette jambe autant que possible, sans forcer.
+lifted-leg-bends:
+  region: knees
+  label:
+    en: Lifted leg bends
+    fr: Jambe levée qui plie
+  fix:
+    en: Keep the lifted leg long, knee straight or almost.
+    fr: Gardez la jambe levée bien longue, genou tendu ou presque.
+leg-does-not-straighten:
+  region: knees
+  label:
+    en: Leg does not straighten
+    fr: Jambe qui ne se tend pas
+  fix:
+    en: Finish with a straight knee, without locking it hard.
+    fr: Finissez le genou tendu, sans le verrouiller.
+front-knee-bends:
+  region: knees
+  label:
+    en: Front knee bends
+    fr: Genou avant qui plie
+  fix:
+    en: Keep the front leg straight and bend only the back knee.
+    fr: Gardez la jambe avant tendue et pliez seulement le genou arrière.
+elbows-fall-in-the-rack:
+  region: elbows
+  label:
+    en: Elbows fall
+    fr: Coudes qui tombent
+  fix:
+    en: Keep your elbows up, in front of the weight.
+    fr: Gardez les coudes hauts, devant la charge.
+elbows-sink:
+  region: elbows
+  label:
+    en: Elbows sink
+    fr: 'Coudes qui s''affaissent'
+  fix:
+    en: Keep your elbows lifted and wide.
+    fr: Gardez les coudes hauts et écartés.
+chin-stays-below-the-hands:
+  region: elbows
+  label:
+    en: Chin stays below the hands
+    fr: Menton qui reste sous les mains
+  fix:
+    en: Pull until your chin is level with your hands, with help if you need it.
+    fr: 'Tirez jusqu''à amener le menton à hauteur des mains, avec une aide si besoin.'
+standing-hip-pushes-out:
+  region: hips
+  label:
+    en: Standing hip pushes out
+    fr: 'Hanche d''appui qui part sur le côté'
+  fix:
+    en: Press your standing foot down and bring your hip back above it.
+    fr: 'Appuyez le pied d''appui au sol et ramenez la hanche au-dessus.'
+trunk-lifts-to-help:
+  region: torso
+  label:
+    en: Trunk lifts to help
+    fr: Buste qui se soulève pour aider
+  fix:
+    en: Lift your leg less high and keep your trunk long on the floor.
+    fr: Montez la jambe moins haut et gardez le buste allongé au sol.
+head-lifts-in-the-glide:
+  region: neck
+  label:
+    en: Head lifts
+    fr: Tête qui se relève
+  fix:
+    en: Look at the bottom of the pool, with your ears between your arms.
+    fr: Regardez le fond du bassin, les oreilles entre les bras.
+chin-sinks-into-the-water:
+  region: neck
+  label:
+    en: Chin goes under the water
+    fr: 'Menton qui passe sous l''eau'
+  fix:
+    en: 'Keep your arms and legs moving; use a float if you need one.'
+    fr: 'Gardez les bras et les jambes en mouvement ; prenez un flotteur si besoin.'
+steps-are-too-big:
+  region: feet
+  label:
+    en: Steps are too big
+    fr: Pas trop grands
+  fix:
+    en: Take smaller steps, so that you can change feet without losing your balance.
+    fr: 'Faites des pas plus petits, pour changer de pied sans perdre l''équilibre.'
+chest-sinks-to-the-floor:
+  region: torso
+  label:
+    en: Chest sinks towards the floor
+    fr: 'Poitrine qui s''affaisse vers le sol'
+  fix:
+    en: Push the floor away and keep your back long.
+    fr: Repoussez le sol et gardez le dos long.
+arms-stop-above-the-floor:
+  region: elbows
+  label:
+    en: Arms stop above the floor
+    fr: Bras arrêtés au-dessus du sol
+  fix:
+    en: Lower until the backs of your upper arms rest on the floor.
+    fr: 'Descendez jusqu''à poser l''arrière des bras au sol.'
+front-heel-lifts:
+  region: feet
+  label:
+    en: Front heel lifts
+    fr: Talon avant qui décolle
+  fix:
+    en: Keep your front foot flat and go a little less deep.
+    fr: Gardez le pied avant à plat et descendez un peu moins.
+moving-ahead-of-the-breath:
+  region: torso
+  label:
+    en: Moving ahead of the breath
+    fr: Aller plus vite que le souffle
+  fix:
+    en: Let each breath set the pace of each movement.
+    fr: Laissez chaque souffle donner le rythme du mouvement.
+stopping-above-the-box:
+  region: hips
+  label:
+    en: Stopping above the box
+    fr: Arrêt au-dessus de la caisse
+  fix:
+    en: 'Sit back until you touch the box; pick a higher one if you cannot.'
+    fr: 'Asseyez-vous jusqu''à toucher la caisse ; prenez-en une plus haute si vous n''y arrivez pas.'
+lowering-too-fast:
+  region: torso
+  label:
+    en: Lowering too fast
+    fr: Descente trop rapide
+  fix:
+    en: Take at least three seconds to lower.
+    fr: Prenez au moins trois secondes pour descendre.
+rolling-down-too-fast:
+  region: back
+  label:
+    en: Rolling down too fast
+    fr: Déroulé trop rapide
+  fix:
+    en: 'Take your time: one part of your back after the other.'
+    fr: 'Prenez votre temps : une partie du dos après l''autre.'
+stages-run-together:
+  region: torso
+  label:
+    en: Rushing from one stage to the next
+    fr: Étapes enchaînées trop vite
+  fix:
+    en: Stop for a moment at each stage before you go on.
+    fr: Marquez un court arrêt à chaque étape avant de continuer.
+body-does-not-stay-still:
+  region: torso
+  label:
+    en: Body does not stay still
+    fr: Corps qui bouge
+  fix:
+    en: Squeeze your belly, buttocks and legs until you are still.
+    fr: 'Serrez le ventre, les fesses et les jambes jusqu''à ne plus bouger.'
+swing-is-forced:
+  region: torso
+  label:
+    en: Swing is forced
+    fr: Élan forcé
+  fix:
+    en: Let the swing come and go by itself, without pushing.
+    fr: Laissez le balancement aller et venir tout seul, sans pousser.
+elbow-stops-too-early:
+  region: elbows
+  label:
+    en: Elbow stops too early
+    fr: Tirage arrêté trop tôt
+  fix:
+    en: Pull until your elbow passes your trunk.
+    fr: 'Tirez jusqu''à ce que le coude dépasse le buste.'
+elbow-bends-too-much:
+  region: elbows
+  label:
+    en: Elbow bends too much
+    fr: Coude trop plié
+  fix:
+    en: Keep your arm almost straight.
+    fr: Gardez le bras presque tendu.
+elbow-drifts-forward:
+  region: elbows
+  label:
+    en: Elbow drifts forward
+    fr: Coude qui avance
+  fix:
+    en: Keep your elbow still, close to your body.
+    fr: Gardez le coude immobile, près du corps.
+elbow-flares-out:
+  region: elbows
+  label:
+    en: Elbow flares out
+    fr: Coude trop ouvert
+  fix:
+    en: Bring your elbow a little closer to your body.
+    fr: Rapprochez un peu le coude du corps.
+wrist-bends-back:
+  region: wrists
+  label:
+    en: Wrist bends back
+    fr: 'Poignet cassé vers l''arrière'
+  fix:
+    en: Keep your wrist straight, in line with your forearm.
+    fr: 'Gardez le poignet droit, dans l''axe de l''avant-bras.'
+arm-goes-too-high:
+  region: shoulders
+  label:
+    en: Arm goes too high
+    fr: Bras trop haut
+  fix:
+    en: Stop at shoulder height.
+    fr: 'Arrêtez-vous à hauteur d''épaule.'
+elbow-bends-into-a-press:
+  region: elbows
+  label:
+    en: Elbow bends into a press
+    fr: Coude qui plie comme en développé
+  fix:
+    en: Keep the same slight bend in your elbow all the way.
+    fr: Gardez le même léger pli du coude tout le long.
+arm-stops-above-the-floor:
+  region: elbows
+  label:
+    en: Arm stops above the floor
+    fr: Bras arrêté au-dessus du sol
+  fix:
+    en: Lower until the back of your upper arm rests on the floor.
+    fr: 'Descendez jusqu''à poser l''arrière du bras au sol.'
+arm-goes-too-low:
+  region: shoulders
+  label:
+    en: Arm goes too low
+    fr: Bras trop bas
+  fix:
+    en: Stop when your hand is about level with your chest.
+    fr: Arrêtez-vous quand la main est à peu près au niveau de la poitrine.
+hand-stops-too-high:
+  region: elbows
+  label:
+    en: Hand stops too high
+    fr: Main arrêtée trop haut
+  fix:
+    en: Pull until your hand reaches the top of your chest.
+    fr: 'Tirez jusqu''à amener la main au haut de la poitrine.'
+elbow-bends:
+  region: elbows
+  label:
+    en: Elbow bends
+    fr: Coude qui plie
+  fix:
+    en: Keep your arm straight from start to finish.
+    fr: Gardez le bras tendu du début à la fin.
+upper-arms-drop:
+  region: elbows
+  label:
+    en: Upper arms drop
+    fr: Bras qui redescendent
+  fix:
+    en: Keep your upper arms level with your trunk.
+    fr: Gardez le haut des bras au niveau du buste.

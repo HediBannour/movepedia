@@ -1,0 +1,58 @@
+id: mv-0279
+slug: arnold-press
+name: {en: Arnold Press, fr: Développé Arnold}
+aliases:
+  en: [Dumbbell Arnold Press, Rotational Dumbbell Press, Arnold Shoulder Press]
+  fr: [Arnold press]
+pattern: vertical_push
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart. Hold the dumbbells in front of your shoulders, palms facing you.
+    - Tighten your belly and your buttocks.
+    - Push up while you open your elbows and turn your palms forward, until your arms are straight.
+    - Come down slowly by the same path, palms facing you again.
+  fr:
+    - Debout, bien droit, pieds à largeur de hanches. Tenez les haltères devant les épaules, paumes vers vous.
+    - Serrez le ventre et les fessiers.
+    - Poussez vers le haut en ouvrant les coudes et en tournant les paumes vers l'avant, jusqu'à tendre les bras.
+    - Redescendez lentement par le même chemin, paumes de nouveau vers vous.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: weight-drifts-forward, form: front}
+easier: [dumbbell-seated-overhead-press]
+harder: []
+animation:
+  file: arnold-press
+  seconds: 3.8
+  angles:
+    shoulder: [25, 170]
+    elbow: [25, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

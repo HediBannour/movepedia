@@ -1,0 +1,59 @@
+id: mv-1073
+slug: boxer-step
+name: {en: Boxer Step, fr: Pas du boxeur à la corde}
+aliases:
+  en: [Boxer Skip, Boxer Shuffle]
+  fr: [Corde à sauter en appui alterné]
+pattern: jump
+position: standing
+level: beginner
+goals: [conditioning, coordination]
+practices: [martial_arts]
+equipment: [jump_rope]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Skip with the rope at an easy pace.
+    - Move your weight to one foot; the other only touches the floor.
+    - Change sides every one or two turns.
+    - Stay relaxed, with small jumps.
+  fr:
+    - Sautez à la corde à un rythme facile.
+    - Passez le poids sur un pied ; l'autre ne fait que toucher le sol.
+    - Changez tous les un ou deux tours.
+    - Restez souple, avec de petits sauts.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: torso-leans-forward, form: lean}
+  - {id: looking-at-the-feet}
+easier: [alternate-foot-jump-rope]
+harder: [criss-cross-rope-jump]
+animation:
+  file: boxer-step
+  seconds: 1
+  angles:
+    knee: [5, 60]
+    hip: [-5, 25]
+    hip_side: [0, 15]
+    ankle: [-25, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

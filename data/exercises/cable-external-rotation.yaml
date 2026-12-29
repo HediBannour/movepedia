@@ -1,0 +1,55 @@
+id: mv-0328
+slug: cable-external-rotation
+name: {en: Cable External Rotation, fr: Rotation externe à la poulie}
+aliases:
+  en: [External Rotation (Cable), Cable Rotator Cuff ER, Standing Cable External Rotation]
+  fr: [Coiffe des rotateurs]
+pattern: shoulder_rotation
+position: standing
+level: beginner
+goals: [strength, warmup]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: rotator_cuff, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your elbow bent at a right angle, close to your side. Set the pulley at elbow height, on the other side of your body.
+    - Keep the elbow in place.
+    - Turn your forearm slowly outwards.
+    - Return slowly.
+  fr:
+    - Debout, coude plié à angle droit, près du corps. Réglez la poulie à hauteur de coude, du côté opposé.
+    - Gardez le coude en place.
+    - Tournez lentement l'avant-bras vers l'extérieur.
+    - Revenez lentement.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: elbow-leaves-the-side, form: away}
+  - {id: only-half-of-the-way-arms, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [band-external-rotation]
+harder: [cuban-press, cable-external-rotation-at-90-degrees]
+animation:
+  file: cable-external-rotation
+  seconds: 3
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

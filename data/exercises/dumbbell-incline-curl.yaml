@@ -1,0 +1,55 @@
+id: mv-0360
+slug: dumbbell-incline-curl
+name: {en: Dumbbell Incline Curl, fr: Flexion des bras sur banc incliné}
+aliases:
+  en: [Incline Dumbbell Curl, Incline DB Curl, Seated Incline Dumbbell Curl]
+  fr: []
+pattern: elbow_flexion
+position: seated
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell, incline_bench]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your feet flat and your arms hanging down. Lean back on the inclined bench, palms facing forward.
+    - Bend your elbows and lift the weights towards your shoulders.
+    - Keep your upper arms still.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Asseyez-vous, pieds à plat, bras pendants. Appuyez-vous sur le banc incliné, paumes vers l'avant.
+    - Pliez les coudes et montez les charges vers les épaules.
+    - Gardez le haut des bras immobile.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: elbows-drift-forward, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+easier: [dumbbell-curl]
+harder: [bayesian-curl]
+animation:
+  file: dumbbell-incline-curl
+  seconds: 3.2
+  angles:
+    elbow: [10, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

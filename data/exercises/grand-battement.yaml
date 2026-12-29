@@ -1,0 +1,58 @@
+id: mv-1272
+slug: grand-battement
+name: {en: Grand Battement, fr: Grand battement}
+aliases:
+  en: [High Kick at the Barre]
+  fr: [Grand battement à la barre]
+pattern: mobility
+position: standing
+level: intermediate
+goals: [mobility, strength, coordination]
+practices: [dance]
+equipment: [support]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a support and stand tall, feet turned out.
+    - Brush one straight leg up in front of you.
+    - Keep your back and the standing knee straight.
+    - Lower it with control; do it to the side and to the back too. Change legs after your set.
+  fr:
+    - Tenez un appui, bien droit, pieds ouverts.
+    - Lancez une jambe tendue devant vous.
+    - Gardez le dos et le genou d'appui droits.
+    - Redescendez en contrôlant ; faites-le aussi sur le côté et derrière. Changez de jambe après la série.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: torso-leans-back, form: back}
+  - {id: knees-bend, form: knees}
+  - {id: standing-heel-lifts, form: support}
+easier: [tendu]
+harder: []
+animation:
+  file: grand-battement
+  seconds: 2.4
+  angles:
+    knee: [5, 75]
+    hip: [-5, 115]
+    hip_side: [5, 30]
+    ankle: [-55, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-1022
+slug: stability-ball-pass
+name: {en: Stability Ball Pass, fr: Passe de ballon mains-pieds}
+aliases:
+  en: [Ball Exchange, V-Up Ball Pass]
+  fr: [Échange de ballon]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength, coordination]
+practices: []
+equipment: [ball]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with the ball in your hands above your head.
+    - Lift your arms and legs and place the ball between your feet.
+    - Lower both slowly, back flat on the floor.
+    - Come up again and take the ball back in your hands.
+  fr:
+    - Allongez-vous sur le dos, ballon dans les mains au-dessus de la tête.
+    - Levez les bras et les jambes et placez le ballon entre les pieds.
+    - Redescendez lentement, dos plaqué au sol.
+    - Remontez et reprenez le ballon dans les mains.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: knees-bend, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: stability-ball-pass
+  seconds: 6
+  angles:
+    hip: [15, 85]
+    shoulder: [100, 160]
+    spine: [10, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

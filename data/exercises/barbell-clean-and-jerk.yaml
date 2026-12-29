@@ -1,0 +1,68 @@
+id: mv-0519
+slug: barbell-clean-and-jerk
+name: {en: Barbell Clean and Jerk, fr: Épaulé-jeté}
+aliases:
+  en: [Clean and Jerk, Clean & Jerk, C&J, Olympic Clean and Jerk]
+  fr: [Clean and jerk]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, strength, conditioning]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: side_delts, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start with the bar on the floor, back flat, arms straight.
+    - Stand up fast and bring the bar to your shoulders.
+    - Steady yourself, then dip a little by bending your knees.
+    - Drive the bar overhead with your legs, then lower it to your shoulders and to the floor under control.
+  fr:
+    - Partez barre au sol, dos plat, bras tendus.
+    - Redressez-vous vite et amenez la barre aux épaules.
+    - Stabilisez-vous, puis fléchissez légèrement les genoux.
+    - Propulsez la barre au-dessus de la tête avec les jambes, puis ramenez-la aux épaules et au sol en contrôlant.
+breathing: brace
+cautions: [technique, overhead]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: [barbell-clean-and-press]
+harder: []
+animation:
+  file: barbell-clean-and-jerk
+  seconds: 8.9
+  angles:
+    knee: [5, 130]
+    hip: [-5, 140]
+    hip_side: [5, 20]
+    ankle: [-20, 45]
+    shoulder: [25, 160]
+    elbow: [25, 140]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,63 @@
+id: mv-1677
+slug: ape-walk
+name: {en: Ape Walk, fr: Marche du singe}
+aliases:
+  en: [Lateral Ape, Side Ape Walk, Monkey Walk]
+  fr: [Singe de côté]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [mobility, coordination, conditioning]
+practices: []
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: quads, role: primary}
+  - {id: core, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Squat as low as you can, with your heels down if possible.
+    - Put both hands on the floor to one side.
+    - Lean on your hands and hop both feet to the same side.
+    - Sit back into your squat and go on. Change direction halfway.
+  fr:
+    - Accroupissez-vous aussi bas que possible, talons au sol si vous pouvez.
+    - Posez les deux mains au sol d'un côté.
+    - Appuyez-vous dessus et déplacez les deux pieds du même côté d'un petit saut.
+    - Revenez accroupi et continuez. Changez de sens à mi-parcours.
+breathing: rhythm
+cautions: [wrist, knee]
+mistakes:
+  - {id: landing-with-a-thud, form: heavy}
+  - {id: hips-stay-too-low, form: low}
+  - {id: back-rounds, form: round}
+easier: []
+harder: []
+animation:
+  file: ape-walk
+  seconds: 2.3
+  angles:
+    knee: [110, 145]
+    hip: [115, 135]
+    hip_side: [0, 40]
+    ankle: [15, 55]
+    shoulder: [50, 105]
+    elbow: [5, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

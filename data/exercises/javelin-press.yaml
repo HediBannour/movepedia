@@ -1,0 +1,59 @@
+id: mv-1890
+slug: javelin-press
+name: {en: Javelin Press, fr: Développé javelot}
+aliases:
+  en: [One-Arm Barbell Press, Single-Arm Barbell Overhead Press]
+  fr: []
+pattern: vertical_push
+position: standing
+level: advanced
+goals: [strength, balance]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart and hold an empty bar by its exact middle at one shoulder, its ends pointing forward and back.
+    - Tighten your trunk so that you do not lean.
+    - Push the bar up until your arm is straight, without letting either end tip.
+    - Lower it slowly. Change arms.
+  fr:
+    - Debout, pieds à largeur de hanches, tenez une barre vide par son milieu exact à une épaule, une extrémité devant, l'autre derrière.
+    - Gainez-vous pour ne pas vous pencher.
+    - Poussez la barre jusqu'à tendre le bras, sans laisser une extrémité basculer.
+    - Redescendez-la lentement. Changez de bras.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: body-tilts-with-the-weight, form: side}
+  - {id: bar-tips, form: tilt}
+easier: [single-arm-dumbbell-overhead-press]
+harder: []
+animation:
+  file: javelin-press
+  seconds: 3.2
+  angles:
+    shoulder: [20, 170]
+    elbow: [20, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

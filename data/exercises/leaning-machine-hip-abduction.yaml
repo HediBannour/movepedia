@@ -1,0 +1,53 @@
+id: mv-1828
+slug: leaning-machine-hip-abduction
+name: {en: Leaning Machine Hip Abduction, fr: "Écartement des cuisses à la machine, buste penché"}
+aliases:
+  en: [Forward-Lean Hip Abduction Machine, Leaning Forward Hip Abduction]
+  fr: [Machine à abducteurs buste penché]
+pattern: hip_abduction
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on the front of the seat with your knees against the outside of the cushions. Lean your trunk forward with a flat back and hold on in front of you.
+    - Push your knees apart as far as is comfortable.
+    - Hold for a moment.
+    - Return slowly without letting the weight touch down.
+  fr:
+    - Asseyez-vous à l'avant du siège, genoux contre l'extérieur des coussins. Penchez le buste vers l'avant, dos plat, et tenez-vous devant vous.
+    - Écartez les genoux autant que c'est confortable.
+    - Marquez un temps.
+    - Revenez lentement sans reposer la charge.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: legs-open-only-halfway, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: leaning-machine-hip-abduction
+  seconds: 3
+  angles:
+    hip_side: [5, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

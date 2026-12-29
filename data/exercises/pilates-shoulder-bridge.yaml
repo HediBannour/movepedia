@@ -1,0 +1,56 @@
+id: mv-1258
+slug: pilates-shoulder-bridge
+name: {en: Pilates Shoulder Bridge, fr: "Pilates : pont sur les épaules avec battement"}
+aliases:
+  en: [Shoulder Bridge Kick]
+  fr: [Pont Pilates sur une jambe]
+pattern: hinge
+position: supine
+level: intermediate
+goals: [strength, mobility]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: core, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your back, knees bent, and lift your hips.
+    - Stretch one leg up to the ceiling.
+    - Lower it to the height of the other thigh, then kick it up again.
+    - Keep your hips level and change legs.
+  fr:
+    - Sur le dos, genoux pliés, levez les hanches.
+    - Tendez une jambe vers le plafond.
+    - Descendez-la à hauteur de l'autre cuisse, puis remontez-la.
+    - Gardez le bassin horizontal et changez de jambe.
+breathing: lift
+cautions: [lowback]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: lifted-leg-bends, form: knees}
+  - {id: hip-drops-to-the-side, form: tilt}
+  - {id: lower-back-arches}
+easier: []
+harder: []
+animation:
+  file: pilates-shoulder-bridge
+  seconds: 3.4
+  angles:
+    hip: [-5, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

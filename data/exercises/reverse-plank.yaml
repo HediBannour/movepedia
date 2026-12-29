@@ -1,0 +1,58 @@
+id: mv-1014
+slug: reverse-plank
+name: {en: Reverse Plank, fr: Planche inversée}
+aliases:
+  en: [Back Plank, Upward Plank]
+  fr: [Planche dorsale]
+pattern: trunk_stability
+position: support
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit with your legs straight and your hands on the floor behind you.
+    - Push through your heels and hands to lift your hips.
+    - Make a straight line from your shoulders to your feet.
+    - Hold, then lower your hips gently.
+  fr:
+    - Asseyez-vous, jambes tendues, mains au sol derrière vous.
+    - Poussez dans les talons et les mains pour monter les hanches.
+    - Formez une ligne droite des épaules aux pieds.
+    - Tenez, puis reposez doucement les hanches.
+breathing: hold
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: shoulders-sink-to-the-ears, form: shrug}
+  - {id: neck-folds-back}
+easier: []
+harder: [reverse-plank-leg-lift, pilates-leg-pull-back]
+animation:
+  file: reverse-plank
+  seconds: 5.4
+  angles:
+    hip: [15, 60]
+    shoulder: [55, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

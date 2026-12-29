@@ -1,0 +1,53 @@
+id: mv-0885
+slug: floor-fly
+name: {en: Floor Fly, fr: Écarté couché au sol}
+aliases:
+  en: [Dumbbell Floor Fly]
+  fr: [Écarté haltères au sol]
+pattern: chest_fly
+position: supine
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [dumbbell, mat]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the floor with your knees bent and the dumbbells above your chest, palms facing each other.
+    - Open your arms with your elbows slightly bent.
+    - Stop when your upper arms touch the floor.
+    - Close your arms as if around a barrel.
+  fr:
+    - Allongez-vous au sol, genoux pliés, haltères au-dessus de la poitrine, paumes face à face.
+    - Ouvrez les bras, coudes à peine pliés.
+    - Arrêtez-vous quand les bras touchent le sol.
+    - Refermez comme autour d'un tonneau.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: elbows-bend-into-a-press, form: bent}
+  - {id: rushing-the-reps, form: tempo}
+easier: [floor-press]
+harder: [dumbbell-chest-fly]
+animation:
+  file: floor-fly
+  seconds: 3.8
+  angles:
+    elbow: [15, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

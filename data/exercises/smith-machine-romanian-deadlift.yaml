@@ -1,0 +1,60 @@
+id: mv-1770
+slug: smith-machine-romanian-deadlift
+name: {en: Smith Machine Romanian Deadlift, fr: Soulevé de terre roumain à la barre guidée}
+aliases:
+  en: [Smith Machine RDL, Smith RDL]
+  fr: [RDL à la Smith machine]
+pattern: hinge
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [smith_machine]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart and your knees slightly bent. Hold the barbell in front of your thighs, palms facing you.
+    - Push your hips back and lower the bar straight down along your legs, back flat.
+    - Stop when you feel the back of your thighs stretch.
+    - Push your hips forward to stand up.
+  fr:
+    - Debout, pieds à largeur de hanches, genoux légèrement pliés. Tenez la barre devant les cuisses, paumes vers vous.
+    - Reculez les hanches et descendez la barre à la verticale, le long des jambes, dos plat.
+    - Arrêtez-vous quand l'arrière des cuisses s'étire.
+    - Poussez les hanches vers l'avant pour vous redresser.
+breathing: brace
+cautions: [back, machine]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: [barbell-romanian-deadlift]
+animation:
+  file: smith-machine-romanian-deadlift
+  seconds: 4
+  angles:
+    knee: [10, 55]
+    hip: [5, 95]
+    ankle: [5, 20]
+    shoulder: [15, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

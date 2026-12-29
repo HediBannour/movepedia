@@ -1,0 +1,57 @@
+id: mv-0812
+slug: tuck-front-lever
+name: {en: Tuck Front Lever, fr: Planche dorsale groupée}
+aliases:
+  en: [Tucked Front Lever]
+  fr: [Front lever groupé]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: core, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hang from the bar with straight arms.
+    - Bring your knees to your chest and lean back.
+    - Pull the bar towards your hips until your back is horizontal.
+    - Hold with straight arms and breathe.
+  fr:
+    - Suspendez-vous à la barre, bras tendus.
+    - Ramenez les genoux vers la poitrine et basculez en arrière.
+    - Tirez la barre vers les hanches jusqu'à avoir le dos horizontal.
+    - Tenez, bras tendus, et respirez.
+breathing: hold
+cautions: [hang, hard]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: hips-drop, form: half}
+easier: [hanging-knee-raises]
+harder: [front-lever, back-lever, advanced-tuck-front-lever, tuck-front-lever-row]
+animation:
+  file: tuck-front-lever
+  seconds: 5
+  angles:
+    knee: [20, 130]
+    hip: [10, 110]
+    shoulder: [75, 155]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

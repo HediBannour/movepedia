@@ -1,0 +1,56 @@
+id: mv-1196
+slug: neck-side-isometric
+name: {en: Neck Side Press, fr: Poussée latérale de la tête contre la main}
+aliases:
+  en: [Isometric Neck Side Flexion]
+  fr: [Isométrique latéral du cou]
+pattern: neck
+position: seated
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [chair]
+muscles:
+  - {id: neck, role: primary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit tall on a chair and place one hand on the side of your head.
+    - Push your head gently into your hand without moving.
+    - Hold for a few seconds with a light effort.
+    - Release slowly and change sides.
+  fr:
+    - Asseyez-vous bien droit sur une chaise et posez une main sur le côté de la tête.
+    - Poussez doucement la tête contre la main, sans bouger.
+    - Tenez quelques secondes avec un effort léger.
+    - Relâchez lentement et changez de côté.
+breathing: hold
+cautions: [neckcare]
+mistakes:
+  - {id: head-moves, form: move}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: forcing-until-it-hurts}
+  - {id: holding-the-breath}
+easier: []
+harder: []
+animation:
+  file: neck-side-isometric
+  seconds: 9
+  angles:
+    shoulder: [25, 115]
+    elbow: [60, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

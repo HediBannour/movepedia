@@ -1,0 +1,59 @@
+id: mv-1322
+slug: rising-block
+name: {en: Rising Block, fr: Blocage haut (karaté)}
+aliases:
+  en: [Age-Uke, Upper Block, High Block]
+  fr: [Age-uke]
+pattern: vertical_push
+position: standing
+level: beginner
+goals: [coordination, power]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Take a long stance, one fist at your hip.
+    - Lift the front forearm in front of your chest, then above your forehead.
+    - Turn the palm outwards at the end while the other fist pulls back to your hip.
+    - Stop a fist's width from your forehead, elbow bent, shoulder low.
+  fr:
+    - Prenez une position longue, un poing à la hanche.
+    - Montez l'avant-bras avant devant la poitrine, puis au-dessus du front.
+    - Tournez la paume vers l'extérieur à la fin, pendant que l'autre poing recule à la hanche.
+    - Arrêtez-vous à un poing du front, coude plié, épaule basse.
+breathing: sharp
+cautions: [shoulder]
+mistakes:
+  - {id: block-stays-too-low, form: low}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: knee-caves-in, form: knees}
+easier: []
+harder: []
+animation:
+  file: rising-block
+  seconds: 2.8
+  angles:
+    hip: [-40, -25]
+    hip_side: [10, 35]
+    shoulder: [0, 155]
+    elbow: [70, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

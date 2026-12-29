@@ -1,0 +1,60 @@
+id: mv-1008
+slug: shrimp-squat
+name: {en: Shrimp Squat, fr: Squat crevette}
+aliases:
+  en: [Single-Leg Shrimp Squat]
+  fr: [Squat une jambe pied tenu]
+pattern: squat
+position: standing
+level: advanced
+goals: [strength, balance]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg and hold your other foot behind you.
+    - Lower yourself until the back knee touches the mat.
+    - Keep your front heel down.
+    - Push up without letting the knee fall in. Change legs after your set.
+  fr:
+    - Debout sur une jambe, tenez l'autre pied derrière vous.
+    - Descendez jusqu'à ce que le genou arrière touche le tapis.
+    - Gardez le talon avant au sol.
+    - Remontez sans laisser le genou rentrer. Changez de jambe après la série.
+breathing: lower
+cautions: [hard, knee]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: dropping-instead-of-lowering}
+easier: [skater-squat]
+harder: [dragon-squat]
+animation:
+  file: shrimp-squat
+  seconds: 4.4
+  angles:
+    knee: [20, 130]
+    hip: [10, 120]
+    ankle: [15, 50]
+    shoulder: [90, 125]
+    elbow: [15, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

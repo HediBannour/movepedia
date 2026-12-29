@@ -1,0 +1,54 @@
+# What comes next, and what has changed. Anyone with an account can vote for an idea; the number of votes informs the choice, it does not make it.
+# status: idea (not decided), planned (decided), doing (in progress), done
+ideas:
+  - id: professional-review
+    status: planned
+    title: { en: Pages reviewed by professionals, fr: Des fiches relues par des professionnels }
+    text:
+      en: No page has been reviewed by a health or sports professional yet. We are looking for physiotherapists, doctors and coaches who agree to sign what they check.
+      fr: Aucune fiche n'a encore été relue par un professionnel de santé ou du sport. Nous cherchons des kinésithérapeutes, des médecins et des entraîneurs qui acceptent de signer ce qu'ils vérifient.
+  - id: movement-without-3d
+    status: doing
+    title: { en: More movements, fr: Davantage de mouvements }
+    text:
+      en: Some pages have words only for now and wait for their animation. Thousands of other known movements still deserve a page.
+      fr: Certaines fiches n'ont pour l'instant que du texte et attendent leur animation. Des milliers d'autres mouvements connus méritent encore une page.
+  - id: other-languages
+    status: doing
+    title: { en: Spanish and other languages, fr: L'espagnol et d'autres langues }
+    text:
+      en: Spanish is drafted and waits for people who read it. A language opens when people who speak it have read its words; any language can begin.
+      fr: L'espagnol est écrit à l'état de brouillon et attend des personnes pour le relire. Une langue s'ouvre quand des personnes qui la parlent en ont relu les mots ; toute langue peut commencer.
+  - id: seniors
+    status: idea
+    title: { en: Movements for older people, fr: Des mouvements pour les personnes âgées }
+    text:
+      en: Chair exercises and fall prevention are being prepared, but stay hidden until a professional has reviewed them.
+      fr: Les exercices sur chaise et la prévention des chutes se préparent, mais restent cachés tant qu'un professionnel ne les a pas relus.
+  - id: more-bodies
+    status: doing
+    title: { en: More kinds of bodies, fr: Davantage de corps différents }
+    text:
+      en: Larger and older bodies are there for the movements that they can show well. Children, pregnant women and people who use a wheelchair wait for a professional review.
+      fr: Des corps plus ronds et plus âgés sont là, pour les mouvements qu'ils montrent bien. Les enfants, les femmes enceintes et les personnes en fauteuil roulant attendent la relecture d'un professionnel.
+  - id: propose-on-site
+    status: done
+    title: { en: Propose a page without GitHub, fr: Proposer une fiche sans GitHub }
+    text:
+      en: The page "Propose an exercise" receives your text without an account. A person reads it before anything is published.
+      fr: La page « Proposer un exercice » reçoit votre texte sans compte. Une personne le lit avant toute publication.
+  - id: compare
+    status: idea
+    title: { en: Two exercises side by side, fr: Deux exercices côte à côte }
+    text:
+      en: See two movements at the same time, at the same pace, to understand what changes.
+      fr: Voir deux mouvements en même temps, au même rythme, pour comprendre ce qui change.
+  - id: sign-language
+    status: idea
+    title: { en: Instructions in sign language, fr: Des consignes en langue des signes }
+    text:
+      en: This needs signers and reviewers in each country.
+      fr: Il faut pour cela des personnes qui signent et qui relisent dans chaque pays.
+changes:
+  - date: '2026-12-29'
+    text: { en: Movepedia opens., fr: Movepedia ouvre. }

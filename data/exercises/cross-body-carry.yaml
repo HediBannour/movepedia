@@ -1,0 +1,59 @@
+id: mv-1799
+slug: cross-body-carry
+name: {en: Cross-Body Carry, fr: "Marche, une charge en haut et une en bas"}
+aliases:
+  en: [Overhead and Suitcase Carry, Waiter and Farmer Carry, Contralateral Carry]
+  fr: []
+pattern: carry
+position: standing
+level: advanced
+goals: [strength, posture, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Press one dumbbell overhead and hold another at your side.
+    - Bring your ribs down and keep your shoulders and hips level.
+    - Walk with short, even steps.
+    - Lower the upper weight to your shoulder first, put both down and change sides.
+  fr:
+    - Montez un haltère au-dessus de la tête et tenez-en un autre le long du corps.
+    - Baissez les côtes et gardez épaules et bassin horizontaux.
+    - Marchez à petits pas réguliers.
+    - Ramenez d'abord la charge haute à l'épaule, reposez les deux et changez de côté.
+breathing: hold
+cautions: [overhead, balance]
+mistakes:
+  - {id: body-tips-to-one-side, form: side}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [overhead-carry]
+harder: []
+animation:
+  file: cross-body-carry
+  seconds: 2.8
+  angles:
+    knee: [15, 80]
+    hip: [5, 40]
+    ankle: [5, 20]
+    elbow: [10, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

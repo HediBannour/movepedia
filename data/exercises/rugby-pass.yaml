@@ -1,0 +1,61 @@
+id: mv-1434
+slug: rugby-pass
+name: {en: Rugby Pass, fr: Passe de rugby}
+aliases:
+  en: [Rugby Lateral Pass, Rugby Ball Pass]
+  fr: [Passe latérale au rugby]
+pattern: rotation
+position: standing
+level: beginner
+goals: [coordination]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the ball with both hands, knees bent, chest slightly forward.
+    - Turn your chest away from your partner and bring the ball to your hip.
+    - Swing the ball across in front of you by turning your trunk, arms long.
+    - Let go with your fingers pointing at your partner's chest.
+  fr:
+    - Tenez le ballon à deux mains, genoux pliés, buste un peu en avant.
+    - Tournez le buste à l'opposé de votre partenaire et amenez le ballon à la hanche.
+    - Faites passer le ballon devant vous en tournant le tronc, bras allongés.
+    - Lâchez-le, doigts pointés vers la poitrine de votre partenaire.
+breathing: rhythm
+cautions: [gesture, space]
+mistakes:
+  - {id: only-the-arm-works, form: arm}
+  - {id: eyes-go-to-the-floor, form: look}
+  - {id: legs-stay-too-straight, form: stiff}
+easier: []
+harder: []
+animation:
+  file: rugby-pass
+  seconds: 2.7
+  angles:
+    hip: [30, 50]
+    hip_side: [0, 35]
+    shoulder: [30, 90]
+    elbow: [5, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

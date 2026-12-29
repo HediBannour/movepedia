@@ -1,0 +1,59 @@
+id: mv-1167
+slug: standing-lat-stretch
+name: {en: Standing Lat Stretch, fr: Étirement du grand dorsal debout}
+aliases:
+  en: [One-Arm Post Lat Stretch]
+  fr: [Étirement du dos à un poteau]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [support]
+muscles:
+  - {id: lats, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Hold a fixed post with one hand at hip or chest height.
+    - Step back and push your hips away from your hand.
+    - Let your side grow long.
+    - Breathe into the stretched side, then change.
+  fr:
+    - Tenez un poteau fixe d'une main, à hauteur de hanche ou de poitrine.
+    - Reculez et éloignez les hanches de la main.
+    - Laissez le flanc s'allonger.
+    - Respirez dans le côté étiré, puis changez.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: not-far-enough-hips, form: half}
+  - {id: holding-the-breath}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: standing-lat-stretch
+  seconds: 6.4
+  angles:
+    knee: [15, 35]
+    hip: [25, 105]
+    ankle: [-10, 20]
+    shoulder: [70, 165]
+    elbow: [35, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

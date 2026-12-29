@@ -1,0 +1,57 @@
+id: mv-0813
+slug: wheelchair-propulsion
+name: {en: Wheelchair Propulsion, fr: Propulsion en fauteuil}
+aliases:
+  en: [Wheelchair Pushing]
+  fr: [Pousser son fauteuil]
+pattern: locomotion
+position: seated
+level: beginner
+goals: [endurance, daily]
+practices: []
+equipment: [wheelchair]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit tall and place your hands on the rims, a little behind the top of the wheels.
+    - Push forward with a long, smooth stroke.
+    - Let go near the front and let your hands drop below the rims.
+    - Bring them back relaxed and start again.
+  fr:
+    - Tenez-vous bien droit, mains sur les mains courantes, un peu en arrière du haut des roues.
+    - Poussez vers l'avant d'un geste long et fluide.
+    - Lâchez vers l'avant et laissez les mains passer sous les mains courantes.
+    - Ramenez-les relâchées et recommencez.
+breathing: rhythm
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: torso-follows-the-push, form: lean}
+easier: []
+harder: []
+animation:
+  file: wheelchair-propulsion
+  seconds: 1.6
+  angles:
+    hip: [95, 110]
+    shoulder: [20, 45]
+    elbow: [5, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: [sensitive]
+audience: [wheelchair]
+reviews: []
+translations: {fr: machine}

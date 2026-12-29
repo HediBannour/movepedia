@@ -1,0 +1,56 @@
+id: mv-0155
+slug: machine-back-extension
+name: {en: Machine Back Extension, fr: Extension du dos à la machine}
+aliases:
+  en: [Selectorized Seated Back Extension, Seated Back Extension Machine, Selectorized Back Extension, Back Extension Machine]
+  fr: []
+pattern: hinge
+position: seated
+level: beginner
+goals: [strength]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your hips at the back of the seat and the pad behind your shoulder blades.
+    - Tighten your belly and cross your arms.
+    - Push the pad back slowly until your trunk is upright or slightly behind.
+    - Return slowly without letting the weight drop.
+  fr:
+    - Asseyez-vous au fond du siège, coussin derrière les omoplates.
+    - Serrez le ventre et croisez les bras.
+    - Poussez lentement le coussin vers l'arrière jusqu'à ce que le buste soit droit ou à peine en arrière.
+    - Revenez lentement sans laisser tomber la charge.
+breathing: lift
+cautions: [machine, back]
+mistakes:
+  - {id: leaning-too-far-back, form: over}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: machine-back-extension
+  seconds: 3.6
+  angles:
+    hip: [70, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,52 @@
+id: mv-1625
+slug: wall-straddle-stretch
+name: {en: Wall Straddle Stretch, fr: "Étirement des adducteurs, jambes au mur"}
+aliases:
+  en: [Wall Straddle, Legs-Up-the-Wall Straddle, Wall V Stretch]
+  fr: [Jambes en V contre un mur]
+pattern: stretch
+position: supine
+level: beginner
+goals: [mobility, recovery]
+practices: []
+equipment: [mat, wall]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back with your hips close to a wall and your legs resting up against it.
+    - Let your legs slide slowly apart.
+    - Keep your knees almost straight and your lower back on the floor.
+    - Breathe and let the weight of your legs do the work. Use your hands to bring them back together.
+  fr:
+    - Allongez-vous sur le dos, fesses près d'un mur, jambes en appui contre lui.
+    - Laissez les jambes s'écarter lentement en glissant.
+    - Gardez les genoux presque tendus et le bas du dos au sol.
+    - Respirez et laissez agir le poids des jambes. Aidez-vous des mains pour les refermer.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: lower-back-arches, form: arch}
+easier: []
+harder: []
+animation:
+  file: wall-straddle-stretch
+  seconds: 7
+  angles:
+    hip_side: [5, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,55 @@
+id: mv-0029
+slug: wall-sit
+name: {en: Wall Sit, fr: Chaise contre un mur}
+aliases:
+  en: [Wall Squat, Wall Sits, Isometric Wall Sit]
+  fr: [Chaise, La chaise, Wall sit]
+pattern: squat
+position: standing
+level: beginner
+goals: [endurance, strength]
+practices: []
+equipment: [wall]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lean your whole back against a wall and walk your feet forward.
+    - Slide down until your knees and hips make about a right angle.
+    - Hold the position with your weight on your heels and your back flat on the wall.
+  fr:
+    - Appuyez tout le dos contre un mur et avancez les pieds.
+    - Glissez vers le bas jusqu'à ce que genoux et hanches forment à peu près un angle droit.
+    - Tenez la position, poids sur les talons et dos plaqué au mur.
+breathing: hold
+cautions: [hold]
+mistakes:
+  - {id: sitting-too-high, form: high}
+  - {id: back-leaves-the-wall, form: lean}
+  - {id: knees-cave-in, form: knees}
+easier: []
+harder: [weighted-wall-sit, single-leg-wall-sit]
+animation:
+  file: wall-sit
+  seconds: 4
+  angles:
+    elbow: [20, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

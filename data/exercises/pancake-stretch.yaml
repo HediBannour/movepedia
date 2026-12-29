@@ -1,0 +1,56 @@
+id: mv-0795
+slug: pancake-stretch
+name: {en: Pancake Stretch, fr: "Flexion avant assise, jambes écartées"}
+aliases:
+  en: [Straddle Stretch, Seated Straddle Fold, Upavistha Konasana]
+  fr: [Pancake, Upavistha Konasana]
+pattern: stretch
+position: seated
+level: intermediate
+goals: [mobility]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit with your legs wide apart and straight.
+    - Keep your kneecaps and toes pointing at the ceiling.
+    - Bend forward from your hips with a long back.
+    - Walk your hands forward and breathe.
+  fr:
+    - Asseyez-vous, jambes tendues et très écartées.
+    - Gardez les rotules et les orteils vers le plafond.
+    - Penchez-vous à partir des hanches, dos long.
+    - Avancez les mains et respirez.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: knees-roll-forwards, form: knees}
+easier: [bound-angle-pose, seated-straddle-side-reach, seated-straddle-hamstring-stretch]
+harder: [side-split]
+animation:
+  file: pancake-stretch
+  seconds: 6.4
+  angles:
+    hip: [90, 120]
+    shoulder: [75, 165]
+    elbow: [5, 20]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

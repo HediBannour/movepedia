@@ -1,0 +1,58 @@
+id: mv-1053
+slug: club-mill
+name: {en: Club Mill, fr: Moulinet à la massue}
+aliases:
+  en: [Indian Club Mill, Club Swinging]
+  fr: [Moulinet]
+pattern: shoulder_rotation
+position: standing
+level: intermediate
+goals: [mobility, coordination]
+practices: []
+equipment: [club]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: lats, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold a light club in one hand in front of your chest.
+    - Let it fall outwards and draw a circle in front of you.
+    - At the top, let it draw a smaller circle behind your shoulder.
+    - Keep your body still and change hands.
+  fr:
+    - Tenez une massue légère d'une main, devant la poitrine.
+    - Laissez-la tomber vers l'extérieur et tracer un cercle devant vous.
+    - En haut, laissez-la tracer un cercle plus petit derrière l'épaule.
+    - Gardez le corps immobile et changez de main.
+breathing: rhythm
+cautions: [shoulder, space]
+mistakes:
+  - {id: body-swings-to-help, form: sway}
+  - {id: lower-back-arches, form: arch}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: club-mill
+  seconds: 3.6
+  angles:
+    shoulder: [10, 125]
+    elbow: [5, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

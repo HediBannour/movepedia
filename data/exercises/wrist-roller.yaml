@@ -1,0 +1,54 @@
+id: mv-0394
+slug: wrist-roller
+name: {en: Wrist Roller, fr: Enrouleur de poignets}
+aliases:
+  en: [Forearm Roller, Rope and Plate Roller, Wrist Roller Curl]
+  fr: []
+pattern: wrist
+position: standing
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [wrist_roller, plate]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall and hold the roller in front of you with both hands, the weight hanging from the cord.
+    - Turn the roller with one hand after the other to wind up the cord.
+    - Keep your shoulders low.
+    - Unwind slowly the same way.
+  fr:
+    - Debout, tenez le rouleau devant vous à deux mains, la charge suspendue à la corde.
+    - Tournez le rouleau une main après l'autre pour enrouler la corde.
+    - Gardez les épaules basses.
+    - Déroulez lentement de la même façon.
+breathing: hold
+cautions: [comfort]
+mistakes:
+  - {id: only-half-of-the-way-wrists, form: half}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: wrist-roller
+  seconds: 5.6
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

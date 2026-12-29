@@ -1,0 +1,57 @@
+id: mv-1864
+slug: freestanding-handstand-push-up
+name: {en: Freestanding Handstand Push-Up, fr: Pompe en équilibre sans mur}
+aliases:
+  en: [Free Handstand Push-Up, Freestanding HSPU]
+  fr: [Pompe en ATR libre]
+pattern: vertical_push
+position: support
+level: advanced
+goals: [strength, balance]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: core, role: primary}
+  - {id: traps, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kick up to a handstand and find your balance.
+    - Bend your elbows slowly and lower your head a little in front of your hands, body tight.
+    - Touch the mat lightly.
+    - Push up until your arms are straight and find your balance again.
+  fr:
+    - Montez en équilibre sur les mains et stabilisez-vous.
+    - Pliez lentement les coudes et descendez la tête un peu en avant des mains, corps gainé.
+    - Effleurez le tapis.
+    - Poussez jusqu'à tendre les bras et retrouvez l'équilibre.
+breathing: lower
+cautions: [hard, headfloor]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [wall-handstand-push-up]
+harder: []
+animation:
+  file: freestanding-handstand-push-up
+  seconds: 3.6
+  angles:
+    shoulder: [115, 165]
+    elbow: [5, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

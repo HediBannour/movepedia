@@ -1,0 +1,54 @@
+id: mv-1505
+slug: weighted-wall-sit
+name: {en: Weighted Wall Sit, fr: Chaise contre un mur avec poids}
+aliases:
+  en: [Plate Wall Sit, Loaded Wall Sit]
+  fr: [Chaise lestée]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [wall, plate]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lean your whole back against a wall and walk your feet forward.
+    - Slide down until your knees and hips make about a right angle.
+    - Rest a plate or another weight on your thighs and hold it with your hands.
+    - Hold the position, your back flat on the wall; take the weight off before you stand up.
+  fr:
+    - Appuyez tout le dos contre un mur et avancez les pieds.
+    - Glissez vers le bas jusqu'à ce que genoux et hanches forment à peu près un angle droit.
+    - Posez un disque ou une autre charge sur les cuisses et tenez-le avec les mains.
+    - Tenez la position, dos plaqué au mur ; retirez la charge avant de vous relever.
+breathing: hold
+cautions: [hold]
+mistakes:
+  - {id: sitting-too-high, form: high}
+  - {id: back-leaves-the-wall, form: lean}
+  - {id: knees-cave-in, form: knees}
+easier: [wall-sit]
+harder: []
+animation:
+  file: weighted-wall-sit
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

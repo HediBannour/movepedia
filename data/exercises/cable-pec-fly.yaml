@@ -1,0 +1,55 @@
+id: mv-0258
+slug: cable-pec-fly
+name: {en: Cable Pec Fly, fr: Écarté debout aux poulies}
+aliases:
+  en: [Cable Fly, Cable Crossover, Standing Cable Crossover, Standing Cable Fly, Standing Cable Pec Fly]
+  fr: [Vis-à-vis poulie]
+pattern: chest_fly
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand between the pulleys, one foot in front of the other, a handle in each hand. Set the pulleys at chest height.
+    - Bend your elbows a little and keep that bend.
+    - Bring your hands together in front of you in a wide arc.
+    - Open slowly until you feel your chest stretch.
+  fr:
+    - Debout entre les poulies, un pied devant l'autre, une poignée dans chaque main. Réglez les poulies à hauteur de poitrine.
+    - Pliez légèrement les coudes et gardez cet angle.
+    - Ramenez les mains devant vous en un grand arc.
+    - Ouvrez lentement jusqu'à sentir la poitrine s'étirer.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: elbows-bend-into-a-press, form: bent}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [machine-pec-fly]
+harder: [dumbbell-chest-fly]
+animation:
+  file: cable-pec-fly
+  seconds: 3.4
+  angles:
+    elbow: [15, 30]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

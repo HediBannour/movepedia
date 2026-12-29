@@ -1,0 +1,59 @@
+id: mv-0673
+slug: shadow-boxing
+name: {en: Shadow Boxing, fr: Boxe dans le vide}
+aliases:
+  en: [Shadowboxing, Air Boxing, Boxing Combos]
+  fr: [Shadow boxing]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, coordination]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with one foot in front, knees soft, hands at your face.
+    - Send one straight punch and turn your hip and shoulder with it.
+    - Bring the hand straight back to your face.
+    - Change arms and keep moving on your feet.
+  fr:
+    - Un pied devant, genoux souples, mains au visage.
+    - Envoyez un coup droit en tournant la hanche et l'épaule.
+    - Ramenez aussitôt la main au visage.
+    - Changez de bras et restez mobile sur vos pieds.
+breathing: sharp
+cautions: [cardio]
+mistakes:
+  - {id: hands-drop-from-the-face, form: guard}
+  - {id: folding-over-yourself, form: slouch}
+easier: []
+harder: [punching-bag-rounds]
+animation:
+  file: shadow-boxing
+  seconds: 3.4
+  angles:
+    shoulder: [10, 90]
+    elbow: [20, 135]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

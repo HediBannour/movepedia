@@ -1,0 +1,58 @@
+id: mv-0447
+slug: neutral-grip-pull-up
+name: {en: Neutral-Grip Pull-Up, fr: "Traction, prise neutre"}
+aliases:
+  en: [Parallel-Handle Pull-Up, Parallel-Grip Pull-Up, Hammer Grip Pull-Up]
+  fr: []
+pattern: vertical_pull
+position: hanging
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: biceps, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms. Your palms face each other.
+    - Pull your shoulders down, away from your ears.
+    - Pull your chest towards the bar until your chin is above it.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Suspendez-vous à la barre, bras tendus. Les paumes sont face à face.
+    - Abaissez les épaules, loin des oreilles.
+    - Tirez la poitrine vers la barre jusqu'à passer le menton.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: chin-stays-below-the-bar, form: half}
+  - {id: legs-kick-to-help, form: kick}
+  - {id: chin-reaches-for-the-bar, form: neck}
+easier: [machine-assisted-pull-up]
+harder: [pull-ups]
+animation:
+  file: neutral-grip-pull-up
+  seconds: 3.4
+  angles:
+    shoulder: [15, 165]
+    elbow: [20, 140]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

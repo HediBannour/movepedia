@@ -1,0 +1,57 @@
+id: mv-1986
+slug: close-grip-chin-up
+name: {en: Close-Grip Chin-Up, fr: "Traction serrée, paumes vers soi"}
+aliases:
+  en: [Narrow-Grip Chin-Up, Close Underhand Pull-Up]
+  fr: [Chin-up prise serrée]
+pattern: vertical_pull
+position: hanging
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: biceps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms. Palms face you, hands almost touching.
+    - Pull your shoulders down, away from your ears.
+    - Pull your chest towards the bar until your chin is above it.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Suspendez-vous à la barre, bras tendus. Paumes vers vous, mains presque en contact.
+    - Abaissez les épaules, loin des oreilles.
+    - Tirez la poitrine vers la barre jusqu'à passer le menton.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: chin-stays-below-the-bar, form: half}
+  - {id: legs-kick-to-help, form: kick}
+  - {id: chin-reaches-for-the-bar, form: neck}
+easier: []
+harder: []
+animation:
+  file: close-grip-chin-up
+  seconds: 3.4
+  angles:
+    shoulder: [25, 165]
+    elbow: [15, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

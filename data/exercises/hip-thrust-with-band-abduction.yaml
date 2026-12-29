@@ -1,0 +1,58 @@
+id: mv-1790
+slug: hip-thrust-with-band-abduction
+name: {en: Hip Thrust with Band Abduction, fr: "Poussée de hanches, genoux écartés contre un élastique"}
+aliases:
+  en: [Banded Hip Thrust Abduction, Barbell Hip Thrust with Abduction]
+  fr: []
+pattern: hinge
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, bench, band]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on the floor with your upper back against a bench, feet flat. Place the barbell, with a pad, across the fold of your hips. A small band goes around your thighs, just above the knees.
+    - Tuck your chin and tighten your belly.
+    - Push through your heels and lift your hips until your thighs and trunk are level.
+    - At the top, press your knees apart against the band, bring them back and lower slowly.
+  fr:
+    - Asseyez-vous au sol, haut du dos contre un banc, pieds à plat. Placez la barre, avec une protection, dans le pli des hanches. Un petit élastique entoure les cuisses, juste au-dessus des genoux.
+    - Rentrez le menton et serrez le ventre.
+    - Poussez dans les talons et montez les hanches jusqu'à aligner cuisses et buste.
+    - En haut, écartez les genoux contre l'élastique, ramenez-les et redescendez lentement.
+breathing: lift
+cautions: [comfort, band]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [barbell-hip-thrust]
+harder: []
+animation:
+  file: hip-thrust-with-band-abduction
+  seconds: 5
+  angles:
+    knee: [90, 115]
+    hip: [-5, 80]
+    hip_side: [10, 35]
+    ankle: [-20, 0]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,52 @@
+id: mv-1946
+slug: decline-skullcrusher
+name: {en: Decline Skullcrusher, fr: Extension des bras sur banc décliné à la barre EZ}
+aliases:
+  en: [Decline EZ-Bar Triceps Extension, Decline Skull Crusher]
+  fr: [Skullcrusher décliné]
+pattern: elbow_extension
+position: supine
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [ez_bar, decline_bench]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock your legs on a declined bench, lie back and hold the EZ bar by its angled parts above your shoulders, arms straight.
+    - Keep your upper arms still and bend only your elbows.
+    - Lower the weight slowly towards the top of your head.
+    - Straighten your arms again.
+  fr:
+    - Calez les jambes sur un banc décliné, allongez-vous et tenez la barre EZ par ses parties coudées au-dessus des épaules, bras tendus.
+    - Gardez le haut des bras immobile et pliez seulement les coudes.
+    - Descendez lentement la charge vers le haut de la tête.
+    - Tendez de nouveau les bras.
+breathing: lower
+cautions: [elbow]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: upper-arms-move, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+easier: []
+harder: []
+animation:
+  file: decline-skullcrusher
+  seconds: 3.4
+  angles:
+    elbow: [10, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,66 @@
+id: mv-0291
+slug: cable-low-single-arm-lateral-raise
+name: {en: Cable Low Single-Arm Lateral Raise, fr: "Élévation latérale à la poulie basse, un bras"}
+aliases:
+  en: [One-Arm Cable Lateral Raise, Low Pulley Lateral Raise]
+  fr: []
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Set the pulley at its lowest point, stand sideways to it and hold the handle in the hand that is further away.
+    - Bend your elbow slightly.
+    - Lift your arm out to the side to shoulder height.
+    - Lower slowly. Change arms.
+  fr:
+    - Réglez la poulie au plus bas, placez-vous de côté et tenez la poignée de la main la plus éloignée.
+    - Pliez légèrement le coude.
+    - Levez le bras sur le côté jusqu'à hauteur d'épaule.
+    - Redescendez lentement. Changez de bras.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arm-goes-too-high, form: high}
+  - {id: elbow-bends-too-much, form: bent}
+easier: [dumbbell-lateral-raise]
+harder: [leaning-single-arm-dumbbell-lateral-raise]
+animation:
+  file: cable-low-single-arm-lateral-raise
+  seconds: 3.2
+  angles:
+    shoulder: [15, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.3389/fphys.2025.1611468
+    authors: Larsen et al.
+    title: "Dumbbell versus cable lateral raises for lateral deltoid hypertrophy: an experimental study"
+    year: 2025
+    read: abstract
+    claim:
+      en: In 24 trained people, dumbbells and the cable made the side of the shoulder grow about as much.
+      fr: Chez 24 personnes entraînées, les haltères et la poulie ont fait grossir le côté de l'épaule à peu près autant.
+    passage: both dumbbell and cable lateral raises are similarly effective for increasing lateral deltoid muscle hypertrophy in resistance-trained lifters
+    level: trial
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

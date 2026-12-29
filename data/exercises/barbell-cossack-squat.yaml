@@ -1,0 +1,58 @@
+id: mv-1501
+slug: barbell-cossack-squat
+name: {en: Barbell Cossack Squat, fr: Squat cosaque à la barre}
+aliases:
+  en: [Side-to-Side Barbell Squat, BB Cossack Squat]
+  fr: [Cossack squat à la barre]
+pattern: lunge
+position: standing
+level: advanced
+goals: [mobility, strength, balance]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your feet very wide apart. Rest a light barbell on your upper back.
+    - Shift your weight to one side and sit down deep over that leg.
+    - Keep the other leg straight, toes pointing up.
+    - Rise and go down on the other side.
+  fr:
+    - Debout, pieds très écartés. Posez une barre légère sur le haut du dos.
+    - Portez le poids d'un côté et descendez profondément sur cette jambe.
+    - Gardez l'autre jambe tendue, orteils vers le haut.
+    - Remontez et descendez de l'autre côté.
+breathing: lower
+cautions: [balance, heavy]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: not-deep-enough, form: half}
+easier: [cossack-squat]
+harder: []
+animation:
+  file: barbell-cossack-squat
+  seconds: 6.4
+  angles:
+    knee: [5, 125]
+    hip: [0, 95]
+    hip_side: [30, 65]
+    ankle: [-15, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

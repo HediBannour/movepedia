@@ -1,0 +1,58 @@
+id: mv-1477
+slug: box-squat-with-chains
+name: {en: Box Squat with Chains, fr: Squat sur caisse avec chaînes}
+aliases:
+  en: [Chain Box Squat]
+  fr: [Box squat avec chaînes]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, power]
+practices: []
+equipment: [barbell, rack, box]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand in front of a box or a bench, feet shoulder-width apart. Rest the barbell on your upper back, hands just outside your shoulders. The chains leave the floor as you rise, so the weight grows on the way up.
+    - Push your hips back and sit down slowly until you touch the box.
+    - Stay tight for a moment; do not drop or bounce.
+    - Push through your heels and stand up.
+  fr:
+    - "Debout devant une caisse ou un banc, pieds à largeur d'épaules. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules. Les chaînes quittent le sol en montant : la charge augmente vers le haut."
+    - Reculez les hanches et asseyez-vous lentement jusqu'à toucher la caisse.
+    - Gardez le corps gainé un instant, sans vous laisser tomber ni rebondir.
+    - Poussez dans les talons et relevez-vous.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: stopping-above-the-box, form: half}
+easier: []
+harder: []
+animation:
+  file: box-squat-with-chains
+  seconds: 4.6
+  angles:
+    knee: [5, 110]
+    hip: [-5, 120]
+    ankle: [10, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

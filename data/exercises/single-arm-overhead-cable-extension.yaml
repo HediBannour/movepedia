@@ -1,0 +1,54 @@
+id: mv-0380
+slug: single-arm-overhead-cable-extension
+name: {en: Single-Arm Overhead Cable Extension, fr: "Extension d'un bras au-dessus de la tête, poulie"}
+aliases:
+  en: [One-Arm Overhead Cable Extension, Unilateral Overhead Cable Extension, One-Arm Overhead Tricep Cable Extension]
+  fr: []
+pattern: elbow_extension
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your back to the pulley and hold the handle above your head with one hand, elbow pointing up.
+    - Keep your upper arm still.
+    - Lower the weight slowly behind your head.
+    - Straighten your arm again without arching your back. Change arms after your set.
+  fr:
+    - Debout, dos à la poulie, tenez la poignée d'une main au-dessus de la tête, coude vers le haut.
+    - Gardez le haut du bras immobile.
+    - Descendez lentement la charge derrière la tête.
+    - Tendez de nouveau le bras sans creuser le dos. Changez de bras après la série.
+breathing: lift
+cautions: [elbow, overhead]
+mistakes:
+  - {id: elbow-opens-to-the-side, form: wide}
+  - {id: lower-back-arches, form: arch}
+  - {id: arm-does-not-straighten, form: half}
+easier: []
+harder: []
+animation:
+  file: single-arm-overhead-cable-extension
+  seconds: 3.2
+  angles:
+    elbow: [10, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

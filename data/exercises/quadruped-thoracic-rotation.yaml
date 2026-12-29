@@ -1,0 +1,56 @@
+id: mv-0613
+slug: quadruped-thoracic-rotation
+name: {en: Quadruped Thoracic Rotation, fr: Rotation du dos à quatre pattes}
+aliases:
+  en: [Quadruped Hand-to-Head Rotation, Quadruped Rotation, Quadruped T-Spine Rotation]
+  fr: []
+pattern: rotation
+position: quadruped
+level: intermediate
+goals: [mobility, posture, warmup]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel on all fours and place one hand behind your head.
+    - Turn that elbow down towards the other arm.
+    - Then open it up towards the ceiling.
+    - Your hips stay still. Change sides.
+  fr:
+    - À quatre pattes, une main derrière la tête.
+    - Amenez ce coude vers l'autre bras.
+    - Ouvrez-le ensuite vers le plafond.
+    - Le bassin reste immobile. Changez de côté.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: chest-sinks-to-the-floor, form: slouch}
+  - {id: not-far-enough-torso, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: quadruped-thoracic-rotation
+  seconds: 5
+  angles:
+    elbow: [5, 90]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,29 @@
+---
+/** Shown when even the language of the address is unknown. */
+import '@/styles/global.css'
+import { texts } from '@/i18n/texts'
+import { ready } from '@/lib/library'
+const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Movepedia</title>
+    <link rel="icon" href={`${base}/icon.svg`} type="image/svg+xml" />
+  </head>
+  <body>
+    <main class="wrap section">
+      {ready.map((l) => (
+        <section lang={l} style="margin-bottom: 2.5rem">
+          <h1>{texts[l].lost}</h1>
+          <p style="margin-block: 1rem">{texts[l].lostText}</p>
+          <a class="button" href={`${base}/${l}/`}>{texts[l].home}</a>
+        </section>
+      ))}
+    </main>
+  </body>
+</html>

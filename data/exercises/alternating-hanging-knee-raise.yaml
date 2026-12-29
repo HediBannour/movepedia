@@ -1,0 +1,55 @@
+id: mv-2043
+slug: alternating-hanging-knee-raise
+name: {en: Alternating Hanging Knee Raise, fr: "Levée de genoux alternée, suspendu"}
+aliases:
+  en: [Alternating Hanging Knee Raises, Single-Leg Hanging Knee Raise, Hanging March]
+  fr: [Marche suspendue]
+pattern: trunk_flexion
+position: hanging
+level: beginner
+goals: [strength, coordination]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms, shoulders down.
+    - Do not swing.
+    - Lift one knee to hip height or higher; the other leg stays down.
+    - Lower it slowly, then change legs.
+  fr:
+    - Suspendez-vous à la barre, bras tendus, épaules basses.
+    - Ne vous balancez pas.
+    - Montez un genou à hauteur de hanche ou plus haut ; l'autre jambe reste en bas.
+    - Redescendez lentement, puis changez de jambe.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: knees-stay-too-low, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [hanging-knee-raises]
+animation:
+  file: alternating-hanging-knee-raise
+  seconds: 4.4
+  angles:
+    knee: [10, 110]
+    hip: [0, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

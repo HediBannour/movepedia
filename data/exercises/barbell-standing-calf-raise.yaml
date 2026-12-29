@@ -1,0 +1,52 @@
+id: mv-0876
+slug: barbell-standing-calf-raise
+name: {en: Barbell Standing Calf Raise, fr: Mollets debout avec une barre}
+aliases:
+  en: [Barbell Calf Raise]
+  fr: [Extensions des mollets à la barre]
+pattern: ankle
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: calves, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rest the barbell on your upper back and stand hip-width apart.
+    - Rise onto the balls of your feet.
+    - Pause at the top.
+    - Lower your heels slowly.
+  fr:
+    - Posez la barre sur le haut du dos, pieds à largeur de hanches.
+    - Montez sur l'avant des pieds.
+    - Marquez un temps en haut.
+    - Redescendez les talons lentement.
+breathing: lift
+cautions: [heavy]
+mistakes:
+  - {id: heels-rise-only-half-of-the-way, form: half}
+  - {id: knees-bend, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+easier: [supported-heel-raise]
+harder: []
+animation:
+  file: barbell-standing-calf-raise
+  seconds: 2.8
+  angles:
+    ankle: [-25, 10]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-1248
+slug: standing-split-pose
+name: {en: Standing Split, fr: Grand écart debout}
+aliases:
+  en: [Urdhva Prasarita Eka Padasana]
+  fr: [Écart debout]
+pattern: balance
+position: standing
+level: intermediate
+goals: [balance, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - From a standing forward fold, put your weight on one foot.
+    - Lift the other leg behind you.
+    - Keep your hands on the floor, on blocks or on your ankle.
+    - Keep both hips facing the floor. Change legs.
+  fr:
+    - Depuis la flexion avant debout, passez le poids sur un pied.
+    - Levez l'autre jambe derrière vous.
+    - Gardez les mains au sol, sur des briques ou à la cheville.
+    - Gardez les deux hanches vers le sol. Changez de jambe.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: hips-roll-open, form: open}
+  - {id: knees-bend, form: knees}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: standing-split-pose
+  seconds: 6.4
+  angles:
+    hip: [-30, 15]
+    shoulder: [135, 150]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

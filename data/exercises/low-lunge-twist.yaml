@@ -1,0 +1,57 @@
+id: mv-1591
+slug: low-lunge-twist
+name: {en: Low Lunge Twist, fr: Fente basse en torsion}
+aliases:
+  en: [Parivrtta Anjaneyasana, Revolved Low Lunge, Prayer Twist Low Lunge]
+  fr: [Parivrtta Anjaneyasana]
+pattern: rotation
+position: kneeling
+level: intermediate
+goals: [mobility, balance]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Step one foot forward and put the back knee on the mat.
+    - Bring your palms together in front of your chest and lengthen your back.
+    - Turn towards the front leg and place the opposite elbow on the outside of that thigh.
+    - Press your palms together and breathe. Come back to the middle and change sides.
+  fr:
+    - Avancez un pied et posez le genou arrière sur le tapis.
+    - Joignez les paumes devant la poitrine et allongez le dos.
+    - Tournez-vous vers la jambe avant et posez le coude opposé sur l'extérieur de cette cuisse.
+    - Pressez les paumes et respirez. Revenez au milieu et changez de côté.
+breathing: calm
+cautions: [knee, spine]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: not-far-enough-torso, form: half}
+  - {id: hips-stay-back, form: hips}
+easier: []
+harder: []
+animation:
+  file: low-lunge-twist
+  seconds: 6.4
+  angles:
+    hip: [115, 145]
+    shoulder: [20, 40]
+    elbow: [70, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

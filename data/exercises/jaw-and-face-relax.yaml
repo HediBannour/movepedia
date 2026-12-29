@@ -1,0 +1,44 @@
+id: mv-1198
+slug: jaw-and-face-relax
+name: {en: Face and Jaw Release, fr: Détente du visage et de la mâchoire}
+aliases:
+  en: [Facial Relaxation]
+  fr: [Relâchement de la mâchoire]
+pattern: mobility
+position: seated
+level: beginner
+goals: [recovery, daily]
+practices: [breathing]
+equipment: [none]
+muscles: []
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit comfortably and close your eyes.
+    - Tighten your whole face for a moment, then let it go.
+    - Let your jaw hang a little and separate your teeth.
+    - Move it slowly from side to side without forcing.
+  fr:
+    - Asseyez-vous confortablement et fermez les yeux.
+    - Contractez tout le visage un instant, puis relâchez.
+    - Laissez pendre un peu la mâchoire, dents écartées.
+    - Bougez-la lentement de côté, sans forcer.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: holding-the-breath}
+  - {id: shoulders-creep-up-to-the-ears}
+  - {id: rushing-the-reps}
+easier: []
+harder: []
+animation: null
+sources:
+  - id: movepedia
+    for: [text, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-1636
+slug: elbow-strike
+name: {en: Elbow Strike, fr: Coup de coude}
+aliases:
+  en: [Horizontal Elbow, Horizontal Elbow Strike, Sok Tat]
+  fr: [Coude horizontal]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: obliques, role: primary}
+  - {id: chest, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Start in your guard.
+    - Bend the back arm fully, hand close to your chest.
+    - Turn your back foot and hips and swing the elbow across, at shoulder height or a little higher.
+    - Keep the other hand on your cheek and come back to your guard.
+  fr:
+    - Depuis la garde.
+    - Pliez complètement le bras arrière, main près de la poitrine.
+    - Tournez le pied arrière et le bassin et faites passer le coude en travers, à hauteur d'épaule ou un peu plus haut.
+    - Gardez l'autre main à la joue et revenez en garde.
+breathing: sharp
+cautions: [strike, shoulder]
+mistakes:
+  - {id: guard-hand-drops, form: guard}
+  - {id: hips-do-not-turn, form: hips}
+  - {id: elbow-drops-below-the-shoulder, form: low}
+easier: []
+harder: []
+animation:
+  file: elbow-strike
+  seconds: 2
+  angles:
+    hip: [0, 20]
+    hip_side: [0, 20]
+    shoulder: [50, 90]
+    elbow: [125, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

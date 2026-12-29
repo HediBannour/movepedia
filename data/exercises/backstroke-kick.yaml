@@ -1,0 +1,56 @@
+id: mv-1684
+slug: backstroke-kick
+name: {en: Backstroke Kick, fr: "Battements de jambes sur le dos, dans l'eau"}
+aliases:
+  en: [Backstroke Kick Drill, Back Kick Drill, Flutter Kick on the Back]
+  fr: [Battements dorsaux]
+pattern: swim
+position: supine
+level: intermediate
+goals: [conditioning, endurance]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back in the water with both arms stretched out beyond your head.
+    - Keep your belly near the surface and look straight up.
+    - Kick from the hips with loose ankles. Your knees stay under the water.
+    - Breathe freely. The hands arrive first and protect your head from the wall.
+  fr:
+    - Allongez-vous sur le dos dans l'eau, les deux bras tendus au-delà de la tête.
+    - Gardez le ventre près de la surface et regardez droit vers le haut.
+    - Battez depuis les hanches, chevilles souples. Les genoux restent sous l'eau.
+    - Respirez librement. Les mains arrivent en premier et protègent la tête du mur.
+breathing: swim
+cautions: [water]
+mistakes:
+  - {id: hips-drop-as-if-sitting, form: sit}
+  - {id: kicking-from-the-knees, form: knees}
+easier: []
+harder: []
+animation:
+  file: backstroke-kick
+  seconds: 1.1
+  angles:
+    knee: [5, 25]
+    hip: [-5, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

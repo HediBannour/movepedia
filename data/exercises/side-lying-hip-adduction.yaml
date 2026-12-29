@@ -1,0 +1,53 @@
+id: mv-1461
+slug: side-lying-hip-adduction
+name: {en: Side-Lying Hip Adduction, fr: "Lever de la jambe du dessous, sur le côté"}
+aliases:
+  en: [Side-Lying Inner Thigh Lift, Bottom Leg Raise, Side-Lying Adduction]
+  fr: [Adduction de hanche allongé]
+pattern: hip_adduction
+position: side
+level: beginner
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side with your head on your arm. Bend the upper leg and rest it in front of you; keep the lower leg straight.
+    - Tighten your belly and keep your hips stacked.
+    - Lift the lower leg off the floor, toes pointing forward.
+    - Lower it slowly without letting it rest. Change sides.
+  fr:
+    - Allongez-vous sur le côté, tête sur le bras. Pliez la jambe du dessus et posez-la devant vous ; gardez l'autre tendue.
+    - Serrez le ventre, hanches l'une au-dessus de l'autre.
+    - Décollez du sol la jambe du dessous, orteils vers l'avant.
+    - Redescendez lentement sans la reposer. Changez de côté.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-roll-back, form: roll}
+  - {id: leg-lifts-only-a-little, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: side-lying-hip-adduction
+  seconds: 3
+  angles:
+    hip_side: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1879
+slug: overhead-pin-press
+name: {en: Overhead Pin Press, fr: Développé militaire depuis des supports}
+aliases:
+  en: [Overhead Press from Pins, Dead-Stop Overhead Press, Rack Overhead Press]
+  fr: []
+pattern: vertical_push
+position: standing
+level: advanced
+goals: [strength]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the pins of a rack so that the bar rests at about eye level. Stand under it, feet hip-width apart, hands just outside your shoulders.
+    - Tighten your belly and buttocks.
+    - Push the bar off the pins, straight up, until your arms are straight above your head.
+    - Lower it back onto the pins and let it rest before you start again.
+  fr:
+    - Réglez les supports du rack pour que la barre repose à peu près à hauteur des yeux. Placez-vous dessous, pieds à largeur de hanches, mains juste à l'extérieur des épaules.
+    - Serrez le ventre et les fessiers.
+    - Décollez la barre des supports et poussez-la à la verticale jusqu'à tendre les bras.
+    - Reposez-la sur les supports et marquez un arrêt complet avant de recommencer.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: weight-drifts-forward, form: front}
+easier: [barbell-overhead-press]
+harder: []
+animation:
+  file: overhead-pin-press
+  seconds: 3.6
+  angles:
+    shoulder: [85, 155]
+    elbow: [25, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

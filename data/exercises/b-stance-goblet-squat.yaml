@@ -1,0 +1,57 @@
+id: mv-1487
+slug: b-stance-goblet-squat
+name: {en: B-Stance Goblet Squat, fr: "Squat gobelet, un pied en appui"}
+aliases:
+  en: [Kickstand Goblet Squat, Staggered-Stance Goblet Squat]
+  fr: [Squat gobelet B-stance]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with one foot half a step behind the other, its heel lifted. Hold one dumbbell upright against your chest, both hands under the top end.
+    - Keep most of your weight on the front foot and sit down, chest up.
+    - Go as low as you can with a flat back and your front heel down.
+    - Push through the front foot to stand up; the back foot only helps you to balance. Change legs after your set.
+  fr:
+    - Debout, un pied un demi-pas derrière l'autre, talon levé. Tenez un haltère à la verticale contre la poitrine, les deux mains sous la partie haute.
+    - Gardez presque tout le poids sur le pied avant et descendez, buste droit.
+    - Descendez aussi bas que possible, dos plat et talon avant posé.
+    - Poussez avec le pied avant pour remonter ; le pied arrière n'aide qu'à l'équilibre. Changez de jambe après la série.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: front-heel-lifts, form: heels}
+  - {id: back-rounds, form: back}
+easier: [dumbbell-goblet-squat]
+harder: []
+animation:
+  file: b-stance-goblet-squat
+  seconds: 4
+  angles:
+    knee: [15, 110]
+    hip: [10, 105]
+    ankle: [5, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

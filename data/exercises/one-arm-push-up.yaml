@@ -1,0 +1,56 @@
+id: mv-0880
+slug: one-arm-push-up
+name: {en: One-Arm Push-Up, fr: Pompe à un bras}
+aliases:
+  en: [Single-Arm Push-Up]
+  fr: [Pompe unilatérale]
+pattern: horizontal_push
+position: plank
+level: advanced
+goals: [strength]
+practices: [calisthenics]
+equipment: [none]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: obliques, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Start in a plank with your feet wide apart.
+    - Place one hand under your chest and the other along your body.
+    - Lower yourself with your shoulders as level as you can.
+    - Push up without twisting. Change arms.
+  fr:
+    - Partez en planche, pieds très écartés.
+    - Placez une main sous la poitrine et l'autre bras le long du corps.
+    - Descendez en gardant les épaules le plus à l'horizontale possible.
+    - Remontez sans vous tordre. Changez de bras.
+breathing: lower
+cautions: [hard, wrist]
+mistakes:
+  - {id: body-twists-open, form: rotate}
+  - {id: hips-drop, form: sag}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [archer-push-up]
+harder: []
+animation:
+  file: one-arm-push-up
+  seconds: 3.8
+  angles:
+    elbow: [5, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

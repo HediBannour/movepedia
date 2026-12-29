@@ -1,0 +1,66 @@
+id: mv-1523
+slug: squat-jerk
+name: {en: Squat Jerk, fr: Jeté en squat}
+aliases:
+  en: [Full Squat Jerk]
+  fr: [Squat jerk]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell, rack]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rest the bar on the front of your shoulders, trunk upright.
+    - Dip a little by bending your knees.
+    - Straighten your legs fast and drive the bar up.
+    - Drop under it into a full squat with straight arms.
+    - Find your balance, then stand up with the bar over the middle of your feet.
+  fr:
+    - Barre posée sur l'avant des épaules, buste droit.
+    - Fléchissez légèrement les genoux.
+    - Tendez vite les jambes et propulsez la barre.
+    - Passez dessous en squat complet, bras tendus.
+    - Trouvez l'équilibre, puis relevez-vous, barre au-dessus du milieu des pieds.
+breathing: brace
+cautions: [heavy, technique, overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: knees-cave-in, form: knees}
+  - {id: arms-do-not-lock-out, form: lock}
+easier: [push-jerk]
+harder: []
+animation:
+  file: squat-jerk
+  seconds: 4.7
+  angles:
+    knee: [5, 135]
+    hip: [-5, 90]
+    hip_side: [5, 20]
+    ankle: [-5, 60]
+    shoulder: [40, 160]
+    elbow: [20, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

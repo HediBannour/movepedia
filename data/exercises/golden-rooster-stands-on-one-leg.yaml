@@ -1,0 +1,60 @@
+id: mv-1338
+slug: golden-rooster-stands-on-one-leg
+name: {en: Golden Rooster Stands on One Leg, fr: Le coq d'or se tient sur une patte}
+aliases:
+  en: [Jin Ji Du Li, Golden Rooster]
+  fr: [Jin ji du li]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, posture, strength]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Move your weight onto one leg, knee slightly bent.
+    - Lift the other knee and the hand on the same side together, elbow above the knee.
+    - Press the other palm down beside your hip.
+    - Hold for a breath, put the foot down slowly and change sides.
+  fr:
+    - Passez votre poids sur une jambe, genou légèrement plié.
+    - Levez ensemble l'autre genou et la main du même côté, coude au-dessus du genou.
+    - Appuyez l'autre paume vers le bas, près de la hanche.
+    - Tenez le temps d'une respiration, reposez lentement le pied et changez de côté.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: knees-stay-too-low, form: low}
+  - {id: hip-drops-to-the-side, form: hip}
+  - {id: leaning-back, form: back}
+easier: []
+harder: []
+animation:
+  file: golden-rooster-stands-on-one-leg
+  seconds: 6.4
+  angles:
+    knee: [30, 90]
+    hip: [10, 90]
+    ankle: [-15, 30]
+    shoulder: [20, 40]
+    elbow: [75, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

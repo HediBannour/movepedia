@@ -1,0 +1,61 @@
+id: mv-0977
+slug: zercher-carry
+name: {en: Zercher Carry, fr: Marche barre dans les coudes}
+aliases:
+  en: [Zercher Walk]
+  fr: [Port Zercher]
+pattern: carry
+position: standing
+level: advanced
+goals: [strength]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: core, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Take a bar from a rack in the bend of your elbows.
+    - Keep it against your body, back straight.
+    - Walk with short steps.
+    - Put the bar back in the rack, never on the floor.
+  fr:
+    - Prenez une barre sur un support, dans le creux des coudes.
+    - Gardez-la contre vous, dos droit.
+    - Marchez à petits pas.
+    - Reposez la barre sur le support, jamais au sol.
+breathing: hold
+cautions: [back, elbow]
+mistakes:
+  - {id: body-tips-to-one-side, form: side}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: leaning-back}
+  - {id: steps-are-too-long}
+easier: [front-rack-carry]
+harder: []
+animation:
+  file: zercher-carry
+  seconds: 2.8
+  angles:
+    knee: [15, 80]
+    hip: [5, 40]
+    ankle: [5, 20]
+    elbow: [80, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

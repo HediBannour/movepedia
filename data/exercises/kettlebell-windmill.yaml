@@ -1,0 +1,64 @@
+id: mv-0538
+slug: kettlebell-windmill
+name: {en: Kettlebell Windmill, fr: Moulin avec kettlebell}
+aliases:
+  en: [KB Windmill, Single-Arm Kettlebell Windmill, Overhead Kettlebell Windmill]
+  fr: [Windmill]
+pattern: hinge
+position: standing
+level: advanced
+goals: [mobility, strength, balance]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+  - {id: core, role: secondary}
+  - {id: side_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your feet apart and turned away from the weight, one arm straight overhead.
+    - Look at the weight and push your hip out under it.
+    - Slide the free hand down along the front leg.
+    - Rise by the same path. Change sides.
+  fr:
+    - Pieds écartés et tournés à l'opposé de la charge, un bras tendu vers le haut.
+    - Regardez la charge et poussez la hanche dessous.
+    - Glissez la main libre le long de la jambe avant.
+    - Remontez par le même chemin. Changez de côté.
+breathing: lower
+cautions: [technique, overhead]
+mistakes:
+  - {id: knees-bend-too-much, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: rushing-the-reps, form: tempo}
+easier: [kettlebell-halo]
+harder: [kettlebell-turkish-get-up, double-kettlebell-windmill]
+animation:
+  file: kettlebell-windmill
+  seconds: 5.2
+  angles:
+    knee: [5, 40]
+    hip: [-5, 105]
+    hip_side: [15, 70]
+    ankle: [-20, 0]
+    shoulder: [110, 180]
+    elbow: [5, 20]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

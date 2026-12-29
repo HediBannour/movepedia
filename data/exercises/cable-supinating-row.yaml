@@ -1,0 +1,60 @@
+id: mv-0426
+slug: cable-supinating-row
+name: {en: Cable Supinating Row, fr: Tirage horizontal avec rotation des mains}
+aliases:
+  en: [Supinating Cable Row, Rotating-Grip Cable Row, Pronated-to-Supinated Cable Row]
+  fr: []
+pattern: horizontal_pull
+position: seated
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your feet on the supports and your knees slightly bent. Start palms down and finish palms up.
+    - Start with straight arms.
+    - Pull the handle towards your belly and squeeze your shoulder blades together.
+    - Return slowly without rounding your back.
+  fr:
+    - Asseyez-vous droit, pieds sur les appuis, genoux légèrement pliés. Partez paumes vers le bas et finissez paumes vers le haut.
+    - Partez bras tendus.
+    - Tirez la poignée vers le ventre et serrez les omoplates.
+    - Revenez lentement sans arrondir le dos.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: leaning-far-back, form: swing}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: cable-supinating-row
+  seconds: 3.2
+  angles:
+    shoulder: [10, 80]
+    elbow: [25, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

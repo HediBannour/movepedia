@@ -1,0 +1,62 @@
+id: mv-1416
+slug: football-dribbling
+name: {en: Football Dribbling, fr: Conduite de balle au football}
+aliases:
+  en: [Soccer Dribbling, Running with the Ball, Soccer Ball Dribble]
+  fr: [Dribble au football]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [coordination, conditioning]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Run with small steps, knees bent, body slightly forward.
+    - Push the ball lightly with the front or the outside of your foot.
+    - Keep it close, less than one stride ahead of you.
+    - Look up often and open your arms for balance.
+  fr:
+    - Courez à petits pas, genoux pliés, corps légèrement en avant.
+    - Poussez doucement le ballon avec l'avant ou l'extérieur du pied.
+    - Gardez-le tout près, à moins d'une foulée devant vous.
+    - Relevez souvent les yeux et ouvrez les bras pour l'équilibre.
+breathing: rhythm
+cautions: [space]
+mistakes:
+  - {id: standing-too-tall, form: tall}
+  - {id: ball-runs-too-far-ahead, form: far}
+  - {id: steps-are-too-long, form: long}
+easier: []
+harder: []
+animation:
+  file: football-dribbling
+  seconds: 0.9
+  angles:
+    knee: [40, 115]
+    hip: [20, 70]
+    ankle: [5, 35]
+    shoulder: [10, 45]
+    elbow: [55, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

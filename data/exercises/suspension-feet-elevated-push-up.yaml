@@ -1,0 +1,58 @@
+id: mv-0589
+slug: suspension-feet-elevated-push-up
+name: {en: Suspension Feet-Elevated Push-Up, fr: "Pompe, pieds dans les sangles"}
+aliases:
+  en: [Suspension Strap Push-Up, Suspended Push-Up, Suspended Feet-Elevated Push-Up]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: advanced
+goals: [strength, muscle, endurance]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Put your feet in the straps and place your hands on the floor, a little wider than your shoulders.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor.
+    - Push the floor away until your arms are straight.
+  fr:
+    - Glissez les pieds dans les sangles et posez les mains au sol, un peu plus écartées que les épaules.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol.
+    - Repoussez le sol jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist, strap]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: hips-are-too-high, form: pike}
+easier: [suspension-chest-press]
+harder: [suspension-atomic-push-up]
+animation:
+  file: suspension-feet-elevated-push-up
+  seconds: 3
+  angles:
+    shoulder: [35, 80]
+    elbow: [5, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

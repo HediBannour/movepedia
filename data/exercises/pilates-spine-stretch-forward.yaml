@@ -1,0 +1,54 @@
+id: mv-0747
+slug: pilates-spine-stretch-forward
+name: {en: Pilates Spine Stretch Forward, fr: Étirement du dos vers l'avant (Pilates)}
+aliases:
+  en: [Spine Stretch Forward]
+  fr: [Spine stretch]
+pattern: stretch
+position: seated
+level: beginner
+goals: [mobility, posture]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your legs straight and a little wider than your hips.
+    - Stretch your arms forward at shoulder height.
+    - Breathe out and round your back forward from the head, as if over a ball.
+    - Breathe in and stack your back up again.
+  fr:
+    - Asseyez-vous bien droit, jambes tendues, un peu plus larges que les hanches.
+    - Tendez les bras devant, à hauteur d'épaules.
+    - Soufflez et arrondissez le dos depuis la tête, comme au-dessus d'un ballon.
+    - Inspirez et redressez le dos petit à petit.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: bending-from-the-hips, form: hips}
+  - {id: knees-bend, form: knees}
+easier: []
+harder: [pilates-roll-up]
+animation:
+  file: pilates-spine-stretch-forward
+  seconds: 4.8
+  angles:
+    shoulder: [85, 140]
+    spine: [0, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,60 @@
+id: mv-1237
+slug: side-crow-pose
+name: {en: Side Crow Pose, fr: Posture du corbeau de côté}
+aliases:
+  en: [Parsva Bakasana, Twisted Crow]
+  fr: [Parsva Bakasana]
+pattern: balance
+position: support
+level: advanced
+goals: [balance, strength]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: primary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Squat down and turn your chest to one side.
+    - Place both hands on the floor beside your thigh.
+    - Bend your elbows into a shelf and lean your thigh on your upper arm.
+    - Move your weight forward until your feet lift. Come down gently, then change sides.
+  fr:
+    - Accroupissez-vous et tournez la poitrine d'un côté.
+    - Posez les deux mains au sol, à côté de la cuisse.
+    - Pliez les coudes et posez la cuisse sur l'arrière du bras.
+    - Avancez le poids jusqu'à décoller les pieds. Redescendez en douceur, puis changez de côté.
+breathing: hold
+cautions: [hard, wrist]
+mistakes:
+  - {id: head-drops-forward, form: neck}
+  - {id: hips-stay-too-low, form: half}
+  - {id: elbows-spread-apart}
+  - {id: holding-the-breath}
+easier: [crow-pose]
+harder: []
+animation:
+  file: side-crow-pose
+  seconds: 6.4
+  angles:
+    knee: [140, 160]
+    hip: [155, 175]
+    hip_side: [0, 20]
+    shoulder: [50, 70]
+    elbow: [40, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

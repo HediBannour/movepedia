@@ -1,0 +1,58 @@
+id: mv-1389
+slug: hip-drop
+name: {en: Hip Drop, fr: Chute de hanche}
+aliases:
+  en: [Belly Dance Hip Drop, Hip Lift and Drop]
+  fr: [Hip drop (danse orientale)]
+pattern: lateral_trunk
+position: standing
+level: beginner
+goals: [coordination, mobility]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Put your weight on one leg and rest the ball of the other foot beside it.
+    - Lift the hip of the free leg.
+    - Let it drop sharply on the beat.
+    - Keep your shoulders and the standing leg still. Change sides.
+  fr:
+    - Placez votre poids sur une jambe et posez l'avant de l'autre pied à côté.
+    - Montez la hanche de la jambe libre.
+    - Laissez-la tomber nettement sur le temps.
+    - Gardez les épaules et la jambe d'appui immobiles. Changez de côté.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-move-with-the-hips, form: chest}
+  - {id: knees-stay-locked, form: stiff}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: hip-drop
+  seconds: 1.2
+  angles:
+    knee: [50, 70]
+    hip: [35, 50]
+    hip_side: [0, 20]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

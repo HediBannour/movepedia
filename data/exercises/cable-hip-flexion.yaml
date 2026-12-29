@@ -1,0 +1,57 @@
+id: mv-1114
+slug: cable-hip-flexion
+name: {en: Cable Knee Drive, fr: Montée de genou à la poulie}
+aliases:
+  en: [Cable Hip Flexion, Standing Cable Knee Raise]
+  fr: [Flexion de hanche à la poulie]
+pattern: trunk_flexion
+position: standing
+level: beginner
+goals: [strength]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Turn your back to the low pulley with the cuff on one ankle.
+    - Hold a support and stand tall.
+    - Lift your knee to hip height.
+    - Lower it slowly against the pull. Change legs after your set.
+  fr:
+    - Dos à la poulie basse, la sangle à une cheville.
+    - Tenez-vous à un appui, le corps droit.
+    - Montez le genou à hauteur de hanche.
+    - Redescendez lentement en résistant. Changez de jambe après la série.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: leaning-back-to-help, form: swing}
+  - {id: knees-stay-too-low, form: half}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: hips-turn-with-the-leg}
+easier: []
+harder: []
+animation:
+  file: cable-hip-flexion
+  seconds: 3
+  angles:
+    knee: [30, 90]
+    hip: [0, 90]
+    ankle: [-5, 10]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

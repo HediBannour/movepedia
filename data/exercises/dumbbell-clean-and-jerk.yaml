@@ -1,0 +1,68 @@
+id: mv-0939
+slug: dumbbell-clean-and-jerk
+name: {en: Dumbbell Clean and Jerk, fr: Épaulé-jeté aux haltères}
+aliases:
+  en: [DB Clean and Jerk]
+  fr: [Épaulé-jeté haltères]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, conditioning]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lift two dumbbells from the floor to your shoulders in one movement.
+    - Dip a little by bending your knees.
+    - Drive up with your legs and straighten your arms overhead.
+    - Stand still, then bring the weights back to your shoulders and to the floor.
+  fr:
+    - Montez deux haltères du sol aux épaules d'un seul geste.
+    - Fléchissez légèrement les genoux.
+    - Poussez avec les jambes et tendez les bras au-dessus de la tête.
+    - Stabilisez-vous, puis ramenez les haltères aux épaules et au sol.
+breathing: brace
+cautions: [technique, overhead]
+mistakes:
+  - {id: arms-pull-too-early, form: arms}
+  - {id: back-rounds, form: back}
+  - {id: catching-with-stiff-legs, form: stiff}
+  - {id: arms-do-not-straighten}
+easier: [dumbbell-hang-clean]
+harder: []
+animation:
+  file: dumbbell-clean-and-jerk
+  seconds: 5.5
+  angles:
+    knee: [5, 125]
+    hip: [-5, 160]
+    hip_side: [5, 20]
+    ankle: [-10, 35]
+    shoulder: [20, 170]
+    elbow: [15, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

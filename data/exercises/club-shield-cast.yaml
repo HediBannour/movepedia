@@ -1,0 +1,60 @@
+id: mv-1054
+slug: club-shield-cast
+name: {en: Shield Cast, fr: Passage de massue derrière la tête}
+aliases:
+  en: [Club Shield Cast]
+  fr: [Shield cast]
+pattern: shoulder_rotation
+position: standing
+level: intermediate
+goals: [mobility, strength]
+practices: []
+equipment: [club]
+muscles:
+  - {id: lats, role: primary}
+  - {id: triceps, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold a light club upright in one hand, elbow bent.
+    - Pass it around your head, close to your neck, and let it hang behind you.
+    - Pull your elbow down to bring it back in front.
+    - Pause, then start again. Change arms after your set.
+  fr:
+    - Tenez une massue légère à la verticale d'une main, coude plié.
+    - Passez-la autour de la tête, près de la nuque, et laissez-la pendre derrière vous.
+    - Tirez le coude vers le bas pour la ramener devant.
+    - Marquez une pause, puis recommencez. Changez de bras après la série.
+breathing: rhythm
+cautions: [shoulder, space]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: head-drops-forward, form: nod}
+  - {id: speed-without-control, form: tempo}
+  - {id: elbow-opens-to-the-side}
+easier: []
+harder: []
+animation:
+  file: club-shield-cast
+  seconds: 3.8
+  angles:
+    shoulder: [20, 160]
+    elbow: [85, 155]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

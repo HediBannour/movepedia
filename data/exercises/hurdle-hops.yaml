@@ -1,0 +1,62 @@
+id: mv-1066
+slug: hurdle-hops
+name: {en: Hurdle Hops, fr: Sauts de haies pieds joints}
+aliases:
+  en: [Two-Foot Hurdle Jump]
+  fr: [Bonds par-dessus les haies]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: []
+equipment: [hurdles]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Line up a few low hurdles, one big step apart.
+    - Jump over the first one with both feet.
+    - Rebound at once over the next.
+    - Keep your chest up and your landings quiet.
+  fr:
+    - Alignez quelques petites haies, à un grand pas l'une de l'autre.
+    - Sautez la première à pieds joints.
+    - Rebondissez aussitôt par-dessus la suivante.
+    - Gardez la poitrine haute et des réceptions silencieuses.
+breathing: sharp
+cautions: [impact, space]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+  - {id: looking-at-the-feet}
+easier: [vertical-jump]
+harder: [depth-jump]
+animation:
+  file: hurdle-hops
+  seconds: 1
+  angles:
+    knee: [5, 75]
+    hip: [0, 60]
+    ankle: [-15, 40]
+    shoulder: [15, 110]
+    elbow: [15, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,60 @@
+id: mv-1662
+slug: power-skip-for-height
+name: {en: Power Skip for Height, fr: Sautillés explosifs en hauteur}
+aliases:
+  en: [Power Skip, High Skips, Power Skips for Height]
+  fr: [Power skip]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Skip forward at an easy pace to find your rhythm.
+    - On each hop, drive one knee and the opposite arm up.
+    - Push off as high as you can.
+    - Land softly on the front of your foot and go straight into the next one.
+  fr:
+    - Avancez en sautillant doucement pour trouver le rythme.
+    - À chaque sautillement, lancez un genou et le bras opposé vers le haut.
+    - Poussez pour monter le plus haut possible.
+    - Retombez en souplesse sur l'avant du pied et enchaînez.
+breathing: sharp
+cautions: [impact, space]
+mistakes:
+  - {id: knees-stay-too-low, form: low}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: torso-leans-forward, form: forward}
+easier: [skipping]
+harder: []
+animation:
+  file: power-skip-for-height
+  seconds: 1.6
+  angles:
+    knee: [50, 105]
+    hip: [30, 100]
+    ankle: [5, 25]
+    shoulder: [15, 160]
+    elbow: [40, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

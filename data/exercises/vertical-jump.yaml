@@ -1,0 +1,71 @@
+id: mv-0541
+slug: vertical-jump
+name: {en: Vertical Jump, fr: Saut vertical}
+aliases:
+  en: [Standing Vertical Leap, Countermovement Vertical Jump]
+  fr: []
+pattern: jump
+position: standing
+level: beginner
+goals: [power, conditioning]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart.
+    - Bend your knees and swing your arms back.
+    - Jump and stretch your whole body.
+    - Land softly on your whole foot with bent knees.
+  fr:
+    - Debout, pieds à largeur de hanches.
+    - Pliez les genoux et lancez les bras en arrière.
+    - Sautez en étirant tout le corps.
+    - Réceptionnez-vous en souplesse, genoux pliés.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [snap-down-landing]
+harder: [box-jump, hurdle-hops, single-leg-vertical-jump]
+animation:
+  file: vertical-jump
+  seconds: 2.9
+  angles:
+    knee: [5, 95]
+    hip: [-5, 95]
+    ankle: [-25, 35]
+    shoulder: [10, 135]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1136/bjsm.2007.035113
+    authors: Markovic
+    title: Does plyometric training improve vertical jump height? A meta-analytical review
+    year: 2007
+    read: abstract
+    claim:
+      en: In healthy people, training with jumps improves the height of the jump. The studies tested programmes, not one jump alone.
+      fr: Chez des personnes en bonne santé, s'entraîner avec des sauts améliore la hauteur de saut. Les études portaient sur des programmes, pas sur un seul saut.
+    passage: PT provides a statistically significant and practically relevant improvement in vertical jump height
+    level: meta-analysis
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

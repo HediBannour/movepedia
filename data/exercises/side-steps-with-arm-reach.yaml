@@ -1,0 +1,58 @@
+id: mv-0904
+slug: side-steps-with-arm-reach
+name: {en: Side Steps with Arm Reach, fr: "Pas de côté, bras tendus"}
+aliases:
+  en: [Step Touch with Arms, Side Step Reach, Low-Impact Jack]
+  fr: [Pas chassés doux, Jumping jack sans saut]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [warmup, conditioning]
+practices: []
+equipment: [none]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: calves, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall with your arms by your sides.
+    - Step to one side and raise your arms to shoulder height.
+    - Bring your feet together and lower your arms.
+    - Go to the other side at an easy pace.
+  fr:
+    - Debout, bras le long du corps.
+    - Faites un pas de côté en levant les bras à hauteur d'épaules.
+    - Ramenez les pieds et baissez les bras.
+    - Repartez de l'autre côté, à un rythme tranquille.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: [jumping-jack]
+animation:
+  file: side-steps-with-arm-reach
+  seconds: 2.8
+  angles:
+    knee: [5, 45]
+    hip: [5, 25]
+    hip_side: [5, 20]
+    ankle: [5, 25]
+    shoulder: [15, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

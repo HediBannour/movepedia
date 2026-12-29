@@ -1,0 +1,54 @@
+id: mv-0709
+slug: cobra-pose
+name: {en: Cobra Pose, fr: Posture du cobra}
+aliases:
+  en: [Bhujangasana]
+  fr: [Bhujangasana]
+pattern: trunk_extension
+position: prone
+level: beginner
+goals: [mobility, posture]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your stomach with your hands under your shoulders.
+    - Press the tops of your feet into the floor.
+    - Lift your chest with your back more than with your arms.
+    - Keep your elbows close and your hips down, and breathe.
+  fr:
+    - Allongez-vous sur le ventre, mains sous les épaules.
+    - Appuyez le dessus des pieds dans le sol.
+    - Montez la poitrine avec le dos plus qu'avec les bras.
+    - Gardez les coudes près du corps et le bassin au sol, et respirez.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: head-is-thrown-back, form: neck}
+easier: []
+harder: [upward-facing-dog, camel-pose, seal-pose]
+animation:
+  file: cobra-pose
+  seconds: 6.4
+  angles:
+    elbow: [95, 130]
+    spine: [5, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

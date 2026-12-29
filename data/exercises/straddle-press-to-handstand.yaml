@@ -1,0 +1,60 @@
+id: mv-1424
+slug: straddle-press-to-handstand
+name: {en: Straddle Press to Handstand, fr: "Montée en équilibre en force, jambes écartées"}
+aliases:
+  en: [Straddle Press, Press Handstand, Press to Handstand]
+  fr: [Press handstand, Montée à l'équilibre en force]
+pattern: vertical_push
+position: support
+level: advanced
+goals: [strength, mobility, balance]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: triceps, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: traps, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet wide apart and put your hands on the floor in front of you, shoulder-width apart.
+    - Lean your shoulders past your hands and pull your hips up over them until your feet become light.
+    - Lift your straight legs out to the sides, without jumping.
+    - Bring them together at the top, push the floor away and hold.
+  fr:
+    - Debout, pieds très écartés, posez les mains au sol devant vous, à largeur d'épaules.
+    - Avancez les épaules au-delà des mains et montez les hanches au-dessus, jusqu'à ce que les pieds deviennent légers.
+    - Montez les jambes tendues par les côtés, sans sauter.
+    - Joignez-les en haut, repoussez le sol et tenez.
+breathing: lift
+cautions: [hard, wrist]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: pushing-off-with-a-jump, form: jump}
+  - {id: shoulders-sink, form: sink}
+easier: []
+harder: []
+animation:
+  file: straddle-press-to-handstand
+  seconds: 6
+  angles:
+    hip: [-45, 120]
+    hip_side: [0, 80]
+    shoulder: [120, 165]
+    spine: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

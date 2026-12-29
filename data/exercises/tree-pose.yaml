@@ -1,0 +1,58 @@
+id: mv-0690
+slug: tree-pose
+name: {en: Tree Pose, fr: Posture de l'arbre}
+aliases:
+  en: [Vrksasana]
+  fr: [Vrksasana]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, posture]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand tall and put your weight on one foot.
+    - Place the other foot on your calf or inner thigh, never on the knee.
+    - Bring your palms together and look at a fixed point.
+    - Hold, breathe, then change legs.
+  fr:
+    - Tenez-vous droit et passez le poids sur un pied.
+    - Posez l'autre pied sur le mollet ou l'intérieur de la cuisse, jamais sur le genou.
+    - Joignez les paumes et fixez un point devant vous.
+    - Tenez, respirez, puis changez de jambe.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: hip-drops-to-the-side, form: side}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [mountain-pose]
+harder: [eagle-pose, dancer-pose]
+animation:
+  file: tree-pose
+  seconds: 6.4
+  angles:
+    knee: [30, 80]
+    hip_side: [5, 35]
+    ankle: [-40, 0]
+    shoulder: [25, 175]
+    elbow: [10, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

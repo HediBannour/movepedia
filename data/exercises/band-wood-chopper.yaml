@@ -1,0 +1,61 @@
+id: mv-0510
+slug: band-wood-chopper
+name: {en: Band Wood Chopper, fr: Rotation du bûcheron avec élastique}
+aliases:
+  en: [Banded Wood Chopper, Band Woodchopper, Resistance Band Wood Chop, Standing Band Chop]
+  fr: [Wood chop]
+pattern: rotation
+position: standing
+level: beginner
+goals: [strength, power]
+practices: []
+equipment: [band]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand sideways to the anchor with your feet wide apart and hold the handle with both hands. Fix the band high and finish beside the opposite hip.
+    - Keep your arms almost straight.
+    - Turn your hips and trunk together and move the handle across your body.
+    - Return slowly. Change sides.
+  fr:
+    - De côté par rapport à l'attache, pieds écartés, tenez la poignée à deux mains. Fixez l'élastique en hauteur et finissez près de la hanche opposée.
+    - Gardez les bras presque tendus.
+    - Tournez ensemble les hanches et le buste et faites passer la poignée devant vous.
+    - Revenez lentement. Changez de côté.
+breathing: lift
+cautions: [back, band]
+mistakes:
+  - {id: only-the-arms-move, form: arms}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: band-wood-chopper
+  seconds: 3.2
+  angles:
+    knee: [30, 65]
+    hip: [10, 35]
+    ankle: [15, 30]
+    shoulder: [35, 105]
+    elbow: [45, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

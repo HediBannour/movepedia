@@ -1,0 +1,57 @@
+id: mv-1574
+slug: battle-rope-uppercut-waves
+name: {en: Battle Rope Uppercut Waves, fr: Vagues en uppercut aux cordes}
+aliases:
+  en: [Uppercut Battle Ropes, Underhand Rope Waves, Reverse-Grip Battle Ropes]
+  fr: [Uppercuts à la battle rope]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance, power]
+practices: []
+equipment: [battle_ropes]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: forearms, role: primary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet apart, knees bent, one end of the rope in each hand, palms facing up.
+    - Punch one hand upwards, then the other, elbows bent.
+    - Send even waves to the anchor.
+    - Keep your trunk still and your back flat.
+  fr:
+    - Pieds écartés, genoux pliés, un bout de corde dans chaque main, paumes vers le haut.
+    - Montez une main comme un uppercut, puis l'autre, coudes pliés.
+    - Envoyez des vagues régulières jusqu'à l'attache.
+    - Gardez le buste stable et le dos plat.
+breathing: rhythm
+cautions: [cardio, back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: legs-stay-too-straight, form: stiff}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: battle-rope-uppercut-waves
+  seconds: 0.7
+  angles:
+    shoulder: [35, 50]
+    elbow: [15, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

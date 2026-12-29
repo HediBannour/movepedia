@@ -1,0 +1,58 @@
+id: mv-1142
+slug: smith-machine-good-morning
+name: {en: Smith Machine Good Morning, fr: Good morning à la barre guidée}
+aliases:
+  en: [Guided Bar Good Morning]
+  fr: [Flexion de buste à la barre guidée]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [smith_machine]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with a light bar on your upper back, feet slightly forward.
+    - Unlock your knees and push your hips back.
+    - Lean forward until the back of your thighs stretches.
+    - Stand up by bringing your hips forward.
+  fr:
+    - Debout, une barre légère sur le haut du dos, pieds légèrement avancés.
+    - Déverrouillez les genoux et reculez les hanches.
+    - Penchez-vous jusqu'à étirer l'arrière des cuisses.
+    - Redressez-vous en avançant les hanches.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: rushing-the-reps}
+easier: []
+harder: []
+animation:
+  file: smith-machine-good-morning
+  seconds: 4
+  angles:
+    knee: [5, 30]
+    hip: [0, 80]
+    ankle: [-20, 10]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,60 @@
+id: mv-1091
+slug: falling-start
+name: {en: Falling Start, fr: Départ en chute avant}
+aliases:
+  en: [Fall-Forward Start, Lean-Fall-Run]
+  fr: [Départ tombé]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [power, coordination]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet together.
+    - Lean forward in one piece until you are about to fall.
+    - Take a quick step and sprint a short distance.
+    - Slow down gradually.
+  fr:
+    - Debout, bien droit, pieds joints.
+    - Penchez-vous d'un seul bloc jusqu'au point de tomber.
+    - Faites un pas vif et sprintez sur une courte distance.
+    - Ralentissez progressivement.
+breathing: sharp
+cautions: [space]
+mistakes:
+  - {id: body-bends-at-the-hips, form: fold}
+  - {id: torso-comes-up-too-early, form: up}
+  - {id: steps-are-too-long, form: long}
+easier: []
+harder: []
+animation:
+  file: falling-start
+  seconds: 4.4
+  angles:
+    knee: [10, 105]
+    hip: [-10, 85]
+    ankle: [0, 45]
+    shoulder: [10, 85]
+    elbow: [15, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

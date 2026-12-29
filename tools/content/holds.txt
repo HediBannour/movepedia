@@ -1,0 +1,47 @@
+none ||
+bb-back | Rest the barbell on your upper back, hands just outside your shoulders. | Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules.
+bb-front | Rest the barbell on the front of your shoulders, elbows high. | Posez la barre sur l'avant des épaules, coudes hauts.
+bb-zercher | Hold the barbell in the bend of your elbows, close to your body. | Tenez la barre au creux des coudes, près du corps.
+bb-behind | Stand in front of the barbell and hold it behind your legs, arms straight. | Placez-vous devant la barre et tenez-la derrière les jambes, bras tendus.
+bb-hands | Hold the barbell in front of your thighs, hands about shoulder-width apart. | Tenez la barre devant les cuisses, mains à peu près à largeur d'épaules.
+bb-under | Hold the barbell in front of your thighs, palms facing forward, hands shoulder-width apart. | Tenez la barre devant les cuisses, paumes vers l'avant, mains à largeur d'épaules.
+bb-over | Hold the barbell in front of your thighs, palms facing you. | Tenez la barre devant les cuisses, paumes vers vous.
+bb-narrow | Hold the barbell with your hands closer than shoulder width. | Tenez la barre mains plus serrées que les épaules.
+bb-wide | Hold the barbell with your hands wider than your shoulders. | Tenez la barre mains plus écartées que les épaules.
+bb-reverse | Hold the barbell with your palms facing your feet. | Tenez la barre paumes tournées vers les pieds.
+bb-hip | Place the barbell, with a pad, across the fold of your hips. | Placez la barre, avec une protection, dans le pli des hanches.
+ez | Hold the EZ bar on its angled parts, wrists relaxed. | Tenez la barre EZ sur ses parties inclinées, poignets relâchés.
+ez-over | Hold the EZ bar palms down, on its angled parts. | Tenez la barre EZ paumes vers le bas, sur ses parties inclinées.
+trap | Stand inside the trap bar and grip the side handles. | Placez-vous dans la barre hexagonale et saisissez les poignées latérales.
+db-sides | Hold a dumbbell in each hand at your sides, palms facing in. | Tenez un haltère dans chaque main, le long du corps, paumes vers l'intérieur.
+db-front | Hold a dumbbell in each hand in front of your thighs. | Tenez un haltère dans chaque main, devant les cuisses.
+db-shoulders | Hold a dumbbell in each hand at shoulder height. | Tenez un haltère dans chaque main à hauteur d'épaules.
+db-neutral | Hold a dumbbell in each hand at shoulder height, palms facing each other. | Tenez un haltère dans chaque main à hauteur d'épaules, paumes face à face.
+db-goblet | Hold one dumbbell upright against your chest, both hands under the top end. | Tenez un haltère à la verticale contre la poitrine, les deux mains sous la partie haute.
+db-one | Hold a dumbbell in one hand; rest the other hand on your hip. | Tenez un haltère d'une main ; posez l'autre main sur la hanche.
+db-opposite | Hold a dumbbell in the hand opposite your standing leg. | Tenez un haltère dans la main opposée à la jambe d'appui.
+db-hip | Hold a dumbbell across the fold of your hips. | Tenez un haltère posé dans le pli des hanches.
+db-over | Hold a dumbbell in each hand above your shoulders, palms facing your feet. | Tenez un haltère dans chaque main au-dessus des épaules, paumes vers les pieds.
+db-over-in | Hold a dumbbell in each hand above your shoulders, palms facing each other. | Tenez un haltère dans chaque main au-dessus des épaules, paumes face à face.
+db-both | Hold one dumbbell with both hands. | Tenez un haltère à deux mains.
+db-chest | Hold a dumbbell against your chest. | Tenez un haltère contre la poitrine.
+kb-goblet | Hold a kettlebell by its sides against your chest. | Tenez un kettlebell par les côtés, contre la poitrine.
+kb-sides | Hold a kettlebell in each hand at your sides. | Tenez un kettlebell dans chaque main, le long du corps.
+kb-rack | Hold a kettlebell in each hand at shoulder height, resting on your forearms. | Tenez un kettlebell dans chaque main à hauteur d'épaules, posé sur l'avant-bras.
+kb-rack-one | Hold a kettlebell in one hand at shoulder height, resting on your forearm. | Tenez un kettlebell d'une main à hauteur d'épaule, posé sur l'avant-bras.
+kb-hands | Hold a kettlebell with both hands in front of your thighs. | Tenez un kettlebell à deux mains devant les cuisses.
+kb-over | Hold a kettlebell in each hand above your shoulders. | Tenez un kettlebell dans chaque main au-dessus des épaules.
+kb-hip | Hold a kettlebell across the fold of your hips. | Tenez un kettlebell posé dans le pli des hanches.
+kb-one | Hold a kettlebell in one hand, arm straight. | Tenez un kettlebell d'une main, bras tendu.
+plate | Hold a weight plate with both hands against your chest. | Tenez un disque à deux mains contre la poitrine.
+plate-front | Hold a weight plate by its sides in front of your thighs. | Tenez un disque par les côtés, devant les cuisses.
+smith-back | Set the guided bar on your upper back and unlock it. | Placez la barre guidée sur le haut du dos et déverrouillez-la.
+smith-front | Set the guided bar on the front of your shoulders and unlock it. | Placez la barre guidée sur l'avant des épaules et déverrouillez-la.
+smith | Grip the guided bar and unlock it. | Saisissez la barre guidée et déverrouillez-la.
+band-feet | Stand on the band and hold its ends. | Placez-vous debout sur l'élastique et tenez ses extrémités.
+band-anchor | Fix the band firmly in front of you and check the anchor. | Fixez solidement l'élastique devant vous et vérifiez l'attache.
+band-high | Fix the band firmly above head height and check the anchor. | Fixez solidement l'élastique au-dessus de la tête et vérifiez l'attache.
+cable-low | Set the pulley at its lowest point. | Réglez la poulie au plus bas.
+cable-mid | Set the pulley at chest height. | Réglez la poulie à hauteur de poitrine.
+cable-high | Set the pulley above head height. | Réglez la poulie au-dessus de la tête.
+backpack | Load a backpack and hold it by its straps with both hands. | Chargez un sac à dos et tenez-le par les bretelles à deux mains.

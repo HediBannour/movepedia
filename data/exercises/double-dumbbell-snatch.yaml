@@ -1,0 +1,64 @@
+id: mv-1529
+slug: double-dumbbell-snatch
+name: {en: Double Dumbbell Snatch, fr: Arraché avec deux haltères}
+aliases:
+  en: [Two-Dumbbell Snatch, Dual Dumbbell Snatch]
+  fr: []
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, conditioning]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: traps, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand over two dumbbells with a flat back and straight arms.
+    - Stand up fast and keep the weights close to your body.
+    - Pull your elbows high and punch your hands up.
+    - Catch the weights overhead with straight arms, bring them to your shoulders, then lower them.
+  fr:
+    - Au-dessus de deux haltères, dos plat, bras tendus.
+    - Redressez-vous vite en gardant les charges près du corps.
+    - Montez les coudes et poussez les mains vers le haut.
+    - Recevez les charges au-dessus de la tête, bras tendus, ramenez-les aux épaules, puis redescendez.
+breathing: brace
+cautions: [technique, overhead]
+mistakes:
+  - {id: arms-pull-too-early, form: arms}
+  - {id: back-rounds, form: back}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: [single-arm-dumbbell-snatch]
+harder: []
+animation:
+  file: double-dumbbell-snatch
+  seconds: 3.6
+  angles:
+    knee: [5, 110]
+    hip: [-5, 155]
+    ankle: [-15, 30]
+    shoulder: [35, 170]
+    elbow: [20, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

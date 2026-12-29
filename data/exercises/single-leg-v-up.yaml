@@ -1,0 +1,56 @@
+id: mv-2009
+slug: single-leg-v-up
+name: {en: Single-Leg V-Up, fr: "Fermeture en V, une jambe"}
+aliases:
+  en: [Single-Leg V-Ups, Alternating V-Up, Half V-Up]
+  fr: [V-up une jambe]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your back, arms stretched behind your head, legs straight.
+    - Lift one straight leg and your trunk at the same time; the other leg stays down.
+    - Reach for the lifted foot.
+    - Lower everything slowly, then change legs.
+  fr:
+    - Allongez-vous sur le dos, bras tendus derrière la tête, jambes tendues.
+    - Montez en même temps une jambe tendue et le buste ; l'autre jambe reste au sol.
+    - Tendez les mains vers le pied levé.
+    - Redescendez lentement, puis changez de jambe.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: trunk-stays-on-the-floor, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [v-up]
+animation:
+  file: single-leg-v-up
+  seconds: 4.4
+  angles:
+    hip: [0, 95]
+    shoulder: [95, 175]
+    spine: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

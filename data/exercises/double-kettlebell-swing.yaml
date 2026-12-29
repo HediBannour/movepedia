@@ -1,0 +1,59 @@
+id: mv-1779
+slug: double-kettlebell-swing
+name: {en: Double Kettlebell Swing, fr: Balancé avec deux kettlebells}
+aliases:
+  en: [Double KB Swing, Two-Kettlebell Swing]
+  fr: [Swing à deux kettlebells]
+pattern: hinge
+position: standing
+level: advanced
+goals: [power, strength, conditioning]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet wide enough for two kettlebells to pass, the bells side by side in front of you.
+    - Push your hips back and swing both bells back between your legs, back flat.
+    - Snap your hips forward; the bells float up to chest height together, on their own.
+    - Let them fall back and go straight into the next swing.
+  fr:
+    - Debout, pieds assez écartés pour laisser passer deux kettlebells, posés côte à côte devant vous.
+    - Reculez les hanches et envoyez les deux kettlebells entre les jambes, dos plat.
+    - Projetez les hanches vers l'avant ; les kettlebells montent ensemble, d'eux-mêmes, à hauteur de poitrine.
+    - Laissez-les redescendre et enchaînez.
+breathing: sharp
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: lower-back-arches, form: arch}
+easier: [kettlebell-swing]
+harder: []
+animation:
+  file: double-kettlebell-swing
+  seconds: 2
+  angles:
+    knee: [5, 50]
+    hip: [0, 105]
+    shoulder: [30, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

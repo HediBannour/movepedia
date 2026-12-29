@@ -1,0 +1,55 @@
+id: mv-0324
+slug: band-shrug
+name: {en: Band Shrug, fr: Haussement d'épaules avec élastique}
+aliases:
+  en: [Banded Shrug, Resistance Band Shrug, Band Trap Shrug]
+  fr: []
+pattern: shrug
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [band]
+muscles:
+  - {id: traps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with straight arms. Stand on the band and hold its ends.
+    - Lift your shoulders straight up towards your ears.
+    - Hold for a moment. Do not roll them.
+    - Lower slowly.
+  fr:
+    - Debout, bras tendus. Placez-vous debout sur l'élastique et tenez ses extrémités.
+    - Montez les épaules à la verticale vers les oreilles.
+    - Marquez un temps. Ne les roulez pas.
+    - Redescendez lentement.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: shoulders-roll-forward, form: roll}
+  - {id: shoulders-rise-only-a-little, form: half}
+  - {id: head-pushes-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: band-shrug
+  seconds: 2.6
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

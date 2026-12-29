@@ -1,0 +1,62 @@
+id: mv-1331
+slug: capoeira-side-dodge
+name: {en: Capoeira Side Dodge, fr: Esquive latérale (capoeira)}
+aliases:
+  en: [Esquiva Lateral, Capoeira Side Esquiva]
+  fr: [Esquiva lateral]
+pattern: lunge
+position: standing
+level: beginner
+goals: [coordination, mobility, strength]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: adductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet wide apart and your knees soft.
+    - Bend one knee and take your trunk down over that leg; the other leg stays long.
+    - Hold one arm in front of your face and look straight ahead.
+    - Push back to the centre and go to the other side.
+  fr:
+    - Debout, pieds très écartés, genoux souples.
+    - Pliez un genou et descendez le buste au-dessus de cette jambe ; l'autre reste longue.
+    - Gardez un bras devant le visage et regardez droit devant vous.
+    - Repoussez jusqu'au centre et passez de l'autre côté.
+breathing: rhythm
+cautions: [knee]
+mistakes:
+  - {id: heels-come-off-the-floor, form: heel}
+  - {id: face-is-not-covered, form: guard}
+  - {id: eyes-go-to-the-floor, form: neck}
+easier: []
+harder: []
+animation:
+  file: capoeira-side-dodge
+  seconds: 4.2
+  angles:
+    knee: [5, 130]
+    hip: [30, 130]
+    hip_side: [20, 50]
+    ankle: [-5, 50]
+    shoulder: [45, 115]
+    elbow: [5, 125]
+    spine: [10, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

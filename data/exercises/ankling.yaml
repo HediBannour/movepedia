@@ -1,0 +1,59 @@
+id: mv-1666
+slug: ankling
+name: {en: Ankling, fr: Pas de cheville}
+aliases:
+  en: [Ankling Drill, Ankle Dribbles, Ankle Pops]
+  fr: [Travail de cheville]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, warmup, power]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: tibialis, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Move forward with very short, quick steps.
+    - Lift each foot only to ankle height, toes up.
+    - Put the front of the foot down right under your hips, ankle firm.
+    - Stay tall and move your arms in rhythm.
+  fr:
+    - Avancez à tout petits pas rapides.
+    - Levez chaque pied seulement à hauteur de cheville, orteils relevés.
+    - Posez l'avant du pied juste sous les hanches, cheville ferme.
+    - Tenez-vous droit et bougez les bras en rythme.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: toes-hang-down, form: toes}
+  - {id: landing-on-the-whole-foot, form: heavy}
+  - {id: steps-are-too-long, form: long}
+easier: []
+harder: [a-skip]
+animation:
+  file: ankling
+  seconds: 0.7
+  angles:
+    knee: [30, 70]
+    hip: [20, 40]
+    ankle: [-5, 20]
+    shoulder: [10, 45]
+    elbow: [80, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

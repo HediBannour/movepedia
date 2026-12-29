@@ -1,0 +1,59 @@
+id: mv-1786
+slug: glute-bridge-march
+name: {en: Glute Bridge March, fr: Pont fessier avec marche}
+aliases:
+  en: [Marching Glute Bridge, Bridge March]
+  fr: []
+pattern: hinge
+position: supine
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: core, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet flat, close to your hips.
+    - Tuck your pelvis and tighten your belly.
+    - Push through your heels and lift your hips until your body is straight from knees to shoulders.
+    - Stay up and lift one foot, then the other, without letting your hips drop or turn.
+    - Lower slowly.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds à plat près des hanches.
+    - Rentrez légèrement le bassin et serrez le ventre.
+    - Poussez dans les talons et montez les hanches jusqu'à aligner genoux, hanches et épaules.
+    - Restez en haut et levez un pied, puis l'autre, sans laisser le bassin descendre ni tourner.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: hip-drops-to-the-side, form: tilt}
+  - {id: rushing-the-reps, form: tempo}
+easier: [glute-bridge]
+harder: []
+animation:
+  file: glute-bridge-march
+  seconds: 4.6
+  angles:
+    knee: [85, 110]
+    hip: [-5, 35]
+    ankle: [-50, -25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-1099
+slug: dot-drill
+name: {en: Dot Drill, fr: Sauts sur cinq points}
+aliases:
+  en: [Five-Dot Drill]
+  fr: [Cinq points]
+pattern: jump
+position: standing
+level: intermediate
+goals: [coordination, conditioning]
+practices: []
+equipment: [cones]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Mark five spots on the floor like the five of a dice.
+    - Jump with your feet apart, then together in the middle, then apart again.
+    - Come back the same way.
+    - Try it on one foot when it feels easy.
+  fr:
+    - Marquez cinq points au sol, comme le cinq d'un dé.
+    - Sautez pieds écartés, puis joints au centre, puis de nouveau écartés.
+    - Revenez par le même chemin.
+    - Essayez sur un pied quand c'est devenu facile.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: torso-leans-forward, form: lean}
+  - {id: looking-at-the-feet}
+  - {id: rushing-the-steps}
+easier: [ladder-in-out]
+harder: []
+animation:
+  file: dot-drill
+  seconds: 1.7
+  angles:
+    knee: [5, 45]
+    hip: [0, 25]
+    ankle: [-25, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

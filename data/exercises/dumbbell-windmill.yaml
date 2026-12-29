@@ -1,0 +1,64 @@
+id: mv-0537
+slug: dumbbell-windmill
+name: {en: Dumbbell Windmill, fr: Moulin avec haltère}
+aliases:
+  en: [DB Windmill, Standing Dumbbell Windmill, One-Arm Overhead Windmill with Dumbbell, Windmill with Dumbbell]
+  fr: [Windmill]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [mobility, strength, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+  - {id: core, role: secondary}
+  - {id: side_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your feet apart and turned away from the weight, one arm straight overhead.
+    - Look at the weight and push your hip out under it.
+    - Slide the free hand down along the front leg.
+    - Rise by the same path. Change sides.
+  fr:
+    - Pieds écartés et tournés à l'opposé de la charge, un bras tendu vers le haut.
+    - Regardez la charge et poussez la hanche dessous.
+    - Glissez la main libre le long de la jambe avant.
+    - Remontez par le même chemin. Changez de côté.
+breathing: lower
+cautions: [technique, overhead]
+mistakes:
+  - {id: knees-bend-too-much, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: dumbbell-windmill
+  seconds: 5.2
+  angles:
+    knee: [5, 40]
+    hip: [-5, 105]
+    hip_side: [15, 70]
+    ankle: [-20, 0]
+    shoulder: [110, 180]
+    elbow: [5, 20]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

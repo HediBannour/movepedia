@@ -1,0 +1,59 @@
+id: mv-0245
+slug: incline-push-up-depth-jump
+name: {en: Incline Push-Up Depth Jump, fr: Pompe sautée depuis une caisse}
+aliases:
+  en: [Depth-Jump Push-Up, Plyo Depth-Jump Push-Up, Box Depth-Jump Push-Up]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: advanced
+goals: [power, strength]
+practices: []
+equipment: [box]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start at the top of a push-up with your hands on a low, solid step and your body straight.
+    - Let your hands drop to the floor on either side of the step and land with soft elbows.
+    - Lower your chest under control until it is just above the step.
+    - Push hard enough to jump your hands back onto the step, then start again.
+  fr:
+    - Partez en haut d'une pompe, mains sur une marche basse et stable, corps droit.
+    - Laissez tomber les mains au sol, de chaque côté de la marche, et amortissez coudes souples.
+    - Descendez la poitrine en contrôlant, jusque juste au-dessus de la marche.
+    - Poussez assez fort pour ramener les mains sur la marche d'un bond, puis recommencez.
+breathing: sharp
+cautions: [wrist, hard]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: head-drops-forward, form: neck}
+easier: [plyometric-kettlebell-push-up]
+harder: []
+animation:
+  file: incline-push-up-depth-jump
+  seconds: 3.2
+  angles:
+    ankle: [5, 25]
+    shoulder: [60, 80]
+    elbow: [5, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

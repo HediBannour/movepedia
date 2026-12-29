@@ -1,0 +1,60 @@
+id: mv-1326
+slug: level-change
+name: {en: Level Change, fr: Changement de niveau (lutte)}
+aliases:
+  en: [Wrestling Level Change, Wrestler's Level Change]
+  fr: [Baisse de niveau]
+pattern: squat
+position: standing
+level: beginner
+goals: [power, coordination, conditioning]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with one foot slightly ahead, knees bent and hands in front of you.
+    - Drop your hips quickly by bending your knees, not your back.
+    - Keep your head up and your hands ready.
+    - Drive back up to your starting stance.
+  fr:
+    - Debout, un pied légèrement devant, genoux pliés, mains devant vous.
+    - Descendez vite les hanches en pliant les genoux, pas le dos.
+    - Gardez la tête haute et les mains prêtes.
+    - Remontez en poussant jusqu'à la position de départ.
+breathing: sharp
+cautions: [knee]
+mistakes:
+  - {id: bending-at-the-waist-only, form: bend}
+  - {id: eyes-go-to-the-floor, form: head}
+  - {id: feet-too-close-together, form: narrow}
+easier: []
+harder: []
+animation:
+  file: level-change
+  seconds: 2.2
+  angles:
+    knee: [60, 120]
+    hip: [70, 110]
+    hip_side: [20, 35]
+    ankle: [15, 40]
+    shoulder: [55, 75]
+    elbow: [90, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

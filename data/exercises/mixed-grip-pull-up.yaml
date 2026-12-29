@@ -1,0 +1,57 @@
+id: mv-1987
+slug: mixed-grip-pull-up
+name: {en: Mixed-Grip Pull-Up, fr: "Traction, prise mixte"}
+aliases:
+  en: [Alternated-Grip Pull-Up, Over-Under Pull-Up]
+  fr: [Pull-up prise mixte]
+pattern: vertical_pull
+position: hanging
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: biceps, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms. One palm faces you and the other faces away, hands shoulder-width apart.
+    - Pull your shoulders down, away from your ears.
+    - Pull your chest towards the bar until your chin is above it. Do not let your body turn.
+    - Lower slowly until your arms are straight. Swap your hands at the next set.
+  fr:
+    - Suspendez-vous à la barre, bras tendus. Une paume vers vous, l'autre vers l'avant, mains à largeur d'épaules.
+    - Abaissez les épaules, loin des oreilles.
+    - Tirez la poitrine vers la barre jusqu'à passer le menton. Ne laissez pas le corps tourner.
+    - Redescendez lentement jusqu'à tendre les bras. Inversez les mains à la série suivante.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: chin-stays-below-the-bar, form: half}
+  - {id: legs-kick-to-help, form: kick}
+  - {id: body-turns, form: turn}
+easier: []
+harder: []
+animation:
+  file: mixed-grip-pull-up
+  seconds: 3.4
+  angles:
+    shoulder: [0, 165]
+    elbow: [25, 150]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

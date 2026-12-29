@@ -1,0 +1,59 @@
+id: mv-1722
+slug: dumbbell-deficit-reverse-lunge
+name: {en: Dumbbell Deficit Reverse Lunge, fr: Fente arrière sur marche avec haltères}
+aliases:
+  en: [DB Deficit Reverse Lunge, Dumbbell Elevated Reverse Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [dumbbell, step]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart. Start with both feet on a low step and step back down to the floor. Hold a dumbbell in each hand at your sides.
+    - Take a long step back and lower that knee towards the floor.
+    - Keep your weight on the front foot and your trunk upright.
+    - Push through the front heel and bring the back foot forward again. Change legs after your set.
+  fr:
+    - Debout, pieds à largeur de hanches. Partez les deux pieds sur une marche basse et reculez jusqu'au sol. Tenez un haltère dans chaque main, le long du corps.
+    - Faites un grand pas en arrière et descendez ce genou vers le sol.
+    - Gardez le poids sur le pied avant et le buste droit.
+    - Poussez dans le talon avant et ramenez le pied arrière. Changez de jambe après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [bodyweight-deficit-reverse-lunge]
+harder: []
+animation:
+  file: dumbbell-deficit-reverse-lunge
+  seconds: 3.6
+  angles:
+    knee: [10, 115]
+    hip: [5, 95]
+    ankle: [-5, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

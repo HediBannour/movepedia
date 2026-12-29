@@ -1,0 +1,55 @@
+id: mv-1203
+slug: roller-glutes
+name: {en: Glute Foam Rolling, fr: Automassage des fessiers au rouleau}
+aliases:
+  en: [Foam Rolling the Buttocks]
+  fr: [Rouleau sur les fessiers]
+pattern: mobility
+position: seated
+level: beginner
+goals: [recovery, mobility]
+practices: [massage]
+equipment: [roller]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit on a roller and place one ankle on the opposite knee.
+    - Lean slightly towards the side of the crossed leg.
+    - Roll slowly over the buttock with small movements.
+    - Change sides.
+  fr:
+    - Asseyez-vous sur un rouleau, une cheville sur le genou opposé.
+    - Penchez-vous un peu du côté de la jambe croisée.
+    - Roulez lentement sur la fesse, à petits mouvements.
+    - Changez de côté.
+breathing: calm
+cautions: [massage]
+mistakes:
+  - {id: shoulders-sink-to-the-ears, form: sink}
+  - {id: upper-back-slouches, form: round}
+  - {id: rolling-too-fast, form: tempo}
+  - {id: pressing-too-hard}
+  - {id: holding-the-breath}
+easier: []
+harder: []
+animation:
+  file: roller-glutes
+  seconds: 5.6
+  angles:
+    knee: [110, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-1390
+slug: hopscotch
+name: {en: Hopscotch, fr: Marelle}
+aliases:
+  en: [Hopscotch Drill, Hop Scotch]
+  fr: [Jeu de la marelle]
+pattern: jump
+position: standing
+level: beginner
+goals: [coordination, balance, conditioning]
+practices: []
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - "Draw a hopscotch on the ground, or imagine one: single squares and double squares."
+    - Hop on one foot in the single squares and land on both feet in the double ones.
+    - Bend your knees and land softly.
+    - Turn round at the end and come back on the other foot.
+  fr:
+    - "Tracez une marelle au sol, ou imaginez-la : des cases seules et des cases doubles."
+    - Sautez sur un pied dans les cases seules et sur les deux pieds dans les doubles.
+    - Pliez les genoux et retombez en souplesse.
+    - Faites demi-tour au bout et revenez sur l'autre pied.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: knees-cave-in, form: knees}
+  - {id: looking-at-the-feet, form: neck}
+easier: []
+harder: []
+animation:
+  file: hopscotch
+  seconds: 2.3
+  angles:
+    knee: [35, 125]
+    hip: [20, 70]
+    hip_side: [0, 15]
+    ankle: [-5, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

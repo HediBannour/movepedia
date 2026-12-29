@@ -1,0 +1,59 @@
+id: mv-0508
+slug: standing-high-to-low-cable-chop
+name: {en: Standing High-to-Low Cable Chop, fr: "Rotation du bûcheron, de haut en bas"}
+aliases:
+  en: []
+  fr: [Wood chop]
+pattern: rotation
+position: standing
+level: beginner
+goals: [strength, power]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand sideways to the anchor with your feet wide apart and hold the handle with both hands. Start at a high pulley and finish beside the opposite hip.
+    - Keep your arms almost straight.
+    - Turn your hips and trunk together and move the handle across your body.
+    - Return slowly. Change sides.
+  fr:
+    - De côté par rapport à l'attache, pieds écartés, tenez la poignée à deux mains. Partez d'une poulie haute et finissez près de la hanche opposée.
+    - Gardez les bras presque tendus.
+    - Tournez ensemble les hanches et le buste et faites passer la poignée devant vous.
+    - Revenez lentement. Changez de côté.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: only-the-arms-move, form: arms}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: standing-high-to-low-cable-chop
+  seconds: 3.2
+  angles:
+    knee: [30, 65]
+    hip: [10, 35]
+    ankle: [15, 30]
+    shoulder: [35, 105]
+    elbow: [45, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

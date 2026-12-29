@@ -1,0 +1,54 @@
+id: mv-0172
+slug: machine-hip-adduction
+name: {en: Machine Hip Adduction, fr: Rapprochement des cuisses à la machine}
+aliases:
+  en: [Hip Adduction, Leg Adduction Machine, Adductor Machine, Inner Thigh Machine]
+  fr: [Adducteurs machine, Machine à adducteurs]
+pattern: hip_adduction
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: adductors, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your back on the pad and your legs apart, the cushions inside your knees.
+    - Squeeze your knees together.
+    - Hold for a moment.
+    - Open slowly, only as far as is comfortable.
+  fr:
+    - Asseyez-vous dos contre le coussin, jambes écartées, appuis à l'intérieur des genoux.
+    - Serrez les genoux l'un vers l'autre.
+    - Marquez un temps.
+    - Ouvrez lentement, sans forcer.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: legs-close-only-halfway, form: half}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: machine-hip-adduction
+  seconds: 3
+  angles:
+    hip_side: [5, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

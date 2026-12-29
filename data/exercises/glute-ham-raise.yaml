@@ -1,0 +1,55 @@
+id: mv-1137
+slug: glute-ham-raise
+name: {en: Glute-Ham Raise, fr: Relevé fessiers et ischios}
+aliases:
+  en: [GHR, Glute-Ham Developer Raise]
+  fr: [GHR au banc]
+pattern: knee_flexion
+position: prone
+level: advanced
+goals: [strength, muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Fix your feet and place your knees just behind the pad.
+    - Start with your body straight and level.
+    - Bend your knees to lift your body as one piece.
+    - Lower slowly until your knees are straight.
+  fr:
+    - Bloquez les pieds et placez les genoux juste derrière le coussin.
+    - Partez le corps droit, à l'horizontale.
+    - Pliez les genoux pour monter le corps d'un seul bloc.
+    - Redescendez lentement jusqu'à tendre les genoux.
+breathing: lift
+cautions: [hard]
+mistakes:
+  - {id: hips-bend, form: hips}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [nordic-hamstring-curl]
+animation:
+  file: glute-ham-raise
+  seconds: 4.2
+  angles:
+    knee: [5, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

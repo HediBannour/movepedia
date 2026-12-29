@@ -1,0 +1,59 @@
+id: mv-0677
+slug: swim-kick-drill
+name: {en: Swim Kick Drill, fr: Battements de jambes avec planche}
+aliases:
+  en: [Flutter Kick Drill, Freestyle Kick Drill, Freestyle Flutter Kick Drill]
+  fr: []
+pattern: swim
+position: prone
+level: intermediate
+goals: [conditioning, endurance]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie flat in the water, body long, and hold a board with straight arms.
+    - Keep your hips near the surface.
+    - Kick from the hips with loose ankles, in small, regular beats.
+    - Breathe out in the water and lift your mouth just enough to breathe in.
+  fr:
+    - Allongez-vous dans l'eau, corps long, une planche tenue bras tendus.
+    - Gardez le bassin près de la surface.
+    - Battez des jambes à partir des hanches, chevilles souples, à petits coups réguliers.
+    - Soufflez dans l'eau et sortez juste la bouche pour inspirer.
+breathing: swim
+cautions: [water]
+mistakes:
+  - {id: head-lifts-too-high-to-breathe, form: head}
+  - {id: legs-sink, form: sink}
+easier: [swim-streamline-glide, pool-edge-kick]
+harder: [swim-pull-drill, dolphin-kick-drill]
+animation:
+  file: swim-kick-drill
+  seconds: 1.1
+  angles:
+    knee: [5, 25]
+    hip: [-15, 15]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

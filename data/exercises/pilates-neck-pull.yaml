@@ -1,0 +1,55 @@
+id: mv-0736
+slug: pilates-neck-pull
+name: {en: Pilates Neck Pull, fr: "Enroulement, mains à la nuque (Pilates)"}
+aliases:
+  en: [Neck Pull]
+  fr: [Neck pull]
+pattern: trunk_flexion
+position: supine
+level: advanced
+goals: [strength]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your legs straight and your hands behind your head.
+    - Roll up slowly without pulling on your head.
+    - Round your back over your legs, then sit tall.
+    - Roll down one part at a time.
+  fr:
+    - Sur le dos, jambes tendues, mains derrière la tête.
+    - Enroulez le dos lentement sans tirer sur la tête.
+    - Arrondissez le dos au-dessus des jambes, puis redressez-vous.
+    - Redescendez petit à petit.
+breathing: lift
+cautions: [spine, neck]
+mistakes:
+  - {id: pulling-on-the-neck, form: neck}
+  - {id: using-momentum, form: swing}
+  - {id: rushing-the-reps, form: tempo}
+easier: [pilates-roll-up]
+harder: []
+animation:
+  file: pilates-neck-pull
+  seconds: 6.4
+  angles:
+    hip: [0, 115]
+    spine: [0, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,63 @@
+id: mv-1297
+slug: sidestroke
+name: {en: Sidestroke, fr: Nage indienne}
+aliases:
+  en: [Side Swimming]
+  fr: [Nage sur le côté]
+pattern: swim
+position: side
+level: beginner
+goals: [conditioning, endurance, daily]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: lats, role: primary}
+  - {id: obliques, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your side in the water, the lower arm stretched ahead.
+    - Pull the lower arm to your chest while the upper arm moves forward.
+    - Push with the upper arm and close your legs like scissors.
+    - Glide for a moment before the next stroke. Swim on the other side too.
+  fr:
+    - Allongez-vous sur le côté dans l'eau, bras du dessous tendu devant.
+    - Tirez ce bras vers la poitrine pendant que l'autre avance.
+    - Poussez avec le bras du dessus et refermez les jambes en ciseaux.
+    - Glissez un instant avant le mouvement suivant. Nagez aussi sur l'autre côté.
+breathing: swim
+cautions: [water]
+mistakes:
+  - {id: head-lifts-on-the-side, form: head}
+  - {id: body-rolls-onto-the-front, form: flat}
+  - {id: legs-open-too-little, form: small}
+  - {id: body-sinks-in-the-water}
+easier: [treading-water]
+harder: []
+animation:
+  file: sidestroke
+  seconds: 2.7
+  angles:
+    knee: [5, 65]
+    hip: [0, 60]
+    ankle: [-30, 0]
+    shoulder: [80, 175]
+    elbow: [5, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

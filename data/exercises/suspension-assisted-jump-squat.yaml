@@ -1,0 +1,61 @@
+id: mv-0571
+slug: suspension-assisted-jump-squat
+name: {en: Suspension-Assisted Jump Squat, fr: Squat sauté aux sangles}
+aliases:
+  en: [Suspension Strap Jump Squat, Suspension Squat Jump, Suspended Assisted Jump Squat]
+  fr: []
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, balance, daily]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the handles in front of you with slightly bent arms.
+    - Sit back and down, heels on the floor; use the straps only for balance.
+    - Push hard enough to leave the floor.
+    - Land softly with bent knees and go into the next one.
+  fr:
+    - Tenez les poignées devant vous, bras légèrement pliés.
+    - Asseyez-vous vers l'arrière, talons au sol ; les sangles ne servent qu'à l'équilibre.
+    - Poussez assez fort pour décoller du sol.
+    - Réceptionnez-vous en douceur, genoux pliés, et enchaînez.
+breathing: lower
+cautions: [strap]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: hanging-on-the-straps, form: lean}
+  - {id: back-rounds, form: back}
+easier: []
+harder: []
+animation:
+  file: suspension-assisted-jump-squat
+  seconds: 1.9
+  angles:
+    knee: [10, 120]
+    hip: [0, 95]
+    ankle: [-20, 50]
+    shoulder: [35, 110]
+    elbow: [5, 60]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

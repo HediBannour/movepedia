@@ -1,0 +1,60 @@
+id: mv-1026
+slug: slider-reverse-lunge
+name: {en: Slider Reverse Lunge, fr: Fente arrière sur patin}
+aliases:
+  en: [Sliding Lunge]
+  fr: [Fente glissée]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, balance]
+practices: []
+equipment: [slider]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with one foot on a slider.
+    - Bend your front knee and slide the other foot back.
+    - Stop when the back knee is close to the floor.
+    - Pull the foot back in as you stand up. Change legs after your set.
+  fr:
+    - Debout, un pied sur un patin.
+    - Pliez le genou avant et glissez l'autre pied vers l'arrière.
+    - Arrêtez-vous quand le genou arrière est près du sol.
+    - Ramenez le pied en vous relevant. Changez de jambe après la série.
+breathing: lower
+cautions: [knee, balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+  - {id: rushing-the-reps}
+easier: []
+harder: [bodyweight-reverse-lunge]
+animation:
+  file: slider-reverse-lunge
+  seconds: 3.6
+  angles:
+    knee: [10, 105]
+    hip: [5, 90]
+    ankle: [10, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

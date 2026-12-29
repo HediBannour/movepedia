@@ -1,0 +1,55 @@
+id: mv-0371
+slug: cable-bar-pushdown
+name: {en: Cable Bar Pushdown, fr: Extension des bras à la poulie haute}
+aliases:
+  en: [Straight Bar Pushdown, Straight Bar Tricep Pushdown, Bar Pushdown]
+  fr: [Extension triceps à la poulie, Extension triceps, Pushdown triceps]
+pattern: elbow_extension
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: forearms, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand facing the high pulley with your elbows close to your sides. Hold the bar with your palms down.
+    - Keep your upper arms still.
+    - Push the handle down until your arms are straight.
+    - Let it rise slowly to chest height.
+  fr:
+    - Debout face à la poulie haute, coudes près du corps. Tenez la barre paumes vers le bas.
+    - Gardez le haut des bras immobile.
+    - Poussez la poignée vers le bas jusqu'à tendre les bras.
+    - Laissez-la remonter lentement à hauteur de poitrine.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: elbows-drift-forward, form: drift}
+  - {id: leaning-on-the-weight, form: lean}
+  - {id: arms-do-not-straighten, form: half}
+easier: [band-triceps-pushdown]
+harder: []
+animation:
+  file: cable-bar-pushdown
+  seconds: 3
+  angles:
+    elbow: [10, 100]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

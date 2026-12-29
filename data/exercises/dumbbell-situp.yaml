@@ -1,0 +1,58 @@
+id: mv-0471
+slug: dumbbell-situp
+name: {en: Dumbbell Situp, fr: Redressement assis avec haltère}
+aliases:
+  en: [Dumbbell Sit-Up, Weighted Sit-Up, Weighted Dumbbell Sit-Up, Sit-Up with Dumbbell]
+  fr: []
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength, endurance]
+practices: []
+equipment: [dumbbell, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet flat. Hold a dumbbell against your chest.
+    - Curl up, first your head, then your shoulders and your back.
+    - Sit up tall.
+    - Roll back down slowly, one part after the other.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds à plat. Tenez un haltère contre la poitrine.
+    - "Enroulez-vous : la tête, puis les épaules, puis le dos."
+    - Asseyez-vous bien droit.
+    - Redescendez lentement en déroulant.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: only-half-of-the-way-torso, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [sit-up]
+harder: [press-sit-up]
+animation:
+  file: dumbbell-situp
+  seconds: 3.4
+  angles:
+    hip: [45, 120]
+    elbow: [90, 105]
+    spine: [0, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

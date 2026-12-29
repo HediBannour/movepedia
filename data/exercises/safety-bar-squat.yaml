@@ -1,0 +1,59 @@
+id: mv-0909
+slug: safety-bar-squat
+name: {en: Safety Bar Squat, fr: Squat à la barre à poignées}
+aliases:
+  en: [SSB Squat, Yoke Bar Squat]
+  fr: [Squat barre de sécurité]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place the padded bar on your upper back and hold its handles in front of you.
+    - Unrack it and set your feet about hip-width apart.
+    - Squat down, chest up, without pulling on the handles.
+    - Push the floor away and stand up tall.
+  fr:
+    - Calez la barre rembourrée sur le haut du dos et tenez ses poignées devant vous.
+    - Décrochez-la et placez les pieds à peu près à la largeur des hanches.
+    - Descendez, poitrine haute, sans tirer sur les poignées.
+    - Poussez dans le sol et redressez-vous complètement.
+breathing: brace
+cautions: [heavy, squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: squat-is-too-shallow, form: half}
+easier: [barbell-squat]
+harder: [pin-squat]
+animation:
+  file: safety-bar-squat
+  seconds: 4
+  angles:
+    knee: [10, 110]
+    hip: [5, 115]
+    hip_side: [5, 20]
+    ankle: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

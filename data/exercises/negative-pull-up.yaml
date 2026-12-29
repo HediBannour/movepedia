@@ -1,0 +1,60 @@
+id: mv-0996
+slug: negative-pull-up
+name: {en: Negative Pull-Up, fr: Traction négative}
+aliases:
+  en: [Eccentric Pull-Up, Pull-Up Lowering]
+  fr: [Descente de traction]
+pattern: vertical_pull
+position: hanging
+level: beginner
+goals: [strength]
+practices: []
+equipment: [pullup_bar, box]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Use a box to start with your chin above the bar.
+    - Take your feet off the box.
+    - Lower yourself as slowly as you can until your arms are straight.
+    - Step back on the box and start again.
+  fr:
+    - Aidez-vous d'une caisse pour partir menton au-dessus de la barre.
+    - Décollez les pieds de la caisse.
+    - Descendez le plus lentement possible jusqu'à tendre les bras.
+    - Remontez sur la caisse et recommencez.
+breathing: hold
+cautions: [hang]
+mistakes:
+  - {id: lowering-too-fast, form: tempo}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: body-does-not-stay-still}
+easier: [flexed-arm-hang, rack-chin-up]
+harder: [chin-ups]
+animation:
+  file: negative-pull-up
+  seconds: 6.4
+  angles:
+    knee: [45, 90]
+    hip: [5, 45]
+    shoulder: [60, 155]
+    elbow: [20, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

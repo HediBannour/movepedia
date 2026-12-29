@@ -1,0 +1,58 @@
+id: mv-1540
+slug: jump-rope-high-knees
+name: {en: Jump Rope High Knees, fr: "Corde à sauter, montées de genoux"}
+aliases:
+  en: [High Knees Jump Rope, High-Knee Skipping]
+  fr: [Montées de genoux à la corde]
+pattern: jump
+position: standing
+level: intermediate
+goals: [conditioning, coordination, endurance]
+practices: []
+equipment: [jump_rope]
+muscles:
+  - {id: calves, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Turn the rope with your wrists, elbows close.
+    - Pass it under one foot, then the other, and lift each knee to hip height.
+    - Stay on the front of your feet.
+    - Keep your trunk tall; do not lean back.
+  fr:
+    - Tournez la corde avec les poignets, coudes serrés.
+    - Passez-la sous un pied puis l'autre, en montant chaque genou à hauteur de hanche.
+    - Restez sur l'avant des pieds.
+    - Gardez le buste droit, sans vous pencher en arrière.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: torso-leans-forward, form: lean}
+easier: [alternate-foot-jump-rope]
+harder: []
+animation:
+  file: jump-rope-high-knees
+  seconds: 0.8
+  angles:
+    knee: [5, 125]
+    hip: [-5, 70]
+    ankle: [-25, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

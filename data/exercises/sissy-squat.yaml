@@ -1,0 +1,60 @@
+id: mv-0080
+slug: sissy-squat
+name: {en: Sissy Squat, fr: Sissy squat}
+aliases:
+  en: [Sissy Squats, Bodyweight Sissy Squat]
+  fr: []
+pattern: knee_extension
+position: standing
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart and cross your arms on your chest, or hold on to a post with one hand.
+    - Rise onto the balls of your feet.
+    - Bend your knees forward and lean back, in a straight line from your knees to your head.
+    - Go down only as far as you control.
+    - Straighten your knees to come back up.
+  fr:
+    - Tenez-vous droit, pieds écartés de la largeur du bassin, bras croisés sur la poitrine, ou tenez un poteau d'une main.
+    - Montez sur l'avant des pieds.
+    - Pliez les genoux vers l'avant et inclinez-vous en arrière, en ligne droite des genoux à la tête.
+    - Descendez seulement aussi loin que vous contrôlez.
+    - Tendez les genoux pour remonter.
+breathing: lower
+cautions: [knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: not-deep-enough, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [reverse-nordic-curl]
+harder: []
+animation:
+  file: sissy-squat
+  seconds: 3.8
+  angles:
+    knee: [5, 115]
+    hip: [-5, 10]
+    ankle: [0, 15]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

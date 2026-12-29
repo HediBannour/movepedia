@@ -1,0 +1,60 @@
+id: mv-0951
+slug: box-step-over
+name: {en: Box Step-Over, fr: Passage par-dessus la caisse}
+aliases:
+  en: [Dumbbell Box Step-Over]
+  fr: [Montée et descente de caisse]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: []
+equipment: [dumbbell, box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand beside or in front of a stable box, a weight in each hand.
+    - Step up with one foot, then the other.
+    - Step down on the other side, one foot at a time.
+    - Turn around and go back over.
+  fr:
+    - Debout devant une caisse stable, une charge dans chaque main.
+    - Montez un pied, puis l'autre.
+    - Descendez de l'autre côté, un pied après l'autre.
+    - Demi-tour, et repassez.
+breathing: rhythm
+cautions: [knee, balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: box-step-over
+  seconds: 9
+  angles:
+    knee: [5, 135]
+    hip: [-5, 105]
+    hip_side: [0, 20]
+    ankle: [-10, 55]
+    shoulder: [15, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

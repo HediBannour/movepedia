@@ -1,0 +1,62 @@
+id: mv-0058
+slug: bodyweight-step-up
+name: {en: Bodyweight Step-Up, fr: Montée sur caisse}
+aliases:
+  en: [Step-Up, BW Step-Up, Box Step-Up]
+  fr: [Montée sur banc, Montées sur banc, Step-up, Montée de marche]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, balance, daily]
+practices: []
+equipment: [box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in front of a firm box.
+    - Place one whole foot on the box.
+    - Push through that heel and stand up on the box; help as little as possible with the lower leg.
+    - Step down slowly and under control. Change legs after your set.
+  fr:
+    - Debout devant une caisse stable.
+    - Posez tout un pied sur la caisse.
+    - Poussez dans ce talon et montez sur la caisse, en aidant le moins possible avec l'autre jambe.
+    - Redescendez lentement, en contrôlant. Changez de jambe après la série.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: leaning-over-to-push-off, form: lean}
+  - {id: upper-back-slouches, form: slouch}
+easier: [kneeling-to-standing]
+harder: [dumbbell-step-up-low, step-up-with-knee-drive, barbell-step-up, goblet-step-up, kettlebell-step-up]
+animation:
+  file: bodyweight-step-up
+  seconds: 5.6
+  angles:
+    knee: [10, 125]
+    hip: [5, 105]
+    hip_side: [0, 15]
+    ankle: [5, 55]
+    shoulder: [15, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

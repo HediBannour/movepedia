@@ -1,0 +1,58 @@
+id: mv-1144
+slug: narrow-stance-leg-press
+name: {en: Narrow-Stance Leg Press, fr: Presse à cuisses pieds serrés}
+aliases:
+  en: [Close-Stance Leg Press]
+  fr: [Presse pieds rapprochés]
+pattern: squat
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your back flat and your feet close together, low on the plate.
+    - Unlock the platform.
+    - Bend your knees as far as your hips stay down.
+    - Push back without locking your knees hard.
+  fr:
+    - Asseyez-vous, dos plaqué, pieds rapprochés, bas sur la plaque.
+    - Déverrouillez la plateforme.
+    - Pliez les genoux tant que le bassin reste posé.
+    - Repoussez sans verrouiller brutalement les genoux.
+breathing: lower
+cautions: [machine, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: only-half-of-the-way-down-knees, form: half}
+  - {id: back-leaves-the-pad}
+  - {id: knees-stay-locked}
+easier: []
+harder: []
+animation:
+  file: narrow-stance-leg-press
+  seconds: 3.8
+  angles:
+    knee: [35, 120]
+    hip: [100, 140]
+    hip_side: [5, 20]
+    ankle: [15, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

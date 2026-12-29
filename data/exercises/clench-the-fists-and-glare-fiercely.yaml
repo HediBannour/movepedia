@@ -1,0 +1,58 @@
+id: mv-1346
+slug: clench-the-fists-and-glare-fiercely
+name: {en: Clench the Fists and Glare Fiercely, fr: "Serrer les poings, regard perçant"}
+aliases:
+  en: [Baduanjin Seventh Piece, Zan Quan Nu Mu]
+  fr: [Baduanjin 7]
+pattern: horizontal_push
+position: standing
+level: beginner
+goals: [strength, posture, coordination]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: forearms, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand in a wide squat with both fists at your waist, palms up.
+    - Push one fist slowly forward at shoulder height and follow it with wide-open eyes.
+    - Squeeze the fist, then draw it back to your waist.
+    - Change sides and keep your trunk upright.
+  fr:
+    - En squat large, poings à la taille, paumes vers le haut.
+    - Poussez lentement un poing vers l'avant à hauteur d'épaule, les yeux grands ouverts fixés dessus.
+    - Serrez le poing, puis ramenez-le à la taille.
+    - Changez de côté et gardez le buste droit.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: torso-leans-forward, form: lean}
+  - {id: standing-too-tall, form: high}
+easier: []
+harder: []
+animation:
+  file: clench-the-fists-and-glare-fiercely
+  seconds: 6.8
+  angles:
+    shoulder: [15, 75]
+    elbow: [25, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="LANGUAGE">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movepedia</title>
+<style>
+:root { color-scheme: light; --ink: #12352f; --soft: #466159; --stage: #d6e7e1; --low: #e9f2ee; --action: #0a6455; --rule: #b9d0c8; --warn: #fff3cd; --work: #bd3322; font: 1.0625rem/1.5 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', system-ui, sans-serif; color: var(--ink); background: #fff }
+* { box-sizing: border-box; margin: 0 }
+body { max-width: 62rem; margin-inline: auto; padding: 1.5rem clamp(1rem, 4vw, 3rem) 6rem }
+h1 { font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.1; margin-bottom: .75rem; text-wrap: balance }
+h2 { font-size: 1.5rem; line-height: 1.2 }
+p + p, p + ul, ul + p { margin-top: .6rem }
+a { color: var(--action) }
+.lead { max-width: 40rem }
+nav ol { columns: 2 16rem; padding: 0; list-style: none; margin-block: 1.5rem; border-block: 2px solid var(--ink); padding-block: .75rem }
+nav li { break-inside: avoid; display: flex; gap: .5rem; padding-block: .15rem }
+nav li span { width: 1.4rem; font-weight: 700; color: var(--action) }
+article { border-top: 3px solid var(--ink); padding-top: 1.25rem; margin-top: 3rem }
+.see { display: grid; grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); gap: 1rem 1.5rem; margin-block: 1rem; align-items: start }
+.see img { width: 100%; background: var(--stage) }
+.see button { font: inherit; font-weight: 650; padding: .6rem 1rem; min-height: 2.75rem; background: var(--stage); border: 0; border-bottom: 3px solid var(--ink); color: inherit; cursor: pointer; width: 100% }
+movepedia-exercise { width: 100% }
+fieldset { border: 0; border-top: 1px solid var(--rule); padding: .9rem 0 1rem; min-width: 0 }
+legend { font-weight: 700; padding: 0; float: left; width: 100%; margin-bottom: .35rem }
+legend + * { clear: both }
+fieldset ul, fieldset ol { padding-inline-start: 1.3rem }
+.answers { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin-top: .6rem }
+label { display: inline-flex; gap: .5rem; align-items: center; min-height: 2.75rem; cursor: pointer }
+input[type=radio], input[type=checkbox] { width: 1.3rem; height: 1.3rem; accent-color: var(--action); flex: none }
+textarea, input[type=text] { font: inherit; width: 100%; padding: .55rem .7rem; border: 2px solid var(--soft); border-radius: 4px; color: inherit; background: #fff }
+textarea { min-height: 5rem }
+.field { display: block; margin-top: .9rem; font-weight: 650 }
+.field input, .field textarea { margin-top: .25rem; font-weight: 400 }
+.verdict { background: var(--low); padding: 1rem 1.25rem; margin-top: 1rem }
+.verdict[data-done] { background: var(--stage) }
+.why { color: var(--soft); font-size: .95rem }
+.end { border: 3px solid var(--ink); padding: 1.25rem 1.5rem; margin-top: 4rem }
+.big { font: inherit; font-weight: 700; padding: .8rem 1.4rem; min-height: 3rem; background: var(--action); color: #fff; border: 0; border-radius: 4px; cursor: pointer; margin-top: 1rem }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px }
+[hidden] { display: none !important }
+.note { background: var(--warn); padding: .75rem 1rem; margin-top: 1rem }
+@media (max-width: 44rem) { .see { grid-template-columns: minmax(0, 1fr) } }
+@media print { nav, .see button, movepedia-exercise, .big { display: none } article { break-before: page } }
+</style>
+<body>
+<script type="application/json" id="pack">PACK</script>
+<script>
+'use strict'
+const pack = JSON.parse(document.getElementById('pack').textContent)
+const T = {
+  fr: {
+    title: 'Relire Movepedia', lead: ['Movepedia est une encyclopédie gratuite et ouverte du mouvement. Ces fiches ont été écrites avec l’aide d’une intelligence artificielle : elles ont besoin d’une personne qui connaît le sujet.', 'Pour chaque partie, dites si elle est juste. Vous pouvez vous arrêter et reprendre : vos réponses restent dans ce navigateur. Rien n’est envoyé. À la fin, vous enregistrez un petit fichier et vous le renvoyez à la personne qui vous a écrit.'],
+    pages: 'Les fiches', movement: 'Le mouvement', steps: 'Comment faire', breathing: 'Respiration', cautions: 'Précautions', mistakes: 'Erreurs fréquentes', muscles: 'Muscles', facts: 'Niveau, matériel, public', primary: 'Principaux', secondary: 'Qui aident', see: 'Voir en 3D', still: 'Trois moments du mouvement', mistake: 'Voir l’erreur', good: 'Voir le bon geste',
+    right: 'C’est juste', wrong: 'À corriger', unknown: 'Je ne peux pas en juger', what: 'Que faut-il changer ?', verdict: 'Votre avis sur toute la fiche', approve: 'J’approuve cette fiche telle qu’elle est', correct: 'Je l’approuverai après correction', refuse: 'Elle ne devrait pas être publiée', only: 'Vous pouvez approuver quand toutes les parties sont marquées « C’est juste ».', more: 'Autre remarque',
+    end: 'Votre signature', who: 'Votre nom, tel qu’il paraîtra sur les fiches que vous approuvez', as: 'Vous relisez en tant que', peer: 'Personne qui pratique ou connaît ces exercices', professional: 'Professionnel de santé ou du sport', profession: 'Votre profession et votre pays', interest: 'Un intérêt à déclarer ? (vous vendez ce matériel, vous travaillez pour cette marque)', agree: 'J’ai lu moi-même les fiches que j’approuve, en entier. J’accepte que mon nom et ma profession y paraissent. Je peux demander leur retrait à tout moment.',
+    save: 'Enregistrer ma relecture', left: 'Il manque : ', name: 'votre nom', job: 'votre profession', kind: 'à quel titre vous relisez', yes: 'votre accord', one: 'au moins une fiche avec un avis', saved: 'Le fichier est dans vos téléchargements. Renvoyez-le à la personne qui vous a écrit. Merci.', done: 'faite',
+  },
+  en: {
+    title: 'Review Movepedia', lead: ['Movepedia is a free and open encyclopedia of movement. These pages were written with the help of an artificial intelligence: they need a person who knows the subject.', 'For each part, say whether it is right. You can stop and come back: your answers stay in this browser. Nothing is sent. At the end, you save a small file and send it back to the person who wrote to you.'],
+    pages: 'The pages', movement: 'The movement', steps: 'How to do it', breathing: 'Breathing', cautions: 'Take care', mistakes: 'Common mistakes', muscles: 'Muscles', facts: 'Level, equipment, audience', primary: 'Main', secondary: 'Helping', see: 'See it in 3D', still: 'Three moments of the movement', mistake: 'See the mistake', good: 'See the good form',
+    right: 'This is right', wrong: 'To correct', unknown: 'I cannot judge this', what: 'What should change?', verdict: 'Your opinion of the whole page', approve: 'I approve this page as it is', correct: 'I will approve it once corrected', refuse: 'It should not be published', only: 'You can approve when every part is marked “This is right”.', more: 'Anything else',
+    end: 'Your signature', who: 'Your name, as it will appear on the pages that you approve', as: 'You review as', peer: 'Somebody who practises or knows these exercises', professional: 'A health or sports professional', profession: 'Your profession and country', interest: 'Any interest to declare? (you sell this equipment, you work for the brand)', agree: 'I have read the pages that I approve myself, completely. I agree that my name and profession appear on them. I can ask for their removal at any time.',
+    save: 'Save my review', left: 'Still missing: ', name: 'your name', job: 'your profession', kind: 'how you review', yes: 'your agreement', one: 'at least one page with an opinion', saved: 'The file is in your downloads. Send it back to the person who wrote to you. Thank you.', done: 'done',
+  },
+}
+const t = T[pack.language]
+document.title = t.title
+const KEY = 'movepedia-review-' + pack.id
+let state = { pages: {}, reader: {} }
+try { state = JSON.parse(localStorage.getItem(KEY)) ?? state } catch {}
+const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(state)) } catch {} }
+/** h('p', { class: 'x' }, 'text', node …): text never becomes HTML. */
+const h = (tag, attributes = {}, ...inside) => {
+  const node = document.createElement(tag)
+  for (const [k, v] of Object.entries(attributes)) if (k.startsWith('on')) node.addEventListener(k.slice(2), v); else if (v === true) node.setAttribute(k, ''); else if (v !== false && v != null) node.setAttribute(k, v)
+  node.append(...inside.flat().filter((x) => x != null))
+  return node
+}
+const list = (items, tag = 'ul') => h(tag, {}, items.map((x) => h('li', {}, x)))
+const files = pack.files
+if (Object.keys(files).length) {
+  // The 3D player asks for its files as on the site: here they are inside this page.
+  const real = window.fetch.bind(window)
+  window.fetch = async (input, options) => {
+    const at = String(input instanceof Request ? input.url : input)
+    if (!at.startsWith('https://pack.invalid/')) return real(input, options)
+    const file = files[at.slice('https://pack.invalid'.length)]
+    if (file === undefined) return new Response('', { status: 404 })
+    return new Response(typeof file === 'string' ? Uint8Array.from(atob(file), (c) => c.charCodeAt(0)) : JSON.stringify(file))
+  }
+}
+const names = {}
+for (const p of pack.pages) {
+  const mine = (state.pages[p.slug] ??= { parts: {}, notes: {} })
+  const c = p.content
+  const parts = {
+    movement: null,
+    steps: list(c.steps, 'ol'),
+    breathing: h('p', {}, c.breathing),
+    cautions: list(c.cautions),
+    mistakes: list(c.mistakes.map((m) => [h('strong', {}, m.label), ' ', m.fix])),
+    muscles: [h('p', {}, t.primary + (pack.language === 'fr' ? ' : ' : ': ') + c.muscles.filter((m) => m.role === 'primary').map((m) => m.name).join(', ')), c.muscles.some((m) => m.role === 'secondary') ? h('p', {}, t.secondary + (pack.language === 'fr' ? ' : ' : ': ') + c.muscles.filter((m) => m.role === 'secondary').map((m) => m.name).join(', ')) : null],
+    facts: h('p', {}, [p.level, ...c.equipment, ...p.audience].join(', ')),
+  }
+  if (!p.strip && !p.three) delete parts.movement
+  const approve = h('input', { type: 'radio', name: p.slug + '-verdict', value: 'approve' })
+  const verdict = h('div', { class: 'verdict' })
+  const mark = names[p.slug] = h('span', { 'aria-hidden': 'true' })
+  const hidden = h('span', { class: 'why' })
+  const refresh = () => {
+    const all = Object.keys(parts).every((k) => mine.parts[k] === 'right')
+    approve.disabled = !all
+    if (!all && mine.verdict === 'approve') { mine.verdict = undefined; approve.checked = false }
+    verdict.toggleAttribute('data-done', !!mine.verdict)
+    mark.textContent = mine.verdict ? '✓' : '·'
+    hidden.textContent = mine.verdict ? t.done : ''
+    keep()
+  }
+  const question = (key, inside) => {
+    const note = h('label', { class: 'field', hidden: mine.parts[key] !== 'wrong' }, t.what, h('textarea', { oninput: (e) => { mine.notes[key] = e.target.value; keep() } }))
+    note.querySelector('textarea').value = mine.notes[key] ?? ''
+    return h('fieldset', {}, h('legend', {}, t[key]), inside, h('div', { class: 'answers' }, ['right', 'wrong', 'unknown'].map((v) => {
+      const input = h('input', { type: 'radio', name: `${p.slug}-${key}`, value: v, onchange: () => { mine.parts[key] = v; note.hidden = v !== 'wrong'; refresh() } })
+      input.checked = mine.parts[key] === v
+      return h('label', {}, input, t[v])
+    })), note)
+  }
+  const place = h('div')
+  const show = (mistake) => {
+    // Here the link of the player leads nowhere: the page may not be public yet.
+    const player = h('movepedia-exercise', { name: p.slug, lang: pack.language, base: 'https://pack.invalid', mistake: mistake?.id, 'onmovepedia-ready': (e) => e.target.shadowRoot?.querySelector('a')?.remove() })
+    place.replaceChildren(player)
+    watch.textContent = t.good
+  }
+  const watch = h('button', { type: 'button', onclick: () => show() }, t.see)
+  const more = h('textarea', { oninput: (e) => { mine.more = e.target.value; keep() } })
+  more.value = mine.more ?? ''
+  const radio = (v, input) => { input.checked = mine.verdict === v; input.addEventListener('change', () => { mine.verdict = v; refresh() }); return h('label', {}, input, t[v]) }
+  verdict.append(h('fieldset', { style: 'border:0;padding:0' }, h('legend', {}, t.verdict), h('div', { class: 'answers' }, radio('approve', approve), radio('correct', h('input', { type: 'radio', name: p.slug + '-verdict' })), radio('refuse', h('input', { type: 'radio', name: p.slug + '-verdict' }))), h('p', { class: 'why' }, t.only)), h('label', { class: 'field' }, t.more, more))
+  p.node = h('article', { id: p.slug }, h('h2', {}, c.name),
+    p.strip || p.three ? h('div', { class: 'see' }, h('div', {}, place, p.three ? watch : null, p.three ? h('div', {}, c.mistakes.filter((m) => m.form).map((m) => h('button', { type: 'button', onclick: () => show(m) }, `${t.mistake}${pack.language === 'fr' ? ' : ' : ': '}${m.label}`))) : null), p.strip ? h('figure', {}, h('img', { src: p.strip, alt: '' }), h('figcaption', { class: 'why' }, t.still)) : null) : null,
+    Object.entries(parts).map(([k, inside]) => question(k, inside)), verdict)
+  p.entry = h('li', {}, mark, h('a', { href: '#' + p.slug }, c.name), hidden)
+  refresh()
+}
+const r = state.reader
+const field = (key, label, extra = {}) => { const input = h('input', { type: 'text', autocomplete: key === 'name' ? 'name' : 'off', oninput: (e) => { r[key] = e.target.value; keep() }, ...extra }); input.value = r[key] ?? ''; return h('label', { class: 'field' }, label, input) }
+const job = field('profession', t.profession)
+job.hidden = r.status !== 'professional'
+const status = (v) => { const input = h('input', { type: 'radio', name: 'status', onchange: () => { r.status = v; job.hidden = v !== 'professional'; keep() } }); input.checked = r.status === v; return h('label', {}, input, t[v]) }
+const agree = h('input', { type: 'checkbox', id: 'agree' })
+const message = h('p', { role: 'status' })
+const day = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}` }
+const save = () => {
+  const judged = pack.pages.filter((p) => state.pages[p.slug].verdict)
+  const missing = [!r.name?.trim() && t.name, !r.status && t.kind, r.status === 'professional' && !r.profession?.trim() && t.job, !judged.length && t.one, !agree.checked && t.yes].filter(Boolean)
+  message.className = missing.length ? 'note' : ''
+  if (missing.length) return void (message.textContent = t.left + missing.join(', ') + '.')
+  const answer = { format: 'movepedia-review', version: 1, language: pack.language, on: day(), reader: { name: r.name.trim(), status: r.status, ...(r.status === 'professional' ? { profession: r.profession.trim() } : {}), ...(r.interest?.trim() ? { interest: r.interest.trim() } : {}), agreed: true },
+    pages: judged.map((p) => { const s = state.pages[p.slug]; return { slug: p.slug, of: p.of, verdict: s.verdict, unknown: Object.keys(s.parts).filter((k) => s.parts[k] === 'unknown'), notes: Object.entries(s.notes).filter(([k, v]) => s.parts[k] === 'wrong' && v.trim()).map(([part, text]) => ({ part, text: text.trim() })).concat(s.more?.trim() ? [{ part: 'other', text: s.more.trim() }] : []) } }) }
+  const link = h('a', { href: URL.createObjectURL(new Blob([JSON.stringify(answer, null, 2)], { type: 'application/json' })), download: `movepedia-${pack.name}-${answer.on}.json` })
+  document.body.append(link)
+  link.click()
+  link.remove()
+  message.textContent = t.saved
+}
+document.body.append(h('h1', {}, t.title), h('div', { class: 'lead' }, t.lead.map((x) => h('p', {}, x))), h('nav', { 'aria-label': t.pages }, h('ol', {}, pack.pages.map((p) => p.entry))), h('main', {}, pack.pages.map((p) => p.node)),
+  h('section', { class: 'end' }, h('h2', {}, t.end), field('name', t.who), h('fieldset', { style: 'border:0' }, h('legend', {}, t.as), h('div', { class: 'answers' }, status('peer'), status('professional'))), job, field('interest', t.interest), h('p', { style: 'margin-top:1rem' }, h('label', { for: 'agree', style: 'align-items:start' }, agree, h('span', {}, t.agree))), h('button', { type: 'button', class: 'big', onclick: save }, t.save), message))
+</script>
+PLAYER

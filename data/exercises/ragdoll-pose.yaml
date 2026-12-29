@@ -1,0 +1,56 @@
+id: mv-1578
+slug: ragdoll-pose
+name: {en: Ragdoll Pose, fr: Flexion avant relâchée}
+aliases:
+  en: [Ragdoll Forward Fold, Rag Doll Pose, Dangling Pose]
+  fr: [Baddha Hasta Uttanasana, Poupée de chiffon]
+pattern: stretch
+position: standing
+level: beginner
+goals: [recovery, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet hip-width apart.
+    - Bend forward from your hips, with your knees clearly bent.
+    - Hold your opposite elbows and let your head and trunk hang.
+    - Breathe slowly, sway a little if it feels good, then roll back up without hurrying.
+  fr:
+    - Debout, pieds à largeur de hanches.
+    - Penchez-vous à partir des hanches, genoux nettement pliés.
+    - Attrapez les coudes opposés et laissez pendre la tête et le buste.
+    - Respirez lentement, balancez-vous un peu si c'est agréable, puis remontez sans vous presser.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: neck-stays-tense, form: neck}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: ragdoll-pose
+  seconds: 6.4
+  angles:
+    hip: [125, 140]
+    shoulder: [130, 175]
+    elbow: [15, 90]
+    spine: [20, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-1378
+slug: bachata-basic-step
+name: {en: Bachata Basic Step, fr: Pas de base de la bachata}
+aliases:
+  en: [Bachata Basic, Bachata Side Basic]
+  fr: [Bachata]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, warmup]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Take a small step to the left, then bring your right foot beside it.
+    - Step to the left once more.
+    - On the fourth beat, touch the floor with your right foot and lift that hip.
+    - Go back to the right in the same way.
+  fr:
+    - Faites un petit pas à gauche, puis ramenez le pied droit à côté.
+    - Faites encore un pas à gauche.
+    - Au quatrième temps, touchez le sol du pied droit et montez la hanche.
+    - Repartez à droite de la même façon.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: hips-stay-stiff, form: hips}
+  - {id: steps-are-too-long, form: long}
+  - {id: looking-at-the-feet, form: neck}
+easier: []
+harder: []
+animation:
+  file: bachata-basic-step
+  seconds: 3.8
+  angles:
+    knee: [10, 75]
+    hip: [5, 40]
+    hip_side: [0, 30]
+    ankle: [5, 30]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

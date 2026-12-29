@@ -1,0 +1,58 @@
+id: mv-1426
+slug: iron-cross
+name: {en: Iron Cross, fr: Croix de fer aux anneaux}
+aliases:
+  en: [Iron Cross on Rings, Ring Cross, Rings Iron Cross]
+  fr: [Croix de fer]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength]
+practices: [calisthenics]
+equipment: [rings]
+muscles:
+  - {id: lats, role: primary}
+  - {id: chest, role: primary}
+  - {id: core, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: side_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Start from a firm support on the rings, arms straight, shoulders low.
+    - Open your arms slowly to the sides, elbows locked, palms turned down.
+    - Stop when your arms are level with your shoulders and your body makes a cross.
+    - "Hold for a few seconds. Learn it with a band or a spotter: the elbows and shoulders need months to get ready."
+  fr:
+    - Partez d'un appui solide aux anneaux, bras tendus, épaules basses.
+    - Ouvrez lentement les bras sur les côtés, coudes verrouillés, paumes vers le bas.
+    - Arrêtez-vous quand les bras sont à hauteur des épaules et que le corps forme une croix.
+    - "Tenez quelques secondes. Apprenez avec un élastique ou un pareur : coudes et épaules ont besoin de mois pour s'y préparer."
+breathing: hold
+cautions: [hard, anchor, shoulder]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: shoulders-creep-up-to-the-ears, form: high}
+  - {id: legs-kick-to-help, form: pike}
+easier: []
+harder: []
+animation:
+  file: iron-cross
+  seconds: 5.6
+  angles:
+    shoulder: [10, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

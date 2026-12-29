@@ -1,0 +1,55 @@
+id: mv-0998
+slug: active-hang
+name: {en: Active Hang, fr: Suspension active}
+aliases:
+  en: [Engaged Hang, Scapular Hang]
+  fr: [Suspension épaules engagées]
+pattern: vertical_pull
+position: hanging
+level: beginner
+goals: [posture, strength]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: traps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hang from a bar with straight arms.
+    - Pull your shoulders down, away from your ears, without bending your elbows.
+    - Keep your belly light but firm.
+    - Hold and breathe quietly.
+  fr:
+    - Suspendez-vous à une barre, bras tendus.
+    - Tirez les épaules vers le bas, loin des oreilles, sans plier les coudes.
+    - Gardez le ventre légèrement contracté.
+    - Tenez en respirant calmement.
+breathing: hold
+cautions: [hang]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-bend, form: bent}
+  - {id: body-does-not-stay-still}
+easier: [dead-hang]
+harder: [scapular-pull-up, one-arm-dead-hang]
+animation:
+  file: active-hang
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

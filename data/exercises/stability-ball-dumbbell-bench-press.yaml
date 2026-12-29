@@ -1,0 +1,56 @@
+id: mv-1842
+slug: stability-ball-dumbbell-bench-press
+name: {en: Stability Ball Dumbbell Bench Press, fr: Développé couché sur ballon avec haltères}
+aliases:
+  en: [Swiss Ball Dumbbell Press, Stability Ball Chest Press, DB Press on Stability Ball]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [dumbbell, ball]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on a large ball and walk your feet forward until your head and upper back rest on it, hips level with your knees. Hold a dumbbell in each hand above your shoulders, palms facing your feet.
+    - Bend your elbows and lower the weights slowly beside your chest.
+    - Keep your hips high and your wrists straight above your elbows.
+    - Push the weights up until your arms are straight.
+  fr:
+    - Asseyez-vous sur un gros ballon et avancez les pieds jusqu'à y poser la tête et le haut du dos, hanches à hauteur des genoux. Tenez un haltère dans chaque main au-dessus des épaules, paumes vers les pieds.
+    - Pliez les coudes et descendez lentement les charges de chaque côté de la poitrine.
+    - Gardez les hanches hautes et les poignets droits au-dessus des coudes.
+    - Poussez les charges jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench, ball]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: [dumbbell-bench-press]
+harder: []
+animation:
+  file: stability-ball-dumbbell-bench-press
+  seconds: 3.4
+  angles:
+    shoulder: [55, 85]
+    elbow: [25, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

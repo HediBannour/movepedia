@@ -1,0 +1,58 @@
+id: mv-0711
+slug: bow-pose
+name: {en: Bow Pose, fr: Posture de l'arc}
+aliases:
+  en: [Dhanurasana]
+  fr: [Dhanurasana]
+pattern: trunk_extension
+position: prone
+level: intermediate
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your stomach, bend your knees and hold your ankles.
+    - Push your feet into your hands.
+    - Let your chest and thighs rise together.
+    - Keep your knees hip-width apart and breathe. Release gently.
+  fr:
+    - Sur le ventre, pliez les genoux et attrapez les chevilles.
+    - Poussez les pieds dans les mains.
+    - Laissez monter ensemble la poitrine et les cuisses.
+    - Gardez les genoux à largeur de hanches et respirez. Relâchez doucement.
+breathing: calm
+cautions: [spine, knee]
+mistakes:
+  - {id: knees-spread-apart, form: knees}
+  - {id: head-is-thrown-back, form: neck}
+easier: [locust-pose, half-frog-pose]
+harder: [pilates-rocking]
+animation:
+  file: bow-pose
+  seconds: 6.4
+  angles:
+    knee: [95, 140]
+    hip: [-35, 15]
+    shoulder: [25, 50]
+    elbow: [5, 40]
+    spine: [5, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

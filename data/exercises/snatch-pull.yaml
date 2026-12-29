@@ -1,0 +1,62 @@
+id: mv-0526
+slug: snatch-pull
+name: {en: Snatch Pull, fr: Tirage d'arraché}
+aliases:
+  en: [Snatch Pulls, Barbell Snatch Pull, Oly Snatch Pull]
+  fr: [Snatch pull]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: quads, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start with a wide grip, the bar close to your legs, back flat.
+    - Push the floor away and keep the bar close.
+    - Straighten your hips, knees and ankles fast and lift your shoulders. Your arms stay straight.
+    - Lower the bar under control.
+  fr:
+    - Prise large, barre près des jambes, dos plat.
+    - Poussez dans le sol en gardant la barre près du corps.
+    - Tendez vite hanches, genoux et chevilles et haussez les épaules. Les bras restent tendus.
+    - Redescendez la barre en contrôlant.
+breathing: brace
+cautions: [heavy, technique]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+easier: []
+harder: [barbell-muscle-snatch]
+animation:
+  file: snatch-pull
+  seconds: 4.1
+  angles:
+    knee: [5, 100]
+    hip: [-10, 145]
+    ankle: [-25, 20]
+    shoulder: [40, 75]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

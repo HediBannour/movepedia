@@ -1,0 +1,55 @@
+id: mv-1866
+slug: advanced-tuck-planche
+name: {en: Advanced Tuck Planche, fr: "Planche groupée, dos plat"}
+aliases:
+  en: [Advanced Tucked Planche, Flat-Back Tuck Planche, Open Tuck Planche]
+  fr: [Planche groupée avancée]
+pattern: horizontal_push
+position: support
+level: advanced
+goals: [strength, balance]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: chest, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Place your hands on the floor or on low bars, arms straight.
+    - Lean your shoulders forward, past your hands.
+    - Lift your feet with your knees bent, then move your knees away from your chest until your back is flat and your hips are level with your shoulders.
+    - Hold with your arms locked and keep breathing.
+  fr:
+    - Posez les mains au sol ou sur des barres basses, bras tendus.
+    - Avancez les épaules au-delà des mains.
+    - Décollez les pieds, genoux pliés, puis éloignez les genoux de la poitrine jusqu'à avoir le dos plat, hanches à hauteur d'épaules.
+    - Tenez bras verrouillés, en respirant.
+breathing: hold
+cautions: [hard, wrist]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: hips-drop, form: drop}
+easier: [tuck-planche]
+harder: []
+animation:
+  file: advanced-tuck-planche
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

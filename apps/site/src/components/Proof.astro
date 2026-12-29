@@ -1,0 +1,35 @@
+---
+/** The studies behind a sentence: from the list of a guide or a test (`by`), or written on the page of an exercise (`study`). */
+import type { Cite, Evidence, Language, Reference } from '@movepedia/data'
+import { guides } from '@/i18n/guides'
+import { library } from '@/lib/library'
+
+type Shown = Pick<Reference, 'level' | 'authors' | 'year' | 'title' | 'read' | 'doi' | 'url'> & { journal?: string }
+interface Props { language: Language; by?: Cite[]; study?: Evidence }
+const { language, by = [], study } = Astro.props
+const t = guides[language]
+const refs = new Map(library.references.map((r) => [r.id, r]))
+const groups: { r: Shown; cites: { passage: string }[] }[] = study
+  ? [{ r: study, cites: [study] }]
+  : [...Map.groupBy(by, (c) => c.ref)].map(([id, cites]) => ({ r: refs.get(id) as Reference, cites }))
+---
+
+{
+  groups.map(({ r, cites }) => (
+    <details class="proof">
+      <summary><strong>{t.levels[r.level]}</strong>, {r.authors}, {r.year}</summary>
+      <div>
+        {cites.map((c) => <blockquote lang="en">{c.passage}</blockquote>)}
+        <p><a href={r.url ?? `https://doi.org/${r.doi}`} hreflang="en">{r.title}</a>. {r.journal ? `${r.journal}, ${r.year}` : r.year}. <span class="soft">{r.read === 'full' ? t.full : t.abstract}.</span></p>
+      </div>
+    </details>
+  ))
+}
+<style>
+  .proof { margin-top: var(--s1); font-size: 0.9375rem; }
+  summary { cursor: pointer; color: var(--soft); min-height: 1.75rem; width: fit-content; }
+  summary:hover { color: var(--ink); text-decoration: underline; }
+  summary strong { color: var(--ink); }
+  div { margin-block: var(--s2) var(--s3); background: var(--stage-low); padding: var(--s3) var(--s4); display: grid; gap: var(--s2); }
+  blockquote { margin: 0; font-style: italic; }
+</style>

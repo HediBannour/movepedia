@@ -1,0 +1,54 @@
+id: mv-1226
+slug: sideways-walk
+name: {en: Sideways Walk, fr: Marche de côté}
+aliases:
+  en: [Side Stepping]
+  fr: [Pas latéraux]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, daily]
+practices: []
+equipment: [support]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: adductors, role: primary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Face a wall or a kitchen counter, hands close to it.
+    - Take a step to the side.
+    - Bring the other foot next to it.
+    - Go along the counter, then come back.
+  fr: ["Face à un mur ou à un plan de travail, mains à proximité.", Faites un pas de côté., Ramenez l'autre pied., "Longez l'appui, puis revenez."]
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: torso-leans-forward, form: forward}
+  - {id: hips-turn-sideways, form: turn}
+  - {id: looking-at-the-feet, form: neck}
+  - {id: feet-cross}
+easier: []
+harder: []
+animation:
+  file: sideways-walk
+  seconds: 8
+  angles:
+    knee: [5, 40]
+    hip_side: [0, 35]
+    ankle: [-45, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,61 @@
+id: mv-1660
+slug: c-skip
+name: {en: C-Skip, fr: Sautillés avec ouverture de genou}
+aliases:
+  en: []
+  fr: [C-skip]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [coordination, warmup, mobility]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: abductors, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Walk forward and lift one knee to hip height, toes up.
+    - On the next hop, open the same knee out to the side.
+    - Bring the foot down under your hips and change legs.
+    - Keep your trunk facing forward and your arms in rhythm.
+  fr:
+    - Avancez en levant un genou à hauteur de hanche, orteils relevés.
+    - Au sautillement suivant, ouvrez le même genou sur le côté.
+    - Reposez le pied sous les hanches et changez de jambe.
+    - Gardez le buste face à la route et les bras en rythme.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: knees-stay-too-low, form: low}
+  - {id: torso-leans-back, form: back}
+  - {id: hips-turn-with-the-leg, form: twist}
+easier: [a-skip]
+harder: []
+animation:
+  file: c-skip
+  seconds: 1.2
+  angles:
+    knee: [40, 100]
+    hip: [25, 90]
+    hip_side: [0, 45]
+    ankle: [0, 20]
+    shoulder: [10, 65]
+    elbow: [50, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

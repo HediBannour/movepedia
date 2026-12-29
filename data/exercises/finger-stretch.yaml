@@ -1,0 +1,45 @@
+id: mv-1173
+slug: finger-stretch
+name: {en: Finger Fan, fr: Éventail des doigts}
+aliases:
+  en: [Finger Spread, Hand Opening]
+  fr: [Ouverture des doigts]
+pattern: mobility
+position: seated
+level: beginner
+goals: [mobility, daily]
+practices: []
+equipment: [none]
+muscles:
+  - {id: forearms, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rest your forearms on a table or your thighs.
+    - Make a gentle fist.
+    - Open your hand and spread your fingers as wide as you can.
+    - Repeat slowly, then shake your hands.
+  fr:
+    - Posez les avant-bras sur une table ou sur les cuisses.
+    - Fermez doucement le poing.
+    - Ouvrez la main et écartez les doigts autant que possible.
+    - Répétez lentement, puis secouez les mains.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears}
+  - {id: rushing-the-reps}
+  - {id: holding-the-breath}
+easier: []
+harder: []
+animation: null
+sources:
+  - id: movepedia
+    for: [text, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

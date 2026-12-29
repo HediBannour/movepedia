@@ -1,0 +1,62 @@
+id: mv-0109
+slug: dumbbell-cross-body-romanian-deadlift
+name: {en: Dumbbell Cross-Body Romanian Deadlift, fr: Soulevé de terre roumain croisé avec haltère}
+aliases:
+  en: [Cross-Body Dumbbell RDL, Single-Arm Cross-Body RDL, Cross-Body Dumbbell Deadlift, Diagonal Dumbbell RDL]
+  fr: []
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart and your knees slightly bent. Hold a dumbbell in one hand; rest the other hand on your hip. Lower the weight towards the opposite foot.
+    - Push your hips back and let the weight slide down along your legs, back flat.
+    - Stop when you feel the back of your thighs stretch.
+    - Push your hips forward to stand up. Change arms after your set.
+  fr:
+    - Debout, pieds à largeur de hanches, genoux légèrement pliés. Tenez un haltère d'une main ; posez l'autre main sur la hanche. Descendez la charge vers le pied opposé.
+    - Reculez les hanches et laissez la charge glisser le long des jambes, dos plat.
+    - Arrêtez-vous quand l'arrière des cuisses s'étire.
+    - Poussez les hanches vers l'avant pour vous redresser. Changez de bras après la série.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: []
+animation:
+  file: dumbbell-cross-body-romanian-deadlift
+  seconds: 4
+  angles:
+    knee: [5, 40]
+    hip: [0, 105]
+    shoulder: [25, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

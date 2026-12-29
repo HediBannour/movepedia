@@ -1,0 +1,56 @@
+id: mv-1185
+slug: quadruped-wrist-rocks
+name: {en: Wrist Rocks on All Fours, fr: Bascules sur les poignets à quatre pattes}
+aliases:
+  en: [Wrist Prep, Kneeling Wrist Rocks]
+  fr: [Préparation des poignets]
+pattern: mobility
+position: quadruped
+level: beginner
+goals: [warmup, mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - On all fours, place your hands flat, fingers forward.
+    - Rock your shoulders slowly over your fingers and back.
+    - Turn your fingers to the sides and repeat.
+    - Turn them towards your knees and rock gently backwards.
+  fr:
+    - À quatre pattes, mains à plat, doigts vers l'avant.
+    - Avancez et reculez lentement les épaules au-dessus des doigts.
+    - Tournez les doigts vers l'extérieur et recommencez.
+    - Tournez-les vers les genoux et basculez doucement vers l'arrière.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: back-loses-its-length, form: back}
+  - {id: rushing-the-reps}
+  - {id: forcing-until-it-hurts}
+easier: []
+harder: []
+animation:
+  file: quadruped-wrist-rocks
+  seconds: 3.6
+  angles:
+    knee: [80, 100]
+    hip: [70, 90]
+    elbow: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

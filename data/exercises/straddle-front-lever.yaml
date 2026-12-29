@@ -1,0 +1,57 @@
+id: mv-1999
+slug: straddle-front-lever
+name: {en: Straddle Front Lever, fr: "Planche avant, jambes écartées"}
+aliases:
+  en: [Straddled Front Lever]
+  fr: [Front lever écart]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength, posture]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: core, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hang from a bar with straight arms.
+    - Pull your body up until it lies flat, face to the ceiling.
+    - Spread your straight legs wide and keep your body in one line.
+    - Hold for a few seconds, then lower slowly.
+  fr:
+    - Suspendez-vous à une barre, bras tendus.
+    - Montez le corps jusqu'à l'horizontale, visage vers le plafond.
+    - Écartez largement les jambes tendues et gardez le corps aligné.
+    - Tenez quelques secondes, puis redescendez lentement.
+breathing: hold
+cautions: [hard, hang]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: hips-drop, form: low}
+easier: []
+harder: [front-lever]
+animation:
+  file: straddle-front-lever
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

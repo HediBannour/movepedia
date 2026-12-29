@@ -1,0 +1,59 @@
+id: mv-0146
+slug: dumbbell-figure-four-heels-elevated-hip-thrust
+name: {en: Dumbbell Figure-Four Heels-Elevated Hip Thrust, fr: Poussée de hanches en quatre avec haltère}
+aliases:
+  en: [Figure-Four Hip Thrust, Single-Leg Figure-Four Hip Thrust, Dumbbell Figure-4 Hip Thrust, Figure Four Single-Leg Hip Thrust]
+  fr: []
+pattern: hinge
+position: supine
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [dumbbell, bench, box]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Sit on the floor with your upper back against a bench and a dumbbell across the fold of your hips. Place one heel on a box and cross the other ankle over that knee.
+    - Keep your hips level. The crossed leg does no work.
+    - Push through the working heel and lift your hips until thigh and trunk are level.
+    - Lower slowly. Change sides.
+  fr:
+    - Asseyez-vous au sol, haut du dos contre un banc, un haltère dans le pli des hanches. Posez un talon sur une caisse et croisez l'autre cheville sur ce genou.
+    - Gardez le bassin horizontal. La jambe croisée ne travaille pas.
+    - Poussez dans le talon et montez les hanches jusqu'à aligner cuisse et buste.
+    - Redescendez lentement. Changez de côté.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: dumbbell-figure-four-heels-elevated-hip-thrust
+  seconds: 3.4
+  angles:
+    knee: [95, 110]
+    hip: [20, 80]
+    ankle: [-15, 5]
+    elbow: [80, 100]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

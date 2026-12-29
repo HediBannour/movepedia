@@ -1,0 +1,55 @@
+id: mv-0640
+slug: neck-extension
+name: {en: Neck Extension, fr: Extension du cou sur banc}
+aliases:
+  en: [Prone Neck Extension, Neck Extensor Curl, Reverse Neck Curl]
+  fr: []
+pattern: neck
+position: prone
+level: beginner
+goals: [strength]
+practices: []
+equipment: [incline_bench]
+muscles:
+  - {id: neck, role: primary}
+  - {id: traps, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lean your chest on an inclined bench, feet on the floor, with your head free above the top edge.
+    - Let your chin sink slowly towards your chest.
+    - Lift your head until your neck is straight, no further.
+    - Move only your head, and stop at once if you feel dizzy.
+  fr:
+    - Appuyez la poitrine sur un banc incliné, pieds au sol, la tête libre au-dessus du bord.
+    - Laissez descendre lentement le menton vers la poitrine.
+    - Relevez la tête jusqu'à avoir la nuque droite, pas plus.
+    - Ne bougez que la tête et arrêtez tout de suite en cas de vertige.
+breathing: lift
+cautions: [neckcare]
+mistakes:
+  - {id: shoulders-lift-to-help, form: lift}
+  - {id: head-moves-only-a-little, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [head-harness-neck-extension]
+animation:
+  file: neck-extension
+  seconds: 3
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

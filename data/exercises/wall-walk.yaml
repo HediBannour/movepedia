@@ -1,0 +1,57 @@
+id: mv-0805
+slug: wall-walk
+name: {en: Wall Walk, fr: Marche des pieds au mur}
+aliases:
+  en: [Wall Climb, Wall Crawl]
+  fr: [Montée au mur]
+pattern: vertical_push
+position: support
+level: intermediate
+goals: [strength, coordination]
+practices: [calisthenics]
+equipment: [mat, wall]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: chest, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your stomach with your feet against a wall.
+    - Push up to a plank and put your feet on the wall.
+    - Walk your feet up and your hands in until your body is steep.
+    - Walk back down with the same control.
+  fr:
+    - Sur le ventre, pieds contre un mur.
+    - Poussez en planche et posez les pieds sur le mur.
+    - Montez les pieds et rapprochez les mains jusqu'à être presque vertical.
+    - Redescendez avec le même contrôle.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: elbows-bend, form: bent}
+easier: []
+harder: [chest-to-wall-handstand]
+animation:
+  file: wall-walk
+  seconds: 12
+  angles:
+    ankle: [-10, 25]
+    shoulder: [70, 175]
+    elbow: [5, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

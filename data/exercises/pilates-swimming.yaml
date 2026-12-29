@@ -1,0 +1,53 @@
+id: mv-0755
+slug: pilates-swimming
+name: {en: Pilates Swimming, fr: La nage (Pilates)}
+aliases:
+  en: []
+  fr: [Swimming]
+pattern: trunk_extension
+position: prone
+level: beginner
+goals: [strength, coordination]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: upper_back, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your stomach with your arms stretched forward.
+    - Lift your arms, chest and legs a little.
+    - Beat the opposite arm and leg up and down in small, quick movements.
+    - Look at the floor and keep breathing.
+  fr:
+    - Sur le ventre, bras tendus devant.
+    - Décollez un peu les bras, la poitrine et les jambes.
+    - Battez le bras et la jambe opposés de haut en bas, petits et rapides.
+    - Regardez le sol et continuez à respirer.
+breathing: rhythm
+cautions: [spine]
+mistakes:
+  - {id: head-is-thrown-back, form: neck}
+  - {id: knees-bend, form: knees}
+easier: [supermans]
+harder: [pilates-swan-dive]
+animation:
+  file: pilates-swimming
+  seconds: 0.9
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

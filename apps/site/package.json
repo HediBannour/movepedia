@@ -1,0 +1,24 @@
+{
+  "name": "@movepedia/site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --port 4391",
+    "build": "astro build",
+    "preview": "astro preview --port 4391"
+  },
+  "dependencies": {
+    "@astrojs/preact": "^6.1.7",
+    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.1",
+    "@movepedia/coach": "workspace:*",
+    "@movepedia/data": "workspace:*",
+    "@movepedia/player": "workspace:*",
+    "@simplewebauthn/browser": "^14.2.0",
+    "astro": "^7.5.3",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@astrojs/ts-content-mapper": "^0.2.1"
+  }
+}

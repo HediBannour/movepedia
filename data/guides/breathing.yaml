@@ -1,0 +1,25 @@
+slug: breathing
+title: { en: Breathing during effort, fr: Respirer pendant l'effort }
+short:
+  en: 'With light and medium loads, breathe out while you push or pull. With heavy loads, most people hold their breath for a moment. It stiffens the trunk and raises blood pressure.'
+  fr: 'Avec des charges légères ou moyennes, soufflez pendant l''effort. Avec des charges lourdes, la plupart des gens bloquent un instant leur respiration. Cela rigidifie le tronc et fait monter la tension.'
+parts:
+  - title: { en: Holding your breath, fr: Bloquer sa respiration }
+    text:
+      - en: 'Above 80% of the maximum, or close to failure, a short hold is unavoidable.'
+        fr: 'Au-dessus de 80 % du maximum, ou près de l''échec, un court blocage est inévitable.'
+        by: [{ ref: hackett-2013, passage: 'a brief Valsalva maneuver (VM) is unavoidable when lifting heavy loads (>80% of maximal voluntary contraction) or when lifting lighter loads to failure' }]
+      - en: 'The hold raises the pressure in the belly, which may help the trunk stay stiff. It also raises blood pressure.'
+        fr: 'Ce blocage augmente la pression dans le ventre, ce qui peut aider le tronc à rester rigide. Il augmente aussi la tension artérielle.'
+        by: [{ ref: hackett-2013, passage: 'the VM effectively increases IAP, which may assist with spine stability and trunk rigidity during resistance exercise' }, { ref: hackett-2013, passage: 'The VM was associated with an increase in blood pressure during resistance exercise' }]
+  - title: { en: Breathing to calm down, fr: Respirer pour se calmer }
+    text:
+      - en: 'In 12 trials with 785 adults, breathing exercises went with a little less stress than doing nothing special. Most of these trials had flaws.'
+        fr: 'Dans 12 essais avec 785 adultes, des exercices de respiration s''accompagnaient d''un peu moins de stress que l''absence d''exercice. La plupart de ces essais avaient des défauts.'
+        by: [{ ref: fincham-2023, passage: 'The primary outcome self-reported/subjective stress included 12 randomised-controlled trials (k = 12) with a total of 785 adult participants. Most studies were deemed as being at moderate risk of bias.' }]
+practice:
+  - { en: 'Breathe in on the easy part, out on the hard part. If you lose count, just keep breathing.', fr: 'Inspirez sur la partie facile, soufflez sur la partie difficile. Si vous perdez le fil, continuez simplement à respirer.' }
+  - { en: 'High blood pressure, heart or eye disease, pregnancy: ask your doctor before heavy loads, and do not hold your breath.', fr: 'Hypertension, maladie du cœur ou des yeux, grossesse : demandez à votre médecin avant de porter lourd, et ne bloquez pas votre respiration.' }
+  - { en: 'Dizzy? Put the load down, sit, breathe normally.', fr: 'La tête tourne ? Posez la charge, asseyez-vous, respirez normalement.' }
+exercises: [dead-bug, pallof-press, bodyweight-squat]
+reviews: []

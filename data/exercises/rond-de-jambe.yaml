@@ -1,0 +1,59 @@
+id: mv-1351
+slug: rond-de-jambe
+name: {en: Rond de Jambe, fr: Rond de jambe à terre}
+aliases:
+  en: [Rond de Jambe à Terre, Ballet Leg Circle]
+  fr: [Rond de jambe]
+pattern: balance
+position: standing
+level: beginner
+goals: [mobility, coordination]
+practices: [dance]
+equipment: [support]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: abductors, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg beside a support, feet turned out.
+    - Slide the other foot forward until only the toes touch the floor.
+    - "Draw a half-circle with them: front, side, back."
+    - Keep your hips still, bring your heels together and start again. Change legs.
+  fr:
+    - Debout sur une jambe, près d'un appui, pieds ouverts.
+    - Glissez l'autre pied devant jusqu'à ce que seuls les orteils touchent le sol.
+    - "Dessinez un demi-cercle : devant, côté, derrière."
+    - Gardez le bassin immobile, ramenez les talons ensemble et recommencez. Changez de jambe.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: hips-turn-with-the-leg, form: hips}
+  - {id: hip-lifts-to-help, form: hitch}
+  - {id: knees-bend, form: knees}
+easier: []
+harder: []
+animation:
+  file: rond-de-jambe
+  seconds: 5.2
+  angles:
+    knee: [5, 40]
+    hip: [-25, 30]
+    hip_side: [0, 30]
+    ankle: [-65, 5]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

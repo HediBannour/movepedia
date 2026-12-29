@@ -1,0 +1,57 @@
+id: mv-0189
+slug: barbell-bench-press
+name: {en: Barbell Bench Press, fr: Développé couché à la barre}
+aliases:
+  en: [Bench Press, BB Bench Press, Flat Barbell Bench Press, Flat Barbell Chest Press, Flat Bench Press]
+  fr: [Développé couché, Bench press, Couché barre]
+pattern: horizontal_push
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, bench, rack]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench with your eyes under the bar, feet flat, shoulder blades pulled together. Hold the barbell with your palms facing your feet.
+    - Lift the bar out and bring it above your shoulders, arms straight.
+    - Lower it slowly to the middle of your chest, elbows at about 45 to 70 degrees from your sides.
+    - Push it back up until your arms are straight.
+  fr:
+    - Allongez-vous sur le banc, yeux sous la barre, pieds à plat, omoplates serrées. Tenez la barre paumes tournées vers les pieds.
+    - Décrochez la barre et amenez-la au-dessus des épaules, bras tendus.
+    - Descendez-la lentement au milieu de la poitrine, coudes écartés du corps d'environ 45 à 70 degrés.
+    - Repoussez-la jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+  - {id: hips-come-off-the-bench, form: hips}
+easier: [dumbbell-bench-press, smith-machine-bench-press]
+harder: [wide-grip-barbell-bench-press, barbell-close-grip-bench-press, spoto-press, larsen-press, paused-bench-press, feet-up-bench-press, bench-press-with-chains, bench-press-with-bands]
+animation:
+  file: barbell-bench-press
+  seconds: 3.6
+  angles:
+    shoulder: [55, 90]
+    elbow: [15, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

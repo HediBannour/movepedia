@@ -1,0 +1,55 @@
+id: mv-0321
+slug: trap-bar-shrug
+name: {en: Trap Bar Shrug, fr: Haussement d'épaules à la barre hexagonale}
+aliases:
+  en: [Hex Bar Shrug, Trap Bar Shrugs, Neutral-Grip Trap Bar Shrug]
+  fr: [Shrug]
+pattern: shrug
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [trap_bar]
+muscles:
+  - {id: traps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand inside the trap bar, grip the side handles and stand tall with straight arms.
+    - Lift your shoulders straight up towards your ears.
+    - Hold for a moment. Do not roll them.
+    - Lower slowly.
+  fr:
+    - Placez-vous dans la barre hexagonale, saisissez les poignées latérales et redressez-vous, bras tendus.
+    - Montez les épaules à la verticale vers les oreilles.
+    - Marquez un temps. Ne les roulez pas.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-roll-forward, form: roll}
+  - {id: shoulders-rise-only-a-little, form: half}
+  - {id: head-pushes-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: trap-bar-shrug
+  seconds: 2.6
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

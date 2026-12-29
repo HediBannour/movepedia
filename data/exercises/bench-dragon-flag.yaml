@@ -1,0 +1,57 @@
+id: mv-0485
+slug: bench-dragon-flag
+name: {en: Bench Dragon Flag, fr: Drapeau sur banc}
+aliases:
+  en: [Bench-Anchored Dragon Flag, Flat Bench Dragon Flag]
+  fr: [Dragon flag]
+pattern: trunk_stability
+position: supine
+level: advanced
+goals: [strength]
+practices: [calisthenics]
+equipment: [bench]
+muscles:
+  - {id: core, role: primary}
+  - {id: lats, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on a bench and hold the edge behind your head.
+    - Lift your legs and hips until only your shoulders touch the bench.
+    - Lower your straight body slowly.
+    - Stop before your lower back arches, then lift again.
+  fr:
+    - Allongez-vous sur un banc et tenez le bord derrière la tête.
+    - Levez les jambes et le bassin jusqu'à n'avoir que les épaules sur le banc.
+    - Descendez lentement le corps bien droit.
+    - Arrêtez-vous avant que le bas du dos ne se creuse, puis remontez.
+breathing: lower
+cautions: [hard, neckload]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [lying-straight-leg-raise, hip-lift-with-legs-up]
+harder: []
+animation:
+  file: bench-dragon-flag
+  seconds: 4.4
+  angles:
+    shoulder: [110, 130]
+    spine: [0, 20]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-0491
+slug: body-saw
+name: {en: Body Saw, fr: Planche glissée}
+aliases:
+  en: [Slider Body Saw, Forearm Plank Body Saw]
+  fr: [Body saw]
+pattern: trunk_stability
+position: plank
+level: advanced
+goals: [strength]
+practices: []
+equipment: [slider, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Take a forearm plank with your feet on sliders.
+    - Push your body back a little with your forearms.
+    - Pull it forward again.
+    - Your hips never sink.
+  fr:
+    - En planche sur les avant-bras, pieds sur des patins.
+    - Reculez légèrement le corps en poussant avec les avant-bras.
+    - Ramenez-le vers l'avant.
+    - Le bassin ne s'affaisse jamais.
+breathing: hold
+cautions: [lowback]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: head-drops-forward, form: neck}
+easier: [rkc-plank]
+harder: []
+animation:
+  file: body-saw
+  seconds: 3.4
+  angles:
+    shoulder: [80, 120]
+    elbow: [60, 100]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

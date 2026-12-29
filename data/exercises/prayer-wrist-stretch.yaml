@@ -1,0 +1,53 @@
+id: mv-1172
+slug: prayer-wrist-stretch
+name: {en: Prayer Stretch, fr: Étirement des poignets en prière}
+aliases:
+  en: [Wrist Prayer Stretch]
+  fr: [Paumes jointes]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility, daily]
+practices: []
+equipment: [none]
+muscles:
+  - {id: forearms, role: primary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Press your palms together in front of your chest.
+    - Lower your hands slowly while your palms stay together.
+    - Stop when your forearms stretch.
+    - Turn your fingers down and do it with the backs of your hands.
+  fr:
+    - Pressez les paumes l'une contre l'autre devant la poitrine.
+    - Descendez lentement les mains en gardant les paumes jointes.
+    - Arrêtez-vous quand les avant-bras s'étirent.
+    - Retournez les doigts vers le bas et refaites-le dos des mains joints.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: hands-stay-too-high, form: half}
+  - {id: forcing-until-it-hurts}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: prayer-wrist-stretch
+  seconds: 6.4
+  angles:
+    elbow: [75, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

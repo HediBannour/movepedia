@@ -1,0 +1,60 @@
+id: mv-0672
+slug: sled-pull
+name: {en: Sled Pull, fr: Tirage de traîneau}
+aliases:
+  en: [Rope Sled Pull, Rope Sled Drag, Sled Rope Pull]
+  fr: []
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, strength, power]
+practices: []
+equipment: [sled]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Face the sled, hold the straps with straight arms and lean back a little, back flat.
+    - Walk backwards with short, strong steps.
+    - Push with your legs; your arms stay straight.
+    - Keep your trunk tight from start to finish.
+  fr:
+    - Face au traîneau, tenez les sangles bras tendus et penchez-vous légèrement en arrière, dos plat.
+    - Reculez à petits pas puissants.
+    - Poussez avec les jambes ; les bras restent tendus.
+    - Gardez le corps gainé du début à la fin.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: sled-pull
+  seconds: 1.3
+  angles:
+    knee: [60, 115]
+    hip: [30, 70]
+    ankle: [5, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1325
+slug: fencing-advance-and-retreat
+name: {en: Fencing Advance and Retreat, fr: Marche et retraite d'escrime}
+aliases:
+  en: [Fencing Footwork, Fencing Advance, Fencing Retreat]
+  fr: [Déplacements d'escrime]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, conditioning]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand on guard, feet at a right angle and knees bent.
+    - To advance, lift the front toes, step forward, then bring the back foot up by the same distance.
+    - To retreat, move the back foot first.
+    - Keep your head level and never cross your feet.
+  fr:
+    - En garde, pieds à angle droit, genoux pliés.
+    - Pour marcher, levez les orteils avant, avancez, puis ramenez le pied arrière de la même distance.
+    - Pour rompre, commencez par le pied arrière.
+    - Gardez la tête à la même hauteur et ne croisez jamais les pieds.
+breathing: rhythm
+cautions: [knee]
+mistakes:
+  - {id: standing-too-tall, form: bounce}
+  - {id: feet-come-together, form: cross}
+  - {id: torso-leans-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: fencing-advance-and-retreat
+  seconds: 2.8
+  angles:
+    knee: [50, 70]
+    hip: [10, 25]
+    ankle: [10, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

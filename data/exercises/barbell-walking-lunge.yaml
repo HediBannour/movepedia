@@ -1,0 +1,60 @@
+id: mv-0044
+slug: barbell-walking-lunge
+name: {en: Barbell Walking Lunge, fr: Fentes marchées à la barre}
+aliases:
+  en: [BB Walking Lunge, Barbell Walking Lunges, Walking Barbell Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: advanced
+goals: [strength, conditioning, balance]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with free space in front of you. Rest the barbell on your upper back, hands just outside your shoulders.
+    - Take a long step and lower your back knee towards the floor.
+    - Push through the front foot and step straight into the next lunge with the other leg.
+    - Keep your trunk upright from step to step.
+  fr:
+    - Debout, avec de l'espace devant vous. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules.
+    - Faites un grand pas et descendez le genou arrière vers le sol.
+    - Poussez sur le pied avant et enchaînez directement avec l'autre jambe.
+    - Gardez le buste droit d'un pas à l'autre.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: upper-back-slouches, form: slouch}
+easier: [dumbbell-walking-lunges]
+harder: [barbell-overhead-walking-lunge, barbell-front-rack-walking-lunge]
+animation:
+  file: barbell-walking-lunge
+  seconds: 5.2
+  angles:
+    knee: [20, 110]
+    hip: [5, 85]
+    ankle: [10, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

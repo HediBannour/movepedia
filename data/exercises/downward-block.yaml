@@ -1,0 +1,59 @@
+id: mv-1323
+slug: downward-block
+name: {en: Downward Block, fr: Blocage bas (karaté)}
+aliases:
+  en: [Gedan-Barai, Low Block, Down Block]
+  fr: [Gedan-barai]
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [coordination, power]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Take a long stance and bring the front fist to the opposite shoulder.
+    - Sweep the forearm down and across, over the front thigh.
+    - Pull the other fist back to your hip at the same time.
+    - Stop above the front knee, arm almost straight, trunk upright.
+  fr:
+    - Prenez une position longue et amenez le poing avant à l'épaule opposée.
+    - Balayez l'avant-bras vers le bas, au-dessus de la cuisse avant.
+    - Tirez en même temps l'autre poing à la hanche.
+    - Arrêtez-vous au-dessus du genou avant, bras presque tendu, buste droit.
+breathing: sharp
+cautions: [comfort]
+mistakes:
+  - {id: torso-leans-forward, form: lean}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: knee-caves-in, form: knees}
+easier: []
+harder: []
+animation:
+  file: downward-block
+  seconds: 2.8
+  angles:
+    hip: [-45, -25]
+    hip_side: [5, 35]
+    shoulder: [40, 80]
+    elbow: [25, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

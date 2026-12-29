@@ -1,0 +1,56 @@
+id: mv-0751
+slug: pilates-teaser
+name: {en: Pilates Teaser, fr: Le teaser (Pilates)}
+aliases:
+  en: [Teaser, V-Sit]
+  fr: [Teaser, Posture en V]
+pattern: trunk_flexion
+position: supine
+level: advanced
+goals: [strength, balance]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your legs together.
+    - Raise your legs and roll your trunk up at the same time.
+    - Balance in a V with your arms towards your feet.
+    - Roll down slowly, back first, then legs.
+  fr:
+    - Sur le dos, jambes jointes.
+    - Montez les jambes et enroulez le buste en même temps.
+    - Tenez en équilibre en V, bras vers les pieds.
+    - Redescendez lentement, le dos puis les jambes.
+breathing: lift
+cautions: [spine, hard]
+mistakes:
+  - {id: using-momentum, form: swing}
+  - {id: knees-bend, form: knees}
+  - {id: back-loses-its-length, form: back}
+easier: [pilates-roll-up, pilates-single-leg-teaser]
+harder: [pilates-hip-twist]
+animation:
+  file: pilates-teaser
+  seconds: 5.4
+  angles:
+    hip: [5, 90]
+    shoulder: [85, 165]
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

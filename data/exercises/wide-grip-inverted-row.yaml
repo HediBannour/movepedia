@@ -1,0 +1,58 @@
+id: mv-1972
+slug: wide-grip-inverted-row
+name: {en: Wide-Grip Inverted Row, fr: "Tirage horizontal sous la barre, prise large"}
+aliases:
+  en: [Wide Inverted Row]
+  fr: [Traction australienne prise large]
+pattern: horizontal_pull
+position: hanging
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: lats, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang under a fixed bar with straight arms, heels on the floor. Hands clearly wider than your shoulders.
+    - Make one straight line from your heels to your head.
+    - Pull your chest to the bar and squeeze your shoulder blades. Your elbows point out to the sides.
+    - Lower slowly.
+  fr:
+    - Suspendez-vous sous une barre fixe, bras tendus, talons au sol. Mains nettement plus écartées que les épaules.
+    - Formez une ligne droite des talons à la tête.
+    - Tirez la poitrine vers la barre et serrez les omoplates. Les coudes s'ouvrent sur les côtés.
+    - Redescendez lentement.
+breathing: lift
+cautions: [anchor]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: chest-stays-far-from-the-bar, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: wide-grip-inverted-row
+  seconds: 3.2
+  angles:
+    shoulder: [65, 80]
+    elbow: [25, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

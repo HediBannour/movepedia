@@ -1,0 +1,56 @@
+id: mv-0223
+slug: band-pullover
+name: {en: Band Pullover, fr: Pullover avec élastique}
+aliases:
+  en: [Banded Pullover, Resistance Band Lat Pullover]
+  fr: []
+pattern: vertical_pull
+position: supine
+level: beginner
+goals: [muscle, mobility]
+practices: []
+equipment: [band, mat]
+muscles:
+  - {id: lats, role: primary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back, knees bent. Fix the band low behind your head and hold its ends with your arms almost straight behind you.
+    - Pull your hands in an arc above your chest, then down to your thighs.
+    - Keep your ribs down and your lower back still.
+    - Let your arms go back slowly by the same path.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés. Fixez l'élastique au ras du sol derrière la tête et tenez ses extrémités, bras presque tendus derrière vous.
+    - Amenez les mains en arc au-dessus de la poitrine, puis jusqu'aux cuisses.
+    - Gardez les côtes basses et le bas du dos immobile.
+    - Laissez revenir les bras lentement par le même chemin.
+breathing: lift
+cautions: [shoulder, band]
+mistakes:
+  - {id: ribs-lift-and-the-back-arches, form: arch}
+  - {id: only-half-of-the-way-shoulders, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: band-pullover
+  seconds: 3.6
+  angles:
+    shoulder: [40, 180]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

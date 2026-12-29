@@ -1,0 +1,59 @@
+id: mv-1789
+slug: dumbbell-hip-thrust
+name: {en: Dumbbell Hip Thrust, fr: Poussée de hanches avec haltère}
+aliases:
+  en: [DB Hip Thrust, Weighted Hip Thrust]
+  fr: [Hip thrust avec haltère]
+pattern: hinge
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on the floor with your upper back against a bench, feet flat. Hold a dumbbell across the fold of your hips with both hands.
+    - Tuck your chin and tighten your belly.
+    - Push through your heels and lift your hips until your thighs and trunk are level.
+    - Hold for a moment and lower slowly.
+  fr:
+    - Asseyez-vous au sol, haut du dos contre un banc, pieds à plat. Tenez un haltère à deux mains dans le pli des hanches.
+    - Rentrez le menton et serrez le ventre.
+    - Poussez dans les talons et montez les hanches jusqu'à aligner cuisses et buste.
+    - Marquez un temps et redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [barbell-hip-thrust]
+animation:
+  file: dumbbell-hip-thrust
+  seconds: 3.4
+  angles:
+    knee: [90, 115]
+    hip: [0, 80]
+    ankle: [-20, 0]
+    shoulder: [35, 50]
+    elbow: [65, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

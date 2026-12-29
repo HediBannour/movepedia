@@ -1,0 +1,54 @@
+id: mv-1135
+slug: band-kneeling-crunch
+name: {en: Band Kneeling Crunch, fr: Crunch à genoux à l'élastique}
+aliases:
+  en: [Banded Kneeling Crunch]
+  fr: [Enroulement à genoux avec élastique]
+pattern: trunk_flexion
+position: kneeling
+level: beginner
+goals: [strength]
+practices: []
+equipment: [band, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Fix the band above you and kneel in front of it.
+    - Hold it beside your head.
+    - Curl your ribs towards your hips.
+    - Come back up slowly.
+  fr:
+    - Fixez l'élastique en hauteur et mettez-vous à genoux devant.
+    - Tenez-le près de la tête.
+    - Enroulez les côtes vers les hanches.
+    - Remontez lentement.
+breathing: lift
+cautions: [band, neck]
+mistakes:
+  - {id: hips-sit-back-to-pull, form: hips}
+  - {id: back-stays-flat, form: flat}
+  - {id: rushing-the-reps}
+easier: []
+harder: []
+animation:
+  file: band-kneeling-crunch
+  seconds: 3
+  angles:
+    hip: [10, 25]
+    spine: [5, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

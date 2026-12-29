@@ -1,0 +1,54 @@
+id: mv-1791
+slug: hip-thrust-hold
+name: {en: Hip Thrust Hold, fr: Poussée de hanches tenue}
+aliases:
+  en: [Isometric Hip Thrust, Barbell Hip Thrust Hold]
+  fr: [Hip thrust isométrique]
+pattern: hinge
+position: supine
+level: intermediate
+goals: [strength, endurance]
+practices: []
+equipment: [barbell, bench]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit on the floor with your upper back against a bench, feet flat. Place the barbell, with a pad, across the fold of your hips.
+    - Tuck your chin and tighten your belly.
+    - Push through your heels and lift your hips until your thighs and trunk are level.
+    - Hold still, chin tucked and buttocks tight, and keep breathing. Then lower slowly.
+  fr:
+    - Asseyez-vous au sol, haut du dos contre un banc, pieds à plat. Placez la barre, avec une protection, dans le pli des hanches.
+    - Rentrez le menton et serrez le ventre.
+    - Poussez dans les talons et montez les hanches jusqu'à aligner cuisses et buste.
+    - Tenez sans bouger, menton rentré et fessiers serrés, en respirant. Puis redescendez lentement.
+breathing: hold
+cautions: [comfort, hold]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: lower-back-arches, form: arch}
+  - {id: going-in-too-fast, form: tempo}
+easier: []
+harder: []
+animation:
+  file: hip-thrust-hold
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

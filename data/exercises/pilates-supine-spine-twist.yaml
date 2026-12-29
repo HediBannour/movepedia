@@ -1,0 +1,54 @@
+id: mv-1608
+slug: pilates-supine-spine-twist
+name: {en: Pilates Supine Spine Twist, fr: "Pilates : torsion du dos, allongé"}
+aliases:
+  en: [Supine Spine Twist, Spine Twist Supine]
+  fr: [Torsion du dos allongée (Pilates)]
+pattern: rotation
+position: supine
+level: beginner
+goals: [mobility, strength, coordination]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your arms out to the sides and your knees bent at a right angle above your hips.
+    - Keep your knees and feet together.
+    - Breathe in and let both legs move to one side while your shoulders stay on the mat.
+    - Breathe out and bring them back with your waist, then change sides.
+  fr:
+    - Allongez-vous sur le dos, bras écartés, genoux pliés à angle droit au-dessus des hanches.
+    - Gardez les genoux et les pieds serrés.
+    - Inspirez et laissez les deux jambes partir d'un côté, épaules sur le tapis.
+    - Expirez et ramenez-les avec la taille, puis changez de côté.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: shoulder-lifts-off-the-floor, form: roll}
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: pilates-supine-spine-twist
+  seconds: 5
+  angles:
+    hip_side: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

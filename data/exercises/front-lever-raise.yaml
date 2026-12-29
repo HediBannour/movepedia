@@ -1,0 +1,57 @@
+id: mv-2001
+slug: front-lever-raise
+name: {en: Front Lever Raise, fr: Relevé en planche avant}
+aliases:
+  en: [Front Lever Pull, Front Lever Raises]
+  fr: [Front lever raise]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: core, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from a bar with straight arms.
+    - Keep your arms straight and pull the bar down towards your hips, body in one line.
+    - Rise until your body is level, face to the ceiling.
+    - Lower slowly until you hang again, without bending your elbows or hips.
+  fr:
+    - Suspendez-vous à une barre, bras tendus.
+    - Gardez les bras tendus et tirez la barre vers les hanches, corps aligné.
+    - Montez jusqu'à être à l'horizontale, visage vers le plafond.
+    - Redescendez lentement jusqu'à la suspension, sans plier les coudes ni les hanches.
+breathing: lift
+cautions: [hard, hang]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: hips-drop, form: low}
+easier: []
+harder: []
+animation:
+  file: front-lever-raise
+  seconds: 4.4
+  angles:
+    shoulder: [50, 155]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

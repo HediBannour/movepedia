@@ -1,0 +1,65 @@
+id: mv-1414
+slug: handball-jump-throw
+name: {en: Handball Jump Throw, fr: Tir en suspension au handball}
+aliases:
+  en: [Handball Jump Shot, Jump Throw]
+  fr: [Tir en extension au handball]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: primary}
+  - {id: obliques, role: primary}
+  - {id: lats, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Take a few steps with the ball in both hands, then in the throwing hand.
+    - Jump off the opposite foot and lift the other knee.
+    - Take your arm back, elbow at shoulder height or higher, and turn your chest.
+    - Throw at the top of the jump and land on the foot you jumped from, knee soft.
+  fr:
+    - Faites quelques foulées, ballon à deux mains, puis dans la main qui lance.
+    - Sautez sur le pied opposé et montez l'autre genou.
+    - Armez le bras, coude à hauteur d'épaule ou plus haut, et tournez le buste.
+    - Tirez en haut du saut et retombez sur le pied d'appel, genou souple.
+breathing: sharp
+cautions: [gesture, impact]
+mistakes:
+  - {id: elbow-drops-below-the-shoulder, form: elbow}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: only-the-arm-works, form: arm}
+easier: []
+harder: []
+animation:
+  file: handball-jump-throw
+  seconds: 2.8
+  angles:
+    knee: [25, 85]
+    hip: [10, 85]
+    hip_side: [0, 30]
+    ankle: [-45, 40]
+    shoulder: [25, 115]
+    elbow: [5, 105]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

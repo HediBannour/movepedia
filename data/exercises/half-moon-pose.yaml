@@ -1,0 +1,58 @@
+id: mv-0702
+slug: half-moon-pose
+name: {en: Half Moon Pose, fr: Posture de la demi-lune}
+aliases:
+  en: [Ardha Chandrasana]
+  fr: [Ardha Chandrasana]
+pattern: balance
+position: standing
+level: intermediate
+goals: [balance, strength]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: obliques, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - From a triangle, bend the front knee and put your hand on a block or on the floor in front of it.
+    - Shift your weight and straighten the standing leg while the other one rises.
+    - Raise your upper arm and open your chest.
+    - Push through the lifted heel. Return slowly and change sides.
+  fr:
+    - Depuis le triangle, pliez le genou avant et posez la main sur une brique ou au sol, devant vous.
+    - Avancez le poids et tendez la jambe d'appui pendant que l'autre monte.
+    - Levez le bras du dessus et ouvrez la poitrine.
+    - Poussez dans le talon levé. Revenez lentement et changez de côté.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: chest-rolls-forward, form: roll}
+  - {id: standing-hip-pushes-out, form: side}
+easier: [warrior-iii, triangle-pose]
+harder: [sugarcane-pose]
+animation:
+  file: half-moon-pose
+  seconds: 6.4
+  angles:
+    knee: [5, 30]
+    hip: [-5, 115]
+    hip_side: [50, 90]
+    shoulder: [50, 125]
+    elbow: [5, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

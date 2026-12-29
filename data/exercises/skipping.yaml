@@ -1,0 +1,60 @@
+id: mv-1661
+slug: skipping
+name: {en: Skipping, fr: Pas sautillés}
+aliases:
+  en: [Skip, Free Skipping, Forward Skip]
+  fr: [Sautiller]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, warmup, conditioning, daily]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Step forward, then hop on the same foot.
+    - Let the other knee lift as you hop.
+    - Step onto the other foot and hop again.
+    - Swing the opposite arm and land softly.
+  fr:
+    - Faites un pas, puis sautillez sur le même pied.
+    - Laissez monter l'autre genou pendant le sautillement.
+    - Posez l'autre pied et sautillez de nouveau.
+    - Balancez le bras opposé et retombez en souplesse.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: landing-on-the-whole-foot, form: heavy}
+  - {id: arms-hang-still, form: arms}
+easier: []
+harder: [a-skip, power-skip-for-height, backward-skip, lateral-skip]
+animation:
+  file: skipping
+  seconds: 1.2
+  angles:
+    knee: [45, 90]
+    hip: [30, 80]
+    ankle: [0, 25]
+    shoulder: [10, 65]
+    elbow: [50, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

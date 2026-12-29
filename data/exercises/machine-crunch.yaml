@@ -1,0 +1,57 @@
+id: mv-0487
+slug: machine-crunch
+name: {en: Machine Crunch, fr: Enroulement du buste à la machine}
+aliases:
+  en: [Ab Crunch Machine, Seated Crunch Machine, Abdominal Crunch Machine, Crunch Machine]
+  fr: []
+pattern: trunk_flexion
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit in the machine, feet locked, hands on the handles.
+    - Breathe out and curl your ribs towards your pelvis.
+    - Pull with your belly, not your arms.
+    - Return slowly.
+  fr:
+    - Installez-vous dans la machine, pieds calés, mains sur les poignées.
+    - Soufflez et rapprochez les côtes du bassin.
+    - Tirez avec le ventre, pas avec les bras.
+    - Revenez lentement.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: only-half-of-the-way-torso, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: machine-crunch
+  seconds: 3
+  angles:
+    shoulder: [110, 125]
+    elbow: [130, 145]
+    spine: [0, 45]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,55 @@
+id: mv-0703
+slug: gate-pose
+name: {en: Gate Pose, fr: Posture de la porte}
+aliases:
+  en: [Parighasana]
+  fr: [Parighasana]
+pattern: stretch
+position: kneeling
+level: beginner
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: adductors, role: primary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Kneel and stretch one leg out to the side, foot on the floor.
+    - Slide one hand down the straight leg.
+    - Take the other arm up and over your head.
+    - Keep your chest facing forward and breathe. Change sides.
+  fr:
+    - À genoux, tendez une jambe sur le côté, pied au sol.
+    - Faites glisser une main le long de la jambe tendue.
+    - Passez l'autre bras au-dessus de la tête.
+    - Gardez la poitrine face à l'avant et respirez. Changez de côté.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: chest-rolls-forward, form: roll}
+  - {id: not-far-enough-torso, form: half}
+easier: []
+harder: [triangle-pose]
+animation:
+  file: gate-pose
+  seconds: 6.4
+  angles:
+    hip_side: [0, 15]
+    shoulder: [25, 70]
+    spine: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

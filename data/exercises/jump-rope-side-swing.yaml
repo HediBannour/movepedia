@@ -1,0 +1,61 @@
+id: mv-1547
+slug: jump-rope-side-swing
+name: {en: Jump Rope Side Swing, fr: Corde à sauter avec balancé sur le côté}
+aliases:
+  en: [Side Swing Jump Rope, Jump Rope Side Swipes]
+  fr: [Balancé latéral à la corde]
+pattern: jump
+position: standing
+level: beginner
+goals: [coordination, conditioning]
+practices: []
+equipment: [jump_rope]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Skip normally to find your rhythm.
+    - Bring both hands to one side and let the rope swing past your hip without jumping through it.
+    - Open your hands and jump over the rope.
+    - Swing it past the other side, then jump again.
+  fr:
+    - Sautez normalement pour trouver le rythme.
+    - Amenez les deux mains d'un côté et laissez la corde passer le long de la hanche, sans sauter dedans.
+    - Ouvrez les mains et sautez par-dessus la corde.
+    - Balancez-la de l'autre côté, puis sautez de nouveau.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: torso-leans-forward, form: lean}
+easier: []
+harder: [criss-cross-rope-jump]
+animation:
+  file: jump-rope-side-swing
+  seconds: 3
+  angles:
+    knee: [5, 40]
+    hip: [-5, 15]
+    ankle: [-20, 20]
+    shoulder: [25, 65]
+    elbow: [5, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

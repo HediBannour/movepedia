@@ -1,0 +1,54 @@
+id: mv-1830
+slug: paused-bench-press
+name: {en: Paused Bench Press, fr: Développé couché avec pause}
+aliases:
+  en: [Barbell Pause Bench Press, Competition Bench Press, Long-Pause Bench Press]
+  fr: [Bench press avec pause]
+pattern: horizontal_push
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, bench, rack]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench with your eyes under the bar, feet flat, shoulder blades pulled together. Hold the barbell with your palms facing your feet.
+    - Lift the bar out and bring it above your shoulders, arms straight.
+    - Lower it slowly to the middle of your chest, elbows at about 45 to 70 degrees from your sides. Stay still on your chest for one to two seconds, without relaxing.
+    - Push it back up until your arms are straight.
+  fr:
+    - Allongez-vous sur le banc, yeux sous la barre, pieds à plat, omoplates serrées. Tenez la barre paumes tournées vers les pieds.
+    - Décrochez la barre et amenez-la au-dessus des épaules, bras tendus.
+    - Descendez-la lentement au milieu de la poitrine, coudes écartés du corps d'environ 45 à 70 degrés. Restez immobile sur la poitrine une à deux secondes, sans relâcher.
+    - Repoussez-la jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: [barbell-bench-press]
+harder: []
+animation:
+  file: paused-bench-press
+  seconds: 5
+  angles:
+    shoulder: [55, 90]
+    elbow: [15, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

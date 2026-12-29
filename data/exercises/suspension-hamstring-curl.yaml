@@ -1,0 +1,57 @@
+id: mv-0596
+slug: suspension-hamstring-curl
+name: {en: Suspension Hamstring Curl, fr: Flexion des jambes aux sangles}
+aliases:
+  en: [Suspension Strap Hamstring Curl, Suspension Supine Leg Curl, Suspended Hamstring Curl]
+  fr: []
+pattern: knee_flexion
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [straps, mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your heels in the straps, arms on the floor.
+    - Lift your hips into a straight line. Pull your heels towards your buttocks.
+    - Keep your hips high and level.
+    - Return slowly.
+  fr:
+    - Allongez-vous sur le dos, talons dans les sangles, bras au sol.
+    - Montez les hanches pour former une ligne droite. Ramenez les talons vers les fesses.
+    - Gardez le bassin haut et horizontal.
+    - Revenez lentement.
+breathing: lift
+cautions: [strap]
+mistakes:
+  - {id: hips-drop, form: drop}
+  - {id: rushing-the-reps, form: tempo}
+easier: [suspension-hip-press]
+harder: []
+animation:
+  file: suspension-hamstring-curl
+  seconds: 3.2
+  angles:
+    knee: [5, 105]
+    hip: [-15, 25]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

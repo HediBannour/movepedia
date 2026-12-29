@@ -1,0 +1,60 @@
+id: mv-1703
+slug: zercher-split-squat
+name: {en: Zercher Split Squat, fr: Squat en fente Zercher}
+aliases:
+  en: [Barbell Zercher Split Squat]
+  fr: [Split squat Zercher]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in a long stride, one foot in front, the back heel lifted. Hold the barbell in the bend of your elbows, close to your body.
+    - Lower straight down until the back knee is just above the floor.
+    - Keep your front heel down and your knee in line with your toes.
+    - Push through the front foot to rise. Your feet stay in place. Change legs after your set.
+  fr:
+    - En grande fente, un pied devant, talon arrière décollé. Tenez la barre au creux des coudes, près du corps.
+    - Descendez à la verticale jusqu'à ce que le genou arrière soit juste au-dessus du sol.
+    - Gardez le talon avant au sol et le genou dans l'axe des orteils.
+    - Poussez sur le pied avant pour remonter. Les pieds ne bougent pas. Changez de jambe après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: []
+harder: []
+animation:
+  file: zercher-split-squat
+  seconds: 3.8
+  angles:
+    knee: [25, 105]
+    hip: [35, 85]
+    ankle: [0, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,54 @@
+id: mv-0984
+slug: tuck-planche
+name: {en: Tuck Planche, fr: Planche groupée en appui}
+aliases:
+  en: [Tucked Planche]
+  fr: [Planche groupée]
+pattern: horizontal_push
+position: support
+level: advanced
+goals: [strength, balance]
+practices: [calisthenics]
+equipment: [parallettes]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: chest, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Place your hands on the floor or on low bars, arms straight.
+    - Lean your shoulders forward, past your hands.
+    - Tuck your knees to your chest and lift your feet.
+    - Hold with a rounded upper back.
+  fr:
+    - Posez les mains au sol ou sur des barres basses, bras tendus.
+    - Avancez les épaules au-delà des mains.
+    - Ramenez les genoux à la poitrine et décollez les pieds.
+    - Tenez, haut du dos arrondi.
+breathing: hold
+cautions: [hard, wrist]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: hips-drop, form: drop}
+easier: [pseudo-planche-push-up]
+harder: [advanced-tuck-planche, straddle-planche]
+animation:
+  file: tuck-planche
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

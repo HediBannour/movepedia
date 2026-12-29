@@ -1,0 +1,55 @@
+id: mv-1347
+slug: bouncing-on-the-toes
+name: {en: Bouncing on the Toes, fr: Rebondir sur les talons}
+aliases:
+  en: [Baduanjin Eighth Piece, Bei Hou Qi Dian, Heel Drops]
+  fr: [Baduanjin 8]
+pattern: ankle
+position: standing
+level: beginner
+goals: [balance, recovery, posture]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: tibialis, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet together and your arms along your body.
+    - Breathe in and rise onto the balls of your feet.
+    - Breathe out and let your heels drop gently to the floor, knees soft.
+    - Relax your shoulders before you start again. Stay close to a support if you feel unsteady.
+  fr:
+    - Debout, bien droit, pieds joints, bras le long du corps.
+    - Inspirez et montez sur l'avant des pieds.
+    - Expirez et laissez retomber doucement les talons, genoux souples.
+    - Relâchez les épaules avant de recommencer. Restez près d'un appui si vous manquez d'équilibre.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: heels-rise-only-half-of-the-way, form: half}
+  - {id: body-rocks-forward, form: lean}
+  - {id: heels-drop-hard-on-locked-knees, form: stiff}
+easier: []
+harder: []
+animation:
+  file: bouncing-on-the-toes
+  seconds: 3.8
+  angles:
+    knee: [10, 40]
+    hip: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

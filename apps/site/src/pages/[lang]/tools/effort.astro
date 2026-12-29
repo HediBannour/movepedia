@@ -1,0 +1,14 @@
+---
+import type { Language } from '@movepedia/data'
+import ToolPage from '@/components/ToolPage.astro'
+import { tools } from '@/i18n/tools'
+import Effort from '@/islands/Effort'
+import { languages } from '@/lib/library'
+
+export const getStaticPaths = () => languages.map((lang) => ({ params: { lang } }))
+const language = Astro.params.lang as Language
+---
+
+<ToolPage language={language} id="effort" how={tools[language].effort.how} links={[{ title: "Tanaka, Journal of the American College of Cardiology, 2001", href: "https://doi.org/10.1016/S0735-1097(00)01054-8" }, { title: "Garber, Medicine & Science in Sports & Exercise, 2011", href: "https://doi.org/10.1249/MSS.0b013e318213fefb" }, { title: "Reed and Pipe, The talk test, Current Opinion in Cardiology, 2014", href: "https://doi.org/10.1097/HCO.0000000000000097" }]}>
+  <Effort client:load language={language} />
+</ToolPage>

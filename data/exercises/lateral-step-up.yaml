@@ -1,0 +1,59 @@
+id: mv-1697
+slug: lateral-step-up
+name: {en: Lateral Step-Up, fr: Montée latérale sur caisse}
+aliases:
+  en: [Side Step-Up, Lateral Box Step-Up]
+  fr: [Step-up latéral]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, balance, daily]
+practices: []
+equipment: [box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand beside a firm box, one side towards it.
+    - Step sideways and place the whole near foot on the box.
+    - Push through that heel and stand up on the box; help as little as possible with the lower leg.
+    - Step down sideways, slowly and under control. Change legs after your set.
+  fr:
+    - Debout à côté d'une caisse stable, de profil par rapport à elle.
+    - Faites un pas de côté et posez tout le pied le plus proche sur la caisse.
+    - Poussez dans ce talon et montez sur la caisse, en aidant le moins possible avec l'autre jambe.
+    - Redescendez de côté, lentement, en contrôlant. Changez de jambe après la série.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: pushing-off-the-lower-foot, form: push}
+easier: []
+harder: [dumbbell-lateral-step-up]
+animation:
+  file: lateral-step-up
+  seconds: 5.6
+  angles:
+    knee: [10, 115]
+    hip: [5, 80]
+    hip_side: [0, 35]
+    ankle: [10, 55]
+    shoulder: [15, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

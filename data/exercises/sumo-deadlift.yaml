@@ -1,0 +1,63 @@
+id: mv-0098
+slug: sumo-deadlift
+name: {en: Sumo Deadlift, fr: Soulevé de terre sumo}
+aliases:
+  en: [Barbell Sumo Deadlift, Sumo DL, Sumo Pull]
+  fr: [Sumo deadlift]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: adductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: forearms, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet wide apart, toes turned out, the weight between your feet.
+    - Bend your hips and knees and grip the weight inside your legs, back flat.
+    - Press your knees out and push the floor away.
+    - Stand tall, then lower the weight under control.
+  fr:
+    - Debout, pieds très écartés, pointes ouvertes, la charge entre les pieds.
+    - Fléchissez hanches et genoux et saisissez la charge entre les jambes, dos plat.
+    - Poussez les genoux vers l'extérieur et le sol vers le bas.
+    - Tenez-vous droit, puis reposez la charge en contrôlant.
+breathing: brace
+cautions: [heavy, back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-start-too-low, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [kettlebell-sumo-deadlift]
+harder: []
+animation:
+  file: sumo-deadlift
+  seconds: 4.2
+  angles:
+    knee: [5, 90]
+    hip: [0, 125]
+    hip_side: [25, 45]
+    ankle: [-15, 5]
+    shoulder: [10, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

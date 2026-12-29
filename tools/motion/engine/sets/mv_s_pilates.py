@@ -1,0 +1,53 @@
+"""More Pilates mat work, written for Movepedia: rolling through the back, balances on the hands, work on the side."""
+from lib import *
+from extra import *
+from gear import BLUE
+from mistakes import M, TEMPO, add, each, half, num
+from sets.m_core import matf
+from sets.q_mobility import PRO, PRW, SLOW, UPP
+from sets.mv_a_yoga import ARCH, FAR, INV, NECK, ROUND, SHRUG, SIDECAM, ST
+from sets.mv_b_pilates import CURL, KNEEB, LIE_, LOW, LOWB, P_, PB, PR, PULL, ROLLB, SEAT, SI, SID, SWING, p
+from sets.mv_o_core import RP1, RPB, RPM, SUNK
+from sets.n_power import PL
+from sets.d_hinge import SLB
+THERE = lambda *t: [(0, 0), *t, *[(1 - a, k) for a, k in reversed(t)], (1, 0)]
+SAGH = M('sag', 'Hips drop', 'hips', 'side', add(1, 1, hip=(0, -.08, 0), bend=-8))
+# --- on the back
+p('Pilates Criss-Cross', 'ob co.9 hf.7', alt(dict(hf=180, kb=90, bend=32), dict(hfL=198, kbL=118, hfR=128, kbR=4, twist=-30, bend=40)), 4.4, ALT, {**CURL, **HEAD}, wrong=[PULL, LOWB(), M('arms', 'Only the elbows move', 'torso', 'home', each(lambda k, x: k.update(twist=.15 * num(k.get('twist', 0))))), TEMPO])
+p('Pilates Toe Taps', 'co hf.8', alt(dict(hf=180, kb=90), dict(hfL=138, kbL=92, apL=20)), 4.0, ALT, {**LIE_, **LOW, 'kb': 90}, wrong=[LOWB(-14), M('far', 'Knee opens as the foot lowers', 'knees', 'front', add(1, 0, 'L', ha=20)), TEMPO])
+p('Pilates Supine Spine Twist', 'ob co.8 hf.4', [dict(haL=28, haR=-33, pturn=-11), dict(haL=-33, haR=28, pturn=11)], 5.0, [(0, 0), (.07, 0), (.43, 1), (.57, 1), (.93, 0), (1, 0)], {**LIE_, 'hf': 180, 'kb': 90, 'u': (1, .02, .0), 'el': (0, -1, -.2), 'eb': 6, 'tw': 20}, wrong=[M('roll', 'Shoulder lifts off the mat', 'shoulders', 'home', add(1, 1, twist=16)), LOWB(-14), TEMPO])
+ex('Pilates Shoulder Bridge', 'g h.9 co.7 hf.5', [up_(26, hf=178, kb=4), up_(26, hf=112, kb=4)], 3.4, REP, {**BRIDGE, 'fwR': .03, 'ha': 1, 'ap': 20}, gear=matf(-1.45, .15), wrong=[M('sag', 'Hips drop', 'hips', 'side', add(1, 0, lean=12, bend=-2)), KNEEB, M('tilt', 'One hip drops', 'hips', 'front', add(1, 0, pside=9))], **{**ONBACK, **SLB})
+CURLT = lambda **m: dict(lean=-97, bend=9, nod=7, **m)
+ex('Pilates Pelvic Curl', 'g h.8 co.8 lb.5', [up_(0), CURLT(), {**up_(14), 'bend': 13}, {**up_(26), 'bend': 9}], 6.0, THERE((.05, 0), (.15, 1), (.30, 2), (.43, 3)), BRIDGE, gear=matf(-1.45, .15), wrong=[M('flat', 'Back lifts in one block', 'back', 'side', each(lambda k, x: k.update(bend=.15 * num(k['bend'])))), ARCH(-18), M('knees', 'Knees fall apart', 'knees', 'front', add(1, .2, kn=(.7, 0, 0)))], **ONBACK)
+CB = lambda a, b, **m: dict(lean=-168, bend=42, nod=54, **{f'hf{a}': 282, f'hf{b}': 192}, **m)
+p('Pilates Control Balance', 'co h.8 g.6 lb.5', [CB('L', 'R'), CB('R', 'L')], 5.0, [(0, 0), (.10, 0), (.42, 1), (.60, 1), (.92, 0), (1, 0)], {**P_, 'kb': 4, 'u': (.13, .16, -1), 'el': (1, .2, 0), 'eb': 10, 'tw': 90}, mode={**INV, 'af': 'w'}, wrong=[KNEEB, M('half', 'Raised leg drops', 'hips', 'side', each(lambda k, x: k.update({n: num(k[n]) + (28 if num(k[n]) < 230 else 0) for n in ('hfL', 'hfR')}))), TEMPO])
+# --- from sitting
+BOO = [dict(lean=-2, bend=12, hf=93, hip=(0, 0, .12), u=(.60, -.8, -.16), eb=34, nod=6), dict(lean=-82, bend=34, hf=176, hip=(0, 0, -.06), u=(.22, -1, .02), nod=20), dict(lean=-138, bend=50, hf=262, hip=(0, 0, -.27), u=(.22, -1, .20), nod=44), dict(lean=-84, bend=34, hf=172, hip=(0, 0, -.06), u=(.20, -.6, .6), nod=20),
+       dict(lean=-46, bend=8, hf=134, hip=(0, 0, .06), u=(.08, .02, 1), nod=8), dict(lean=-42, bend=12, hf=130, hip=(0, 0, .08), u=(.22, -.22, -.90), nod=8), dict(lean=16, bend=44, hf=95, hip=(0, 0, .12), u=(.20, .42, -1), nod=16), dict(lean=24, bend=44, hf=95, hip=(0, 0, .12), u=(.12, 1, .55), nod=16)]
+p('Pilates Boomerang', 'co hf.9 h.6 ub.4', BOO, 9.0, [0, .13, .27, .40, .52, .66, .80, .91], {'kb': 5, 'ha': -2, 'el': (1, -.2, .1), 'eb': 6, 'tw': 90, 'ap': 24}, flow=True, on=('pelvis', 'thigh', 'chest'), above=.004, wrong=[KNEEB, M('neck', 'Head is thrown back', 'neck', 'side', add(1, .5, nod=-34)), TEMPO])
+FLATF = dict(hf=140, kb=110, ap=30)
+p('Pilates Half Roll-Back', 'co hf.5 ob.4', [dict(lean=2, bend=4, nod=4, u=(.10, -.55, 1)), dict(lean=-62, bend=42, nod=17, u=(.10, -.10, 1))], 4.6, SLOW, {**FLATF, 'ha': 3, 'el': (1, -.3, 0), 'eb': 12, 'tw': 100}, mode=SEAT, above=.0, wrong=[M('flat', 'Back stays flat', 'back', 'side', each(lambda k, x: k.update(lean=num(k['lean']) + .4 * num(k['bend']), bend=.1 * num(k['bend'])))), SHRUG, FAR()])
+p('Pilates Single-Leg Teaser', 'co hf.8 q.4', [dict(lean=-87, nod=2, u=(.10, 1, .30)), dict(lean=-78, bend=36, nod=14, u=(.08, .5, 1)), dict(lean=-36, bend=8, u=(.08, .20, 1))], 5.0, [(0, 0), (.06, 0), (.22, 1), (.42, 2), (.58, 2), (.78, 1), (.95, 0), (1, 0)], {'hf': 140, 'kbL': 4, 'kbR': 110, 'apR': 30, 'el': (1, -.2, 0), 'eb': 6, 'tw': 90, 'nod': 8, 'ha': 1}, mode=SEAT, above=.0, wrong=[SWING, M('knees', 'Raised leg drops', 'knees', 'side', add(1, .5, 'L', hf=-22)), ROUND(26)])
+# --- standing
+ROLL_ = [dict(), dict(nod=34, bend=18), dict(lean=24, bend=54, nod=28), dict(lean=101, bend=46, nod=26, drop=.010, u=(.10, -.80, .62), eb=34)]
+ex('Pilates Standing Roll-Down', 'co h.7 lb.7', ROLL_, 7.6, THERE((.04, 0), (.13, 1), (.28, 2), (.45, 3)), {**ST, 'fw': .055, 'u': (.12, -1, .03), 'el': (.4, 0, -1), 'eb': 10, 'tw': 90}, root='bal', rig='palm', gear=matf(-.75, .75), camera=SIDECAM, wrong=[M('flat', 'Back stays flat', 'back', 'side', each(lambda k, x: k.update(lean=num(k.get('lean', 0)) + .5 * num(k.get('bend', 0)), bend=.1 * num(k.get('bend', 0))))), M('knees', 'Knees lock and lean back', 'hips', 'side', add(1, .2, hip=(0, 0, -.05))), TEMPO])
+ex('Pilates Wall Roll-Down', 'co lb.7 h.4', [dict(), dict(nod=32, bend=22), dict(lean=5, bend=60, nod=30)], 6.4, THERE((.05, 0), (.17, 1), (.42, 2)), {'hip': (0, .885, -.145), 'fw': .055, 'fo': 4, 'fz': .10, 'kn': (.06, 0, 1), 'u': (.12, -1, .03), 'el': (.4, 0, -1), 'eb': 10, 'tw': 90}, root='fix', rig='palm', gear=lambda g: wall_behind(g, ('pelvis',)), camera=SIDECAM, wrong=[M('hips', 'Hips leave the wall', 'hips', 'side', add(1, 0, hip=(0, 0, .09), lean=16)), SHRUG, TEMPO])
+# --- on the hands
+ex('Pilates Leg Pull Back', 'g h.8 hf.8 tr.6 co.6', alt(RP1, {**RP1, 'hfL': 158, 'apL': 22}), 5.0, ALT, RPB, wrong=[M('sag', 'Hips drop', 'hips', 'side', add(1, 1, hip=(0, -.09, 0), hf=5)), KNEEB, SUNK], **RPM)
+ex('Pilates Leg Pull Front', 'co g.8 fd.7 ca.5', [dict(hfL=1, apL=-12), dict(hfL=-18, apL=22), dict(hfL=-18, apL=22, hip=(0, .397, -.258), lean=74, fpR=46)], 5.0, [(0, 0), (.05, 0), (.20, 1), (.38, 2), (.54, 1), (.70, 2), (.82, 1), (.96, 0), (1, 0)], {**PL, 'kbL': 3, 'haL': -.5, 'fw': .045, 'fo': 2, 'h': (.18, 0, .30), 'el': (.6, .1, -.8)}, root='fix', legL='fk', arm='flat', rig='palm-flat', gear=matf(-1.3, .6), camera=SIDECAM, wrong=[SAGH, M('arch', 'Lower back arches', 'back', 'side', add(1, 0, bend=-16, lean=5)), SHRUG])
+leg = lambda s, a, b: {q + 'L': v for q, v in fold(a, -b, (-.77, .0, -.64)).items() if q != 'ar'} | {q + 'R': v for q, v in fold(a - 9, b, (.77, -.10, -.64)).items() if q != 'ar'}
+SBA = {**leg(0, 90, 50), 'pside': 42, 'side': 2, 'uR': (.62, -.72, .34), 'ebR': 24}; SBB = {'hf': 0, 'haL': -62, 'haR': 62, 'hr': 0, 'kb': 3, 'pside': 54, 'side': 16, 'uR': (-.95, .42, .04), 'ebR': 10, 'look': -10}
+SBM = {**{q + s: (num(SBA[q + s]) + num(SBB.get(q + s, SBB.get(q, 0)))) / 2 for q in ('hf', 'ha', 'hr', 'kb') for s in 'LR'}, 'pside': 60, 'side': 12, 'uR': (-.10, 1, .60), 'ebR': 20}
+ex('Pilates Side Bend', 'ob sd.8 co.8 la.6 ab.5', [SBA, SBA, SBM, SBB, SBB, SBM, SBA], 5.6, [0, .05, .21, .37, .64, .80, .95], {'pin': (.62, .118, 0), 'ap': 22, 'hL': (.74, 0, .03), 'hyL': -80, 'elL': (.2, 0, -1), 'elR': (0, .4, -1), 'twR': 90}, flow=True, root='pin', at='ankleL', leg='fk', lf='w', arm='fk', armL='flat', rig='palm-flat', camera=(.25, .24, 1), gear=lambda g: g.box([-.05, .006, .10], [1.9, .012, .80], BLUE, .005), wrong=[M('half', 'Hips stop too low', 'hips', 'front', add(1, 0, 'L', ha=12)), M('sink', 'Shoulder sinks', 'shoulders', 'home', add(1, .3, 'L', sh=(0, .05, 0)))])
+# --- face down
+ex('Pilates Swan Dive', 'lb ub.8 g.6 fd.4 tr.4', [dict(lean=89, bend=-5, hf=0, nod=0), dict(UPP, bend=-32, nod=-6)], 5.0, SLOW, {**PRO, 'h': (.21, 0, .40)}, wrong=[NECK(-30, 'Head is thrown back'), SHRUG, M('lift', 'Hips lift off the floor', 'hips', 'side', add(1, 0, lean=-14, hf=14))], **PRW)
+ARMD = {**PB, 'el': (.6, 0, -1), 'eb': 5, 'tw': 90}
+p('Pilates Dart', 'ub lb.9 g.5 rd.5', [dict(lean=89, bend=-2, u=(.16, -1, .02)), dict(lean=88, bend=-21, nod=2, u=(.10, -1, -.22))], 4.0, SLOW, ARMD, mode=PR, af='c', wrong=[NECK(-28, 'Head is thrown back'), SHRUG, M('legs', 'Feet lift off the floor', 'feet', 'side', add(1, 0, hf=-14))])
+BRE = [dict(lean=89, bend=-7, nod=2, u=(.12, 1, -.04), eb=6), dict(lean=88, bend=-18, nod=0, u=(1, .12, -.10), eb=8), dict(lean=88, bend=-24, nod=-2, u=(.17, -1, -.18), eb=5), dict(lean=89, bend=-12, nod=2, u=(.80, -.34, -.16), eb=118, el=(.35, -1, -.30), tw=120)]
+p('Pilates Breaststroke', 'ub lb.9 la.5 rd.5 g.4', BRE, 4.4, [0, .26, .52, .80], {**PB, 'el': (1, .1, -.4), 'tw': 150}, mode=PR, af='c', flow=True, wrong=[NECK(-28, 'Head is thrown back'), SHRUG, TEMPO])
+BOW = {**PRO, 'bend': -32, 'hf': -36, 'kb': 98, 'nod': -4, 'u': (.02, -.72, -.80), 'el': (1, 0, 0), 'eb': 4, 'tw': 90}
+ex('Pilates Rocking', 'lb g.8 q.7 h.6 fd.4', [dict(lean=68), dict(lean=97)], 1.9, [0, .5], BOW, flow=True, wrong=[M('knees', 'Knees point outwards', 'knees', 'high', add(1, 1, ha=16)), NECK(-30, 'Head is thrown back'), M('half', 'Chest stays low', 'torso', 'side', add(1, 1, bend=16))], **{**PRW, 'on': ('pelvis', 'thigh', 'chest'), 'arm': 'fk', 'af': 'c', 'rig': 'palm'})
+# --- on the side
+p('Pilates Side Kick Bicycle', 'g hf.9 q.6 h.6 ab.6', [dict(hfR=66, kbR=5), dict(hfR=74, kbR=100), dict(hfR=-4, kbR=112), dict(hfR=-16, kbR=6)], 2.8, None, {**SI, 'haR': 7}, mode=SID, flow=True, wrong=[ROLLB, half('Leg stops halfway', 'hips', .5, 'front'), TEMPO])
+KSK = {**{k + 'R': v for k, v in HEAD.items()}, 'pside': 58, 'hfL': 0, 'haL': 58, 'kbL': 90, 'apL': 62, 'haR': 32, 'kbR': 4, 'apR': 24, 'hL': (.50, 0, .02), 'hyL': -80, 'elL': (.2, 0, -1), 'pin': (0, .056, 0), 'look': -4}
+ex('Pilates Kneeling Side Kick', 'ab g.9 ob.8 hf.6 co.6', [dict(hfR=-14), dict(hfR=54)], 2.6, [0, .5], KSK, flow=True, root='pin', at='kneeL', leg='fk', arm='fk', armL='flat', rig='palm-flat', own=lambda S: (lambda a: dict(pside=a, haL=a, haR=90 - a))(62 if S > .97 else 68), camera=(.3, .24, 1), gear=lambda g: g.box([-.05, .006, .05], [1.8, .012, 1.0], BLUE, .005), wrong=[M('drop', 'Raised leg drops', 'hips', 'front', add(1, 1, 'R', ha=-24)), M('roll', 'Hips roll back', 'hips', 'home', add(1, .2, pturn=-18)), KNEEB])

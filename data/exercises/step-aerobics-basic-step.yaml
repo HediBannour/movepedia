@@ -1,0 +1,58 @@
+id: mv-1371
+slug: step-aerobics-basic-step
+name: {en: Step Aerobics Basic Step, fr: Pas de base sur step}
+aliases:
+  en: [Basic Step, Step Aerobics Basic, Up-Up-Down-Down]
+  fr: [Step de base]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, endurance, coordination]
+practices: [dance]
+equipment: [step]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand facing the step, close to it.
+    - Put one foot flat on it, then the other.
+    - Step down with the first foot, then the second.
+    - Stay tall, put your whole foot on the step and change the leading foot regularly.
+  fr:
+    - Debout face au step, tout près.
+    - Posez un pied à plat dessus, puis l'autre.
+    - Redescendez avec le premier pied, puis le second.
+    - Tenez-vous droit, posez tout le pied sur le step et changez régulièrement de pied de départ.
+breathing: rhythm
+cautions: [knee, balance]
+mistakes:
+  - {id: heel-hangs-off-the-step, form: edge}
+  - {id: looking-at-the-feet, form: neck}
+  - {id: torso-leans-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: step-aerobics-basic-step
+  seconds: 2.4
+  angles:
+    knee: [5, 80]
+    hip: [-15, 65]
+    ankle: [-15, 40]
+    shoulder: [15, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

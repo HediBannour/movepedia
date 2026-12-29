@@ -1,0 +1,54 @@
+id: mv-1913
+slug: snatch-grip-shrug
+name: {en: Snatch-Grip Shrug, fr: "Haussement d'épaules à la barre, prise large"}
+aliases:
+  en: [Wide-Grip Shrug, Snatch-Grip Barbell Shrug]
+  fr: [Shrug prise large]
+pattern: shrug
+position: standing
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: traps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with straight arms. Hold the barbell with a very wide grip, palms facing you.
+    - Lift your shoulders straight up towards your ears.
+    - Hold for a moment. Do not roll them.
+    - Lower slowly.
+  fr:
+    - Debout, bras tendus. Tenez la barre en prise très large, paumes vers vous.
+    - Montez les épaules à la verticale vers les oreilles.
+    - Marquez un temps. Ne les roulez pas.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-roll-forward, form: roll}
+  - {id: shoulders-rise-only-a-little, form: half}
+  - {id: head-pushes-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: snatch-grip-shrug
+  seconds: 2.6
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

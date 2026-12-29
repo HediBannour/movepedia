@@ -1,0 +1,57 @@
+id: mv-0687
+slug: garland-pose
+name: {en: Garland Pose, fr: Posture de la guirlande}
+aliases:
+  en: [Malasana, Deep Yoga Squat]
+  fr: [Malasana, Squat profond de yoga]
+pattern: squat
+position: standing
+level: beginner
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet wider than your hips and turned out.
+    - Squat down as low as is comfortable.
+    - Bring your palms together and place your elbows inside your knees.
+    - Open your knees gently and lengthen your back.
+  fr:
+    - Debout, pieds plus larges que les hanches, pointes vers l'extérieur.
+    - Descendez en squat aussi bas que c'est confortable.
+    - Joignez les paumes, coudes à l'intérieur des genoux.
+    - Écartez doucement les genoux et allongez le dos.
+breathing: calm
+cautions: [knee, squat]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+easier: [goddess-pose]
+harder: [deep-squat-hold]
+animation:
+  file: garland-pose
+  seconds: 6.4
+  angles:
+    knee: [55, 150]
+    hip: [30, 145]
+    hip_side: [35, 55]
+    ankle: [15, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

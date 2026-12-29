@@ -1,0 +1,67 @@
+id: mv-0524
+slug: hang-snatch
+name: {en: Hang Snatch, fr: Arraché départ haut}
+aliases:
+  en: [Snatch from the Hang]
+  fr: [Hang snatch]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: traps, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with the bar in a wide grip, then bend forward until it is just above your knees, back flat.
+    - Stand up fast by straightening your hips, knees and ankles.
+    - Keep the bar close and pull yourself under it.
+    - Catch it overhead with straight arms, then stand tall.
+  fr:
+    - Debout, barre en prise large, penchez-vous dos plat jusqu'à l'amener juste au-dessus des genoux.
+    - Redressez-vous vite en tendant hanches, genoux et chevilles.
+    - Gardez la barre près du corps et glissez dessous.
+    - Réceptionnez-la au-dessus de la tête, bras tendus, puis redressez-vous.
+breathing: brace
+cautions: [heavy, technique, overhead]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: [barbell-power-snatch]
+harder: [barbell-snatch, snatch-from-blocks]
+animation:
+  file: hang-snatch
+  seconds: 5.4
+  angles:
+    knee: [5, 130]
+    hip: [-5, 100]
+    hip_side: [5, 20]
+    ankle: [-20, 50]
+    shoulder: [40, 145]
+    elbow: [5, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

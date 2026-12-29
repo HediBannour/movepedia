@@ -1,0 +1,53 @@
+id: mv-0339
+slug: plate-pinch
+name: {en: Plate Pinch, fr: Pincement de disques}
+aliases:
+  en: [One-Hand Weight Plate Hold, Static Plate Grip Hold, Two-Plate Hold]
+  fr: [Force de pince]
+pattern: wrist
+position: standing
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [plate]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand tall and pinch a plate in each hand between your thumb and fingers.
+    - Keep your arms straight and your shoulders low.
+    - Hold as long as your grip is safe.
+    - Put the plates down before they slip.
+  fr:
+    - Debout, pincez un disque dans chaque main entre le pouce et les doigts.
+    - Gardez les bras tendus et les épaules basses.
+    - Tenez tant que la prise est sûre.
+    - Reposez les disques avant qu'ils ne glissent.
+breathing: hold
+cautions: [comfort]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: plate-pinch
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-0243
+slug: push-up-plus
+name: {en: Push-Up Plus, fr: Pompe avec poussée d'omoplates}
+aliases:
+  en: [Scapular Push-Up Plus, Floor Push-Up Plus]
+  fr: [Push-up plus, Scapular push-up]
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, warmup]
+practices: []
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: chest, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start at the top of a push-up with a straight body.
+    - Do one push-up.
+    - At the top, push the floor away a little more and let your shoulder blades spread.
+    - Let them come together again and start the next one.
+  fr:
+    - Partez de la position haute de la pompe, corps droit.
+    - Faites une pompe.
+    - En haut, repoussez encore un peu le sol et laissez les omoplates s'écarter.
+    - Laissez-les se rapprocher, puis recommencez.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: push-up-plus
+  seconds: 4.2
+  angles:
+    ankle: [10, 25]
+    shoulder: [50, 80]
+    elbow: [5, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

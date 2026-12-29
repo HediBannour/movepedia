@@ -1,0 +1,54 @@
+id: mv-1506
+slug: single-leg-wall-sit
+name: {en: Single-Leg Wall Sit, fr: Chaise contre un mur sur une jambe}
+aliases:
+  en: [One-Leg Wall Sit]
+  fr: [Chaise sur une jambe]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, endurance]
+practices: []
+equipment: [wall]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lean your whole back against a wall and walk your feet forward.
+    - Slide down until your knees and hips make about a right angle.
+    - Lift one foot and stretch that leg out in front of you.
+    - Hold with your hips level and your back flat on the wall, then change legs.
+  fr:
+    - Appuyez tout le dos contre un mur et avancez les pieds.
+    - Glissez vers le bas jusqu'à ce que genoux et hanches forment à peu près un angle droit.
+    - Décollez un pied et tendez cette jambe devant vous.
+    - Tenez, bassin droit et dos plaqué au mur, puis changez de jambe.
+breathing: hold
+cautions: [hold]
+mistakes:
+  - {id: sitting-too-high, form: high}
+  - {id: back-leaves-the-wall, form: lean}
+  - {id: knee-caves-in, form: knees}
+easier: [wall-sit]
+harder: []
+animation:
+  file: single-leg-wall-sit
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

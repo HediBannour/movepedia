@@ -1,0 +1,58 @@
+id: mv-1340
+slug: two-hands-hold-up-the-heavens
+name: {en: Two Hands Hold Up the Heavens, fr: Soutenir le ciel à deux mains}
+aliases:
+  en: [Shuang Shou Tuo Tian, Baduanjin First Piece, Two Hands Hold Up the Sky]
+  fr: [Baduanjin 1]
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, posture, recovery]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: calves, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart, hands in front of your belly, palms up.
+    - Breathe in and raise your hands along the front of your body.
+    - Turn the palms up above your head and stretch gently, heels on the floor.
+    - Breathe out and lower your hands by the same path.
+  fr:
+    - Debout, pieds à largeur de hanches, mains devant le ventre, paumes vers le haut.
+    - Inspirez et montez les mains le long du corps.
+    - Tournez les paumes vers le ciel au-dessus de la tête et étirez-vous doucement, talons au sol.
+    - Expirez et redescendez les mains par le même chemin.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-do-not-straighten, form: bent}
+easier: []
+harder: []
+animation:
+  file: two-hands-hold-up-the-heavens
+  seconds: 7.2
+  angles:
+    ankle: [0, 15]
+    shoulder: [10, 170]
+    elbow: [10, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

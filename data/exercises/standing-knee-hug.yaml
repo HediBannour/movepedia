@@ -1,0 +1,56 @@
+id: mv-1581
+slug: standing-knee-hug
+name: {en: Standing Knee Hug, fr: "Équilibre debout, genou contre la poitrine"}
+aliases:
+  en: [Standing Knee to Chest, Standing Wind Release, Tadasana Knee Hug]
+  fr: [Genou à la poitrine debout]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand tall and put your weight on one foot.
+    - Lift the other knee and take hold of your shin with both hands.
+    - Draw the knee towards your chest without rounding your back.
+    - Look at a fixed point and breathe, then change legs.
+  fr:
+    - Tenez-vous droit et passez le poids sur un pied.
+    - Montez l'autre genou et saisissez le tibia à deux mains.
+    - Rapprochez le genou de la poitrine sans arrondir le dos.
+    - Fixez un point du regard et respirez, puis changez de jambe.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: hip-drops-to-the-side, form: side}
+easier: []
+harder: []
+animation:
+  file: standing-knee-hug
+  seconds: 6.4
+  angles:
+    knee: [90, 130]
+    hip: [60, 120]
+    shoulder: [20, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

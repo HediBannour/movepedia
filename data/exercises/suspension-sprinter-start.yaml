@@ -1,0 +1,59 @@
+id: mv-0600
+slug: suspension-sprinter-start
+name: {en: Suspension Sprinter Start, fr: Départ de sprinteur aux sangles}
+aliases:
+  en: [Suspension Strap Sprinter Start, Suspension Leaning Sprinter Drive, Suspended Sprinter Start]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your back to the anchor, the straps under your arms and the handles at your chest, and lean forward against the straps.
+    - Step back with one foot and bend both knees, body still leaning.
+    - Push hard through the front foot and drive the back knee up in front of you.
+    - Step back again under control. Change legs after the set.
+  fr:
+    - Dos au point d'attache, sangles sous les aisselles et poignées à la poitrine, penchez-vous vers l'avant en appui sur les sangles.
+    - Reculez un pied et fléchissez les deux genoux, corps toujours incliné.
+    - Poussez fort sur le pied avant et montez le genou arrière devant vous.
+    - Reculez de nouveau le pied en contrôlant. Changez de jambe après la série.
+breathing: lower
+cautions: [strap]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: lower-back-arches, form: arch}
+easier: []
+harder: []
+animation:
+  file: suspension-sprinter-start
+  seconds: 2.8
+  angles:
+    knee: [5, 80]
+    hip: [0, 105]
+    ankle: [15, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

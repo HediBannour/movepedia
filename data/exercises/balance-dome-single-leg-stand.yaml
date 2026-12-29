@@ -1,0 +1,56 @@
+id: mv-1734
+slug: balance-dome-single-leg-stand
+name: {en: Balance Dome Single-Leg Stand, fr: Équilibre sur une jambe sur demi-ballon}
+aliases:
+  en: [BOSU Single-Leg Stand, One-Leg Balance on a BOSU Ball, BOSU Single-Leg Balance]
+  fr: [Appui sur une jambe sur BOSU]
+pattern: balance
+position: standing
+level: intermediate
+goals: [balance]
+practices: []
+equipment: [balance_pad, support]
+muscles:
+  - {id: calves, role: primary}
+  - {id: tibialis, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Place the dome near a wall, flat side down.
+    - Put one foot in the middle and step up.
+    - Lift the other foot and keep your standing knee soft.
+    - Hold while your ankle makes small corrections, then step down and change legs.
+  fr:
+    - Placez le demi-ballon près d'un mur, côté plat au sol.
+    - Posez un pied au milieu et montez.
+    - Levez l'autre pied et gardez le genou d'appui souple.
+    - Tenez pendant que la cheville se corrige par petits mouvements, puis descendez et changez de jambe.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: hip-drops-to-the-side, form: hip}
+  - {id: ankles-roll-inwards, form: wobble}
+  - {id: eyes-go-to-the-floor, form: neck}
+easier: [single-leg-stand-on-cushion]
+harder: []
+animation:
+  file: balance-dome-single-leg-stand
+  seconds: 3.2
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

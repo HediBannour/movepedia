@@ -1,0 +1,63 @@
+id: mv-0530
+slug: double-kettlebell-clean-and-press
+name: {en: Double Kettlebell Clean and Press, fr: Épaulé et développé avec deux kettlebells}
+aliases:
+  en: [Double KB Clean and Press, Two-Kettlebell Clean and Press, Bilateral Kettlebell Clean and Press]
+  fr: []
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, strength, conditioning]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: glutes, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a kettlebell in each hand, bend forward with a flat back and swing both back between your legs.
+    - Stand up fast and bring them to your shoulders.
+    - Steady yourself.
+    - Push them overhead, then lower them to your shoulders and down under control.
+  fr:
+    - Un kettlebell dans chaque main, penchez-vous dos plat et lancez-les entre les jambes.
+    - Redressez-vous vite et amenez-les aux épaules.
+    - Stabilisez-vous.
+    - Poussez-les au-dessus de la tête, puis ramenez-les aux épaules et en bas en contrôlant.
+breathing: brace
+cautions: [technique, overhead]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: []
+harder: []
+animation:
+  file: double-kettlebell-clean-and-press
+  seconds: 4.2
+  angles:
+    knee: [10, 35]
+    hip: [-5, 85]
+    shoulder: [15, 165]
+    elbow: [5, 140]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

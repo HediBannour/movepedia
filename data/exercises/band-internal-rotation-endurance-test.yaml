@@ -1,0 +1,57 @@
+id: mv-0329
+slug: band-internal-rotation-endurance-test
+name: {en: Band Internal Rotation Endurance Test, fr: Test d'endurance en rotation interne}
+aliases:
+  en: [Banded Shoulder Internal Rotation Endurance Test, Resistance Band Internal Rotation Test]
+  fr: []
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [band]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: chest, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Fix a band at elbow height and stand sideways to it, the elbow on that side bent at a right angle against your body.
+    - Pull your hand to your belly, then let it go back slowly, always at the same pace.
+    - Keep your elbow against your body and your trunk still.
+    - Count until you can no longer keep the pace or the form, then change sides.
+    - Always use the same band, and compare only with your own earlier results.
+  fr:
+    - Fixez un élastique à hauteur de coude et placez-vous de côté, le coude du côté de l'attache plié à angle droit contre le corps.
+    - Tirez la main jusqu'au ventre, puis laissez-la repartir lentement, toujours au même rythme.
+    - Gardez le coude contre le corps et le buste immobile.
+    - Comptez jusqu'à ne plus pouvoir garder le rythme ou la forme, puis changez de côté.
+    - Prenez toujours le même élastique et comparez seulement avec vos propres résultats précédents.
+breathing: calm
+cautions: [band]
+mistakes:
+  - {id: elbow-leaves-the-side, form: away}
+  - {id: only-half-of-the-way-arms, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: band-internal-rotation-endurance-test
+  seconds: 2.4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: [test]
+audience: []
+reviews: []
+translations: {fr: machine}

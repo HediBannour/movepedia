@@ -1,0 +1,55 @@
+id: mv-0910
+slug: seated-good-morning
+name: {en: Seated Good Morning, fr: Good morning assis}
+aliases:
+  en: [Seated Barbell Good Morning]
+  fr: [Flexion de buste assise à la barre]
+pattern: hinge
+position: seated
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, bench]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on a bench with your feet wide and flat, a light bar on your upper back.
+    - Lean forward from your hips, with a long back.
+    - Stop before your back starts to round.
+    - Sit back up by tightening your back and your glutes.
+  fr:
+    - Asseyez-vous sur un banc, pieds écartés et à plat, une barre légère sur le haut du dos.
+    - Penchez-vous à partir des hanches, dos long.
+    - Arrêtez-vous avant que le dos ne s'arrondisse.
+    - Redressez-vous en contractant le dos et les fessiers.
+breathing: brace
+cautions: [back, heavy]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: seated-good-morning
+  seconds: 4
+  angles:
+    hip: [85, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

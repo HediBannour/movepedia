@@ -1,0 +1,20 @@
+.browse { display: grid; grid-template-columns: 18rem minmax(0, 1fr); gap: var(--s5) var(--s6); align-items: start; }
+.browse form { display: grid; gap: var(--s4); }
+.browse .ask { position: relative; }
+.browse .ask .icon { position: absolute; left: 0.75rem; top: 50%; translate: 0 -50%; pointer-events: none; }
+.browse .ask .input { padding-inline-start: 2.7rem; }
+.browse summary { display: none; list-style: none; }
+.browse summary::-webkit-details-marker { display: none; }
+.browse .filters { display: grid; gap: var(--s4); }
+.browse .gear > div { max-height: 17rem; overflow: auto; border: 2px solid var(--soft); border-radius: 6px; padding: var(--s1) var(--s3); margin-top: var(--s1); }
+.browse .gear .check { min-height: 2.4rem; line-height: 1.2; }
+.browse .count { font-weight: 650; margin-bottom: var(--s3); }
+.browse .again { margin-top: var(--s5); }
+.browse #results:focus { outline: none; box-shadow: none; }
+.browse [aria-busy='true'] .plate { opacity: 0.25; pointer-events: none; }
+@media (max-width: 62rem) {
+  .browse { grid-template-columns: minmax(0, 1fr); }
+  .browse summary { display: inline-flex; }
+  .browse details[open] .filters { margin-top: var(--s4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+  .browse .gear { grid-column: 1 / -1; }
+}

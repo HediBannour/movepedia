@@ -1,0 +1,61 @@
+id: mv-1273
+slug: arabesque
+name: {en: Arabesque, fr: Arabesque}
+aliases:
+  en: [First Arabesque]
+  fr: [Arabesque à la barre]
+pattern: balance
+position: standing
+level: intermediate
+goals: [balance, mobility, strength]
+practices: [dance]
+equipment: [support]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand on one leg beside a support.
+    - Stretch the other leg behind you and lift it.
+    - Lean your chest slightly forward but keep it raised.
+    - Reach one arm in front and hold. Change legs.
+  fr:
+    - Debout sur une jambe, près d'un appui.
+    - Tendez l'autre jambe derrière vous et levez-la.
+    - Inclinez légèrement la poitrine en la gardant haute.
+    - Allongez un bras devant et tenez. Changez de jambe.
+breathing: hold
+cautions: [balance, spine]
+mistakes:
+  - {id: hips-roll-open, form: open}
+  - {id: knees-bend, form: knees}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [tendu]
+harder: []
+animation:
+  file: arabesque
+  seconds: 5.4
+  angles:
+    knee: [5, 45]
+    hip: [-55, 5]
+    ankle: [-60, 5]
+    shoulder: [70, 95]
+    elbow: [5, 55]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

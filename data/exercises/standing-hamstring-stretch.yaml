@@ -1,0 +1,67 @@
+id: mv-1158
+slug: standing-hamstring-stretch
+name: {en: Standing Hamstring Stretch, fr: Étirement des ischios debout}
+aliases:
+  en: [Hamstring Stretch, Heel-on-Step Hamstring Stretch]
+  fr: [Étirement des ischio-jambiers, Étirement de l'arrière de la cuisse debout]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [step]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+  - {id: lower_back, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Place one heel on a low step, knee almost straight.
+    - Put your hands on the other thigh.
+    - Lean forward from your hips with a long back.
+    - Stop when the back of the thigh stretches. Change legs.
+  fr:
+    - Posez un talon sur une marche basse, genou presque tendu.
+    - Mettez les mains sur l'autre cuisse.
+    - Penchez-vous à partir des hanches, dos long.
+    - Arrêtez-vous quand l'arrière de la cuisse s'étire. Changez de jambe.
+breathing: calm
+cautions: [balance, spine]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: stretched-leg-stays-bent, form: knees}
+  - {id: bouncing}
+easier: []
+harder: [half-splits-pose]
+animation:
+  file: standing-hamstring-stretch
+  seconds: 6.4
+  angles:
+    knee: [30, 45]
+    hip: [20, 70]
+    shoulder: [10, 30]
+    elbow: [20, 75]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence:
+  - doi: 10.1080/09593985.2016.1204401
+    authors: Medeiros et al.
+    title: "Influence of static stretching on hamstring flexibility in healthy young adults: Systematic review and meta-analysis"
+    year: 2016
+    read: abstract
+    claim:
+      en: In healthy young adults, held stretches make the back of the thighs more flexible.
+      fr: Chez de jeunes adultes en bonne santé, les étirements tenus assouplissent l'arrière des cuisses.
+    passage: static stretching was effective in increasing hamstring flexibility in healthy young adults
+    level: meta-analysis
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

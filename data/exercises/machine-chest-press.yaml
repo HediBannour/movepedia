@@ -1,0 +1,57 @@
+id: mv-0251
+slug: machine-chest-press
+name: {en: Machine Chest Press, fr: Développé assis à la machine}
+aliases:
+  en: [Chest Press Machine, Selectorized Chest Press, Flat Machine Press]
+  fr: [Presse pectorale, Chest press]
+pattern: horizontal_push
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [machine, plate]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the seat so that the handles are level with your chest.
+    - Keep your back on the pad, your head in line with it and your feet flat.
+    - Push the handles away until your arms are straight.
+    - Return slowly until you feel your chest stretch a little.
+  fr:
+    - Réglez le siège pour que les poignées soient à hauteur de poitrine.
+    - Gardez le dos sur le coussin, la tête dans son prolongement et les pieds à plat.
+    - Poussez les poignées jusqu'à tendre les bras.
+    - Revenez lentement jusqu'à un léger étirement de la poitrine.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: back-leaves-the-pad, form: "off"}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: [floor-press]
+animation:
+  file: machine-chest-press
+  seconds: 3.4
+  angles:
+    shoulder: [100, 115]
+    elbow: [25, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

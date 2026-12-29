@@ -1,0 +1,54 @@
+id: mv-0382
+slug: dumbbell-seated-overhead-tricep-extension
+name: {en: Dumbbell Seated Overhead Tricep Extension, fr: "Extension des bras assis, haltère à deux mains"}
+aliases:
+  en: [Single-Dumbbell Overhead Tricep Extension, Double-Grip Overhead Tricep Extension, Two-Handed Dumbbell Tricep Extension]
+  fr: []
+pattern: elbow_extension
+position: seated
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall and hold one dumbbell above your head with both hands, elbows pointing up.
+    - Keep your upper arms still.
+    - Lower the weight slowly behind your head.
+    - Straighten your arms again without arching your back.
+  fr:
+    - Asseyez-vous bien droit et tenez un haltère à deux mains au-dessus de la tête, coudes vers le haut.
+    - Gardez le haut des bras immobile.
+    - Descendez lentement la charge derrière la tête.
+    - Tendez de nouveau les bras sans creuser le dos.
+breathing: lift
+cautions: [elbow, overhead]
+mistakes:
+  - {id: elbows-spread-apart, form: wide}
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-do-not-straighten, form: half}
+easier: []
+harder: []
+animation:
+  file: dumbbell-seated-overhead-tricep-extension
+  seconds: 3.2
+  angles:
+    elbow: [20, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

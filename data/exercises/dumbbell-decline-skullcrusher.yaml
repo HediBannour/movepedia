@@ -1,0 +1,53 @@
+id: mv-0227
+slug: dumbbell-decline-skullcrusher
+name: {en: Dumbbell Decline Skullcrusher, fr: Extension des bras décliné avec haltères}
+aliases:
+  en: [Decline Dumbbell Skull Crusher, Decline DB Triceps Extension, Decline Dumbbell Lying Extension, Decline Skullcrusher with Dumbbells]
+  fr: []
+pattern: elbow_extension
+position: supine
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [dumbbell, decline_bench]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock your legs and lie on the declined bench. Hold a dumbbell in each hand above your shoulders, arms straight, palms facing each other.
+    - Keep your upper arms still and bend only your elbows.
+    - Lower the weight slowly towards the top of your head.
+    - Straighten your arms again.
+  fr:
+    - Calez les jambes et allongez-vous sur le banc décliné. Tenez un haltère dans chaque main au-dessus des épaules, bras tendus, paumes face à face.
+    - Gardez le haut des bras immobile et pliez seulement les coudes.
+    - Descendez lentement la charge vers le haut de la tête.
+    - Tendez de nouveau les bras.
+breathing: lower
+cautions: [elbow]
+mistakes:
+  - {id: elbows-spread-apart, form: wide}
+  - {id: only-half-of-the-way-elbows, form: half}
+easier: []
+harder: []
+animation:
+  file: dumbbell-decline-skullcrusher
+  seconds: 3.4
+  angles:
+    elbow: [10, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

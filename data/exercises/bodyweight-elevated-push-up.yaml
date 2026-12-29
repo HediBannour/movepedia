@@ -1,0 +1,59 @@
+id: mv-0234
+slug: bodyweight-elevated-push-up
+name: {en: Bodyweight Elevated Push-Up, fr: Pompe mains sur caisse}
+aliases:
+  en: [Hands-Elevated Push-Up]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: beginner
+goals: [strength, muscle, endurance]
+practices: []
+equipment: [box]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands on a firm box, a little wider than your shoulders, and walk your feet back.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor.
+    - Push the floor away until your arms are straight.
+  fr:
+    - Posez les mains sur une caisse stable, un peu plus écartées que les épaules, et reculez les pieds.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol.
+    - Repoussez le sol jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: []
+harder: [incline-push-up]
+animation:
+  file: bodyweight-elevated-push-up
+  seconds: 3
+  angles:
+    ankle: [0, 15]
+    shoulder: [50, 75]
+    elbow: [5, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

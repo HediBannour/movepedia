@@ -1,0 +1,70 @@
+id: mv-1064
+slug: depth-jump
+name: {en: Depth Jump, fr: Saut en contrebas}
+aliases:
+  en: [Drop Jump]
+  fr: [Drop jump]
+pattern: jump
+position: standing
+level: advanced
+goals: [power]
+practices: []
+equipment: [box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand on a low box.
+    - Step off, without jumping.
+    - As soon as both feet touch the floor, jump as high as you can.
+    - Land softly and rest well before the next one.
+  fr:
+    - Debout sur une caisse basse.
+    - Descendez d'un pas, sans sauter.
+    - Dès que les deux pieds touchent le sol, sautez le plus haut possible.
+    - Atterrissez en douceur et reposez-vous bien avant le suivant.
+breathing: sharp
+cautions: [impact, hard]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [seated-box-jump, hurdle-hops, drop-landing]
+harder: []
+animation:
+  file: depth-jump
+  seconds: 4.6
+  angles:
+    knee: [5, 120]
+    hip: [-5, 65]
+    hip_side: [5, 20]
+    ankle: [-30, 60]
+    shoulder: [10, 150]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence:
+  - doi: 10.1136/bjsm.2007.035113
+    authors: Markovic
+    title: Does plyometric training improve vertical jump height? A meta-analytical review
+    year: 2007
+    read: abstract
+    claim:
+      en: In healthy people, training with jumps improves the height of the jump. The studies tested programmes, not one jump alone.
+      fr: Chez des personnes en bonne santé, s'entraîner avec des sauts améliore la hauteur de saut. Les études portaient sur des programmes, pas sur un seul saut.
+    passage: PT provides a statistically significant and practically relevant improvement in vertical jump height
+    level: meta-analysis
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

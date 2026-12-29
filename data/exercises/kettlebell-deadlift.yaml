@@ -1,0 +1,59 @@
+id: mv-1764
+slug: kettlebell-deadlift
+name: {en: Kettlebell Deadlift, fr: Soulevé de terre avec kettlebell}
+aliases:
+  en: [KB Deadlift, Single Kettlebell Deadlift]
+  fr: [Deadlift kettlebell]
+pattern: hinge
+position: standing
+level: beginner
+goals: [strength, muscle, daily]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: quads, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart, the kettlebell on the floor between your feet.
+    - Push your hips back, bend your knees and grip the handle with both hands, back flat.
+    - Tighten your trunk and push the floor away, arms straight.
+    - Stand tall, then push your hips back to lower the weight under control.
+  fr:
+    - Debout, pieds à largeur de hanches, le kettlebell au sol entre les pieds.
+    - Reculez les hanches, pliez les genoux et saisissez la poignée à deux mains, dos plat.
+    - Serrez le ventre et repoussez le sol, bras tendus.
+    - Tenez-vous droit, puis reculez les hanches pour redescendre la charge en contrôlant.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-rise-first, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [double-kettlebell-deadlift]
+animation:
+  file: kettlebell-deadlift
+  seconds: 3.8
+  angles:
+    knee: [5, 95]
+    hip: [0, 135]
+    hip_side: [5, 25]
+    ankle: [-10, 20]
+    shoulder: [15, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

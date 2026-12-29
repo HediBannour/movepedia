@@ -1,0 +1,56 @@
+id: mv-0299
+slug: barbell-front-raise
+name: {en: Barbell Front Raise, fr: Élévation avant à la barre}
+aliases:
+  en: [BB Front Raise, Standing Barbell Front Delt Raise]
+  fr: []
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall, belly tight. Hold the barbell in front of your thighs, palms facing you.
+    - Keep your arms almost straight.
+    - Lift the weight in front of you to shoulder height.
+    - Lower slowly without leaning back.
+  fr:
+    - Debout, ventre serré. Tenez la barre devant les cuisses, paumes vers vous.
+    - Gardez les bras presque tendus.
+    - Levez la charge devant vous jusqu'à hauteur d'épaules.
+    - Redescendez lentement sans vous pencher en arrière.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arms-go-too-high, form: high}
+  - {id: elbows-bend-too-much, form: bent}
+easier: []
+harder: []
+animation:
+  file: barbell-front-raise
+  seconds: 3.2
+  angles:
+    shoulder: [20, 95]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

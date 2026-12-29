@@ -1,0 +1,56 @@
+id: mv-0354
+slug: backpack-curls
+name: {en: Backpack Curls, fr: Flexion des bras avec sac à dos}
+aliases:
+  en: [Backpack Bicep Curl, Book Bag Curl, Loaded Backpack Curl, Weighted Backpack Curl]
+  fr: []
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [backpack]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your elbows close to your sides. Load a backpack and hold it by its straps with both hands.
+    - Bend your elbows and lift the weight towards your shoulders.
+    - Keep your upper arms and trunk still.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Debout, coudes près du corps. Chargez un sac à dos et tenez-le par les bretelles à deux mains.
+    - Pliez les coudes et montez la charge vers les épaules.
+    - Gardez le haut des bras et le buste immobiles.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: backpack-curls
+  seconds: 3.4
+  angles:
+    shoulder: [20, 45]
+    elbow: [20, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

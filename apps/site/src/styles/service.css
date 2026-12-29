@@ -1,0 +1,45 @@
+/* Pages that talk to the server, and lists that a reader keeps. */
+.service { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s6); max-width: 52rem; }
+.service.wide { max-width: none; }
+.service section, .service > form, .service .understood { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s4); justify-items: start; }
+.service section > *, .service form > .field, .service .understood > :not(button) { max-width: 100%; }
+.service .field, .service .plate, .service .ideas, .service fieldset, .service details, .service .understood { width: 100%; }
+.service textarea { resize: vertical; line-height: 1.5; }
+.service summary { cursor: pointer; min-height: var(--tap); display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; }
+.service summary::before { content: '+'; font-weight: 700; width: 1.2ch; }
+.service details[open] > summary::before { content: '−'; }
+.service details + details { border-top: 1px solid var(--rule); }
+.kinds { display: flex; flex-wrap: wrap; gap: 0 var(--s5); }
+.kinds legend { width: 100%; margin-bottom: var(--s1); }
+.note p + p, .note p + .button { margin-top: var(--s3); }
+.trap { position: absolute; left: -200vw; }
+.code { font-size: clamp(1.35rem, 1rem + 1.8vw, 2.1rem); font-weight: 740; letter-spacing: 0.02em; font-variant-numeric: tabular-nums; background: var(--stage); padding: var(--s4); overflow-wrap: anywhere; user-select: all; }
+.inline { display: flex; flex-wrap: wrap; gap: var(--s3); align-items: end; width: 100%; }
+.inline .field { flex: 1 1 14rem; max-width: 28rem; }
+.inline:has(.small) { align-items: start; }
+.inline:has(.small) .button { margin-top: 1.95rem; }
+.sent li { padding-block: var(--s3); border-top: 1px solid var(--rule); }
+.sent { width: 100%; }
+.ideas > li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--s2) var(--s5); padding-block: var(--s4); border-top: 2px solid var(--ink); }
+.ideas > li > :first-child { flex: 1 1 18rem; }
+.ideas > li h3 { font-size: 1.3rem; }
+.ideas.small > li { padding-block: var(--s1); border-top: 1px solid var(--rule); min-height: var(--tap); }
+.votes { display: flex; align-items: center; gap: var(--s3); font-variant-numeric: tabular-nums; }
+.votes .button { min-width: 5.5rem; }
+.said { display: grid; gap: var(--s2); }
+.said li { background: var(--stage); padding: var(--s3) var(--s4); font-size: 1.15rem; max-width: var(--read); }
+.many { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: 0 var(--s4); }
+.understood .fields { width: 100%; max-width: 52rem; align-items: end; }
+.tries li { padding-block: 0.2rem; }
+.collection { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s3); padding-block: var(--s5); border-top: 3px solid var(--ink); }
+.collection .title { font-size: 1.4rem; font-weight: 700; max-width: 30rem; border-color: transparent; padding-inline: 0; }
+.collection .title:hover, .collection .title:focus { border-color: var(--soft); padding-inline: 0.8rem; }
+progress { width: 100%; max-width: 30rem; height: 1.2rem; accent-color: var(--action); }
+.trio, .pairs { width: 100%; display: grid; gap: var(--s4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); align-items: start; }
+.pairs { grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+.picked, .service .actions { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s4); align-items: center; }
+.picked { gap: var(--s2); }
+.picked .button { padding-inline: var(--s3); gap: var(--s2); }
+.service .steps { display: grid; gap: var(--s4); justify-items: start; }
+.promise { align-items: flex-start; }
+.promise input { margin-top: 0.2rem; }

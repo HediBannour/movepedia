@@ -1,0 +1,60 @@
+id: mv-1050
+slug: sledgehammer-slam
+name: {en: Sledgehammer Tyre Slam, fr: Coup de masse sur pneu}
+aliases:
+  en: [Hammer Slam, Sledgehammer Strike]
+  fr: [Frappe de pneu à la masse]
+pattern: trunk_flexion
+position: standing
+level: intermediate
+goals: [conditioning, power]
+practices: []
+equipment: [strongman]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: primary}
+  - {id: lats, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand facing a large tyre, feet apart, one hand near the head of the hammer.
+    - Raise the hammer; your top hand slides up as it falls.
+    - Bend your hips and strike the middle of the tyre.
+    - Control the rebound and change sides.
+  fr:
+    - Face à un gros pneu, pieds écartés, une main près de la tête de la masse.
+    - Levez la masse ; la main du haut glisse pendant la chute.
+    - Pliez les hanches et frappez le milieu du pneu.
+    - Contrôlez le rebond et changez de côté.
+breathing: sharp
+cautions: [space, back]
+mistakes:
+  - {id: back-rounds, form: round}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: sledgehammer-slam
+  seconds: 2.5
+  angles:
+    knee: [5, 75]
+    hip: [-15, 120]
+    shoulder: [35, 165]
+    elbow: [5, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

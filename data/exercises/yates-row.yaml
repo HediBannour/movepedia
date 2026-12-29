@@ -1,0 +1,59 @@
+id: mv-0398
+slug: yates-row
+name: {en: Yates Row, fr: Tirage Yates}
+aliases:
+  en: [Yates Rows, Dorian Yates Row, Yates-Style Barbell Row]
+  fr: [Rowing Yates]
+pattern: horizontal_pull
+position: standing
+level: intermediate
+goals: [strength, muscle, posture]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: primary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Bend forward from the hips with a flat back and slightly bent knees. Hold the barbell in front of your thighs, palms facing forward, hands shoulder-width apart. Keep your trunk more upright than in a classic row.
+    - Let your arms hang straight.
+    - Pull the weight towards your belly and squeeze your shoulder blades together.
+    - Lower slowly. Your trunk stays still.
+  fr:
+    - Penchez-vous à partir des hanches, dos plat, genoux légèrement pliés. Tenez la barre devant les cuisses, paumes vers l'avant, mains à largeur d'épaules. Gardez le buste plus redressé que dans un tirage classique.
+    - Laissez pendre les bras tendus.
+    - Tirez la charge vers le ventre et serrez les omoplates.
+    - Redescendez lentement. Le buste ne bouge pas.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: body-jerks-up, form: swing}
+  - {id: elbows-stop-too-early, form: half}
+easier: []
+harder: []
+animation:
+  file: yates-row
+  seconds: 3.2
+  angles:
+    shoulder: [15, 35]
+    elbow: [10, 90]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

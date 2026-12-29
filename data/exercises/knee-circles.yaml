@@ -1,0 +1,55 @@
+id: mv-1316
+slug: knee-circles
+name: {en: Knee Circles, fr: Cercles des genoux}
+aliases:
+  en: [Standing Knee Circles, Knee Rotations]
+  fr: [Rotations des genoux]
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, warmup]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet together, bend your knees a little and rest your hands on them.
+    - Draw a small circle with both knees together.
+    - Keep your feet flat and move slowly.
+    - Change direction after a few circles. Stop if your knees hurt.
+  fr:
+    - Debout, pieds joints, pliez un peu les genoux et posez les mains dessus.
+    - Tracez un petit cercle avec les deux genoux ensemble.
+    - Gardez les pieds à plat et bougez lentement.
+    - Changez de sens après quelques cercles. Arrêtez si les genoux font mal.
+breathing: rhythm
+cautions: [knee]
+mistakes:
+  - {id: rushing-the-reps, form: tempo}
+  - {id: heels-come-off-the-floor}
+  - {id: forcing-until-it-hurts}
+easier: []
+harder: []
+animation:
+  file: knee-circles
+  seconds: 2.6
+  angles:
+    knee: [65, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

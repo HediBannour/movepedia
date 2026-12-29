@@ -1,0 +1,54 @@
+id: mv-0859
+slug: hip-lift-with-legs-up
+name: {en: Hip Lift with Legs Up, fr: "Lever de bassin, jambes levées"}
+aliases:
+  en: [Vertical Hip Lift, Leg Raise Hip Thrust, Reverse Crunch with Straight Legs]
+  fr: [Relevé de bassin]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your legs towards the ceiling and your hands beside your hips.
+    - Push your feet up and lift your hips a few centimetres.
+    - Pause without swinging your legs.
+    - Lower slowly.
+  fr:
+    - Sur le dos, jambes vers le plafond, mains à côté des hanches.
+    - Poussez les pieds vers le haut et décollez les fesses de quelques centimètres.
+    - Marquez un temps sans balancer les jambes.
+    - Redescendez lentement.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: legs-swing-to-help, form: swing}
+  - {id: rushing-the-reps, form: tempo}
+easier: [reverse-crunch]
+harder: [bench-dragon-flag]
+animation:
+  file: hip-lift-with-legs-up
+  seconds: 2.6
+  angles:
+    hip: [50, 95]
+    shoulder: [15, 40]
+    spine: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

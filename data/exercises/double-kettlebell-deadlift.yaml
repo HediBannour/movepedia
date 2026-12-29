@@ -1,0 +1,59 @@
+id: mv-1765
+slug: double-kettlebell-deadlift
+name: {en: Double Kettlebell Deadlift, fr: Soulevé de terre avec deux kettlebells}
+aliases:
+  en: [Double KB Deadlift, Two-Kettlebell Deadlift]
+  fr: []
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, muscle, daily]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart, a kettlebell on the floor beside each foot.
+    - Push your hips back, bend your knees and grip one handle in each hand, back flat.
+    - Tighten your trunk and push the floor away, arms straight.
+    - Stand tall, then push your hips back to lower the weight under control.
+  fr:
+    - Debout, pieds à largeur de hanches, un kettlebell au sol à côté de chaque pied.
+    - Reculez les hanches, pliez les genoux et saisissez une poignée dans chaque main, dos plat.
+    - Serrez le ventre et repoussez le sol, bras tendus.
+    - Tenez-vous droit, puis reculez les hanches pour redescendre la charge en contrôlant.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-rise-first, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+easier: [kettlebell-deadlift]
+harder: []
+animation:
+  file: double-kettlebell-deadlift
+  seconds: 3.8
+  angles:
+    knee: [5, 85]
+    hip: [0, 135]
+    ankle: [-10, 15]
+    shoulder: [10, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

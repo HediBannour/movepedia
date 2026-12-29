@@ -1,0 +1,57 @@
+id: mv-1193
+slug: crossover-leg-swings
+name: {en: Side-to-Side Leg Swings, fr: Balancer la jambe de côté}
+aliases:
+  en: [Lateral Leg Swings]
+  fr: [Balancement latéral de jambe]
+pattern: mobility
+position: standing
+level: beginner
+goals: [warmup, mobility]
+practices: []
+equipment: [support]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: adductors, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Face a wall or a support and hold it with both hands.
+    - Swing one leg across in front of you.
+    - Let it swing out to the other side.
+    - Start small and keep your trunk still.
+  fr:
+    - Face à un mur ou à un appui, tenez-le à deux mains.
+    - Balancez une jambe devant vous, en croisant.
+    - Laissez-la repartir vers l'extérieur.
+    - Commencez petit et gardez le buste immobile.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: body-leans-away, form: lean}
+  - {id: speed-without-control, form: tempo}
+  - {id: body-swings-to-help}
+easier: []
+harder: []
+animation:
+  file: crossover-leg-swings
+  seconds: 2
+  angles:
+    knee: [5, 45]
+    hip_side: [0, 40]
+    ankle: [-15, 0]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,55 @@
+id: mv-0367
+slug: dumbbell-hammer-preacher-curl
+name: {en: Dumbbell Hammer Preacher Curl, fr: Flexion marteau au pupitre}
+aliases:
+  en: [Hammer Preacher Curl, Neutral-Grip Preacher Curl, Preacher Hammer Curl]
+  fr: []
+pattern: elbow_flexion
+position: seated
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell, preacher_bench]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rest the backs of your upper arms on the sloping pad. Your palms face each other.
+    - Bend your elbows and lift the weight.
+    - Keep your upper arms on the pad.
+    - Lower slowly and stop just before your arms are fully straight.
+  fr:
+    - Posez l'arrière des bras sur le pupitre incliné. Les paumes sont face à face.
+    - Pliez les coudes et montez la charge.
+    - Gardez les bras posés sur le pupitre.
+    - Redescendez lentement et arrêtez-vous juste avant l'extension complète.
+breathing: lift
+cautions: [elbow]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: wrists-bend-back, form: wrists}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: dumbbell-hammer-preacher-curl
+  seconds: 3.2
+  angles:
+    elbow: [15, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

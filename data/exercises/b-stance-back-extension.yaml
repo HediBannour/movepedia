@@ -1,0 +1,55 @@
+id: mv-0153
+slug: b-stance-back-extension
+name: {en: B-stance Back Extension, fr: "Extension du dos, appui décalé"}
+aliases:
+  en: []
+  fr: []
+pattern: hinge
+position: prone
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [hyper_bench]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the pad just below your hip bones and lock your feet. Keep most of your weight on one leg.
+    - Bend forward from the hips with a flat back.
+    - Lift your trunk until your body is straight.
+    - Stop there; do not lean back further. Change legs after your set.
+  fr:
+    - Réglez le coussin juste sous les os du bassin et calez les pieds. Gardez presque tout le poids sur une jambe.
+    - Penchez-vous à partir des hanches, dos plat.
+    - Relevez le buste jusqu'à ce que le corps soit droit.
+    - Arrêtez-vous là, sans partir en arrière. Changez de jambe après la série.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: going-up-too-far, form: over}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [machine-45-degree-back-extension]
+harder: []
+animation:
+  file: b-stance-back-extension
+  seconds: 3.8
+  angles:
+    hip: [20, 75]
+    spine: [0, 20]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

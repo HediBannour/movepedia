@@ -1,0 +1,59 @@
+id: mv-0664
+slug: stair-climber
+name: {en: Stair Climber, fr: Simulateur d'escalier}
+aliases:
+  en: [Stepmill, StairMaster, Stair Machine, Stair Mill]
+  fr: [Escalier de cardio, Stairmaster]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: []
+equipment: [stair_climber]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Step onto the machine and hold the handles lightly. Place your whole foot on each step.
+    - Stand tall; do not hang on the handles.
+    - Move your arms and legs smoothly.
+    - Start gently and increase the effort little by little.
+  fr:
+    - Montez sur la machine et tenez légèrement les poignées. Posez tout le pied sur chaque marche.
+    - Tenez-vous droit, sans vous suspendre aux poignées.
+    - Bougez bras et jambes avec fluidité.
+    - Commencez doucement et augmentez peu à peu.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: hanging-on-the-handles, form: lean}
+  - {id: knees-cave-in, form: knees}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: stair-climber
+  seconds: 4.5
+  angles:
+    knee: [25, 100]
+    hip: [15, 70]
+    ankle: [-5, 30]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

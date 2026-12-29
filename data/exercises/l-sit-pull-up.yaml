@@ -1,0 +1,62 @@
+id: mv-0452
+slug: l-sit-pull-up
+name: {en: L-Sit Pull-Up, fr: Traction jambes à l'équerre}
+aliases:
+  en: [L-Hang Pull-Up, Strict L-Sit Pull-Up]
+  fr: []
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength, muscle]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms. Hold your straight legs level in front of you all the time.
+    - Pull your shoulders down, away from your ears.
+    - Pull your chest towards the bar until your chin is above it.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Suspendez-vous à la barre, bras tendus. Gardez les jambes tendues à l'horizontale devant vous.
+    - Abaissez les épaules, loin des oreilles.
+    - Tirez la poitrine vers la barre jusqu'à passer le menton.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: chin-stays-below-the-bar, form: half}
+  - {id: legs-drop, form: legs}
+  - {id: chin-reaches-for-the-bar, form: neck}
+easier: [wide-grip-pull-up, l-sit-on-the-floor]
+harder: []
+animation:
+  file: l-sit-pull-up
+  seconds: 3.4
+  angles:
+    shoulder: [20, 165]
+    elbow: [20, 140]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

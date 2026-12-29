@@ -1,0 +1,56 @@
+id: mv-1749
+slug: suspension-standing-rollout
+name: {en: Suspension Standing Rollout, fr: Déroulé debout aux sangles}
+aliases:
+  en: [Suspension Fallout, Standing Suspension Fallout, Suspension Strap Rollout]
+  fr: [Fallout aux sangles]
+pattern: trunk_stability
+position: standing
+level: advanced
+goals: [strength]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: core, role: primary}
+  - {id: lats, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your back to the anchor, hands in the handles in front of your hips, body leaning slightly forward.
+    - Tighten your belly and buttocks so that your body stays in one line.
+    - Let your arms go forward and your whole body lean out.
+    - Bring your hands back down before your lower back arches. The closer your feet are to the anchor, the harder it is.
+  fr:
+    - Debout, dos au point d'attache, mains dans les poignées devant les hanches, corps légèrement penché en avant.
+    - Contractez le ventre et les fessiers pour garder le corps aligné.
+    - Laissez les bras partir vers l'avant et tout le corps s'incliner.
+    - Ramenez les mains vers le bas avant que le bas du dos se creuse. Plus les pieds sont près du point d'attache, plus c'est dur.
+breathing: lower
+cautions: [strap, lowback, hard]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-shoulders, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: [suspension-kneeling-rollout]
+harder: []
+animation:
+  file: suspension-standing-rollout
+  seconds: 3.8
+  angles:
+    shoulder: [60, 155]
+    elbow: [30, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

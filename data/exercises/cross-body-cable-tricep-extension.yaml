@@ -1,0 +1,55 @@
+id: mv-0376
+slug: cross-body-cable-tricep-extension
+name: {en: Cross-Body Cable Tricep Extension, fr: Extension des bras croisée aux poulies}
+aliases:
+  en: [Cross-Body Triceps Extension, High Pulley Cross-Body Extension, Cross-Body Cable Triceps Extension, Across-Body Cable Tricep Extension]
+  fr: []
+pattern: elbow_extension
+position: standing
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand between two high pulleys, the left cable in your right hand and the right one in your left, so that they cross in front of you.
+    - Keep your upper arms still, close to your sides.
+    - Straighten your elbows and bring your hands down beside your hips.
+    - Let them rise slowly to chest height.
+  fr:
+    - "Placez-vous entre deux poulies hautes, le câble de gauche dans la main droite et celui de droite dans la main gauche : ils se croisent devant vous."
+    - Gardez le haut des bras immobile, près du corps.
+    - Tendez les coudes et amenez les mains de chaque côté des hanches.
+    - Laissez-les remonter lentement à hauteur de poitrine.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: elbows-drift-forward, form: drift}
+  - {id: leaning-on-the-weight, form: lean}
+  - {id: arms-do-not-straighten, form: half}
+easier: []
+harder: []
+animation:
+  file: cross-body-cable-tricep-extension
+  seconds: 3.2
+  angles:
+    shoulder: [25, 45]
+    elbow: [10, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

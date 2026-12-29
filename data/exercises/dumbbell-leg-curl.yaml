@@ -1,0 +1,56 @@
+id: mv-0087
+slug: dumbbell-leg-curl
+name: {en: Dumbbell Leg Curl, fr: Flexion des jambes avec haltère entre les pieds}
+aliases:
+  en: [Prone Dumbbell Leg Curl, DB Leg Curl, Lying Dumbbell Leg Curl]
+  fr: []
+pattern: knee_flexion
+position: prone
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie face down with your knees just past the edge of the bench. Hold a dumbbell firmly between your feet.
+    - Press your hips into the bench.
+    - Bend your knees and bring your heels towards your buttocks.
+    - Lower slowly until your legs are almost straight.
+  fr:
+    - Allongez-vous sur le ventre, genoux juste au bord du banc. Serrez un haltère entre les pieds.
+    - Plaquez les hanches sur le banc.
+    - Pliez les genoux et ramenez les talons vers les fesses.
+    - Redescendez lentement, jambes presque tendues.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: only-half-of-the-way-knees, form: half}
+  - {id: hips-lift-to-help, form: lift}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: dumbbell-leg-curl
+  seconds: 3.4
+  angles:
+    knee: [10, 95]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,63 @@
+id: mv-0544
+slug: tuck-jump
+name: {en: Tuck Jump, fr: Saut genoux à la poitrine}
+aliases:
+  en: [Knee Tuck Jump, Double-Leg Tuck Jump]
+  fr: [Tuck jump]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart.
+    - Bend your knees and swing your arms back.
+    - Jump and stretch your whole body. Pull your knees up in the air.
+    - Land softly on your whole foot with bent knees.
+  fr:
+    - Debout, pieds à largeur de hanches.
+    - Pliez les genoux et lancez les bras en arrière.
+    - Sautez en étirant tout le corps. Montez les genoux en l'air.
+    - Réceptionnez-vous en souplesse, genoux pliés.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [jump-squats, squat-jumps-in-and-out]
+harder: [straddle-jump, pike-jump]
+animation:
+  file: tuck-jump
+  seconds: 2.3
+  angles:
+    knee: [5, 105]
+    hip: [-5, 95]
+    ankle: [-15, 35]
+    shoulder: [10, 90]
+    elbow: [20, 60]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

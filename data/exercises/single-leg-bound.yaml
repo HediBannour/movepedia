@@ -1,0 +1,60 @@
+id: mv-0653
+slug: single-leg-bound
+name: {en: Single-Leg Bound, fr: Bonds sur une jambe}
+aliases:
+  en: [Single-Leg Bounding, Repeated Single-Leg Bound, Same-Leg Bound]
+  fr: []
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Start with a few running steps.
+    - Push off hard with one leg and drive the other knee up.
+    - Fly forward. Take off and land on the same leg.
+    - Land under your body and push off again. Change legs after your set.
+  fr:
+    - Partez en quelques foulées.
+    - Poussez fort sur une jambe et montez l'autre genou.
+    - Projetez-vous vers l'avant. Partez et atterrissez sur la même jambe.
+    - Posez le pied sous le corps et repoussez. Changez de jambe après la série.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+easier: [single-leg-hop]
+harder: []
+animation:
+  file: single-leg-bound
+  seconds: 1
+  angles:
+    knee: [45, 115]
+    hip: [10, 70]
+    ankle: [10, 35]
+    shoulder: [10, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,61 @@
+id: mv-0549
+slug: broad-jump
+name: {en: Broad Jump, fr: Saut en longueur sans élan}
+aliases:
+  en: [Standing Long Jump, Broad Jumps, Standing Broad Jump]
+  fr: [Broad jump]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart.
+    - Bend your knees and swing your arms back.
+    - Jump forward and stretch your whole body, only as far as you can land safely.
+    - Land softly on your whole foot with bent knees.
+  fr:
+    - Debout, pieds à largeur de hanches.
+    - Pliez les genoux et lancez les bras en arrière.
+    - Sautez vers l'avant en étirant tout le corps, aussi loin que vous pouvez atterrir proprement.
+    - Réceptionnez-vous en souplesse, genoux pliés.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [box-jump]
+harder: [standing-triple-jump]
+animation:
+  file: broad-jump
+  seconds: 4.6
+  angles:
+    knee: [5, 95]
+    hip: [-15, 85]
+    ankle: [-20, 45]
+    shoulder: [10, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

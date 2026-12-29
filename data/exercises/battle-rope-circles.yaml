@@ -1,0 +1,57 @@
+id: mv-1573
+slug: battle-rope-circles
+name: {en: Battle Rope Circles, fr: Cercles aux cordes ondulatoires}
+aliases:
+  en: [Battle Rope Outside Circles, Rope Circles]
+  fr: [Cercles à la battle rope]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance, power]
+practices: []
+equipment: [battle_ropes]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet apart, knees bent, one end of the rope in each hand.
+    - Draw circles with both hands at the same time, outwards, at waist to chest height.
+    - Keep the circles even and change direction halfway.
+    - Keep your trunk still and your back flat.
+  fr:
+    - Pieds écartés, genoux pliés, un bout de corde dans chaque main.
+    - Dessinez des cercles avec les deux mains en même temps, vers l'extérieur, entre la taille et la poitrine.
+    - Gardez des cercles réguliers et changez de sens à mi-parcours.
+    - Gardez le buste stable et le dos plat.
+breathing: rhythm
+cautions: [cardio, back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: legs-stay-too-straight, form: stiff}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: battle-rope-circles
+  seconds: 0.9
+  angles:
+    shoulder: [65, 100]
+    elbow: [30, 75]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

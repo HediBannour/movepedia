@@ -1,0 +1,58 @@
+id: mv-1368
+slug: a-step
+name: {en: A-Step, fr: Pas en A}
+aliases:
+  en: [Aerobics A Step, Reverse V Step]
+  fr: [A step]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, warmup, conditioning]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Step back and out with one foot.
+    - "Do the same with the other foot: your feet are now wide apart behind you."
+    - Bring the first foot forward to the centre, then the second.
+    - Keep your knees soft and change the leading foot regularly.
+  fr:
+    - Reculez un pied vers l'extérieur.
+    - "Faites la même chose avec l'autre pied : les pieds sont maintenant écartés, en arrière."
+    - Ramenez le premier pied devant au centre, puis le second.
+    - Gardez les genoux souples et changez régulièrement de pied de départ.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: looking-at-the-feet, form: neck}
+  - {id: knees-stay-locked, form: stiff}
+  - {id: steps-are-too-big, form: long}
+easier: []
+harder: []
+animation:
+  file: a-step
+  seconds: 2.4
+  angles:
+    knee: [5, 50]
+    hip: [-25, 35]
+    hip_side: [0, 35]
+    ankle: [-35, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

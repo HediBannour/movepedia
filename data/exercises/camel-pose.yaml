@@ -1,0 +1,56 @@
+id: mv-0714
+slug: camel-pose
+name: {en: Camel Pose, fr: Posture du chameau}
+aliases:
+  en: [Ustrasana]
+  fr: [Ustrasana]
+pattern: trunk_extension
+position: kneeling
+level: intermediate
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel with your knees hip-width apart and your hands on your lower back.
+    - Push your hips forward and lift your chest.
+    - If it is comfortable, reach for your heels one hand at a time.
+    - Keep your neck long. Come up slowly.
+  fr:
+    - À genoux, écartés à largeur de hanches, mains dans le bas du dos.
+    - Poussez les hanches vers l'avant et montez la poitrine.
+    - Si c'est confortable, attrapez les talons une main après l'autre.
+    - Gardez la nuque longue. Remontez lentement.
+breathing: calm
+cautions: [spine, neckcare]
+mistakes:
+  - {id: neck-folds-back, form: neck}
+  - {id: hips-leave-the-knees, form: hips}
+easier: [cobra-pose, half-camel-pose]
+harder: [bridge]
+animation:
+  file: camel-pose
+  seconds: 6.4
+  angles:
+    shoulder: [50, 80]
+    elbow: [5, 80]
+    spine: [0, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

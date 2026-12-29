@@ -1,0 +1,61 @@
+id: mv-0678
+slug: backstroke-swim
+name: {en: Backstroke Swim, fr: Dos crawlé}
+aliases:
+  en: [Backstroke, Back Crawl, Swimming Backstroke]
+  fr: []
+pattern: swim
+position: supine
+level: intermediate
+goals: [conditioning, endurance]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back in the water, body long, eyes on the ceiling or sky.
+    - Kick from the hips and keep your belly near the surface.
+    - Move one arm after the other over your head and pull it back beside you.
+    - Turn your body a little with each stroke.
+  fr:
+    - Allongez-vous sur le dos dans l'eau, corps long, regard vers le haut.
+    - Battez des jambes à partir des hanches et gardez le ventre près de la surface.
+    - Passez un bras après l'autre au-dessus de la tête et tirez l'eau le long du corps.
+    - Tournez légèrement le corps à chaque mouvement.
+breathing: swim
+cautions: [water]
+mistakes:
+  - {id: head-lifts-on-the-back, form: head}
+  - {id: hips-drop-as-if-sitting, form: sink}
+easier: []
+harder: []
+animation:
+  file: backstroke-swim
+  seconds: 2
+  angles:
+    knee: [5, 25]
+    hip: [-5, 15]
+    shoulder: [10, 175]
+    elbow: [5, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

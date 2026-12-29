@@ -1,0 +1,249 @@
+---
+import type { Language } from '@movepedia/data'
+import { entry } from '@movepedia/data'
+import { works } from '@movepedia/data/catalogue'
+import { bodiesOf } from '@movepedia/data/files'
+import { reviewIn } from '@movepedia/data/schema'
+import { Plate } from '@/components/Plate'
+import Proof from '@/components/Proof.astro'
+import ExerciseActions from '@/islands/ExerciseActions'
+import Movement from '@/islands/Movement'
+import Reuse from '@/islands/Reuse'
+import { reuse } from '@/i18n/reuse'
+import { colon, fill, ui } from '@/i18n/ui'
+import Page from '@/layouts/Page.astro'
+import { bySlug, equipment, exercises, instead, languages, library, media, muscles, picture, plate, say, sources, spoken, structures } from '@/lib/library'
+import '@/styles/movement.css'
+
+// QUICK=1 builds a dozen exercise pages only, to look at the rest of the site sooner. Never publish such a build.
+export const getStaticPaths = () => languages.flatMap((lang) => exercises.filter((e, i) => spoken(e).includes(lang) && (!process.env.QUICK || i % 60 === 0 || e.slug === 'push-up')).map((e) => ({ params: { lang, slug: e.slug } })))
+
+const language = Astro.params.lang as Language
+const e = bySlug.get(Astro.params.slug)!
+const t = ui[language]
+const x = t.exercise
+const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+const at = (p: string) => `${base}/${language}${p}`
+const name = say(e.name, language)
+const primary = e.muscles.filter((m) => m.role === 'primary').map((m) => m.id)
+const secondary = e.muscles.filter((m) => m.role === 'secondary').map((m) => m.id)
+const work = structures(primary)
+const help = structures(secondary).filter((s) => !work.includes(s))
+/** The coloured muscles do not always work: a stretch lengthens them, a massage rolls over them. */
+const own = entry(e, language)
+const massage = e.practices.includes('massage')
+const [main, helping] = massage ? [x.massaged, x.involved] : e.pattern === 'stretch' && !works(own) ? [x.stretched, x.involved] : [x.primary, x.secondary]
+const mistakes = e.mistakes.map((m) => ({ form: m.form ?? null, label: say(library.mistakes[m.id].label, language), fix: say(library.mistakes[m.id].fix, language) }))
+const strip = picture(e.slug, 'strip')
+const named = (slugs: string[]) => slugs.map((s) => bySlug.get(s)!).filter((o) => o && spoken(o).includes(language)).map((o) => entry(o, language))
+/** The smallest step first, and among equals the exercise that most people know. */
+const RANK = { beginner: 0, intermediate: 1, advanced: 2 }
+const nearest = (slugs: string[]) => named(slugs).sort((a, b) => Math.abs(RANK[a.level] - RANK[e.level]) - Math.abs(RANK[b.level] - RANK[e.level]) || +b.common - +a.common)
+const FEW = 6
+const levels = library.terms.levels
+const date = (d: string) => new Date(d).toLocaleDateString(language, { dateStyle: 'long' })
+const steps = e.steps[language].map((s) => say({ en: s, fr: s }, language))
+const cautions = e.cautions.map((c) => say(library.guidance.cautions[c], language))
+const breathing = say(library.guidance.breathing[e.breathing], language)
+const angles = Object.entries(e.animation?.angles ?? {})
+const review = reviewIn(e.reviews, language)
+const lead = primary.map((m) => muscles.get(m)!.name[language].toLowerCase()).join(', ')
+const description = `${name}${colon(language)}${steps[0]} ${lead && `${main}${colon(language)}${lead}.`}`.trim().slice(0, 300)
+const data = {
+  '@context': 'https://schema.org',
+  '@type': 'HowTo',
+  name,
+  inLanguage: language,
+  description,
+  ...(strip ? { image: new URL(base + strip, Astro.site).href } : {}),
+  step: steps.map((text, i) => ({ '@type': 'HowToStep', position: i + 1, text })),
+  tool: e.equipment.filter((q) => q !== 'none').map((q) => ({ '@type': 'HowToTool', name: equipment.get(q)!.name[language] })),
+  license: 'https://creativecommons.org/licenses/by/4.0/',
+  isPartOf: { '@type': 'WebSite', name: 'Movepedia', url: Astro.site?.href },
+}
+---
+
+<Page language={language} title={name} description={description} path={`/exercises/${e.slug}/`} index={!!review} image={strip && `${base}${media.base}/pictures/share/${e.slug}.jpg`} data={data} section="exercises" only={spoken(e)}>
+  <article class="wrap page">
+    <header class="head">
+      <p><a href={at('/exercises/')}>{t.list.title}</a></p>
+      <h1>{name}</h1>
+      <p class="status">
+        <a href="#review" class:list={['badge', review && 'ok']}>{review ? fill(review.status === 'peer' ? x.peer : x.professional, { by: review.by, on: date(review.on), profession: review.status === 'professional' ? review.profession : '' }) : x.unreviewed}</a>
+        <span>{levels[e.level][language]}</span>
+        <span>{e.equipment.map((q) => equipment.get(q)!.name[language]).join(', ')}</span>
+        {e.one_sided && <span>{x.oneSided}</span>}
+      </p>
+      <p class="note" role="status" hidden data-about={e.slug}>{x.alert}</p>
+    </header>
+
+    <div class="show">
+      {
+        e.animation ? (
+          <Movement client:load language={language} slug={e.animation.file} name={name} media={media.base} poster={strip} primary={work} secondary={help} mistakes={mistakes} bodies={bodiesOf(e, library)} />
+        ) : (
+          <div class="plain">
+            <p>{x.noAnimation}</p>
+            <p>{x.noAnimationText} <a href={at('/open/#contribute')}>{t.footer.open}</a></p>
+            <ul class="figures">
+              {primary.slice(0, 3).map((m) => (
+                <li><a href={at(`/muscles/${m}/`)}><img src={`${base}${media.base}/pictures/body/${m}-small.webp`} alt="" width="260" height="520" decoding="async" /><span>{muscles.get(m)!.name[language]}</span></a></li>
+              ))}
+            </ul>
+            {mistakes.length > 0 && <h2>{x.mistakes}</h2>}
+            <ul class="plainlist">{mistakes.map((m) => <li><strong>{m.label}.</strong> {m.fix}</li>)}</ul>
+          </div>
+        )
+      }
+    </div>
+
+    <div class="tell">
+      <section>
+        <h2>{x.steps}</h2>
+        <ol class="steps">{steps.map((s) => <li>{s}</li>)}</ol>
+        <ExerciseActions client:load language={language} slug={e.slug} name={name} text={[name, ...steps, breathing, ...cautions].join('\n')} />
+      </section>
+      <section>
+        <h2>{x.breathing}</h2>
+        <p>{breathing}</p>
+      </section>
+      <section>
+        <h2>{x.cautions}</h2>
+        <ul class="cautions">{cautions.map((c) => <li>{c}</li>)}</ul>
+      </section>
+      <section>
+        <h2>{x.muscles}</h2>
+        <div class="muscles">
+          {primary.length > 0 ? (
+            <>
+              <h3><span class="key main" aria-hidden="true"></span>{main}</h3>
+              <ul class="row">{primary.map((m) => <li><a href={at(`/muscles/${m}/`)}>{muscles.get(m)!.name[language]}</a></li>)}</ul>
+            </>
+          ) : <p>{x.rest}</p>}
+          {secondary.length > 0 && (
+            <>
+              <h3><span class="key helping" aria-hidden="true"></span>{helping}</h3>
+              <ul class="row">{secondary.map((m) => <li><a href={at(`/muscles/${m}/`)}>{muscles.get(m)!.name[language]}</a></li>)}</ul>
+            </>
+          )}
+          {primary.length > 0 && <p class="soft small">{x.estimate}</p>}
+        </div>
+      </section>
+    </div>
+  </article>
+
+  {
+    (e.easier.length > 0 || e.harder.length > 0) && (
+      <div class="wrap section ladder">
+        {([['easier', x.easier], ['harder', x.harder]] as const).map(([side, label]) => {
+          const steps = nearest(e[side])
+          return steps.length > 0 && (
+            <section>
+              <h2>{label}</h2>
+              <Plate {...plate(language)} items={steps.slice(0, FEW)} />
+              {steps.length > FEW && <details><summary>{fill(x.others, { n: String(steps.length - FEW) })}</summary><Plate {...plate(language)} items={steps.slice(FEW)} /></details>}
+            </section>
+          )
+        })}
+      </div>
+    )
+  }
+  <section class="wrap section">
+    <h2 class="gap">{x.alternatives}</h2>
+    <Plate {...plate(language)} items={instead(e, language)} />
+  </section>
+
+  <div class="wrap section more">
+    <section>
+      <h2>{x.facts}</h2>
+      <dl class="facts">
+        <dt>{x.pattern}</dt><dd>{library.terms.patterns[e.pattern][language]}</dd>
+        <dt>{x.position}</dt><dd>{library.terms.positions[e.position][language]}</dd>
+        <dt>{x.goals}</dt><dd>{e.goals.map((g) => library.terms.goals[g][language]).join(', ')}</dd>
+        {e.practices.length > 0 && (<><dt>{x.practices}</dt><dd class="row">{e.practices.map((d) => <a href={at(`/exercises/?practice=${d}`)}>{library.terms.practices[d][language]}</a>)}</dd></>)}
+        {own.aliases.length > 0 && (<><dt>{x.other}</dt><dd>{own.aliases.join(', ')}</dd></>)}
+        <dt>{x.id}</dt><dd>{e.id}</dd>
+      </dl>
+    </section>
+    {
+      angles.length > 0 && (
+        <section>
+          <h2>{x.angles}</h2>
+          <div class="scroll" role="region" tabindex="0" aria-label={x.angles}>
+            <table>
+              <thead><tr><th scope="col">{x.joint}</th><th scope="col">{x.from}</th><th scope="col">{x.to}</th></tr></thead>
+              <tbody>
+                {angles.map(([joint, [from, to]]) => (
+                  <tr><th scope="row">{library.terms.joints[joint][language]} <span class="soft small note-joint">{library.terms.joints[joint].note[language]}</span></th><td>{String(from).replace('-', '−')}°</td><td>{String(to).replace('-', '−')}°</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="soft small">{x.anglesText}</p>
+        </section>
+      )
+    }
+    {e.animation && (
+      <section id="reuse" class="no-print">
+        <h2>{reuse[language].title}</h2>
+        <p>{reuse[language].text}</p>
+        <Reuse client:visible={{ rootMargin: '600px' }} language={language} slug={e.slug} name={name} site={Astro.site!.href} />
+        <p><a href={at('/open/')}>{reuse[language].more}</a></p>
+      </section>
+    )}
+    <section id="review">
+      <h2>{x.sources}</h2>
+      {!review && <p class="note">{x.unreviewedText}</p>}
+      <ul class="plainlist">
+        {e.sources.map((s) => { const source = sources.get(s.id)!; return <li><a href={source.url}>{source.title}</a> ({source.licence}){colon(language)}{source.used_for[language]}</li> })}
+      </ul>
+      <h3>{x.evidence}</h3>
+      {e.evidence.length === 0 ? <p>{x.noEvidence}</p> : (
+        <ul class="plainlist">{e.evidence.map((v) => <li>{say(v.claim, language)}<Proof language={language} study={v} /></li>)}</ul>
+      )}
+      <p class="row no-print">
+        <a class="button quiet" href={at(`/feedback/?about=${e.slug}`)}>{x.report}</a>
+        <a href={`${base}/data/v1/exercises/${e.slug}.json`}>{x.data}</a>
+      </p>
+    </section>
+  </div>
+</Page>
+
+<style>
+  .page { padding-block: var(--s5) var(--s6); display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(18rem, 1fr); gap: var(--s5) var(--s6); }
+  .head { grid-column: 1 / -1; display: grid; gap: var(--s2); }
+  .head h1 { max-width: 20ch; }
+  .status { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s5); align-items: center; }
+  .badge { display: inline-flex; min-height: 2rem; align-items: center; padding: 0 var(--s3); background: var(--warn); color: var(--ink); font-weight: 650; text-decoration: none; }
+  .badge.ok { background: var(--stage); }
+  .plain > * + * { margin-top: var(--s3); }
+  .plain h2 { font-size: 1.35rem; }
+  .figures { display: flex; flex-wrap: wrap; gap: var(--s3); justify-content: center; }
+  .figures a { display: grid; justify-items: center; text-align: center; }
+  .figures img { width: auto; height: min(20rem, 45vh); aspect-ratio: 1 / 2; }
+  .tell > section + section { margin-top: var(--s5); }
+  .tell h2 { font-size: 1.35rem; margin-bottom: var(--s2); }
+  .steps { counter-reset: step; }
+  .steps li { counter-increment: step; position: relative; padding: 0 0 var(--s3) 2.4rem; }
+  .steps li::before { content: counter(step); position: absolute; left: 0; top: -0.1rem; font-size: 1.5rem; line-height: 1.55rem; font-weight: 780; }
+  .cautions li { padding-inline-start: var(--s4); border-inline-start: 5px solid var(--tape); }
+  .cautions li + li { margin-top: var(--s2); }
+  .muscles h3 { display: flex; align-items: center; gap: var(--s2); margin-top: var(--s3); }
+  .muscles .row { gap: 0 var(--s4); }
+  .muscles li a { display: inline-flex; min-height: 2.2rem; align-items: center; }
+  .key { width: 1.6rem; height: 1rem; }
+  .key.main { background: var(--work-fill); }
+  .key.helping { background: repeating-linear-gradient(135deg, var(--second-fill) 0 4px, #f3ece6 4px 7px); }
+  .ladder { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--s6); }
+  .ladder h2, .gap { margin-bottom: var(--s4); }
+  .ladder summary { display: inline-flex; align-items: center; min-height: var(--tap); margin-block: var(--s3); color: var(--action); font-weight: 650; cursor: pointer; }
+  .more { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: var(--s6); }
+  .more h2 { margin-bottom: var(--s4); font-size: 1.35rem; }
+  .more th[scope='row'] { font-weight: 600; }
+  .note-joint { display: block; font-weight: 400; }
+  #review > * + * { margin-top: var(--s4); }
+  .plainlist li + li { margin-top: var(--s2); }
+  @media (max-width: 62rem) {
+    .page { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>

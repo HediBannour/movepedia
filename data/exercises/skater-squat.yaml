@@ -1,0 +1,58 @@
+id: mv-0868
+slug: skater-squat
+name: {en: Skater Squat, fr: Squat du patineur}
+aliases:
+  en: [Airborne Lunge, Single-Leg Skater Squat]
+  fr: [Skater squat]
+pattern: squat
+position: standing
+level: advanced
+goals: [strength, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg and bend the other knee behind you.
+    - Lower slowly while your arms reach forward.
+    - Bring the back knee close to the floor without putting weight on it.
+    - Push up through your whole foot. Change legs.
+  fr:
+    - Debout sur une jambe, l'autre genou plié derrière.
+    - Descendez lentement en tendant les bras devant.
+    - Approchez le genou arrière du sol sans vous y appuyer.
+    - Remontez en poussant sur tout le pied. Changez de jambe.
+breathing: lower
+cautions: [knee, balance]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: hip-drops-to-the-side, form: side}
+  - {id: back-rounds, form: back}
+easier: [pistol-squat-to-a-box]
+harder: [pistol-squat, shrimp-squat]
+animation:
+  file: skater-squat
+  seconds: 4.4
+  angles:
+    knee: [5, 120]
+    hip: [0, 125]
+    ankle: [10, 40]
+    shoulder: [15, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

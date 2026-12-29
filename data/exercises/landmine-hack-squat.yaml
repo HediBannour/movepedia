@@ -1,0 +1,58 @@
+id: mv-0932
+slug: landmine-hack-squat
+name: {en: Landmine Hack Squat, fr: Hack squat à la barre fixée au sol}
+aliases:
+  en: [Reverse Landmine Squat]
+  fr: [Hack squat landmine]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [landmine]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Turn your back to the anchor and rest the end of the bar on one shoulder.
+    - Lean back a little against it, feet slightly forward.
+    - Squat down with your back straight.
+    - Stand up; change shoulders at the next set.
+  fr:
+    - Tournez le dos au point fixe et posez l'extrémité de la barre sur une épaule.
+    - Appuyez-vous un peu en arrière, pieds légèrement avancés.
+    - Descendez, dos droit.
+    - Remontez ; changez d'épaule à la série suivante.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: squat-is-too-shallow, form: half}
+easier: []
+harder: []
+animation:
+  file: landmine-hack-squat
+  seconds: 4
+  angles:
+    knee: [5, 110]
+    hip: [0, 90]
+    ankle: [-15, 25]
+    shoulder: [35, 60]
+    elbow: [120, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,60 @@
+id: mv-1563
+slug: step-jack
+name: {en: Step Jack, fr: "Pas chassé avec levée des bras, sans saut"}
+aliases:
+  en: [Low-Impact Jumping Jack, Half Jack, Side Step Jack, No-Jump Jack]
+  fr: [Jumping jack sans saut]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, warmup, recovery]
+practices: []
+equipment: [none]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall with your feet together and your arms at your sides.
+    - Step one foot out to the side and raise your arms overhead.
+    - Step back to the middle and lower your arms.
+    - Change sides and keep a steady rhythm.
+  fr:
+    - Debout, pieds joints, bras le long du corps.
+    - Faites un pas sur le côté et levez les bras au-dessus de la tête.
+    - Revenez au milieu et baissez les bras.
+    - Changez de côté, à un rythme régulier.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: arms-stop-too-early, form: half}
+  - {id: torso-leans-forward, form: lean}
+easier: []
+harder: [jumping-jack]
+animation:
+  file: step-jack
+  seconds: 2.8
+  angles:
+    knee: [10, 40]
+    hip: [0, 15]
+    hip_side: [0, 15]
+    ankle: [10, 25]
+    shoulder: [10, 165]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-0081
+slug: machine-goblet-sissy-squat
+name: {en: Machine Goblet Sissy Squat, fr: Sissy squat au support avec haltère}
+aliases:
+  en: [Weighted Sissy Squat, Loaded Sissy Squat, Dumbbell Sissy Squat]
+  fr: []
+pattern: knee_extension
+position: standing
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [dumbbell, machine]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock your feet and calves in the support and stand tall, holding one dumbbell upright against your chest with both hands.
+    - Sit straight back and down with your trunk upright; your shins stay against the pad.
+    - Go down as far as you control, until your thighs are level at most.
+    - Pull yourself back up with the front of your thighs.
+  fr:
+    - Calez les pieds et les mollets dans l'appui et tenez-vous droit, un haltère tenu à la verticale contre la poitrine, à deux mains.
+    - Descendez en reculant le bassin, buste droit ; les tibias restent contre le coussin.
+    - Descendez aussi loin que vous contrôlez, au plus jusqu'à avoir les cuisses à l'horizontale.
+    - Remontez avec l'avant des cuisses.
+breathing: lower
+cautions: [knee, machine]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: not-deep-enough, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: machine-goblet-sissy-squat
+  seconds: 3.8
+  angles:
+    knee: [15, 95]
+    hip: [5, 95]
+    ankle: [5, 25]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

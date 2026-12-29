@@ -1,0 +1,59 @@
+id: mv-0412
+slug: meadows-row
+name: {en: Meadows Row, fr: Tirage Meadows}
+aliases:
+  en: [Meadows Landmine Row, One-Arm Meadows Row, Meadows Barbell Row]
+  fr: [Meadows row]
+pattern: horizontal_pull
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, landmine]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: lats, role: primary}
+  - {id: traps, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Support yourself with one hand and bend forward with a flat back. Stand at a right angle to the bar and hold its thick end from above.
+    - Let the other arm hang straight.
+    - Pull the weight towards your hip, elbow close to your side.
+    - Lower slowly without turning your trunk. Change sides.
+  fr:
+    - Prenez appui d'une main et penchez-vous, dos plat. Placez-vous perpendiculairement à la barre et tenez son extrémité par-dessus.
+    - Laissez pendre l'autre bras tendu.
+    - Tirez la charge vers la hanche, coude près du corps.
+    - Redescendez lentement sans tourner le buste. Changez de côté.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: body-jerks-up, form: swing}
+  - {id: elbow-stops-too-early, form: half}
+easier: []
+harder: []
+animation:
+  file: meadows-row
+  seconds: 3.2
+  angles:
+    shoulder: [50, 75]
+    elbow: [25, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

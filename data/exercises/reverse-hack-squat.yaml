@@ -1,0 +1,58 @@
+id: mv-0078
+slug: reverse-hack-squat
+name: {en: Reverse Hack Squat, fr: Hack squat inversé}
+aliases:
+  en: [Reverse Hack, Facing Hack Squat Machine, Glute-Focused Hack Squat]
+  fr: []
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand on the platform facing the machine, chest against the pads and shoulders under the supports.
+    - Release the safety and bend your hips and knees slowly.
+    - Go as low as you can with your chest on the pads and your back flat.
+    - Push through your whole foot to rise.
+  fr:
+    - Montez sur la plateforme face à la machine, poitrine contre les coussins et épaules sous les appuis.
+    - Libérez la sécurité et fléchissez lentement hanches et genoux.
+    - Descendez aussi bas que possible, poitrine contre les coussins et dos plat.
+    - Poussez avec tout le pied pour remonter.
+breathing: lower
+cautions: [machine]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: squat-is-too-shallow, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: reverse-hack-squat
+  seconds: 4
+  angles:
+    knee: [40, 125]
+    hip: [25, 100]
+    ankle: [25, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

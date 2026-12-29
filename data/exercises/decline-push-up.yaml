@@ -1,0 +1,69 @@
+id: mv-0237
+slug: decline-push-up
+name: {en: Decline Push-Up, fr: Pompe pieds surélevés}
+aliases:
+  en: [Feet-Elevated Push-Up, Feet-Up Push-Up, Decline Pushups]
+  fr: [Pompe déclinée]
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, muscle, endurance]
+practices: []
+equipment: [bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands on the floor, a little wider than your shoulders, and your feet on a bench.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor.
+    - Push the floor away until your arms are straight.
+  fr:
+    - Posez les mains au sol, un peu plus écartées que les épaules, et les pieds sur un banc.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol.
+    - Repoussez le sol jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [push-up]
+harder: [archer-push-up, pike-push-up, decline-diamond-push-up]
+animation:
+  file: decline-push-up
+  seconds: 3
+  angles:
+    ankle: [35, 50]
+    shoulder: [65, 90]
+    elbow: [5, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1519/JSC.0b013e31820c8587
+    authors: Ebben et al.
+    title: Kinetic analysis of several variations of push-ups
+    year: 2011
+    read: abstract
+    claim:
+      en: In 23 people, push-ups with the feet raised put more load on the arms than all the others measured.
+      fr: Chez 23 personnes, les pompes pieds surélevés chargeaient plus les bras que toutes les autres pompes mesurées.
+    passage: Push-ups with the feet elevated produced a higher GRF than all other push-up variations
+    level: observational
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

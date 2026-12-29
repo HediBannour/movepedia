@@ -1,0 +1,63 @@
+id: mv-1089
+slug: figure-eight-run
+name: {en: Figure-Eight Run, fr: Course en huit}
+aliases:
+  en: [Figure 8 Cone Drill]
+  fr: [Huit autour de plots]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, conditioning]
+practices: [running]
+equipment: [cones]
+muscles:
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: abductors, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place two cones a few metres apart.
+    - Run around them in the shape of an eight.
+    - Lean slightly into each turn with short steps.
+    - Change direction after a few laps.
+  fr:
+    - Placez deux plots à quelques mètres l'un de l'autre.
+    - Courez autour en dessinant un huit.
+    - Penchez-vous légèrement dans chaque virage, à petits pas.
+    - Changez de sens après quelques tours.
+breathing: rhythm
+cautions: [space]
+mistakes:
+  - {id: standing-too-tall, form: tall}
+  - {id: no-lean-into-the-turn, form: upright}
+  - {id: looking-at-the-feet, form: neck}
+  - {id: knee-caves-in}
+  - {id: steps-are-too-long}
+easier: []
+harder: []
+animation:
+  file: figure-eight-run
+  seconds: 4.8
+  angles:
+    knee: [15, 115]
+    hip: [-30, 110]
+    hip_side: [0, 65]
+    ankle: [-15, 50]
+    shoulder: [0, 65]
+    elbow: [80, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

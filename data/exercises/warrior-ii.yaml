@@ -1,0 +1,59 @@
+id: mv-0697
+slug: warrior-ii
+name: {en: Warrior II, fr: Guerrier II}
+aliases:
+  en: [Virabhadrasana II]
+  fr: [Virabhadrasana II]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: side_delts, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand with your feet far apart, the front foot forward and the back foot turned in.
+    - Bend the front knee above the ankle.
+    - Stretch your arms out at shoulder height and look over the front hand.
+    - Keep your trunk upright and breathe. Change sides.
+  fr:
+    - Debout, pieds très écartés, pied avant vers l'avant, pied arrière légèrement rentré.
+    - Pliez le genou avant au-dessus de la cheville.
+    - Tendez les bras à hauteur d'épaules et regardez au-delà de la main avant.
+    - Gardez le buste droit et respirez. Changez de côté.
+breathing: hold
+cautions: [knee]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: arms-sink, form: drop}
+easier: []
+harder: [extended-side-angle, reverse-warrior]
+animation:
+  file: warrior-ii
+  seconds: 6.4
+  angles:
+    knee: [35, 85]
+    hip_side: [55, 80]
+    ankle: [-20, 5]
+    shoulder: [15, 90]
+    elbow: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

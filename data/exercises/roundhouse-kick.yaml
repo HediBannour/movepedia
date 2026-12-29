@@ -1,0 +1,60 @@
+id: mv-1283
+slug: roundhouse-kick
+name: {en: Roundhouse Kick, fr: Coup de pied circulaire}
+aliases:
+  en: [Round Kick, Mawashi Geri]
+  fr: [Mawashi geri]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [power, coordination, balance]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: abductors, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: obliques, role: primary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in your guard.
+    - Step slightly out and turn on the ball of your standing foot.
+    - Lift the knee to the side and turn your hips over.
+    - Swing the shin across, then bring the leg back. Practise with each leg.
+  fr:
+    - En garde.
+    - Faites un petit pas vers l'extérieur et pivotez sur l'avant du pied d'appui.
+    - Montez le genou sur le côté et basculez le bassin.
+    - Faites passer le tibia en travers, puis ramenez la jambe. Entraînez-vous avec chaque jambe.
+breathing: sharp
+cautions: [strike, balance]
+mistakes:
+  - {id: standing-foot-does-not-turn, form: pivot}
+  - {id: hands-drop-from-the-face, form: guard}
+  - {id: body-falls-back, form: back}
+  - {id: hips-do-not-turn}
+easier: [front-kick]
+harder: []
+animation:
+  file: roundhouse-kick
+  seconds: 2.8
+  angles:
+    knee: [10, 120]
+    hip: [0, 40]
+    hip_side: [0, 65]
+    ankle: [-55, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,53 @@
+id: mv-2031
+slug: knee-plank
+name: {en: Knee Plank, fr: Planche sur les genoux}
+aliases:
+  en: [Kneeling Plank, Modified Plank, Forearm Plank on Knees]
+  fr: [Gainage sur les genoux]
+pattern: trunk_stability
+position: plank
+level: beginner
+goals: [strength, endurance, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Rest on your forearms and knees, elbows under your shoulders.
+    - Make one straight line from your head to your knees.
+    - Tighten your belly and buttocks.
+    - Hold and keep breathing. Stop when your hips sink.
+  fr:
+    - En appui sur les avant-bras et les genoux, coudes sous les épaules.
+    - Alignez la tête, les hanches et les genoux.
+    - Serrez le ventre et les fessiers.
+    - Tenez en respirant. Arrêtez quand le bassin s'affaisse.
+breathing: hold
+cautions: [hold]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: hips-are-too-high, form: pike}
+easier: []
+harder: [front-plank-on-elbows]
+animation:
+  file: knee-plank
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

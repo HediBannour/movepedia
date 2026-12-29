@@ -1,0 +1,54 @@
+id: mv-1209
+slug: ball-foot-massage
+name: {en: Foot Massage on a Ball, fr: Massage du pied sur une balle}
+aliases:
+  en: [Plantar Ball Roll]
+  fr: [Balle sous le pied]
+pattern: mobility
+position: seated
+level: beginner
+goals: [recovery, mobility, daily]
+practices: [massage]
+equipment: [massage_ball, chair]
+muscles:
+  - {id: calves, role: primary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit on a chair with a small ball under one bare foot.
+    - Roll it slowly from the heel to the toes.
+    - Pause on tight spots without forcing.
+    - Change feet.
+  fr:
+    - Asseyez-vous sur une chaise, une petite balle sous un pied nu.
+    - Faites-la rouler lentement du talon aux orteils.
+    - Arrêtez-vous sur les points tendus, sans forcer.
+    - Changez de pied.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: knee-caves-in, form: knees}
+  - {id: rolling-too-fast, form: tempo}
+  - {id: pressing-too-hard}
+easier: []
+harder: []
+animation:
+  file: ball-foot-massage
+  seconds: 4.4
+  angles:
+    knee: [90, 120]
+    ankle: [-10, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-0627
+slug: standing-wall-shoulder-opening-stretch
+name: {en: Standing Wall Shoulder Opening Stretch, fr: Étirement de la poitrine au mur}
+aliases:
+  en: [Wall Shoulder Stretch, Pec Wall Stretch, Wall Chest Opener Stretch]
+  fr: [Étirement des pectoraux]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility, posture]
+practices: []
+equipment: [wall]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand next to a wall and place one palm on it behind you, arm straight.
+    - Turn your body slowly away from the wall.
+    - Stop when your chest and shoulder stretch gently.
+    - Breathe slowly. Change sides.
+  fr:
+    - Debout près d'un mur, posez une paume dessus derrière vous, bras tendu.
+    - Tournez lentement le corps à l'opposé du mur.
+    - Arrêtez-vous à un étirement doux de la poitrine et de l'épaule.
+    - Respirez lentement. Changez de côté.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: not-far-enough-torso, form: half}
+  - {id: going-in-too-fast, form: tempo}
+easier: []
+harder: []
+animation:
+  file: standing-wall-shoulder-opening-stretch
+  seconds: 6
+  angles:
+    shoulder: [55, 70]
+    elbow: [45, 80]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

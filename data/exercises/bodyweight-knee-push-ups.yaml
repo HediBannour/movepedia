@@ -1,0 +1,68 @@
+id: mv-0231
+slug: bodyweight-knee-push-ups
+name: {en: Bodyweight Knee Push-Up, fr: Pompe sur les genoux}
+aliases:
+  en: [Knee Push-Up, Knee Pushups, Modified Push-Up]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: beginner
+goals: [strength, muscle, endurance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands on the floor, a little wider than your shoulders, and put your knees on the floor.
+    - Make one straight line from your head to your knees and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor.
+    - Push the floor away until your arms are straight.
+  fr:
+    - Posez les mains au sol, un peu plus écartées que les épaules, et posez les genoux.
+    - Formez une ligne droite de la tête aux genoux et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol.
+    - Repoussez le sol jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [incline-push-up]
+harder: [push-up, chaturanga, knee-diamond-push-up]
+animation:
+  file: bodyweight-knee-push-ups
+  seconds: 3
+  angles:
+    shoulder: [55, 70]
+    elbow: [15, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1519/JSC.0b013e31820c8587
+    authors: Ebben et al.
+    title: Kinetic analysis of several variations of push-ups
+    year: 2011
+    read: abstract
+    claim:
+      en: In 23 people, push-ups with the hands raised or on the knees put less load on the arms than all the others measured.
+      fr: Chez 23 personnes, les pompes mains surélevées ou sur les genoux chargeaient moins les bras que toutes les autres pompes mesurées.
+    passage: Push-ups with hands elevated and push-ups from the flexed knee position produced a lower GRF than all other push-up variations
+    level: observational
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

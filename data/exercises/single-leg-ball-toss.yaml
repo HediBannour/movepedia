@@ -1,0 +1,60 @@
+id: mv-1222
+slug: single-leg-ball-toss
+name: {en: One-Leg Ball Toss, fr: Équilibre et lancer de balle}
+aliases:
+  en: [Single-Leg Catch]
+  fr: [Lancer sur une jambe]
+pattern: balance
+position: standing
+level: intermediate
+goals: [balance, coordination]
+practices: []
+equipment: [medicine_ball, wall]
+muscles:
+  - {id: calves, role: primary}
+  - {id: abductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg in front of a wall, holding a light ball.
+    - Throw it gently at the wall and catch it.
+    - Keep your standing knee soft.
+    - Change legs after a few throws.
+  fr:
+    - Debout sur une jambe devant un mur, une balle légère dans les mains.
+    - Lancez-la doucement contre le mur et rattrapez-la.
+    - Gardez le genou d'appui souple.
+    - Changez de jambe après quelques lancers.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: hip-drops-to-the-side, form: hip}
+  - {id: knee-caves-in, form: knee}
+  - {id: speed-without-control, form: tempo}
+  - {id: body-tips-to-one-side}
+easier: [single-leg-stand-on-cushion]
+harder: []
+animation:
+  file: single-leg-ball-toss
+  seconds: 2.6
+  angles:
+    knee: [20, 35]
+    shoulder: [35, 75]
+    elbow: [50, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

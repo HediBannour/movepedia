@@ -1,0 +1,55 @@
+id: mv-0916
+slug: bench-pin-press
+name: {en: Bench Pin Press, fr: Développé couché départ sur supports}
+aliases:
+  en: [Dead Bench Press, Bottom-Up Bench Press]
+  fr: [Développé couché départ arrêté]
+pattern: horizontal_push
+position: supine
+level: advanced
+goals: [strength]
+practices: []
+equipment: [barbell, bench, rack]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on a bench in a rack, the bar resting on the safety bars at chest height.
+    - Grip the bar and pull your shoulder blades back.
+    - Press the bar up from a dead stop.
+    - Lower it back onto the supports and pause before the next rep.
+  fr:
+    - Allongez-vous sur un banc dans une cage, barre posée sur les supports à hauteur de poitrine.
+    - Saisissez la barre et serrez les omoplates.
+    - Poussez la barre depuis l'arrêt complet.
+    - Reposez-la sur les supports et marquez une pause avant la suivante.
+breathing: brace
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: wrists-bend-back}
+easier: []
+harder: []
+animation:
+  file: bench-pin-press
+  seconds: 4.2
+  angles:
+    shoulder: [55, 90]
+    elbow: [15, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

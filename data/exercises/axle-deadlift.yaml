@@ -1,0 +1,59 @@
+id: mv-1761
+slug: axle-deadlift
+name: {en: Axle Deadlift, fr: Soulevé de terre à la barre épaisse}
+aliases:
+  en: [Axle Bar Deadlift, Thick-Bar Deadlift, Fat-Bar Deadlift]
+  fr: [Deadlift axle]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength]
+practices: [strongman]
+equipment: [strongman]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: forearms, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with the middle of your feet under the bar, feet hip-width apart.
+    - "Bend your hips and knees and grip the bar with straight arms, back flat. The bar is thick: squeeze it hard, both palms facing you."
+    - Tighten your trunk and push the floor away; the bar stays close to your legs.
+    - Stand tall, then lower the bar the same way.
+  fr:
+    - Placez le milieu des pieds sous la barre, pieds à largeur de hanches.
+    - "Fléchissez hanches et genoux et saisissez la barre bras tendus, dos plat. La barre est épaisse : serrez-la fort, les deux paumes vers vous."
+    - Gainez-vous et poussez dans le sol ; la barre reste près des jambes.
+    - Tenez-vous droit, puis reposez la barre de la même façon.
+breathing: brace
+cautions: [heavy, back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-start-too-low, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [barbell-deadlift]
+harder: []
+animation:
+  file: axle-deadlift
+  seconds: 4.2
+  angles:
+    knee: [5, 90]
+    hip: [5, 140]
+    ankle: [-5, 20]
+    shoulder: [20, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1452
+slug: kneeling-arm-swing-drill
+name: {en: Kneeling Arm Swing Drill, fr: "Balancier des bras du coureur, à genoux"}
+aliases:
+  en: [Kneeling Arm Action Drill, Kneeling Running Arms, Kneeling Sprint Arms]
+  fr: [Travail des bras pour la course]
+pattern: locomotion
+position: kneeling
+level: beginner
+goals: [coordination, warmup]
+practices: [running]
+equipment: [mat]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: lats, role: secondary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel tall with your hips straight and your elbows bent at about a right angle.
+    - Swing your arms from the shoulders, one forward while the other goes back.
+    - The front hand comes up to about chin height, the back hand to your hip.
+    - Stay tall with loose shoulders, and speed up little by little.
+  fr:
+    - À genoux, bien droit, hanches tendues et coudes pliés à peu près à angle droit.
+    - Balancez les bras depuis les épaules, l'un vers l'avant pendant que l'autre recule.
+    - La main avant monte à peu près au menton, la main arrière vient à la hanche.
+    - Gardez le buste droit, épaules relâchées, et accélérez peu à peu.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: arms-cross-in-front, form: cross}
+  - {id: torso-turns-as-well, form: twist}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: kneeling-arm-swing-drill
+  seconds: 0.9
+  angles:
+    shoulder: [5, 45]
+    elbow: [80, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

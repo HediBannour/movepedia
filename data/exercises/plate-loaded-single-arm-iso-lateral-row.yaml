@@ -1,0 +1,59 @@
+id: mv-0436
+slug: plate-loaded-single-arm-iso-lateral-row
+name: {en: Plate-Loaded Single-Arm Iso-Lateral Row, fr: "Tirage horizontal à la machine, un bras"}
+aliases:
+  en: [Hammer Strength Single-Arm Iso-Lateral Row, One-Arm Hammer Strength Iso-Lateral Row, Unilateral Iso-Lateral Machine Row]
+  fr: []
+pattern: horizontal_pull
+position: seated
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [machine, plate]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Set the seat so that the handles are level with your chest, and rest your chest on the pad. Work with one arm and do not turn.
+    - Start with your arm straight.
+    - Pull the handle back and squeeze your shoulder blade towards your spine.
+    - Return slowly. Change arms after your set.
+  fr:
+    - Réglez le siège pour que les poignées soient à hauteur de poitrine, poitrine sur le coussin. Travaillez un bras sans tourner.
+    - Partez bras tendu.
+    - Tirez la poignée vers l'arrière et serrez l'omoplate vers la colonne.
+    - Revenez lentement. Changez de bras après la série.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: elbow-stops-too-early, form: half}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: plate-loaded-single-arm-iso-lateral-row
+  seconds: 3.2
+  angles:
+    shoulder: [55, 95]
+    elbow: [5, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

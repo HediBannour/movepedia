@@ -1,0 +1,60 @@
+id: mv-1279
+slug: cross-punch
+name: {en: Cross, fr: Direct du bras arrière}
+aliases:
+  en: [Rear Straight Punch, Straight Right]
+  fr: [Cross]
+pattern: rotation
+position: standing
+level: beginner
+goals: [coordination, power, conditioning]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: obliques, role: primary}
+  - {id: chest, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Start in your guard, weight balanced.
+    - Turn your back foot, your hips and your shoulder.
+    - Stretch the rear arm straight in front of you.
+    - Bring it back by the same path, chin tucked.
+  fr:
+    - En garde, poids réparti.
+    - Tournez le pied arrière, le bassin et l'épaule.
+    - Tendez le bras arrière droit devant vous.
+    - Ramenez-le par le même chemin, menton rentré.
+breathing: sharp
+cautions: [strike]
+mistakes:
+  - {id: guard-hand-drops, form: guard}
+  - {id: hips-do-not-turn, form: hips}
+  - {id: body-falls-forward, form: lean}
+  - {id: arm-stays-out}
+easier: [jab]
+harder: [hook-punch, overhand-punch]
+animation:
+  file: cross-punch
+  seconds: 2
+  angles:
+    hip: [5, 20]
+    hip_side: [0, 20]
+    shoulder: [50, 105]
+    elbow: [20, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

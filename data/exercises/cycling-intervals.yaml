@@ -1,0 +1,60 @@
+id: mv-0659
+slug: cycling-intervals
+name: {en: Cycling Intervals, fr: Vélo fractionné}
+aliases:
+  en: [Bike Intervals, Cycling Interval Training, Interval Ride]
+  fr: [Fractionné vélo]
+pattern: locomotion
+position: seated
+level: intermediate
+goals: [conditioning, endurance]
+practices: []
+equipment: [bike]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - "Set the saddle at hip height: your knee stays slightly bent at the bottom. Alternate hard and easy periods."
+    - Keep your knees in line with your feet.
+    - Push down and pull through evenly.
+    - Keep your trunk still and your shoulders relaxed.
+  fr:
+    - "Réglez la selle à hauteur de hanche : le genou reste légèrement plié en bas. Alternez périodes dures et faciles."
+    - Gardez les genoux dans l'axe des pieds.
+    - Poussez et tirez de façon régulière.
+    - Gardez le buste stable et les épaules relâchées.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: knees-point-outwards, form: knees}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [steady-state-ride]
+harder: [cycling-sprint]
+animation:
+  file: cycling-intervals
+  seconds: 0.6
+  angles:
+    knee: [30, 120]
+    hip: [75, 130]
+    ankle: [0, 25]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

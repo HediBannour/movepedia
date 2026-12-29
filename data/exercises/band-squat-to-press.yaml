@@ -1,0 +1,64 @@
+id: mv-1123
+slug: band-squat-to-press
+name: {en: Band Squat to Press, fr: Squat et développé à l'élastique}
+aliases:
+  en: [Band Thruster]
+  fr: [Thruster élastique]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, conditioning]
+practices: []
+equipment: [band]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand on the band and hold its ends at your shoulders.
+    - Squat down, heels on the floor.
+    - Stand up and press your hands overhead.
+    - Come back down under control.
+  fr:
+    - Debout sur l'élastique, tenez ses extrémités aux épaules.
+    - Descendez en squat, talons au sol.
+    - Remontez et poussez les mains au-dessus de la tête.
+    - Redescendez en contrôlant.
+breathing: lift
+cautions: [band, overhead]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: squat-is-too-shallow, form: half}
+  - {id: leaning-back-at-the-top}
+  - {id: rushing-the-reps}
+easier: []
+harder: []
+animation:
+  file: band-squat-to-press
+  seconds: 4
+  angles:
+    knee: [5, 120]
+    hip: [-5, 95]
+    hip_side: [5, 20]
+    ankle: [5, 40]
+    shoulder: [55, 175]
+    elbow: [5, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,54 @@
+id: mv-0742
+slug: pilates-scissors
+name: {en: Pilates Scissors, fr: Ciseaux (Pilates)}
+aliases:
+  en: [Single Straight Leg Stretch, Scissors]
+  fr: [Ciseaux jambes tendues]
+pattern: trunk_stability
+position: supine
+level: intermediate
+goals: [strength, mobility]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back, head and shoulders up, legs towards the ceiling.
+    - Lower one leg and draw the other one towards you with your hands.
+    - Change legs with a small double pulse.
+    - Keep both legs straight and your back down.
+  fr:
+    - Sur le dos, tête et épaules décollées, jambes vers le plafond.
+    - Descendez une jambe et ramenez l'autre vers vous avec les mains.
+    - Changez de jambe avec une petite double impulsion.
+    - Gardez les jambes tendues et le dos au sol.
+breathing: rhythm
+cautions: [lowback]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+easier: [pilates-single-leg-stretch]
+harder: []
+animation:
+  file: pilates-scissors
+  seconds: 2.2
+  angles:
+    hip: [35, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,73 @@
+id: mv-1102
+slug: nordic-walking
+name: {en: Nordic Walking, fr: Marche nordique}
+aliases:
+  en: [Pole Walking]
+  fr: [Marche avec bâtons]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, endurance]
+practices: []
+equipment: [poles]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hold a pole in each hand, straps closed.
+    - Walk with opposite arm and leg.
+    - Plant the pole behind you and push until your hand passes your hip.
+    - Open your hand and swing the arm forward again.
+  fr:
+    - Tenez un bâton dans chaque main, dragonnes fermées.
+    - Marchez bras et jambe opposés.
+    - Plantez le bâton vers l'arrière et poussez jusqu'à ce que la main dépasse la hanche.
+    - Ouvrez la main et ramenez le bras devant.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: arms-stay-bent-and-still, form: arms}
+  - {id: torso-leans-forward, form: forward}
+  - {id: steps-are-too-long, form: long}
+  - {id: shoulders-creep-up-to-the-ears}
+easier: [brisk-walking]
+harder: [rucking]
+animation:
+  file: nordic-walking
+  seconds: 1.1
+  angles:
+    knee: [5, 85]
+    hip: [-5, 50]
+    ankle: [-5, 25]
+    shoulder: [15, 50]
+    elbow: [30, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence:
+  - doi: 10.1016/j.amepre.2012.09.043
+    authors: Tschentscher et al.
+    title: "Health benefits of Nordic walking: a systematic review"
+    year: 2013
+    read: abstract
+    claim:
+      en: A review of 27 studies found a greater effect on heart rate and oxygen use than brisk walking without poles.
+      fr: Une revue de 27 études a trouvé plus d'effet sur le rythme cardiaque et la consommation d'oxygène que la marche rapide sans bâtons.
+    passage: with regard to short- and long-term effects on heart rate, oxygen consumption, quality of life, and other measures, Nordic walking is superior to brisk walking without poles
+    level: systematic-review
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

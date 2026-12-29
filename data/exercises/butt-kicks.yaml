@@ -1,0 +1,59 @@
+id: mv-0903
+slug: butt-kicks
+name: {en: Butt Kicks, fr: Talons-fesses}
+aliases:
+  en: [Butt Kickers, Heel Flicks]
+  fr: [Talons aux fesses]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [warmup, conditioning]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Jog on the spot with your trunk upright.
+    - Bring each heel towards your buttock.
+    - Keep your knees pointing at the floor.
+    - Land softly on the balls of your feet.
+  fr:
+    - Trottinez sur place, buste droit.
+    - Ramenez chaque talon vers la fesse.
+    - Gardez les genoux vers le sol.
+    - Atterrissez en douceur sur l'avant des pieds.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: torso-leans-forward, form: lean}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: too-much-up-and-down, form: bounce}
+easier: []
+harder: [high-knees-running]
+animation:
+  file: butt-kicks
+  seconds: 0.7
+  angles:
+    knee: [30, 130]
+    hip: [10, 50]
+    ankle: [-20, 55]
+    shoulder: [10, 40]
+    elbow: [80, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

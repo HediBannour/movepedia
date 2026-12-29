@@ -1,0 +1,59 @@
+id: mv-1730
+slug: goblet-walking-lunge
+name: {en: Goblet Walking Lunge, fr: "Fentes marchées, haltère contre la poitrine"}
+aliases:
+  en: [Dumbbell Goblet Walking Lunge, DB Goblet Walking Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, conditioning, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with free space in front of you. Hold one dumbbell upright against your chest, both hands under the top end.
+    - Take a long step and lower your back knee towards the floor.
+    - Push through the front foot and step straight into the next lunge with the other leg.
+    - Keep your trunk upright from step to step.
+  fr:
+    - Debout, avec de l'espace devant vous. Tenez un haltère à la verticale contre la poitrine, les deux mains sous la partie haute.
+    - Faites un grand pas et descendez le genou arrière vers le sol.
+    - Poussez sur le pied avant et enchaînez directement avec l'autre jambe.
+    - Gardez le buste droit d'un pas à l'autre.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: upper-back-slouches, form: slouch}
+easier: []
+harder: []
+animation:
+  file: goblet-walking-lunge
+  seconds: 5.2
+  angles:
+    knee: [20, 110]
+    hip: [5, 85]
+    ankle: [5, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

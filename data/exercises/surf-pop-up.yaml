@@ -1,0 +1,64 @@
+id: mv-1432
+slug: surf-pop-up
+name: {en: Surf Pop-Up, fr: Passage debout en surf}
+aliases:
+  en: [Surfing Pop-Up, Surfer Pop-Up, Pop-Up Drill]
+  fr: [Take-off en surf, Redressement en surf]
+pattern: locomotion
+position: prone
+level: intermediate
+goals: [coordination, power, conditioning]
+practices: [sports]
+equipment: [mat]
+muscles:
+  - {id: chest, role: primary}
+  - {id: quads, role: primary}
+  - {id: core, role: primary}
+  - {id: triceps, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your belly, hands flat under your chest, elbows close to your body.
+    - Push your chest up and look ahead, hips still low.
+    - In one move, bring both feet under you and turn them across the board.
+    - Stay low with bent knees, arms open, eyes in front. Practise on a mat before you go into the water.
+  fr:
+    - Allongez-vous à plat ventre, mains à plat sous la poitrine, coudes serrés.
+    - Poussez pour relever le buste et regardez devant, hanches encore basses.
+    - D'un seul geste, ramenez les deux pieds sous vous, en travers de la planche.
+    - Restez bas, genoux pliés, bras ouverts, regard devant. Entraînez-vous sur un tapis avant d'aller dans l'eau.
+breathing: sharp
+cautions: [wrist]
+mistakes:
+  - {id: knees-touch-first, form: knees}
+  - {id: eyes-go-to-the-floor, form: down}
+  - {id: legs-stay-too-straight, form: tall}
+easier: []
+harder: []
+animation:
+  file: surf-pop-up
+  seconds: 4.8
+  angles:
+    knee: [5, 130]
+    hip: [-5, 150]
+    hip_side: [0, 65]
+    ankle: [-70, 55]
+    shoulder: [30, 75]
+    elbow: [5, 115]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

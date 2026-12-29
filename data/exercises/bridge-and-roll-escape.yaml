@@ -1,0 +1,61 @@
+id: mv-1328
+slug: bridge-and-roll-escape
+name: {en: Bridge and Roll Escape, fr: Pont et bascule (sortie au sol)}
+aliases:
+  en: [Upa Escape, Trap and Roll, Bridge Escape]
+  fr: [Upa]
+pattern: trunk_extension
+position: supine
+level: intermediate
+goals: [power, coordination, strength]
+practices: [martial_arts]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet close to your hips.
+    - Bring both hands to your chest, as if you were holding someone's arm on one side.
+    - Push through your feet and lift your hips high.
+    - Turn over your shoulder on that side, not over your neck. Come back and change sides.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds près des hanches.
+    - Ramenez les mains sur la poitrine, comme pour retenir le bras de quelqu'un d'un côté.
+    - Poussez dans les pieds et montez haut les hanches.
+    - Basculez sur l'épaule de ce côté, jamais sur la nuque. Revenez et changez de côté.
+breathing: sharp
+cautions: [neckload]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: feet-stay-too-far-out, form: feet}
+  - {id: weight-goes-onto-the-neck, form: neck}
+easier: []
+harder: []
+animation:
+  file: bridge-and-roll-escape
+  seconds: 5
+  angles:
+    knee: [100, 140]
+    hip: [-25, 75]
+    hip_side: [0, 20]
+    ankle: [-25, -10]
+    shoulder: [10, 30]
+    elbow: [90, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

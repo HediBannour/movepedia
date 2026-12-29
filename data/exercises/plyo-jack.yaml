@@ -1,0 +1,61 @@
+id: mv-1560
+slug: plyo-jack
+name: {en: Plyo Jack, fr: Saut avec écart et squat}
+aliases:
+  en: [Plyo Jacks, Power Jack, Squat Jack]
+  fr: [Power jack]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, power]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall with your feet together and your arms at your sides.
+    - Jump up, land with your feet wide and go down into a squat, arms overhead.
+    - Push the floor away and jump your feet back together.
+    - Land softly, knees in line with your toes.
+  fr:
+    - Debout, pieds joints, bras le long du corps.
+    - Sautez, retombez pieds écartés et descendez en squat, bras au-dessus de la tête.
+    - Repoussez le sol et revenez pieds joints en sautant.
+    - Atterrissez en souplesse, genoux dans l'axe des orteils.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: arms-stop-too-early, form: half}
+  - {id: torso-leans-forward, form: lean}
+easier: [jumping-jack]
+harder: []
+animation:
+  file: plyo-jack
+  seconds: 1.7
+  angles:
+    knee: [5, 90]
+    hip: [-5, 70]
+    hip_side: [0, 40]
+    ankle: [-15, 30]
+    shoulder: [10, 165]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

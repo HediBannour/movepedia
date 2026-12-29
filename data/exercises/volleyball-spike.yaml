@@ -1,0 +1,65 @@
+id: mv-1411
+slug: volleyball-spike
+name: {en: Volleyball Spike, fr: Smash au volley}
+aliases:
+  en: [Volleyball Attack, Volleyball Hit, Spike Jump]
+  fr: [Attaque au volley-ball]
+pattern: jump
+position: standing
+level: advanced
+goals: [power, coordination]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: core, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Bend your knees and swing both arms back.
+    - Jump with both legs and swing your arms up to lift you.
+    - Open your chest, hitting arm back with the elbow high, the other arm pointing at the ball.
+    - Hit the ball with an open hand, high and in front of your head, then land on both feet with soft knees.
+  fr:
+    - Pliez les genoux et envoyez les deux bras en arrière.
+    - Sautez avec les deux jambes en lançant les bras vers le haut.
+    - Ouvrez la poitrine, bras de frappe en arrière et coude haut, l'autre bras pointé vers le ballon.
+    - Frappez main ouverte, haut et devant la tête, puis retombez sur les deux pieds, genoux souples.
+breathing: sharp
+cautions: [gesture, impact]
+mistakes:
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: only-the-arm-works, form: arm}
+  - {id: contact-is-too-low, form: low}
+easier: []
+harder: []
+animation:
+  file: volleyball-spike
+  seconds: 2.8
+  angles:
+    knee: [35, 90]
+    hip: [-25, 75]
+    hip_side: [0, 15]
+    ankle: [-35, 45]
+    shoulder: [15, 160]
+    elbow: [10, 120]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

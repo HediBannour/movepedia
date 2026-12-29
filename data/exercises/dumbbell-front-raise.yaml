@@ -1,0 +1,56 @@
+id: mv-0298
+slug: dumbbell-front-raise
+name: {en: Dumbbell Front Raise, fr: Élévation avant avec haltères}
+aliases:
+  en: [DB Front Raise, Standing Dumbbell Front Raise, Dumbbell Front Delt Raise, Dumbbell Shoulder Front Raise]
+  fr: []
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: chest, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall, belly tight. Hold a dumbbell in each hand in front of your thighs.
+    - Keep your arms almost straight.
+    - Lift the weight in front of you to shoulder height.
+    - Lower slowly without leaning back.
+  fr:
+    - Debout, ventre serré. Tenez un haltère dans chaque main, devant les cuisses.
+    - Gardez les bras presque tendus.
+    - Levez la charge devant vous jusqu'à hauteur d'épaules.
+    - Redescendez lentement sans vous pencher en arrière.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arms-go-too-high, form: high}
+  - {id: elbows-bend-too-much, form: bent}
+easier: []
+harder: []
+animation:
+  file: dumbbell-front-raise
+  seconds: 3.2
+  angles:
+    shoulder: [20, 95]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,65 @@
+id: mv-0923
+slug: snatch-balance
+name: {en: Snatch Balance, fr: Chute d'arraché}
+aliases:
+  en: [Heaving Snatch Balance]
+  fr: [Passage sous la barre]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, balance]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the bar on your upper back with a wide grip.
+    - Bend your knees a little and push the bar off your back.
+    - Drop quickly into a squat while locking your arms overhead.
+    - Find your balance, then stand up.
+  fr:
+    - Tenez la barre sur le haut du dos, prise large.
+    - Fléchissez un peu les genoux et décollez la barre du dos.
+    - Descendez vite en squat en verrouillant les bras au-dessus de la tête.
+    - Trouvez l'équilibre, puis relevez-vous.
+breathing: brace
+cautions: [technique, overhead]
+mistakes:
+  - {id: arms-do-not-lock-out, form: soft}
+  - {id: weight-drifts-forward, form: forward}
+  - {id: speed-without-control, form: tempo}
+  - {id: heels-come-off-the-floor}
+  - {id: chest-falls-forward}
+easier: []
+harder: [drop-snatch]
+animation:
+  file: snatch-balance
+  seconds: 4.6
+  angles:
+    knee: [5, 135]
+    hip: [-5, 100]
+    hip_side: [5, 20]
+    ankle: [0, 55]
+    shoulder: [30, 145]
+    elbow: [5, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

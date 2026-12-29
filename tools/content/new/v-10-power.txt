@@ -1,0 +1,97 @@
+# Weightlifting, kettlebells and loaded jumps that differ from a page by the start, the catch or the load.
+@squat-clean|power-clean||Épaulé en squat|Full Clean, Clean, Olympic Clean, Barbell Squat Clean|Épaulé complet, Squat clean
+3=Pull yourself under the bar and drop into a full front squat, elbows forward. | 4=Catch it on the front of your shoulders at the bottom, then stand tall.
+3=Tirez-vous sous la barre et descendez en squat avant complet, coudes vers l'avant. | 4=Recevez-la sur l'avant des épaules en bas, puis redressez-vous.
+@clean-from-blocks|squat-clean|eq=barbell,box|Épaulé depuis des plots|Block Clean, Squat Clean from Blocks|Épaulé sur plots
+1=Place the bar on blocks near knee height. Take hold just outside your legs, back flat, shoulders over the bar.
+1=Posez la barre sur des plots à hauteur de genoux. Saisissez-la juste à l'extérieur des jambes, dos plat, épaules au-dessus de la barre.
+@power-clean-from-blocks|power-clean|eq=barbell,box -common|Épaulé puissance depuis des plots|Block Power Clean|Épaulé puissance sur plots
+1=Place the bar on blocks near knee height. Take hold just outside your legs, back flat, shoulders over the bar.
+1=Posez la barre sur des plots à hauteur de genoux. Saisissez-la juste à l'extérieur des jambes, dos plat, épaules au-dessus de la barre.
+@hang-clean-below-the-knees|hang-clean||Épaulé départ sous les genoux|Below-Knee Hang Clean, Low Hang Clean, Hang Clean from Below the Knee|Hang clean sous les genoux
+1=Stand tall with the bar, then lower it along your legs to just below your knees, back flat, arms straight. | 3=Pull yourself under the bar and drop into a front squat, elbows forward. | 4=Catch it on the front of your shoulders, then stand tall.
+1=Debout avec la barre, descendez-la le long des jambes jusque sous les genoux, dos plat, bras tendus. | 3=Tirez-vous sous la barre et descendez en squat avant, coudes vers l'avant. | 4=Recevez-la sur l'avant des épaules, puis redressez-vous.
+@muscle-clean|power-clean|L=i -common <|Épaulé sans flexion|Strict Clean, Barbell Muscle Clean|Muscle clean
+3=Keep pulling your elbows high and turn them forward without bending your knees again. | 4=Rest the bar on the front of your shoulders with straight legs, then lower it under control.
+3=Continuez à monter les coudes et passez-les vers l'avant sans replier les genoux. | 4=Posez la barre sur l'avant des épaules, jambes tendues, puis redescendez-la en contrôlant.
+@split-clean|power-clean|goals=power,coordination -common|Épaulé en fente|Split-Style Clean|Split clean
+3=Pull yourself under the bar and land with one foot in front and one behind, elbows forward. | 4=Catch the bar on the front of your shoulders, stand up and bring your feet together. Change the front leg from time to time.
+3=Tirez-vous sous la barre et réceptionnez-vous un pied devant, un pied derrière, coudes vers l'avant. | 4=Recevez la barre sur l'avant des épaules, relevez-vous et rassemblez les pieds. Changez parfois de jambe avant.
+@clean-shrug|barbell-clean-pull||Haussement d'épaules, prise d'épaulé|Power Shrug, Clean-Grip Shrug, Barbell Power Shrug|Clean shrug
+1=Stand tall with the bar in front of your thighs, hands just outside your legs. | 2=Dip a little by bending your knees and hips, back flat. | 3=Straighten your legs fast and shrug as high as you can, arms straight. | 4=Lower the bar gently back to your thighs.
+1=Debout, barre devant les cuisses, mains juste à l'extérieur des jambes. | 2=Fléchissez légèrement genoux et hanches, dos plat. | 3=Tendez vite les jambes et haussez les épaules le plus haut possible, bras tendus. | 4=Redescendez doucement la barre contre les cuisses.
+@snatch-shrug|clean-shrug||Haussement d'épaules, prise d'arraché|Snatch-Grip Power Shrug, Wide-Grip Power Shrug|Snatch shrug
+1=Stand tall with the bar against your hips, hands very wide.
+1=Debout, barre contre les hanches, mains très écartées.
+@clean-high-pull|snatch-grip-high-pull||Tirage haut, prise d'épaulé|Clean-Grip High Pull, Barbell High Pull|Clean high pull
+1=Start with your hands just outside your legs, the bar close to them, back flat.
+1=Mains juste à l'extérieur des jambes, barre tout près, dos plat.
+@clean-deadlift|barbell-clean-pull|pat=hinge goals=strength br=brace ca=heavy,back <|Soulevé de terre, prise d'épaulé|Clean-Grip Deadlift, Clean Lift-Off|Clean deadlift
+2=Push the floor away with a flat back, your shoulders over the bar. | 3=Once the bar passes your knees, bring your hips forward and stand tall. Do not hurry and do not shrug. | 4=Lower the bar the same way, close to your legs.
+2=Repoussez le sol, dos plat, épaules au-dessus de la barre. | 3=Quand la barre passe les genoux, avancez les hanches et redressez-vous. Sans vitesse ni haussement d'épaules. | 4=Redescendez par le même chemin, barre près des jambes.
+@hang-power-snatch|barbell-power-snatch||Arraché puissance départ haut|Power Snatch from the Hang, Barbell Hang Power Snatch|Hang power snatch
+1=Stand tall with a wide grip, then lower the bar along your legs to just above your knees, back flat. | 4=Catch it overhead with straight arms and soft knees, then stand tall.
+1=Debout, prise large, descendez la barre le long des jambes jusqu'au-dessus des genoux, dos plat. | 4=Recevez-la au-dessus de la tête, bras tendus, genoux souples, puis redressez-vous.
+@power-snatch-from-blocks|snatch-from-blocks||Arraché puissance depuis des plots|Block Power Snatch|Arraché puissance sur plots
+3=Extend fast and keep the bar close as you pull yourself under it. | 4=Catch it above your head with straight arms and only slightly bent knees, then stand up.
+3=Tendez-vous vite et gardez la barre près du corps en passant dessous. | 4=Recevez-la au-dessus de la tête, bras tendus, genoux à peine fléchis, puis redressez-vous.
+@hang-snatch-below-the-knees|hang-snatch||Arraché départ sous les genoux|Below-Knee Hang Snatch, Low Hang Snatch, Hang Snatch from Below the Knee|Hang snatch sous les genoux
+1=Stand tall with a wide grip, then lower the bar along your legs to just below your knees, back flat, arms straight. | 4=Catch it overhead with straight arms in a squat, then stand tall.
+1=Debout, prise large, descendez la barre le long des jambes jusque sous les genoux, dos plat, bras tendus. | 4=Recevez-la au-dessus de la tête, bras tendus, en squat, puis redressez-vous.
+@split-snatch|barbell-snatch|goals=power,coordination|Arraché en fente|Split-Style Snatch|Split snatch
+1=Start with a wide grip, the bar close to your legs, back flat. | 3=Keep the bar close and drop under it with one foot in front and one behind. | 4=Catch it overhead with straight arms, stand up and bring your feet together. Change the front leg from time to time.
+1=Prise large, barre près des jambes, dos plat. | 3=Gardez la barre près du corps et passez dessous, un pied devant, un pied derrière. | 4=Recevez-la au-dessus de la tête, bras tendus, relevez-vous et rassemblez les pieds. Changez parfois de jambe avant.
+@drop-snatch|snatch-balance|goals=power,coordination >|Chute d'arraché sans élan|Pressing Drop Snatch, No-Dip Snatch Balance|Drop snatch
+2=Stand tall and do not dip: the bar is not pushed up first. | 3=Drop fast into a squat and punch your arms straight under the bar.
+2=Restez droit, sans fléchir : la barre n'est pas poussée avant. | 3=Descendez vite en squat et tendez vivement les bras sous la barre.
+@squat-jerk|push-jerk|L=a >|Jeté en squat|Full Squat Jerk|Squat jerk
+4=Drop under it into a full squat with straight arms. | +4=Find your balance, then stand up with the bar over the middle of your feet.
+4=Passez dessous en squat complet, bras tendus. | +4=Trouvez l'équilibre, puis relevez-vous, barre au-dessus du milieu des pieds.
+@jerk-dip-squat|push-jerk|goals=power,strength ca=heavy,technique <|Flexion et impulsion du jeté|Jerk Dip, Jerk Dip and Drive, Jerk Drive|Jerk dip squat
+2=Dip straight down a few centimetres, heels on the floor, trunk upright. | 3=Drive up fast onto your toes; the bar stays on your shoulders. | 4=Come back to flat feet and find your balance before the next one.
+2=Fléchissez de quelques centimètres, talons au sol, buste droit. | 3=Poussez vite jusque sur la pointe des pieds ; la barre reste sur les épaules. | 4=Reposez les talons et stabilisez-vous avant de recommencer.
+@behind-the-neck-jerk|split-jerk|ca=heavy,technique,shoulder|Jeté depuis la nuque|Behind-Neck Split Jerk, BTN Jerk|Jeté nuque
+1=Rest the bar on your upper back, trunk upright. | 4=Drop under it with one foot in front and one behind, lock your arms, then bring your feet back together.
+1=Posez la barre sur le haut du dos, buste droit. | 4=Passez dessous un pied devant, un pied derrière, verrouillez les bras, puis rassemblez les pieds.
+@dumbbell-power-clean|dumbbell-hang-clean|goals=power,conditioning|Épaulé puissance avec haltères|DB Power Clean, Double Dumbbell Power Clean|Power clean avec haltères
+1=Start with two dumbbells on the floor beside your feet, back flat, arms straight. | 2=Stand up fast and keep the weights close to your legs. | 3=Straighten your hips and shrug, then bend your elbows and turn them forward. | 4=Catch the weights on your shoulders with soft knees and stand tall.
+1=Partez avec deux haltères au sol à côté des pieds, dos plat, bras tendus. | 2=Redressez-vous vite en gardant les charges près des jambes. | 3=Tendez les hanches et haussez les épaules, puis pliez les coudes et passez-les vers l'avant. | 4=Recevez les haltères sur les épaules, genoux souples, et redressez-vous.
+@dumbbell-cluster|barbell-cluster|eq=dumbbell|Épaulé et thruster avec haltères|DB Cluster, Dumbbell Squat Clean Thruster|Cluster avec haltères
+1=Lift two dumbbells from the floor and catch them on your shoulders in a squat. | 3=Use that speed to press the weights overhead. | 4=Bring them back to your shoulders, then to the floor, and start again.
+1=Soulevez deux haltères du sol et recevez-les sur les épaules en squat. | 3=Profitez de cet élan pour pousser les charges au-dessus de la tête. | 4=Ramenez-les aux épaules, puis au sol, et recommencez.
+@dumbbell-push-jerk|push-jerk|goals=power,conditioning eq=dumbbell ca=technique,overhead|Jeté debout avec haltères|DB Push Jerk, Dumbbell Jerk, Dumbbell Power Jerk|Push jerk avec haltères
+1=Hold a dumbbell in each hand at shoulder height, trunk upright. | 3=Straighten your legs fast and drive the weights up. | 4=Bend your knees again as you lock your arms, then stand tall.
+1=Tenez un haltère dans chaque main à hauteur d'épaules, buste droit. | 3=Tendez vite les jambes et poussez les charges vers le haut. | 4=Pliez de nouveau les genoux en verrouillant les bras, puis redressez-vous.
+@double-dumbbell-snatch|single-arm-dumbbell-snatch|L=a -uni >|Arraché avec deux haltères|Two-Dumbbell Snatch, Dual Dumbbell Snatch|
+1=Stand over two dumbbells with a flat back and straight arms. | 2=Stand up fast and keep the weights close to your body. | 3=Pull your elbows high and punch your hands up. | 4=Catch the weights overhead with straight arms, bring them to your shoulders, then lower them.
+1=Au-dessus de deux haltères, dos plat, bras tendus. | 2=Redressez-vous vite en gardant les charges près du corps. | 3=Montez les coudes et poussez les mains vers le haut. | 4=Recevez les charges au-dessus de la tête, bras tendus, ramenez-les aux épaules, puis redescendez.
+@dumbbell-hang-snatch|single-arm-dumbbell-snatch||Arraché départ haut avec haltère|DB Hang Snatch, One-Arm Dumbbell Hang Snatch|Hang snatch avec haltère
+1=Stand tall with one dumbbell in front of your thighs, then lower it to your knees with a flat back. | 2=Stand up fast and keep the weight close to your body.
+1=Debout, un haltère devant les cuisses, descendez-le jusqu'aux genoux, dos plat. | 2=Redressez-vous vite en gardant la charge près du corps.
+@double-kettlebell-clean|kettlebell-clean|L=a goals=power,strength,conditioning -uni >|Épaulé avec deux kettlebells|Double KB Clean, Two-Kettlebell Clean|Double clean
+1=Stand with two kettlebells a little in front of you and grip one in each hand. | 2=Swing them back between your legs, feet a little wider. | 3=Drive your hips forward and keep your elbows close to your body. | 4=Turn your hands around the handles so that the bells settle softly on your forearms.
+1=Debout, deux kettlebells un peu devant vous, saisissez-en un dans chaque main. | 2=Balancez-les vers l'arrière entre les jambes, pieds un peu plus écartés. | 3=Avancez vivement les hanches en gardant les coudes près du corps. | 4=Tournez les mains autour des poignées pour que les charges se posent en douceur sur les avant-bras.
+@double-kettlebell-snatch|kettlebell-snatch|goals=power,strength,conditioning -uni >|Arraché avec deux kettlebells|Double KB Snatch, Two-Kettlebell Snatch|Double snatch
+1=Swing two kettlebells between your legs, one in each hand, feet a little wider. | 2=Drive your hips forward and guide them up close to your body. | 3=Push your hands through the handles near the top, so that the bells do not flip over. | 4=Hold them overhead, then let them drop back into the swing.
+1=Balancez deux kettlebells entre les jambes, un dans chaque main, pieds un peu plus écartés. | 2=Avancez vivement les hanches et guidez-les vers le haut, près du corps. | 3=Près du haut, glissez les mains dans les poignées pour que les charges ne basculent pas d'un coup. | 4=Tenez-les au-dessus de la tête, puis laissez-les repartir dans le balancé.
+@single-arm-kettlebell-jerk|push-jerk|goals=power,strength,conditioning eq=kettlebell ca=technique,overhead +uni|Jeté à un bras avec kettlebell|One-Arm Kettlebell Jerk, KB Jerk, Kettlebell Push Jerk|Jerk avec kettlebell
+1=Hold a kettlebell in one hand at your shoulder, resting against your forearm, elbow close to your body. | 3=Straighten your legs fast and drive the bell up. | 4=Bend your knees again as you lock your arm, stand tall, then lower the bell to your shoulder. Change arms after your set.
+1=Tenez un kettlebell dans une main à l'épaule, posé contre l'avant-bras, coude près du corps. | 3=Tendez vite les jambes et poussez la charge vers le haut. | 4=Pliez de nouveau les genoux en verrouillant le bras, redressez-vous, puis ramenez la charge à l'épaule. Changez de bras après la série.
+@kettlebell-clean-and-press|dumbbell-single-arm-clean-and-press|eq=kettlebell|Épaulé et développé à un bras avec kettlebell|KB Clean and Press, Single-Arm Kettlebell Clean and Press, One-Arm Kettlebell Clean and Press|Clean and press avec kettlebell
+1=Swing a kettlebell back between your legs with one hand, back flat. | 2=Drive your hips forward and bring the bell to your shoulder, elbow close to your body. | 4=Push it overhead, lower it to your shoulder, then let it swing back. Change arms after your set.
+1=Balancez un kettlebell vers l'arrière entre les jambes, d'une main, dos plat. | 2=Avancez vivement les hanches et amenez la charge à l'épaule, coude près du corps. | 4=Poussez-la au-dessus de la tête, ramenez-la à l'épaule, puis laissez-la repartir en balancé. Changez de bras après la série.
+@kettlebell-dead-clean|kettlebell-clean|goals=power,strength|Épaulé au kettlebell depuis le sol|KB Dead Clean, Dead-Stop Kettlebell Clean|Dead clean
+1=Stand with the kettlebell on the floor between your feet. Bend down with a flat back and grip it with one hand. | 2=Stand up fast and bring it straight up, without swinging it back first. | 3=Keep your elbow close to your body and turn your hand around the handle. | 4=Let the bell settle softly on your forearm, then put it back on the floor. Change arms after your set.
+1=Debout, kettlebell au sol entre les pieds. Penchez-vous, dos plat, et saisissez-le d'une main. | 2=Redressez-vous vite et montez-le tout droit, sans le balancer vers l'arrière. | 3=Gardez le coude près du corps et tournez la main autour de la poignée. | 4=Laissez la charge se poser en douceur sur l'avant-bras, puis reposez-la au sol. Changez de bras après la série.
+@kettlebell-hang-clean|kettlebell-clean||Épaulé au kettlebell départ haut|KB Hang Clean, Standing Kettlebell Clean|Hang clean avec kettlebell
+1=Stand tall with a kettlebell in one hand in front of your thighs. | 2=Push your hips back and let it swing a little way between your legs.
+1=Debout, un kettlebell dans une main devant les cuisses. | 2=Reculez les hanches et laissez-le partir un peu entre les jambes.
+@dumbbell-jump-squat|barbell-jump-squat|L=i eq=dumbbell|Squat sauté avec haltères|DB Jump Squat, Dumbbell Squat Jump|Jump squat avec haltères
+1=Hold a light dumbbell in each hand at your sides, feet hip-width apart. | 3=Jump up with your arms straight and the weights close to your legs.
+1=Tenez un haltère léger dans chaque main, le long du corps, pieds à largeur de hanches. | 3=Sautez en gardant les bras tendus et les haltères près des jambes.
+@kettlebell-goblet-jump-squat|barbell-jump-squat|L=i eq=kettlebell|Squat sauté goblet avec kettlebell|Goblet Jump Squat, Kettlebell Jump Squat|Goblet jump squat
+1=Hold a light kettlebell by its sides against your chest, feet hip-width apart. | 3=Jump up and keep the weight close to your chest.
+1=Tenez un kettlebell léger par les côtés, contre la poitrine, pieds à largeur de hanches. | 3=Sautez en gardant la charge près de la poitrine.
+@trap-bar-jump|barbell-jump-squat|eq=trap_bar|Saut avec barre hexagonale|Trap Bar Jumps, Hex Bar Jump, Trap Bar Jump Squat|Saut à la trap bar
+1=Stand inside the bar and hold it by its handles, arms straight. Use a light load. | 2=Push your hips back and bend your knees, back flat. | 3=Jump up with straight arms; the bar moves with you.
+1=Placez-vous au centre de la barre et saisissez les poignées, bras tendus. Prenez une charge légère. | 2=Reculez les hanches et pliez les genoux, dos plat. | 3=Sautez, bras tendus ; la barre suit le corps.

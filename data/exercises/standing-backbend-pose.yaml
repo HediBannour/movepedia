@@ -1,0 +1,56 @@
+id: mv-1577
+slug: standing-backbend-pose
+name: {en: Standing Backbend Pose, fr: "Extension debout, bras levés"}
+aliases:
+  en: [Anuvittasana, Standing Backbend]
+  fr: [Anuvittasana]
+pattern: trunk_extension
+position: standing
+level: intermediate
+goals: [mobility, posture]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall with your feet hip-width apart and firm legs.
+    - Breathe in and raise your arms out and up.
+    - Tighten your buttocks and lift your chest up and back, keeping your neck long.
+    - Go only as far as your lower back stays comfortable. Breathe, then come up slowly.
+  fr:
+    - Debout, pieds à largeur de hanches, jambes fermes.
+    - Inspirez et levez les bras par les côtés jusqu'en haut.
+    - Serrez les fessiers et montez la poitrine vers le haut et l'arrière, nuque longue.
+    - N'allez que jusqu'où le bas du dos reste confortable. Respirez, puis remontez lentement.
+breathing: calm
+cautions: [spine, neckcare]
+mistakes:
+  - {id: neck-folds-back, form: neck}
+  - {id: knees-bend, form: knees}
+easier: []
+harder: []
+animation:
+  file: standing-backbend-pose
+  seconds: 6.4
+  angles:
+    hip: [-25, 5]
+    shoulder: [135, 175]
+    spine: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

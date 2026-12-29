@@ -1,0 +1,54 @@
+id: mv-1488
+slug: goblet-squat-hold
+name: {en: Goblet Squat Hold, fr: Squat gobelet tenu en bas}
+aliases:
+  en: [Goblet Squat Isometric Hold]
+  fr: [Squat gobelet isométrique]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, mobility]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet about shoulder-width apart, toes turned out a little. Hold one dumbbell upright against your chest, both hands under the top end.
+    - Sit down between your heels until your thighs are about level, chest up.
+    - Stay there, elbows inside your knees and heels down.
+    - Push the floor away to finish.
+  fr:
+    - Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. Tenez un haltère à la verticale contre la poitrine, les deux mains sous la partie haute.
+    - Descendez entre vos talons jusqu'à avoir les cuisses à peu près à l'horizontale, buste droit.
+    - Restez en bas, coudes à l'intérieur des genoux et talons posés.
+    - Poussez dans le sol pour terminer.
+breathing: hold
+cautions: [hold, knee]
+mistakes:
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+  - {id: knees-cave-in, form: knees}
+easier: []
+harder: []
+animation:
+  file: goblet-squat-hold
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

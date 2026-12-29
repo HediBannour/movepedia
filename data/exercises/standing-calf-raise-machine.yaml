@@ -1,0 +1,64 @@
+id: mv-0179
+slug: standing-calf-raise-machine
+name: {en: Standing Calf Raise (Machine), fr: Mollets debout à la machine}
+aliases:
+  en: [Calf Raises, Calf Raise, Machine Standing Calf Raise, Machine Standing Calf Raises, Standing Calf Machine]
+  fr: [Mollets debout, Extension de mollets]
+pattern: ankle
+position: standing
+level: beginner
+goals: [strength, muscle, daily]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: calves, role: primary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with the balls of your feet on a step, near something you can hold. Place your shoulders under the pads.
+    - Let your heels sink below the step until you feel a stretch.
+    - Rise as high as you can onto your toes.
+    - Hold for a moment and lower slowly.
+  fr:
+    - Debout, avant des pieds sur une marche, près d'un appui. Placez les épaules sous les coussins.
+    - Laissez descendre les talons sous la marche jusqu'à l'étirement.
+    - Montez le plus haut possible sur la pointe des pieds.
+    - Marquez un temps et redescendez lentement.
+breathing: lift
+cautions: [balance, machine]
+mistakes:
+  - {id: heels-rise-only-half-of-the-way, form: half}
+  - {id: body-rocks-forward, form: soft}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: standing-calf-raise-machine
+  seconds: 2.8
+  angles:
+    ankle: [-30, 25]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.3389/fphys.2023.1272106
+    authors: Kinoshita et al.
+    title: Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training
+    year: 2023
+    read: abstract
+    claim:
+      en: Over twelve weeks, the standing version made the calf grow more than the seated version. The deep calf muscle grew about as much with both.
+      fr: Sur douze semaines, la version debout a fait grossir le mollet plus que la version assise. Le muscle profond du mollet a grossi à peu près autant avec les deux.
+    passage: The changes in muscle volume were significantly greater for the standing than seated condition leg in the lateral gastrocnemius (12.4% vs. 1.7%), medial gastrocnemius (9.2% vs. 0.6%), and whole triceps surae (5.6% vs. 2.1%) (p ≤ 0.011), but similar between legs in the soleus
+    level: trial
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

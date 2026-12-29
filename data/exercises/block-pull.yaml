@@ -1,0 +1,60 @@
+id: mv-1762
+slug: block-pull
+name: {en: Block Pull, fr: Soulevé de terre sur blocs}
+aliases:
+  en: [Elevated Deadlift, Deadlift from Blocks]
+  fr: [Tirage sur blocs]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, box]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: traps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the plates on two firm blocks, so that the bar starts a little below your knees. Stand with the middle of your feet under the bar.
+    - Bend your hips and knees and grip the bar with straight arms, back flat.
+    - Tighten your trunk and push the floor away; the bar stays close to your legs.
+    - Stand tall, then lower the bar back onto the blocks under control.
+  fr:
+    - "Posez les disques sur deux blocs stables : la barre part un peu sous les genoux. Placez le milieu des pieds sous la barre."
+    - Fléchissez hanches et genoux et saisissez la barre bras tendus, dos plat.
+    - Gainez-vous et poussez dans le sol ; la barre reste près des jambes.
+    - Tenez-vous droit, puis reposez la barre sur les blocs en contrôlant.
+breathing: brace
+cautions: [heavy, back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-start-too-low, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: []
+animation:
+  file: block-pull
+  seconds: 4.2
+  angles:
+    knee: [5, 65]
+    hip: [5, 115]
+    ankle: [-5, 10]
+    shoulder: [20, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

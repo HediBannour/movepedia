@@ -1,0 +1,56 @@
+id: mv-1611
+slug: pilates-single-leg-teaser
+name: {en: Pilates Single-Leg Teaser, fr: "Pilates : teaser sur une jambe"}
+aliases:
+  en: [One-Leg Teaser, Single Leg Teaser, Teaser Prep]
+  fr: [Teaser préparatoire]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength, balance]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your back with your arms above your head, one foot flat on the floor and the other leg straight at a slant.
+    - Bring your arms forward and lift your head and shoulders.
+    - Breathe out and roll up until you balance just behind your sitting bones, hands reaching for your foot.
+    - Roll down slowly, one part of your back at a time. Change legs.
+  fr:
+    - Allongez-vous sur le dos, bras au-dessus de la tête, un pied à plat au sol et l'autre jambe tendue en oblique.
+    - Ramenez les bras vers l'avant et décollez la tête et les épaules.
+    - Expirez et enroulez-vous jusqu'à l'équilibre, juste derrière les ischions, mains vers le pied.
+    - Déroulez lentement le dos, une partie après l'autre. Changez de jambe.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: using-momentum, form: swing}
+  - {id: raised-leg-drops, form: knees}
+  - {id: back-loses-its-length, form: back}
+easier: []
+harder: [pilates-teaser]
+animation:
+  file: pilates-single-leg-teaser
+  seconds: 5
+  angles:
+    hip: [55, 110]
+    shoulder: [100, 160]
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-1609
+slug: pilates-pelvic-curl
+name: {en: Pilates Pelvic Curl, fr: "Pilates : enroulement du bassin"}
+aliases:
+  en: [Pelvic Curl, Articulated Bridge]
+  fr: [Pelvic curl, Pont déroulé]
+pattern: hinge
+position: supine
+level: beginner
+goals: [strength, mobility]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: core, role: primary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent, feet hip-width apart and arms along your body.
+    - Breathe out, tilt your pelvis and press your lower back into the mat.
+    - Peel your back off the floor, one part at a time, until you rest on your shoulder blades.
+    - Breathe in at the top, then roll down from your upper back to your pelvis.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds à largeur de hanches, bras le long du corps.
+    - Expirez, basculez le bassin et plaquez le bas du dos sur le tapis.
+    - Décollez le dos du sol, une partie après l'autre, jusqu'à reposer sur les omoplates.
+    - Inspirez en haut, puis déroulez du haut du dos jusqu'au bassin.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: back-lifts-in-one-block, form: flat}
+  - {id: lower-back-arches, form: arch}
+  - {id: knees-spread-apart, form: knees}
+easier: []
+harder: []
+animation:
+  file: pilates-pelvic-curl
+  seconds: 6
+  angles:
+    knee: [90, 110]
+    hip: [0, 60]
+    shoulder: [20, 35]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

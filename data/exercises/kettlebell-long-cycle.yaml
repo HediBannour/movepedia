@@ -1,0 +1,66 @@
+id: mv-0973
+slug: kettlebell-long-cycle
+name: {en: Kettlebell Long Cycle, fr: Épaulé-jeté aux kettlebells}
+aliases:
+  en: [Kettlebell Clean and Jerk]
+  fr: [Long cycle]
+pattern: olympic
+position: standing
+level: advanced
+goals: [conditioning, endurance]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: quads, role: primary}
+  - {id: triceps, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Swing two kettlebells between your legs and clean them to your shoulders.
+    - Rest a moment with your elbows on your hips.
+    - Jerk them overhead with your legs.
+    - Lower them to your shoulders, then swing again.
+  fr:
+    - Balancez deux kettlebells entre les jambes et épaulez-les.
+    - Reposez-vous un instant, coudes sur les hanches.
+    - Jetez-les au-dessus de la tête avec les jambes.
+    - Ramenez-les aux épaules, puis repartez en balancier.
+breathing: rhythm
+cautions: [technique, cardio]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: load-drifts-away, form: far}
+  - {id: speed-without-control, form: tempo}
+  - {id: swinging-the-weight-with-the-arms}
+  - {id: weight-crashes-on-the-forearm}
+easier: [kettlebell-jerk]
+harder: []
+animation:
+  file: kettlebell-long-cycle
+  seconds: 4.9
+  angles:
+    knee: [5, 50]
+    hip: [-5, 85]
+    ankle: [-25, 15]
+    shoulder: [20, 170]
+    elbow: [5, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

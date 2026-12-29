@@ -1,0 +1,61 @@
+id: mv-1259
+slug: pilates-side-bend
+name: {en: Pilates Side Bend, fr: "Pilates : flexion latérale sur une main"}
+aliases:
+  en: [Pilates Side Bend on Mat]
+  fr: [Side bend Pilates]
+pattern: lateral_trunk
+position: side
+level: advanced
+goals: [strength, mobility]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: lats, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Sit on one hip with your legs bent to the side and one hand on the floor.
+    - Push down and lift your hips into an arch.
+    - Reach the top arm over your head.
+    - Lower with control and change sides.
+  fr:
+    - Asseyez-vous sur une hanche, jambes pliées sur le côté, une main au sol.
+    - Poussez et montez les hanches en arc.
+    - Passez le bras du dessus par-dessus la tête.
+    - Redescendez en contrôlant et changez de côté.
+breathing: lift
+cautions: [shoulder, wrist]
+mistakes:
+  - {id: hips-stay-too-low, form: half}
+  - {id: shoulders-sink-to-the-ears, form: sink}
+  - {id: chest-rolls-forward}
+easier: []
+harder: []
+animation:
+  file: pilates-side-bend
+  seconds: 5.6
+  angles:
+    knee: [5, 80]
+    hip: [-5, 45]
+    hip_side: [0, 35]
+    shoulder: [25, 180]
+    elbow: [5, 75]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

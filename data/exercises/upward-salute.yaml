@@ -1,0 +1,53 @@
+id: mv-0682
+slug: upward-salute
+name: {en: Upward Salute, fr: Bras levés vers le ciel}
+aliases:
+  en: [Urdhva Hastasana, Raised Hands Pose]
+  fr: [Urdhva Hastasana, Salutation vers le haut]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility, posture]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall with your feet hip-width apart.
+    - Breathe in and raise your arms out and up.
+    - Reach through your fingertips while your shoulders stay low.
+    - Keep your ribs down and hold for a few breaths.
+  fr:
+    - Tenez-vous droit, pieds à largeur de hanches.
+    - Inspirez et levez les bras par les côtés jusqu'en haut.
+    - Étirez-vous jusqu'au bout des doigts, épaules basses.
+    - Gardez les côtes basses et tenez quelques respirations.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: lower-back-arches, form: arch}
+easier: [seated-overhead-reach]
+harder: []
+animation:
+  file: upward-salute
+  seconds: 6.4
+  angles:
+    shoulder: [15, 170]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

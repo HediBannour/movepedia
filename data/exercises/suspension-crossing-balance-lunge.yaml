@@ -1,0 +1,62 @@
+id: mv-0576
+slug: suspension-crossing-balance-lunge
+name: {en: Suspension Crossing Balance Lunge, fr: Fente croisée en équilibre aux sangles}
+aliases:
+  en: [Suspension Strap Curtsy Lunge, Suspension Crossover Balance Lunge, Suspended Crossing Balance Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: abductors, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold the handles in front of you with slightly bent arms and stand on one leg.
+    - Lower yourself slowly and move the free leg behind and across, without putting it down.
+    - Keep your heel on the floor; use the straps only for balance.
+    - Push through the standing foot to rise. Change sides.
+  fr:
+    - Tenez les poignées devant vous, bras légèrement pliés, debout sur une jambe.
+    - Descendez lentement et passez la jambe libre derrière en la croisant, sans la poser.
+    - Gardez le talon au sol ; les sangles ne servent qu'à l'équilibre.
+    - Poussez sur le pied d'appui pour vous relever. Changez de côté.
+breathing: lower
+cautions: [strap]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-rounds, form: back}
+easier: []
+harder: []
+animation:
+  file: suspension-crossing-balance-lunge
+  seconds: 3.4
+  angles:
+    knee: [5, 110]
+    hip: [-10, 80]
+    hip_side: [0, 20]
+    ankle: [15, 50]
+    shoulder: [15, 85]
+    elbow: [80, 100]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

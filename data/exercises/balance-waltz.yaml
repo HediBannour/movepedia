@@ -1,0 +1,59 @@
+id: mv-1365
+slug: balance-waltz
+name: {en: Balancé, fr: Balancé (pas de valse)}
+aliases:
+  en: [Balancé Waltz Step, Waltz Balancé, Ballet Balancé]
+  fr: [Balancé]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, balance]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Step to one side with a soft knee.
+    - Put the ball of the other foot behind it and rise a little.
+    - Put your weight back on the first foot, on the spot.
+    - Do the same to the other side. Count one, two, three.
+  fr:
+    - Faites un pas de côté, genou souple.
+    - Posez la demi-pointe de l'autre pied derrière et montez un peu.
+    - Reposez votre poids sur le premier pied, sur place.
+    - Faites la même chose de l'autre côté. Comptez un, deux, trois.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: knees-stay-locked, form: stiff}
+  - {id: looking-at-the-feet, form: neck}
+easier: []
+harder: []
+animation:
+  file: balance-waltz
+  seconds: 4.2
+  angles:
+    knee: [5, 80]
+    hip: [0, 15]
+    hip_side: [0, 40]
+    ankle: [-45, 30]
+    elbow: [55, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

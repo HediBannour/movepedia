@@ -1,0 +1,55 @@
+id: mv-0745
+slug: pilates-roll-over
+name: {en: Pilates Roll-Over, fr: Bascule des jambes en arrière (Pilates)}
+aliases:
+  en: [Roll-Over]
+  fr: [Roll-over]
+pattern: trunk_flexion
+position: supine
+level: advanced
+goals: [strength, mobility]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your legs towards the ceiling and your arms by your sides.
+    - Press your arms down and roll your hips up until your legs are above your head.
+    - Keep your weight on your shoulders, not on your neck.
+    - Roll down slowly, one part of your back at a time.
+  fr:
+    - Sur le dos, jambes vers le plafond, bras le long du corps.
+    - Appuyez les bras et enroulez le bassin jusqu'à avoir les jambes au-dessus de la tête.
+    - Gardez le poids sur les épaules, pas sur la nuque.
+    - Déroulez le dos lentement, petit à petit.
+breathing: lift
+cautions: [neckload, spine]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [pilates-jackknife, pilates-control-balance]
+animation:
+  file: pilates-roll-over
+  seconds: 5.2
+  angles:
+    hip: [95, 115]
+    shoulder: [15, 50]
+    spine: [0, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

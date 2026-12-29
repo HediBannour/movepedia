@@ -1,0 +1,63 @@
+id: mv-1075
+slug: standing-triple-jump
+name: {en: Standing Triple Jump, fr: Triple saut sans élan}
+aliases:
+  en: [Hop, Step and Jump]
+  fr: [Triple saut départ arrêté]
+pattern: jump
+position: standing
+level: advanced
+goals: [power, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand behind a line with your feet hip-width apart.
+    - Jump from both feet and land on one.
+    - Take a long step onto the other foot.
+    - Finish with a jump and land on both feet, knees bent.
+  fr:
+    - Debout derrière une ligne, pieds à largeur de hanches.
+    - Sautez des deux pieds et retombez sur un seul.
+    - Enchaînez un grand pas sur l'autre pied.
+    - Terminez par un saut et une réception sur les deux pieds, genoux pliés.
+breathing: sharp
+cautions: [impact, space]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+  - {id: rushing-the-steps}
+easier: [broad-jump]
+harder: []
+animation:
+  file: standing-triple-jump
+  seconds: 4.2
+  angles:
+    knee: [5, 130]
+    hip: [-5, 95]
+    hip_side: [5, 20]
+    ankle: [-20, 50]
+    shoulder: [10, 125]
+    elbow: [15, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,66 @@
+id: mv-0286
+slug: dumbbell-lateral-raise
+name: {en: Dumbbell Lateral Raise, fr: Élévation latérale avec haltères}
+aliases:
+  en: [Side Raise, Lateral Raise, DB Lateral Raise, Standing Dumbbell Lateral Raise, Dumbbell Side Raise, Dumbbell Side Delt Raise]
+  fr: [Élévations latérales]
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with a dumbbell in each hand at your sides, palms facing in.
+    - Bend your elbows slightly.
+    - Lift your arms out to the sides to shoulder height, elbows leading.
+    - Lower slowly without swinging.
+  fr:
+    - Debout, bien droit, un haltère dans chaque main le long du corps, paumes vers l'intérieur.
+    - Pliez légèrement les coudes.
+    - Levez les bras sur les côtés jusqu'à hauteur d'épaules, coudes en premier.
+    - Redescendez lentement, sans élan.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arms-go-too-high, form: high}
+  - {id: elbows-bend-too-much, form: bent}
+easier: [band-lateral-raise]
+harder: [cable-low-single-arm-lateral-raise, kettlebell-lateral-raise, lu-raise]
+animation:
+  file: dumbbell-lateral-raise
+  seconds: 3.2
+  angles:
+    shoulder: [10, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.3389/fphys.2025.1611468
+    authors: Larsen et al.
+    title: "Dumbbell versus cable lateral raises for lateral deltoid hypertrophy: an experimental study"
+    year: 2025
+    read: abstract
+    claim:
+      en: In 24 trained people, dumbbells and the cable made the side of the shoulder grow about as much.
+      fr: Chez 24 personnes entraînées, les haltères et la poulie ont fait grossir le côté de l'épaule à peu près autant.
+    passage: both dumbbell and cable lateral raises are similarly effective for increasing lateral deltoid muscle hypertrophy in resistance-trained lifters
+    level: trial
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

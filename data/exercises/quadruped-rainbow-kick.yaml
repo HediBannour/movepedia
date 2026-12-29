@@ -1,0 +1,57 @@
+id: mv-1454
+slug: quadruped-rainbow-kick
+name: {en: Quadruped Rainbow Kick, fr: "Jambe en arc-en-ciel, à quatre pattes"}
+aliases:
+  en: [Rainbow Kicks, Rainbow Leg Lifts, Quadruped Rainbow Leg Lift]
+  fr: [Arc-en-ciel à quatre pattes]
+pattern: hip_abduction
+position: quadruped
+level: beginner
+goals: [strength, coordination]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Start on your hands and knees, belly tight, and stretch one leg out behind you.
+    - With your toes low on the outside, lift the leg and draw an arc, like a rainbow.
+    - Bring it down on the other side, across the other leg.
+    - "Go back by the same path. Only the leg moves: your pelvis stays level."
+  fr:
+    - Placez-vous à quatre pattes, ventre contracté, et tendez une jambe derrière vous.
+    - Orteils en bas, à l'extérieur, levez la jambe et dessinez un arc, comme un arc-en-ciel.
+    - Redescendez-la de l'autre côté, en croisant l'autre jambe.
+    - "Revenez par le même chemin. Seule la jambe bouge : le bassin reste horizontal."
+breathing: lift
+cautions: [lowback]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: hips-turn-with-the-leg, form: twist}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: quadruped-rainbow-kick
+  seconds: 3.2
+  angles:
+    hip: [-15, 10]
+    hip_side: [0, 25]
+    elbow: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

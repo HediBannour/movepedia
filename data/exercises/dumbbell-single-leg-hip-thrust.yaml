@@ -1,0 +1,59 @@
+id: mv-0143
+slug: dumbbell-single-leg-hip-thrust
+name: {en: Dumbbell Single-Leg Hip Thrust, fr: Poussée de hanches sur une jambe avec haltère}
+aliases:
+  en: [Single-Leg Dumbbell Hip Thrust, One-Leg Dumbbell Hip Thrust, Unilateral Dumbbell Hip Thrust]
+  fr: [Hip thrust une jambe]
+pattern: hinge
+position: supine
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Sit on the floor with your upper back against a bench, one foot flat. Hold a dumbbell across the fold of your hips.
+    - Lift the other foot off the floor and keep your hips level.
+    - Push through the working heel and lift your hips until thigh and trunk are level.
+    - Lower slowly. Change sides.
+  fr:
+    - Asseyez-vous au sol, haut du dos contre un banc, un pied à plat. Tenez un haltère posé dans le pli des hanches.
+    - Décollez l'autre pied du sol et gardez le bassin horizontal.
+    - Poussez dans le talon et montez les hanches jusqu'à aligner cuisse et buste.
+    - Redescendez lentement. Changez de côté.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [single-leg-hip-thrust]
+harder: []
+animation:
+  file: dumbbell-single-leg-hip-thrust
+  seconds: 3.4
+  angles:
+    knee: [90, 115]
+    hip: [0, 70]
+    ankle: [-15, 0]
+    elbow: [65, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

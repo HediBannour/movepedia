@@ -1,0 +1,56 @@
+id: mv-0889
+slug: smith-machine-inverted-row
+name: {en: Smith Machine Inverted Row, fr: Traction horizontale sous une barre guidée}
+aliases:
+  en: [Bodyweight Row on Smith Machine]
+  fr: [Inverted row à la Smith]
+pattern: horizontal_pull
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [smith_machine]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock the bar at hip height and hang under it with straight arms.
+    - Keep your body straight from head to heels.
+    - Pull your chest to the bar.
+    - Lower slowly. Raise the bar to make it easier.
+  fr:
+    - Bloquez la barre à hauteur de hanches et suspendez-vous dessous, bras tendus.
+    - Gardez le corps droit, de la tête aux talons.
+    - Tirez la poitrine vers la barre.
+    - Redescendez lentement. Montez la barre pour simplifier.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: chest-stays-far-from-the-bar, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: [inverted-row]
+animation:
+  file: smith-machine-inverted-row
+  seconds: 3.2
+  angles:
+    elbow: [25, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

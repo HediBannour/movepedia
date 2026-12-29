@@ -1,0 +1,60 @@
+id: mv-0625
+slug: single-leg-balance-reach
+name: {en: Single-Leg Balance Reach, fr: "Équilibre sur une jambe, l'autre tendue"}
+aliases:
+  en: [Lateral and Crossover Balance Reach, Single-Leg Reach, Single-Leg Balance and Reach]
+  fr: []
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, coordination, daily]
+practices: []
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: abductors, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand next to a support you can grab.
+    - Lift one foot off the floor and find your balance. Reach the free foot slowly forward, to the side and back.
+    - Keep your hips level and look at a fixed point.
+    - Hold, then change legs.
+  fr:
+    - Debout, à côté d'un appui que vous pouvez saisir.
+    - Levez un pied et trouvez votre équilibre. Allongez lentement le pied libre devant, sur le côté et derrière.
+    - Gardez le bassin horizontal et regardez un point fixe.
+    - Tenez, puis changez de jambe.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: hip-drops-to-the-side, form: side}
+  - {id: knee-caves-in, form: knees}
+easier: [single-leg-balance, clock-reach]
+harder: [single-legged-romanian-deadlifts]
+animation:
+  file: single-leg-balance-reach
+  seconds: 7.2
+  angles:
+    knee: [5, 100]
+    hip: [-20, 75]
+    hip_side: [0, 50]
+    ankle: [10, 35]
+    shoulder: [50, 75]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

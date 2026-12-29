@@ -1,0 +1,61 @@
+id: mv-0401
+slug: pendlay-row
+name: {en: Pendlay Row, fr: Tirage Pendlay}
+aliases:
+  en: [Dead-Stop Barbell Row, Explosive Barbell Row, Pendlay-Style Row]
+  fr: [Rowing Pendlay]
+pattern: horizontal_pull
+position: standing
+level: intermediate
+goals: [strength, power]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand over the bar and bend forward until your trunk is about level, back flat.
+    - Grip the bar a little wider than your shoulders.
+    - Pull it fast to your lower chest.
+    - Put it back on the floor each time.
+  fr:
+    - Au-dessus de la barre, penchez-vous jusqu'à ce que le buste soit presque horizontal, dos plat.
+    - Saisissez la barre un peu plus large que les épaules.
+    - Tirez-la vite vers le bas de la poitrine.
+    - Reposez-la au sol à chaque fois.
+breathing: brace
+cautions: [back, heavy]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: body-jerks-up, form: swing}
+  - {id: elbows-stop-too-early, form: half}
+easier: [barbell-bent-over-row]
+harder: []
+animation:
+  file: pendlay-row
+  seconds: 3
+  angles:
+    hip: [130, 145]
+    shoulder: [65, 80]
+    elbow: [20, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

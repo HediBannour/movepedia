@@ -1,0 +1,53 @@
+id: mv-2006
+slug: weighted-crunch
+name: {en: Weighted Crunch, fr: Enroulement du buste avec charge}
+aliases:
+  en: [Dumbbell Crunch, Loaded Crunch, Crunch with Weight]
+  fr: [Crunch lesté]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet flat. Hold a dumbbell or a plate on your chest.
+    - Keep a fist of space between your chin and chest.
+    - Curl your head and shoulders off the floor and bring your ribs towards your pelvis.
+    - Lower slowly.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds à plat. Tenez un haltère ou un disque contre la poitrine.
+    - Gardez l'espace d'un poing entre le menton et la poitrine.
+    - Enroulez la tête et les épaules et rapprochez les côtes du bassin.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [crunches]
+harder: []
+animation:
+  file: weighted-crunch
+  seconds: 2.8
+  angles:
+    spine: [0, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

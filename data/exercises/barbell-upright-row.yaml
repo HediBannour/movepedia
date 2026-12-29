@@ -1,0 +1,58 @@
+id: mv-0311
+slug: barbell-upright-row
+name: {en: Barbell Upright Row, fr: Tirage menton à la barre}
+aliases:
+  en: [BB Upright Row, Barbell Row to Chin, Standing Barbell Upright Row]
+  fr: [Rowing menton, Tirage vertical debout]
+pattern: shoulder_raise
+position: standing
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: traps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: biceps, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall. Hold the barbell in front of your thighs, palms facing you.
+    - Lead with your elbows and pull the weight up along your body.
+    - Stop when your elbows reach shoulder height.
+    - Lower slowly.
+  fr:
+    - Debout, bien droit. Tenez la barre devant les cuisses, paumes vers vous.
+    - Menez avec les coudes et tirez la charge le long du corps.
+    - Arrêtez-vous quand les coudes arrivent à hauteur d'épaules.
+    - Redescendez lentement.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: elbows-go-too-high, form: high}
+  - {id: body-swings-to-help, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: barbell-upright-row
+  seconds: 3.2
+  angles:
+    shoulder: [20, 100]
+    elbow: [10, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

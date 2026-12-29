@@ -1,0 +1,56 @@
+id: mv-0926
+slug: barbell-side-bend
+name: {en: Barbell Side Bend, fr: Flexion latérale à la barre}
+aliases:
+  en: [Barbell Lateral Bend]
+  fr: [Inclinaison latérale barre sur le dos]
+pattern: lateral_trunk
+position: standing
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with a light bar on your upper back, feet hip-width apart.
+    - Lean slowly to one side, without turning.
+    - Come back up by tightening the opposite side.
+    - Change sides, always with a light weight.
+  fr:
+    - Debout, une barre légère sur le haut du dos, pieds à la largeur des hanches.
+    - Penchez-vous lentement d'un côté, sans tourner.
+    - Remontez en contractant le côté opposé.
+    - Changez de côté, toujours avec une charge légère.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: bending-forward-as-well, form: lean}
+  - {id: hips-push-out-to-the-side, form: hips}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: barbell-side-bend
+  seconds: 4.6
+  angles:
+    knee: [5, 20]
+    hip_side: [0, 15]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

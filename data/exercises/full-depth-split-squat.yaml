@@ -1,0 +1,60 @@
+id: mv-1451
+slug: full-depth-split-squat
+name: {en: Full-Depth Split Squat, fr: "Fente complète, genou loin devant"}
+aliases:
+  en: [ATG Split Squat, Knees-over-Toes Split Squat, Full Range Split Squat]
+  fr: [Split squat complet]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in a long stride with your front foot flat and your back heel lifted.
+    - Push your front knee forward over your toes and sink down slowly.
+    - Go down until the back of your front thigh covers your calf, heel down, chest tall.
+    - Push through the front foot to come back up. Put it on a step if you cannot go all the way down. Change legs after your set.
+  fr:
+    - Placez-vous en grande fente, pied avant à plat et talon arrière décollé.
+    - Avancez le genou avant au-dessus des orteils et descendez lentement.
+    - Descendez jusqu'à ce que l'arrière de la cuisse avant recouvre le mollet, talon au sol, buste droit.
+    - Poussez dans le pied avant pour remonter. Posez-le sur une marche si vous ne pouvez pas descendre jusqu'en bas. Changez de jambe après la série.
+breathing: lower
+cautions: [knee, balance]
+mistakes:
+  - {id: front-heel-lifts, form: heels}
+  - {id: chest-falls-forward, form: lean}
+  - {id: knees-cave-in, form: knees}
+easier: []
+harder: []
+animation:
+  file: full-depth-split-squat
+  seconds: 4.6
+  angles:
+    knee: [5, 75]
+    hip: [50, 110]
+    ankle: [-5, 55]
+    shoulder: [65, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

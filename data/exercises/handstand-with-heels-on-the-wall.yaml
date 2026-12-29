@@ -1,0 +1,53 @@
+id: mv-0801
+slug: handstand-with-heels-on-the-wall
+name: {en: Handstand with Heels on the Wall, fr: "Équilibre sur les mains, talons au mur"}
+aliases:
+  en: [Wall Handstand, Back-to-Wall Handstand]
+  fr: [Poirier contre un mur, ATR dos au mur]
+pattern: balance
+position: support
+level: intermediate
+goals: [strength, balance]
+practices: [calisthenics]
+equipment: [mat, wall]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Place your hands a short distance from a wall, shoulder-width apart.
+    - Kick up until your heels rest on the wall.
+    - Push the floor away and pull your ribs in.
+    - Hold and breathe, then come down one leg at a time.
+  fr:
+    - Posez les mains à courte distance d'un mur, à largeur d'épaules.
+    - Montez jusqu'à poser les talons contre le mur.
+    - Repoussez le sol et rentrez les côtes.
+    - Tenez en respirant, puis redescendez une jambe après l'autre.
+breathing: hold
+cautions: [wrist]
+mistakes:
+  - {id: shoulders-sink, form: sink}
+  - {id: elbows-bend, form: bent}
+easier: [chest-to-wall-handstand, handstand-kick-up]
+harder: [handstand]
+animation:
+  file: handstand-with-heels-on-the-wall
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

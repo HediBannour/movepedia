@@ -1,0 +1,61 @@
+id: mv-0049
+slug: dumbbell-goblet-split-squat
+name: {en: Dumbbell Goblet Split Squat, fr: "Squat en fente, haltère contre la poitrine"}
+aliases:
+  en: [Goblet Split Squat, Static Goblet Split Squat, DB Goblet Split Squat]
+  fr: [Split squat, Fente statique]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, muscle, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in a long stride, one foot in front, the back heel lifted. Hold one dumbbell upright against your chest, both hands under the top end.
+    - Lower straight down until the back knee is just above the floor.
+    - Keep your front heel down and your knee in line with your toes.
+    - Push through the front foot to rise. Your feet stay in place. Change legs after your set.
+  fr:
+    - En grande fente, un pied devant, talon arrière décollé. Tenez un haltère à la verticale contre la poitrine, les deux mains sous la partie haute.
+    - Descendez à la verticale jusqu'à ce que le genou arrière soit juste au-dessus du sol.
+    - Gardez le talon avant au sol et le genou dans l'axe des orteils.
+    - Poussez sur le pied avant pour remonter. Les pieds ne bougent pas. Changez de jambe après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [split-squat-isometric-hold, bodyweight-split-squat]
+harder: [front-foot-elevated-split-squat, bulgarian-split-squat]
+animation:
+  file: dumbbell-goblet-split-squat
+  seconds: 3.8
+  angles:
+    knee: [25, 105]
+    hip: [35, 85]
+    ankle: [0, 45]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

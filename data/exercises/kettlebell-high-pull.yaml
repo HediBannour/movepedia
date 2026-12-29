@@ -1,0 +1,63 @@
+id: mv-0962
+slug: kettlebell-high-pull
+name: {en: Kettlebell High Pull, fr: Tirage haut au kettlebell}
+aliases:
+  en: [One-Arm Kettlebell High Pull]
+  fr: [High pull kettlebell]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Swing the kettlebell with one hand.
+    - As it reaches chest height, pull your elbow back at shoulder level.
+    - Keep your wrist straight.
+    - Push the bell away gently and let it fall back into the swing. Change arms after your set.
+  fr:
+    - Balancez le kettlebell d'une main.
+    - Quand il arrive à hauteur de poitrine, tirez le coude en arrière au niveau de l'épaule.
+    - Gardez le poignet droit.
+    - Repoussez-le doucement et laissez-le repartir en balancier. Changez de bras après la série.
+breathing: sharp
+cautions: [shoulder, technique]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: load-drifts-away, form: far}
+  - {id: speed-without-control, form: tempo}
+  - {id: swinging-the-weight-with-the-arms}
+  - {id: wrist-bends-back}
+easier: [kettlebell-clean]
+harder: [kettlebell-snatch]
+animation:
+  file: kettlebell-high-pull
+  seconds: 2.2
+  angles:
+    knee: [5, 40]
+    hip: [-5, 95]
+    shoulder: [20, 75]
+    elbow: [5, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

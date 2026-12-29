@@ -1,0 +1,61 @@
+id: mv-0494
+slug: bird-dog
+name: {en: Bird Dog, fr: Bras et jambe opposés à quatre pattes}
+aliases:
+  en: [Bird Dogs, Quadruped Bird Dog, Bird Dog Reach and Tuck]
+  fr: [Bird dog, Chien d'arrêt]
+pattern: trunk_stability
+position: quadruped
+level: beginner
+goals: [posture, balance, warmup]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: front_delts, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel on all fours with your hands under your shoulders and your knees under your hips.
+    - Tighten your belly and keep your back flat.
+    - Stretch one arm forward and the opposite leg back.
+    - Hold for a moment, return and change sides.
+  fr:
+    - À quatre pattes, mains sous les épaules, genoux sous les hanches.
+    - Serrez le ventre et gardez le dos plat.
+    - Tendez un bras devant et la jambe opposée derrière.
+    - Tenez un instant, revenez et changez de côté.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: hips-roll-open, form: open}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: [supermans, plank-with-opposite-arm-and-leg, bird-dog-row]
+animation:
+  file: bird-dog
+  seconds: 6
+  angles:
+    knee: [5, 90]
+    hip: [0, 85]
+    ankle: [-60, -5]
+    shoulder: [70, 175]
+    elbow: [5, 90]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

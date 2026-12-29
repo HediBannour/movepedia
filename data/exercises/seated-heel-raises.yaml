@@ -1,0 +1,51 @@
+id: mv-0777
+slug: seated-heel-raises
+name: {en: Seated Heel Raises, fr: "Lever des talons, assis"}
+aliases:
+  en: [Seated Calf Raise without Weight, Seated Heel Lifts]
+  fr: [Montées sur la pointe des pieds assis]
+pattern: ankle
+position: seated
+level: beginner
+goals: [strength, recovery]
+practices: [office]
+equipment: [chair]
+muscles:
+  - {id: calves, role: primary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your feet flat under your knees.
+    - Lift both heels as high as you can.
+    - Pause on the balls of your feet.
+    - Lower slowly.
+  fr:
+    - Asseyez-vous bien droit, pieds à plat sous les genoux.
+    - Décollez les deux talons le plus haut possible.
+    - Marquez un temps sur l'avant des pieds.
+    - Redescendez lentement.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: heels-rise-only-half-of-the-way, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [supported-heel-raise]
+animation:
+  file: seated-heel-raises
+  seconds: 2.8
+  angles:
+    ankle: [-30, 10]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

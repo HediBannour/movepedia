@@ -1,0 +1,59 @@
+id: mv-1398
+slug: rebounder-bounce
+name: {en: Rebounder Bounce, fr: Rebonds sur mini-trampoline}
+aliases:
+  en: [Mini-Trampoline Bounce, Rebounding, Trampoline Health Bounce]
+  fr: [Rebonds sur trampoline de fitness]
+pattern: jump
+position: standing
+level: beginner
+goals: [conditioning, warmup, balance]
+practices: []
+equipment: [mini_trampoline]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand in the middle of the mini-trampoline with your feet hip-width apart.
+    - Bend your knees and press down into the mat.
+    - Let the mat lift you a few centimetres, no higher.
+    - Land in the middle with soft knees and look ahead. Use a handle bar if you feel unsteady.
+  fr:
+    - Debout au milieu du mini-trampoline, pieds à largeur de hanches.
+    - Pliez les genoux et appuyez dans la toile.
+    - Laissez la toile vous soulever de quelques centimètres, pas plus.
+    - Retombez au milieu, genoux souples, en regardant devant vous. Tenez une barre d'appui si vous vous sentez instable.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: bouncing-too-high, form: high}
+  - {id: eyes-go-to-the-floor, form: neck}
+easier: []
+harder: []
+animation:
+  file: rebounder-bounce
+  seconds: 0.9
+  angles:
+    knee: [50, 75]
+    hip: [25, 40]
+    ankle: [10, 35]
+    shoulder: [15, 40]
+    elbow: [70, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,61 @@
+id: mv-1531
+slug: double-kettlebell-clean
+name: {en: Double Kettlebell Clean, fr: Épaulé avec deux kettlebells}
+aliases:
+  en: [Double KB Clean, Two-Kettlebell Clean]
+  fr: [Double clean]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, strength, conditioning]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with two kettlebells a little in front of you and grip one in each hand.
+    - Swing them back between your legs, feet a little wider.
+    - Drive your hips forward and keep your elbows close to your body.
+    - Turn your hands around the handles so that the bells settle softly on your forearms.
+  fr:
+    - Debout, deux kettlebells un peu devant vous, saisissez-en un dans chaque main.
+    - Balancez-les vers l'arrière entre les jambes, pieds un peu plus écartés.
+    - Avancez vivement les hanches en gardant les coudes près du corps.
+    - Tournez les mains autour des poignées pour que les charges se posent en douceur sur les avant-bras.
+breathing: sharp
+cautions: [technique]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: load-drifts-away, form: far}
+  - {id: speed-without-control, form: tempo}
+easier: [kettlebell-clean]
+harder: []
+animation:
+  file: double-kettlebell-clean
+  seconds: 2.4
+  angles:
+    knee: [10, 35]
+    hip: [0, 90]
+    shoulder: [25, 40]
+    elbow: [5, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,60 @@
+id: mv-1362
+slug: pirouette
+name: {en: Pirouette, fr: Pirouette en dehors}
+aliases:
+  en: [Pirouette en Dehors, Ballet Turn, Single Pirouette]
+  fr: [Pirouette]
+pattern: balance
+position: standing
+level: advanced
+goals: [balance, coordination]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: core, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Start with your knees bent, one foot behind the other, one arm rounded in front of you.
+    - Push off, rise onto the ball of the front foot and lift the other foot to your knee.
+    - Close your arms and turn towards the lifted knee, all in one piece.
+    - Look at one point as long as you can, then turn your head quickly to find it again. Finish with your knees bent.
+  fr:
+    - Genoux pliés, un pied derrière l'autre, un bras arrondi devant vous.
+    - Poussez, montez sur la demi-pointe du pied avant et amenez l'autre pied au genou.
+    - Fermez les bras et tournez vers le genou levé, d'un seul bloc.
+    - Fixez un point le plus longtemps possible, puis tournez vite la tête pour le retrouver. Finissez genoux pliés.
+breathing: sharp
+cautions: [balance]
+mistakes:
+  - {id: body-leans-to-the-side, form: lean}
+  - {id: heel-stays-low, form: low}
+  - {id: knee-drops-forward, form: knee}
+easier: []
+harder: []
+animation:
+  file: pirouette
+  seconds: 4
+  angles:
+    knee: [40, 145]
+    hip: [-60, 95]
+    hip_side: [10, 80]
+    ankle: [-45, 20]
+    elbow: [55, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

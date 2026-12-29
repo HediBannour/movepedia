@@ -1,0 +1,57 @@
+id: mv-1311
+slug: knees-chest-chin-pose
+name: {en: Knees-Chest-Chin Pose, fr: Posture des huit appuis}
+aliases:
+  en: [Ashtanga Namaskara, Eight-Limbed Pose, Caterpillar Pose, Knees-Chest-Chin]
+  fr: [Ashtanga Namaskara, Salutation à huit membres]
+pattern: horizontal_push
+position: prone
+level: intermediate
+goals: [strength, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Start on all fours, or in a plank with your knees on the floor.
+    - Bend your elbows close to your ribs.
+    - Lower your chest, then your chin, between your hands while your hips stay high.
+    - Breathe for a moment, then slide forward onto your belly or push back up.
+  fr:
+    - Partez à quatre pattes, ou en planche, genoux au sol.
+    - Pliez les coudes près des côtes.
+    - Descendez la poitrine, puis le menton, entre les mains, pendant que les hanches restent hautes.
+    - Respirez un instant, puis glissez vers l'avant sur le ventre ou repoussez-vous.
+breathing: calm
+cautions: [wrist, neckcare]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: elbows-spread-apart, form: wide}
+easier: []
+harder: []
+animation:
+  file: knees-chest-chin-pose
+  seconds: 6.4
+  angles:
+    knee: [55, 90]
+    shoulder: [15, 55]
+    elbow: [50, 100]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

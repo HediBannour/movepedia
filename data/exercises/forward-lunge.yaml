@@ -1,0 +1,60 @@
+id: mv-0031
+slug: forward-lunge
+name: {en: Forward Lunge, fr: Fente avant}
+aliases:
+  en: [Lunges, Lunge, Front Lunge, Standard Lunge, Step-Forward Lunge]
+  fr: [Fentes avant, Fentes, Fentes au poids du corps]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, muscle, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart.
+    - Take a long step forward and lower your back knee towards the floor.
+    - Keep your front heel down and your trunk upright.
+    - Push through the front foot and step back to the start. Change legs at each repetition.
+  fr:
+    - Debout, pieds à largeur de hanches.
+    - Faites un grand pas en avant et descendez le genou arrière vers le sol.
+    - Gardez le talon avant au sol et le buste droit.
+    - Poussez sur le pied avant et revenez au départ. Changez de jambe à chaque répétition.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [bodyweight-reverse-lunge]
+harder: [dumbbell-goblet-forward-lunge, walking-lunge, front-rack-lunge, dumbbell-front-rack-lunge, dumbbell-overhead-lunge, lunge-with-biceps-curl]
+animation:
+  file: forward-lunge
+  seconds: 5.6
+  angles:
+    knee: [5, 110]
+    hip: [0, 85]
+    ankle: [-10, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

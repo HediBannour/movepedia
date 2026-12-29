@@ -1,0 +1,55 @@
+id: mv-1191
+slug: deep-squat-hold
+name: {en: Deep Squat Hold, fr: Maintien en position accroupie}
+aliases:
+  en: [Resting Squat]
+  fr: [Accroupi de repos]
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, daily]
+practices: []
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: adductors, role: primary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet a little wider than your hips.
+    - Lower yourself all the way down, holding a support if you need to.
+    - Keep your heels on the floor.
+    - Relax and breathe, then stand up slowly.
+  fr:
+    - Debout, pieds un peu plus larges que les hanches.
+    - Descendez complètement, en tenant un appui si besoin.
+    - Gardez les talons au sol.
+    - Relâchez-vous et respirez, puis remontez lentement.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: holding-the-breath}
+easier: [garland-pose]
+harder: [squat-with-reach]
+animation:
+  file: deep-squat-hold
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

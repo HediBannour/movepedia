@@ -1,0 +1,54 @@
+id: mv-2032
+slug: weighted-plank
+name: {en: Weighted Plank, fr: Planche lestée}
+aliases:
+  en: [Loaded Plank, Plate Plank, Plank with Weight]
+  fr: [Gainage lesté]
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength, endurance]
+practices: []
+equipment: [plate, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Rest on your forearms and toes, elbows under your shoulders. Ask someone to lay a plate on your upper buttocks and lower back.
+    - Make one straight line from your head to your heels.
+    - Tighten your belly and buttocks.
+    - Hold and keep breathing. Stop when your hips sink.
+  fr:
+    - En appui sur les avant-bras et les orteils, coudes sous les épaules. Demandez à quelqu'un de poser un disque entre le haut des fessiers et le bas du dos.
+    - Formez une ligne droite de la tête aux talons.
+    - Serrez le ventre et les fessiers.
+    - Tenez en respirant. Arrêtez quand le bassin s'affaisse.
+breathing: hold
+cautions: [hold, lowback]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: head-drops-forward, form: neck}
+easier: [front-plank-on-elbows]
+harder: []
+animation:
+  file: weighted-plank
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

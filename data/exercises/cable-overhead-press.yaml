@@ -1,0 +1,58 @@
+id: mv-0284
+slug: cable-overhead-press
+name: {en: Cable Overhead Press, fr: Développé debout aux poulies}
+aliases:
+  en: [Standing Cable Overhead Press, Cable Shoulder Press, Dual Cable Overhead Press]
+  fr: []
+pattern: vertical_push
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart, the weight at shoulder height. Hold the low handles of both pulleys.
+    - Tighten your belly and buttocks.
+    - Push the weight straight up until your arms are straight above your head.
+    - Lower it slowly to your shoulders.
+  fr:
+    - Debout, pieds à largeur de hanches, la charge à hauteur d'épaules. Tenez les poignées basses des deux poulies.
+    - Serrez le ventre et les fessiers.
+    - Poussez la charge à la verticale jusqu'à tendre les bras au-dessus de la tête.
+    - Redescendez-la lentement aux épaules.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: weight-drifts-forward, form: front}
+easier: []
+harder: []
+animation:
+  file: cable-overhead-press
+  seconds: 3.4
+  angles:
+    shoulder: [30, 170]
+    elbow: [25, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

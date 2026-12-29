@@ -1,0 +1,72 @@
+id: mv-0126
+slug: trap-bar-deadlift
+name: {en: Trap Bar Deadlift, fr: Soulevé de terre à la barre hexagonale}
+aliases:
+  en: [Hex Bar Deadlift, Hex Bar DL, Trap Bar DL]
+  fr: [Trap bar deadlift]
+pattern: hinge
+position: standing
+level: beginner
+goals: [strength, muscle, daily]
+practices: []
+equipment: [trap_bar]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: forearms, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand inside the trap bar with your feet hip-width apart.
+    - Bend your hips and knees and grip the side handles with straight arms, back flat.
+    - Tighten your trunk, push the floor away and stand up tall.
+    - Lower the bar the same way, back flat, until it touches the floor.
+  fr:
+    - Placez-vous au centre de la barre hexagonale, pieds à largeur de hanches.
+    - Fléchissez hanches et genoux et saisissez les poignées latérales, bras tendus, dos plat.
+    - Gainez-vous, poussez dans le sol et redressez-vous complètement.
+    - Redescendez la barre de la même façon, dos plat, jusqu'au sol.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-start-too-low, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [dumbbell-deadlift]
+harder: [barbell-deadlift]
+animation:
+  file: trap-bar-deadlift
+  seconds: 4
+  angles:
+    knee: [5, 85]
+    hip: [-5, 115]
+    ankle: [5, 20]
+    shoulder: [15, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1519/JSC.0b013e3181e73f87
+    authors: Swinton et al.
+    title: A biomechanical analysis of straight and hexagonal barbell deadlifts using submaximal loads
+    year: 2011
+    read: abstract
+    claim:
+      en: In 19 powerlifters, this bar allowed a heavier lift than the straight bar, with less effort at the lower back and more at the knee.
+      fr: Chez 19 pratiquants de force, cette barre a permis de soulever plus lourd que la barre droite, avec moins d'effort dans le bas du dos et plus au genou.
+    passage: resulting in lower peak moments at the lumbar spine, hip, and ankle (p < 0.05) and an increased peak moment at the knee
+    level: observational
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-0601
+slug: suspension-half-kneeling-hip-flexor-stretch
+name: {en: Suspension Half-Kneeling Hip Flexor Stretch, fr: "Étirement de l'avant de la hanche, pied dans la sangle"}
+aliases:
+  en: [Suspension Strap Hip Flexor Stretch, Suspension Kneeling Hip Flexor Stretch, Suspended Half-Kneeling Hip Flexor Stretch]
+  fr: []
+pattern: stretch
+position: kneeling
+level: beginner
+goals: [mobility, posture]
+practices: []
+equipment: [straps, mat]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Kneel on one knee with the other foot in front. Place the back foot in the strap.
+    - Tuck your pelvis and tighten the buttock of the back leg.
+    - Move your hips gently forward until the front of the hip stretches.
+    - Breathe slowly. Change sides.
+  fr:
+    - Un genou au sol, l'autre pied devant. Placez le pied arrière dans la sangle.
+    - Rentrez le bassin et serrez le fessier de la jambe arrière.
+    - Avancez doucement les hanches jusqu'à étirer l'avant de la hanche.
+    - Respirez lentement. Changez de côté.
+breathing: calm
+cautions: [strap]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: going-in-too-fast, form: tempo}
+easier: []
+harder: []
+animation:
+  file: suspension-half-kneeling-hip-flexor-stretch
+  seconds: 5
+  angles:
+    knee: [115, 130]
+    hip: [-10, 10]
+    ankle: [0, 15]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-1582
+slug: standing-figure-four-pose
+name: {en: Standing Figure-Four Pose, fr: Posture du quatre debout}
+aliases:
+  en: [Standing Pigeon, Eka Pada Utkatasana, One-Legged Chair Pose, Figure-Four Chair Pose]
+  fr: [Chaise sur une jambe]
+pattern: balance
+position: standing
+level: intermediate
+goals: [balance, mobility, strength]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand tall and put your weight on one foot.
+    - Place the other ankle on your thigh, just above the knee, foot flexed.
+    - Bring your hands together, push your hips back and bend the standing knee.
+    - Stop when you feel the outside of the hip. Breathe, come up and change legs.
+  fr:
+    - Tenez-vous droit et passez le poids sur un pied.
+    - Posez l'autre cheville sur la cuisse, juste au-dessus du genou, pied fléchi.
+    - Joignez les mains, reculez les hanches et pliez la jambe d'appui.
+    - Arrêtez-vous quand vous sentez l'extérieur de la hanche. Respirez, remontez et changez de jambe.
+breathing: hold
+cautions: [balance, knee]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: knee-caves-in, form: knees}
+  - {id: not-deep-enough, form: half}
+easier: []
+harder: []
+animation:
+  file: standing-figure-four-pose
+  seconds: 6.4
+  angles:
+    knee: [30, 90]
+    hip: [10, 100]
+    ankle: [15, 30]
+    elbow: [70, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

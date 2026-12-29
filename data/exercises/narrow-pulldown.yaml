@@ -1,0 +1,59 @@
+id: mv-0459
+slug: narrow-pulldown
+name: {en: Narrow Pulldown, fr: "Tirage vertical, prise serrée"}
+aliases:
+  en: [Narrow Lat Pulldown, Narrow-Grip Cable Pulldown]
+  fr: []
+pattern: vertical_pull
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: lats, role: primary}
+  - {id: biceps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your thighs under the pads and take hold with straight arms. Hold the bar with your hands close together.
+    - Lean back very slightly, chest up.
+    - Pull down to the top of your chest, elbows towards your sides.
+    - Let the handle rise slowly until your arms are straight.
+  fr:
+    - Asseyez-vous, cuisses sous les coussins, et saisissez la poignée bras tendus. Tenez la barre mains rapprochées.
+    - Inclinez-vous à peine en arrière, poitrine haute.
+    - Tirez jusqu'en haut de la poitrine, coudes vers les côtes.
+    - Laissez remonter lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: leaning-far-back, form: swing}
+  - {id: bar-stops-too-high, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: narrow-pulldown
+  seconds: 3.4
+  angles:
+    hip: [60, 75]
+    shoulder: [45, 155]
+    elbow: [15, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

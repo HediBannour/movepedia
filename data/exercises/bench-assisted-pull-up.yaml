@@ -1,0 +1,62 @@
+id: mv-0887
+slug: bench-assisted-pull-up
+name: {en: Bench-Assisted Pull-Up, fr: Traction avec les pieds sur un banc}
+aliases:
+  en: [Feet-Assisted Pull-Up, Leg-Assisted Pull-Up]
+  fr: [Traction assistée avec un banc]
+pattern: vertical_pull
+position: hanging
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [pullup_bar, bench]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: quads, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place a stable bench in front of a pull-up bar and hold the bar.
+    - Rest your feet on the bench.
+    - Pull your elbows down and help with your legs as little as you can.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Placez un banc stable devant une barre de traction et saisissez la barre.
+    - Posez les pieds sur le banc.
+    - Tirez les coudes vers le bas en aidant le moins possible avec les jambes.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: chin-stays-below-the-bar, form: half}
+  - {id: chin-reaches-for-the-bar, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [foot-assisted-pull-up]
+harder: [pull-ups]
+animation:
+  file: bench-assisted-pull-up
+  seconds: 3.6
+  angles:
+    knee: [40, 135]
+    hip: [30, 140]
+    ankle: [0, 20]
+    shoulder: [55, 155]
+    elbow: [20, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-0150
+slug: stability-ball-leg-curl
+name: {en: Stability Ball Leg Curl, fr: Flexion des jambes sur ballon}
+aliases:
+  en: [Swiss Ball Leg Curl, Stability Ball Hamstring Curl, Physio Ball Leg Curl, Exercise Ball Leg Curl]
+  fr: [Leg curl swiss ball]
+pattern: knee_flexion
+position: supine
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [ball, mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your heels on a large ball, arms on the floor.
+    - Lift your hips until your body is straight.
+    - Roll the ball towards you with your heels, hips high.
+    - Roll it away slowly.
+  fr:
+    - Allongez-vous sur le dos, talons sur un gros ballon, bras au sol.
+    - Montez les hanches jusqu'à aligner le corps.
+    - Ramenez le ballon vers vous avec les talons, hanches hautes.
+    - Repoussez-le lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [towel-slide-leg-curl, stability-ball-single-leg-curl]
+animation:
+  file: stability-ball-leg-curl
+  seconds: 3.8
+  angles:
+    knee: [35, 90]
+    ankle: [-65, -45]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

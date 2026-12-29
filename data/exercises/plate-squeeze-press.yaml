@@ -1,0 +1,55 @@
+id: mv-0884
+slug: plate-squeeze-press
+name: {en: Plate Squeeze Press, fr: Poussée avec un disque serré entre les mains}
+aliases:
+  en: [Svend Press, Plate Press-Out]
+  fr: [Svend press]
+pattern: horizontal_push
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [plate]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall and squeeze a light plate between your palms at chest height.
+    - Push it straight forward until your arms are almost straight.
+    - Keep squeezing the whole time.
+    - Bring it back slowly.
+  fr:
+    - Debout, serrez un disque léger entre les paumes à hauteur de poitrine.
+    - Poussez-le droit devant jusqu'à avoir les bras presque tendus.
+    - Serrez pendant tout le mouvement.
+    - Ramenez-le lentement.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [dumbbell-squeeze-press]
+animation:
+  file: plate-squeeze-press
+  seconds: 3.2
+  angles:
+    shoulder: [25, 65]
+    elbow: [45, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

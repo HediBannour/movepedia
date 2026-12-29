@@ -1,0 +1,60 @@
+id: mv-1052
+slug: mace-360
+name: {en: Mace 360, fr: Cercle à la massue}
+aliases:
+  en: [360 Swing, Barbarian Swing]
+  fr: [Tour de massue]
+pattern: shoulder_rotation
+position: standing
+level: intermediate
+goals: [mobility, strength]
+practices: []
+equipment: [club]
+muscles:
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: core, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a light mace upright in front of you with both hands.
+    - Tip it over one shoulder and let it hang behind your back.
+    - Pull it around the other shoulder.
+    - Stop in front of you, then change direction.
+  fr:
+    - Tenez une massue légère à la verticale devant vous, à deux mains.
+    - Basculez-la par-dessus une épaule et laissez-la pendre dans le dos.
+    - Ramenez-la par l'autre épaule.
+    - Arrêtez-la devant vous, puis changez de sens.
+breathing: rhythm
+cautions: [shoulder, space]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: head-drops-forward, form: nod}
+  - {id: speed-without-control, form: tempo}
+  - {id: elbows-spread-apart}
+easier: []
+harder: []
+animation:
+  file: mace-360
+  seconds: 3.8
+  angles:
+    shoulder: [30, 170]
+    elbow: [70, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

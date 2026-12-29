@@ -1,0 +1,55 @@
+id: mv-0349
+slug: dumbbell-standing-single-arm-curl
+name: {en: Dumbbell Standing Single-Arm Curl, fr: Flexion d'un bras avec haltère}
+aliases:
+  en: [One-Arm Dumbbell Curl, Single-Arm Dumbbell Bicep Curl, Standing Single-Arm DB Curl, DB One-Arm Curl]
+  fr: []
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your elbow close to your side. Hold a dumbbell in one hand; rest the other hand on your hip.
+    - Bend your elbow and lift the weight towards your shoulder.
+    - Keep your trunk still.
+    - Lower slowly. Change arms.
+  fr:
+    - Debout, coude près du corps. Tenez un haltère d'une main ; posez l'autre main sur la hanche.
+    - Pliez le coude et montez la charge vers l'épaule.
+    - Gardez le buste immobile.
+    - Redescendez lentement. Changez de bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: elbow-drifts-forward, form: drift}
+  - {id: wrist-bends-back, form: wrists}
+easier: []
+harder: []
+animation:
+  file: dumbbell-standing-single-arm-curl
+  seconds: 3.2
+  angles:
+    elbow: [10, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

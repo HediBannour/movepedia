@@ -1,0 +1,52 @@
+id: mv-0820
+slug: wheelchair-shoulder-blade-squeeze
+name: {en: Wheelchair Shoulder Blade Squeeze, fr: Serrage des omoplates en fauteuil}
+aliases:
+  en: [Scapular Squeeze, Scapular Retraction]
+  fr: [Rapprochement des omoplates]
+pattern: horizontal_pull
+position: seated
+level: beginner
+goals: [posture, strength]
+practices: []
+equipment: [wheelchair]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: traps, role: secondary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your elbows bent beside your body.
+    - Pull your elbows back.
+    - Draw your shoulder blades together for a moment.
+    - Relax slowly without lifting your shoulders.
+  fr:
+    - Tenez-vous bien droit, coudes pliés le long du corps.
+    - Tirez les coudes vers l'arrière.
+    - Rapprochez les omoplates un instant.
+    - Relâchez lentement sans monter les épaules.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: lower-back-arches, form: arch}
+easier: []
+harder: [wheelchair-band-row]
+animation:
+  file: wheelchair-shoulder-blade-squeeze
+  seconds: 3.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: [sensitive]
+audience: [wheelchair]
+reviews: []
+translations: {fr: machine}

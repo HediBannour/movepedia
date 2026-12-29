@@ -1,0 +1,56 @@
+id: mv-1691
+slug: aqua-noodle-push-down
+name: {en: Aqua Noodle Push-Down, fr: Pousser une frite sous l'eau}
+aliases:
+  en: [Noodle Push-Down, Pool Noodle Press-Down, Water Noodle Pull-Down]
+  fr: [Frite de piscine poussée vers le bas]
+pattern: vertical_pull
+position: standing
+level: beginner
+goals: [strength, endurance]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: lats, role: primary}
+  - {id: triceps, role: primary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand in water up to your chest, one foot forward, a foam noodle in both hands at the surface.
+    - Straighten your arms and lower your shoulders.
+    - Push the noodle down towards your thighs without bending forward.
+    - "Let it rise slowly: do not let it pull your arms up."
+  fr:
+    - Debout, de l'eau jusqu'à la poitrine, un pied devant, une frite en mousse tenue à deux mains à la surface.
+    - Tendez les bras et abaissez les épaules.
+    - Poussez la frite vers les cuisses sans pencher le buste.
+    - "Laissez-la remonter lentement : ne la laissez pas tirer vos bras."
+breathing: lift
+cautions: [water, shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: leaning-on-the-weight, form: bend}
+  - {id: elbows-flare-out, form: elbows}
+easier: []
+harder: []
+animation:
+  file: aqua-noodle-push-down
+  seconds: 2.8
+  angles:
+    shoulder: [25, 100]
+    elbow: [25, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

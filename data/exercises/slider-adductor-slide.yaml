@@ -1,0 +1,60 @@
+id: mv-0173
+slug: slider-adductor-slide
+name: {en: Slider Adductor Slide, fr: Fente latérale glissée}
+aliases:
+  en: [Standing Slider Adduction, Floor Slider Groin Adductor Slide]
+  fr: []
+pattern: hip_adduction
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [slider]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with one foot on a slider or a towel.
+    - Bend the standing leg and let the other foot slide out to the side.
+    - Go only as far as you control.
+    - Pull the foot back in with the inside of your thigh. Change legs after your set.
+  fr:
+    - Debout, un pied sur un patin ou une serviette.
+    - Fléchissez la jambe d'appui et laissez l'autre pied glisser sur le côté.
+    - N'allez pas plus loin que ce que vous contrôlez.
+    - Ramenez le pied avec l'intérieur de la cuisse. Changez de jambe après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: leg-slides-only-halfway, form: half}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: slider-adductor-slide
+  seconds: 3.8
+  angles:
+    knee: [15, 100]
+    hip: [5, 100]
+    hip_side: [0, 40]
+    ankle: [10, 35]
+    shoulder: [15, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

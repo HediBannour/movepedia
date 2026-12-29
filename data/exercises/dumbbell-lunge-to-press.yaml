@@ -1,0 +1,65 @@
+id: mv-0952
+slug: dumbbell-lunge-to-press
+name: {en: Dumbbell Lunge to Press, fr: Fente et développé aux haltères}
+aliases:
+  en: [Lunge with Overhead Press]
+  fr: [Fente avec développé]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [conditioning, strength]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with a dumbbell at each shoulder.
+    - Step forward into a lunge.
+    - Push back to standing.
+    - Press the weights overhead, bring them down, then change legs.
+  fr:
+    - Debout, un haltère à chaque épaule.
+    - Avancez en fente.
+    - Repoussez pour revenir debout.
+    - Poussez les charges au-dessus de la tête, redescendez, puis changez de jambe.
+breathing: lift
+cautions: [overhead, balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps}
+easier: []
+harder: []
+animation:
+  file: dumbbell-lunge-to-press
+  seconds: 7.4
+  angles:
+    knee: [5, 110]
+    hip: [-5, 85]
+    ankle: [-5, 40]
+    shoulder: [50, 175]
+    elbow: [5, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

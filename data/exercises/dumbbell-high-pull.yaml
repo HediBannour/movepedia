@@ -1,0 +1,62 @@
+id: mv-0940
+slug: dumbbell-high-pull
+name: {en: Dumbbell High Pull, fr: Tirage haut aux haltères}
+aliases:
+  en: [DB High Pull]
+  fr: [High pull haltères]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: traps, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with two dumbbells in front of your thighs.
+    - Push your hips back a little, with a straight back.
+    - Stand up fast and let your elbows lift the weights to your chest.
+    - Lower them close to your body.
+  fr:
+    - Debout, deux haltères devant les cuisses.
+    - Reculez un peu les hanches, dos droit.
+    - Redressez-vous vite et laissez les coudes monter les haltères à la poitrine.
+    - Redescendez-les près du corps.
+breathing: sharp
+cautions: [shoulder]
+mistakes:
+  - {id: elbows-drop, form: low}
+  - {id: back-rounds, form: back}
+  - {id: speed-without-control, form: tempo}
+  - {id: swinging-the-weight-with-the-arms}
+easier: []
+harder: []
+animation:
+  file: dumbbell-high-pull
+  seconds: 2.2
+  angles:
+    knee: [5, 55]
+    hip: [-5, 80]
+    ankle: [-15, 15]
+    shoulder: [15, 135]
+    elbow: [20, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

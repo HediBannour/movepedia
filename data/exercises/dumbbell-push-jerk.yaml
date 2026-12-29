@@ -1,0 +1,61 @@
+id: mv-1528
+slug: dumbbell-push-jerk
+name: {en: Dumbbell Push Jerk, fr: Jeté debout avec haltères}
+aliases:
+  en: [DB Push Jerk, Dumbbell Jerk, Dumbbell Power Jerk]
+  fr: [Push jerk avec haltères]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: [weightlifting]
+equipment: [dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a dumbbell in each hand at shoulder height, trunk upright.
+    - Dip a little by bending your knees.
+    - Straighten your legs fast and drive the weights up.
+    - Bend your knees again as you lock your arms, then stand tall.
+  fr:
+    - Tenez un haltère dans chaque main à hauteur d'épaules, buste droit.
+    - Fléchissez légèrement les genoux.
+    - Tendez vite les jambes et poussez les charges vers le haut.
+    - Pliez de nouveau les genoux en verrouillant les bras, puis redressez-vous.
+breathing: brace
+cautions: [technique, overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: []
+harder: []
+animation:
+  file: dumbbell-push-jerk
+  seconds: 3
+  angles:
+    knee: [5, 60]
+    hip: [-5, 30]
+    ankle: [-10, 30]
+    shoulder: [15, 170]
+    elbow: [20, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

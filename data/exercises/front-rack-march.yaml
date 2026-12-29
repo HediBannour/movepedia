@@ -1,0 +1,59 @@
+id: mv-1450
+slug: front-rack-march
+name: {en: Front-Rack March, fr: "Marche sur place, kettlebells aux épaules"}
+aliases:
+  en: [Kettlebell Front Rack March, Rack Position March, Front Rack Marching]
+  fr: [Marche sur place en position rack]
+pattern: carry
+position: standing
+level: intermediate
+goals: [strength, balance, posture]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a kettlebell in each hand at shoulder height, resting against your forearms, elbows close.
+    - Tighten your belly and stand tall.
+    - Lift one knee to hip height, pause, then put the foot down quietly.
+    - Change legs without leaning back.
+  fr:
+    - Tenez un kettlebell dans chaque main à hauteur d'épaules, posé contre l'avant-bras, coudes près du corps.
+    - Contractez le ventre et tenez-vous droit.
+    - Montez un genou à hauteur de hanche, marquez une pause, puis reposez le pied sans bruit.
+    - Changez de jambe sans vous pencher en arrière.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: knees-stay-too-low, form: low}
+  - {id: torso-leans-back, form: back}
+  - {id: upper-back-slouches, form: slouch}
+easier: []
+harder: []
+animation:
+  file: front-rack-march
+  seconds: 2
+  angles:
+    knee: [10, 95]
+    hip: [0, 85]
+    ankle: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

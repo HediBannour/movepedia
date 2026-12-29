@@ -1,0 +1,57 @@
+id: mv-0470
+slug: sit-up
+name: {en: Sit-Up, fr: Redressement assis}
+aliases:
+  en: [Situp, Floor Sit-Up]
+  fr: [Relevé de buste, Sit-up, Abdominaux]
+pattern: trunk_flexion
+position: supine
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: obliques, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet flat.
+    - Curl up, first your head, then your shoulders and your back.
+    - Sit up tall.
+    - Roll back down slowly, one part after the other.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds à plat.
+    - "Enroulez-vous : la tête, puis les épaules, puis le dos."
+    - Asseyez-vous bien droit.
+    - Redescendez lentement en déroulant.
+breathing: lift
+cautions: [neck, spine]
+mistakes:
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: only-half-of-the-way-torso, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [bicycle-crunches]
+harder: [dumbbell-situp, single-arm-overhead-sit-up]
+animation:
+  file: sit-up
+  seconds: 3.4
+  angles:
+    hip: [50, 120]
+    spine: [0, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-1448
+slug: suitcase-march
+name: {en: Suitcase March, fr: "Marche sur place, charge d'un seul côté"}
+aliases:
+  en: [Suitcase Carry March, One-Sided Loaded March, Kettlebell Suitcase March]
+  fr: [Marche de la valise sur place]
+pattern: carry
+position: standing
+level: beginner
+goals: [strength, balance, posture]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: core, role: primary}
+  - {id: forearms, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with a kettlebell in one hand, like a suitcase.
+    - Tighten your belly so that your trunk does not lean.
+    - Lift one knee to hip height, pause, then put the foot down quietly.
+    - Lift the other knee. Do the same with the weight in the other hand.
+  fr:
+    - Debout, bien droit, un kettlebell dans une main, comme une valise.
+    - Contractez le ventre pour que le buste ne penche pas.
+    - Montez un genou à hauteur de hanche, marquez une pause, puis reposez le pied sans bruit.
+    - Montez l'autre genou. Recommencez avec la charge dans l'autre main.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: body-leans-to-the-side, form: sway}
+  - {id: knees-stay-too-low, form: low}
+  - {id: torso-leans-back, form: back}
+easier: []
+harder: []
+animation:
+  file: suitcase-march
+  seconds: 2
+  angles:
+    knee: [10, 95]
+    hip: [0, 85]
+    ankle: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

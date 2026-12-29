@@ -1,0 +1,57 @@
+id: mv-0606
+slug: knee-flexion-extension-range-of-motion
+name: {en: Knee Flexion Extension Range of Motion, fr: Test d'amplitude du genou}
+aliases:
+  en: []
+  fr: []
+pattern: mobility
+position: supine
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with both legs straight.
+    - Let one knee straighten as far as it goes on its own.
+    - Slide that heel slowly towards your buttock, as far as is comfortable.
+    - At each end, a professional reads the angle of the knee with an instrument.
+    - Compare the two knees.
+  fr:
+    - Allongez-vous sur le dos, jambes tendues.
+    - Laissez un genou se tendre aussi loin qu'il va tout seul.
+    - Faites glisser lentement ce talon vers la fesse, aussi loin que c'est confortable.
+    - À chaque extrémité, un professionnel lit l'angle du genou avec un instrument.
+    - Comparez les deux genoux.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: knee-bends-only-a-little, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: knee-flexion-extension-range-of-motion
+  seconds: 4.6
+  angles:
+    knee: [5, 110]
+    hip: [5, 60]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: [test]
+audience: []
+reviews: []
+translations: {fr: machine}

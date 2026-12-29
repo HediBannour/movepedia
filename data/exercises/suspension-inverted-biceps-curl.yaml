@@ -1,0 +1,58 @@
+id: mv-0567
+slug: suspension-inverted-biceps-curl
+name: {en: Suspension Inverted Biceps Curl, fr: Flexion des bras à l'horizontale aux sangles}
+aliases:
+  en: [Suspension Strap Inverted Curl, Suspension Supine Underhand Biceps Curl, Suspended Inverted Biceps Curl]
+  fr: []
+pattern: elbow_flexion
+position: hanging
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the handles, walk your feet forward and lean back with straight arms. Hang low, with your body almost level.
+    - Keep your elbows high and still.
+    - Bend your elbows and bring your hands to your forehead.
+    - Return slowly.
+  fr:
+    - Tenez les poignées, avancez les pieds et penchez-vous en arrière, bras tendus. Placez-vous bas, corps presque horizontal.
+    - Gardez les coudes hauts et immobiles.
+    - Pliez les coudes et amenez les mains vers le front.
+    - Revenez lentement.
+breathing: lift
+cautions: [strap]
+mistakes:
+  - {id: elbows-drop, form: drop}
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-elbows, form: half}
+easier: []
+harder: []
+animation:
+  file: suspension-inverted-biceps-curl
+  seconds: 3.2
+  angles:
+    shoulder: [35, 80]
+    elbow: [20, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

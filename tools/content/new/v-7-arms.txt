@@ -1,0 +1,121 @@
+# Curls, triceps extensions, wrist and grip work that differ from a page by the grip, the load or the support.
+@alternating-dumbbell-curl|dumbbell-curl|+uni +common|Flexion alternée avec haltères|Alternating DB Curl, Alternate Dumbbell Curl, Alternating Bicep Curl|Curl alterné
+2=Bend one elbow and lift that weight towards your shoulder; the other arm stays down. | 4=Lower slowly until the arm is straight, then change arms.
+2=Pliez un coude et montez cette charge vers l'épaule ; l'autre bras reste en bas. | 4=Redescendez lentement jusqu'à tendre le bras, puis changez de bras.
+@seated-alternating-dumbbell-curl|seated-dumbbell-curl|+uni|Flexion alternée assis avec haltères|Seated Alternating DB Curl, Alternating Seated Bicep Curl|
+2=Bend one elbow and lift that weight towards your shoulder; the other arm stays down. | 4=Lower slowly until the arm is straight, then change arms.
+2=Pliez un coude et montez cette charge vers l'épaule ; l'autre bras reste en bas. | 4=Redescendez lentement jusqu'à tendre le bras, puis changez de bras.
+@seated-dumbbell-hammer-curl|seated-dumbbell-curl||Flexion en prise marteau, assis|Seated Hammer Curl, Seated DB Hammer Curl|Curl marteau assis
+1=Sit with your feet flat and your arms hanging down, a dumbbell in each hand, palms facing each other all the way.
+1=Assis, pieds à plat, bras le long du corps, un haltère dans chaque main, paumes face à face du début à la fin.
+@reverse-dumbbell-curl|dumbbell-curl||Flexion des bras avec haltères, prise inversée|Dumbbell Reverse Curl, Reverse-Grip Dumbbell Curl, Palms-Down Dumbbell Curl|Curl inversé avec haltères
+1>Hold a dumbbell in each hand in front of your thighs, palms facing you. | 2=Bend your elbows and lift the weights with the backs of your hands on top, wrists straight.
+1>Tenez un haltère dans chaque main devant les cuisses, paumes vers vous. | 2=Pliez les coudes et montez les charges, dos des mains vers le haut, poignets droits.
+@dumbbell-drag-curl|barbell-drag-curl|eq=dumbbell|Flexion des bras, haltères contre le corps|DB Drag Curl, Dumbbell Bicep Drag Curl|Drag curl avec haltères
+1=Stand tall with a dumbbell in each hand at your sides, palms facing forward. | 2=Pull your elbows back as you bend them, so that the weights slide up along your body. | 3=Stop at the bottom of your chest, trunk still.
+1=Debout, un haltère dans chaque main le long du corps, paumes vers l'avant. | 2=Reculez les coudes en les pliant : les charges glissent le long du corps. | 3=Arrêtez-vous en bas de la poitrine, buste immobile.
+@kettlebell-hammer-curl|dumbbell-hammer-curl|eq=kettlebell|Flexion en prise marteau avec kettlebells|KB Hammer Curl, Neutral-Grip Kettlebell Curl|Curl marteau kettlebell
+1>Hold a kettlebell in each hand at your sides. Your palms face each other all the way.
+1>Tenez un kettlebell dans chaque main, le long du corps. Les paumes se font face du début à la fin.
+@prone-incline-dumbbell-curl|spider-curl|eq=dumbbell,incline_bench|Flexion avec haltères, poitrine sur banc incliné|Dumbbell Spider Curl, Chest-Supported Dumbbell Curl|Spider curl avec haltères
+1=Lie face down on an inclined bench and let your arms hang with a light dumbbell in each hand. | 3=Bend your elbows and lift the weights, turning your palms up.
+1=À plat ventre sur un banc incliné, laissez pendre les bras, un haltère léger dans chaque main. | 3=Pliez les coudes et montez les charges en tournant les paumes vers le haut.
+@standing-concentration-curl|dumbbell-concentration-curl|pos=standing eq=dumbbell ca=back|Flexion concentrée debout|Bent-Over Concentration Curl, Standing DB Concentration Curl|Curl concentré debout
+1=Stand with your feet wide, lean forward with a flat back and rest one hand on your knee. Let the other arm hang straight down with a dumbbell. | 2=Bend that elbow and lift the weight towards your shoulder, the upper arm still.
+1=Debout, pieds écartés, penchez-vous dos plat et posez une main sur le genou. Laissez pendre l'autre bras avec un haltère. | 2=Pliez ce coude et montez la charge vers l'épaule, sans bouger le haut du bras.
+@zottman-preacher-curl|dumbbell-preacher-curl|L=i goals=muscle,strength >|Flexion Zottman au pupitre|Preacher Zottman Curl, Dumbbell Zottman Preacher Curl|Zottman au pupitre
+3=At the top, turn your palms down without lifting your arms off the pad. | 4=Lower slowly with your palms down, then turn them up again at the bottom.
+3=En haut, tournez les paumes vers le bas sans décoller les bras du pupitre. | 4=Redescendez lentement paumes vers le bas, puis retournez-les en bas.
+@dumbbell-curl-to-press|dumbbell-curl|L=i goals=strength,muscle,conditioning ca=overhead >|Flexion puis développé avec haltères|Curl and Press, Bicep Curl to Shoulder Press, DB Curl to Press|Curl et développé
+3=Turn your palms forward and push the weights up until your arms are straight above your head. | 4=Lower them to your shoulders, then slowly down to your sides.
+3=Tournez les paumes vers l'avant et poussez les charges jusqu'à tendre les bras au-dessus de la tête. | 4=Ramenez-les aux épaules, puis lentement le long du corps.
+@barbell-curl-21s|barbell-curl|L=i goals=muscle,endurance >|Flexion des bras à la barre en 21|21s, Bicep 21s, 21 Curls, Twenty-Ones|Curl 21
+2=Do seven half curls from the bottom to a right angle. | 3=Then do seven half curls from the right angle up to your shoulders. | 4=Finish with seven full curls, elbows and trunk still.
+2=Faites sept demi-flexions, du bas jusqu'à l'angle droit. | 3=Puis sept demi-flexions, de l'angle droit jusqu'aux épaules. | 4=Finissez par sept flexions complètes, coudes et buste immobiles.
+@strict-curl|barbell-curl|L=i goals=strength eq=barbell,wall >|Flexion stricte à la barre, dos au mur|Barbell Strict Curl, Wall Curl, Back-to-Wall Curl|Strict curl
+1=Stand with your head, upper back and hips against a wall, your heels a short step in front. Hold the barbell in front of your thighs, palms facing forward. | 3=Keep your head, back and hips on the wall.
+1=Debout, tête, haut du dos et fessiers contre un mur, talons un petit pas devant. Tenez la barre devant les cuisses, paumes vers l'avant. | 3=Gardez la tête, le dos et les fessiers contre le mur.
+@reverse-ez-bar-curl|ez-bar-curl||Flexion des bras à la barre EZ, prise inversée|EZ Bar Reverse Curl, Reverse-Grip EZ Bar Curl|Curl inversé barre EZ
+1=Stand tall and hold the EZ bar on its angled parts in front of your thighs, palms facing you. | 3=Curl the bar towards your shoulders, wrists straight.
+1=Debout, tenez la barre EZ par ses parties coudées devant les cuisses, paumes vers vous. | 3=Montez la barre vers les épaules, poignets droits.
+@barbell-preacher-curl|ez-bar-preacher-curl|goals=muscle,strength eq=barbell,preacher_bench|Flexion au pupitre à la barre|Straight-Bar Preacher Curl, BB Preacher Curl|Curl pupitre barre droite
+1>Hold the straight bar with your palms up, hands shoulder-width apart.
+1>Tenez la barre droite paumes vers le haut, mains à largeur d'épaules.
+@plate-curl|dumbbell-curl|goals=muscle eq=plate|Flexion des bras avec un disque|Weight Plate Curl, Two-Hand Plate Curl|Curl au disque
+1>Hold a weight plate flat with both hands in front of your thighs.
+1>Tenez un disque à plat, à deux mains, devant les cuisses.
+@band-hammer-curl|band-curl||Flexion en prise marteau avec élastique|Banded Hammer Curl, Neutral-Grip Band Curl|Curl marteau élastique
+1>Stand on the band and hold its ends with your palms facing each other all the way.
+1>Marchez sur l'élastique et tenez ses extrémités, paumes face à face du début à la fin.
+@single-arm-cable-curl|cable-bar-curl|+uni|Flexion d'un bras à la poulie basse|One-Arm Cable Curl, Single-Arm Low-Pulley Curl, Unilateral Cable Curl|Curl poulie à un bras
+1=Stand tall facing the low pulley with the handle in one hand, elbow close to your side, palm up. | 2=Bend that elbow and lift the handle towards your shoulder. | 4=Lower slowly until the arm is straight. Change arms after your set.
+1=Debout face à la poulie basse, la poignée dans une main, coude près du corps, paume vers le haut. | 2=Pliez ce coude et montez la poignée vers l'épaule. | 4=Redescendez lentement jusqu'à tendre le bras. Changez de bras après la série.
+@cable-preacher-curl|ez-bar-preacher-curl|goals=muscle eq=cable,preacher_bench|Flexion au pupitre à la poulie|Cable Preacher Bench Curl, Low-Pulley Preacher Curl|Curl pupitre à la poulie
+1=Place the preacher bench in front of a low pulley. Rest the backs of your upper arms on the pad and hold the bar with your palms up.
+1=Placez le pupitre devant une poulie basse. Posez l'arrière des bras sur le coussin et tenez la barre paumes vers le haut.
+@lying-cable-curl|cable-bar-curl|pos=supine eq=cable,mat|Flexion des bras à la poulie, allongé|Supine Cable Curl, Floor Cable Curl|Curl couché à la poulie
+1=Lie on your back with your feet towards the low pulley. Hold the bar in front of your thighs, palms up. | 3=Keep your upper arms on the floor.
+1=Allongez-vous sur le dos, pieds vers la poulie basse. Tenez la barre devant les cuisses, paumes vers le haut. | 3=Gardez le haut des bras au sol.
+@incline-cable-curl|cable-bar-curl|pos=seated eq=cable,incline_bench|Flexion des bras à la poulie, banc incliné|Incline Bench Cable Curl, Seated Incline Cable Curl|Curl incliné aux poulies
+1=Sit back on an inclined bench in front of two low pulleys. Hold one handle in each hand, arms hanging behind your trunk, palms forward.
+1=Asseyez-vous contre un banc incliné, dos à deux poulies basses. Tenez une poignée dans chaque main, bras pendants derrière le buste, paumes vers l'avant.
+@lying-high-cable-curl|overhead-cable-curl|pos=supine eq=cable,bench|Flexion des bras à la poulie haute, allongé|Lying Overhead Cable Curl, Supine High-Pulley Curl|Curl couché à la poulie haute
+1=Lie on a bench with your head towards a high pulley. Hold the bar above your shoulders, arms straight, palms facing your head. | 2=Keep your upper arms still. | 3=Bend your elbows and bring the bar towards your forehead.
+1=Allongez-vous sur un banc, tête vers une poulie haute. Tenez la barre au-dessus des épaules, bras tendus, paumes vers la tête. | 2=Gardez le haut des bras immobile. | 3=Pliez les coudes et amenez la barre vers le front.
+@standing-dumbbell-overhead-triceps-extension|dumbbell-seated-overhead-tricep-extension|pos=standing eq=dumbbell|Extension des bras debout, haltère à deux mains|Standing Two-Hand Dumbbell Extension, Standing DB Overhead Tricep Extension|Extension nuque debout
+1=Stand tall with your belly tight and hold one dumbbell above your head with both hands, elbows pointing up.
+1=Debout, ventre serré, tenez un haltère au-dessus de la tête à deux mains, coudes vers le haut.
+@kettlebell-overhead-triceps-extension|standing-dumbbell-overhead-triceps-extension|eq=kettlebell|Extension des bras debout avec kettlebell|KB Overhead Tricep Extension, Standing Kettlebell Triceps Extension|
+1=Stand tall with your belly tight and hold a kettlebell by the sides of its handle above your head, elbows pointing up.
+1=Debout, ventre serré, tenez un kettlebell par les côtés de la poignée au-dessus de la tête, coudes vers le haut.
+@ez-bar-overhead-triceps-extension|standing-barbell-overhead-triceps-extension|eq=ez_bar|Extension des triceps debout à la barre EZ|EZ-Bar French Press, Standing EZ Bar Overhead Extension|French press à la barre EZ
+1=Stand with one foot forward and hold the EZ bar above your head by its angled parts.
+1=Debout, un pied devant l'autre, tenez la barre EZ au-dessus de la tête par ses parties coudées.
+@seated-ez-bar-overhead-triceps-extension|dumbbell-seated-overhead-tricep-extension|eq=ez_bar,bench|Extension des triceps assis à la barre EZ|Seated EZ-Bar French Press, Seated EZ Bar Tricep Extension|French press assis à la barre EZ
+1=Sit tall with your back on the pad and hold the EZ bar above your head by its angled parts, elbows pointing up.
+1=Asseyez-vous droit, dos au dossier, et tenez la barre EZ au-dessus de la tête par ses parties coudées, coudes vers le haut.
+@kneeling-cable-triceps-extension|cable-overhead-tricep-press|pos=kneeling eq=cable,mat|Extension des bras à la poulie, à genoux|Kneeling Cable Overhead Triceps Extension, Kneeling Overhead Cable Extension|
+1=Kneel with your back to the pulley and lean forward with a flat back. Hold the bar behind your head, elbows pointing forward. | 3=Straighten your arms forward and up. | 4=Bend your elbows again slowly, without arching your back.
+1=À genoux, dos à la poulie, penchez-vous vers l'avant, dos plat. Tenez la barre derrière la tête, coudes vers l'avant. | 3=Tendez les bras vers l'avant et le haut. | 4=Pliez de nouveau lentement les coudes, sans cambrer.
+@single-arm-cable-pushdown|cable-single-arm-rope-pushdown||Extension d'un bras à la poulie haute|One-Arm Cable Pushdown, Single-Arm Triceps Pushdown, Single-Handle Pushdown|Pushdown à un bras
+1=Stand facing the high pulley and hold a single handle with your palm down, elbow close to your side. | 2=Keep your upper arm still. | 3=Push the handle down until your arm is straight. | 4=Let it rise slowly to chest height. Change arms after your set.
+1=Debout face à la poulie haute, tenez une seule poignée, paume vers le bas, coude près du corps. | 2=Gardez le haut du bras immobile. | 3=Poussez la poignée vers le bas jusqu'à tendre le bras. | 4=Laissez-la remonter lentement à hauteur de poitrine. Changez de bras après la série.
+@single-arm-reverse-grip-pushdown|single-arm-cable-pushdown||Extension d'un bras à la poulie, prise inversée|Single-Arm Underhand Pushdown, One-Arm Reverse-Grip Pushdown|
+1=Stand facing the high pulley and hold a single handle with your palm up, elbow close to your side.
+1=Debout face à la poulie haute, tenez une seule poignée, paume vers le haut, coude près du corps.
+@incline-skullcrusher|ez-bar-skullcrusher|L=i eq=ez_bar,incline_bench ca=elbow,overhead|Extension des bras sur banc incliné à la barre EZ|Incline EZ-Bar Triceps Extension, Incline Skull Crusher|Skullcrusher incliné
+1=Lie back on an inclined bench and hold the EZ bar by its angled parts above your shoulders, arms straight. | 3=Lower the weight slowly behind the top of your head.
+1=Allongez-vous sur un banc incliné et tenez la barre EZ par ses parties coudées au-dessus des épaules, bras tendus. | 3=Descendez lentement la charge derrière le sommet de la tête.
+@floor-skullcrusher|ez-bar-skullcrusher|eq=ez_bar,mat|Extension des bras allongé au sol à la barre EZ|Floor Triceps Extension, EZ-Bar Floor Skullcrusher|Skullcrusher au sol
+1=Lie on the floor with your knees bent and hold the EZ bar by its angled parts above your shoulders, arms straight. | 3=Lower the weight slowly until the plates touch the floor behind your head.
+1=Allongez-vous au sol, genoux pliés, et tenez la barre EZ par ses parties coudées au-dessus des épaules, bras tendus. | 3=Descendez lentement la charge jusqu'à ce que les disques touchent le sol derrière la tête.
+@decline-skullcrusher|ez-bar-skullcrusher|L=i eq=ez_bar,decline_bench|Extension des bras sur banc décliné à la barre EZ|Decline EZ-Bar Triceps Extension, Decline Skull Crusher|Skullcrusher décliné
+1=Lock your legs on a declined bench, lie back and hold the EZ bar by its angled parts above your shoulders, arms straight.
+1=Calez les jambes sur un banc décliné, allongez-vous et tenez la barre EZ par ses parties coudées au-dessus des épaules, bras tendus.
+@rolling-dumbbell-triceps-extension|dumbbell-skullcrusher|L=i eq=dumbbell,mat >|Extension roulée des triceps avec haltères|Rolling DB Triceps Extension, Rolling Tricep Extension|Rolling triceps
+1=Lie on the floor with your knees bent, a dumbbell in each hand above your shoulders, palms facing each other. | 2=Bend your elbows and lower the weights beside your head. | 3=Let your upper arms roll back until the weights touch the floor behind you. | 4=Bring your elbows forward again and straighten your arms at the same time.
+1=Allongez-vous au sol, genoux pliés, un haltère dans chaque main au-dessus des épaules, paumes face à face. | 2=Pliez les coudes et descendez les charges de chaque côté de la tête. | 3=Laissez les bras rouler vers l'arrière jusqu'à poser les charges au sol derrière vous. | 4=Ramenez les coudes vers l'avant tout en tendant les bras.
+@cross-body-dumbbell-triceps-extension|dumbbell-skullcrusher|+uni|Extension d'un bras croisée avec haltère, allongé|Cross-Body DB Triceps Extension, Lying Cross-Body DB Extension, Single-Arm Cross-Body Skullcrusher|
+1=Lie on the bench and hold one dumbbell above your shoulder, arm straight. | 2=Keep your upper arm still; the other hand can steady it. | 3=Lower the weight slowly across your chest, towards the opposite shoulder. | 4=Straighten your arm again. Change arms after your set.
+1=Allongez-vous sur le banc et tenez un haltère au-dessus de l'épaule, bras tendu. | 2=Gardez le haut du bras immobile ; l'autre main peut le stabiliser. | 3=Descendez lentement la charge en travers de la poitrine, vers l'épaule opposée. | 4=Tendez de nouveau le bras. Changez de bras après la série.
+@lying-cable-triceps-extension|ez-bar-skullcrusher|eq=cable,bench|Extension des bras allongé à la poulie|Cable Skullcrusher, Cable Lying Triceps Extension|Skullcrusher à la poulie
+1=Lie on a bench with your head towards a low pulley. Hold the bar above your shoulders, arms straight, palms facing your feet.
+1=Allongez-vous sur un banc, tête vers une poulie basse. Tenez la barre au-dessus des épaules, bras tendus, paumes vers les pieds.
+@close-grip-ez-bar-bench-press|barbell-close-grip-bench-press|eq=ez_bar,bench ca=bench|Développé couché serré à la barre EZ|EZ-Bar Close-Grip Bench Press, EZ Bar Close-Grip Press|
+1=Lie on the bench with your feet flat and your shoulder blades pulled together. Hold the EZ bar by its inner angled parts, elbows close to your sides. | 2=Bring it above your shoulders, arms straight.
+1=Allongez-vous sur le banc, pieds à plat, omoplates serrées. Tenez la barre EZ par ses parties coudées intérieures, coudes près du corps. | 2=Amenez-la au-dessus des épaules, bras tendus.
+@smith-machine-jm-press|jm-press|L=i eq=smith_machine,bench ca=bench,machine <|JM press à la barre guidée|Smith JM Press|
+1=Lie on the bench under the guided bar, hold it above your chest with your hands shoulder-width apart and unlock it.
+1=Allongez-vous sur le banc sous la barre guidée, tenez-la au-dessus de la poitrine, mains à largeur d'épaules, et déverrouillez-la.
+@single-arm-dumbbell-kickback|dumbbell-tricep-kickback||Extension d'un bras vers l'arrière, haltère|One-Arm Dumbbell Kickback, Single-Arm Tricep Kickback|Kickback triceps à un bras
+1=Stand with one foot in front of the other, lean forward with a flat back and rest one hand on your front thigh. Hold a dumbbell in the other hand. | 2=Lift that upper arm level with your trunk and keep it there. | 3=Straighten the elbow backwards. | 4=Bend it again slowly. Change arms after your set.
+1=Debout, un pied devant l'autre, penchez-vous dos plat et posez une main sur la cuisse avant. Tenez un haltère dans l'autre main. | 2=Montez ce bras dans l'axe du buste et gardez-le là. | 3=Tendez le coude vers l'arrière. | 4=Repliez-le lentement. Changez de bras après la série.
+@reverse-barbell-wrist-curl|barbell-wrist-curl||Extension des poignets à la barre|Barbell Wrist Extension, Barbell Reverse Wrist Curl, Palms-Down Barbell Wrist Curl|
+1=Sit and rest your forearms on your thighs, palms down, wrists past your knees. | 2=Let your hands drop slowly. | 3=Lift the backs of your hands as far as you can.
+1=Assis, posez les avant-bras sur les cuisses, paumes vers le bas, poignets au-delà des genoux. | 2=Laissez descendre lentement les mains. | 3=Relevez le dos des mains le plus haut possible.
+@barbell-hold|plate-pinch|L=i goals=strength,endurance eq=barbell,rack ca=back -uni|Tenir la barre, bras tendus|Static Barbell Hold, Barbell Grip Hold, Heavy Barbell Hold|Tenue de barre
+1=Take the barbell from a rack set at mid-thigh height and stand tall, palms facing you. | 2=Keep your arms straight and your shoulders low. | 4=Put the bar back before it slips.
+1=Prenez la barre sur un rack réglé à mi-cuisse et tenez-vous droit, paumes vers vous. | 2=Gardez les bras tendus et les épaules basses. | 4=Reposez la barre avant qu'elle ne glisse.
+@bottoms-up-kettlebell-hold|bottoms-up-kettlebell-press|L=i br=hold ca=head +time <|Kettlebell à l'envers, tenu à l'épaule|Bottoms-Up Hold, Upside-Down Kettlebell Hold, Static Bottoms-Up Kettlebell|Tenue bottoms-up
+3=Keep your forearm vertical and hold still. | 4=Lower the weight away from your face before your grip gets tired. Change arms.
+3=Gardez l'avant-bras vertical et ne bougez plus. | 4=Redescendez la charge loin du visage avant que la main ne fatigue. Changez de bras.

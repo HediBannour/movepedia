@@ -1,0 +1,58 @@
+id: mv-0989
+slug: typewriter-push-up
+name: {en: Typewriter Push-Up, fr: Pompe machine à écrire}
+aliases:
+  en: [Side-to-Side Push-Up]
+  fr: [Pompe latérale glissée]
+pattern: horizontal_push
+position: plank
+level: advanced
+goals: [strength]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Take a push-up position with your hands very wide.
+    - Lower your chest near the floor.
+    - Slide from one hand to the other without rising.
+    - Push up after a few passes.
+  fr:
+    - En position de pompe, écartez beaucoup les mains.
+    - Descendez la poitrine près du sol.
+    - Glissez d'une main vers l'autre sans remonter.
+    - Repoussez après quelques passages.
+breathing: rhythm
+cautions: [hard, wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-torso, form: half}
+  - {id: hips-rotate}
+easier: [staggered-push-up]
+harder: []
+animation:
+  file: typewriter-push-up
+  seconds: 6.4
+  angles:
+    ankle: [15, 30]
+    shoulder: [45, 80]
+    elbow: [15, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

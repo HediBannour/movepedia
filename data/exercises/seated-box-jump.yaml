@@ -1,0 +1,60 @@
+id: mv-1065
+slug: seated-box-jump
+name: {en: Seated Box Jump, fr: Saut sur caisse départ assis}
+aliases:
+  en: [Sit to Box Jump]
+  fr: [Saut assis-caisse]
+pattern: jump
+position: seated
+level: intermediate
+goals: [power]
+practices: []
+equipment: [box, bench]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on a bench with your feet flat, a box in front of you.
+    - Lean slightly forward and swing your arms.
+    - Jump from the seat straight onto the box.
+    - Land softly, stand up and step down.
+  fr:
+    - Asseyez-vous sur un banc, pieds à plat, une caisse devant vous.
+    - Penchez-vous un peu et lancez les bras.
+    - Sautez directement de l'assise sur la caisse.
+    - Atterrissez en douceur, redressez-vous et descendez d'un pas.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [box-jump]
+harder: [depth-jump]
+animation:
+  file: seated-box-jump
+  seconds: 6
+  angles:
+    knee: [5, 145]
+    hip: [-10, 135]
+    ankle: [-20, 45]
+    shoulder: [10, 120]
+    elbow: [15, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

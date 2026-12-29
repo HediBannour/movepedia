@@ -1,0 +1,59 @@
+id: mv-0908
+slug: pin-squat
+name: {en: Pin Squat, fr: Squat départ sur supports}
+aliases:
+  en: [Anderson Squat, Bottom-Up Squat, Dead Squat]
+  fr: [Squat Anderson]
+pattern: squat
+position: standing
+level: advanced
+goals: [strength]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the safety bars at the height of the bottom of your squat and rest the bar on them.
+    - Get under the bar and place it on your upper back.
+    - Tighten your whole body, then push up without any bounce.
+    - Lower the bar back onto the supports and let it settle before the next rep.
+  fr:
+    - Réglez les supports à la hauteur du bas de votre squat et posez-y la barre.
+    - Glissez-vous sous la barre et calez-la sur le haut du dos.
+    - Contractez tout le corps, puis poussez sans aucun rebond.
+    - Reposez la barre sur les supports et laissez-la s'arrêter avant la suivante.
+breathing: brace
+cautions: [heavy]
+mistakes:
+  - {id: chest-falls-forward, form: lean}
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+easier: [safety-bar-squat]
+harder: []
+animation:
+  file: pin-squat
+  seconds: 4.4
+  angles:
+    knee: [5, 115]
+    hip: [-5, 115]
+    hip_side: [5, 20]
+    ankle: [10, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

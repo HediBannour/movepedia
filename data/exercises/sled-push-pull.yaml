@@ -1,0 +1,59 @@
+id: mv-0671
+slug: sled-push-pull
+name: {en: Sled Push, fr: Poussée de traîneau}
+aliases:
+  en: []
+  fr: []
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, strength, power]
+practices: []
+equipment: [sled]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Place your hands on the posts of the sled, arms almost straight.
+    - Lean into it with a flat back.
+    - Push the sled forward with short, strong steps.
+    - Keep your trunk tight from start to finish.
+  fr:
+    - Placez les mains sur les montants du traîneau, bras presque tendus.
+    - Inclinez-vous vers l'avant, dos plat.
+    - Poussez le traîneau à petits pas puissants.
+    - Gardez le corps gainé du début à la fin.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: head-drops-forward, form: neck}
+  - {id: legs-stay-too-straight, form: stiff}
+easier: []
+harder: []
+animation:
+  file: sled-push-pull
+  seconds: 1.3
+  angles:
+    knee: [55, 120]
+    hip: [40, 110]
+    ankle: [20, 55]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

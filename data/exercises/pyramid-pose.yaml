@@ -1,0 +1,56 @@
+id: mv-0701
+slug: pyramid-pose
+name: {en: Pyramid Pose, fr: Posture de la pyramide}
+aliases:
+  en: [Parsvottanasana, Intense Side Stretch]
+  fr: [Parsvottanasana]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Take a normal step forward and keep both legs straight.
+    - Turn both hips to the front.
+    - Bend forward over the front leg with a long back.
+    - Put your hands on your shin, the floor or a support. Change sides.
+  fr:
+    - Faites un pas normal en avant, les deux jambes tendues.
+    - Tournez les deux hanches vers l'avant.
+    - Penchez-vous au-dessus de la jambe avant, dos long.
+    - Posez les mains sur le tibia, le sol ou un appui. Changez de côté.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: knees-bend, form: knees}
+easier: [wide-legged-forward-fold]
+harder: []
+animation:
+  file: pyramid-pose
+  seconds: 6.4
+  angles:
+    hip: [-15, 85]
+    shoulder: [15, 160]
+    elbow: [10, 45]
+    spine: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

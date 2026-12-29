@@ -1,0 +1,54 @@
+id: mv-1919
+slug: reverse-dumbbell-curl
+name: {en: Reverse Dumbbell Curl, fr: "Flexion des bras avec haltères, prise inversée"}
+aliases:
+  en: [Dumbbell Reverse Curl, Reverse-Grip Dumbbell Curl, Palms-Down Dumbbell Curl]
+  fr: [Curl inversé avec haltères]
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your elbows close to your sides. Hold a dumbbell in each hand in front of your thighs, palms facing you.
+    - Bend your elbows and lift the weights with the backs of your hands on top, wrists straight.
+    - Keep your upper arms and trunk still.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Debout, coudes près du corps. Tenez un haltère dans chaque main devant les cuisses, paumes vers vous.
+    - Pliez les coudes et montez les charges, dos des mains vers le haut, poignets droits.
+    - Gardez le haut des bras et le buste immobiles.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: elbows-drift-forward, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+easier: []
+harder: []
+animation:
+  file: reverse-dumbbell-curl
+  seconds: 3.4
+  angles:
+    shoulder: [5, 20]
+    elbow: [10, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

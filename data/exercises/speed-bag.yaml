@@ -1,0 +1,56 @@
+id: mv-1639
+slug: speed-bag
+name: {en: Speed Bag, fr: Poire de vitesse}
+aliases:
+  en: [Speed Ball, Speed Bag Drill, Speed Bag Punches]
+  fr: [Speed bag]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [coordination, endurance, conditioning]
+practices: [martial_arts]
+equipment: [punching_bag]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand in front of the bag, its widest part level with your mouth.
+    - Raise your fists beside your face, elbows up.
+    - Hit the bag lightly with small circles of the fist, always at the same rhythm.
+    - Let it swing back and forth between two hits, and change hands regularly.
+  fr:
+    - Placez-vous devant la poire, sa partie la plus large à hauteur de bouche.
+    - Montez les poings près du visage, coudes levés.
+    - Frappez légèrement par petits cercles du poing, toujours au même rythme.
+    - Laissez la poire rebondir entre deux frappes, et changez régulièrement de main.
+breathing: rhythm
+cautions: [shoulder]
+mistakes:
+  - {id: elbows-drop, form: elbows}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: leaning-back, form: back}
+easier: []
+harder: []
+animation:
+  file: speed-bag
+  seconds: 1
+  angles:
+    shoulder: [75, 95]
+    elbow: [50, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

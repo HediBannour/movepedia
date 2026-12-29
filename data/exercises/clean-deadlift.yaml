@@ -1,0 +1,61 @@
+id: mv-1517
+slug: clean-deadlift
+name: {en: Clean Deadlift, fr: "Soulevé de terre, prise d'épaulé"}
+aliases:
+  en: [Clean-Grip Deadlift, Clean Lift-Off]
+  fr: [Clean deadlift]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: quads, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand over the bar as for a deadlift, hands just outside your legs.
+    - Push the floor away with a flat back, your shoulders over the bar.
+    - Once the bar passes your knees, bring your hips forward and stand tall. Do not hurry and do not shrug.
+    - Lower the bar the same way, close to your legs.
+  fr:
+    - Placez-vous comme pour un soulevé de terre, mains juste à l'extérieur des jambes.
+    - Repoussez le sol, dos plat, épaules au-dessus de la barre.
+    - Quand la barre passe les genoux, avancez les hanches et redressez-vous. Sans vitesse ni haussement d'épaules.
+    - Redescendez par le même chemin, barre près des jambes.
+breathing: brace
+cautions: [heavy, back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-rise-first, form: hips}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [barbell-clean-pull]
+animation:
+  file: clean-deadlift
+  seconds: 5.3
+  angles:
+    knee: [5, 100]
+    hip: [-5, 140]
+    ankle: [5, 20]
+    shoulder: [25, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

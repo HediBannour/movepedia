@@ -1,0 +1,54 @@
+id: mv-1495
+slug: squat-hold
+name: {en: Squat Hold, fr: Squat tenu}
+aliases:
+  en: [Isometric Squat, Squat Isometric Hold, Bodyweight Squat Hold]
+  fr: [Squat isométrique]
+pattern: squat
+position: standing
+level: beginner
+goals: [endurance, strength]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet about shoulder-width apart, toes turned out a little. Stretch your arms forward for balance.
+    - Bend your hips and knees together and sit down between your heels, chest up.
+    - Stop when your thighs are about level and stay there, heels down and chest up.
+    - Push the floor away and stand up when you can no longer keep the position.
+  fr:
+    - Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. Tendez les bras devant vous pour l'équilibre.
+    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+    - Arrêtez-vous quand les cuisses sont à peu près à l'horizontale et restez là, talons posés et buste droit.
+    - Poussez dans le sol et relevez-vous dès que vous ne tenez plus la position.
+breathing: hold
+cautions: [hold, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+easier: []
+harder: []
+animation:
+  file: squat-hold
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

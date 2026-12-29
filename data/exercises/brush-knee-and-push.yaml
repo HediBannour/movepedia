@@ -1,0 +1,61 @@
+id: mv-1336
+slug: brush-knee-and-push
+name: {en: Brush Knee and Push, fr: Brosser le genou et pousser}
+aliases:
+  en: [Lou Xi Ao Bu, Brush Knee Twist Step]
+  fr: [Lou xi ao bu]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, coordination]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Bring one hand beside your ear and hold the other in front of your chest.
+    - Step forward with the foot opposite the raised hand.
+    - Sweep the lower hand past your front knee and push the other palm forward.
+    - Move your weight slowly and keep your trunk upright. Change sides.
+  fr:
+    - Amenez une main près de l'oreille et tenez l'autre devant la poitrine.
+    - Avancez le pied opposé à la main levée.
+    - Passez la main du bas devant le genou avant et poussez l'autre paume vers l'avant.
+    - Déplacez votre poids lentement, buste droit. Changez de côté.
+breathing: calm
+cautions: [balance]
+mistakes:
+  - {id: feet-on-one-line, form: line}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: brush-knee-and-push
+  seconds: 6.8
+  angles:
+    knee: [30, 75]
+    hip: [-20, 35]
+    hip_side: [5, 35]
+    ankle: [-25, 20]
+    shoulder: [20, 50]
+    elbow: [50, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

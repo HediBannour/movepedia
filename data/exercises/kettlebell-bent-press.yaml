@@ -1,0 +1,65 @@
+id: mv-0971
+slug: kettlebell-bent-press
+name: {en: Kettlebell Bent Press, fr: Développé penché au kettlebell}
+aliases:
+  en: [Bent Press]
+  fr: [Bent press]
+pattern: vertical_push
+position: standing
+level: advanced
+goals: [strength, mobility]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: core, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold the bell at your shoulder with your feet turned slightly away from it.
+    - Keep your elbow on your side and lean away under the bell.
+    - Your arm straightens as your body goes down; watch the bell.
+    - Stand up with the arm locked. Change sides after your set.
+  fr:
+    - Tenez le kettlebell à l'épaule, pieds légèrement tournés du côté opposé.
+    - Gardez le coude contre le flanc et penchez-vous sous la charge.
+    - Le bras se tend pendant que le corps descend ; regardez la charge.
+    - Redressez-vous, bras verrouillé. Changez de côté après la série.
+breathing: brace
+cautions: [hard, overhead]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: eyes-leave-the-weight}
+easier: []
+harder: []
+animation:
+  file: kettlebell-bent-press
+  seconds: 7
+  angles:
+    knee: [5, 30]
+    hip: [0, 100]
+    hip_side: [15, 70]
+    ankle: [-20, 5]
+    shoulder: [30, 170]
+    elbow: [20, 150]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

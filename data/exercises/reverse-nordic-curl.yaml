@@ -1,0 +1,54 @@
+id: mv-1007
+slug: reverse-nordic-curl
+name: {en: Reverse Nordic Curl, fr: Nordique inversé}
+aliases:
+  en: [Reverse Nordic, Kneeling Quad Lean]
+  fr: [Inclinaison arrière à genoux]
+pattern: knee_extension
+position: kneeling
+level: intermediate
+goals: [strength, mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel on a mat, body straight from knees to head.
+    - Lean back slowly without bending at the hips.
+    - Stop while your thighs can still hold you.
+    - Come back up by tightening the front of your thighs.
+  fr:
+    - À genoux sur un tapis, corps droit des genoux à la tête.
+    - Penchez-vous lentement en arrière sans plier les hanches.
+    - Arrêtez-vous tant que les cuisses vous retiennent encore.
+    - Revenez en contractant l'avant des cuisses.
+breathing: lower
+cautions: [knee]
+mistakes:
+  - {id: hips-bend, form: hips}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [kneeling-squat]
+harder: [sissy-squat]
+animation:
+  file: reverse-nordic-curl
+  seconds: 4.4
+  angles:
+    knee: [90, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

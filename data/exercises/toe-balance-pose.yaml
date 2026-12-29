@@ -1,0 +1,55 @@
+id: mv-1309
+slug: toe-balance-pose
+name: {en: Toe Balance Pose, fr: Équilibre sur la pointe des pieds}
+aliases:
+  en: [Prapadasana, Tiptoe Pose, Toe Stand Squat]
+  fr: [Prapadasana]
+pattern: balance
+position: standing
+level: advanced
+goals: [balance, strength]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall with your feet together and your palms together in front of your chest.
+    - Rise onto the balls of your feet.
+    - Bend your knees and lower yourself slowly until you sit close to your heels, back tall.
+    - Look at a fixed point and breathe, then stand up again.
+  fr:
+    - Debout, pieds joints, paumes jointes devant la poitrine.
+    - Montez sur l'avant des pieds.
+    - Pliez les genoux et descendez lentement jusqu'à approcher les fessiers des talons, dos droit.
+    - Fixez un point du regard et respirez, puis relevez-vous.
+breathing: hold
+cautions: [balance, knee]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: knees-spread-apart, form: wide}
+easier: []
+harder: []
+animation:
+  file: toe-balance-pose
+  seconds: 6.4
+  angles:
+    knee: [85, 150]
+    hip: [60, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

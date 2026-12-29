@@ -1,0 +1,57 @@
+id: mv-1021
+slug: stability-ball-pike
+name: {en: Stability Ball Pike, fr: Équerre sur ballon}
+aliases:
+  en: [Swiss Ball Pike, Ball Jackknife]
+  fr: [Montée de hanches sur ballon]
+pattern: trunk_stability
+position: plank
+level: advanced
+goals: [strength]
+practices: []
+equipment: [ball]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Take a push-up position with your feet on a large ball.
+    - Lift your hips high with straight legs; the ball rolls towards you.
+    - Stop when your hips are above your shoulders.
+    - Lower slowly to the plank.
+  fr:
+    - En position de pompe, pieds sur un gros ballon.
+    - Montez haut les hanches, jambes tendues ; le ballon roule vers vous.
+    - Arrêtez-vous quand les hanches sont au-dessus des épaules.
+    - Revenez lentement en planche.
+breathing: lift
+cautions: [hard, wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-hips, form: half}
+  - {id: head-drops-forward, form: neck}
+  - {id: knees-bend}
+  - {id: rushing-the-reps}
+easier: [stability-ball-knee-tuck]
+harder: []
+animation:
+  file: stability-ball-pike
+  seconds: 3.8
+  angles:
+    hip: [0, 90]
+    shoulder: [80, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

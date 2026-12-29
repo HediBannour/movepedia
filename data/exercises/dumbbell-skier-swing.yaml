@@ -1,0 +1,60 @@
+id: mv-1752
+slug: dumbbell-skier-swing
+name: {en: Dumbbell Skier Swing, fr: Balancier du skieur avec haltères}
+aliases:
+  en: [Skier Swing, Double Dumbbell Skier Swing, Dumbbell Ski Swing]
+  fr: [Skier swing]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart, a dumbbell in each hand at your sides.
+    - Push your hips back and let the dumbbells swing past your hips to the back, back flat.
+    - Snap your hips forward; the dumbbells float up in front of you on their own, arms long.
+    - Let them fall back past your hips and go straight into the next swing.
+  fr:
+    - Debout, pieds à largeur de hanches, un haltère dans chaque main le long du corps.
+    - Reculez les hanches et laissez les haltères passer de chaque côté vers l'arrière, dos plat.
+    - Tendez vivement les hanches ; les haltères montent seuls devant vous, bras allongés.
+    - Laissez-les retomber le long des hanches et enchaînez.
+breathing: sharp
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: lower-back-arches, form: arch}
+easier: []
+harder: []
+animation:
+  file: dumbbell-skier-swing
+  seconds: 1.9
+  angles:
+    knee: [15, 60]
+    hip: [10, 100]
+    ankle: [0, 15]
+    shoulder: [25, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

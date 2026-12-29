@@ -1,0 +1,58 @@
+id: mv-1559
+slug: seal-jack
+name: {en: Seal Jack, fr: "Saut avec écart, bras à l'horizontale"}
+aliases:
+  en: [Seal Jacks, Seal Jump, Clapping Jack]
+  fr: [Jumping jack du phoque]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, warmup, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: chest, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall with your feet together and your arms straight in front of you, palms touching.
+    - Jump your feet apart and open your arms wide at shoulder height.
+    - Jump back and bring your hands together in front of you.
+    - Land softly and keep a steady rhythm.
+  fr:
+    - Debout, pieds joints, bras tendus devant vous, paumes l'une contre l'autre.
+    - Sautez en écartant les pieds et ouvrez grand les bras à hauteur d'épaules.
+    - Revenez en sautant et rapprochez les mains devant vous.
+    - Atterrissez en souplesse, à un rythme régulier.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: arms-stop-too-early, form: half}
+  - {id: torso-leans-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: seal-jack
+  seconds: 1.2
+  angles:
+    hip_side: [0, 20]
+    ankle: [-10, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

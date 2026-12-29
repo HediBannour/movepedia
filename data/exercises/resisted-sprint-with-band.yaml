@@ -1,0 +1,60 @@
+id: mv-1393
+slug: resisted-sprint-with-band
+name: {en: Resisted Sprint with Band, fr: Sprint freiné par un élastique}
+aliases:
+  en: [Band-Resisted Sprint, Partner Band Sprint, Resisted Sprint]
+  fr: [Sprint avec élastique]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: [running]
+equipment: [band]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Put a wide band around your hips; a partner holds it firmly behind you.
+    - Lean your whole body forward, in one line.
+    - Run with strong steps, knees high and arms active.
+    - Slow down gradually so that the band does not pull you backwards.
+  fr:
+    - Passez un élastique large autour des hanches ; un partenaire le tient fermement derrière vous.
+    - Penchez tout le corps vers l'avant, bien aligné.
+    - Courez avec des appuis puissants, genoux hauts et bras actifs.
+    - Ralentissez peu à peu pour que l'élastique ne vous tire pas en arrière.
+breathing: rhythm
+cautions: [band, space]
+mistakes:
+  - {id: torso-too-upright, form: up}
+  - {id: body-bends-at-the-hips, form: fold}
+  - {id: steps-are-too-long, form: long}
+easier: []
+harder: []
+animation:
+  file: resisted-sprint-with-band
+  seconds: 0.7
+  angles:
+    knee: [30, 130]
+    hip: [10, 75]
+    ankle: [-5, 45]
+    shoulder: [15, 85]
+    elbow: [80, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

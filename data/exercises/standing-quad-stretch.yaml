@@ -1,0 +1,55 @@
+id: mv-0785
+slug: standing-quad-stretch
+name: {en: Standing Quad Stretch, fr: Étirement de l'avant de la cuisse debout}
+aliases:
+  en: [Standing Quadriceps Stretch]
+  fr: [Étirement du quadriceps debout]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility, recovery]
+practices: [office]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand on one leg. Rest a hand on a wall or a chair if you need to.
+    - Take the other ankle behind you.
+    - Bring your heel towards your buttock with your knees side by side.
+    - Stand tall without arching your back. Change sides.
+  fr:
+    - Tenez-vous sur une jambe. Posez une main sur un mur ou une chaise si besoin.
+    - Attrapez l'autre cheville derrière vous.
+    - Ramenez le talon vers la fesse, genoux côte à côte.
+    - Tenez-vous droit, sans creuser le dos. Changez de côté.
+breathing: calm
+cautions: [balance, knee]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: knee-drifts-out, form: open}
+  - {id: going-in-too-fast, form: tempo}
+easier: []
+harder: []
+animation:
+  file: standing-quad-stretch
+  seconds: 6
+  angles:
+    hip: [-15, 5]
+    shoulder: [35, 50]
+    elbow: [15, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,60 @@
+id: mv-0913
+slug: suitcase-deadlift
+name: {en: Suitcase Deadlift, fr: Soulevé de terre valise}
+aliases:
+  en: [One-Arm Side Deadlift, Single-Arm Suitcase Deadlift]
+  fr: [Soulevé d'un seul côté]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, daily]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: obliques, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with one weight on the floor beside your foot.
+    - Bend your hips and knees and grip it with one hand.
+    - Keep your shoulders level and stand up without leaning.
+    - Put the weight back in the same place; change sides at the next set.
+  fr:
+    - Debout, une charge posée au sol à côté du pied.
+    - Pliez les hanches et les genoux et saisissez-la d'une main.
+    - Gardez les épaules à la même hauteur et levez-vous sans pencher.
+    - Reposez la charge au même endroit ; changez de côté à la série suivante.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: body-tilts-with-the-weight, form: side}
+  - {id: back-rounds, form: back}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: suitcase-deadlift
+  seconds: 4.2
+  angles:
+    knee: [10, 95]
+    hip: [0, 135]
+    ankle: [0, 20]
+    shoulder: [10, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

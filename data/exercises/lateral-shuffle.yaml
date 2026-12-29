@@ -1,0 +1,60 @@
+id: mv-1088
+slug: lateral-shuffle
+name: {en: Lateral Shuffle, fr: Pas chassés}
+aliases:
+  en: [Side Shuffle, Defensive Slide]
+  fr: [Déplacement latéral]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, conditioning]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: adductors, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your knees bent and your hips low.
+    - Push off one foot and step to the side with the other.
+    - Bring your feet closer without crossing them.
+    - Stay low and change direction.
+  fr:
+    - Debout, genoux pliés, hanches basses.
+    - Poussez sur un pied et faites un pas de côté avec l'autre.
+    - Rapprochez les pieds sans les croiser.
+    - Restez bas et changez de sens.
+breathing: rhythm
+cautions: [space]
+mistakes:
+  - {id: standing-too-tall, form: tall}
+  - {id: feet-cross, form: cross}
+  - {id: back-rounds, form: back}
+  - {id: knees-cave-in}
+easier: []
+harder: [carioca]
+animation:
+  file: lateral-shuffle
+  seconds: 3.3
+  angles:
+    knee: [60, 95]
+    hip: [45, 65]
+    hip_side: [0, 30]
+    ankle: [20, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

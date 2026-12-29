@@ -1,0 +1,56 @@
+id: mv-2007
+slug: cross-body-crunch
+name: {en: Cross-Body Crunch, fr: "Enroulement croisé, coude vers le genou opposé"}
+aliases:
+  en: [Cross-Body Crunches, Elbow-to-Knee Crunch, Alternating Oblique Crunch]
+  fr: [Crunch croisé]
+pattern: rotation
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet flat. Rest your hands lightly beside your head.
+    - Keep a fist of space between your chin and chest.
+    - Curl up, turn your chest and bring one shoulder towards the opposite knee while that knee rises.
+    - Lower slowly, then change sides. Do not pull on your head.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds à plat. Posez légèrement les mains de chaque côté de la tête.
+    - Gardez l'espace d'un poing entre le menton et la poitrine.
+    - Enroulez-vous, tournez la poitrine et amenez une épaule vers le genou opposé, qui monte en même temps.
+    - Redescendez lentement, puis changez de côté. Ne tirez pas sur la tête.
+breathing: lift
+cautions: [neck]
+mistakes:
+  - {id: pulling-on-the-neck, form: pull}
+  - {id: only-the-arms-move, form: arms}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: cross-body-crunch
+  seconds: 4.4
+  angles:
+    hip: [50, 90]
+    ankle: [-30, -15]
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

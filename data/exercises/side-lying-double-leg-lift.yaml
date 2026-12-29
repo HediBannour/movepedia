@@ -1,0 +1,54 @@
+id: mv-0760
+slug: side-lying-double-leg-lift
+name: {en: Side-Lying Double-Leg Lift, fr: Lever des deux jambes sur le côté}
+aliases:
+  en: [Side Double Leg Lift, Side Bilateral Leg Lift]
+  fr: [Double lever de jambes latéral]
+pattern: lateral_trunk
+position: side
+level: intermediate
+goals: [strength]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side in a straight line, one hand on the floor in front of you.
+    - Press your legs together.
+    - Lift both legs a little without rolling back.
+    - Lower them slowly. Change sides.
+  fr:
+    - Allongez-vous sur le côté, corps bien aligné, une main au sol devant vous.
+    - Serrez les jambes l'une contre l'autre.
+    - Décollez un peu les deux jambes sans rouler en arrière.
+    - Redescendez-les lentement. Changez de côté.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-roll-back, form: roll}
+  - {id: knees-bend, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+easier: [side-lying-leg-raise]
+harder: []
+animation:
+  file: side-lying-double-leg-lift
+  seconds: 2.8
+  angles:
+    hip_side: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-0310
+slug: anti-gravity-press
+name: {en: Anti Gravity Press, fr: Développé à plat ventre sur banc incliné}
+aliases:
+  en: [Face-Down Incline Press, Chest-Supported Incline Press, Prone Press]
+  fr: []
+pattern: vertical_push
+position: prone
+level: intermediate
+goals: [strength, mobility]
+practices: []
+equipment: [barbell, incline_bench]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie face down on an inclined bench with a light bar in front of your shoulders.
+    - Lift the bar off and keep your chest on the bench.
+    - Push the bar forward and up in line with your body.
+    - Pull it back slowly.
+  fr:
+    - Allongez-vous sur le ventre sur un banc incliné, une barre légère devant les épaules.
+    - Soulevez la barre en gardant la poitrine sur le banc.
+    - Poussez la barre devant vous, dans l'axe du corps.
+    - Ramenez-la lentement.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arm-stops-short, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: anti-gravity-press
+  seconds: 3.6
+  angles:
+    shoulder: [50, 170]
+    elbow: [20, 160]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

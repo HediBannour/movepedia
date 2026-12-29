@@ -1,0 +1,56 @@
+id: mv-1861
+slug: sphinx-push-up
+name: {en: Sphinx Push-Up, fr: Pompe du sphinx}
+aliases:
+  en: [Forearm-to-Straight-Arm Push-Up, Tricep Extension Push-Up]
+  fr: [Pompe avant-bras au sol]
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rest on your forearms and toes, hands flat on the floor, elbows a little in front of your shoulders.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Press your palms into the floor and straighten both elbows together.
+    - Bend your elbows slowly until your forearms touch the floor again.
+  fr:
+    - En appui sur les avant-bras et les orteils, mains à plat, coudes un peu en avant des épaules.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Appuyez les paumes dans le sol et tendez les deux coudes ensemble.
+    - Pliez lentement les coudes jusqu'à reposer les avant-bras.
+breathing: lower
+cautions: [elbow]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: elbows-flare-out, form: flare}
+easier: [push-up]
+harder: []
+animation:
+  file: sphinx-push-up
+  seconds: 3.2
+  angles:
+    shoulder: [90, 105]
+    elbow: [5, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

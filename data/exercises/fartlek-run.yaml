@@ -1,0 +1,60 @@
+id: mv-1083
+slug: fartlek-run
+name: {en: Fartlek, fr: Fartlek}
+aliases:
+  en: [Speed Play Run]
+  fr: [Course par jeux d'allure]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Warm up with an easy run.
+    - Choose a landmark and run faster up to it.
+    - Slow down until you can breathe easily.
+    - Repeat as you like, and finish with an easy run.
+  fr:
+    - Échauffez-vous en courant doucement.
+    - Choisissez un repère et accélérez jusqu'à lui.
+    - Ralentissez jusqu'à respirer facilement.
+    - Recommencez selon l'envie, et terminez en douceur.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: steps-are-too-long, form: long}
+  - {id: torso-leans-back, form: back}
+easier: [strides]
+harder: [running-intervals]
+animation:
+  file: fartlek-run
+  seconds: 5.4
+  angles:
+    knee: [15, 130]
+    hip: [-15, 85]
+    ankle: [-15, 60]
+    shoulder: [10, 60]
+    elbow: [80, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

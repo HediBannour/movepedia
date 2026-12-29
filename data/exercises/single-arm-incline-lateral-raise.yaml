@@ -1,0 +1,60 @@
+id: mv-0297
+slug: single-arm-incline-lateral-raise
+name: {en: Single-Arm Incline Lateral Raise, fr: "Élévation latérale sur banc incliné, un bras"}
+aliases:
+  en:
+    - Side-Lying Incline Lateral Raise
+    - Incline Bench One-Arm Lateral Raise
+    - One-Arm Incline Dumbbell Raise
+    - Single-Arm Incline Dumbbell Lateral Raise
+  fr: []
+pattern: shoulder_raise
+position: side
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell, incline_bench]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lean your side on an inclined bench and hold a light dumbbell in the upper hand.
+    - Bend your elbow slightly.
+    - Lift your arm until it points up.
+    - Lower slowly. Change sides.
+  fr:
+    - Appuyez le flanc sur un banc incliné et tenez un haltère léger dans la main du dessus.
+    - Pliez légèrement le coude.
+    - Levez le bras jusqu'à la verticale.
+    - Redescendez lentement. Changez de côté.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: arm-goes-past-the-vertical, form: high}
+  - {id: elbow-bends-too-much, form: bent}
+easier: []
+harder: []
+animation:
+  file: single-arm-incline-lateral-raise
+  seconds: 3.2
+  angles:
+    shoulder: [10, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

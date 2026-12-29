@@ -1,0 +1,54 @@
+id: mv-0727
+slug: legs-up-the-wall
+name: {en: Legs up the Wall, fr: Jambes en l'air contre un mur}
+aliases:
+  en: [Viparita Karani]
+  fr: [Viparita Karani, Jambes au mur]
+pattern: stretch
+position: supine
+level: beginner
+goals: [recovery]
+practices: [yoga]
+equipment: [mat, wall]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit sideways against a wall, then swing your legs up as you lie down.
+    - Move your hips as close to the wall as is comfortable.
+    - Rest your legs on the wall and your arms on the floor.
+    - Breathe slowly for a few minutes.
+  fr:
+    - Asseyez-vous de côté contre un mur, puis montez les jambes en vous allongeant.
+    - Approchez les fesses du mur autant que c'est confortable.
+    - Reposez les jambes contre le mur et les bras au sol.
+    - Respirez lentement quelques minutes.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: knees-bend, form: hips}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: [supported-shoulder-stand]
+animation:
+  file: legs-up-the-wall
+  seconds: 6.4
+  angles:
+    knee: [5, 110]
+    hip: [95, 145]
+    ankle: [-25, 0]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,60 @@
+id: mv-1672
+slug: backward-bear-crawl
+name: {en: Backward Bear Crawl, fr: Marche de l'ours à reculons}
+aliases:
+  en: [Reverse Bear Crawl, Bear Crawl Backward]
+  fr: [Ours à reculons]
+pattern: locomotion
+position: quadruped
+level: intermediate
+goals: [conditioning, endurance, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: core, role: primary}
+  - {id: quads, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Start on your hands and toes with your knees bent, just above the floor.
+    - Move one foot and the opposite hand back at the same time.
+    - Take small steps, keep your back flat and push the floor away with your hands.
+    - Keep your knees low and check that the way is clear behind you.
+  fr:
+    - En appui sur les mains et les orteils, genoux pliés juste au-dessus du sol.
+    - Reculez un pied et la main opposée en même temps.
+    - Faites de petits pas, dos plat, et repoussez le sol avec les mains.
+    - Gardez les genoux bas et vérifiez que le passage est libre derrière vous.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: hips-rise-above-the-shoulders, form: high}
+  - {id: hips-rock-from-side-to-side, form: sway}
+  - {id: lower-back-arches, form: sag}
+easier: []
+harder: []
+animation:
+  file: backward-bear-crawl
+  seconds: 1.9
+  angles:
+    knee: [80, 130]
+    hip: [65, 115]
+    ankle: [40, 55]
+    shoulder: [55, 95]
+    elbow: [5, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

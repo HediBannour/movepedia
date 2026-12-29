@@ -1,0 +1,60 @@
+id: mv-0551
+slug: timed-side-hop-test
+name: {en: Timed Side Hop Test, fr: Test de sauts latéraux chronométrés}
+aliases:
+  en: [Lateral Side-Hop Test, Timed Lateral Hop Test]
+  fr: []
+pattern: mobility
+position: standing
+level: intermediate
+goals: [mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Two strips of tape lie on the floor, 40 centimetres apart. Stand on one leg outside one of them, hands behind your back.
+    - Jump sideways over both strips, then back, as many times as you can in 30 seconds.
+    - Bend your knee as you land and keep it in line with your toes.
+    - A jump that touches the tape does not count.
+    - A professional compares the two legs, often after a knee injury. Do not do this test alone.
+  fr:
+    - Deux bandes adhésives sont posées au sol, à 40 centimètres l'une de l'autre. Placez-vous sur une jambe à l'extérieur de l'une d'elles, mains dans le dos.
+    - Sautez sur le côté par-dessus les deux bandes, puis revenez, autant de fois que possible en 30 secondes.
+    - Pliez le genou à la réception et gardez-le dans l'axe des orteils.
+    - Un saut qui touche une bande ne compte pas.
+    - Un professionnel compare les deux jambes, souvent après une blessure au genou. Ne faites pas ce test seul.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: timed-side-hop-test
+  seconds: 1.3
+  angles:
+    knee: [45, 60]
+    ankle: [-5, 30]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: [test]
+audience: []
+reviews: []
+translations: {fr: machine}

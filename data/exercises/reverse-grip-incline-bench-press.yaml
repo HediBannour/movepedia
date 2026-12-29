@@ -1,0 +1,55 @@
+id: mv-1837
+slug: reverse-grip-incline-bench-press
+name: {en: Reverse-Grip Incline Bench Press, fr: "Développé incliné, prise inversée"}
+aliases:
+  en: [Incline Reverse-Grip Bench Press, Underhand Incline Bench Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: advanced
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, incline_bench, rack]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the bench at about 30 degrees and lie back with your feet flat and your shoulder blades pulled together. Hold the bar with your palms facing your head, thumbs wrapped around it.
+    - Lift the bar out and bring it above your shoulders, arms straight.
+    - Lower it slowly to your chest, elbows close to your sides.
+    - Push it back up until your arms are straight.
+  fr:
+    - Réglez le banc à environ 30 degrés et allongez-vous, pieds à plat, omoplates serrées. Tenez la barre paumes vers la tête, pouces bien enroulés autour.
+    - Décrochez la barre et amenez-la au-dessus des épaules, bras tendus.
+    - Descendez-la lentement vers la poitrine, coudes près du corps.
+    - Repoussez-la jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: [barbell-incline-bench-press]
+harder: []
+animation:
+  file: reverse-grip-incline-bench-press
+  seconds: 3.6
+  angles:
+    shoulder: [5, 80]
+    elbow: [20, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

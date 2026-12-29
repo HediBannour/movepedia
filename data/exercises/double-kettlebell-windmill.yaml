@@ -1,0 +1,62 @@
+id: mv-1738
+slug: double-kettlebell-windmill
+name: {en: Double Kettlebell Windmill, fr: Moulin à deux kettlebells}
+aliases:
+  en: [Double KB Windmill, Two-Kettlebell Windmill]
+  fr: [Windmill à deux kettlebells]
+pattern: hinge
+position: standing
+level: advanced
+goals: [mobility, strength, balance]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+  - {id: core, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - "Stand with your feet apart and turned away from the top arm: one kettlebell overhead, the other hanging in front of your front leg."
+    - Look at the top weight and push your hip out under it.
+    - Let the lower kettlebell go down along the front leg, back flat.
+    - Rise by the same path. Do all your repetitions, then change sides.
+  fr:
+    - "Debout, pieds écartés et tournés à l'opposé du bras levé : un kettlebell au-dessus de la tête, l'autre qui pend devant la jambe avant."
+    - Regardez la charge du haut et sortez la hanche dessous.
+    - Laissez descendre le kettlebell du bas le long de la jambe avant, dos plat.
+    - Remontez par le même chemin. Faites toutes vos répétitions, puis changez de côté.
+breathing: lower
+cautions: [technique, overhead]
+mistakes:
+  - {id: squatting-instead-of-hinging, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: rushing-the-reps, form: tempo}
+easier: [kettlebell-windmill]
+harder: []
+animation:
+  file: double-kettlebell-windmill
+  seconds: 5.2
+  angles:
+    knee: [5, 20]
+    hip: [-5, 80]
+    hip_side: [15, 70]
+    ankle: [-20, 0]
+    shoulder: [125, 180]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

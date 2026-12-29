@@ -1,0 +1,59 @@
+id: mv-0566
+slug: suspension-inverted-row
+name: {en: Suspension Inverted Row, fr: Tirage horizontal aux sangles}
+aliases:
+  en: [Suspension Strap Inverted Row, Suspension Supine Body Row, Suspended Inverted Row]
+  fr: []
+pattern: horizontal_pull
+position: hanging
+level: intermediate
+goals: [strength, muscle, posture]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the handles and lean back under the anchor, arms straight, heels on the floor.
+    - Make one straight line from your heels to your head.
+    - Pull your chest up between your hands and squeeze your shoulder blades.
+    - Lower slowly.
+  fr:
+    - Tenez les poignées et placez-vous sous l'ancrage, bras tendus, talons au sol.
+    - Formez une ligne droite des talons à la tête.
+    - Tirez la poitrine entre les mains et serrez les omoplates.
+    - Redescendez lentement.
+breathing: lift
+cautions: [anchor, strap]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: elbows-stop-too-early, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [inverted-row]
+harder: []
+animation:
+  file: suspension-inverted-row
+  seconds: 3.2
+  angles:
+    shoulder: [35, 80]
+    elbow: [20, 135]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,55 @@
+id: mv-0706
+slug: three-legged-dog
+name: {en: Three-Legged Dog, fr: "Chien tête en bas, une jambe levée"}
+aliases:
+  en: [Eka Pada Adho Mukha Svanasana]
+  fr: [Eka Pada Adho Mukha Svanasana, Chien à trois pattes]
+pattern: stretch
+position: support
+level: beginner
+goals: [mobility, strength]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lats, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Start in Downward-Facing Dog.
+    - Keep both hands pressed into the floor.
+    - Lift one leg behind you, in line with your back.
+    - Keep your hips level and breathe. Change legs.
+  fr:
+    - Partez du chien tête en bas.
+    - Gardez les deux mains appuyées dans le sol.
+    - Levez une jambe derrière vous, dans l'axe du dos.
+    - Gardez le bassin horizontal et respirez. Changez de jambe.
+breathing: calm
+cautions: [wrist]
+mistakes:
+  - {id: hips-roll-open, form: open}
+  - {id: not-far-enough-hips, form: half}
+easier: [downward-facing-dog]
+harder: []
+animation:
+  file: three-legged-dog
+  seconds: 6.4
+  angles:
+    hip: [0, 90]
+    ankle: [-20, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

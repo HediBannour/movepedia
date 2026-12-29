@@ -1,0 +1,55 @@
+id: mv-0248
+slug: parallel-bar-support-hold
+name: {en: Parallel Bar Support Hold, fr: Appui tenu aux barres parallèles}
+aliases:
+  en: [Dip Bar Support Hold, Straight-Arm Parallel Bar Hold]
+  fr: []
+pattern: vertical_push
+position: support
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [dip_bars]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hold yourself up on the bars with straight arms.
+    - Push your shoulders down, away from your ears.
+    - Keep your body still and tight, legs together.
+    - Hold, then step down under control.
+  fr:
+    - Tenez-vous sur les barres, bras tendus.
+    - Poussez les épaules vers le bas, loin des oreilles.
+    - Gardez le corps immobile et gainé, jambes jointes.
+    - Tenez, puis redescendez en contrôlant.
+breathing: hold
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: upper-back-slouches, form: slouch}
+easier: []
+harder: [parallel-bar-dips, ring-support-hold]
+animation:
+  file: parallel-bar-support-hold
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

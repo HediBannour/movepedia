@@ -1,0 +1,63 @@
+id: mv-1057
+slug: medicine-ball-rotational-throw
+name: {en: Medicine Ball Rotational Throw, fr: Lancer en rotation contre un mur}
+aliases:
+  en: [Side Throw, Rotational Wall Throw]
+  fr: [Lancer latéral]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: []
+equipment: [medicine_ball, wall]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand sideways to a solid wall with the ball at your back hip.
+    - Load your back leg.
+    - Turn your hips, then your chest, and throw the ball at the wall.
+    - Catch it with soft arms and go back to the start. Change sides after your set.
+  fr:
+    - De profil par rapport à un mur solide, ballon près de la hanche arrière.
+    - Chargez la jambe arrière.
+    - Tournez le bassin, puis la poitrine, et lancez le ballon contre le mur.
+    - Rattrapez-le bras souples et revenez au départ. Changez de côté après la série.
+breathing: sharp
+cautions: [space]
+mistakes:
+  - {id: throwing-with-the-arms-only, form: arms}
+  - {id: speed-without-control, form: tempo}
+  - {id: hips-do-not-turn}
+  - {id: back-rounds}
+easier: [medicine-ball-side-slam]
+harder: []
+animation:
+  file: medicine-ball-rotational-throw
+  seconds: 2.4
+  angles:
+    knee: [35, 55]
+    hip: [5, 55]
+    hip_side: [0, 40]
+    ankle: [0, 25]
+    shoulder: [5, 40]
+    elbow: [15, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

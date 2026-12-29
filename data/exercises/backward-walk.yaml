@@ -1,0 +1,59 @@
+id: mv-1225
+slug: backward-walk
+name: {en: Backward Walking, fr: Marche à reculons}
+aliases:
+  en: [Retro Walking]
+  fr: [Marche arrière]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, coordination, daily]
+practices: []
+equipment: [wall]
+muscles:
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: tibialis, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Choose a clear corridor and keep one hand near the wall.
+    - Step back, toes first, then the heel.
+    - Take short steps and stand tall.
+    - Look over your shoulder now and then.
+  fr:
+    - Choisissez un couloir dégagé, une main près du mur.
+    - Reculez en posant les orteils, puis le talon.
+    - Faites de petits pas, bien droit.
+    - Regardez de temps en temps par-dessus l'épaule.
+breathing: rhythm
+cautions: [balance, space]
+mistakes:
+  - {id: torso-leans-forward, form: forward}
+  - {id: steps-are-too-long, form: long}
+  - {id: looking-at-the-feet, form: neck}
+easier: []
+harder: []
+animation:
+  file: backward-walk
+  seconds: 1.5
+  angles:
+    knee: [5, 60]
+    hip: [-20, 40]
+    ankle: [-10, 25]
+    elbow: [5, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

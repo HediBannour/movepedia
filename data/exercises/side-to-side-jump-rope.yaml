@@ -1,0 +1,59 @@
+id: mv-1542
+slug: side-to-side-jump-rope
+name: {en: Side-to-Side Jump Rope, fr: Corde à sauter de droite à gauche}
+aliases:
+  en: [Ski Jump Rope, Skier Jump Rope, Lateral Jump Rope]
+  fr: [Le skieur à la corde]
+pattern: jump
+position: standing
+level: beginner
+goals: [conditioning, coordination]
+practices: []
+equipment: [jump_rope]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall with your feet hip-width apart. Turn the rope with your wrists, elbows close to your sides.
+    - Jump with your feet together, a small step to one side at each turn, then back to the other.
+    - Spend as little time as possible on the floor.
+    - Keep your shoulders facing forward.
+  fr:
+    - Debout, pieds à largeur de hanches. Faites tourner la corde avec les poignets, coudes près du corps.
+    - Sautez pieds joints, en vous décalant d'un petit pas d'un côté puis de l'autre à chaque tour.
+    - Restez le moins longtemps possible au sol.
+    - Gardez les épaules face à l'avant.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: torso-leans-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: side-to-side-jump-rope
+  seconds: 1.2
+  angles:
+    knee: [5, 35]
+    hip: [-5, 15]
+    ankle: [-25, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

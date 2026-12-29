@@ -1,0 +1,58 @@
+id: mv-0695
+slug: high-lunge
+name: {en: High Lunge, fr: Fente haute}
+aliases:
+  en: [Crescent Lunge, Ashta Chandrasana]
+  fr: [Fente du croissant de lune]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, balance]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Take a long step forward and stay on the ball of your back foot.
+    - Bend the front knee above the ankle.
+    - Raise your arms and keep your trunk upright.
+    - Push the back heel away and breathe. Change sides.
+  fr:
+    - Faites un grand pas en avant, arrière sur l'avant du pied.
+    - Pliez le genou avant au-dessus de la cheville.
+    - Levez les bras et gardez le buste droit.
+    - Poussez le talon arrière et respirez. Changez de côté.
+breathing: hold
+cautions: [knee, balance]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: not-deep-enough, form: half}
+easier: [low-lunge]
+harder: []
+animation:
+  file: high-lunge
+  seconds: 6.4
+  angles:
+    knee: [30, 85]
+    hip: [50, 80]
+    ankle: [5, 35]
+    shoulder: [15, 175]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

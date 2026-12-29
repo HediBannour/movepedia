@@ -1,0 +1,56 @@
+id: mv-0513
+slug: dumbbell-side-bend
+name: {en: Dumbbell Side Bend, fr: Flexion latérale avec haltère}
+aliases:
+  en: [Standing Dumbbell Side Bend, DB Side Bend, Oblique Side Bend with Dumbbell, Two-Dumbbell Side Bend]
+  fr: [Obliques haltère]
+pattern: lateral_trunk
+position: standing
+level: beginner
+goals: [strength]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with a dumbbell in one hand, the other hand behind your head.
+    - Bend slowly sideways towards the weight.
+    - Rise until you are upright.
+    - Do not lean forward. Change sides.
+  fr:
+    - Debout, bien droit, un haltère dans une main, l'autre main derrière la tête.
+    - Penchez-vous lentement sur le côté de la charge.
+    - Remontez jusqu'à la verticale.
+    - Ne vous penchez pas en avant. Changez de côté.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: bending-forward-as-well, form: lean}
+  - {id: trunk-twists, form: twist}
+easier: []
+harder: []
+animation:
+  file: dumbbell-side-bend
+  seconds: 3.4
+  angles:
+    shoulder: [5, 20]
+    spine: [0, 20]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

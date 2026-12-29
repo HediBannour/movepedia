@@ -1,0 +1,57 @@
+id: mv-0866
+slug: lunge-pulses
+name: {en: Lunge Pulses, fr: Petites fentes en bas}
+aliases:
+  en: [Pulse Lunge, Split Squat Pulses]
+  fr: [Fentes pulsées]
+pattern: lunge
+position: standing
+level: beginner
+goals: [endurance, muscle]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Take a long step and lower into a lunge.
+    - Rise only a few centimetres.
+    - Go down again and keep pulsing.
+    - Keep your front foot flat and your trunk upright. Change legs.
+  fr:
+    - Faites un grand pas et descendez en fente.
+    - Remontez de quelques centimètres seulement.
+    - Redescendez et continuez ces petits mouvements.
+    - Gardez le pied avant à plat et le buste droit. Changez de jambe.
+breathing: rhythm
+cautions: [knee]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+easier: [split-squat-isometric-hold]
+harder: [jumping-lunges]
+animation:
+  file: lunge-pulses
+  seconds: 1.5
+  angles:
+    knee: [80, 100]
+    hip: [65, 85]
+    ankle: [25, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

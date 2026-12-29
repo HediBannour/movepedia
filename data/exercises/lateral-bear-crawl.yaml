@@ -1,0 +1,61 @@
+id: mv-1673
+slug: lateral-bear-crawl
+name: {en: Lateral Bear Crawl, fr: Marche de l'ours de côté}
+aliases:
+  en: [Sideways Bear Crawl, Side Bear Crawl]
+  fr: [Ours de côté]
+pattern: locomotion
+position: quadruped
+level: intermediate
+goals: [conditioning, endurance, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: core, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: quads, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Start on your hands and toes with your knees bent, just above the floor.
+    - Step to the side with one hand and the opposite foot at the same time.
+    - Bring the other hand and foot closer without crossing them.
+    - Keep your back flat and your knees low. Change direction halfway.
+  fr:
+    - En appui sur les mains et les orteils, genoux pliés juste au-dessus du sol.
+    - Faites un pas de côté avec une main et le pied opposé en même temps.
+    - Rapprochez l'autre main et l'autre pied sans les croiser.
+    - Gardez le dos plat et les genoux bas. Changez de sens à mi-parcours.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: hips-rise-above-the-shoulders, form: high}
+  - {id: lower-back-arches, form: sag}
+  - {id: hands-cross, form: cross}
+easier: []
+harder: []
+animation:
+  file: lateral-bear-crawl
+  seconds: 1.9
+  angles:
+    knee: [100, 115]
+    hip_side: [0, 35]
+    ankle: [40, 55]
+    shoulder: [60, 80]
+    elbow: [5, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

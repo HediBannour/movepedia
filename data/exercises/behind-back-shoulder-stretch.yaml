@@ -1,0 +1,58 @@
+id: mv-1171
+slug: behind-back-shoulder-stretch
+name: {en: Towel Behind-the-Back Stretch, fr: Étirement de l'épaule avec serviette dans le dos}
+aliases:
+  en: [Towel Shoulder Stretch, Back Scratch Stretch]
+  fr: [Serviette dans le dos]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [towel]
+muscles:
+  - {id: rotator_cuff, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Hold a towel behind your head with one hand and let it hang down your back.
+    - Take the lower end with the other hand.
+    - Pull gently up, then gently down.
+    - Change hands.
+  fr:
+    - Tenez une serviette derrière la tête d'une main et laissez-la pendre dans le dos.
+    - Attrapez l'autre bout avec la seconde main.
+    - Tirez doucement vers le haut, puis vers le bas.
+    - Changez de main.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: head-pushes-forward, form: neck}
+  - {id: lower-back-arches, form: arch}
+  - {id: upper-back-slouches}
+  - {id: forcing-until-it-hurts}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: behind-back-shoulder-stretch
+  seconds: 6.4
+  angles:
+    elbow: [80, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

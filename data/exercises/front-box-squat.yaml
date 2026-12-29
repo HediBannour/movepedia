@@ -1,0 +1,59 @@
+id: mv-1479
+slug: front-box-squat
+name: {en: Front Box Squat, fr: Squat avant sur caisse}
+aliases:
+  en: [Front Squat to Box, Box Front Squat]
+  fr: [Front squat sur caisse]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, daily]
+practices: []
+equipment: [barbell, rack, box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand in front of a box or a bench, feet shoulder-width apart. Rest the barbell on the front of your shoulders, elbows high.
+    - Push your hips back and sit down slowly until you touch the box.
+    - Stay tight for a moment; do not drop or bounce.
+    - Push through your heels and stand up.
+  fr:
+    - Debout devant une caisse ou un banc, pieds à largeur d'épaules. Posez la barre sur l'avant des épaules, coudes hauts.
+    - Reculez les hanches et asseyez-vous lentement jusqu'à toucher la caisse.
+    - Gardez le corps gainé un instant, sans vous laisser tomber ni rebondir.
+    - Poussez dans les talons et relevez-vous.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: stopping-above-the-box, form: half}
+easier: []
+harder: []
+animation:
+  file: front-box-squat
+  seconds: 4.5
+  angles:
+    knee: [5, 110]
+    hip: [5, 105]
+    hip_side: [5, 20]
+    ankle: [5, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

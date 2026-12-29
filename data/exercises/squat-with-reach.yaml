@@ -1,0 +1,62 @@
+id: mv-1192
+slug: squat-with-reach
+name: {en: Deep Squat with Reach, fr: Accroupi avec bras levé}
+aliases:
+  en: [Squat to Thoracic Rotation, Squat and Reach]
+  fr: [Squat profond et rotation]
+pattern: mobility
+position: standing
+level: intermediate
+goals: [mobility, warmup]
+practices: []
+equipment: [none]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: adductors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Go down into a deep squat and place one hand on the floor between your feet.
+    - Turn your chest and raise the other arm to the ceiling.
+    - Follow your hand with your eyes.
+    - Come back and change sides.
+  fr:
+    - Descendez en position accroupie profonde, une main au sol entre les pieds.
+    - Tournez la poitrine et levez l'autre bras vers le plafond.
+    - Suivez la main du regard.
+    - Revenez et changez de côté.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+  - {id: only-the-arms-move, form: arms}
+  - {id: rushing-the-reps}
+easier: [deep-squat-hold]
+harder: []
+animation:
+  file: squat-with-reach
+  seconds: 6
+  angles:
+    knee: [5, 120]
+    hip: [0, 155]
+    hip_side: [10, 25]
+    ankle: [5, 30]
+    shoulder: [15, 100]
+    elbow: [20, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

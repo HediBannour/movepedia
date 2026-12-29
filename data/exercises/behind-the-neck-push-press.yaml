@@ -1,0 +1,61 @@
+id: mv-0924
+slug: behind-the-neck-push-press
+name: {en: Behind-the-Neck Push Press, fr: Développé avec élan nuque}
+aliases:
+  en: [Snatch-Grip Push Press, Push Press from Behind the Neck]
+  fr: [Push press nuque]
+pattern: vertical_push
+position: standing
+level: advanced
+goals: [strength, power]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rest the bar on your upper back with a wide grip.
+    - Dip a little by bending your knees, with a straight back.
+    - Push up hard with your legs, then straighten your arms.
+    - Lower the bar softly onto your upper back, knees bent.
+  fr:
+    - Posez la barre sur le haut du dos, prise large.
+    - Fléchissez légèrement les genoux, dos droit.
+    - Poussez fort avec les jambes, puis tendez les bras.
+    - Ramenez la barre en douceur sur le haut du dos, genoux souples.
+breathing: brace
+cautions: [technique, overhead, shoulder]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: speed-without-control, form: tempo}
+  - {id: head-pushes-forward}
+easier: []
+harder: []
+animation:
+  file: behind-the-neck-push-press
+  seconds: 3.4
+  angles:
+    knee: [5, 65]
+    hip: [-5, 25]
+    ankle: [10, 35]
+    shoulder: [30, 145]
+    elbow: [15, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

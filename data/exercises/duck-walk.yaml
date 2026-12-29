@@ -1,0 +1,61 @@
+id: mv-1028
+slug: duck-walk
+name: {en: Duck Walk, fr: Marche du canard}
+aliases:
+  en: [Squat Walk]
+  fr: [Marche accroupie]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [strength, mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: core, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit into a deep squat with your chest up.
+    - Take small steps forward without standing up.
+    - Keep your knees over your toes.
+    - Stop at once if your knees complain.
+  fr:
+    - Descendez en squat profond, poitrine haute.
+    - Avancez à petits pas sans vous relever.
+    - Gardez les genoux au-dessus des orteils.
+    - Arrêtez-vous dès que les genoux protestent.
+breathing: rhythm
+cautions: [knee]
+mistakes:
+  - {id: standing-too-tall, form: rise}
+  - {id: back-rounds, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: steps-too-quick}
+easier: []
+harder: []
+animation:
+  file: duck-walk
+  seconds: 2
+  angles:
+    knee: [130, 150]
+    hip: [45, 115]
+    hip_side: [20, 35]
+    ankle: [20, 60]
+    elbow: [20, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

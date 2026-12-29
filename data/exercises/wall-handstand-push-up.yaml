@@ -1,0 +1,56 @@
+id: mv-0804
+slug: wall-handstand-push-up
+name: {en: Wall Handstand Push-Up, fr: Pompe en équilibre contre un mur}
+aliases:
+  en: [Handstand Push-Up, HSPU]
+  fr: [Pompe en ATR]
+pattern: vertical_push
+position: support
+level: advanced
+goals: [strength, muscle]
+practices: [calisthenics]
+equipment: [mat, wall]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: traps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kick up to a handstand with your heels on a wall.
+    - Bend your elbows and lower your head slowly towards the mat, a little in front of your hands.
+    - Touch the mat lightly.
+    - Push up until your arms are straight.
+  fr:
+    - Montez en équilibre, talons contre un mur.
+    - Pliez les coudes et descendez lentement la tête vers le tapis, un peu devant les mains.
+    - Effleurez le tapis.
+    - Poussez jusqu'à tendre les bras.
+breathing: lower
+cautions: [hard, headfloor]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [handstand-shoulder-shrugs, pike-push-up]
+harder: [freestanding-handstand-push-up]
+animation:
+  file: wall-handstand-push-up
+  seconds: 3.6
+  angles:
+    shoulder: [115, 165]
+    elbow: [5, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-1882
+slug: kettlebell-arnold-press
+name: {en: Kettlebell Arnold Press, fr: Développé Arnold avec kettlebells}
+aliases:
+  en: [KB Arnold Press, Double Kettlebell Arnold Press]
+  fr: []
+pattern: vertical_push
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart, a kettlebell in each hand at shoulder height, palms facing you.
+    - Tighten your belly and buttocks.
+    - Push the weights up while turning your palms forward, until your arms are straight.
+    - Lower them slowly, turning your palms back towards you.
+  fr:
+    - Debout, pieds à largeur de hanches, un kettlebell dans chaque main à hauteur d'épaules, paumes vers vous.
+    - Serrez le ventre et les fessiers.
+    - Poussez les charges vers le haut en tournant les paumes vers l'avant, jusqu'à tendre les bras.
+    - Redescendez lentement en ramenant les paumes vers vous.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: weight-drifts-forward, form: front}
+easier: []
+harder: []
+animation:
+  file: kettlebell-arnold-press
+  seconds: 3.8
+  angles:
+    shoulder: [20, 170]
+    elbow: [25, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

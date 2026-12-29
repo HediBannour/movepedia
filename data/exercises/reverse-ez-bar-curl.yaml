@@ -1,0 +1,54 @@
+id: mv-1928
+slug: reverse-ez-bar-curl
+name: {en: Reverse EZ Bar Curl, fr: "Flexion des bras à la barre EZ, prise inversée"}
+aliases:
+  en: [EZ Bar Reverse Curl, Reverse-Grip EZ Bar Curl]
+  fr: [Curl inversé barre EZ]
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [ez_bar]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall and hold the EZ bar on its angled parts in front of your thighs, palms facing you.
+    - Keep your elbows beside your body.
+    - Curl the bar towards your shoulders, wrists straight.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Debout, tenez la barre EZ par ses parties coudées devant les cuisses, paumes vers vous.
+    - Gardez les coudes le long du corps.
+    - Montez la barre vers les épaules, poignets droits.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [elbow]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: elbows-drift-forward, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+easier: []
+harder: []
+animation:
+  file: reverse-ez-bar-curl
+  seconds: 3.2
+  angles:
+    shoulder: [5, 20]
+    elbow: [10, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

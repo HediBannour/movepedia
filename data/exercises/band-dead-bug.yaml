@@ -1,0 +1,56 @@
+id: mv-1131
+slug: band-dead-bug
+name: {en: Band Dead Bug, fr: Dead bug à l'élastique}
+aliases:
+  en: [Dead Bug with Band Pull]
+  fr: [Insecte mort à l'élastique]
+pattern: trunk_stability
+position: supine
+level: intermediate
+goals: [strength, posture]
+practices: []
+equipment: [band, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: lats, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Fix a band behind your head, lie down and pull it above your chest with straight arms.
+    - Lift your knees above your hips.
+    - Stretch one leg out just above the floor.
+    - Bring it back and change sides, back flat.
+  fr:
+    - Fixez un élastique derrière la tête, allongez-vous et tirez-le au-dessus de la poitrine, bras tendus.
+    - Montez les genoux au-dessus des hanches.
+    - Tendez une jambe juste au-dessus du sol.
+    - Ramenez-la et changez de côté, dos plaqué.
+breathing: lower
+cautions: [band, lowback]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: elbows-bend}
+easier: []
+harder: []
+animation:
+  file: band-dead-bug
+  seconds: 5
+  angles:
+    knee: [10, 90]
+    hip: [15, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-1284
+slug: martial-arts-side-kick
+name: {en: Martial Arts Side Kick, fr: Coup de pied de côté}
+aliases:
+  en: [Yoko Geri]
+  fr: [Yoko geri]
+pattern: hip_abduction
+position: standing
+level: intermediate
+goals: [power, balance, coordination]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Turn sideways to your target and lift your knee to your chest.
+    - Turn your standing foot away from the target.
+    - Push the heel straight out to the side.
+    - Pull the knee back before you put the foot down. Practise with each leg.
+  fr:
+    - De profil par rapport à la cible, montez le genou vers la poitrine.
+    - Tournez le pied d'appui à l'opposé de la cible.
+    - Poussez le talon droit sur le côté.
+    - Ramenez le genou avant de reposer le pied. Entraînez-vous avec chaque jambe.
+breathing: sharp
+cautions: [strike, balance]
+mistakes:
+  - {id: standing-foot-does-not-turn, form: pivot}
+  - {id: hands-drop-from-the-face, form: guard}
+  - {id: toes-point-up, form: toes}
+easier: [front-kick]
+harder: [hook-kick]
+animation:
+  file: martial-arts-side-kick
+  seconds: 2.8
+  angles:
+    knee: [5, 125]
+    hip: [0, 95]
+    hip_side: [10, 55]
+    ankle: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

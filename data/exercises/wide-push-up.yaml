@@ -1,0 +1,58 @@
+id: mv-0230
+slug: wide-push-up
+name: {en: Wide Push-Up, fr: Pompe mains écartées}
+aliases:
+  en: [Wide-Hand Push-Up, Hands-Wide Push-Up]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: beginner
+goals: [strength, muscle, endurance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands on the floor, clearly wider than your shoulders, and walk your feet back.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor.
+    - Push the floor away until your arms are straight.
+  fr:
+    - Posez les mains au sol, nettement plus écartées que les épaules, et reculez les pieds.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol.
+    - Repoussez le sol jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [push-up]
+harder: []
+animation:
+  file: wide-push-up
+  seconds: 3
+  angles:
+    ankle: [15, 30]
+    elbow: [5, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,54 @@
+id: mv-1194
+slug: standing-trunk-rotations
+name: {en: Standing Trunk Rotations, fr: Rotations du buste debout}
+aliases:
+  en: [Standing Torso Twists]
+  fr: [Torsions debout]
+pattern: mobility
+position: standing
+level: beginner
+goals: [warmup, mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart, knees soft.
+    - Turn your chest to one side and let your arms follow.
+    - Let the opposite heel lift a little.
+    - Go to the other side without jerking.
+  fr:
+    - Debout, pieds à la largeur des hanches, genoux souples.
+    - Tournez la poitrine d'un côté et laissez suivre les bras.
+    - Laissez le talon opposé se soulever un peu.
+    - Passez de l'autre côté sans à-coup.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: only-the-arms-move, form: arms}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: standing-trunk-rotations
+  seconds: 2.6
+  angles:
+    knee: [25, 45]
+    shoulder: [40, 75]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

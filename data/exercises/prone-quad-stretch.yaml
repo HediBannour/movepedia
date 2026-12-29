@@ -1,0 +1,54 @@
+id: mv-1626
+slug: prone-quad-stretch
+name: {en: Prone Quad Stretch, fr: Étirement du quadriceps à plat ventre}
+aliases:
+  en: [Prone Quadriceps Stretch, Lying Prone Quad Stretch]
+  fr: [Étirement de la cuisse à plat ventre]
+pattern: stretch
+position: prone
+level: beginner
+goals: [mobility, recovery]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your stomach, one arm folded in front of you.
+    - Bend the other knee and hold the ankle with the hand on that side.
+    - Bring the heel towards your buttock.
+    - Keep both hips on the floor and your knees close together. Change sides.
+  fr:
+    - À plat ventre, un bras plié devant vous.
+    - Pliez le genou de l'autre côté et tenez la cheville avec la main du même côté.
+    - Amenez le talon vers la fesse.
+    - Gardez les deux hanches au sol et les genoux rapprochés. Changez de côté.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: hip-lifts-off-the-floor, form: lift}
+  - {id: knee-drifts-out, form: open}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: prone-quad-stretch
+  seconds: 6.4
+  angles:
+    knee: [145, 165]
+    elbow: [40, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

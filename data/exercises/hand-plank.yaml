@@ -1,0 +1,58 @@
+id: mv-0492
+slug: hand-plank
+name: {en: Hand Plank, fr: Planche bras tendus}
+aliases:
+  en: [High Plank, Straight-Arm Plank, Plank on Hands]
+  fr: [Gainage bras tendus]
+pattern: trunk_stability
+position: plank
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Place your hands under your shoulders, arms straight, feet back.
+    - Make one straight line from your head to your heels.
+    - Push the floor away and tighten your belly.
+    - Hold and keep breathing.
+  fr:
+    - Mains sous les épaules, bras tendus, pieds reculés.
+    - Formez une ligne droite de la tête aux talons.
+    - Repoussez le sol et serrez le ventre.
+    - Tenez en respirant.
+breathing: hold
+cautions: [wrist, hold]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: [front-plank-on-elbows, mountain-climber, planche-lean, plank-jack, plank-shoulder-taps, plank-with-knee-to-elbow, plank-from-elbows-to-hands]
+animation:
+  file: hand-plank
+  seconds: 4
+  angles:
+    elbow: [5, 30]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

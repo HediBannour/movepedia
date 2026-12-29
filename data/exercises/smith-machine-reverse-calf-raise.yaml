@@ -1,0 +1,54 @@
+id: mv-1460
+slug: smith-machine-reverse-calf-raise
+name: {en: Smith Machine Reverse Calf Raise, fr: Relevé de l'avant du pied à la barre guidée}
+aliases:
+  en: [Smith Machine Tibialis Raise, Smith Machine Shin Raise]
+  fr: [Tibial antérieur à la Smith machine]
+pattern: ankle
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [smith_machine, step]
+muscles:
+  - {id: tibialis, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your heels on a step, the front of your feet beyond its edge. Set the guided bar on your upper back and unlock it.
+    - Let your toes sink towards the floor.
+    - Pull the front of your feet up as high as you can, legs straight.
+    - Hold for a moment and lower slowly.
+  fr:
+    - Debout, talons sur une marche, l'avant des pieds dans le vide. Placez la barre guidée sur le haut du dos et déverrouillez-la.
+    - Laissez descendre les orteils vers le sol.
+    - Relevez l'avant des pieds le plus haut possible, jambes tendues.
+    - Marquez un temps et redescendez lentement.
+breathing: lift
+cautions: [balance, machine]
+mistakes:
+  - {id: toes-lift-only-half-of-the-way, form: half}
+  - {id: hips-move-back, form: hips}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: smith-machine-reverse-calf-raise
+  seconds: 2.8
+  angles:
+    knee: [15, 45]
+    hip: [5, 20]
+    ankle: [10, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-0244
+slug: plyometric-push-up-test
+name: {en: Plyometric Push-Up Test, fr: Test de la pompe sautée}
+aliases:
+  en: [Explosive Plyo Push-Up Test, Airborne Hand-Release Plyo Push-Up]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: advanced
+goals: [power, strength]
+practices: []
+equipment: [none]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start at the top of a push-up with a straight body.
+    - Lower your chest under control.
+    - Push so hard that your hands leave the surface.
+    - Land with soft elbows and go straight into the next one.
+  fr:
+    - Partez de la position haute de la pompe, corps droit.
+    - Descendez la poitrine en contrôlant.
+    - Poussez assez fort pour que les mains décollent.
+    - Réceptionnez-vous coudes souples et enchaînez.
+breathing: sharp
+cautions: [wrist, hard]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: plyometric-push-up-test
+  seconds: 2.4
+  angles:
+    ankle: [10, 25]
+    shoulder: [55, 80]
+    elbow: [5, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: [test]
+audience: []
+reviews: []
+translations: {fr: machine}

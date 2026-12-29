@@ -1,0 +1,63 @@
+id: mv-1107
+slug: cross-country-skiing
+name: {en: Cross-Country Skiing, fr: "Ski de fond, pas alternatif"}
+aliases:
+  en: [Nordic Skiing, Classic Diagonal Stride]
+  fr: [Pas alternatif]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: [sports]
+equipment: [sports_gear, poles]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: triceps, role: primary}
+  - {id: lats, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand on the skis with soft ankles and knees.
+    - Push down and back with one foot while the opposite arm pushes on its pole.
+    - Glide on the other ski.
+    - Change sides in a long, easy rhythm.
+  fr:
+    - Debout sur les skis, chevilles et genoux souples.
+    - Poussez un pied vers le bas et l'arrière pendant que le bras opposé pousse sur le bâton.
+    - Glissez sur l'autre ski.
+    - Alternez sur un rythme long et facile.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: knees-stay-locked, form: stiff}
+  - {id: back-rounds, form: back}
+  - {id: eyes-go-to-the-floor, form: neck}
+  - {id: arms-stay-bent-and-still}
+easier: []
+harder: []
+animation:
+  file: cross-country-skiing
+  seconds: 1.7
+  angles:
+    hip: [0, 70]
+    ankle: [10, 35]
+    shoulder: [10, 80]
+    elbow: [5, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

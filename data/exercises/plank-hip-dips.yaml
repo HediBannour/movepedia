@@ -1,0 +1,53 @@
+id: mv-2029
+slug: plank-hip-dips
+name: {en: Plank Hip Dips, fr: Planche avec bascule des hanches}
+aliases:
+  en: [Plank Hip Twist, Hip Dips, Plank Twist]
+  fr: [Hip dips]
+pattern: rotation
+position: plank
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Rest on your forearms and toes, elbows under your shoulders.
+    - Make one straight line from your head to your heels.
+    - Turn your hips to one side and let that hip go down towards the floor.
+    - Come back through the middle and go to the other side. Your shoulders stay still.
+  fr:
+    - En appui sur les avant-bras et les orteils, coudes sous les épaules.
+    - Formez une ligne droite de la tête aux talons.
+    - Tournez les hanches d'un côté et laissez descendre cette hanche vers le sol.
+    - Repassez par le milieu et allez de l'autre côté. Les épaules ne bougent pas.
+breathing: rhythm
+cautions: [hold]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: shoulders-move-with-the-hips, form: roll}
+easier: []
+harder: []
+animation:
+  file: plank-hip-dips
+  seconds: 3.6
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

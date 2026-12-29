@@ -1,0 +1,60 @@
+id: mv-0643
+slug: incline-treadmill-walk
+name: {en: Incline Treadmill Walk, fr: Marche en pente sur tapis roulant}
+aliases:
+  en: [Treadmill Incline Walk, Uphill Treadmill Walk, Incline Walking]
+  fr: []
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, endurance, daily]
+practices: []
+equipment: [treadmill]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall, eyes forward, shoulders relaxed. Raise the slope and do not hang on the bars.
+    - Roll from your heel to your toes at each step.
+    - Swing your arms naturally.
+    - You should still be able to talk.
+  fr:
+    - Tenez-vous droit, regard devant, épaules relâchées. Augmentez la pente sans vous tenir aux barres.
+    - Déroulez le pied du talon aux orteils.
+    - Balancez naturellement les bras.
+    - Vous devez encore pouvoir parler.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: foot-lands-too-far-in-front, form: stride}
+  - {id: upper-back-slouches, form: slouch}
+easier: []
+harder: []
+animation:
+  file: incline-treadmill-walk
+  seconds: 1.1
+  angles:
+    knee: [10, 85]
+    hip: [-5, 50]
+    ankle: [-10, 30]
+    shoulder: [10, 35]
+    elbow: [15, 30]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

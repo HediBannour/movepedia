@@ -1,0 +1,53 @@
+id: mv-1754
+slug: head-harness-neck-extension
+name: {en: Head Harness Neck Extension, fr: Extension du cou avec harnais de tête}
+aliases:
+  en: [Neck Harness Extension, Weighted Neck Extension, Seated Neck Harness Extension]
+  fr: [Harnais de cou]
+pattern: neck
+position: seated
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [bench, plate]
+muscles:
+  - {id: neck, role: primary}
+  - {id: traps, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on the edge of a bench, lean forward with a flat back and put your hands on your knees. A light plate hangs from the harness.
+    - Let your head come down slowly, chin towards your chest.
+    - Lift your head until your neck is in line with your back, no further.
+    - Stay light and slow. Stop at once if you feel dizzy.
+  fr:
+    - Asseyez-vous au bord d'un banc et penchez-vous en avant, dos plat, mains sur les genoux. Un disque léger pend au harnais.
+    - Laissez descendre lentement la tête, menton vers la poitrine.
+    - Relevez la tête jusqu'à aligner le cou et le dos, pas plus.
+    - Prenez léger et allez lentement. Arrêtez aussitôt en cas de vertige.
+breathing: lift
+cautions: [neckcare]
+mistakes:
+  - {id: head-swings, form: jerk}
+  - {id: back-rounds, form: back}
+  - {id: rushing-the-reps, form: tempo}
+easier: [neck-extension]
+harder: []
+animation:
+  file: head-harness-neck-extension
+  seconds: 3.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

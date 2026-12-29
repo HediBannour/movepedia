@@ -1,0 +1,58 @@
+id: mv-0886
+slug: archer-pull-up
+name: {en: Archer Pull-Up, fr: Traction de l'archer}
+aliases:
+  en: [Archer Pull-Ups, Side-to-Side Pull-Up]
+  fr: [Traction archer]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from a bar with a wide grip.
+    - Pull yourself towards one hand while the other arm straightens.
+    - Bring your chin above the bar.
+    - Lower slowly and change sides.
+  fr:
+    - Suspendez-vous à une barre, prise large.
+    - Tirez-vous vers une main pendant que l'autre bras se tend.
+    - Amenez le menton au-dessus de la barre.
+    - Redescendez lentement et changez de côté.
+breathing: lift
+cautions: [hang, hard]
+mistakes:
+  - {id: legs-kick-to-help, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: chin-stays-below-the-bar, form: half}
+easier: [wide-grip-pull-up]
+harder: [typewriter-pull-up]
+animation:
+  file: archer-pull-up
+  seconds: 6
+  angles:
+    shoulder: [80, 140]
+    elbow: [5, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

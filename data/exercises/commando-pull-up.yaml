@@ -1,0 +1,61 @@
+id: mv-0994
+slug: commando-pull-up
+name: {en: Commando Pull-Up, fr: Traction commando}
+aliases:
+  en: [Side-On Pull-Up, Parallel Close-Grip Pull-Up]
+  fr: [Traction de profil]
+pattern: vertical_pull
+position: hanging
+level: intermediate
+goals: [strength]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand sideways under a bar and grip it with your hands one behind the other.
+    - Pull up and bring one shoulder to the bar.
+    - Lower yourself until your arms are straight.
+    - Go to the other side at the next rep.
+  fr:
+    - Placez-vous de profil sous la barre et saisissez-la, une main derrière l'autre.
+    - Tirez et amenez une épaule à la barre.
+    - Redescendez jusqu'à tendre les bras.
+    - Passez de l'autre côté à la répétition suivante.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: legs-kick-to-help, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: body-swings-to-help}
+easier: [pull-ups]
+harder: []
+animation:
+  file: commando-pull-up
+  seconds: 6
+  angles:
+    shoulder: [85, 165]
+    elbow: [15, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

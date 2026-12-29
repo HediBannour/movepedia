@@ -1,0 +1,60 @@
+id: mv-0035
+slug: barbell-reverse-lunge
+name: {en: Barbell Reverse Lunge, fr: Fente arrière à la barre}
+aliases:
+  en: [BB Reverse Lunge, Barbell Lunge Reverse, Backward Barbell Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart. Rest the barbell on your upper back, hands just outside your shoulders.
+    - Take a long step back and lower that knee towards the floor.
+    - Keep your weight on the front foot and your trunk upright.
+    - Push through the front heel and bring the back foot forward again. Change legs at each repetition.
+  fr:
+    - Debout, pieds à largeur de hanches. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules.
+    - Faites un grand pas en arrière et descendez ce genou vers le sol.
+    - Gardez le poids sur le pied avant et le buste droit.
+    - Poussez dans le talon avant et ramenez le pied arrière. Changez de jambe à chaque répétition.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [dumbbell-reverse-lunge]
+harder: [barbell-front-rack-reverse-lunge]
+animation:
+  file: barbell-reverse-lunge
+  seconds: 5.6
+  angles:
+    knee: [10, 110]
+    hip: [-5, 90]
+    ankle: [10, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

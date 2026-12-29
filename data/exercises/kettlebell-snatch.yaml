@@ -1,0 +1,64 @@
+id: mv-0958
+slug: kettlebell-snatch
+name: {en: Kettlebell Snatch, fr: Arraché au kettlebell}
+aliases:
+  en: [One-Arm Kettlebell Snatch]
+  fr: [Snatch kettlebell]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, conditioning]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Swing the kettlebell between your legs with one hand.
+    - Drive your hips forward and guide it up close to your body.
+    - Push your hand through the handle near the top, so that the bell does not flip over.
+    - Hold it overhead, then let it drop back into the swing. Change arms after your set.
+  fr:
+    - Balancez le kettlebell entre les jambes, d'une main.
+    - Avancez vivement les hanches et guidez-le près du corps.
+    - Enfoncez la main dans la poignée vers le haut, pour qu'il ne bascule pas.
+    - Stabilisez-le au-dessus de la tête, puis laissez-le repartir en balancier. Changez de bras après la série.
+breathing: sharp
+cautions: [technique, overhead]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: load-drifts-away, form: far}
+  - {id: speed-without-control, form: tempo}
+  - {id: weight-crashes-on-the-forearm}
+  - {id: swinging-the-weight-with-the-arms}
+easier: [kettlebell-high-pull]
+harder: [double-kettlebell-snatch]
+animation:
+  file: kettlebell-snatch
+  seconds: 2.8
+  angles:
+    knee: [5, 40]
+    hip: [-5, 95]
+    ankle: [-5, 15]
+    shoulder: [25, 170]
+    elbow: [5, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,55 @@
+id: mv-0215
+slug: incline-dumbbell-fly-with-twist
+name: {en: Incline Dumbbell Fly with Twist, fr: Écarté incliné avec rotation}
+aliases:
+  en: [Incline Dumbbell Fly with Rotation, Twisting Incline Dumbbell Fly, Incline DB Fly with Twist, Rotational Incline Dumbbell Fly]
+  fr: []
+pattern: chest_fly
+position: supine
+level: intermediate
+goals: [muscle]
+practices: []
+equipment: [dumbbell, incline_bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the bench at about 30 degrees and lie back with your feet flat. Hold a dumbbell in each hand above your shoulders, and turn your little fingers towards each other as you come up.
+    - Bend your elbows a little and keep that bend.
+    - Open your arms in a wide arc until you feel your chest stretch.
+    - Bring the weights together above you in the same arc.
+  fr:
+    - Réglez le banc à 30 degrés environ et installez-vous, pieds à plat. Tenez un haltère dans chaque main au-dessus des épaules, et tournez les petits doigts l'un vers l'autre en remontant.
+    - Pliez légèrement les coudes et gardez cet angle.
+    - Ouvrez les bras en un grand arc jusqu'à sentir la poitrine s'étirer.
+    - Ramenez les charges au-dessus de vous par le même arc.
+breathing: lower
+cautions: [shoulder]
+mistakes:
+  - {id: elbows-bend-into-a-press, form: bent}
+  - {id: arms-go-too-low, form: far}
+easier: []
+harder: []
+animation:
+  file: incline-dumbbell-fly-with-twist
+  seconds: 3.8
+  angles:
+    elbow: [15, 30]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

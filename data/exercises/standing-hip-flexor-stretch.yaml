@@ -1,0 +1,58 @@
+id: mv-1175
+slug: standing-hip-flexor-stretch
+name: {en: Standing Hip Flexor Stretch, fr: Étirement debout de l'avant de la hanche}
+aliases:
+  en: [Split-Stance Hip Flexor Stretch]
+  fr: [Étirement du psoas debout]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: calves, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand with one foot a long step behind the other.
+    - Tuck your pelvis under by tightening your glutes.
+    - Bend the front knee a little and move your hips forward.
+    - Raise the arm of the back leg to stretch a bit more. Change legs.
+  fr:
+    - Debout, un pied à un grand pas derrière l'autre.
+    - Rentrez le bassin en contractant les fessiers.
+    - Pliez un peu le genou avant et avancez les hanches.
+    - Levez le bras du côté de la jambe arrière pour étirer davantage. Changez de jambe.
+breathing: calm
+cautions: [balance]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: not-far-enough-hips, form: half}
+  - {id: bouncing}
+easier: []
+harder: [couch-stretch]
+animation:
+  file: standing-hip-flexor-stretch
+  seconds: 6.4
+  angles:
+    knee: [20, 55]
+    hip: [-40, -5]
+    ankle: [-10, 15]
+    shoulder: [15, 165]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

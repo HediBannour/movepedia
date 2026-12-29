@@ -1,0 +1,56 @@
+id: mv-1250
+slug: seated-side-leg-twist
+name: {en: Seated Side-Leg Twist, fr: Torsion assise jambes de côté}
+aliases:
+  en: [Bharadvajasana, Bharadvaja's Twist]
+  fr: [Bharadvajasana]
+pattern: rotation
+position: seated
+level: beginner
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit with both knees bent to one side.
+    - Place one hand on the opposite knee and the other behind you.
+    - Grow tall as you breathe in.
+    - Turn a little more as you breathe out, then change sides.
+  fr:
+    - Asseyez-vous, les deux genoux pliés du même côté.
+    - Posez une main sur le genou opposé et l'autre derrière vous.
+    - Grandissez-vous à l'inspiration.
+    - Tournez un peu plus à l'expiration, puis changez de côté.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: not-far-enough-torso, form: half}
+  - {id: shoulders-creep-up-to-the-ears}
+  - {id: hips-come-off-the-seat}
+easier: []
+harder: []
+animation:
+  file: seated-side-leg-twist
+  seconds: 6.4
+  angles:
+    shoulder: [20, 50]
+    elbow: [15, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

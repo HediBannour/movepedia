@@ -1,0 +1,56 @@
+id: mv-1849
+slug: knee-diamond-push-up
+name: {en: Knee Diamond Push-Up, fr: Pompe diamant sur les genoux}
+aliases:
+  en: [Kneeling Diamond Push-Up, Knee Close-Grip Push-Up, Knee Tricep Push-Up]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: beginner
+goals: [strength, muscle, endurance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands together on the floor under your chest, thumbs and index fingers touching, and put your knees on the floor.
+    - Make one straight line from your head to your knees and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor. Keep your elbows close to your sides.
+    - Push the floor away until your arms are straight.
+  fr:
+    - Posez les mains l'une contre l'autre au sol sous la poitrine, pouces et index en contact, et posez les genoux.
+    - Alignez la tête, les hanches et les genoux et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol. Gardez les coudes près du corps.
+    - Repoussez le sol jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [bodyweight-knee-push-ups]
+harder: []
+animation:
+  file: knee-diamond-push-up
+  seconds: 3
+  angles:
+    shoulder: [55, 75]
+    elbow: [15, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

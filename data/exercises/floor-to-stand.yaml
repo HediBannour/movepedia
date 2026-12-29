@@ -1,0 +1,64 @@
+id: mv-1230
+slug: floor-to-stand
+name: {en: Getting Up from the Floor, fr: Se relever du sol}
+aliases:
+  en: [Floor Transfer, Floor-to-Stand]
+  fr: [Passage du sol à debout]
+pattern: squat
+position: standing
+level: beginner
+goals: [daily, strength, balance]
+practices: []
+equipment: [mat, support]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on the floor and turn onto one side, then onto your hands and knees.
+    - Bring one foot flat in front of you, hands on a support or on your knee.
+    - Push through that foot and stand up.
+    - Go back down the same way. Next time, start with the other foot.
+  fr:
+    - Asseyez-vous au sol, tournez-vous sur le côté, puis mettez-vous à quatre pattes.
+    - Posez un pied à plat devant vous, mains sur un appui ou sur le genou.
+    - Poussez sur ce pied et levez-vous.
+    - Redescendez par le même chemin. La fois suivante, partez de l'autre pied.
+breathing: lift
+cautions: [knee, balance]
+mistakes:
+  - {id: knee-caves-in, form: knee}
+  - {id: back-rounds, form: round}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: holding-the-breath}
+easier: []
+harder: [dumbbell-turkish-get-up]
+animation:
+  file: floor-to-stand
+  seconds: 14
+  angles:
+    knee: [20, 150]
+    hip: [5, 150]
+    hip_side: [0, 55]
+    ankle: [-75, 30]
+    shoulder: [15, 85]
+    elbow: [5, 70]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

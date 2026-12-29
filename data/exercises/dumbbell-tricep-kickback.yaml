@@ -1,0 +1,55 @@
+id: mv-0383
+slug: dumbbell-tricep-kickback
+name: {en: Dumbbell Tricep Kickback, fr: "Extension des bras vers l'arrière, haltères"}
+aliases:
+  en: [Dumbbell Triceps Kickback, Bent-Over Dumbbell Triceps Kickback, Two-Arm Dumbbell Tricep Kickback, DB Kickback]
+  fr: [Kickback triceps]
+pattern: elbow_extension
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: rear_delts, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Bend forward from the hips with a flat back. Hold a dumbbell in each hand.
+    - Lift your upper arms level with your trunk and keep them there.
+    - Straighten your elbows backwards.
+    - Bend them again slowly.
+  fr:
+    - Penchez-vous à partir des hanches, dos plat. Tenez un haltère dans chaque main.
+    - Placez le haut des bras le long du buste et gardez-les là.
+    - Tendez les coudes vers l'arrière.
+    - Pliez-les de nouveau lentement.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: upper-arms-drop, form: drop}
+  - {id: body-jerks-up, form: swing}
+  - {id: arms-do-not-straighten, form: half}
+easier: []
+harder: []
+animation:
+  file: dumbbell-tricep-kickback
+  seconds: 3
+  angles:
+    elbow: [5, 90]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

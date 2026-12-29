@@ -1,0 +1,55 @@
+id: mv-2020
+slug: medicine-ball-russian-twist
+name: {en: Medicine Ball Russian Twist, fr: Rotation russe avec ballon lesté}
+aliases:
+  en: [Med Ball Russian Twist, Medicine Ball Seated Twist]
+  fr: [Russian twist avec médecine-ball]
+pattern: rotation
+position: seated
+level: intermediate
+goals: [strength, endurance]
+practices: []
+equipment: [medicine_ball, mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on the floor, knees bent, and lean back a little with a straight back. Hold a medicine ball in front of you with both hands.
+    - Lift your feet if you can keep your back straight.
+    - Turn your shoulders to one side, then to the other.
+    - Turn your trunk, not only your arms.
+  fr:
+    - Asseyez-vous au sol, genoux pliés, et inclinez-vous légèrement en arrière, dos droit. Tenez un ballon lesté devant vous à deux mains.
+    - Levez les pieds si le dos reste droit.
+    - Tournez les épaules d'un côté, puis de l'autre.
+    - Tournez le buste, pas seulement les bras.
+breathing: rhythm
+cautions: [back]
+mistakes:
+  - {id: only-the-arms-move, form: arms}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [bodyweight-russian-twist]
+harder: []
+animation:
+  file: medicine-ball-russian-twist
+  seconds: 3
+  angles:
+    shoulder: [60, 75]
+    elbow: [15, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

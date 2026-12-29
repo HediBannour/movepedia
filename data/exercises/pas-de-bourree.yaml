@@ -1,0 +1,58 @@
+id: mv-1363
+slug: pas-de-bourree
+name: {en: Pas de Bourrée, fr: Pas de bourrée}
+aliases:
+  en: [Behind-Side-Front, Pas de Bourrée Dessous]
+  fr: [Derrière-côté-devant]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [coordination, balance]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your knees bent and your feet turned out.
+    - Step onto the ball of one foot behind the other.
+    - Step to the side onto the ball of the other foot.
+    - Bring the first foot in front and bend your knees. Start again the other way.
+  fr:
+    - Debout, genoux pliés, pieds ouverts.
+    - Montez sur la demi-pointe d'un pied, derrière l'autre.
+    - Faites un pas de côté sur la demi-pointe de l'autre pied.
+    - Ramenez le premier pied devant et pliez les genoux. Recommencez dans l'autre sens.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: looking-at-the-feet, form: neck}
+  - {id: heel-stays-low, form: low}
+easier: []
+harder: []
+animation:
+  file: pas-de-bourree
+  seconds: 3.8
+  angles:
+    knee: [5, 80]
+    hip: [-5, 20]
+    hip_side: [0, 30]
+    ankle: [-40, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,60 @@
+id: mv-0933
+slug: landmine-reverse-lunge
+name: {en: Landmine Reverse Lunge, fr: Fente arrière à la barre fixée au sol}
+aliases:
+  en: [Landmine Lunge]
+  fr: [Fente landmine]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [landmine]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold the end of the bar in both hands in front of your chest.
+    - Step back with one foot and lower the back knee towards the floor.
+    - Let the bar support your balance.
+    - Push off the front foot to stand up again. Change legs at each repetition.
+  fr:
+    - Tenez l'extrémité de la barre à deux mains devant la poitrine.
+    - Reculez un pied et descendez le genou arrière vers le sol.
+    - Laissez la barre vous aider à garder l'équilibre.
+    - Poussez sur le pied avant pour vous relever. Changez de jambe à chaque répétition.
+breathing: lower
+cautions: [knee, balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: back-knee-stays-too-high}
+easier: []
+harder: []
+animation:
+  file: landmine-reverse-lunge
+  seconds: 5.6
+  angles:
+    knee: [10, 110]
+    hip: [-5, 95]
+    ankle: [10, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

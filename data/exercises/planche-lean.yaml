@@ -1,0 +1,56 @@
+id: mv-0806
+slug: planche-lean
+name: {en: Planche Lean, fr: "Planche, épaules avancées"}
+aliases:
+  en: [Planche Lean Hold]
+  fr: [Planche lean, Bascule avant en planche]
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: chest, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Start in a plank on your hands, fingers pointing out a little.
+    - Keep your arms straight and round your upper back.
+    - Lean forward until your shoulders are well past your hands.
+    - Hold and breathe.
+  fr:
+    - Partez en planche sur les mains, doigts un peu vers l'extérieur.
+    - Gardez les bras tendus et arrondissez le haut du dos.
+    - Avancez jusqu'à avoir les épaules bien au-delà des mains.
+    - Tenez en respirant.
+breathing: hold
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: elbows-bend, form: bent}
+easier: [hand-plank]
+harder: [pseudo-planche-push-up]
+animation:
+  file: planche-lean
+  seconds: 4.4
+  angles:
+    ankle: [-20, 30]
+    shoulder: [60, 75]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

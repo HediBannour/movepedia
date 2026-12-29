@@ -1,0 +1,72 @@
+id: mv-0646
+slug: running-intervals
+name: {en: Running Intervals, fr: Course fractionnée}
+aliases:
+  en: [Interval Running, Running Speed Intervals, Running Interval Training]
+  fr: [Fractionné, Intervalles]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall, eyes forward, shoulders relaxed. Alternate fast and very easy periods.
+    - Take short, light steps and land under your body.
+    - Swing your bent arms from the shoulders.
+    - Keep a pace at which you control your breathing.
+  fr:
+    - Tenez-vous droit, regard devant, épaules relâchées. Alternez périodes rapides et périodes très faciles.
+    - Faites des pas courts et légers, le pied sous le corps.
+    - Balancez les bras pliés à partir des épaules.
+    - Gardez une allure où vous contrôlez votre respiration.
+breathing: rhythm
+cautions: [cardio, impact]
+mistakes:
+  - {id: foot-lands-too-far-in-front, form: stride}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: too-much-up-and-down, form: bounce}
+easier: [tempo-run, fartlek-run]
+harder: [hill-climb-repeats]
+animation:
+  file: running-intervals
+  seconds: 0.6
+  angles:
+    knee: [5, 140]
+    hip: [0, 75]
+    ankle: [-10, 55]
+    shoulder: [10, 65]
+    elbow: [85, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1007/s40279-015-0365-0
+    authors: Milanović et al.
+    title: "Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials"
+    year: 2015
+    read: abstract
+    claim:
+      en: In healthy adults, intervals and steady running both clearly improve endurance; intervals a little more.
+      fr: Chez des adultes en bonne santé, les intervalles et l'effort régulier améliorent tous deux nettement l'endurance ; les intervalles un peu plus.
+    passage: Endurance training and HIT both elicit large improvements in the VO2max of healthy, young to middle-aged adults, with the gains in VO2max being greater following HIT when compared with endurance training.
+    level: meta-analysis
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

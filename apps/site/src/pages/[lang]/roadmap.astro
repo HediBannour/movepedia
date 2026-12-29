@@ -1,0 +1,30 @@
+---
+import type { Language } from '@movepedia/data'
+import ServicePage from '@/components/ServicePage.astro'
+import { roadmap } from '@/i18n/roadmap'
+import Votes from '@/islands/Votes'
+import { languages, library, say } from '@/lib/library'
+import { wantedId } from '@movepedia/data/files'
+
+export const getStaticPaths = () => languages.map((lang) => ({ params: { lang } }))
+const language = Astro.params.lang as Language
+const t = roadmap[language]
+const ideas = library.roadmap.ideas.map((i) => ({ id: i.id, title: say(i.title, language), text: say(i.text, language), status: i.status }))
+const families = [...new Set(library.wanted.map((w) => w.family))]
+const wanted = families.map((f) => ({ family: library.terms.patterns[f][language], items: library.wanted.filter((w) => w.family === f).map((w) => ({ id: wantedId(w), title: say(w, language) })) }))
+---
+
+<ServicePage language={language} title={t.title} lead={t.lead} path="/roadmap/">
+  <Votes client:load language={language} ideas={ideas} wanted={wanted} propose={t.propose} />
+  {library.roadmap.changes.length > 0 && (
+    <section class="changes">
+      <h2>{t.changes}</h2>
+      <ol>{library.roadmap.changes.map((c) => <li><time datetime={c.date}>{new Date(c.date).toLocaleDateString(language, { dateStyle: 'long' })}</time><p class="read">{say(c.text, language)}</p></li>)}</ol>
+    </section>
+  )}
+</ServicePage>
+<style>
+  .changes { margin-top: var(--s6); }
+  .changes li { padding-block: var(--s3); border-top: 1px solid var(--rule); }
+  .changes time { font-weight: 700; }
+</style>

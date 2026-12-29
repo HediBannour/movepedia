@@ -1,0 +1,60 @@
+id: mv-1649
+slug: cat-stance
+name: {en: Cat Stance, fr: Position du chat}
+aliases:
+  en: [Nekoashi-Dachi, Cat Foot Stance, Empty Stance, Xu Bu]
+  fr: [Nekoashi-dachi, Xu bu]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, strength, coordination]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand tall and put almost all your weight on one leg.
+    - Bend that knee and rest only the ball of the other foot in front of you.
+    - Keep your trunk upright and your hands in front of your chest.
+    - Hold, then change legs.
+  fr:
+    - Debout, bien droit, passez presque tout votre poids sur une jambe.
+    - Pliez ce genou et posez seulement l'avant de l'autre pied devant vous.
+    - Gardez le buste droit et les mains devant la poitrine.
+    - Tenez, puis changez de jambe.
+breathing: hold
+cautions: [knee, balance]
+mistakes:
+  - {id: too-much-weight-on-the-front-foot, form: front}
+  - {id: torso-leans-forward, form: lean}
+  - {id: standing-too-tall, form: high}
+easier: []
+harder: []
+animation:
+  file: cat-stance
+  seconds: 5.2
+  angles:
+    knee: [15, 95]
+    hip: [5, 75]
+    hip_side: [5, 25]
+    ankle: [-30, 20]
+    shoulder: [20, 70]
+    elbow: [90, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

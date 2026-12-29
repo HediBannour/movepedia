@@ -1,0 +1,62 @@
+id: mv-0532
+slug: squat-thrusts
+name: {en: Squat Thrusts, fr: Squat et extension des jambes au sol}
+aliases:
+  en: [Squat Thrust, Plank Squat Thrust, Four-Count Squat Thrust]
+  fr: [Squat thrust]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall, then squat down and put your hands on the floor.
+    - Jump or step your feet back into a push-up position.
+    - Bring your feet back under you.
+    - Stand up tall, without jumping.
+  fr:
+    - Debout, descendez en squat et posez les mains au sol.
+    - Sautez ou reculez les pieds en position de pompe.
+    - Ramenez les pieds sous vous.
+    - Relevez-vous complètement, sans sauter.
+breathing: rhythm
+cautions: [impact, wrist]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: head-drops-forward, form: neck}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: [burpee]
+animation:
+  file: squat-thrusts
+  seconds: 2.8
+  angles:
+    knee: [5, 155]
+    hip: [0, 175]
+    ankle: [-20, 60]
+    shoulder: [15, 85]
+    elbow: [5, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

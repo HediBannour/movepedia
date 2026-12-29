@@ -1,0 +1,51 @@
+id: mv-0788
+slug: tuck-hollow-hold
+name: {en: Tuck Hollow Hold, fr: "Gainage creux, genoux pliés"}
+aliases:
+  en: [Tucked Hollow Body Hold, Tuck Hollow Body]
+  fr: [Hollow groupé]
+pattern: trunk_stability
+position: supine
+level: beginner
+goals: [strength, posture]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back and bring your knees above your hips.
+    - Press your lower back into the mat.
+    - Lift your head and shoulders and stretch your arms towards your feet.
+    - Hold and breathe.
+  fr:
+    - Sur le dos, amenez les genoux au-dessus des hanches.
+    - Appuyez le bas du dos dans le tapis.
+    - Décollez la tête et les épaules, bras tendus vers les pieds.
+    - Tenez en respirant.
+breathing: hold
+cautions: [lowback]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+easier: []
+harder: [hollow-body-hold]
+animation:
+  file: tuck-hollow-hold
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

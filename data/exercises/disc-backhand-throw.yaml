@@ -1,0 +1,63 @@
+id: mv-1435
+slug: disc-backhand-throw
+name: {en: Disc Backhand Throw, fr: Lancer de disque volant en revers}
+aliases:
+  en: [Flying Disc Backhand, Frisbee Throw, Ultimate Backhand]
+  fr: [Lancer de frisbee, Revers au disque volant]
+pattern: rotation
+position: standing
+level: beginner
+goals: [coordination]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: forearms, role: primary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand side-on to the target with your throwing shoulder in front, first finger along the edge of the disc, thumb on top.
+    - Step forward with the front foot and bring the disc across your body.
+    - Turn your hips and chest, then stretch your arm level towards the target.
+    - Flick your wrist as you let go, the disc flat.
+  fr:
+    - De profil par rapport à la cible, épaule du bras qui lance devant, index le long du bord du disque, pouce dessus.
+    - Avancez le pied avant et amenez le disque en travers du corps.
+    - Tournez les hanches et le buste, puis allongez le bras à l'horizontale vers la cible.
+    - Donnez un coup de poignet au moment de lâcher, disque bien à plat.
+breathing: rhythm
+cautions: [gesture, space]
+mistakes:
+  - {id: only-the-arm-works, form: arm}
+  - {id: legs-stay-too-straight, form: stiff}
+  - {id: hand-rises-at-release, form: up}
+easier: []
+harder: []
+animation:
+  file: disc-backhand-throw
+  seconds: 3.2
+  angles:
+    knee: [5, 55]
+    hip: [-20, 45]
+    hip_side: [15, 55]
+    ankle: [-20, 10]
+    shoulder: [40, 75]
+    elbow: [50, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

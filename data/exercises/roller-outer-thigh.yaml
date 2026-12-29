@@ -1,0 +1,58 @@
+id: mv-1207
+slug: roller-outer-thigh
+name: {en: Outer Thigh Foam Rolling, fr: Automassage de l'extérieur de la cuisse au rouleau}
+aliases:
+  en: [IT Band Foam Rolling]
+  fr: [Rouleau sur l'extérieur de la cuisse]
+pattern: mobility
+position: side
+level: beginner
+goals: [recovery, mobility]
+practices: [massage]
+equipment: [roller]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your side with a roller under the outside of your thigh.
+    - Put the other foot on the floor in front of you to take some weight.
+    - Roll slowly from below the hip to above the knee.
+    - Turn slightly forward to work the muscle rather than the hard band. Change legs.
+  fr:
+    - Allongez-vous sur le côté, un rouleau sous l'extérieur de la cuisse.
+    - Posez l'autre pied au sol devant vous pour alléger.
+    - Roulez lentement du dessous de la hanche au dessus du genou.
+    - Tournez-vous un peu vers l'avant pour viser le muscle plutôt que la bande dure. Changez de jambe.
+breathing: calm
+cautions: [massage]
+mistakes:
+  - {id: shoulders-sink-to-the-ears, form: sag}
+  - {id: hips-roll-back, form: back}
+  - {id: rolling-too-fast, form: tempo}
+  - {id: rolling-over-a-joint}
+  - {id: pressing-too-hard}
+easier: []
+harder: []
+animation:
+  file: roller-outer-thigh
+  seconds: 5.6
+  angles:
+    knee: [105, 120]
+    shoulder: [45, 80]
+    elbow: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

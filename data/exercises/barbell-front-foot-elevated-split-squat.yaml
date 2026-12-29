@@ -1,0 +1,58 @@
+id: mv-1707
+slug: barbell-front-foot-elevated-split-squat
+name: {en: Barbell Front-Foot-Elevated Split Squat, fr: "Squat en fente à la barre, pied avant surélevé"}
+aliases:
+  en: [Barbell FFE Split Squat, BB Front-Foot-Elevated Split Squat]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [barbell, step]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in a long stride, one foot in front, the back heel lifted. Rest the barbell on your upper back, hands just outside your shoulders. Place your front foot on a low step to go deeper.
+    - Lower straight down until the back knee is just above the floor.
+    - Keep your front heel down and your knee in line with your toes.
+    - Push through the front foot to rise. Your feet stay in place. Change legs after your set.
+  fr:
+    - En grande fente, un pied devant, talon arrière décollé. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules. Posez le pied avant sur une marche basse pour descendre plus bas.
+    - Descendez à la verticale jusqu'à ce que le genou arrière soit juste au-dessus du sol.
+    - Gardez le talon avant au sol et le genou dans l'axe des orteils.
+    - Poussez sur le pied avant pour remonter. Les pieds ne bougent pas. Changez de jambe après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [barbell-split-squat]
+harder: []
+animation:
+  file: barbell-front-foot-elevated-split-squat
+  seconds: 3.8
+  angles:
+    knee: [25, 105]
+    hip: [50, 105]
+    ankle: [-10, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

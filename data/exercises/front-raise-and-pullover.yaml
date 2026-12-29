@@ -1,0 +1,57 @@
+id: mv-0222
+slug: front-raise-and-pullover
+name: {en: Front Raise and Pullover, fr: Élévation avant et pullover à la barre}
+aliases:
+  en: [Pullover and Front Raise, Front Raise to Pullover]
+  fr: []
+pattern: vertical_pull
+position: supine
+level: intermediate
+goals: [muscle, mobility]
+practices: []
+equipment: [barbell, bench]
+muscles:
+  - {id: lats, role: primary}
+  - {id: chest, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench with the barbell on your thighs, arms almost straight, hands closer than shoulder width.
+    - Lift the bar in one arc above your chest, then on behind your head.
+    - Stop before your ribs lift or your back arches.
+    - Bring it back to your thighs by the same path.
+  fr:
+    - Allongez-vous sur le banc, la barre sur les cuisses, bras presque tendus, mains plus serrées que les épaules.
+    - Montez la barre en un seul arc au-dessus de la poitrine, puis jusque derrière la tête.
+    - Arrêtez-vous avant que les côtes ne montent ou que le dos ne se creuse.
+    - Ramenez-la aux cuisses par le même chemin.
+breathing: lower
+cautions: [shoulder]
+mistakes:
+  - {id: ribs-lift-and-the-back-arches, form: arch}
+  - {id: only-half-of-the-way-shoulders, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: front-raise-and-pullover
+  seconds: 5.2
+  angles:
+    shoulder: [25, 165]
+    elbow: [20, 90]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

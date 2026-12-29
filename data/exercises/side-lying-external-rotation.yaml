@@ -1,0 +1,54 @@
+id: mv-0947
+slug: side-lying-external-rotation
+name: {en: Side-Lying External Rotation, fr: Rotation externe couché sur le côté}
+aliases:
+  en: [Lying Dumbbell External Rotation]
+  fr: [Rotation externe à l'haltère]
+pattern: shoulder_rotation
+position: side
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [dumbbell, mat]
+muscles:
+  - {id: rotator_cuff, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side with a light dumbbell in the top hand, elbow bent against your ribs.
+    - A folded towel under the elbow keeps it in place.
+    - Turn your forearm up towards the ceiling.
+    - Lower it slowly. Change sides after your set.
+  fr:
+    - Allongez-vous sur le côté, un haltère léger dans la main du dessus, coude plié contre les côtes.
+    - Une serviette pliée sous le coude aide à le garder en place.
+    - Tournez l'avant-bras vers le plafond.
+    - Redescendez lentement. Changez de côté après la série.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: elbow-leaves-the-side, form: elbow}
+  - {id: hips-roll-back, form: roll}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: wrist-bends-back}
+easier: []
+harder: []
+animation:
+  file: side-lying-external-rotation
+  seconds: 3.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

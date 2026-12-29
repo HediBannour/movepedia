@@ -1,0 +1,53 @@
+id: mv-1255
+slug: supported-bridge-pose
+name: {en: Supported Bridge Pose, fr: Demi-pont soutenu}
+aliases:
+  en: [Restorative Bridge]
+  fr: [Pont restaurateur]
+pattern: stretch
+position: supine
+level: beginner
+goals: [recovery, mobility]
+practices: [yoga]
+equipment: [mat, block]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back with your knees bent.
+    - Lift your hips and slide a block under the flat bone at the base of your back.
+    - Let your weight rest on it.
+    - Breathe quietly, then lift your hips to remove the block.
+  fr:
+    - Sur le dos, genoux pliés.
+    - Levez les hanches et glissez une brique sous l'os plat en bas du dos.
+    - Laissez le poids s'y poser.
+    - Respirez calmement, puis relevez les hanches pour retirer la brique.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: knees-spread-apart, form: wide}
+  - {id: head-lifts-off-the-mat, form: neck}
+  - {id: holding-the-breath}
+easier: []
+harder: []
+animation:
+  file: supported-bridge-pose
+  seconds: 6.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

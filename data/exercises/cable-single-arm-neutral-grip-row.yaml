@@ -1,0 +1,60 @@
+id: mv-0430
+slug: cable-single-arm-neutral-grip-row
+name: {en: Cable Single-Arm Neutral-Grip Row, fr: "Tirage debout à la poulie, un bras"}
+aliases:
+  en: [Single-Arm Neutral-Grip Cable Row, One-Arm Cable Row Neutral Grip, D-Handle Single-Arm Cable Row, Neutral-Grip Single-Arm Cable Row]
+  fr: []
+pattern: horizontal_pull
+position: standing
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand facing the pulley with your knees slightly bent. Work with one arm, palm facing in.
+    - Tighten your trunk.
+    - Pull the handle towards you and squeeze your shoulder blades together.
+    - Return slowly. Change arms after your set.
+  fr:
+    - Debout face à la poulie, genoux légèrement pliés. Travaillez un bras, paume vers l'intérieur.
+    - Gainez-vous.
+    - Tirez la poignée vers vous et serrez les omoplates.
+    - Revenez lentement. Changez de bras après la série.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: cable-single-arm-neutral-grip-row
+  seconds: 3.2
+  angles:
+    shoulder: [10, 80]
+    elbow: [15, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

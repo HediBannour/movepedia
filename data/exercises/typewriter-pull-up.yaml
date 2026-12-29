@@ -1,0 +1,60 @@
+id: mv-0993
+slug: typewriter-pull-up
+name: {en: Typewriter Pull-Up, fr: Traction machine à écrire}
+aliases:
+  en: [Side-to-Side Chin Hold]
+  fr: [Traction latérale glissée]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang with a very wide grip.
+    - Pull your chest up to the bar.
+    - Stay up and move from one hand to the other.
+    - Lower yourself after a few passes.
+  fr:
+    - Suspendez-vous, prise très large.
+    - Tirez la poitrine vers la barre.
+    - Restez en haut et passez d'une main à l'autre.
+    - Redescendez après quelques passages.
+breathing: rhythm
+cautions: [hard, hang]
+mistakes:
+  - {id: legs-kick-to-help, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: chin-stays-below-the-bar, form: half}
+  - {id: body-swings-to-help}
+easier: [archer-pull-up]
+harder: []
+animation:
+  file: typewriter-pull-up
+  seconds: 8
+  angles:
+    shoulder: [80, 140]
+    elbow: [5, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

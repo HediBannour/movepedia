@@ -1,0 +1,55 @@
+id: mv-1902
+slug: single-arm-cable-front-raise
+name: {en: Single-Arm Cable Front Raise, fr: "Élévation avant à la poulie, un bras"}
+aliases:
+  en: [One-Arm Cable Front Raise, Single-Arm Low-Pulley Front Raise]
+  fr: []
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Set the pulley at its lowest point. Stand tall with your back to it, the handle in one hand, the other hand on your hip.
+    - Keep your arm almost straight.
+    - Lift your arm in front of you to shoulder height.
+    - Lower slowly without leaning back. Change arms after your set.
+  fr:
+    - Réglez la poulie au plus bas. Debout, dos à elle, la poignée dans une main, l'autre main sur la hanche.
+    - Gardez le bras presque tendu.
+    - Levez le bras devant vous à hauteur d'épaule.
+    - Redescendez lentement sans vous pencher en arrière. Changez de bras après la série.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arm-goes-too-high, form: high}
+  - {id: elbow-bends-too-much, form: bent}
+easier: []
+harder: []
+animation:
+  file: single-arm-cable-front-raise
+  seconds: 3.2
+  angles:
+    shoulder: [15, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

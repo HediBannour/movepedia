@@ -1,0 +1,56 @@
+id: mv-2038
+slug: tall-kneeling-pallof-press
+name: {en: Tall-Kneeling Pallof Press, fr: Poussée Pallof à genoux}
+aliases:
+  en: [Kneeling Pallof Press, Tall Kneeling Anti-Rotation Press]
+  fr: [Pallof press à genoux]
+pattern: trunk_stability
+position: kneeling
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [band, mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel upright with your side to the anchor and hold the band at your chest with both hands. Fix it at chest height.
+    - Tighten your belly and buttocks.
+    - Push your hands straight forward and do not let the pull turn you.
+    - Bring them back slowly. Change sides.
+  fr:
+    - À genoux, buste droit, de côté par rapport au point d'attache, tenez l'élastique à la poitrine, à deux mains. Fixez-le à hauteur de poitrine.
+    - Serrez le ventre et les fessiers.
+    - Tendez les bras droit devant sans vous laisser tourner.
+    - Ramenez-les lentement. Changez de côté.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: trunk-gives-way-to-the-pull, form: twist}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: arms-do-not-straighten, form: half}
+easier: []
+harder: []
+animation:
+  file: tall-kneeling-pallof-press
+  seconds: 3.6
+  angles:
+    shoulder: [20, 75]
+    elbow: [15, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

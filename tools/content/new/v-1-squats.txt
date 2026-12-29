@@ -1,0 +1,127 @@
+# Squats that differ from a page by the stance, the load or the rhythm. Format: tools/content/new.ts
+@low-bar-back-squat|barbell-squat||Squat barre basse|Low Bar Squat, Powerlifting Squat|Low bar squat
+1>Rest the barbell across the back of your shoulders, a hand's width lower than usual, just below the bony ridge of your shoulder blades. | 2=Push your hips back and bend your knees; your trunk leans a little more than with a high bar.
+1>Posez la barre en travers de l'arrière des épaules, un peu plus bas que d'habitude, sous la crête osseuse des omoplates. | 2=Reculez les hanches et pliez les genoux ; le buste penche un peu plus qu'avec une barre haute.
+@wide-stance-barbell-squat|barbell-squat||Squat large à la barre|Sumo Squat with Barbell, Barbell Sumo Squat|Squat sumo à la barre
+1=Stand with your feet well wider than your shoulders, toes turned out. Rest the barbell on your upper back, hands just outside your shoulders. | 2=Sit down between your heels and press your knees out over your toes, chest up.
+1=Debout, pieds nettement plus écartés que les épaules, pointes ouvertes. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules. | 2=Descendez entre vos talons en poussant les genoux au-dessus des orteils, buste droit.
+@narrow-stance-barbell-squat|barbell-squat|ca=squat,knee|Squat serré à la barre|Close-Stance Squat, Narrow Squat|Squat pieds serrés
+1=Stand with your feet no wider than your hips, toes almost straight ahead. Rest the barbell on your upper back, hands just outside your shoulders.
+1=Debout, pieds pas plus larges que les hanches, pointes presque droit devant. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules.
+@tempo-barbell-squat|barbell-squat||Squat à la barre, descente lente|Slow Eccentric Squat, Tempo Squat|Squat tempo
+2+Take about three seconds to go down.
+2+Prenez environ trois secondes pour descendre.
+@barbell-quarter-squat|barbell-squat|goals=strength,power|Quart de squat à la barre|Quarter Squat, Partial Squat|Squat partiel
+2=Bend your hips and knees together and go down only a quarter of the way, chest up. | 3=Stop while your thighs are still well above level, heels down.
+2=Fléchissez hanches et genoux ensemble et ne descendez que d'un quart, buste droit. | 3=Arrêtez-vous quand les cuisses sont encore bien au-dessus de l'horizontale, talons au sol.
+@barbell-speed-squat|barbell-squat|goals=power,strength br=sharp|Squat rapide à la barre|Speed Squat, Dynamic Effort Squat, Explosive Squat|Squat explosif
+1+Choose a weight that you can move fast. | 4=Push the floor away as fast as you can without letting the bar leave your back.
+1+Choisissez une charge que vous pouvez déplacer vite. | 4=Poussez dans le sol le plus vite possible, sans que la barre quitte le dos.
+@one-and-a-quarter-squat|barbell-squat|goals=muscle,strength >|Squat un et quart|1 1/4 Squat, One and a Quarter Back Squat|Squat 1 1/4
++3=Rise a quarter of the way, then go back down. | 4=Push the floor away and stand up tall: that is one repetition.
++3=Remontez d'un quart, puis redescendez. | 4=Poussez dans le sol et redressez-vous complètement : c'est une répétition.
+@barbell-squat-with-chains|barbell-squat|goals=strength,power|Squat à la barre avec chaînes|Chain Squat, Back Squat with Chains|Squat avec chaînes
+1+The chains leave the floor as you rise, so the weight grows on the way up.
+1+Les chaînes quittent le sol en montant : la charge augmente vers le haut.
+@reverse-band-squat|barbell-squat|goals=strength eq=barbell,rack,band ca=squat,band|Squat allégé par des élastiques|Lightened Squat, Reverse Band Back Squat|Squat élastiques inversés
+1+Bands hung from the top of the rack hold part of the weight, mostly at the bottom.
+1+Des élastiques fixés en haut du rack portent une partie de la charge, surtout en bas.
+@heel-elevated-barbell-squat|barbell-squat|eq=barbell,rack,plate ca=squat,knee|Squat à la barre, talons surélevés|Barbell Cyclist Squat, Heels-Elevated Back Squat|Squat cycliste à la barre
+1=Stand with your heels on a small wedge or a plate, feet about hip-width apart. Rest the barbell on your upper back, hands just outside your shoulders. | 3=Let your knees move forward over your toes and go as low as you can with a flat back.
+1=Debout, talons sur une petite cale ou un disque, pieds à peu près à largeur de hanches. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules. | 3=Laissez les genoux avancer au-dessus des orteils et descendez aussi bas que possible, dos plat.
+@box-squat-with-bands|barbell-box-squats|eq=barbell,rack,box,band ca=squat,band goals=strength,power|Squat sur caisse avec élastiques|Banded Box Squat|Box squat avec élastiques
+1+The bands pull harder as you rise.
+1+Les élastiques tirent plus fort en montant.
+@box-squat-with-chains|barbell-box-squats|goals=strength,power|Squat sur caisse avec chaînes|Chain Box Squat|Box squat avec chaînes
+1+The chains leave the floor as you rise, so the weight grows on the way up.
+1+Les chaînes quittent le sol en montant : la charge augmente vers le haut.
+@pause-front-squat|front-squat|>|Squat avant avec pause|Paused Front Squat|Front squat avec pause
+3+Stay still for two seconds, elbows high.
+3+Restez immobile deux secondes, coudes hauts.
+@front-box-squat|barbell-box-squats||Squat avant sur caisse|Front Squat to Box, Box Front Squat|Front squat sur caisse
+1>Rest the barbell on the front of your shoulders, elbows high.
+1>Posez la barre sur l'avant des épaules, coudes hauts.
+@frankenstein-squat|front-squat|goals=strength,posture ca=technique,squat|Squat avant bras tendus|Zombie Squat, Frankenstein Front Squat, No-Hands Front Squat|Squat zombie
+1>Rest a light barbell on the front of your shoulders and stretch your arms straight out in front of you, without holding the bar. | 2=Bend your hips and knees together and sit down, keeping your arms level so that the bar cannot roll.
+1>Posez une barre légère sur l'avant des épaules et tendez les bras droit devant vous, sans tenir la barre. | 2=Fléchissez hanches et genoux ensemble et descendez, bras à l'horizontale pour que la barre ne roule pas.
+@cross-arm-front-squat|front-squat||Squat avant bras croisés|Crossed-Arm Front Squat, Bodybuilder Front Squat, California Grip Front Squat|Front squat bras croisés
+1>Rest the barbell on the front of your shoulders, cross your arms over it and lift your elbows.
+1>Posez la barre sur l'avant des épaules, croisez les bras par-dessus et montez les coudes.
+@sandbag-zercher-squat|zercher-squat|eq=sandbag L=b goals=strength,daily|Squat Zercher avec sac de sable|Sandbag Front-Carry Squat|
+1>Hold a sandbag in the bend of your elbows, close to your body.
+1>Tenez un sac de sable au creux des coudes, près du corps.
+@kettlebell-sumo-squat|dumbbell-sumo-squat|eq=kettlebell|Squat sumo avec kettlebell|KB Sumo Squat, Kettlebell Plié Squat|
+1>Hold a kettlebell by the handle with both hands, between your legs.
+1>Tenez un kettlebell par la poignée, à deux mains, entre les jambes.
+@one-arm-kettlebell-overhead-squat|dumbbell-overhead-squat|eq=kettlebell +uni goals=strength,mobility,balance|Squat, kettlebell au-dessus de la tête|Single-Arm Kettlebell Overhead Squat, One-Arm Overhead Squat|Overhead squat à un bras
+1=Hold a kettlebell above one shoulder with a straight arm and stretch the other arm out to the side, feet shoulder-width apart. | 2=Squat down slowly and keep the weight above the middle of your feet. | 3=Go only as low as you can with a straight arm and a flat back.
+1=Tenez un kettlebell au-dessus d'une épaule, bras tendu, et écartez l'autre bras sur le côté, pieds à largeur d'épaules. | 2=Descendez lentement en gardant la charge au-dessus du milieu des pieds. | 3=N'allez pas plus bas que ce que permettent un bras tendu et un dos plat.
+@goblet-box-squat|bodyweight-box-squat|eq=dumbbell,box >|Squat gobelet sur caisse|Goblet Squat to Box, Dumbbell Box Squat|
+1>Hold one dumbbell upright against your chest, both hands under the top end.
+1>Tenez un haltère à la verticale contre la poitrine, les deux mains sous la partie haute.
+@goblet-sumo-squat|dumbbell-sumo-squat||Squat sumo gobelet|Sumo Goblet Squat, Wide-Stance Goblet Squat|
+1>Hold one dumbbell upright against your chest, both hands under the top end.
+1>Tenez un haltère à la verticale contre la poitrine, les deux mains sous la partie haute.
+@b-stance-goblet-squat|dumbbell-goblet-squat|+uni > goals=strength,muscle|Squat gobelet, un pied en appui|Kickstand Goblet Squat, Staggered-Stance Goblet Squat|Squat gobelet B-stance
+1=Stand with one foot half a step behind the other, its heel lifted. Hold one dumbbell upright against your chest, both hands under the top end. | 2=Keep most of your weight on the front foot and sit down, chest up. | 3=Go as low as you can with a flat back and your front heel down. | 4=Push through the front foot to stand up; the back foot only helps you to balance.
+1=Debout, un pied un demi-pas derrière l'autre, talon levé. Tenez un haltère à la verticale contre la poitrine, les deux mains sous la partie haute. | 2=Gardez presque tout le poids sur le pied avant et descendez, buste droit. | 3=Descendez aussi bas que possible, dos plat et talon avant posé. | 4=Poussez avec le pied avant pour remonter ; le pied arrière n'aide qu'à l'équilibre.
+@goblet-squat-hold|dumbbell-goblet-squat|+time br=hold ca=hold,knee goals=strength,mobility|Squat gobelet tenu en bas|Goblet Squat Isometric Hold|Squat gobelet isométrique
+2=Sit down between your heels until your thighs are about level, chest up. | 3=Stay there, elbows inside your knees and heels down. | 4=Push the floor away to finish.
+2=Descendez entre vos talons jusqu'à avoir les cuisses à peu près à l'horizontale, buste droit. | 3=Restez en bas, coudes à l'intérieur des genoux et talons posés. | 4=Poussez dans le sol pour terminer.
+@medicine-ball-squat|bodyweight-squat|eq=medicine_ball >|Squat avec médecine-ball|Med Ball Squat|Squat avec ballon lesté
+1>Hold a medicine ball against your chest with both hands.
+1>Tenez un médecine-ball contre la poitrine à deux mains.
+@plate-counterbalance-squat|bodyweight-squat|eq=plate ca=squat goals=strength,mobility,balance|Squat avec disque en contrepoids|Counterbalance Squat, Plate Squat|
+1>Hold a light plate against your chest with both hands. | 2=Sit down between your heels and push the plate forward at the same time: it keeps you in balance. | 4=Push the floor away and bring the plate back to your chest as you stand up.
+1>Tenez un disque léger contre la poitrine à deux mains. | 2=Descendez entre vos talons en poussant le disque vers l'avant : il vous garde en équilibre. | 4=Poussez dans le sol et ramenez le disque à la poitrine en remontant.
+@goblet-squat-to-curl|dumbbell-goblet-squat|goals=strength,muscle >|Squat gobelet et flexion des bras|Goblet Squat Curl, Squat Curl|Squat gobelet et curl
++3=Stay low, straighten your arms between your knees, then bend them to bring the weight back to your chest.
++3=Restez en bas, tendez les bras entre les genoux, puis pliez-les pour ramener la charge à la poitrine.
+@narrow-stance-bodyweight-squat|bodyweight-squat|ca=squat,knee|Squat pieds serrés, sans charge|Close-Stance Bodyweight Squat|
+1=Stand with your feet close together, toes almost straight ahead. Stretch your arms forward for balance.
+1=Debout, pieds rapprochés, pointes presque droit devant. Tendez les bras devant vous pour l'équilibre.
+@prisoner-squat|bodyweight-squat|goals=strength,posture,warmup|Squat mains derrière la tête|Hands-Behind-Head Squat|Squat du prisonnier
+1>Put your fingertips behind your ears and open your elbows wide.
+1>Placez le bout des doigts derrière les oreilles et ouvrez grand les coudes.
+@squat-pulses|bodyweight-squat|goals=endurance,muscle br=rhythm|Petits rebonds en squat|Pulse Squat, Squat Pulse|Squats pulsés
+3=Go down until your thighs are about level, heels down. | 4=Rise only a third of the way and go down again, without a pause, before you stand up.
+3=Descendez jusqu'à avoir les cuisses à peu près à l'horizontale, talons posés. | 4=Remontez d'un tiers seulement et redescendez, sans pause, avant de vous relever.
+@squat-hold|bodyweight-squat|+time br=hold ca=hold,knee goals=endurance,strength|Squat tenu|Isometric Squat, Squat Isometric Hold, Bodyweight Squat Hold|Squat isométrique
+3=Stop when your thighs are about level and stay there, heels down and chest up. | 4=Push the floor away and stand up when you can no longer keep the position.
+3=Arrêtez-vous quand les cuisses sont à peu près à l'horizontale et restez là, talons posés et buste droit. | 4=Poussez dans le sol et relevez-vous dès que vous ne tenez plus la position.
+@squat-with-mini-band|bodyweight-squat|eq=band ca=squat,band goals=strength,warmup >|Squat avec mini-bande|Mini-Band Squat, Loop Band Squat, Knee-Banded Squat|Squat avec élastique aux genoux
+1+Put a short loop band just above your knees. | 2=Bend your hips and knees together and sit down, pressing your knees out against the band.
+1+Placez une bande élastique en boucle juste au-dessus des genoux. | 2=Fléchissez hanches et genoux ensemble et descendez, en poussant les genoux vers l'extérieur contre la bande.
+@squat-with-side-leg-raise|bodyweight-squat|goals=strength,balance,warmup ca=balance|Squat et jambe levée sur le côté|Squat to Side Kick, Squat with Side Kick|
+4=Stand up and lift one leg out to the side, trunk tall. | +4=Put the foot down and change sides at each repetition.
+4=Relevez-vous et levez une jambe sur le côté, buste droit. | +4=Reposez le pied et changez de côté à chaque répétition.
+@squat-to-front-kick|bodyweight-squat|goals=conditioning,strength,coordination ca=balance br=sharp|Squat et coup de pied avant|Squat Kick, Front Kick Squat|
+1=Stand with your feet about shoulder-width apart, hands closed in front of your chest. | 4=Stand up and, in the same movement, lift one knee and kick forward. | +4=Put the foot down and change legs at each repetition.
+1=Debout, pieds à peu près à largeur d'épaules, poings fermés devant la poitrine. | 4=Relevez-vous et, dans le même mouvement, montez un genou et frappez vers l'avant. | +4=Reposez le pied et changez de jambe à chaque répétition.
+@kettlebell-pistol-squat|pistol-squat|eq=kettlebell ca=hard,balance >|Squat sur une jambe avec kettlebell|Goblet Pistol Squat, Weighted Pistol Squat|Pistol squat lesté
+1+Hold a kettlebell against your chest with both hands. | 2=Sit down slowly, heel on the floor; the weight in front helps you to balance.
+1+Tenez un kettlebell contre la poitrine à deux mains. | 2=Descendez lentement, talon au sol ; la charge devant vous aide à l'équilibre.
+@kettlebell-cossack-squat|cossack-squat|eq=kettlebell >|Squat cosaque avec kettlebell|Goblet Cossack Squat|
+1+Hold a kettlebell against your chest with both hands.
+1+Tenez un kettlebell contre la poitrine à deux mains.
+@barbell-cossack-squat|cossack-squat|eq=barbell L=a ca=balance,heavy >|Squat cosaque à la barre|Side-to-Side Barbell Squat, BB Cossack Squat|Cossack squat à la barre
+1+Rest a light barbell on your upper back.
+1+Posez une barre légère sur le haut du dos.
+@stick-overhead-squat|barbell-overhead-squat|eq=dowel L=b goals=mobility,warmup ca=overhead,squat <|Squat avec bâton au-dessus de la tête|Dowel Overhead Squat, PVC Overhead Squat, Overhead Squat with Stick|Overhead squat au bâton
+1=Hold a stick above your head with a wide grip and straight arms. | 2=Pull the stick gently apart and turn your toes out a little. | 3=Squat down with the stick above the middle of your feet, only as low as your arms stay straight.
+1=Tenez un bâton au-dessus de la tête, prise large, bras tendus. | 2=Tirez légèrement comme pour étirer le bâton, pointes des pieds un peu ouvertes. | 3=Descendez en gardant le bâton au-dessus du milieu des pieds, tant que les bras restent tendus.
+@smith-machine-sumo-squat|smith-machine-squat|goals=strength,muscle|Squat sumo à la barre guidée|Smith Sumo Squat, Smith Machine Wide Squat|
+1=Stand with your feet well wider than your shoulders, toes turned out. Set the guided bar on your upper back and unlock it. | 2=Sit straight down and press your knees out over your toes.
+1=Debout, pieds nettement plus écartés que les épaules, pointes ouvertes. Placez la barre guidée sur le haut du dos et déverrouillez-la. | 2=Descendez à la verticale en poussant les genoux au-dessus des orteils.
+@smith-machine-box-squat|barbell-box-squats|eq=smith_machine,box ca=squat,machine L=b|Squat sur caisse à la barre guidée|Smith Box Squat|
+1>Set the guided bar on your upper back and unlock it.
+1>Placez la barre guidée sur le haut du dos et déverrouillez-la.
+@weighted-wall-sit|wall-sit|eq=wall,plate goals=strength,endurance >|Chaise contre un mur avec poids|Plate Wall Sit, Loaded Wall Sit|Chaise lestée
++2=Rest a plate or another weight on your thighs and hold it with your hands. | 3=Hold the position, your back flat on the wall; take the weight off before you stand up.
++2=Posez un disque ou une autre charge sur les cuisses et tenez-le avec les mains. | 3=Tenez la position, dos plaqué au mur ; retirez la charge avant de vous relever.
+@single-leg-wall-sit|wall-sit|+uni L=i goals=strength,endurance >|Chaise contre un mur sur une jambe|One-Leg Wall Sit|Chaise sur une jambe
++2=Lift one foot and stretch that leg out in front of you. | 3=Hold with your hips level and your back flat on the wall, then change legs.
++2=Décollez un pied et tendez cette jambe devant vous. | 3=Tenez, bassin droit et dos plaqué au mur, puis changez de jambe.
+@wall-sit-with-ball-squeeze|wall-sit|eq=wall,ball|Chaise contre un mur, ballon entre les genoux|Wall Sit Adductor Squeeze|
++2=Hold a small ball between your knees and squeeze it gently. | 3=Hold the position without letting the ball go, your back flat on the wall.
++2=Tenez un petit ballon entre les genoux et serrez-le doucement. | 3=Tenez la position sans relâcher le ballon, dos plaqué au mur.

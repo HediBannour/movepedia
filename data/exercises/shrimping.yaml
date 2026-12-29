@@ -1,0 +1,63 @@
+id: mv-1288
+slug: shrimping
+name: {en: Hip Escape, fr: Esquive de hanches au sol}
+aliases:
+  en: [Shrimping, Shrimp Drill]
+  fr: [Crevette]
+pattern: locomotion
+position: supine
+level: beginner
+goals: [coordination, mobility, conditioning]
+practices: [martial_arts]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with one knee bent, foot flat.
+    - Turn onto your side and push off that foot.
+    - Slide your hips back and reach your hands towards your feet.
+    - Lie on your back again and change sides.
+  fr:
+    - Sur le dos, un genou plié, pied à plat.
+    - Tournez-vous sur le côté et poussez sur ce pied.
+    - Glissez les hanches en arrière en allongeant les mains vers les pieds.
+    - Revenez sur le dos et changez de côté.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: hips-do-not-slide-away, form: hips}
+  - {id: staying-flat-on-the-back, form: flat}
+  - {id: head-drops-back, form: neck}
+  - {id: speed-without-control}
+easier: []
+harder: []
+animation:
+  file: shrimping
+  seconds: 5.4
+  angles:
+    knee: [60, 140]
+    hip: [0, 80]
+    hip_side: [0, 35]
+    ankle: [-30, -5]
+    shoulder: [10, 100]
+    elbow: [5, 105]
+    spine: [10, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

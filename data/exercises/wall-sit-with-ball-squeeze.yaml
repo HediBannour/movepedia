@@ -1,0 +1,53 @@
+id: mv-1507
+slug: wall-sit-with-ball-squeeze
+name: {en: Wall Sit with Ball Squeeze, fr: "Chaise contre un mur, ballon entre les genoux"}
+aliases:
+  en: [Wall Sit Adductor Squeeze]
+  fr: []
+pattern: squat
+position: standing
+level: beginner
+goals: [endurance, strength]
+practices: []
+equipment: [wall, ball]
+muscles:
+  - {id: quads, role: primary}
+  - {id: adductors, role: primary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lean your whole back against a wall and walk your feet forward.
+    - Slide down until your knees and hips make about a right angle.
+    - Hold a small ball between your knees and squeeze it gently.
+    - Hold the position without letting the ball go, your back flat on the wall.
+  fr:
+    - Appuyez tout le dos contre un mur et avancez les pieds.
+    - Glissez vers le bas jusqu'à ce que genoux et hanches forment à peu près un angle droit.
+    - Tenez un petit ballon entre les genoux et serrez-le doucement.
+    - Tenez la position sans relâcher le ballon, dos plaqué au mur.
+breathing: hold
+cautions: [hold]
+mistakes:
+  - {id: sitting-too-high, form: high}
+  - {id: back-leaves-the-wall, form: lean}
+  - {id: knees-cave-in, form: knees}
+easier: []
+harder: []
+animation:
+  file: wall-sit-with-ball-squeeze
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

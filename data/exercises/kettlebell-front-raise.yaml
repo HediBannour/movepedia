@@ -1,0 +1,57 @@
+id: mv-0300
+slug: kettlebell-front-raise
+name: {en: Kettlebell Front Raise, fr: Élévation avant avec kettlebell}
+aliases:
+  en: [KB Front Raise, Kettlebell Front Delt Raise, Two-Hand Kettlebell Front Raise, Kettlebell Front Shoulder Raise]
+  fr: []
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall, belly tight. Hold a kettlebell with both hands in front of your thighs.
+    - Keep your arms almost straight.
+    - Lift the weight in front of you to shoulder height.
+    - Lower slowly without leaning back.
+  fr:
+    - Debout, ventre serré. Tenez un kettlebell à deux mains devant les cuisses.
+    - Gardez les bras presque tendus.
+    - Levez la charge devant vous jusqu'à hauteur d'épaules.
+    - Redescendez lentement sans vous pencher en arrière.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arms-go-too-high, form: high}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: kettlebell-front-raise
+  seconds: 3.2
+  angles:
+    shoulder: [25, 85]
+    elbow: [20, 65]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

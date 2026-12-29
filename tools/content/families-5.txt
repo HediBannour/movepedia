@@ -1,0 +1,18 @@
+@legcurlstand pattern=knee_flexion pos=standing goals=muscle,strength breath=lift caut=machine uni
+Stand facing the pad with your thighs against it and the roller behind one ankle. | Keep your hips on the pad and your trunk still. | Bend the knee and bring your heel towards your buttock. | Lower slowly. Change legs.
+Debout face au coussin, cuisses en appui, boudin derrière une cheville. | Gardez les hanches contre le coussin et le buste immobile. | Pliez le genou et ramenez le talon vers la fesse. | Redescendez lentement. Changez de jambe.
+@inclinefront pattern=shoulder_raise pos=prone goals=muscle breath=lift caut=shoulder
+Lie face down on an inclined bench, a light dumbbell in each hand, arms hanging. | Keep your arms almost straight. | Lift them forward until they are in line with your body. | Lower slowly.
+Allongez-vous sur le ventre sur un banc incliné, un haltère léger dans chaque main, bras pendants. | Gardez les bras presque tendus. | Levez-les vers l'avant jusqu'à l'alignement du corps. | Redescendez lentement.
+@rearcable pattern=rear_delt pos=standing goals=muscle,posture breath=lift caut=shoulder
+Stand between two pulleys at shoulder height and hold the left cable in your right hand and the right one in your left. | Keep your arms almost straight. | Open your arms out to the sides. | Return slowly.
+Entre deux poulies à hauteur d'épaules, tenez le câble gauche de la main droite et le droit de la main gauche. | Gardez les bras presque tendus. | Ouvrez les bras sur les côtés. | Revenez lentement.
+@spider pattern=elbow_flexion pos=prone goals=muscle breath=lift caut=elbow
+Lie face down on an inclined bench and let your arms hang with a light bar, palms forward. | Keep your upper arms vertical and still. | Bend your elbows and lift the bar. | Lower slowly until your arms are straight.
+Allongez-vous sur le ventre sur un banc incliné, bras pendants avec une barre légère, paumes vers l'avant. | Gardez le haut des bras vertical et immobile. | Pliez les coudes et montez la barre. | Redescendez lentement jusqu'à tendre les bras.
+@pullovermachine pattern=vertical_pull pos=seated goals=muscle breath=lift caut=machine,shoulder
+Sit with your back on the pad and hold the bar or pads above your head. | Keep your ribs down. | Pull in an arc until your hands are in front of your belly. | Let the weight rise slowly.
+Asseyez-vous dos contre le coussin et tenez la barre ou les appuis au-dessus de la tête. | Gardez les côtes basses. | Tirez en arc jusqu'à avoir les mains devant le ventre. | Laissez remonter lentement.
+@backstroke pattern=swim pos=supine goals=conditioning,endurance breath=swim caut=water
+Lie on your back in the water, body long, eyes on the ceiling or sky. | Kick from the hips and keep your belly near the surface. | Move one arm after the other over your head and pull it back beside you. | Turn your body a little with each stroke.
+Allongez-vous sur le dos dans l'eau, corps long, regard vers le haut. | Battez des jambes à partir des hanches et gardez le ventre près de la surface. | Passez un bras après l'autre au-dessus de la tête et tirez l'eau le long du corps. | Tournez légèrement le corps à chaque mouvement.

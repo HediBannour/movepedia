@@ -1,0 +1,57 @@
+id: mv-1570
+slug: kneeling-medicine-ball-chest-throw
+name: {en: Kneeling Medicine Ball Chest Throw, fr: Lancer de poitrine à genoux}
+aliases:
+  en: [Kneeling Chest Pass, Tall-Kneeling Med Ball Chest Throw, Kneeling Med Ball Throw]
+  fr: [Passe de poitrine à genoux]
+pattern: horizontal_push
+position: kneeling
+level: intermediate
+goals: [power]
+practices: []
+equipment: [medicine_ball, wall, mat]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel facing a wall, trunk upright, the ball at your chest.
+    - Tighten your belly and buttocks.
+    - Push the ball hard and straight against the wall until your arms are long.
+    - Catch it softly and repeat.
+  fr:
+    - À genoux face à un mur, buste droit, ballon contre la poitrine.
+    - Serrez le ventre et les fessiers.
+    - Poussez fort le ballon, droit contre le mur, jusqu'à tendre les bras.
+    - Rattrapez-le en souplesse et recommencez.
+breathing: sharp
+cautions: [comfort]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: kneeling-medicine-ball-chest-throw
+  seconds: 2.4
+  angles:
+    hip: [0, 15]
+    shoulder: [30, 95]
+    elbow: [25, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

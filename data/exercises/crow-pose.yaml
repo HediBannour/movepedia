@@ -1,0 +1,56 @@
+id: mv-0733
+slug: crow-pose
+name: {en: Crow Pose, fr: Posture du corbeau}
+aliases:
+  en: [Bakasana, Crane Pose, Kakasana]
+  fr: [Bakasana, Posture de la grue]
+pattern: balance
+position: support
+level: advanced
+goals: [balance, strength]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: chest, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Squat and place your hands on the floor, shoulder-width apart.
+    - Bend your elbows and rest your knees on the backs of your arms.
+    - Lean forward and look ahead until your feet leave the floor.
+    - Hold and breathe. Put a cushion in front of you at first.
+  fr:
+    - Accroupissez-vous et posez les mains au sol, à largeur d'épaules.
+    - Pliez les coudes et posez les genoux sur l'arrière des bras.
+    - Penchez-vous en avant, regard devant, jusqu'à décoller les pieds.
+    - Tenez en respirant. Mettez un coussin devant vous au début.
+breathing: hold
+cautions: [wrist, hard]
+mistakes:
+  - {id: head-drops-forward, form: neck}
+  - {id: hips-stay-too-low, form: half}
+easier: []
+harder: [side-crow-pose, firefly-pose]
+animation:
+  file: crow-pose
+  seconds: 6.4
+  angles:
+    knee: [135, 150]
+    hip: [125, 145]
+    elbow: [65, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

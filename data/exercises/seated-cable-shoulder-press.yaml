@@ -1,0 +1,55 @@
+id: mv-1892
+slug: seated-cable-shoulder-press
+name: {en: Seated Cable Shoulder Press, fr: Développé assis aux poulies}
+aliases:
+  en: [Cable Seated Overhead Press, Seated Dual Cable Shoulder Press]
+  fr: []
+pattern: vertical_push
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable, bench]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall between two low pulleys, feet flat, one handle in each hand at shoulder height.
+    - Tighten your belly and keep your back in place.
+    - Push the weight straight up until your arms are straight above your head.
+    - Lower it slowly to your shoulders.
+  fr:
+    - Asseyez-vous droit entre deux poulies basses, pieds à plat, une poignée dans chaque main à hauteur d'épaules.
+    - Serrez le ventre et gardez le dos en place.
+    - Poussez la charge à la verticale jusqu'à tendre les bras au-dessus de la tête.
+    - Redescendez-la lentement aux épaules.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+easier: []
+harder: []
+animation:
+  file: seated-cable-shoulder-press
+  seconds: 3.2
+  angles:
+    shoulder: [30, 170]
+    elbow: [25, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

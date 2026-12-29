@@ -1,0 +1,57 @@
+id: mv-1357
+slug: cambre
+name: {en: Cambré, fr: Cambré à la barre}
+aliases:
+  en: [Cambré Back, Ballet Backbend]
+  fr: [Cambré]
+pattern: trunk_extension
+position: standing
+level: intermediate
+goals: [mobility, posture]
+practices: [dance]
+equipment: [support]
+muscles:
+  - {id: core, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand beside a support with your feet turned out and one arm raised.
+    - Breathe in and grow taller.
+    - Let your head and upper back go backwards while your hips stay above your feet.
+    - Breathe out and come up slowly. Change sides.
+  fr:
+    - Debout près d'un appui, pieds ouverts, un bras levé.
+    - Inspirez et grandissez-vous.
+    - Laissez partir la tête et le haut du dos en arrière, hanches au-dessus des pieds.
+    - Expirez et revenez lentement. Changez de côté.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: neck-folds-back, form: neck}
+  - {id: hips-slide-forward, form: hips}
+easier: []
+harder: []
+animation:
+  file: cambre
+  seconds: 5
+  angles:
+    shoulder: [115, 145]
+    elbow: [55, 75]
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

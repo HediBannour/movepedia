@@ -1,0 +1,57 @@
+id: mv-0235
+slug: close-grip-incline-push-up
+name: {en: Close-Grip Incline Push-Up, fr: "Pompe serrée, mains surélevées"}
+aliases:
+  en: [Close-Grip Incline Pushup, Narrow-Grip Incline Push-Up, Triceps Incline Push-Up]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: beginner
+goals: [strength, muscle, endurance]
+practices: []
+equipment: [bench]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands close together on a bench and walk your feet back. Keep your elbows along your sides.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor.
+    - Push the floor away until your arms are straight.
+  fr:
+    - Posez les mains rapprochées sur un banc et reculez les pieds. Gardez les coudes le long du corps.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol.
+    - Repoussez le sol jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: []
+harder: []
+animation:
+  file: close-grip-incline-push-up
+  seconds: 3
+  angles:
+    shoulder: [25, 75]
+    elbow: [5, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

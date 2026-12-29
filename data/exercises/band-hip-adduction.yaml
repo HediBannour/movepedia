@@ -1,0 +1,52 @@
+id: mv-1820
+slug: band-hip-adduction
+name: {en: Band Hip Adduction, fr: Adduction de hanche avec élastique}
+aliases:
+  en: [Banded Hip Adduction, Standing Band Adduction, Band Inner Thigh Pull]
+  fr: []
+pattern: hip_adduction
+position: standing
+level: beginner
+goals: [strength, balance]
+practices: []
+equipment: [band, support]
+muscles:
+  - {id: adductors, role: primary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Fix a band near the floor beside you and loop it around the ankle closest to it.
+    - Hold a support and let the leg move out.
+    - Pull it in and slightly across the other leg.
+    - Go back slowly. Change legs after your set.
+  fr:
+    - Fixez un élastique près du sol, à côté de vous, et passez-le autour de la cheville la plus proche.
+    - Tenez-vous et laissez la jambe s'écarter.
+    - Ramenez-la jusqu'à croiser légèrement l'autre jambe.
+    - Revenez lentement. Changez de jambe après la série.
+breathing: lift
+cautions: [balance, band]
+mistakes:
+  - {id: body-leans-to-the-side, form: swing}
+  - {id: leg-lifts-only-a-little, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: band-hip-adduction
+  seconds: 3
+  angles:
+    hip_side: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

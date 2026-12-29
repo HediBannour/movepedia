@@ -1,0 +1,55 @@
+id: mv-1960
+slug: batwing-row
+name: {en: Batwing Row, fr: "Tirage en haut d'amplitude, poitrine appuyée"}
+aliases:
+  en: [Batwing, Bat Wing Row, Top-Half Dumbbell Row]
+  fr: [Batwing row]
+pattern: horizontal_pull
+position: prone
+level: beginner
+goals: [muscle, posture]
+practices: []
+equipment: [dumbbell, incline_bench]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie with your chest on an inclined bench and pull a dumbbell up beside your ribs in each hand.
+    - Keep your chest on the pad.
+    - Squeeze your shoulder blades together and pull the weights a little higher.
+    - Let them down only a few centimetres and start again.
+  fr:
+    - Allongez la poitrine sur un banc incliné et montez un haltère de chaque côté des côtes.
+    - Gardez la poitrine sur le coussin.
+    - Serrez les omoplates et montez encore un peu les charges.
+    - Ne redescendez que de quelques centimètres et recommencez.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: chest-leaves-the-pad, form: up}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: batwing-row
+  seconds: 4.4
+  angles:
+    shoulder: [65, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

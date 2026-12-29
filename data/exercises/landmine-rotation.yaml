@@ -1,0 +1,57 @@
+id: mv-0852
+slug: landmine-rotation
+name: {en: Landmine Rotation, fr: Rotation avec une barre fixée au sol}
+aliases:
+  en: [Landmine 180, Landmine Twist, Barbell Landmine Rotation]
+  fr: [Landmine twist]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [strength, power]
+practices: []
+equipment: [landmine]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet apart and hold the end of the bar in front of your face with both hands.
+    - Turn your trunk and lower the bar to one hip.
+    - Let your feet turn a little and keep your arms almost straight.
+    - Bring it back up and go to the other side.
+  fr:
+    - Debout, pieds écartés, tenez le bout de la barre devant le visage à deux mains.
+    - Tournez le buste et descendez la barre vers une hanche.
+    - Laissez les pieds tourner un peu et gardez les bras presque tendus.
+    - Remontez et allez de l'autre côté.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: only-the-arms-move, form: arms}
+  - {id: rushing-the-reps, form: tempo}
+easier: [cable-standing-low-to-high-wood-chopper]
+harder: []
+animation:
+  file: landmine-rotation
+  seconds: 4.6
+  angles:
+    hip: [10, 25]
+    shoulder: [15, 85]
+    elbow: [25, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

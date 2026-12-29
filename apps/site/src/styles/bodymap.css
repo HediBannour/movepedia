@@ -1,0 +1,22 @@
+.bodymap { display: grid; grid-template-columns: minmax(20rem, 1fr) minmax(0, 1.2fr); gap: var(--s5) var(--s6); align-items: start; }
+.bodymap .figure { position: sticky; top: var(--s4); }
+.bodymap .stage { position: relative; background: var(--stage); height: clamp(24rem, 76vh, 46rem); border-bottom: 3px solid var(--ink); }
+.bodymap .canvas { position: absolute; inset: 0; }
+.bodymap .canvas[hidden] { display: none; }
+.bodymap .canvas canvas { cursor: pointer; }
+.bodymap .status { position: absolute; inset-inline: 0; bottom: var(--s4); margin-inline: auto; width: max-content; background: var(--paper); padding: var(--s2) var(--s4); }
+.bodymap .stills { display: grid; grid-template-columns: 1fr 1fr; height: 100%; }
+.bodymap .stills img { width: 100%; height: 100%; object-fit: contain; object-position: bottom; }
+.bodymap .turn { margin-top: var(--s3); gap: var(--s2); }
+.bodymap .result { min-height: 4.5rem; padding-top: var(--s3); display: flex; flex-wrap: wrap; gap: var(--s2) var(--s4); align-items: center; font-weight: 650; }
+.bodymap .lists { columns: 2 17rem; column-gap: var(--s6); }
+.bodymap .lists section { break-inside: avoid; padding-bottom: var(--s5); }
+.bodymap .lists h2 { font-size: 1.35rem; margin-bottom: var(--s2); }
+.bodymap .lists li { padding: var(--s1) 0 var(--s1) var(--s3); border-inline-start: 5px solid transparent; line-height: 1.35; }
+.bodymap .lists li a { font-weight: 650; display: inline-block; padding-block: 0.35rem; }
+.bodymap .lists li.on { border-color: var(--work-fill); background: var(--stage-low); }
+@media (max-width: 54rem) {
+  .bodymap { grid-template-columns: minmax(0, 1fr); }
+  .bodymap .figure { position: static; }
+  .bodymap .stage { height: 62vh; }
+}

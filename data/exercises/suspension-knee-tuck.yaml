@@ -1,0 +1,58 @@
+id: mv-0590
+slug: suspension-knee-tuck
+name: {en: Suspension Knee Tuck, fr: "Genoux à la poitrine, pieds dans les sangles"}
+aliases:
+  en: [Suspension Strap Knee Tuck, Suspended Crunch, Suspended Knee Tuck]
+  fr: []
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Put your feet in the straps and take a push-up position.
+    - Make one straight line from your head to your heels.
+    - Tighten your belly and buttocks. Pull your knees to your chest and return slowly.
+    - Your hips never sink.
+  fr:
+    - Pieds dans les sangles, prenez la position de pompe.
+    - Formez une ligne droite de la tête aux talons.
+    - Serrez le ventre et les fessiers. Ramenez les genoux vers la poitrine et revenez lentement.
+    - Le bassin ne s'affaisse jamais.
+breathing: hold
+cautions: [strap, wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-hips, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: [suspension-pike]
+animation:
+  file: suspension-knee-tuck
+  seconds: 3.2
+  angles:
+    knee: [5, 140]
+    hip: [0, 110]
+    shoulder: [75, 95]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

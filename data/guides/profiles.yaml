@@ -1,0 +1,36 @@
+slug: profiles
+title: { en: Adapting to who you are, fr: Adapter selon son profil }
+short:
+  en: 'The same movements serve almost everyone. What changes is the load, the range, the support and the pace. With an illness, a pregnancy or a recent operation, a health professional decides with you.'
+  fr: 'Les mêmes mouvements servent presque à tout le monde. Ce qui change : la charge, l''amplitude, l''appui et le rythme. Avec une maladie, une grossesse ou une opération récente, un professionnel de santé décide avec vous.'
+parts:
+  - title: { en: Children and teenagers, fr: Enfants et adolescents }
+    text:
+      - en: 'An average of 60 minutes of lively activity a day, across the week, brings health benefits. Playing counts.'
+        fr: 'Une moyenne de 60 minutes d''activité soutenue par jour, sur la semaine, est bénéfique pour la santé. Jouer compte.'
+        by: [{ ref: who-2020, passage: 'Among children and adolescents, an average of 60 min/day of moderate-to-vigorous intensity aerobic physical activity across the week provides health benefits.' }]
+      - { en: 'Strength work is fine when an adult who knows the movements is there: clean form first, light loads, no contest.', fr: 'Le renforcement convient avec un adulte qui connaît les mouvements : le geste d''abord, des charges légères, pas de concours.' }
+  - title: { en: After 65, fr: Après 65 ans }
+    text:
+      - en: 'Strength training is one of the best ways to slow the loss of strength and muscle, and to stay independent.'
+        fr: 'Le renforcement est l''un des meilleurs moyens de freiner la perte de force et de muscle, et de rester autonome.'
+        by: [{ ref: fragala-2019, passage: 'countering muscle disuse through resistance training is a powerful intervention to combat the loss of muscle strength and muscle mass, physiological vulnerability, and their debilitating consequences on physical functioning, mobility, independence' }]
+      - en: 'Add balance work: programmes built on balance and everyday movements lower the number of falls by 24%.'
+        fr: 'Ajoutez de l''équilibre : les programmes fondés sur l''équilibre et les gestes du quotidien réduisent le nombre de chutes de 24 %.'
+        by: [{ ref: sherrington-2019, passage: 'Compared with control, balance and functional exercises reduce the rate of falls by 24% (RaR 0.76, 95% CI 0.70 to 0.81; 7920 participants, 39 studies; high-certainty evidence)' }]
+  - title: { en: 'Women, men, and everyone else', fr: 'Femmes, hommes, et toute autre personne' }
+    text:
+      - en: 'On average men have more muscle than women, above all in the upper body. This says nothing about you: choose the load from what you can lift, not from your sex.'
+        fr: 'En moyenne, les hommes ont plus de muscle que les femmes, surtout dans le haut du corps. Cela ne dit rien de vous : choisissez la charge d''après ce que vous soulevez, pas d''après votre sexe.'
+        by: [{ ref: janssen-2000, passage: 'men have more SM than women and that these gender differences are greater in the upper body' }]
+  - title: { en: 'Pregnancy, illness, disability', fr: 'Grossesse, maladie, handicap' }
+    text:
+      - en: 'The World Health Organization has recommendations for pregnancy, long-term illness and disability: being active is encouraged there too. How to do it depends on your situation, and Movepedia does not know it.'
+        fr: 'L''Organisation mondiale de la santé a des recommandations pour la grossesse, les maladies de longue durée et le handicap : y être actif est aussi encouragé. La façon de faire dépend de votre situation, et Movepedia ne la connaît pas.'
+        by: [{ ref: who-2020, passage: 'there are specific recommendations for specific populations including for pregnant and postpartum women and people living with chronic conditions or disability' }]
+practice:
+  - { en: 'Less steady? Do the standing exercises next to a wall or a heavy chair.', fr: 'Moins stable ? Faites les exercices debout près d''un mur ou d''une chaise lourde.' }
+  - { en: 'Short on range? Raise the hands or the seat, and lower them again over the weeks.', fr: 'Peu d''amplitude ? Surélevez les mains ou l''assise, puis redescendez au fil des semaines.' }
+  - { en: 'Movepedia only publishes versions for fragile people once a named professional has approved them.', fr: 'Movepedia ne publie de version pour des personnes fragiles qu''après l''accord d''un professionnel nommé.' }
+exercises: [bodyweight-box-squat, incline-push-up, single-leg-balance, heel-and-toe-walks]
+reviews: []

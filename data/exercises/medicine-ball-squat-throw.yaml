@@ -1,0 +1,62 @@
+id: mv-1061
+slug: medicine-ball-squat-throw
+name: {en: Medicine Ball Vertical Toss, fr: Lancer vertical en squat}
+aliases:
+  en: [Squat Toss, Overhead Squat Throw]
+  fr: [Lancer vers le haut]
+pattern: squat
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [medicine_ball]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the ball against your chest in an open space.
+    - Squat down a little.
+    - Jump up and throw the ball as high as you can.
+    - Keep your hands up and catch it with soft elbows and knees, or step back and let it bounce.
+  fr:
+    - Tenez le ballon contre la poitrine dans un espace dégagé.
+    - Descendez un peu en squat.
+    - Sautez et lancez le ballon le plus haut possible.
+    - Gardez les mains hautes et rattrapez-le en pliant les coudes et les genoux, ou reculez et laissez-le rebondir.
+breathing: sharp
+cautions: [overhead, space]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: round}
+  - {id: speed-without-control, form: tempo}
+  - {id: throwing-with-the-arms-only}
+easier: []
+harder: []
+animation:
+  file: medicine-ball-squat-throw
+  seconds: 3.2
+  angles:
+    knee: [5, 120]
+    hip: [-5, 100]
+    ankle: [-30, 45]
+    shoulder: [30, 160]
+    elbow: [15, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

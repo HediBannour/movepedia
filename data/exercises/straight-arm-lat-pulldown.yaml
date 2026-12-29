@@ -1,0 +1,58 @@
+id: mv-0467
+slug: straight-arm-lat-pulldown
+name: {en: Straight-Arm Lat Pulldown, fr: Tirage bras tendus à la poulie}
+aliases:
+  en: [Cable Straight Arm Pulldown, Straight-Arm Pulldown, Standing Straight-Arm Pulldown]
+  fr: [Pullover poulie]
+pattern: vertical_pull
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: lats, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand facing the high pulley, a step away, leaning slightly forward. Hold a straight bar.
+    - Keep your arms almost straight.
+    - Pull the handle down in an arc to your thighs.
+    - Let it rise slowly.
+  fr:
+    - Debout face à la poulie haute, un pas en arrière, buste légèrement penché. Tenez une barre droite.
+    - Gardez les bras presque tendus.
+    - Tirez la poignée en arc jusqu'aux cuisses.
+    - Laissez-la remonter lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: elbows-bend-it-becomes-a-pushdown, form: bent}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: body-swings-to-help, form: swing}
+easier: []
+harder: []
+animation:
+  file: straight-arm-lat-pulldown
+  seconds: 3.2
+  angles:
+    shoulder: [35, 135]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

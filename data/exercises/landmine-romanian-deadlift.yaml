@@ -1,0 +1,59 @@
+id: mv-1740
+slug: landmine-romanian-deadlift
+name: {en: Landmine Romanian Deadlift, fr: Soulevé de terre roumain à la barre fixée au sol}
+aliases:
+  en: [Landmine RDL, Landmine Hinge]
+  fr: [RDL landmine]
+pattern: hinge
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [landmine]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the end of the bar with both hands in front of your thighs, feet hip-width apart.
+    - Unlock your knees and push your hips back.
+    - Go down until the back of your thighs stretches, back flat and arms straight.
+    - Push your hips forward to stand up tall.
+  fr:
+    - Tenez l'extrémité de la barre à deux mains devant les cuisses, pieds à largeur de hanches.
+    - Déverrouillez les genoux et reculez les hanches.
+    - Descendez jusqu'à sentir l'arrière des cuisses s'étirer, dos plat et bras tendus.
+    - Poussez les hanches vers l'avant pour vous redresser.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: []
+animation:
+  file: landmine-romanian-deadlift
+  seconds: 4
+  angles:
+    knee: [15, 50]
+    hip: [10, 100]
+    shoulder: [30, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

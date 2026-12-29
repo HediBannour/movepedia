@@ -1,0 +1,15 @@
+name: A movement is missing
+description: Name it and describe it in your own words. En français aussi.
+labels: [exercise]
+body:
+  - type: input
+    id: name
+    attributes: { label: Name of the movement }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: 'How is it done, from the start to the end?', description: Three to six short sentences that you wrote yourself. Please do not copy a site or a book. }
+    validations: { required: true }
+  - type: input
+    id: equipment
+    attributes: { label: Equipment }

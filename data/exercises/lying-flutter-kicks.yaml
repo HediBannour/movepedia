@@ -1,0 +1,52 @@
+id: mv-0854
+slug: lying-flutter-kicks
+name: {en: Lying Flutter Kicks, fr: Battements de jambes sur le dos}
+aliases:
+  en: [Flutter Kicks]
+  fr: [Petits battements, Flutter kicks]
+pattern: trunk_flexion
+position: supine
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back with your hands beside your hips.
+    - Lift both legs a little and press your lower back down.
+    - Kick up and down in small, quick movements.
+    - Raise your legs higher if your back lifts.
+  fr:
+    - Sur le dos, mains à côté des hanches.
+    - Décollez un peu les deux jambes et appuyez le bas du dos.
+    - Faites de petits battements rapides.
+    - Montez les jambes si le dos se décolle.
+breathing: rhythm
+cautions: [lowback]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: knees-bend, form: knees}
+easier: []
+harder: [lying-straight-leg-raise]
+animation:
+  file: lying-flutter-kicks
+  seconds: 0.7
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

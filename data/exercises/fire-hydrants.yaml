@@ -1,0 +1,56 @@
+id: mv-0168
+slug: fire-hydrants
+name: {en: Fire Hydrants, fr: Ouverture de hanche à quatre pattes}
+aliases:
+  en: [Fire Hydrant, Quadruped Hip Abduction, Hip Abduction on All Fours]
+  fr: [Fire hydrant]
+pattern: hip_abduction
+position: quadruped
+level: beginner
+goals: [strength, mobility, warmup]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: glutes, role: primary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel on all fours with your hands under your shoulders and your knees under your hips.
+    - Keep the knee bent and lift one leg out to the side.
+    - Keep your hips and shoulders level.
+    - Lower slowly. Change sides.
+  fr:
+    - À quatre pattes, mains sous les épaules, genoux sous les hanches.
+    - Genou plié, levez une jambe sur le côté.
+    - Gardez le bassin et les épaules horizontaux.
+    - Redescendez lentement. Changez de côté.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: hips-roll-open, form: open}
+  - {id: leg-lifts-only-a-little, form: half}
+easier: []
+harder: [quadruped-bent-knee-hip-extension, standing-band-kickback, band-fire-hydrant]
+animation:
+  file: fire-hydrants
+  seconds: 2.8
+  angles:
+    hip_side: [0, 70]
+    elbow: [10, 30]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

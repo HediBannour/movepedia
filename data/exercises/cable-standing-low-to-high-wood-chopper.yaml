@@ -1,0 +1,61 @@
+id: mv-0509
+slug: cable-standing-low-to-high-wood-chopper
+name: {en: Cable Standing Low-to-High Wood Chopper, fr: "Rotation du bûcheron, de bas en haut"}
+aliases:
+  en: [Low-to-High Wood Chopper, Low-to-High Cable Chop, Reverse Wood Chopper, Low-to-High Cable Woodchopper]
+  fr: [Wood chop]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [strength, power]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand sideways to the anchor with your feet wide apart and hold the handle with both hands. Start at a low pulley and finish above the opposite shoulder.
+    - Keep your arms almost straight.
+    - Turn your hips and trunk together and move the handle across your body.
+    - Return slowly. Change sides.
+  fr:
+    - De côté par rapport à l'attache, pieds écartés, tenez la poignée à deux mains. Partez d'une poulie basse et finissez au-dessus de l'épaule opposée.
+    - Gardez les bras presque tendus.
+    - Tournez ensemble les hanches et le buste et faites passer la poignée devant vous.
+    - Revenez lentement. Changez de côté.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: only-the-arms-move, form: arms}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [landmine-rotation]
+animation:
+  file: cable-standing-low-to-high-wood-chopper
+  seconds: 3.2
+  angles:
+    knee: [20, 65]
+    hip: [5, 30]
+    ankle: [10, 30]
+    shoulder: [35, 105]
+    elbow: [45, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

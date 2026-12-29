@@ -1,0 +1,59 @@
+id: mv-1702
+slug: barbell-front-rack-split-squat
+name: {en: Barbell Front-Rack Split Squat, fr: "Squat en fente, barre devant"}
+aliases:
+  en: [Barbell Front Split Squat, Front-Loaded Split Squat]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in a long stride, one foot in front, the back heel lifted. Rest the barbell on the front of your shoulders, elbows high.
+    - Lower straight down until the back knee is just above the floor.
+    - Keep your front heel down and your knee in line with your toes.
+    - Push through the front foot to rise. Your feet stay in place. Change legs after your set.
+  fr:
+    - En grande fente, un pied devant, talon arrière décollé. Posez la barre sur l'avant des épaules, coudes hauts.
+    - Descendez à la verticale jusqu'à ce que le genou arrière soit juste au-dessus du sol.
+    - Gardez le talon avant au sol et le genou dans l'axe des orteils.
+    - Poussez sur le pied avant pour remonter. Les pieds ne bougent pas. Changez de jambe après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [barbell-split-squat]
+harder: []
+animation:
+  file: barbell-front-rack-split-squat
+  seconds: 3.8
+  angles:
+    knee: [25, 105]
+    hip: [35, 85]
+    ankle: [0, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

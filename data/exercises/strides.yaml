@@ -1,0 +1,60 @@
+id: mv-1082
+slug: strides
+name: {en: Strides, fr: Lignes droites}
+aliases:
+  en: [Running Strides, Pick-Ups]
+  fr: [Accélérations progressives]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, power]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - On a flat path, start with an easy jog.
+    - Speed up little by little to a fast but relaxed run.
+    - Hold it for a few seconds, then slow down.
+    - Walk until your breathing is easy again.
+  fr:
+    - Sur un terrain plat, commencez en trottinant.
+    - Accélérez peu à peu jusqu'à une course rapide mais relâchée.
+    - Tenez quelques secondes, puis ralentissez.
+    - Marchez jusqu'à retrouver une respiration facile.
+breathing: rhythm
+cautions: [cardio, space]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: torso-leans-back, form: back}
+  - {id: steps-are-too-long, form: long}
+easier: []
+harder: [fartlek-run]
+animation:
+  file: strides
+  seconds: 0.6
+  angles:
+    knee: [5, 140]
+    hip: [-5, 75]
+    ankle: [-10, 55]
+    shoulder: [10, 60]
+    elbow: [90, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

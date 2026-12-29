@@ -1,0 +1,54 @@
+id: mv-0797
+slug: side-split
+name: {en: Side Split, fr: Grand écart latéral}
+aliases:
+  en: [Middle Split, Straddle Split]
+  fr: [Grand écart facial]
+pattern: stretch
+position: seated
+level: advanced
+goals: [mobility]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Warm up well, then stand with your legs wide and your hands on the floor.
+    - Slide your feet further apart, little by little.
+    - Hold your weight with your hands.
+    - Stop as soon as it pulls strongly and breathe.
+  fr:
+    - Échauffez-vous bien, puis debout, jambes écartées, mains au sol.
+    - Éloignez les pieds petit à petit.
+    - Portez votre poids avec les mains.
+    - Arrêtez-vous dès que cela tire fort et respirez.
+breathing: calm
+cautions: [hard, comfort]
+mistakes:
+  - {id: knees-roll-forwards, form: knees}
+  - {id: back-loses-its-length, form: back}
+easier: [pancake-stretch]
+harder: []
+animation:
+  file: side-split
+  seconds: 7
+  angles:
+    hip_side: [65, 80]
+    shoulder: [45, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

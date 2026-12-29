@@ -1,0 +1,54 @@
+id: mv-0894
+slug: ez-bar-curl
+name: {en: EZ Bar Curl, fr: Flexion des coudes à la barre EZ}
+aliases:
+  en: [EZ Curl, EZ-Bar Biceps Curl]
+  fr: [Curl barre EZ, Curl barre coudée]
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [ez_bar]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall and hold the EZ bar on its angled parts, palms up.
+    - Keep your elbows beside your body.
+    - Curl the bar towards your shoulders.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Debout, tenez la barre EZ sur ses parties inclinées, paumes vers le haut.
+    - Gardez les coudes le long du corps.
+    - Montez la barre vers les épaules.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [elbow]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: elbows-drift-forward, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+easier: []
+harder: [barbell-curl]
+animation:
+  file: ez-bar-curl
+  seconds: 3.2
+  angles:
+    shoulder: [10, 25]
+    elbow: [10, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

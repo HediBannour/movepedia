@@ -1,0 +1,59 @@
+id: mv-1040
+slug: seated-rope-climb
+name: {en: Rope Pull to Stand, fr: Se relever à la corde}
+aliases:
+  en: [Lying Rope Climb, Assisted Rope Climb]
+  fr: [Montée de corde depuis le sol]
+pattern: vertical_pull
+position: supine
+level: beginner
+goals: [strength]
+practices: [calisthenics]
+equipment: [climbing_rope]
+muscles:
+  - {id: lats, role: primary}
+  - {id: biceps, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: forearms, role: primary}
+  - {id: core, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back under a rope, heels on the floor.
+    - Pull yourself up hand over hand, with a straight body.
+    - Continue until you are standing.
+    - Go back down the same way, slowly.
+  fr:
+    - Allongez-vous sur le dos sous une corde, talons au sol.
+    - Montez main après main, corps droit.
+    - Continuez jusqu'à être debout.
+    - Redescendez de la même façon, lentement.
+breathing: rhythm
+cautions: [anchor]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: dropping-instead-of-lowering, form: tempo}
+  - {id: grip-gives-up-first}
+easier: []
+harder: [rope-climb]
+animation:
+  file: seated-rope-climb
+  seconds: 10
+  angles:
+    shoulder: [10, 85]
+    elbow: [5, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

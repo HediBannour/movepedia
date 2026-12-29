@@ -1,0 +1,56 @@
+id: mv-0811
+slug: hollow-to-arch-swing
+name: {en: Hollow to Arch Swing, fr: "Balancement creux et arc, suspendu"}
+aliases:
+  en: [Kip Swing, Beat Swing]
+  fr: [Kip swing, Balancé à la barre]
+pattern: trunk_stability
+position: hanging
+level: intermediate
+goals: [coordination, strength]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: core, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms.
+    - Pull your chest through and let your legs go behind you.
+    - Close into a hollow shape, legs in front.
+    - Swing from your shoulders with straight legs.
+  fr:
+    - Suspendez-vous à la barre, bras tendus.
+    - Avancez la poitrine et laissez les jambes partir derrière.
+    - Refermez en creux, jambes devant.
+    - Balancez-vous à partir des épaules, jambes tendues.
+breathing: rhythm
+cautions: [hang]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: swinging-from-the-hips, form: swing}
+easier: [dead-hang]
+harder: []
+animation:
+  file: hollow-to-arch-swing
+  seconds: 1.9
+  angles:
+    hip: [-20, 25]
+    spine: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

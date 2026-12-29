@@ -1,0 +1,60 @@
+id: mv-1656
+slug: marching-in-place
+name: {en: Marching in Place, fr: Marche sur place}
+aliases:
+  en: [March in Place, Standing March, Marching on the Spot]
+  fr: [Marcher sur place]
+pattern: balance
+position: standing
+level: beginner
+goals: [warmup, daily, conditioning, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: primary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall with your feet hip-width apart.
+    - Lift one knee to hip height while the opposite arm swings forward.
+    - Put the foot down quietly and change sides.
+    - Keep a steady rhythm and breathe freely.
+  fr:
+    - Debout, bien droit, pieds à largeur de hanches.
+    - Montez un genou à hauteur de hanche pendant que le bras opposé avance.
+    - Reposez le pied sans bruit et changez de côté.
+    - Gardez un rythme régulier et respirez librement.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: knees-stay-too-low, form: low}
+  - {id: torso-leans-back, form: back}
+  - {id: arms-hang-still, form: arms}
+easier: []
+harder: []
+animation:
+  file: marching-in-place
+  seconds: 1.2
+  angles:
+    knee: [10, 95]
+    hip: [5, 85]
+    ankle: [5, 20]
+    shoulder: [10, 55]
+    elbow: [60, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

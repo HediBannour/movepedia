@@ -1,0 +1,58 @@
+id: mv-0808
+slug: crab-walk
+name: {en: Crab Walk, fr: Marche du crabe}
+aliases:
+  en: [Crab Crawl]
+  fr: [Marche en crabe]
+pattern: locomotion
+position: support
+level: beginner
+goals: [coordination, conditioning, warmup]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit, put your hands behind you and your feet flat in front.
+    - Lift your hips.
+    - Walk with the opposite hand and foot together.
+    - Keep your chest open and your hips up.
+  fr:
+    - Asseyez-vous, mains derrière vous, pieds à plat devant.
+    - Décollez les hanches.
+    - Avancez en déplaçant ensemble la main et le pied opposés.
+    - Gardez la poitrine ouverte et les hanches hautes.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [floor-dips]
+harder: []
+animation:
+  file: crab-walk
+  seconds: 1.8
+  angles:
+    knee: [100, 130]
+    ankle: [-15, 10]
+    shoulder: [50, 80]
+    elbow: [5, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

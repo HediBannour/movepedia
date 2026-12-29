@@ -1,0 +1,57 @@
+id: mv-1865
+slug: elevated-pike-push-up
+name: {en: Elevated Pike Push-Up, fr: "Pompe en V, pieds surélevés"}
+aliases:
+  en: [Feet-Elevated Pike Push-Up, Box Pike Push-Up, Decline Pike Push-Up]
+  fr: [Pike push-up pieds surélevés]
+pattern: vertical_push
+position: plank
+level: advanced
+goals: [strength]
+practices: []
+equipment: [box]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Put your feet on a box and your hands on the floor, hips high above your shoulders.
+    - Bend your elbows and lower the top of your head towards the floor, a little in front of your hands.
+    - Stop just above the floor.
+    - Push the floor away until your arms are straight.
+  fr:
+    - Pieds sur une caisse, mains au sol, hanches hautes au-dessus des épaules.
+    - Pliez les coudes et descendez le haut de la tête vers le sol, un peu devant les mains.
+    - Arrêtez-vous juste au-dessus du sol.
+    - Repoussez le sol jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist, headfloor]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: elbows-flare-out, form: flare}
+easier: [pike-push-up]
+harder: []
+animation:
+  file: elevated-pike-push-up
+  seconds: 3.4
+  angles:
+    ankle: [5, 20]
+    shoulder: [110, 150]
+    elbow: [5, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

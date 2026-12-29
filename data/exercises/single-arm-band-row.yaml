@@ -1,0 +1,58 @@
+id: mv-1968
+slug: single-arm-band-row
+name: {en: Single-Arm Band Row, fr: "Tirage debout avec élastique, un bras"}
+aliases:
+  en: [One-Arm Band Row, Single-Arm Resistance Band Row, Standing Single-Arm Band Row]
+  fr: []
+pattern: horizontal_pull
+position: standing
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [band]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Fix a band in front of you at about waist height. Stand with one foot in front of the other and hold its end in one hand, palm facing in.
+    - Tighten your trunk.
+    - Pull your hand to your side and squeeze your shoulder blade back, without turning your trunk.
+    - Return slowly. Change arms after your set.
+  fr:
+    - Fixez un élastique devant vous, à peu près à hauteur de taille. Debout, un pied devant l'autre, tenez-le dans une main, paume vers l'intérieur.
+    - Gainez-vous.
+    - Tirez la main jusqu'à votre côté en serrant l'omoplate, sans tourner le buste.
+    - Revenez lentement. Changez de bras après la série.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: single-arm-band-row
+  seconds: 3.2
+  angles:
+    shoulder: [10, 80]
+    elbow: [15, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

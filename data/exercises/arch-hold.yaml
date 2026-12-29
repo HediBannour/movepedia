@@ -1,0 +1,55 @@
+id: mv-0790
+slug: arch-hold
+name: {en: Arch Hold, fr: "Gainage en arc, sur le ventre"}
+aliases:
+  en: [Superman Arch Hold, Arch Body Hold]
+  fr: [Tenue en arche]
+pattern: trunk_extension
+position: prone
+level: beginner
+goals: [strength, posture]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your stomach with your arms and legs stretched.
+    - Tighten your buttocks.
+    - Lift your chest, arms and legs together.
+    - Look at the floor, hold and breathe.
+  fr:
+    - Sur le ventre, bras et jambes tendus.
+    - Serrez les fessiers.
+    - Décollez ensemble la poitrine, les bras et les jambes.
+    - Regardez le sol, tenez et respirez.
+breathing: hold
+cautions: [spine]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: head-is-thrown-back, form: neck}
+easier: [supermans]
+harder: [arch-rocks]
+animation:
+  file: arch-hold
+  seconds: 5
+  angles:
+    hip: [-5, 15]
+    spine: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

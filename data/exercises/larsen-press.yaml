@@ -1,0 +1,56 @@
+id: mv-0915
+slug: larsen-press
+name: {en: Larsen Press, fr: Développé couché jambes tendues}
+aliases:
+  en: [Straight-Leg Bench Press]
+  fr: [Développé couché pieds décollés]
+pattern: horizontal_push
+position: supine
+level: advanced
+goals: [strength]
+practices: []
+equipment: [barbell, bench, rack]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench with your legs straight and your feet off the floor.
+    - Unrack the bar and keep your shoulder blades back.
+    - Lower the bar to your chest without letting your body rock.
+    - Press it up; your legs do not help.
+  fr:
+    - Allongez-vous sur le banc, jambes tendues, pieds décollés du sol.
+    - Décrochez la barre et gardez les omoplates serrées.
+    - Descendez la barre à la poitrine sans que le corps balance.
+    - Repoussez-la ; les jambes n'aident pas.
+breathing: brace
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+  - {id: wrists-bend-back}
+easier: [barbell-bench-press]
+harder: []
+animation:
+  file: larsen-press
+  seconds: 3.6
+  angles:
+    shoulder: [55, 90]
+    elbow: [15, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

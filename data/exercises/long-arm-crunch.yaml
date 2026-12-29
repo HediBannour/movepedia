@@ -1,0 +1,53 @@
+id: mv-2005
+slug: long-arm-crunch
+name: {en: Long-Arm Crunch, fr: "Enroulement du buste, bras tendus"}
+aliases:
+  en: [Long Arm Crunches, Straight-Arm Crunch, Overhead Reach Crunch]
+  fr: [Crunch bras tendus]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet flat, arms stretched beyond your head.
+    - Keep your arms beside your ears during the whole movement.
+    - Curl your head and shoulders off the floor and bring your ribs towards your pelvis.
+    - Lower slowly.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds à plat, bras tendus au-delà de la tête.
+    - Gardez les bras près des oreilles pendant tout le mouvement.
+    - Enroulez la tête et les épaules et rapprochez les côtes du bassin.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: swinging-the-arms, form: swing}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [crunches]
+harder: []
+animation:
+  file: long-arm-crunch
+  seconds: 2.8
+  angles:
+    spine: [0, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

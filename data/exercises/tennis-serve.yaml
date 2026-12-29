@@ -1,0 +1,65 @@
+id: mv-1402
+slug: tennis-serve
+name: {en: Tennis Serve, fr: Service au tennis}
+aliases:
+  en: [Overhead Serve, Flat Serve, First Serve]
+  fr: [Service de tennis]
+pattern: rotation
+position: standing
+level: advanced
+goals: [power, coordination]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: core, role: primary}
+  - {id: obliques, role: primary}
+  - {id: lats, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand side-on behind the line, the racket in front of you and the ball in the other hand.
+    - Throw the ball up, a little in front of you, while the racket goes back and your knees bend.
+    - Push with your legs, let the racket drop behind your back, then reach up and hit the ball as high as you can.
+    - Land on the front foot and let the racket swing down across your body.
+  fr:
+    - De profil derrière la ligne, raquette devant vous et balle dans l'autre main.
+    - Lancez la balle vers le haut, un peu devant vous, pendant que la raquette recule et que les genoux plient.
+    - Poussez avec les jambes, laissez tomber la raquette derrière le dos, puis allez frapper la balle le plus haut possible.
+    - Retombez sur le pied avant et laissez la raquette redescendre en travers du corps.
+breathing: sharp
+cautions: [gesture, overhead]
+mistakes:
+  - {id: only-the-arm-works, form: arm}
+  - {id: legs-stay-too-straight, form: stiff}
+  - {id: contact-is-too-low, form: low}
+easier: []
+harder: []
+animation:
+  file: tennis-serve
+  seconds: 3.8
+  angles:
+    knee: [5, 60]
+    hip: [5, 60]
+    hip_side: [0, 35]
+    ankle: [-40, 30]
+    shoulder: [15, 160]
+    elbow: [5, 125]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-1541
+slug: single-leg-jump-rope
+name: {en: Single-Leg Jump Rope, fr: Corde à sauter sur un pied}
+aliases:
+  en: [One-Leg Jump Rope, Single-Leg Skipping]
+  fr: [Corde à sauter à cloche-pied]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, coordination, balance]
+practices: []
+equipment: [jump_rope]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand tall on one foot, the other foot just behind you. Turn the rope with your wrists, elbows close to your sides.
+    - Bounce on the ball of your foot with an almost straight knee.
+    - Spend as little time as possible on the floor.
+    - Keep your hips level. Change feet after a few jumps.
+  fr:
+    - Debout sur un pied, l'autre juste derrière vous. Faites tourner la corde avec les poignets, coudes près du corps.
+    - Rebondissez sur l'avant du pied, genou presque tendu.
+    - Restez le moins longtemps possible au sol.
+    - Gardez les hanches de niveau. Changez de pied après quelques sauts.
+breathing: rhythm
+cautions: [impact, balance]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: torso-leans-forward, form: lean}
+easier: [jump-rope]
+harder: []
+animation:
+  file: single-leg-jump-rope
+  seconds: 0.6
+  angles:
+    knee: [25, 110]
+    hip: [0, 40]
+    ankle: [-20, 10]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

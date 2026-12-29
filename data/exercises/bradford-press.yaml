@@ -1,0 +1,58 @@
+id: mv-0269
+slug: bradford-press
+name: {en: Bradford Press, fr: Développé Bradford}
+aliases:
+  en: [Rocky Press, Standing Bradford Press]
+  fr: []
+pattern: vertical_push
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart, the bar across the front of your shoulders, hands wider than your shoulders. Start light.
+    - Tighten your belly and buttocks.
+    - Push the bar up just enough to clear your head, then lower it gently behind your neck. Your elbows never lock.
+    - Lift it back over your head to the front. Stay in front if bringing the bar behind your neck pinches.
+  fr:
+    - Debout, pieds à largeur de hanches, la barre posée sur l'avant des épaules, mains plus écartées que les épaules. Commencez léger.
+    - Serrez le ventre et les fessiers.
+    - Poussez la barre juste assez haut pour passer au-dessus de la tête, puis descendez-la doucement derrière la nuque, sans jamais tendre les bras à fond.
+    - Repassez-la au-dessus de la tête vers l'avant. Restez devant si le passage derrière la nuque pince.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-lock-out-at-each-pass, form: lock}
+  - {id: weight-drifts-forward, form: front}
+easier: []
+harder: []
+animation:
+  file: bradford-press
+  seconds: 4.4
+  angles:
+    shoulder: [25, 120]
+    elbow: [70, 140]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1303
+slug: spanish-squat
+name: {en: Spanish Squat, fr: Squat espagnol}
+aliases:
+  en: [Band Spanish Squat, Banded Spanish Squat]
+  fr: [Spanish squat]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [band, rack]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Fix a strong band around a solid post, step into it and place it behind both knees.
+    - Walk back until the band is tight, feet shoulder-width apart.
+    - Sit back and down with an upright trunk, shins almost vertical, while the band holds your knees.
+    - Push through your whole foot to stand up.
+  fr:
+    - Fixez un élastique solide autour d'un poteau, entrez dedans et placez-le derrière les deux genoux.
+    - Reculez jusqu'à tendre l'élastique, pieds à largeur d'épaules.
+    - Asseyez-vous en arrière, buste droit et tibias presque verticaux, l'élastique retenant les genoux.
+    - Poussez avec tout le pied pour remonter.
+breathing: lower
+cautions: [knee, anchor]
+mistakes:
+  - {id: chest-falls-forward, form: lean}
+  - {id: knees-cave-in, form: knees}
+  - {id: squat-is-too-shallow, form: half}
+easier: []
+harder: []
+animation:
+  file: spanish-squat
+  seconds: 4.2
+  angles:
+    knee: [10, 90]
+    hip: [10, 95]
+    ankle: [-5, 15]
+    shoulder: [15, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

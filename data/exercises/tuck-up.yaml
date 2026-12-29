@@ -1,0 +1,56 @@
+id: mv-2010
+slug: tuck-up
+name: {en: Tuck-Up, fr: Fermeture groupée}
+aliases:
+  en: [Tuck Ups, Tuck Crunch, Tuck V-Up]
+  fr: [Tuck-up]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back, arms and straight legs just above the floor.
+    - Lift your trunk and pull your knees towards your chest at the same time.
+    - Stretch your hands forward beside your shins.
+    - Lower everything slowly.
+  fr:
+    - Allongez-vous sur le dos, bras et jambes tendus juste au-dessus du sol.
+    - Montez le buste et ramenez en même temps les genoux vers la poitrine.
+    - Tendez les mains vers l'avant, le long des tibias.
+    - Redescendez lentement le tout.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: trunk-stays-on-the-floor, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [v-up]
+animation:
+  file: tuck-up
+  seconds: 2.6
+  angles:
+    knee: [5, 130]
+    hip: [15, 110]
+    shoulder: [55, 175]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-2024
+slug: stability-ball-dead-bug
+name: {en: Stability Ball Dead Bug, fr: Gainage sur le dos avec ballon}
+aliases:
+  en: [Swiss Ball Dead Bug, Dead Bug with Ball]
+  fr: [Dead bug avec ballon]
+pattern: trunk_stability
+position: supine
+level: intermediate
+goals: [strength, posture, warmup]
+practices: []
+equipment: [ball, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your back, arms pointing up, knees above your hips. Hold a ball between your hands and your knees.
+    - Press your lower back gently into the floor.
+    - Press into the ball with one hand and the opposite knee, and lower the other arm and leg slowly towards the floor.
+    - Return and change sides. Your back does not move.
+  fr:
+    - Allongez-vous sur le dos, bras vers le plafond, genoux au-dessus des hanches. Tenez un ballon entre les mains et les genoux.
+    - Appuyez doucement le bas du dos au sol.
+    - Appuyez sur le ballon avec une main et le genou opposé, et descendez lentement l'autre bras et l'autre jambe vers le sol.
+    - Revenez et changez de côté. Le dos ne bouge pas.
+breathing: lower
+cautions: [comfort]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [dead-bug]
+harder: []
+animation:
+  file: stability-ball-dead-bug
+  seconds: 5.6
+  angles:
+    knee: [10, 90]
+    hip: [15, 95]
+    shoulder: [90, 170]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

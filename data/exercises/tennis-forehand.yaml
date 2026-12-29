@@ -1,0 +1,63 @@
+id: mv-1401
+slug: tennis-forehand
+name: {en: Tennis Forehand, fr: Coup droit au tennis}
+aliases:
+  en: [Forehand Drive, Topspin Forehand, Forehand Stroke]
+  fr: [Coup droit, Coup droit lifté]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [coordination, power]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand facing the net with your knees bent and the racket in front of you.
+    - Turn your shoulders, take the racket back and step towards the ball.
+    - Swing from low to high and meet the ball in front of your body.
+    - Let the racket finish over the opposite shoulder, then come back to the ready position.
+  fr:
+    - Face au filet, genoux pliés, raquette devant vous.
+    - Tournez les épaules, reculez la raquette et avancez un pied vers la balle.
+    - Frappez de bas en haut et touchez la balle devant vous.
+    - Laissez la raquette finir au-dessus de l'épaule opposée, puis revenez en position d'attente.
+breathing: sharp
+cautions: [gesture, space]
+mistakes:
+  - {id: only-the-arm-works, form: arm}
+  - {id: contact-is-too-late, form: late}
+  - {id: legs-stay-too-straight, form: stiff}
+easier: []
+harder: []
+animation:
+  file: tennis-forehand
+  seconds: 3
+  angles:
+    knee: [35, 70]
+    hip: [0, 40]
+    hip_side: [0, 45]
+    ankle: [5, 35]
+    shoulder: [35, 105]
+    elbow: [15, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

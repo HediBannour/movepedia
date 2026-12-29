@@ -1,0 +1,56 @@
+id: mv-0824
+slug: wheelchair-dumbbell-overhead-press
+name: {en: Wheelchair Dumbbell Overhead Press, fr: "Développé au-dessus de la tête en fauteuil, haltères"}
+aliases:
+  en: [Seated Shoulder Press]
+  fr: [Développé épaules en fauteuil]
+pattern: vertical_push
+position: seated
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [wheelchair, dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock the brakes and hold the dumbbells at shoulder height.
+    - Tighten your belly and keep your back against the backrest.
+    - Press the weights above your head.
+    - Lower them slowly to your shoulders.
+  fr:
+    - Bloquez les freins et tenez les haltères à hauteur d'épaules.
+    - Serrez le ventre, dos contre le dossier.
+    - Poussez les charges au-dessus de la tête.
+    - Redescendez lentement jusqu'aux épaules.
+breathing: lift
+cautions: [overhead, balance]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: torso-leans-back, form: lean}
+  - {id: arms-stop-short, form: half}
+easier: [wheelchair-dumbbell-front-raise]
+harder: []
+animation:
+  file: wheelchair-dumbbell-overhead-press
+  seconds: 3.4
+  angles:
+    shoulder: [20, 165]
+    elbow: [25, 155]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: [sensitive]
+audience: [wheelchair]
+reviews: []
+translations: {fr: machine}

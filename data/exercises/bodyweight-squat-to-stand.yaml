@@ -1,0 +1,62 @@
+id: mv-0011
+slug: bodyweight-squat-to-stand
+name: {en: Bodyweight Squat to Stand, fr: Squat profond et extension des jambes}
+aliases:
+  en: [Squat to Stand, Deep Squat to Stand, Toe Touch Squat]
+  fr: [Squat to stand]
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, warmup]
+practices: []
+equipment: [none]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet shoulder-width apart, bend over and take hold of your toes.
+    - Keep your hands there and pull your hips down into a deep squat, chest up.
+    - Stay a moment, then lift your hips and straighten your legs as far as is comfortable.
+  fr:
+    - Debout, pieds à largeur d'épaules, penchez-vous et attrapez vos orteils.
+    - Sans lâcher, tirez les hanches vers le bas jusqu'au squat profond, poitrine relevée.
+    - Restez un instant, puis remontez les hanches et tendez les jambes autant que c'est confortable.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+easier: [bodyweight-squat]
+harder: []
+animation:
+  file: bodyweight-squat-to-stand
+  seconds: 5.6
+  angles:
+    knee: [20, 150]
+    hip: [125, 155]
+    hip_side: [10, 35]
+    ankle: [-5, 20]
+    shoulder: [55, 135]
+    elbow: [55, 70]
+    spine: [5, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

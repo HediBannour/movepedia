@@ -1,0 +1,75 @@
+---
+import type { Language } from '@movepedia/data'
+import { Plate } from '@/components/Plate'
+import { colon, ui } from '@/i18n/ui'
+import Page from '@/layouts/Page.astro'
+import { usual, works } from '@movepedia/data/catalogue'
+import { entries, languages, library, media, muscles, plate, say } from '@/lib/library'
+
+export const getStaticPaths = () => languages.flatMap((lang) => library.muscles.map((m) => ({ params: { lang, id: m.id } })))
+const language = Astro.params.lang as Language
+const m = muscles.get(Astro.params.id)!
+const t = ui[language].muscles
+const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+const all = entries(language)
+const order = (list: typeof all) => [...list].sort(usual(language))
+/** A pullover also loosens the shoulder, but it is done to work. */
+const stretching = (e: (typeof all)[number]) => (e.goals.includes('mobility') || e.goals.includes('recovery')) && !works(e)
+const main = order(all.filter((e) => e.primary.includes(m.id) && !stretching(e)))
+const loose = order(all.filter((e) => e.primary.includes(m.id) && stretching(e)))
+const also = order(all.filter((e) => e.secondary.includes(m.id)))
+const name = say(m.name, language)
+const image = `${media.base}/pictures/body/${m.id}.webp`
+const parts = m.structures.map((s) => ({ s, name: language === 'fr' ? library.anatomy[s] : null }))
+const plain = m.plain[language].toLowerCase() === m.name[language].toLowerCase() ? null : m.plain[language]
+---
+
+<Page language={language} title={name} description={`${name}${plain ? ` (${plain})` : ''}. ${m.role[language]}`} path={`/muscles/${m.id}/`} section="muscles" image={base + image}>
+  <div class="wrap page">
+    <header>
+      <p><a href={`${base}/${language}/muscles/`}>{t.back}</a></p>
+      <h1>{name}</h1>
+      {plain && <p class="plainname">{plain}</p>}
+    </header>
+    <img class="where" src={base + image} alt={`${t.where}${colon(language)}${[name, plain].filter(Boolean).join(', ')}`} width="900" height="900" />
+    <div class="tell">
+      <h2>{t.role}</h2>
+      <p>{say(m.role, language)}</p>
+      <h2>{t.daily}</h2>
+      <p>{say(m.daily, language)}</p>
+      {parts.length > 1 && (<><h2>{t.parts}</h2><ul>{parts.map((p) => <li>{p.name ?? p.s.replaceAll('_', ' ')}</li>)}</ul></>)}
+    </div>
+  </div>
+  {main.length > 0 && (
+    <section class="wrap section">
+      <h2>{t.exercises}</h2>
+      <Plate {...plate(language)} items={main.slice(0, 18)} />
+      {main.length > 18 && <p><a class="button quiet" href={`${base}/${language}/exercises/?muscle=${m.id}`}>{t.all} ({main.length + loose.length})</a></p>}
+    </section>
+  )}
+  {loose.length > 0 && (
+    <section class="wrap section">
+      <h2>{t.stretch}</h2>
+      <Plate {...plate(language)} items={loose.slice(0, 12)} />
+    </section>
+  )}
+  {also.length > 0 && (
+    <section class="wrap section">
+      <h2>{t.also}</h2>
+      <Plate {...plate(language)} items={also.slice(0, 6)} />
+    </section>
+  )}
+</Page>
+<style>
+  .page { padding-block: var(--s5); display: grid; grid-template: auto 1fr / minmax(0, 1fr) minmax(0, 1fr); gap: 0 var(--s6); }
+  header > *:not(:first-child), .tell p, .tell ul { margin-top: var(--s2); }
+  .tell h2 { margin-top: var(--s5); font-size: 1.35rem; }
+  .plainname { font-size: 1.35rem; color: var(--soft); }
+  .tell ul { columns: 15rem; column-gap: var(--s5); }
+  .tell li { padding-block: 0.15rem; break-inside: avoid; }
+  .tell li::first-letter { text-transform: uppercase; }
+  .where { grid-area: 1 / 2 / 3 / 3; background: var(--stage); width: 100%; height: auto; border-bottom: 3px solid var(--ink); }
+  .section h2 { margin-bottom: var(--s4); }
+  .section p { margin-top: var(--s4); }
+  @media (max-width: 50rem) { .page { display: block; } .where { margin-top: var(--s4); } }
+</style>

@@ -1,0 +1,60 @@
+id: mv-1275
+slug: step-touch
+name: {en: Step Touch, fr: Pas touché}
+aliases:
+  en: [Side Touch, Two-Step]
+  fr: [Step touch]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, warmup, conditioning]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Step to the side and shift your weight onto that foot.
+    - Touch the floor beside it with the other foot.
+    - Step back to the other side.
+    - Add your arms once the steps feel easy.
+  fr:
+    - Faites un pas de côté et passez le poids sur ce pied.
+    - Touchez le sol à côté avec l'autre pied.
+    - Repartez de l'autre côté.
+    - Ajoutez les bras quand les pas deviennent faciles.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: looking-at-the-feet, form: neck}
+  - {id: knees-stay-locked, form: stiff}
+  - {id: steps-are-too-long, form: long}
+  - {id: rushing-the-steps}
+easier: []
+harder: [grapevine-step]
+animation:
+  file: step-touch
+  seconds: 2.4
+  angles:
+    knee: [10, 70]
+    hip: [5, 35]
+    hip_side: [0, 40]
+    ankle: [-35, 25]
+    elbow: [80, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

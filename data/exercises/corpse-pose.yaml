@@ -1,0 +1,48 @@
+id: mv-0724
+slug: corpse-pose
+name: {en: Corpse Pose, fr: Posture du cadavre}
+aliases:
+  en: [Savasana, Final Relaxation]
+  fr: [Savasana, Relaxation allongée]
+pattern: mobility
+position: supine
+level: beginner
+goals: [recovery]
+practices: [yoga, breathing]
+equipment: [mat]
+muscles: []
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back with your legs apart and your feet relaxed.
+    - Rest your arms a little away from your body, palms up.
+    - Let your shoulders sink into the floor.
+    - Close your eyes and breathe naturally for a few minutes.
+  fr:
+    - Allongez-vous sur le dos, jambes écartées, pieds relâchés.
+    - Posez les bras un peu écartés du corps, paumes vers le haut.
+    - Laissez les épaules s'enfoncer dans le sol.
+    - Fermez les yeux et respirez naturellement quelques minutes.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: corpse-pose
+  seconds: 6.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

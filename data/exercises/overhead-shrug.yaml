@@ -1,0 +1,56 @@
+id: mv-1914
+slug: overhead-shrug
+name: {en: Overhead Shrug, fr: "Haussement d'épaules, barre au-dessus de la tête"}
+aliases:
+  en: [Overhead Barbell Shrug, Lockout Shrug]
+  fr: [Shrug bras levés]
+pattern: shrug
+position: standing
+level: intermediate
+goals: [strength, posture]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: traps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall and hold a light barbell above your head, arms locked.
+    - Push the bar higher by lifting your shoulders towards your ears, elbows straight.
+    - Hold for a moment. Do not roll them.
+    - Lower your shoulders slowly, arms still locked.
+  fr:
+    - Debout, tenez une barre légère au-dessus de la tête, bras verrouillés.
+    - Poussez la barre plus haut en montant les épaules vers les oreilles, coudes tendus.
+    - Marquez un temps. Ne les roulez pas.
+    - Redescendez lentement les épaules, bras toujours verrouillés.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: elbows-bend, form: bent}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: overhead-shrug
+  seconds: 2.8
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

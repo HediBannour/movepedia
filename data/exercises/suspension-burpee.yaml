@@ -1,0 +1,63 @@
+id: mv-0603
+slug: suspension-burpee
+name: {en: Suspension Burpee, fr: "Burpee, un pied dans la sangle"}
+aliases:
+  en: [Suspension Strap Single-Leg Burpee, Suspension One-Leg Suspended Burpee, Suspended Burpee]
+  fr: []
+pattern: locomotion
+position: standing
+level: advanced
+goals: [conditioning, endurance]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: quads, role: primary}
+  - {id: core, role: primary}
+  - {id: glutes, role: primary}
+  - {id: chest, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand with one foot in the strap behind you, then bend the other leg and put your hands on the floor.
+    - Jump or step the free foot back into a push-up position.
+    - Bring it back under you.
+    - Stand up, or jump if you want more. The other foot stays in the strap. Change sides after the set.
+  fr:
+    - Debout, un pied dans la sangle derrière vous, pliez l'autre jambe et posez les mains au sol.
+    - Sautez ou reculez le pied libre en position de pompe.
+    - Ramenez-le sous vous.
+    - Relevez-vous, ou sautez pour aller plus loin. L'autre pied reste dans la sangle. Changez de côté après la série.
+breathing: rhythm
+cautions: [impact, wrist, strap]
+mistakes:
+  - {id: head-drops-forward, form: neck}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: suspension-burpee
+  seconds: 4.4
+  angles:
+    knee: [5, 150]
+    hip: [0, 170]
+    hip_side: [0, 15]
+    ankle: [5, 60]
+    shoulder: [15, 80]
+    elbow: [5, 45]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

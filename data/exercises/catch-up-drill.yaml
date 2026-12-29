@@ -1,0 +1,61 @@
+id: mv-1680
+slug: catch-up-drill
+name: {en: Catch-Up Drill, fr: Crawl rattrapé}
+aliases:
+  en: [Catch-Up Freestyle, Catch-Up Stroke, Catch-Up Swim Drill]
+  fr: [Rattrapé en crawl]
+pattern: swim
+position: prone
+level: intermediate
+goals: [coordination, endurance]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: lats, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Swim front crawl and keep one arm stretched out in front of you.
+    - Do a full stroke with the other arm, until its hand comes beside the waiting one.
+    - Only then change arms, without hurrying.
+    - Keep kicking gently and turn to the side to breathe.
+  fr:
+    - Nagez le crawl en gardant un bras tendu devant vous.
+    - Faites un mouvement complet avec l'autre bras, jusqu'à ce que sa main rejoigne celle qui attend.
+    - Changez de bras seulement à ce moment-là, sans vous presser.
+    - Continuez à battre des pieds doucement et tournez-vous sur le côté pour respirer.
+breathing: swim
+cautions: [water]
+mistakes:
+  - {id: head-lifts-out-of-the-water, form: head}
+  - {id: legs-sink, form: sink}
+  - {id: kicking-from-the-knees, form: knees}
+easier: []
+harder: []
+animation:
+  file: catch-up-drill
+  seconds: 3
+  angles:
+    knee: [5, 25]
+    hip: [-10, 10]
+    shoulder: [15, 175]
+    elbow: [5, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

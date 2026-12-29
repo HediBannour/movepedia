@@ -1,0 +1,54 @@
+id: mv-1895
+slug: cable-lateral-raise
+name: {en: Cable Lateral Raise, fr: Élévation latérale aux poulies}
+aliases:
+  en: [Two-Arm Cable Lateral Raise, Dual Cable Lateral Raise, Cable Side Raise]
+  fr: []
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand between two low pulleys. Hold the left handle in your right hand and the right one in your left, arms down.
+    - Bend your elbows slightly.
+    - Lift both arms out to the sides to shoulder height.
+    - Lower slowly without letting the weights touch down.
+  fr:
+    - Debout entre deux poulies basses. Tenez la poignée gauche dans la main droite et la droite dans la main gauche, bras en bas.
+    - Pliez légèrement les coudes.
+    - Levez les deux bras sur les côtés à hauteur d'épaules.
+    - Redescendez lentement sans laisser les poids se reposer.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arms-go-too-high, form: high}
+  - {id: elbows-bend-too-much, form: bent}
+easier: []
+harder: []
+animation:
+  file: cable-lateral-raise
+  seconds: 3.2
+  angles:
+    shoulder: [15, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

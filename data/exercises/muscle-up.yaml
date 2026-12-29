@@ -1,0 +1,62 @@
+id: mv-0456
+slug: muscle-up
+name: {en: Muscle-Up, fr: Traction avec passage au-dessus de la barre}
+aliases:
+  en: [Bar Muscle-Up, Pullup to Dip, Muscle-Ups]
+  fr: [Muscle-up]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [power, strength]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: triceps, role: primary}
+  - {id: chest, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms.
+    - Pull fast and high, chest towards the bar.
+    - Lean over the bar and turn your wrists on top.
+    - Push up until your arms are straight, then lower under control.
+  fr:
+    - Suspendez-vous à la barre, bras tendus.
+    - Tirez vite et haut, poitrine vers la barre.
+    - Basculez le buste au-dessus de la barre et passez les poignets.
+    - Poussez jusqu'à tendre les bras, puis redescendez en contrôlant.
+breathing: sharp
+cautions: [hang, hard]
+mistakes:
+  - {id: legs-kick-to-help, form: kick}
+  - {id: chin-reaches-for-the-bar, form: neck}
+  - {id: speed-without-control, form: tempo}
+easier: [weighted-pull-ups, explosive-pull-up]
+harder: []
+animation:
+  file: muscle-up
+  seconds: 4.8
+  angles:
+    knee: [10, 35]
+    hip: [-5, 30]
+    shoulder: [20, 155]
+    elbow: [20, 140]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

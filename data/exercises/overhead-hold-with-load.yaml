@@ -1,0 +1,57 @@
+id: mv-0334
+slug: overhead-hold-with-load
+name: {en: Overhead Hold with Load, fr: Charge tenue au-dessus de la tête}
+aliases:
+  en: [Loaded Overhead Hold]
+  fr: []
+pattern: vertical_push
+position: standing
+level: intermediate
+goals: [strength, endurance]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: traps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Push the weight overhead and lock your arms.
+    - Keep your ribs down and your belly tight.
+    - Hold the weight above the middle of your feet.
+    - Lower it under control.
+  fr:
+    - Poussez la charge au-dessus de la tête et tendez les bras.
+    - Gardez les côtes basses et le ventre serré.
+    - Tenez la charge au-dessus du milieu des pieds.
+    - Redescendez-la en contrôlant.
+breathing: hold
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: going-in-too-fast, form: tempo}
+easier: []
+harder: []
+animation:
+  file: overhead-hold-with-load
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

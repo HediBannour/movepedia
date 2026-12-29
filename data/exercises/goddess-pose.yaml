@@ -1,0 +1,57 @@
+id: mv-0688
+slug: goddess-pose
+name: {en: Goddess Pose, fr: Posture de la déesse}
+aliases:
+  en: [Utkata Konasana]
+  fr: [Utkata Konasana]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet wide and your toes turned out.
+    - Bend your knees until your thighs are close to horizontal.
+    - Keep your knees in line with your toes and your trunk upright.
+    - Lift your arms, elbows bent, and breathe.
+  fr:
+    - Debout, pieds très écartés, pointes vers l'extérieur.
+    - Pliez les genoux jusqu'à avoir les cuisses presque horizontales.
+    - Gardez les genoux dans l'axe des orteils et le buste droit.
+    - Levez les bras, coudes pliés, et respirez.
+breathing: hold
+cautions: [knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: not-deep-enough, form: half}
+easier: []
+harder: [garland-pose]
+animation:
+  file: goddess-pose
+  seconds: 6.4
+  angles:
+    knee: [25, 85]
+    hip: [5, 55]
+    hip_side: [35, 55]
+    ankle: [-5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-0870
+slug: kneeling-squat
+name: {en: Kneeling Squat, fr: Squat à genoux}
+aliases:
+  en: [Kneeling Hip Thrust, Kneeling Hip Hinge]
+  fr: [Squat à genoux et extension de hanches]
+pattern: squat
+position: kneeling
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel with your knees hip-width apart and your trunk upright.
+    - Sit back towards your heels.
+    - Push your hips forward and squeeze your buttocks.
+    - Finish tall without arching your back.
+  fr:
+    - À genoux, écartés à largeur de hanches, buste droit.
+    - Reculez les fesses vers les talons.
+    - Poussez les hanches vers l'avant en serrant les fessiers.
+    - Terminez bien droit, sans creuser le dos.
+breathing: lift
+cautions: [knee]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-stop-too-low, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [glute-bridge, reverse-nordic-curl]
+animation:
+  file: kneeling-squat
+  seconds: 3.4
+  angles:
+    knee: [85, 140]
+    hip: [0, 85]
+    shoulder: [15, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,53 @@
+id: mv-0893
+slug: lying-dumbbell-curl
+name: {en: Lying Dumbbell Curl, fr: "Flexion des coudes, couché sur le dos"}
+aliases:
+  en: [Supine Dumbbell Curl, Flat Bench Curl]
+  fr: [Curl couché aux haltères]
+pattern: elbow_flexion
+position: supine
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on a high bench with a light dumbbell in each hand.
+    - Let your arms hang beside the bench.
+    - Bend your elbows without moving your upper arms.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Allongez-vous sur un banc haut, un haltère léger dans chaque main.
+    - Laissez pendre les bras de chaque côté du banc.
+    - Pliez les coudes sans bouger le haut des bras.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [bench, shoulder]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: elbows-drift-forward, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+easier: []
+harder: []
+animation:
+  file: lying-dumbbell-curl
+  seconds: 3.4
+  angles:
+    elbow: [5, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

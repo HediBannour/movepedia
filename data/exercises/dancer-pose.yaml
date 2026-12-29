@@ -1,0 +1,58 @@
+id: mv-0693
+slug: dancer-pose
+name: {en: Dancer Pose, fr: Posture du danseur}
+aliases:
+  en: [Natarajasana]
+  fr: [Natarajasana, Danseur]
+pattern: balance
+position: standing
+level: intermediate
+goals: [balance, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand on one leg and hold the other foot behind you.
+    - Stretch your free arm forward.
+    - Push the foot into your hand so that the leg rises and your trunk tips forward.
+    - Keep your chest open. Return slowly and change sides.
+  fr:
+    - Debout sur une jambe, attrapez l'autre pied derrière vous.
+    - Tendez le bras libre devant.
+    - "Poussez le pied dans la main : la jambe monte et le buste bascule."
+    - Gardez la poitrine ouverte. Revenez lentement et changez de côté.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: hips-roll-open, form: open}
+  - {id: chest-falls-forward, form: lean}
+easier: [tree-pose]
+harder: []
+animation:
+  file: dancer-pose
+  seconds: 6.4
+  angles:
+    knee: [110, 140]
+    hip: [-30, 0]
+    shoulder: [45, 80]
+    elbow: [35, 80]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-0744
+slug: pilates-corkscrew
+name: {en: Pilates Corkscrew, fr: Le tire-bouchon (Pilates)}
+aliases:
+  en: [Corkscrew]
+  fr: [Corkscrew]
+pattern: rotation
+position: supine
+level: advanced
+goals: [strength, coordination]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your legs together, pointing at the ceiling.
+    - Press your arms into the mat.
+    - "Draw a circle with both legs: to one side, down, to the other side and up."
+    - Change direction each time and keep your shoulders down.
+  fr:
+    - Sur le dos, jambes jointes vers le plafond.
+    - Appuyez les bras dans le tapis.
+    - "Tracez un cercle avec les deux jambes : d'un côté, en bas, de l'autre côté, en haut."
+    - Changez de sens à chaque fois et gardez les épaules au sol.
+breathing: rhythm
+cautions: [spine]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: knees-bend, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+easier: [pilates-single-leg-circles]
+harder: []
+animation:
+  file: pilates-corkscrew
+  seconds: 4
+  angles:
+    hip: [45, 100]
+    shoulder: [10, 25]
+    elbow: [5, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

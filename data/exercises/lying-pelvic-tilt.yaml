@@ -1,0 +1,55 @@
+id: mv-1188
+slug: lying-pelvic-tilt
+name: {en: Lying Pelvic Tilt, fr: Bascule du bassin couché}
+aliases:
+  en: [Supine Pelvic Tilt]
+  fr: [Bascule du bassin au sol]
+pattern: mobility
+position: supine
+level: beginner
+goals: [mobility, posture, daily]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent.
+    - Flatten your lower back gently against the floor.
+    - Then tilt your pelvis the other way and make a small space under your back.
+    - Move slowly between the two.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés.
+    - Plaquez doucement le bas du dos au sol.
+    - Basculez ensuite le bassin dans l'autre sens pour créer un petit espace.
+    - Passez lentement de l'un à l'autre.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: hips-lift-off-the-floor, form: lift}
+  - {id: head-lifts-off-the-mat, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: holding-the-breath}
+easier: []
+harder: [glute-bridge]
+animation:
+  file: lying-pelvic-tilt
+  seconds: 4.6
+  angles:
+    hip: [50, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

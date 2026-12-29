@@ -1,0 +1,54 @@
+id: mv-1187
+slug: lying-knee-drops
+name: {en: Lying Knee Drops, fr: "Genoux de chaque côté, couché"}
+aliases:
+  en: [Lower Trunk Rotation, Bent-Knee Windshield Wipers]
+  fr: [Rotation basse du buste]
+pattern: mobility
+position: supine
+level: beginner
+goals: [mobility, recovery]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet on the floor.
+    - Open your arms to the sides.
+    - Let both knees fall slowly to one side.
+    - Bring them back and go to the other side.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds au sol.
+    - Ouvrez les bras sur les côtés.
+    - Laissez tomber lentement les deux genoux d'un côté.
+    - Ramenez-les et allez de l'autre côté.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: shoulder-lifts-off-the-floor, form: roll}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [lying-windshield-wipers]
+animation:
+  file: lying-knee-drops
+  seconds: 5.4
+  angles:
+    hip: [55, 80]
+    hip_side: [5, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

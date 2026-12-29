@@ -1,0 +1,56 @@
+id: mv-0579
+slug: suspension-chest-fly
+name: {en: Suspension Chest Fly, fr: Écarté aux sangles}
+aliases:
+  en: [Suspension Strap Chest Fly, Suspension Pec Fly, Suspended Chest Fly]
+  fr: []
+pattern: chest_fly
+position: plank
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: chest, role: primary}
+  - {id: core, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the handles, turn your back to the anchor and lean forward on straight arms.
+    - Bend your elbows a little and keep that bend.
+    - Open your arms slowly and lower your body.
+    - Bring your hands together to rise.
+  fr:
+    - Tenez les poignées, dos à l'attache, et penchez-vous vers l'avant sur vos bras tendus.
+    - Pliez légèrement les coudes et gardez cet angle.
+    - Ouvrez lentement les bras en descendant.
+    - Rapprochez les mains pour remonter.
+breathing: lower
+cautions: [strap, shoulder]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-shoulders, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: suspension-chest-fly
+  seconds: 3.2
+  angles:
+    elbow: [20, 80]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

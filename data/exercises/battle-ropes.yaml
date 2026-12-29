@@ -1,0 +1,71 @@
+id: mv-0670
+slug: battle-ropes
+name: {en: Battle Ropes, fr: Cordes ondulatoires}
+aliases:
+  en: [Battle Rope, Battling Ropes, Rope Waves]
+  fr: [Battle rope]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance, power]
+practices: []
+equipment: [battle_ropes]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: forearms, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet apart, knees bent, one end of the rope in each hand.
+    - Lift and drop one arm after the other quickly.
+    - Send even waves to the anchor.
+    - Keep your trunk still and your back flat.
+  fr:
+    - Pieds écartés, genoux pliés, un bout de corde dans chaque main.
+    - Levez et abaissez vite un bras après l'autre.
+    - Envoyez des vagues régulières jusqu'à l'attache.
+    - Gardez le buste stable et le dos plat.
+breathing: rhythm
+cautions: [cardio, back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: legs-stay-too-straight, form: stiff}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: battle-ropes
+  seconds: 0.6
+  angles:
+    shoulder: [55, 70]
+    elbow: [10, 60]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1519/JSC.0000000000002601
+    authors: Chen et al.
+    title: Eight-Week Battle Rope Training Improves Multiple Physical Fitness Dimensions and Shooting Accuracy in Collegiate Basketball Players
+    year: 2018
+    read: abstract
+    claim:
+      en: In university basketball players, eight weeks of training with ropes improved endurance and the power of the arms.
+      fr: Chez des basketteurs universitaires, huit semaines d'entraînement avec des cordes ont amélioré l'endurance et la puissance des bras.
+    passage: BR training effectively improves multiple physical fitness dimensions and shooting accuracy in collegiate basketball players.
+    level: trial
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

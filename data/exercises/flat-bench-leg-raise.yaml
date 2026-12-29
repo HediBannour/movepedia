@@ -1,0 +1,53 @@
+id: mv-2017
+slug: flat-bench-leg-raise
+name: {en: Flat Bench Leg Raise, fr: Levée de jambes sur banc plat}
+aliases:
+  en: [Bench Leg Raise, Lying Bench Leg Raise]
+  fr: []
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [bench]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on a bench with your buttocks at its end, legs straight, and hold the bench beside or behind your head.
+    - Press your lower back into the bench.
+    - Lift your legs together until they point up.
+    - Lower them slowly and stop before your back arches.
+  fr:
+    - Allongez-vous sur un banc, fesses au bord, jambes tendues, et tenez le banc de chaque côté de la tête ou derrière elle.
+    - Plaquez le bas du dos contre le banc.
+    - Levez les deux jambes jusqu'à la verticale.
+    - Redescendez-les lentement et arrêtez-vous avant que le dos ne se creuse.
+breathing: lift
+cautions: [lowback]
+mistakes:
+  - {id: lower-back-lifts-off-the-bench, form: arch}
+  - {id: knees-bend, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+easier: [flat-bench-knee-tuck]
+harder: []
+animation:
+  file: flat-bench-leg-raise
+  seconds: 3.4
+  angles:
+    hip: [5, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

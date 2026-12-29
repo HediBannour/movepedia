@@ -1,0 +1,57 @@
+id: mv-0504
+slug: weighted-parallel-bar-straight-leg-raise
+name: {en: Weighted Parallel Bar Straight-Leg Raise, fr: Levée de jambes lestée aux barres parallèles}
+aliases:
+  en: [Parallel Bar Straight-Leg Raise, Weighted Dip-Station Leg Raise, Straight-Leg Raise on Parallel Bars, Weighted Parallel Bar Leg Lift]
+  fr: []
+pattern: trunk_flexion
+position: support
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [dip_bars, dumbbell]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Support yourself on the bars with your shoulders down. Hold a light dumbbell between your feet.
+    - Keep your legs together and almost straight.
+    - Lift them without swinging.
+    - Lower them slowly.
+  fr:
+    - Tenez-vous en appui sur les barres, épaules basses. Tenez un haltère léger entre les pieds.
+    - Gardez les jambes jointes et presque tendues.
+    - Levez-les sans élan.
+    - Redescendez-les lentement.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: legs-lift-only-a-little, form: half}
+  - {id: body-swings, form: swing}
+easier: [l-sit-hold-parallel-bars]
+harder: []
+animation:
+  file: weighted-parallel-bar-straight-leg-raise
+  seconds: 3
+  angles:
+    hip: [0, 90]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

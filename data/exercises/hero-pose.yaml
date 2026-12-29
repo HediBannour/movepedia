@@ -1,0 +1,55 @@
+id: mv-1241
+slug: hero-pose
+name: {en: Hero Pose, fr: Posture du héros}
+aliases:
+  en: [Virasana]
+  fr: [Virasana]
+pattern: stretch
+position: kneeling
+level: beginner
+goals: [mobility, recovery]
+practices: [yoga]
+equipment: [mat, block]
+muscles:
+  - {id: quads, role: primary}
+  - {id: tibialis, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel with your knees together and your feet apart.
+    - Place a block between your feet and sit on it.
+    - Keep your spine tall and your hands on your thighs.
+    - Use a higher seat if your knees feel tight.
+  fr:
+    - À genoux, genoux joints, pieds écartés.
+    - Placez une brique entre les pieds et asseyez-vous dessus.
+    - Gardez le dos droit, mains sur les cuisses.
+    - Prenez une assise plus haute si les genoux tirent.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: head-pushes-forward, form: neck}
+  - {id: forcing-until-it-hurts}
+easier: [thunderbolt-pose]
+harder: [reclined-hero-pose]
+animation:
+  file: hero-pose
+  seconds: 6.4
+  angles:
+    knee: [145, 160]
+    elbow: [45, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

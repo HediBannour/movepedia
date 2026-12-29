@@ -1,0 +1,54 @@
+id: mv-1266
+slug: pilates-toe-taps
+name: {en: Pilates Toe Taps, fr: "Pilates : toucher du bout du pied"}
+aliases:
+  en: [Tabletop Toe Taps]
+  fr: [Toe taps]
+pattern: trunk_stability
+position: supine
+level: beginner
+goals: [strength, posture]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees above your hips, shins level.
+    - Keep your lower back still.
+    - Lower one foot to tap the floor.
+    - Bring it back and change sides.
+  fr:
+    - Sur le dos, genoux au-dessus des hanches, tibias à l'horizontale.
+    - Gardez le bas du dos immobile.
+    - Descendez un pied pour effleurer le sol.
+    - Remontez et changez de côté.
+breathing: lower
+cautions: [lowback]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: knee-opens-as-the-foot-lowers, form: far}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: holding-the-breath}
+easier: []
+harder: [dead-bug]
+animation:
+  file: pilates-toe-taps
+  seconds: 4
+  angles:
+    hip: [50, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

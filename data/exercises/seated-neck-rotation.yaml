@@ -1,0 +1,50 @@
+id: mv-0770
+slug: seated-neck-rotation
+name: {en: Seated Neck Rotation, fr: "Rotation de la tête, assis"}
+aliases:
+  en: [Neck Turns, Seated Head Turns]
+  fr: [Tourner la tête assis]
+pattern: neck
+position: seated
+level: beginner
+goals: [mobility, posture]
+practices: [office]
+equipment: [chair]
+muscles:
+  - {id: neck, role: primary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your shoulders relaxed.
+    - Turn your head slowly to one side, chin level.
+    - Pause where it is still comfortable.
+    - Return to the centre and turn to the other side.
+  fr:
+    - Asseyez-vous bien droit, épaules relâchées.
+    - Tournez lentement la tête d'un côté, menton à l'horizontale.
+    - Marquez un temps là où c'est encore confortable.
+    - Revenez au centre et tournez de l'autre côté.
+breathing: calm
+cautions: [neckcare]
+mistakes:
+  - {id: head-tilts-as-it-turns, form: tilt}
+  - {id: torso-turns-as-well, form: rotate}
+easier: []
+harder: []
+animation:
+  file: seated-neck-rotation
+  seconds: 6
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

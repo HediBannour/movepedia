@@ -1,0 +1,50 @@
+id: mv-0502
+slug: toes-to-bar
+name: {en: Toes-to-Bar, fr: Pieds à la barre}
+aliases:
+  en: [TTB, Toes 2 Bar, T2B]
+  fr: [Toes to bar]
+pattern: trunk_flexion
+position: hanging
+level: advanced
+goals: [strength]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: lats, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en: [Hang from the bar with your shoulders down., Keep your legs together and almost straight., Lift them without swinging., Lower them slowly.]
+  fr: ["Suspendez-vous à la barre, épaules basses.", Gardez les jambes jointes et presque tendues., Levez-les sans élan., Redescendez-les lentement.]
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: legs-lift-only-a-little, form: half}
+  - {id: body-swings, form: swing}
+easier: [hanging-leg-raise]
+harder: []
+animation:
+  file: toes-to-bar
+  seconds: 3.4
+  angles:
+    hip: [0, 120]
+    shoulder: [115, 155]
+    spine: [0, 20]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

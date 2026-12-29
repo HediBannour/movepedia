@@ -1,0 +1,62 @@
+id: mv-0961
+slug: overhead-kettlebell-swing
+name: {en: Overhead Kettlebell Swing, fr: Swing au-dessus de la tête}
+aliases:
+  en: [American Kettlebell Swing]
+  fr: [Swing américain]
+pattern: hinge
+position: standing
+level: advanced
+goals: [power, conditioning]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the kettlebell with both hands and swing it between your legs.
+    - Drive your hips forward hard.
+    - Let the bell travel all the way up, arms straight, ribs down.
+    - Guide it back down and push your hips back again.
+  fr:
+    - Tenez le kettlebell à deux mains et balancez-le entre les jambes.
+    - Avancez les hanches avec force.
+    - Laissez-le monter jusqu'en haut, bras tendus, côtes basses.
+    - Accompagnez la descente et reculez de nouveau les hanches.
+breathing: sharp
+cautions: [back, overhead]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: lower-back-arches, form: arch}
+  - {id: swinging-the-weight-with-the-arms}
+easier: [kettlebell-swing]
+harder: []
+animation:
+  file: overhead-kettlebell-swing
+  seconds: 2.4
+  angles:
+    knee: [5, 55]
+    hip: [-5, 105]
+    ankle: [-5, 10]
+    shoulder: [25, 160]
+    elbow: [20, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

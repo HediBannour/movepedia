@@ -1,0 +1,60 @@
+id: mv-0968
+slug: kettlebell-front-squat
+name: {en: Kettlebell Front Squat, fr: Squat avant aux kettlebells}
+aliases:
+  en: [Double Kettlebell Front Squat, Racked Kettlebell Squat]
+  fr: [Squat kettlebells aux épaules]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Bring two kettlebells to your shoulders, forearms vertical.
+    - Set your feet a little wider than your hips.
+    - Squat down with your chest up.
+    - Push the floor away to stand.
+  fr:
+    - Amenez deux kettlebells aux épaules, avant-bras verticaux.
+    - Placez les pieds un peu plus larges que les hanches.
+    - Descendez, poitrine haute.
+    - Poussez dans le sol pour remonter.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: squat-is-too-shallow, form: half}
+  - {id: heels-come-off-the-floor}
+easier: [kettlebell-goblet-squat]
+harder: []
+animation:
+  file: kettlebell-front-squat
+  seconds: 4
+  angles:
+    knee: [5, 120]
+    hip: [0, 100]
+    hip_side: [5, 20]
+    ankle: [5, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

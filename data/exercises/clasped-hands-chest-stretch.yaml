@@ -1,0 +1,54 @@
+id: mv-1315
+slug: clasped-hands-chest-stretch
+name: {en: Clasped-Hands Chest Stretch, fr: "Étirement de la poitrine, mains jointes dans le dos"}
+aliases:
+  en: [Behind-the-Back Chest Stretch, Clasped-Hands Shoulder Stretch, Standing Chest Opener]
+  fr: [Ouverture de poitrine mains dans le dos]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility, posture]
+practices: []
+equipment: [none]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall and clasp your hands behind your back.
+    - Straighten your elbows and draw your shoulders back and down.
+    - Move your hands away from your back until the front of your chest stretches.
+    - Look straight ahead, stay upright and breathe.
+  fr:
+    - Debout, bien droit, joignez les mains dans le dos.
+    - Tendez les coudes et tirez les épaules vers l'arrière et le bas.
+    - Éloignez les mains du dos jusqu'à étirer l'avant de la poitrine.
+    - Regardez droit devant vous, gardez le buste droit et respirez.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: torso-leans-forward, form: lean}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: head-pushes-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: clasped-hands-chest-stretch
+  seconds: 6.4
+  angles:
+    shoulder: [25, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

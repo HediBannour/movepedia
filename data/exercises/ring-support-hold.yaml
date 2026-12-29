@@ -1,0 +1,55 @@
+id: mv-1035
+slug: ring-support-hold
+name: {en: Ring Support Hold, fr: Maintien en appui aux anneaux}
+aliases:
+  en: [Ring Hold]
+  fr: [Appui tendu aux anneaux]
+pattern: trunk_stability
+position: support
+level: intermediate
+goals: [strength, posture]
+practices: [calisthenics]
+equipment: [rings]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: core, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Set the rings at hip height and press yourself up.
+    - Lock your elbows and keep the rings against your sides.
+    - Push your shoulders down.
+    - Hold still, then step down.
+  fr:
+    - Réglez les anneaux à hauteur de hanches et montez en appui.
+    - Verrouillez les coudes et gardez les anneaux contre le corps.
+    - Poussez les épaules vers le bas.
+    - Tenez immobile, puis reposez les pieds.
+breathing: hold
+cautions: [anchor, shoulder]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: body-does-not-stay-still}
+easier: [parallel-bar-support-hold]
+harder: [ring-dip]
+animation:
+  file: ring-support-hold
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

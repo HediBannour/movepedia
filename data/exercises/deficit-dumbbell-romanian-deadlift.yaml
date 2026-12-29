@@ -1,0 +1,61 @@
+id: mv-0105
+slug: deficit-dumbbell-romanian-deadlift
+name: {en: Deficit Dumbbell Romanian Deadlift, fr: Soulevé de terre roumain surélevé avec haltères}
+aliases:
+  en: [Deficit Dumbbell RDL, Dumbbell RDL from a Deficit, Elevated Deficit Dumbbell RDL, Deficit DB Romanian Deadlift]
+  fr: []
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell, step]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart and your knees slightly bent. Hold a dumbbell in each hand in front of your thighs. Stand on a low, firm step.
+    - Push your hips back and let the weight slide down along your legs, back flat.
+    - Stop when you feel the back of your thighs stretch.
+    - Push your hips forward to stand up.
+  fr:
+    - Debout, pieds à largeur de hanches, genoux légèrement pliés. Tenez un haltère dans chaque main, devant les cuisses. Placez-vous sur une marche basse et stable.
+    - Reculez les hanches et laissez la charge glisser le long des jambes, dos plat.
+    - Arrêtez-vous quand l'arrière des cuisses s'étire.
+    - Poussez les hanches vers l'avant pour vous redresser.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: []
+animation:
+  file: deficit-dumbbell-romanian-deadlift
+  seconds: 4
+  angles:
+    knee: [10, 40]
+    hip: [0, 120]
+    shoulder: [20, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

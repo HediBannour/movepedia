@@ -1,0 +1,60 @@
+id: mv-0810
+slug: forward-and-backward-roll
+name: {en: Forward and Backward Roll, fr: Roulade avant et arrière}
+aliases:
+  en: [Tucked Rock and Roll, Forward Roll]
+  fr: [Roulade, Galipette]
+pattern: mobility
+position: supine
+level: intermediate
+goals: [coordination]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Squat, place your hands on the mat and tuck your chin.
+    - Push with your legs and roll over your upper back, never over your head.
+    - Stay round, with your knees close.
+    - Roll back the same way, hands beside your ears.
+  fr:
+    - Accroupissez-vous, posez les mains sur le tapis et rentrez le menton.
+    - Poussez avec les jambes et roulez sur le haut du dos, jamais sur la tête.
+    - Restez en boule, genoux serrés.
+    - Revenez en arrière de la même façon, mains à côté des oreilles.
+breathing: rhythm
+cautions: [neckload]
+mistakes:
+  - {id: back-stays-flat, form: flat}
+  - {id: knees-spread-apart, form: knees}
+easier: [candlestick-roll]
+harder: []
+animation:
+  file: forward-and-backward-roll
+  seconds: 8
+  angles:
+    knee: [5, 145]
+    hip: [-15, 150]
+    ankle: [-15, 25]
+    shoulder: [65, 175]
+    elbow: [5, 70]
+    spine: [0, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

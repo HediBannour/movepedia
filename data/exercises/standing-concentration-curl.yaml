@@ -1,0 +1,54 @@
+id: mv-1923
+slug: standing-concentration-curl
+name: {en: Standing Concentration Curl, fr: Flexion concentrée debout}
+aliases:
+  en: [Bent-Over Concentration Curl, Standing DB Concentration Curl]
+  fr: [Curl concentré debout]
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your feet wide, lean forward with a flat back and rest one hand on your knee. Let the other arm hang straight down with a dumbbell.
+    - Bend that elbow and lift the weight towards your shoulder, the upper arm still.
+    - Keep your trunk still.
+    - Lower slowly. Change arms.
+  fr:
+    - Debout, pieds écartés, penchez-vous dos plat et posez une main sur le genou. Laissez pendre l'autre bras avec un haltère.
+    - Pliez ce coude et montez la charge vers l'épaule, sans bouger le haut du bras.
+    - Gardez le buste immobile.
+    - Redescendez lentement. Changez de bras.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: wrist-bends-back, form: wrists}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: standing-concentration-curl
+  seconds: 3.2
+  angles:
+    shoulder: [60, 75]
+    elbow: [10, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

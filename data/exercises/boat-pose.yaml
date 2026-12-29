@@ -1,0 +1,55 @@
+id: mv-0723
+slug: boat-pose
+name: {en: Boat Pose, fr: Posture du bateau}
+aliases:
+  en: [Navasana, Paripurna Navasana]
+  fr: [Navasana]
+pattern: trunk_stability
+position: seated
+level: intermediate
+goals: [strength, balance]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit with your knees bent and hold the backs of your thighs.
+    - Lean back with a long back until your feet rise.
+    - Straighten your legs if you can and stretch your arms forward.
+    - Keep your chest open and breathe.
+  fr:
+    - Asseyez-vous, genoux pliés, mains derrière les cuisses.
+    - Penchez-vous en arrière, dos long, jusqu'à ce que les pieds décollent.
+    - Tendez les jambes si vous le pouvez et les bras devant.
+    - Gardez la poitrine ouverte et respirez.
+breathing: hold
+cautions: [back]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: legs-drop, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: [staff-pose]
+harder: [low-boat-pose]
+animation:
+  file: boat-pose
+  seconds: 6.4
+  angles:
+    knee: [5, 80]
+    elbow: [5, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

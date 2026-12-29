@@ -1,0 +1,60 @@
+id: mv-0103
+slug: smith-machine-sumo-romanian-deadlift
+name: {en: Smith Machine Sumo Romanian Deadlift, fr: Soulevé de terre roumain sumo à la barre guidée}
+aliases:
+  en: [Smith Sumo RDL, Smith Machine Sumo RDL, Guided Sumo Romanian Deadlift]
+  fr: []
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [smith_machine]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: adductors, role: primary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet wide, toes turned out and knees slightly bent. Grip the guided bar and unlock it.
+    - Push your hips back and let the weight slide down along your legs, back flat.
+    - Stop when you feel the back of your thighs stretch.
+    - Push your hips forward to stand up.
+  fr:
+    - Debout, pieds écartés, orteils vers l'extérieur, genoux légèrement pliés. Saisissez la barre guidée et déverrouillez-la.
+    - Reculez les hanches et laissez la charge glisser le long des jambes, dos plat.
+    - Arrêtez-vous quand l'arrière des cuisses s'étire.
+    - Poussez les hanches vers l'avant pour vous redresser.
+breathing: brace
+cautions: [back, machine]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: []
+animation:
+  file: smith-machine-sumo-romanian-deadlift
+  seconds: 4
+  angles:
+    knee: [5, 35]
+    hip: [0, 70]
+    ankle: [-15, 5]
+    shoulder: [10, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

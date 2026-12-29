@@ -1,0 +1,63 @@
+id: mv-1090
+slug: zigzag-run
+name: {en: Zigzag Run, fr: Course en zigzag}
+aliases:
+  en: [Slalom Run, Cone Weave]
+  fr: [Slalom entre plots]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, power]
+practices: [running]
+equipment: [cones]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: primary}
+  - {id: abductors, role: primary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place five or six cones in a zigzag.
+    - Run to the first one and bend your knees as you arrive.
+    - Push off the outside foot towards the next cone.
+    - Slow down first if your turns are not clean.
+  fr:
+    - Placez cinq ou six plots en zigzag.
+    - Courez vers le premier et pliez les genoux en arrivant.
+    - Poussez sur le pied extérieur vers le plot suivant.
+    - Ralentissez d'abord si les virages ne sont pas nets.
+breathing: rhythm
+cautions: [space]
+mistakes:
+  - {id: standing-too-tall, form: tall}
+  - {id: knees-cave-in, form: knees}
+  - {id: looking-at-the-feet, form: neck}
+  - {id: steps-are-too-long}
+easier: []
+harder: []
+animation:
+  file: zigzag-run
+  seconds: 1.9
+  angles:
+    knee: [35, 115]
+    hip: [10, 105]
+    hip_side: [0, 45]
+    ankle: [5, 45]
+    shoulder: [15, 50]
+    elbow: [85, 100]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

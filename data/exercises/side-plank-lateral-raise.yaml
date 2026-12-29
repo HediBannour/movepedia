@@ -1,0 +1,57 @@
+id: mv-0498
+slug: side-plank-lateral-raise
+name: {en: Side Plank Lateral Raise, fr: Planche latérale avec élévation du bras}
+aliases:
+  en: [Side Plank with Lateral Raise, Dumbbell Side-Plank Lateral Raise, Side Plank Shoulder Raise, Lateral Raise Side Plank]
+  fr: []
+pattern: lateral_trunk
+position: side
+level: intermediate
+goals: [strength, endurance, posture]
+practices: []
+equipment: [dumbbell, mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your side and support yourself on one arm, the elbow or hand under your shoulder, a light dumbbell in the other hand on your hip.
+    - Lift your hips into a straight line and keep them high.
+    - Lift the dumbbell towards the ceiling, arm almost straight.
+    - Lower it slowly to your hip. Change sides after the set.
+  fr:
+    - Sur le côté, en appui sur un bras, coude ou main sous l'épaule, un haltère léger dans l'autre main sur la hanche.
+    - Montez le bassin pour former une ligne droite et gardez-le haut.
+    - Montez l'haltère vers le plafond, bras presque tendu.
+    - Redescendez-le lentement vers la hanche. Changez de côté après la série.
+breathing: hold
+cautions: [hold]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: chest-rolls-forward, form: roll}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: side-plank-lateral-raise
+  seconds: 3.2
+  angles:
+    shoulder: [15, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

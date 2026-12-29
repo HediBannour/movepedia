@@ -1,0 +1,60 @@
+id: mv-1151
+slug: hand-bike
+name: {en: Hand Bike, fr: Vélo à bras}
+aliases:
+  en: [Arm Ergometer, Upper Body Ergometer]
+  fr: [Ergomètre à bras]
+pattern: locomotion
+position: seated
+level: beginner
+goals: [conditioning, endurance]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Set the seat so that your elbows stay slightly bent at the furthest point.
+    - Hold the handles without squeezing.
+    - Turn with an even rhythm, shoulders low.
+    - Change direction halfway through.
+  fr:
+    - Réglez le siège pour garder les coudes un peu pliés au point le plus éloigné.
+    - Tenez les poignées sans les serrer.
+    - Tournez à un rythme régulier, épaules basses.
+    - Changez de sens à mi-parcours.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: back-rounds, form: round}
+  - {id: body-leans-to-the-side, form: swing}
+  - {id: body-swings-to-help}
+easier: []
+harder: []
+animation:
+  file: hand-bike
+  seconds: 1.1
+  angles:
+    shoulder: [45, 95]
+    elbow: [25, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,55 @@
+id: mv-2021
+slug: cable-russian-twist
+name: {en: Cable Russian Twist, fr: Rotation russe à la poulie}
+aliases:
+  en: [Seated Cable Twist, Cable Seated Russian Twist]
+  fr: [Russian twist à la poulie]
+pattern: rotation
+position: seated
+level: intermediate
+goals: [strength, endurance]
+practices: []
+equipment: [cable, mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on the floor beside a pulley, knees bent, lean back a little with a straight back and hold the handle in both hands.
+    - Lift your feet if you can keep your back straight.
+    - Turn your shoulders away from the pulley, arms almost straight.
+    - Turn back slowly against the pull. Change sides after your set.
+  fr:
+    - Asseyez-vous au sol à côté d'une poulie, genoux pliés, buste légèrement incliné en arrière, dos droit, et tenez la poignée à deux mains.
+    - Levez les pieds si le dos reste droit.
+    - Tournez les épaules à l'opposé de la poulie, bras presque tendus.
+    - Revenez lentement en résistant. Changez de côté après la série.
+breathing: rhythm
+cautions: [back]
+mistakes:
+  - {id: only-the-arms-move, form: arms}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: cable-russian-twist
+  seconds: 3
+  angles:
+    shoulder: [40, 65]
+    elbow: [25, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

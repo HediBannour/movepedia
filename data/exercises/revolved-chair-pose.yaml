@@ -1,0 +1,56 @@
+id: mv-0704
+slug: revolved-chair-pose
+name: {en: Revolved Chair Pose, fr: Chaise en torsion}
+aliases:
+  en: [Parivrtta Utkatasana, Twisted Chair]
+  fr: [Parivrtta Utkatasana]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [strength, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand with your feet together, bend your knees and sit back.
+    - Bring your palms together in front of your chest.
+    - Turn your chest and hook your elbow outside the opposite knee.
+    - Keep your knees level and breathe. Change sides.
+  fr:
+    - Pieds joints, pliez les genoux et reculez les fesses.
+    - Joignez les paumes devant la poitrine.
+    - Tournez la poitrine et placez le coude à l'extérieur du genou opposé.
+    - Gardez les genoux au même niveau et respirez. Changez de côté.
+breathing: calm
+cautions: [knee, spine]
+mistakes:
+  - {id: only-the-arms-move, form: arms}
+  - {id: back-loses-its-length, form: back}
+easier: [chair-pose]
+harder: []
+animation:
+  file: revolved-chair-pose
+  seconds: 6.4
+  angles:
+    hip: [90, 125]
+    shoulder: [40, 70]
+    elbow: [70, 125]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

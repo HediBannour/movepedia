@@ -1,0 +1,58 @@
+id: mv-1379
+slug: samba-basic-step
+name: {en: Samba Basic Step, fr: Pas de base de la samba}
+aliases:
+  en: [Samba Basic, Samba Bounce]
+  fr: [Samba]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [coordination, conditioning]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Step forward with your left foot, knees soft.
+    - "Touch the floor beside it with the ball of your right foot, then put your weight back on the left: two quick beats."
+    - Step back with your right foot and do the same with the left.
+    - Let your knees bend and stretch with the rhythm.
+  fr:
+    - Avancez le pied gauche, genoux souples.
+    - "Touchez le sol à côté avec l'avant du pied droit, puis reposez votre poids sur le gauche : deux temps rapides."
+    - Reculez le pied droit et faites la même chose avec le gauche.
+    - Laissez les genoux plier et se tendre avec le rythme.
+breathing: rhythm
+cautions: [knee]
+mistakes:
+  - {id: hips-stay-stiff, form: hips}
+  - {id: steps-are-too-long, form: long}
+  - {id: looking-at-the-feet, form: neck}
+easier: []
+harder: []
+animation:
+  file: samba-basic-step
+  seconds: 2.2
+  angles:
+    knee: [5, 75]
+    hip: [-30, 35]
+    hip_side: [0, 15]
+    ankle: [-20, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

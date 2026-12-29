@@ -1,0 +1,61 @@
+id: mv-1055
+slug: medicine-ball-slam
+name: {en: Medicine Ball Slam, fr: Lancer de ballon au sol}
+aliases:
+  en: [Ball Slam, Overhead Slam]
+  fr: [Slam au médecine-ball]
+pattern: trunk_flexion
+position: standing
+level: beginner
+goals: [power, conditioning]
+practices: []
+equipment: [medicine_ball]
+muscles:
+  - {id: core, role: primary}
+  - {id: lats, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Use a ball that does not bounce.
+    - Raise it overhead and stand on your toes.
+    - Throw it hard to the floor in front of you while you bend your hips and knees.
+    - Squat down to pick it up with a straight back.
+  fr:
+    - Prenez un ballon qui ne rebondit pas.
+    - Levez-le au-dessus de la tête, sur la pointe des pieds.
+    - Jetez-le fort au sol devant vous en pliant les hanches et les genoux.
+    - Accroupissez-vous, dos droit, pour le ramasser.
+breathing: sharp
+cautions: [back, space]
+mistakes:
+  - {id: back-rounds, form: round}
+  - {id: speed-without-control, form: tempo}
+  - {id: throwing-with-the-arms-only}
+easier: []
+harder: [medicine-ball-side-slam]
+animation:
+  file: medicine-ball-slam
+  seconds: 2.6
+  angles:
+    knee: [5, 105]
+    hip: [-15, 145]
+    ankle: [-15, 25]
+    shoulder: [55, 150]
+    elbow: [15, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

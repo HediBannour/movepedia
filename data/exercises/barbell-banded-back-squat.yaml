@@ -1,0 +1,61 @@
+id: mv-0005
+slug: barbell-banded-back-squat
+name: {en: Barbell Banded Back Squat, fr: Squat à la barre avec élastiques}
+aliases:
+  en: [Barbell Back Squat with Bands, Banded Barbell Back Squat, Band-Resisted Back Squat]
+  fr: []
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, muscle, daily]
+practices: []
+equipment: [barbell, rack, band]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet about shoulder-width apart, toes turned out a little. Rest the barbell on your upper back, hands just outside your shoulders. The bands pull harder as you rise, so push all the way up.
+    - Bend your hips and knees together and sit down between your heels, chest up.
+    - Go as low as you can with a flat back and your heels down.
+    - Push the floor away and stand up tall.
+  fr:
+    - "Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules. Les élastiques tirent plus fort en montant : poussez jusqu'en haut."
+    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+    - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
+    - Poussez dans le sol et redressez-vous complètement.
+breathing: lower
+cautions: [squat, band]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: squat-is-too-shallow, form: half}
+easier: [barbell-squat]
+harder: []
+animation:
+  file: barbell-banded-back-squat
+  seconds: 4
+  angles:
+    knee: [5, 115]
+    hip: [-5, 115]
+    hip_side: [5, 20]
+    ankle: [10, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

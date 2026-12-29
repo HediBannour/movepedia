@@ -1,0 +1,12 @@
+{
+  "name": "@movepedia/coach",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Rules, formulas and programmes of Movepedia. No page, no network, no AI.",
+  "license": "MIT",
+  "exports": { "./*": "./src/*.ts" },
+  "dependencies": {
+    "@movepedia/data": "workspace:*",
+    "zod": "^4.6.7"
+  }
+}

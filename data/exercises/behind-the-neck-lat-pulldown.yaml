@@ -1,0 +1,57 @@
+id: mv-1977
+slug: behind-the-neck-lat-pulldown
+name: {en: Behind-the-Neck Lat Pulldown, fr: Tirage vertical derrière la nuque}
+aliases:
+  en: [Behind-Neck Lat Pulldown, BTN Pulldown]
+  fr: [Tirage nuque]
+pattern: vertical_pull
+position: seated
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your thighs under the pads and take hold with straight arms. Hold the bar a little wider than your shoulders. Skip this variation if your shoulders do not move freely.
+    - Lean forward a little from the hips and keep your neck long.
+    - Pull down behind your head, only as far as is comfortable, elbows towards your sides.
+    - Let the handle rise slowly until your arms are straight.
+  fr:
+    - Asseyez-vous, cuisses sous les coussins, et saisissez la poignée bras tendus. Tenez la barre un peu plus large que les épaules. Évitez cette variante si vos épaules manquent de mobilité.
+    - Penchez-vous légèrement vers l'avant à partir des hanches, nuque longue.
+    - Tirez derrière la tête, seulement jusqu'où c'est confortable, coudes vers les côtés.
+    - Laissez remonter lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: head-drops-forward, form: nod}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: behind-the-neck-lat-pulldown
+  seconds: 3.4
+  angles:
+    shoulder: [45, 145]
+    elbow: [5, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

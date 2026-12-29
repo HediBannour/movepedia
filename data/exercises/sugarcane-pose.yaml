@@ -1,0 +1,57 @@
+id: mv-1586
+slug: sugarcane-pose
+name: {en: Sugarcane Pose, fr: "Demi-lune, main au pied"}
+aliases:
+  en: [Ardha Chandra Chapasana, Half Moon Bow Pose]
+  fr: [Ardha Chandra Chapasana, Canne à sucre]
+pattern: balance
+position: standing
+level: advanced
+goals: [balance, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - From a triangle, bend the front knee and put your hand on a block or on the floor in front of it.
+    - Shift your weight and straighten the standing leg while the other one rises.
+    - Bend the upper knee and take hold of that foot behind you with your upper hand.
+    - Press the foot into the hand and open your chest. Let go slowly and change sides.
+  fr:
+    - Depuis le triangle, pliez le genou avant et posez la main sur une brique ou au sol, devant vous.
+    - Avancez le poids et tendez la jambe d'appui pendant que l'autre monte.
+    - Pliez le genou du dessus et attrapez ce pied derrière vous avec la main du dessus.
+    - Poussez le pied dans la main et ouvrez la poitrine. Relâchez lentement et changez de côté.
+breathing: hold
+cautions: [balance, spine]
+mistakes:
+  - {id: chest-rolls-forward, form: roll}
+  - {id: raised-leg-drops, form: drop}
+easier: [half-moon-pose]
+harder: []
+animation:
+  file: sugarcane-pose
+  seconds: 6.4
+  angles:
+    knee: [10, 150]
+    shoulder: [45, 95]
+    elbow: [15, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

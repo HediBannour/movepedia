@@ -1,0 +1,62 @@
+id: mv-0663
+slug: arc-trainer
+name: {en: Arc Trainer, fr: Arc trainer}
+aliases:
+  en: [Arc Machine, Cybex Arc Trainer, Standing Arc Trainer, Arc Trainer Machine]
+  fr: []
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, endurance]
+practices: []
+equipment: [elliptical]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Step onto the machine and hold the handles lightly.
+    - Stand tall; do not hang on the handles.
+    - Move your arms and legs smoothly.
+    - Start gently and increase the effort little by little.
+  fr:
+    - Montez sur la machine et tenez légèrement les poignées.
+    - Tenez-vous droit, sans vous suspendre aux poignées.
+    - Bougez bras et jambes avec fluidité.
+    - Commencez doucement et augmentez peu à peu.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: hanging-on-the-handles, form: lean}
+  - {id: knees-cave-in, form: knees}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: arc-trainer
+  seconds: 1.1
+  angles:
+    knee: [5, 75]
+    hip: [-10, 55]
+    ankle: [-10, 20]
+    shoulder: [25, 55]
+    elbow: [5, 90]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

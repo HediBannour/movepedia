@@ -1,0 +1,59 @@
+id: mv-0265
+slug: seated-barbell-military-press
+name: {en: Seated Barbell Military Press, fr: Développé militaire assis à la barre}
+aliases:
+  en: [Seated Barbell Overhead Press, Seated BB Shoulder Press, BB Seated Military Press]
+  fr: [Développé épaules assis]
+pattern: vertical_push
+position: seated
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, bench, rack]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your feet flat and hold the bar at shoulder height, hands just outside your shoulders.
+    - Tighten your belly and keep your back in place.
+    - Push the weight straight up until your arms are straight.
+    - Lower it slowly to your shoulders.
+  fr:
+    - Asseyez-vous droit, pieds à plat, et tenez la barre à hauteur d'épaules, mains juste à l'extérieur des épaules.
+    - Serrez le ventre et gardez le dos en place.
+    - Poussez la charge à la verticale jusqu'à tendre les bras.
+    - Redescendez-la lentement aux épaules.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: weight-drifts-forward, form: front}
+easier: []
+harder: []
+animation:
+  file: seated-barbell-military-press
+  seconds: 3.4
+  angles:
+    hip: [80, 95]
+    shoulder: [20, 155]
+    elbow: [25, 150]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

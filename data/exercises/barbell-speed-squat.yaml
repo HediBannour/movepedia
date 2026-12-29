@@ -1,0 +1,59 @@
+id: mv-1471
+slug: barbell-speed-squat
+name: {en: Barbell Speed Squat, fr: Squat rapide à la barre}
+aliases:
+  en: [Speed Squat, Dynamic Effort Squat, Explosive Squat]
+  fr: [Squat explosif]
+pattern: squat
+position: standing
+level: intermediate
+goals: [power, strength]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet about shoulder-width apart, toes turned out a little. Rest the barbell on your upper back, hands just outside your shoulders. Choose a weight that you can move fast.
+    - Bend your hips and knees together and sit down between your heels, chest up.
+    - Go as low as you can with a flat back and your heels down.
+    - Push the floor away as fast as you can without letting the bar leave your back.
+  fr:
+    - Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules. Choisissez une charge que vous pouvez déplacer vite.
+    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+    - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
+    - Poussez dans le sol le plus vite possible, sans que la barre quitte le dos.
+breathing: sharp
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: heels-come-off-the-floor, form: heels}
+easier: []
+harder: []
+animation:
+  file: barbell-speed-squat
+  seconds: 2.5
+  angles:
+    knee: [5, 115]
+    hip: [-5, 115]
+    hip_side: [5, 20]
+    ankle: [10, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

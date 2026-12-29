@@ -1,0 +1,59 @@
+id: mv-0419
+slug: lying-cambered-barbell-row
+name: {en: Lying Cambered Barbell Row, fr: "Tirage à plat ventre, barre coudée"}
+aliases:
+  en: [Cambered Bar Row, Prone Cambered Bar Row, Chest-Supported Cambered Row]
+  fr: []
+pattern: horizontal_pull
+position: prone
+level: intermediate
+goals: [muscle, strength, posture]
+practices: []
+equipment: [barbell, bench]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie with your chest on the bench and let your arms hang. The bent bar lets you pull a little higher.
+    - Keep your chest on the pad.
+    - Pull the weight up and squeeze your shoulder blades together.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Allongez-vous poitrine sur le banc, bras pendants. La barre coudée permet de tirer un peu plus haut.
+    - Gardez la poitrine sur le coussin.
+    - Tirez la charge vers le haut et serrez les omoplates.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: elbows-stop-too-early, form: half}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: lying-cambered-barbell-row
+  seconds: 3.2
+  angles:
+    shoulder: [60, 90]
+    elbow: [20, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

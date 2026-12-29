@@ -1,0 +1,55 @@
+id: mv-1307
+slug: supine-medicine-ball-chest-throw
+name: {en: Supine Medicine Ball Chest Throw, fr: Lancer de poitrine allongé}
+aliases:
+  en: [Lying Med Ball Chest Pass, Supine Med Ball Throw, Lying Vertical Chest Throw]
+  fr: [Passe de poitrine allongée]
+pattern: horizontal_push
+position: supine
+level: intermediate
+goals: [power]
+practices: []
+equipment: [medicine_ball, mat]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and hold a light medicine ball on your chest.
+    - Push it straight up as fast as you can until your arms are long.
+    - Keep your hands up and your eyes on the ball.
+    - Catch it with soft elbows and bring it back to your chest.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, et tenez un ballon lesté léger sur la poitrine.
+    - Poussez-le à la verticale, le plus vite possible, jusqu'à tendre les bras.
+    - Gardez les mains en l'air et les yeux sur le ballon.
+    - Rattrapez-le coudes souples et ramenez-le à la poitrine.
+breathing: sharp
+cautions: [space]
+mistakes:
+  - {id: elbows-flare-out, form: wide}
+  - {id: lower-back-arches, form: arch}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: supine-medicine-ball-chest-throw
+  seconds: 2.4
+  angles:
+    shoulder: [50, 85]
+    elbow: [25, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

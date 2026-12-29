@@ -1,0 +1,54 @@
+id: mv-1909
+slug: prone-i-raise
+name: {en: Prone I Raise, fr: Élévation en I au sol}
+aliases:
+  en: [I Raise, Floor I Raise, Prone I]
+  fr: []
+pattern: rear_delt
+position: prone
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: traps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie face down on a mat with your arms stretched out in front of you, close to your ears, like an I.
+    - Lift both arms a little off the floor, thumbs up, head in line with your back.
+    - Hold for a moment, shoulders away from your ears.
+    - Lower slowly and keep your neck long.
+  fr:
+    - À plat ventre sur un tapis, bras tendus devant vous, près des oreilles, en I.
+    - Décollez un peu les deux bras du sol, pouces vers le haut, tête dans l'axe du dos.
+    - Marquez un temps, épaules loin des oreilles.
+    - Redescendez lentement, nuque longue.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: head-is-thrown-back, form: neck}
+  - {id: lower-back-arches, form: arch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: prone-i-raise
+  seconds: 3.6
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

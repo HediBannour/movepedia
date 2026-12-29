@@ -1,0 +1,58 @@
+id: mv-0142
+slug: single-leg-hip-thrust
+name: {en: Single-Leg Hip Thrust, fr: Poussée de hanches sur une jambe}
+aliases:
+  en: [Single-Leg Hip Thrusts, One-Leg Hip Thrust, Unilateral Hip Thrust]
+  fr: [Hip thrust une jambe]
+pattern: hinge
+position: supine
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [bench]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Sit on the floor with your upper back against a bench, one foot flat.
+    - Lift the other foot off the floor and keep your hips level.
+    - Push through the working heel and lift your hips until thigh and trunk are level.
+    - Lower slowly. Change sides.
+  fr:
+    - Asseyez-vous au sol, haut du dos contre un banc, un pied à plat.
+    - Décollez l'autre pied du sol et gardez le bassin horizontal.
+    - Poussez dans le talon et montez les hanches jusqu'à aligner cuisse et buste.
+    - Redescendez lentement. Changez de côté.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [single-leg-glute-bridge]
+harder: [dumbbell-single-leg-hip-thrust]
+animation:
+  file: single-leg-hip-thrust
+  seconds: 3.4
+  angles:
+    knee: [90, 115]
+    hip: [0, 70]
+    ankle: [-15, 0]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

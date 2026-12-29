@@ -1,0 +1,53 @@
+id: mv-1911
+slug: single-arm-dumbbell-shrug
+name: {en: Single-Arm Dumbbell Shrug, fr: "Haussement d'épaule avec haltère, un bras"}
+aliases:
+  en: [One-Arm Dumbbell Shrug, Single-Arm DB Shrug]
+  fr: []
+pattern: shrug
+position: standing
+level: beginner
+goals: [muscle, strength, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: traps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall and hold one dumbbell at your side, arm straight, palm facing in.
+    - Lift that shoulder straight up towards your ear, without leaning.
+    - Hold for a moment. Do not roll them.
+    - Lower slowly. Change arms after your set.
+  fr:
+    - Debout, tenez un seul haltère le long du corps, bras tendu, paume vers l'intérieur.
+    - Montez cette épaule à la verticale vers l'oreille, sans vous pencher.
+    - Marquez un temps. Ne les roulez pas.
+    - Redescendez lentement. Changez de bras après la série.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-roll-forward, form: roll}
+  - {id: body-tilts-with-the-weight, form: side}
+easier: []
+harder: []
+animation:
+  file: single-arm-dumbbell-shrug
+  seconds: 2.6
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

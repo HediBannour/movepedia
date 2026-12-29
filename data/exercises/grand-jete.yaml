@@ -1,0 +1,61 @@
+id: mv-1427
+slug: grand-jete
+name: {en: Grand Jeté, fr: Grand jeté}
+aliases:
+  en: [Grand Jete, Split Leap, Dance Split Leap]
+  fr: [Saut grand écart en danse]
+pattern: jump
+position: standing
+level: advanced
+goals: [power, mobility, coordination]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Take two or three running steps.
+    - Throw one straight leg forward and up while you push off with the other.
+    - Open your legs as wide as you can in the air, back tall and arms long.
+    - Land on the front foot, from the ball of the foot to the heel, and bend your knee softly.
+  fr:
+    - Prenez deux ou trois pas d'élan.
+    - Lancez une jambe tendue vers l'avant et le haut en poussant avec l'autre.
+    - Ouvrez les jambes le plus possible en l'air, dos droit et bras allongés.
+    - Retombez sur le pied avant, de la demi-pointe vers le talon, et pliez le genou en souplesse.
+breathing: sharp
+cautions: [impact, space]
+mistakes:
+  - {id: leg-stays-low, form: back}
+  - {id: knees-bend, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+easier: []
+harder: []
+animation:
+  file: grand-jete
+  seconds: 2
+  angles:
+    knee: [5, 75]
+    hip: [-80, 50]
+    ankle: [-45, 35]
+    shoulder: [30, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

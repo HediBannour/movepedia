@@ -1,0 +1,56 @@
+id: mv-0289
+slug: band-lateral-raise
+name: {en: Band Lateral Raise, fr: Élévation latérale avec élastique}
+aliases:
+  en: [Banded Lateral Raise, Resistance Band Lateral Raise, Band Side Raise]
+  fr: []
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [band]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand on the band and hold its ends at your sides, trunk tall.
+    - Bend your elbows slightly.
+    - Lift your arms out to the sides to shoulder height, elbows leading.
+    - Lower slowly without swinging.
+  fr:
+    - Debout sur l'élastique, tenez un bout dans chaque main le long du corps, buste droit.
+    - Pliez légèrement les coudes.
+    - Levez les bras sur les côtés jusqu'à hauteur d'épaules, coudes en premier.
+    - Redescendez lentement, sans élan.
+breathing: lift
+cautions: [shoulder, band]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arms-go-too-high, form: high}
+  - {id: elbows-bend-too-much, form: bent}
+easier: []
+harder: [dumbbell-lateral-raise]
+animation:
+  file: band-lateral-raise
+  seconds: 3.2
+  angles:
+    shoulder: [10, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,64 @@
+id: mv-1005
+slug: cartwheel
+name: {en: Cartwheel, fr: Roue}
+aliases:
+  en: [Side Wheel]
+  fr: [Roue de gymnastique]
+pattern: balance
+position: standing
+level: intermediate
+goals: [coordination, balance]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: obliques, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand facing the direction you will travel, arms up, one foot forward.
+    - Place your hands one after the other on a line, turned to the side.
+    - Let your straight legs pass over you, one after the other.
+    - Land one foot at a time and stand up facing the way you came.
+  fr:
+    - Debout face à la direction, bras levés, un pied devant.
+    - Posez les mains l'une après l'autre sur une ligne, tournées de côté.
+    - Laissez passer les jambes tendues au-dessus de vous, l'une après l'autre.
+    - Posez un pied puis l'autre et relevez-vous face au point de départ.
+breathing: rhythm
+cautions: [space, comfort]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: elbows-bend, form: bent}
+  - {id: hips-stay-behind-the-hands, form: pike}
+easier: []
+harder: []
+animation:
+  file: cartwheel
+  seconds: 6
+  angles:
+    knee: [5, 120]
+    hip: [-10, 100]
+    hip_side: [0, 65]
+    ankle: [-30, 50]
+    shoulder: [95, 175]
+    elbow: [5, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

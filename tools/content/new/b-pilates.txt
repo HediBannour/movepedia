@@ -1,0 +1,81 @@
+@pilates-hundred|b supine trunk_stability strength,endurance mat rhythm back time common|Le cent (Pilates)|The Hundred|The Hundred, Les cent battements
+Lie on your back and lift your head, shoulders and legs. | Stretch your arms along your body, just above the mat. | Pump your arms up and down with small, quick beats. | Breathe in for five beats and out for five beats; keep your lower back down.
+Sur le dos, décollez la tête, les épaules et les jambes. | Tendez les bras le long du corps, juste au-dessus du tapis. | Faites de petits battements rapides des bras. | Inspirez sur cinq battements, soufflez sur cinq ; gardez le bas du dos au sol.
+@pilates-roll-up|i supine trunk_flexion strength,mobility mat lift back common|Enroulement du dos (Pilates)|Roll-Up|Roll-up
+Lie on your back with your legs straight and your arms above your head. | Bring your arms forward and peel your back off the mat, one part at a time. | Reach over your legs with a round back. | Roll down just as slowly.
+Sur le dos, jambes tendues, bras au-dessus de la tête. | Amenez les bras devant et décollez le dos du tapis, petit à petit. | Allez vers les pieds, dos rond. | Redescendez aussi lentement.
+@pilates-neck-pull|a supine trunk_flexion strength mat lift back,neck|Enroulement, mains à la nuque (Pilates)|Neck Pull|Neck pull
+Lie on your back with your legs straight and your hands behind your head. | Roll up slowly without pulling on your head. | Round your back over your legs, then sit tall. | Roll down one part at a time.
+Sur le dos, jambes tendues, mains derrière la tête. | Enroulez le dos lentement sans tirer sur la tête. | Arrondissez le dos au-dessus des jambes, puis redressez-vous. | Redescendez petit à petit.
+@pilates-single-leg-circles|b supine trunk_stability mobility,coordination mat rhythm comfort uni|Cercles d'une jambe (Pilates)|Single Leg Circles, One Leg Circle|Cercles de jambe sur le dos
+Lie on your back with one leg pointing at the ceiling. | Draw a small circle with the whole leg. | Keep your hips and your other leg still. | Change direction, then change legs.
+Sur le dos, une jambe vers le plafond. | Tracez un petit cercle avec toute la jambe. | Gardez le bassin et l'autre jambe immobiles. | Changez de sens, puis de jambe.
+@pilates-rolling-like-a-ball|b seated trunk_flexion coordination,balance mat rhythm back|Rouler comme une balle (Pilates)|Rolling Like a Ball|Rolling like a ball
+Sit near the front of the mat, hold your shins and lift your feet. | Round your back and tuck your chin. | Roll back to your shoulder blades, never onto your neck. | Roll up again and balance for a moment.
+Assis au bord du tapis, tenez les tibias et décollez les pieds. | Arrondissez le dos et rentrez le menton. | Roulez en arrière jusqu'aux omoplates, jamais sur la nuque. | Revenez et tenez un instant en équilibre.
+@pilates-seal|i seated trunk_flexion coordination,balance mat rhythm back|Le phoque (Pilates)|Seal, Rolling Seal|Seal
+Sit with your feet together, pass your hands inside your knees and hold your ankles. | Lift your feet and round your back. | Tap your feet together, then roll back to your shoulder blades. | Tap again and roll up to balance.
+Assis, pieds joints, passez les mains entre les genoux et tenez les chevilles. | Décollez les pieds et arrondissez le dos. | Tapez les pieds l'un contre l'autre, puis roulez jusqu'aux omoplates. | Tapez encore et revenez en équilibre.
+@pilates-single-leg-stretch|b supine trunk_stability strength,coordination mat rhythm back common|Étirement d'une jambe (Pilates)|Single Leg Stretch|Single leg stretch
+Lie on your back and lift your head and shoulders. | Bring one knee to your chest and stretch the other leg just above the floor. | Change legs in a smooth rhythm. | Keep your lower back down and your trunk still.
+Sur le dos, décollez la tête et les épaules. | Ramenez un genou vers la poitrine et tendez l'autre jambe au-dessus du sol. | Changez de jambe à un rythme fluide. | Gardez le bas du dos au sol et le buste immobile.
+@pilates-double-leg-stretch|i supine trunk_stability strength,coordination mat lift back|Étirement des deux jambes (Pilates)|Double Leg Stretch|Double leg stretch
+Lie on your back, head and shoulders up, holding your shins. | Breathe in and stretch your arms back and your legs forward. | Breathe out, circle your arms and pull your knees in again. | Keep your lower back on the mat; raise your legs if it lifts.
+Sur le dos, tête et épaules décollées, mains sur les tibias. | Inspirez et tendez les bras derrière et les jambes devant. | Soufflez, ramenez les bras en cercle et les genoux vers vous. | Gardez le bas du dos au sol ; montez les jambes s'il se décolle.
+@pilates-scissors|i supine trunk_stability strength,mobility mat rhythm back|Ciseaux (Pilates)|Single Straight Leg Stretch, Scissors|Ciseaux jambes tendues
+Lie on your back, head and shoulders up, legs towards the ceiling. | Lower one leg and draw the other one towards you with your hands. | Change legs with a small double pulse. | Keep both legs straight and your back down.
+Sur le dos, tête et épaules décollées, jambes vers le plafond. | Descendez une jambe et ramenez l'autre vers vous avec les mains. | Changez de jambe avec une petite double impulsion. | Gardez les jambes tendues et le dos au sol.
+@pilates-lower-and-lift|i supine trunk_stability strength mat lift back|Descente et montée des jambes (Pilates)|Double Straight Leg Stretch, Lower Lift|Lower lift
+Lie on your back with your hands behind your head and your legs towards the ceiling. | Lower both legs slowly while your lower back stays down. | Stop before your back arches. | Lift your legs again as you breathe out.
+Sur le dos, mains derrière la tête, jambes vers le plafond. | Descendez lentement les deux jambes, bas du dos au sol. | Arrêtez-vous avant que le dos ne se creuse. | Remontez les jambes en soufflant.
+@pilates-corkscrew|a supine rotation strength,coordination mat rhythm back|Le tire-bouchon (Pilates)|Corkscrew|Corkscrew
+Lie on your back with your legs together, pointing at the ceiling. | Press your arms into the mat. | Draw a circle with both legs: to one side, down, to the other side and up. | Change direction each time and keep your shoulders down.
+Sur le dos, jambes jointes vers le plafond. | Appuyez les bras dans le tapis. | Tracez un cercle avec les deux jambes : d'un côté, en bas, de l'autre côté, en haut. | Changez de sens à chaque fois et gardez les épaules au sol.
+@pilates-roll-over|a supine trunk_flexion strength,mobility mat lift neckcare,back|Bascule des jambes en arrière (Pilates)|Roll-Over|Roll-over
+Lie on your back with your legs towards the ceiling and your arms by your sides. | Press your arms down and roll your hips up until your legs are above your head. | Keep your weight on your shoulders, not on your neck. | Roll down slowly, one part of your back at a time.
+Sur le dos, jambes vers le plafond, bras le long du corps. | Appuyez les bras et enroulez le bassin jusqu'à avoir les jambes au-dessus de la tête. | Gardez le poids sur les épaules, pas sur la nuque. | Déroulez le dos lentement, petit à petit.
+@pilates-jackknife|a supine trunk_flexion strength,coordination mat lift neckcare,hard|Le couteau pliant (Pilates)|Jackknife, Jack Knife|Jackknife
+Lie on your back with your legs towards the ceiling. | Roll your hips up, then send your legs straight up. | Hold for a moment with the weight on your shoulders. | Roll down slowly and with control.
+Sur le dos, jambes vers le plafond. | Enroulez le bassin, puis envoyez les jambes à la verticale. | Marquez un temps, poids sur les épaules. | Déroulez lentement, en contrôlant.
+@pilates-spine-stretch-forward|b seated stretch mobility,posture mat lift back|Étirement du dos vers l'avant (Pilates)|Spine Stretch Forward|Spine stretch
+Sit tall with your legs straight and a little wider than your hips. | Stretch your arms forward at shoulder height. | Breathe out and round your back forward from the head, as if over a ball. | Breathe in and stack your back up again.
+Assis bien droit, jambes tendues, un peu plus larges que les hanches. | Tendez les bras devant, à hauteur d'épaules. | Soufflez et arrondissez le dos depuis la tête, comme au-dessus d'un ballon. | Inspirez et redressez le dos petit à petit.
+@pilates-saw|b seated rotation mobility mat lift back|La scie (Pilates)|Saw|Saw
+Sit tall with your legs wide and your arms out to the sides. | Turn your chest to one side. | Reach the opposite hand past the little toe and round your back. | Come up, turn back and change sides. Keep both hips on the mat.
+Assis bien droit, jambes écartées, bras sur les côtés. | Tournez la poitrine d'un côté. | Avancez la main opposée au-delà du petit orteil en arrondissant le dos. | Remontez, revenez au centre et changez de côté. Gardez les deux fesses au sol.
+@pilates-spine-twist|b seated rotation mobility,posture mat lift back common|Torsion du dos, assis (Pilates)|Spine Twist|Spine twist
+Sit tall with your legs straight and together. | Stretch your arms out to the sides. | Breathe out and turn your trunk to one side, arms moving with it. | Come back to the centre and change sides.
+Assis bien droit, jambes tendues et jointes. | Tendez les bras sur les côtés. | Soufflez et tournez le buste d'un côté, les bras suivent. | Revenez au centre et changez de côté.
+@pilates-open-leg-rocker|a seated trunk_flexion coordination,balance mat rhythm back,hard|Balancier, jambes ouvertes (Pilates)|Open Leg Rocker|Open leg rocker
+Sit, hold your ankles and stretch your legs into a V. | Find your balance just behind your sitting bones. | Round your back and roll back to your shoulder blades. | Roll up to balance again without bending your knees.
+Assis, tenez les chevilles et tendez les jambes en V. | Trouvez l'équilibre juste derrière les os des fesses. | Arrondissez le dos et roulez jusqu'aux omoplates. | Revenez en équilibre sans plier les genoux.
+@pilates-teaser|a supine trunk_flexion strength,balance mat lift back,hard common|Le teaser (Pilates)|Teaser, V-Sit|Teaser, Posture en V
+Lie on your back with your legs together. | Raise your legs and roll your trunk up at the same time. | Balance in a V with your arms towards your feet. | Roll down slowly, back first, then legs.
+Sur le dos, jambes jointes. | Montez les jambes et enroulez le buste en même temps. | Tenez en équilibre en V, bras vers les pieds. | Redescendez lentement, le dos puis les jambes.
+@pilates-hip-twist|a seated rotation strength,coordination mat rhythm back,hard|Cercles de jambes, assis (Pilates)|Hip Twist, Hip Circles|Hip twist
+Sit leaning back on your hands, chest open. | Raise both legs together in front of you. | Draw a circle: to one side, down, to the other side and up. | Change direction each time and keep your chest still.
+Assis, appuyé sur les mains derrière vous, poitrine ouverte. | Levez les deux jambes jointes devant vous. | Tracez un cercle : d'un côté, en bas, de l'autre côté, en haut. | Changez de sens à chaque fois et gardez la poitrine immobile.
+@pilates-single-leg-kick|b prone knee_flexion strength,coordination mat rhythm back|Battement d'une jambe, sur le ventre (Pilates)|Single Leg Kick|Single leg kick
+Lie on your stomach, propped on your forearms. | Lift your belly and lengthen your lower back. | Kick one heel towards your buttock with two small beats. | Change legs and keep your chest lifted.
+Sur le ventre, en appui sur les avant-bras. | Rentrez le ventre et allongez le bas du dos. | Ramenez un talon vers la fesse en deux petits battements. | Changez de jambe et gardez la poitrine haute.
+@pilates-double-leg-kick|i prone trunk_extension strength,mobility mat rhythm back|Battement des deux jambes, sur le ventre (Pilates)|Double Leg Kick|Double leg kick
+Lie on your stomach with your hands clasped behind your back and your head turned. | Kick both heels towards your buttocks three times. | Straighten your legs and lift your chest as your arms stretch back. | Lower and turn your head to the other side.
+Sur le ventre, mains jointes dans le dos, tête tournée. | Ramenez les deux talons vers les fesses trois fois. | Tendez les jambes et montez la poitrine en étirant les bras vers l'arrière. | Reposez et tournez la tête de l'autre côté.
+@pilates-swimming|b prone trunk_extension strength,coordination mat rhythm back time common|La nage (Pilates)|Swimming|Swimming
+Lie on your stomach with your arms stretched forward. | Lift your arms, chest and legs a little. | Beat the opposite arm and leg up and down in small, quick movements. | Look at the floor and keep breathing.
+Sur le ventre, bras tendus devant. | Décollez un peu les bras, la poitrine et les jambes. | Battez le bras et la jambe opposés de haut en bas, petits et rapides. | Regardez le sol et continuez à respirer.
+@pilates-heel-beats|b prone hinge strength mat rhythm back time|Battements de talons (Pilates)|Heel Beats, Beats on Stomach|Heel beats
+Lie on your stomach with your forehead on your hands. | Tighten your buttocks and lift both straight legs a little. | Beat your heels together with small, quick movements. | Keep your lower back long.
+Sur le ventre, front posé sur les mains. | Serrez les fessiers et décollez un peu les deux jambes tendues. | Battez les talons l'un contre l'autre, petits et rapides. | Gardez le bas du dos long.
+@pilates-side-kick|b side hip_abduction strength,coordination mat rhythm comfort uni|Coup de pied sur le côté (Pilates)|Side Kick, Side Leg Kick|Side kick
+Lie on your side with your legs a little in front of you. | Lift the upper leg to hip height. | Swing it forward with two small beats, then back. | Keep your trunk still. Change sides.
+Allongé sur le côté, jambes un peu en avant. | Levez la jambe du dessus à hauteur de hanche. | Balancez-la devant avec deux petits battements, puis derrière. | Gardez le buste immobile. Changez de côté.
+@side-lying-leg-raise|b side hip_abduction strength mat lift comfort uni common|Lever de jambe sur le côté|Side Leg Lift, Side Leg Raise, Lying Hip Abduction|Abduction de hanche allongé
+Lie on your side in a straight line, with your head on your arm. | Keep the upper leg straight, toes pointing forward. | Raise it without rolling your hips back. | Lower it slowly. Change sides.
+Allongé sur le côté, bien aligné, tête posée sur le bras. | Gardez la jambe du dessus tendue, orteils vers l'avant. | Levez-la sans laisser le bassin rouler en arrière. | Redescendez lentement. Changez de côté.
+@pilates-side-lying-leg-circles|b side hip_abduction strength,coordination mat rhythm comfort uni|Cercles de jambe sur le côté (Pilates)|Side-Lying Leg Circles, Small Leg Circles|Petits cercles de jambe
+Lie on your side with your legs a little in front of you. | Lift the upper leg to hip height. | Draw small circles with the whole leg. | Change direction, then change sides.
+Allongé sur le côté, jambes un peu en avant. | Levez la jambe du dessus à hauteur de hanche. | Tracez de petits cercles avec toute la jambe. | Changez de sens, puis de côté.
+@side-lying-double-leg-lift|i side lateral_trunk strength mat lift comfort uni|Lever des deux jambes sur le côté|Side Double Leg Lift, Side Bilateral Leg Lift|Double lever de jambes latéral
+Lie on your side in a straight line, one hand on the floor in front of you. | Press your legs together. | Lift both legs a little without rolling back. | Lower them slowly. Change sides.
+Allongé sur le côté, bien aligné, une main au sol devant vous. | Serrez les jambes l'une contre l'autre. | Décollez un peu les deux jambes sans rouler en arrière. | Redescendez-les lentement. Changez de côté.

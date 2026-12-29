@@ -1,0 +1,54 @@
+id: mv-1580
+slug: five-pointed-star-pose
+name: {en: Five-Pointed Star Pose, fr: Posture de l'étoile}
+aliases:
+  en: [Star Pose, Utthita Tadasana, Extended Mountain Pose]
+  fr: [Utthita Tadasana]
+pattern: balance
+position: standing
+level: beginner
+goals: [posture, warmup]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet wide apart, toes pointing slightly outwards.
+    - Straighten your legs without locking your knees.
+    - Raise your arms to shoulder height and reach out through your fingertips.
+    - Grow tall through the top of your head, shoulders low, and breathe slowly.
+  fr:
+    - Debout, pieds très écartés, orteils légèrement vers l'extérieur.
+    - Tendez les jambes sans verrouiller les genoux.
+    - Levez les bras à hauteur d'épaules et étirez-vous jusqu'au bout des doigts.
+    - Grandissez-vous par le sommet de la tête, épaules basses, et respirez lentement.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: arms-sink, form: drop}
+easier: []
+harder: []
+animation:
+  file: five-pointed-star-pose
+  seconds: 6.4
+  angles:
+    shoulder: [15, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

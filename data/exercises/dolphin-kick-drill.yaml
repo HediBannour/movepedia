@@ -1,0 +1,58 @@
+id: mv-1298
+slug: dolphin-kick-drill
+name: {en: Dolphin Kick, fr: Ondulations dauphin}
+aliases:
+  en: [Butterfly Kick, Underwater Dolphin]
+  fr: [Battement dauphin]
+pattern: swim
+position: prone
+level: intermediate
+goals: [conditioning, coordination, power]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: core, role: primary}
+  - {id: quads, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Push off the wall with your arms stretched and your head between them.
+    - Let a wave start from your chest and go down to your feet.
+    - Keep your legs together and your knees soft.
+    - Come up to breathe whenever you need to.
+  fr:
+    - Poussez sur le mur, bras allongés, tête entre les bras.
+    - Laissez partir une vague de la poitrine jusqu'aux pieds.
+    - Gardez les jambes jointes et les genoux souples.
+    - Remontez respirer dès que vous en avez besoin.
+breathing: swim
+cautions: [water]
+mistakes:
+  - {id: kicking-from-the-knees, form: knees}
+  - {id: back-moves-in-one-piece, form: stiff}
+  - {id: head-lifts-too-high-to-breathe, form: head}
+easier: [swim-kick-drill]
+harder: []
+animation:
+  file: dolphin-kick-drill
+  seconds: 0.9
+  angles:
+    knee: [5, 40]
+    hip: [-10, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

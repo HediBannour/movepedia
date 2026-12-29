@@ -1,0 +1,56 @@
+id: mv-0341
+slug: close-grip-barbell-curl
+name: {en: Close-Grip Barbell Curl, fr: "Flexion des bras à la barre, prise serrée"}
+aliases:
+  en: [Close-Grip Curl, Narrow-Grip Barbell Curl, Close-Grip Biceps Curl]
+  fr: []
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your elbows close to your sides. Hold the barbell with your palms facing forward and your hands closer than your shoulders.
+    - Bend your elbows and lift the weight towards your shoulders.
+    - Keep your upper arms and trunk still.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Tenez-vous droit, coudes près du corps. Tenez la barre, paumes vers l'avant, mains plus rapprochées que les épaules.
+    - Pliez les coudes et montez la charge vers les épaules.
+    - Gardez le haut des bras et le buste immobiles.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: elbows-drift-forward, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+easier: []
+harder: []
+animation:
+  file: close-grip-barbell-curl
+  seconds: 3.2
+  angles:
+    shoulder: [10, 40]
+    elbow: [10, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

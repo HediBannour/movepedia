@@ -1,0 +1,55 @@
+id: mv-0715
+slug: thread-the-needle
+name: {en: Thread the Needle, fr: Le fil dans l'aiguille}
+aliases:
+  en: [Parsva Balasana, Thread the Needle Pose]
+  fr: [Parsva Balasana, Enfiler l'aiguille]
+pattern: rotation
+position: quadruped
+level: beginner
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Start on your hands and knees.
+    - Slide one arm under the other, palm up.
+    - Rest your shoulder and the side of your head on the mat.
+    - Keep your hips above your knees and breathe. Change sides.
+  fr:
+    - Partez à quatre pattes.
+    - Glissez un bras sous l'autre, paume vers le haut.
+    - Posez l'épaule et le côté de la tête sur le tapis.
+    - Gardez les hanches au-dessus des genoux et respirez. Changez de côté.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: not-far-enough-torso, form: half}
+  - {id: hips-leave-the-knees, form: hips}
+easier: []
+harder: []
+animation:
+  file: thread-the-needle
+  seconds: 6.4
+  angles:
+    hip: [90, 130]
+    shoulder: [105, 145]
+    elbow: [5, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-1360
+slug: changement-de-pieds
+name: {en: Changement, fr: Changement de pieds}
+aliases:
+  en: [Ballet Changement]
+  fr: [Changement]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet turned out, one just in front of the other.
+    - Bend your knees with your heels on the floor.
+    - Jump straight up and change feet in the air.
+    - Land softly with the other foot in front and start again.
+  fr:
+    - Debout, pieds ouverts, l'un juste devant l'autre.
+    - Pliez les genoux, talons au sol.
+    - Sautez à la verticale et changez les pieds en l'air.
+    - Retombez en souplesse, l'autre pied devant, et recommencez.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: heels-do-not-come-down, form: heels}
+  - {id: feet-do-not-cross-again, form: open}
+easier: []
+harder: []
+animation:
+  file: changement-de-pieds
+  seconds: 3
+  angles:
+    knee: [10, 65]
+    hip: [-5, 20]
+    hip_side: [0, 25]
+    ankle: [-50, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

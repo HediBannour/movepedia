@@ -1,0 +1,62 @@
+id: mv-1409
+slug: basketball-jump-shot
+name: {en: Basketball Jump Shot, fr: Tir en suspension au basket}
+aliases:
+  en: [Jump Shot, Jumper, Basketball Shot]
+  fr: [Jump shot, Tir au panier en suspension]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart, knees bent, the ball in front of your chest.
+    - Jump straight up and raise the ball above your forehead, shooting elbow under it.
+    - At the top, straighten your arm and flick your wrist; the other hand only guides the ball.
+    - Land softly where you started, your arm still up.
+  fr:
+    - Pieds à largeur de hanches, genoux pliés, ballon devant la poitrine.
+    - Sautez à la verticale et montez le ballon au-dessus du front, coude de tir dessous.
+    - En haut, tendez le bras et cassez le poignet ; l'autre main ne fait que guider.
+    - Retombez en souplesse au même endroit, bras encore levé.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: elbow-points-out, form: flare}
+  - {id: ball-is-shot-from-the-chest, form: low}
+easier: []
+harder: []
+animation:
+  file: basketball-jump-shot
+  seconds: 3
+  angles:
+    knee: [35, 75]
+    hip: [25, 60]
+    ankle: [-10, 40]
+    shoulder: [15, 150]
+    elbow: [5, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

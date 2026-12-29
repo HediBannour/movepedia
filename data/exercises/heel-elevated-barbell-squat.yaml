@@ -1,0 +1,57 @@
+id: mv-1475
+slug: heel-elevated-barbell-squat
+name: {en: Heel-Elevated Barbell Squat, fr: "Squat à la barre, talons surélevés"}
+aliases:
+  en: [Barbell Cyclist Squat, Heels-Elevated Back Squat]
+  fr: [Squat cycliste à la barre]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, muscle, daily]
+practices: []
+equipment: [barbell, rack, plate]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your heels on a small wedge or a plate, feet about hip-width apart. Rest the barbell on your upper back, hands just outside your shoulders.
+    - Bend your hips and knees together and sit down between your heels, chest up.
+    - Let your knees move forward over your toes and go as low as you can with a flat back.
+    - Push the floor away and stand up tall.
+  fr:
+    - Debout, talons sur une petite cale ou un disque, pieds à peu près à largeur de hanches. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules.
+    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+    - Laissez les genoux avancer au-dessus des orteils et descendez aussi bas que possible, dos plat.
+    - Poussez dans le sol et redressez-vous complètement.
+breathing: lower
+cautions: [squat, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: squat-is-too-shallow, form: half}
+easier: []
+harder: []
+animation:
+  file: heel-elevated-barbell-squat
+  seconds: 4
+  angles:
+    knee: [30, 130]
+    hip: [5, 100]
+    ankle: [10, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

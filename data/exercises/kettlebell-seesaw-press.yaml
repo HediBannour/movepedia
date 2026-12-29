@@ -1,0 +1,58 @@
+id: mv-1884
+slug: kettlebell-seesaw-press
+name: {en: Kettlebell Seesaw Press, fr: Développé en bascule avec kettlebells}
+aliases:
+  en: [Seesaw Press, Alternating Kettlebell Press]
+  fr: [Seesaw press]
+pattern: vertical_push
+position: standing
+level: intermediate
+goals: [strength, balance, coordination]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: core, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart and hold a kettlebell in each hand at shoulder height, resting on your forearms.
+    - Tighten your belly and buttocks.
+    - Push one weight up until the arm is straight, the other one at your shoulder.
+    - As it comes down, push the other one up, like a seesaw. Do not lean from side to side.
+  fr:
+    - Debout, pieds à largeur de hanches, tenez un kettlebell dans chaque main à hauteur d'épaules, posé sur l'avant-bras.
+    - Serrez le ventre et les fessiers.
+    - Poussez une charge jusqu'à tendre le bras, l'autre à l'épaule.
+    - Pendant qu'elle redescend, poussez l'autre, comme une balançoire à bascule. Ne penchez pas d'un côté à l'autre.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: body-tips-to-one-side, form: side}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [two-arm-kettlebell-military-press]
+harder: []
+animation:
+  file: kettlebell-seesaw-press
+  seconds: 3.6
+  angles:
+    shoulder: [10, 170]
+    elbow: [20, 150]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

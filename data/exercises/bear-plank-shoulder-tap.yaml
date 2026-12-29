@@ -1,0 +1,56 @@
+id: mv-1017
+slug: bear-plank-shoulder-tap
+name: {en: Bear Plank Shoulder Tap, fr: "Planche ours, main à l'épaule"}
+aliases:
+  en: [Beast Shoulder Tap]
+  fr: [Planche ours alternée]
+pattern: trunk_stability
+position: quadruped
+level: intermediate
+goals: [strength, coordination]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lift your knees just off the floor from an all-fours position.
+    - Touch your left shoulder with your right hand.
+    - Put the hand back and change sides.
+    - Keep your hips as still as possible.
+  fr:
+    - À quatre pattes, décollez à peine les genoux.
+    - Touchez l'épaule gauche avec la main droite.
+    - Reposez la main et changez de côté.
+    - Gardez les hanches aussi immobiles que possible.
+breathing: hold
+cautions: [wrist]
+mistakes:
+  - {id: hips-rotate, form: rotate}
+  - {id: hips-rise-above-the-shoulders, form: high}
+  - {id: rushing-the-reps, form: tempo}
+easier: [bear-plank]
+harder: [kick-through]
+animation:
+  file: bear-plank-shoulder-tap
+  seconds: 4.2
+  angles:
+    shoulder: [60, 80]
+    elbow: [5, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

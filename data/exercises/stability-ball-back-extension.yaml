@@ -1,0 +1,58 @@
+id: mv-1023
+slug: stability-ball-back-extension
+name: {en: Stability Ball Back Extension, fr: Extension du dos sur ballon}
+aliases:
+  en: [Swiss Ball Back Extension]
+  fr: [Redressement du buste sur ballon]
+pattern: trunk_extension
+position: prone
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [ball]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie with your belly on the ball and your feet against a wall or wide on the floor.
+    - Let your upper body round over the ball.
+    - Lift your chest until your body is straight.
+    - Lower slowly.
+  fr:
+    - À plat ventre sur le ballon, pieds contre un mur ou écartés au sol.
+    - Laissez le buste s'arrondir sur le ballon.
+    - Levez la poitrine jusqu'à avoir le corps droit.
+    - Redescendez lentement.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: going-up-too-far}
+easier: []
+harder: []
+animation:
+  file: stability-ball-back-extension
+  seconds: 3.8
+  angles:
+    knee: [5, 20]
+    hip: [15, 40]
+    shoulder: [110, 125]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

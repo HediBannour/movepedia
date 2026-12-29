@@ -1,0 +1,59 @@
+id: mv-1956
+slug: alternating-dumbbell-row
+name: {en: Alternating Dumbbell Row, fr: Tirage buste penché alterné avec haltères}
+aliases:
+  en: [Alternating DB Row, Alternating Bent-Over Dumbbell Row]
+  fr: [Rowing haltères alterné]
+pattern: horizontal_pull
+position: standing
+level: beginner
+goals: [strength, muscle, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Bend forward from the hips with a flat back and slightly bent knees. Hold a dumbbell in each hand at your sides, palms facing in.
+    - Let your arms hang straight.
+    - Pull one weight towards your belly while the other arm stays straight.
+    - Lower slowly, then change arms. Your trunk does not turn.
+  fr:
+    - Penchez-vous à partir des hanches, dos plat, genoux légèrement pliés. Tenez un haltère dans chaque main, le long du corps, paumes vers l'intérieur.
+    - Laissez pendre les bras tendus.
+    - Tirez une charge vers le ventre pendant que l'autre bras reste tendu.
+    - Redescendez lentement, puis changez de bras. Le buste ne tourne pas.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: body-jerks-up, form: swing}
+  - {id: elbows-stop-too-early, form: half}
+easier: []
+harder: []
+animation:
+  file: alternating-dumbbell-row
+  seconds: 5.2
+  angles:
+    shoulder: [35, 60]
+    elbow: [20, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

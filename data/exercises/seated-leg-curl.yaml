@@ -1,0 +1,65 @@
+id: mv-0084
+slug: seated-leg-curl
+name: {en: Seated Leg Curl, fr: Flexion des jambes assis}
+aliases:
+  en: [Seated Hamstring Curl, Seated Leg Curl Machine, Seated Knee Flexion Machine]
+  fr: [Leg curl assis]
+pattern: knee_flexion
+position: seated
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your back against the pad, knees level with the pivot, the roller behind your ankles.
+    - Lock the thigh pad.
+    - Bend your knees and pull your heels under the seat.
+    - Return slowly until your legs are almost straight.
+  fr:
+    - Asseyez-vous dos contre le coussin, genoux alignés avec l'axe, boudin derrière les chevilles.
+    - Bloquez le coussin sur les cuisses.
+    - Pliez les genoux et ramenez les talons sous le siège.
+    - Revenez lentement, jambes presque tendues.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: only-half-of-the-way-knees, form: half}
+  - {id: body-leans-forward-to-help, form: lean}
+  - {id: rushing-the-reps, form: tempo}
+easier: [band-leg-curl]
+harder: [lying-leg-curl]
+animation:
+  file: seated-leg-curl
+  seconds: 3.4
+  angles:
+    knee: [10, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1249/MSS.0000000000002523
+    authors: Maeo et al.
+    title: Greater Hamstrings Muscle Hypertrophy but Similar Damage Protection after Training at Long versus Short Muscle Lengths
+    year: 2021
+    read: abstract
+    claim:
+      en: In 20 adults who trained for twelve weeks, the seated version made the hamstrings grow more than the lying version.
+      fr: Chez 20 adultes entraînés douze semaines, la version assise a fait grossir les ischio-jambiers plus que la version allongée.
+    passage: Hamstrings muscle size can be more effectively increased by seated than prone leg curl training
+    level: trial
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

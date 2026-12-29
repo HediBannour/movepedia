@@ -1,0 +1,59 @@
+id: mv-1095
+slug: ladder-two-in
+name: {en: Ladder Two Feet In, fr: "Échelle, deux pieds par case"}
+aliases:
+  en: [Agility Ladder Double Step]
+  fr: [Échelle de rythme double]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, warmup]
+practices: [running]
+equipment: [ladder]
+muscles:
+  - {id: calves, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand at one end of the ladder.
+    - Step in with one foot, then the other, then go to the next square.
+    - Keep a quick, even rhythm.
+    - Do the way back starting with the other foot.
+  fr:
+    - Placez-vous à un bout de l'échelle.
+    - Entrez un pied, puis l'autre, et passez à la case suivante.
+    - Gardez un rythme vif et régulier.
+    - Au retour, commencez par l'autre pied.
+breathing: rhythm
+cautions: [space]
+mistakes:
+  - {id: looking-at-the-feet, form: neck}
+  - {id: landing-on-the-whole-foot, form: heavy}
+  - {id: torso-leans-back, form: back}
+  - {id: rushing-the-steps}
+  - {id: steps-are-too-long}
+easier: [ladder-one-in]
+harder: [ladder-icky-shuffle]
+animation:
+  file: ladder-two-in
+  seconds: 1
+  angles:
+    knee: [30, 95]
+    hip: [40, 70]
+    ankle: [-15, 15]
+    shoulder: [20, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

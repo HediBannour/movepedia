@@ -1,0 +1,52 @@
+id: mv-0749
+slug: pilates-spine-twist
+name: {en: Pilates Spine Twist, fr: "Torsion du dos, assis (Pilates)"}
+aliases:
+  en: [Spine Twist]
+  fr: [Spine twist]
+pattern: rotation
+position: seated
+level: beginner
+goals: [mobility, posture]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: secondary}
+  - {id: lower_back, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your legs straight and together.
+    - Stretch your arms out to the sides.
+    - Breathe out and turn your trunk to one side, arms moving with it.
+    - Come back to the centre and change sides.
+  fr:
+    - Asseyez-vous bien droit, jambes tendues et jointes.
+    - Tendez les bras sur les côtés.
+    - Soufflez et tournez le buste d'un côté, les bras suivent.
+    - Revenez au centre et changez de côté.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: only-the-arms-move, form: arms}
+  - {id: upper-back-slouches, form: slouch}
+easier: []
+harder: [pilates-saw]
+animation:
+  file: pilates-spine-twist
+  seconds: 4.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

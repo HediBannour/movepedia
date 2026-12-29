@@ -1,0 +1,65 @@
+id: mv-0906
+slug: jefferson-squat
+name: {en: Jefferson Squat, fr: Squat Jefferson}
+aliases:
+  en: [Jefferson Lift, Straddle Deadlift]
+  fr: [Soulevé Jefferson]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand over the bar, one foot in front of it and one behind.
+    - Squat down and grip the bar with one hand in front of you and one behind.
+    - Straighten your back, then push the floor away until you stand.
+    - Lower the bar under control; change sides at the next set.
+  fr:
+    - Placez-vous au-dessus de la barre, un pied devant et un pied derrière.
+    - Descendez et saisissez la barre, une main devant vous et l'autre derrière.
+    - Redressez le dos, puis poussez dans le sol jusqu'à être debout.
+    - Reposez la barre en contrôlant ; changez de côté à la série suivante.
+breathing: brace
+cautions: [back, technique]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: heels-come-off-the-floor}
+easier: []
+harder: []
+animation:
+  file: jefferson-squat
+  seconds: 4.2
+  angles:
+    knee: [25, 135]
+    hip: [5, 130]
+    hip_side: [25, 50]
+    ankle: [10, 45]
+    shoulder: [0, 20]
+    elbow: [5, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-0864
+slug: overhead-lunge
+name: {en: Overhead Lunge, fr: "Fente, barre au-dessus de la tête"}
+aliases:
+  en: [Barbell Overhead Lunge]
+  fr: [Fente overhead]
+pattern: lunge
+position: standing
+level: advanced
+goals: [strength, balance]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a light barbell above your head with a wide grip and straight arms.
+    - Step forward and lower until your back knee is close to the floor.
+    - Keep the bar above the middle of your body.
+    - Push back to standing and change legs.
+  fr:
+    - Tenez une barre légère au-dessus de la tête, prise large, bras tendus.
+    - Avancez un pied et descendez jusqu'à approcher le genou arrière du sol.
+    - Gardez la barre au-dessus du milieu du corps.
+    - Repoussez pour revenir et changez de jambe.
+breathing: lower
+cautions: [overhead, technique]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: lower-back-arches, form: arch}
+easier: [front-rack-lunge]
+harder: []
+animation:
+  file: overhead-lunge
+  seconds: 5.6
+  angles:
+    knee: [5, 110]
+    hip: [0, 85]
+    ankle: [-10, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

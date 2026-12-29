@@ -1,0 +1,33 @@
+# Looks at the exercises and movements of a pull request: is the page complete, may we use it, how does it move?
+# Runs the text of a stranger, so it has no secret and may write nothing.
+name: Contribution
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+    paths: ['data/**', 'tools/motion/engine/sets/**']
+permissions:
+  contents: read
+concurrency:
+  group: contribution-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false, fetch-depth: 0 }
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 24, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: python3 -m pip install --user --break-system-packages 'numpy>=2,<3'
+      - run: git clone --quiet --depth 1 --branch v2.0.0 https://github.com/cihataykas/talktofit-3d-exercises .sources/talktofit
+      - run: pnpm contribution "origin/${BASE}"
+        env:
+          BASE: ${{ github.base_ref }}
+          GH_TOKEN: ${{ github.token }}
+      - if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: contribution, path: build/contribution, retention-days: 14, if-no-files-found: ignore }

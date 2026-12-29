@@ -1,0 +1,58 @@
+id: mv-1744
+slug: sumo-romanian-deadlift
+name: {en: Sumo Romanian Deadlift, fr: Soulevé de terre roumain sumo à la barre}
+aliases:
+  en: [Sumo RDL, Barbell Sumo RDL, Wide-Stance Romanian Deadlift]
+  fr: [RDL sumo]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: adductors, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet wide, toes turned out and knees slightly bent. Hold the barbell in front of your thighs with a narrow grip, palms facing you.
+    - Push your hips back and let the bar slide down between your knees and along your shins, back flat.
+    - Stop when you feel your buttocks and the inside of your thighs stretch.
+    - Push your hips forward to stand up.
+  fr:
+    - Debout, bien droit, pieds écartés, orteils vers l'extérieur et genoux légèrement pliés. Tenez la barre devant les cuisses en prise étroite, paumes vers vous.
+    - Reculez les hanches et laissez glisser la barre près des jambes, dos plat.
+    - Arrêtez-vous quand les fessiers et l'intérieur des cuisses s'étirent.
+    - Poussez les hanches vers l'avant pour vous redresser.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [dumbbell-sumo-romanian-deadlift]
+harder: []
+animation:
+  file: sumo-romanian-deadlift
+  seconds: 4
+  angles:
+    knee: [5, 30]
+    hip: [0, 95]
+    shoulder: [10, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

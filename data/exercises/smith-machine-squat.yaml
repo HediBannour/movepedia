@@ -1,0 +1,60 @@
+id: mv-0026
+slug: smith-machine-squat
+name: {en: Smith Machine Squat, fr: Squat à la barre guidée}
+aliases:
+  en: [Smith Squat, Guided Back Squat, Smith Machine Back Squat]
+  fr: [Squat Smith machine]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, muscle, daily]
+practices: []
+equipment: [smith_machine]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet about shoulder-width apart, toes turned out a little. Set the guided bar on your upper back and unlock it.
+    - Bend your hips and knees together and sit down between your heels, chest up.
+    - Go as low as you can with a flat back and your heels down.
+    - Push the floor away and stand up tall.
+  fr:
+    - Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. Placez la barre guidée sur le haut du dos et déverrouillez-la.
+    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+    - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
+    - Poussez dans le sol et redressez-vous complètement.
+breathing: lower
+cautions: [squat, machine]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: squat-is-too-shallow, form: half}
+easier: []
+harder: [barbell-squat]
+animation:
+  file: smith-machine-squat
+  seconds: 4
+  angles:
+    knee: [10, 115]
+    hip: [5, 95]
+    hip_side: [5, 20]
+    ankle: [5, 45]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-1166
+slug: kneeling-lat-stretch
+name: {en: Bench Lat Stretch, fr: Étirement des dorsaux sur un banc}
+aliases:
+  en: [Kneeling Bench Prayer Stretch]
+  fr: [Étirement en prière sur un banc]
+pattern: stretch
+position: kneeling
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [bench, mat]
+muscles:
+  - {id: lats, role: primary}
+  - {id: triceps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel in front of a bench and rest your elbows on it, palms facing each other.
+    - Sit back and let your chest sink between your arms.
+    - Bend your elbows so that your hands come towards your neck.
+    - Breathe slowly.
+  fr:
+    - À genoux devant un banc, posez les coudes dessus, paumes face à face.
+    - Reculez les hanches et laissez descendre la poitrine entre les bras.
+    - Pliez les coudes pour ramener les mains vers la nuque.
+    - Respirez lentement.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: not-far-enough-hips, form: half}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: kneeling-lat-stretch
+  seconds: 6.4
+  angles:
+    knee: [90, 115]
+    hip: [65, 115]
+    shoulder: [100, 160]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

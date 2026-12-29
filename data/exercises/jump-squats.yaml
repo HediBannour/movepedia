@@ -1,0 +1,62 @@
+id: mv-0542
+slug: jump-squats
+name: {en: Jump Squats, fr: Squat sauté}
+aliases:
+  en: [Jump Squat, Squat Jumps, Jumping Squats]
+  fr: [Jump squat]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart.
+    - Bend your knees and swing your arms back.
+    - Jump and stretch your whole body. Start each jump from a squat.
+    - Land softly on your whole foot with bent knees.
+  fr:
+    - Debout, pieds à largeur de hanches.
+    - Pliez les genoux et lancez les bras en arrière.
+    - Sautez en étirant tout le corps. Partez chaque fois d'un squat.
+    - Réceptionnez-vous en souplesse, genoux pliés.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [bodyweight-squat]
+harder: [tuck-jump, squat-jumps-in-and-out, barbell-jump-squat, squat-jump-180]
+animation:
+  file: jump-squats
+  seconds: 1.9
+  angles:
+    knee: [5, 120]
+    hip: [0, 110]
+    ankle: [-25, 40]
+    shoulder: [15, 90]
+    elbow: [20, 70]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

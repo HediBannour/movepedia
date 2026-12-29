@@ -1,0 +1,55 @@
+id: mv-0730
+slug: plough-pose
+name: {en: Plough Pose, fr: Posture de la charrue}
+aliases:
+  en: [Halasana, Plow Pose]
+  fr: [Halasana]
+pattern: stretch
+position: supine
+level: advanced
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back and lift your legs.
+    - Roll your hips up as you press your arms into the floor.
+    - Lower your feet behind your head only as far as is comfortable.
+    - Never turn your head. Roll down slowly.
+  fr:
+    - Allongez-vous sur le dos et levez les jambes.
+    - Enroulez le bassin vers le haut en appuyant les bras au sol.
+    - Descendez les pieds derrière la tête, seulement jusqu'où c'est confortable.
+    - Ne tournez jamais la tête. Redescendez lentement.
+breathing: calm
+cautions: [neckload, spine]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: hips-stay-too-low, form: half}
+easier: [supported-shoulder-stand]
+harder: [ear-pressure-pose]
+animation:
+  file: plough-pose
+  seconds: 6.4
+  angles:
+    knee: [5, 60]
+    hip: [80, 120]
+    shoulder: [25, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

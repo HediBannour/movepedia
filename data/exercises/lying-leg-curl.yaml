@@ -1,0 +1,66 @@
+id: mv-0085
+slug: lying-leg-curl
+name: {en: Lying Leg Curl, fr: Flexion des jambes allongé}
+aliases:
+  en: [Leg Curl, Prone Leg Curl, Lying Hamstring Curl, Prone Leg Curl Machine]
+  fr: [Leg curl, Leg curl allongé]
+pattern: knee_flexion
+position: prone
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie face down with your knees just past the edge of the bench.
+    - Press your hips into the bench.
+    - Bend your knees and bring your heels towards your buttocks.
+    - Lower slowly until your legs are almost straight.
+  fr:
+    - Allongez-vous sur le ventre, genoux juste au bord du banc.
+    - Plaquez les hanches sur le banc.
+    - Pliez les genoux et ramenez les talons vers les fesses.
+    - Redescendez lentement, jambes presque tendues.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: only-half-of-the-way-knees, form: half}
+  - {id: hips-lift-to-help, form: lift}
+  - {id: rushing-the-reps, form: tempo}
+easier: [seated-leg-curl]
+harder: [cable-single-leg-laying-leg-curl]
+animation:
+  file: lying-leg-curl
+  seconds: 3.4
+  angles:
+    knee: [10, 100]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1249/MSS.0000000000002523
+    authors: Maeo et al.
+    title: Greater Hamstrings Muscle Hypertrophy but Similar Damage Protection after Training at Long versus Short Muscle Lengths
+    year: 2021
+    read: abstract
+    claim:
+      en: In 20 adults who trained for twelve weeks, the seated version made the hamstrings grow more than the lying version.
+      fr: Chez 20 adultes entraînés douze semaines, la version assise a fait grossir les ischio-jambiers plus que la version allongée.
+    passage: Hamstrings muscle size can be more effectively increased by seated than prone leg curl training
+    level: trial
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

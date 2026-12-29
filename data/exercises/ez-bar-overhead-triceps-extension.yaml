@@ -1,0 +1,52 @@
+id: mv-1939
+slug: ez-bar-overhead-triceps-extension
+name: {en: EZ Bar Overhead Triceps Extension, fr: Extension des triceps debout à la barre EZ}
+aliases:
+  en: [EZ-Bar French Press, Standing EZ Bar Overhead Extension]
+  fr: [French press à la barre EZ]
+pattern: elbow_extension
+position: standing
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [ez_bar]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with one foot forward and hold the EZ bar above your head by its angled parts.
+    - Bend your elbows and lower the bar behind your head.
+    - Keep your elbows pointing up and your ribs down.
+    - Straighten your arms.
+  fr:
+    - Debout, un pied devant l'autre, tenez la barre EZ au-dessus de la tête par ses parties coudées.
+    - Pliez les coudes et descendez la barre derrière la tête.
+    - Gardez les coudes vers le haut et les côtes basses.
+    - Tendez les bras.
+breathing: lift
+cautions: [head, elbow]
+mistakes:
+  - {id: elbows-spread-apart, form: flare}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: ez-bar-overhead-triceps-extension
+  seconds: 3.2
+  angles:
+    elbow: [10, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,55 @@
+id: mv-0793
+slug: l-sit-on-the-floor
+name: {en: L-Sit on the Floor, fr: Équerre au sol}
+aliases:
+  en: [L-Sit, Floor L-Sit]
+  fr: [L-sit, Équerre jambes tendues]
+pattern: trunk_stability
+position: support
+level: advanced
+goals: [strength]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: triceps, role: primary}
+  - {id: quads, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit with your legs straight and your hands flat beside your hips.
+    - Push the floor away and lower your shoulders.
+    - Lift your hips, then both straight legs.
+    - Hold with your toes pointed and keep breathing.
+  fr:
+    - Asseyez-vous, jambes tendues, mains à plat à côté des hanches.
+    - Repoussez le sol en abaissant les épaules.
+    - Décollez les fesses, puis les deux jambes tendues.
+    - Tenez, pointes tendues, et continuez à respirer.
+breathing: hold
+cautions: [wrist, hard]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: legs-drop, form: drop}
+easier: [tuck-sit-hold, seated-leg-lifts]
+harder: [straddle-l-sit, l-sit-pull-up]
+animation:
+  file: l-sit-on-the-floor
+  seconds: 4.6
+  angles:
+    elbow: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

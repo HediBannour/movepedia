@@ -1,0 +1,250 @@
+bodyweight-squat ; Squat au poids du corps ; squat ; none ; ; x=Stretch your arms forward for balance. ~ Tendez les bras devant vous pour l'équilibre. ; a=Squat, Flexion de jambes, Squat sans charge ; A=Squat, Air squat
+barbell-squat ; Squat à la barre ; squat ; bb-back ; rack ; a=Back squat, Squat arrière
+pause-squat ; Squat avec pause ; squat ; bb-back ; rack ; x=Stay still for two seconds at the bottom of each repetition. ~ Restez immobile deux secondes en bas de chaque répétition. ; L=i
+front-squat ; Squat avant à la barre ; squat ; bb-front ; rack ; a=Front squat, Squat devant
+barbell-banded-back-squat ; Squat à la barre avec élastiques ; squat ; bb-back ; rack band ; x=The bands pull harder as you rise, so push all the way up. ~ Les élastiques tirent plus fort en montant : poussez jusqu'en haut.
+barbell-box-squats ; Squat sur caisse à la barre ; boxsquat ; bb-back ; rack box ; a=Box squat
+bodyweight-box-squat ; Squat sur caisse au poids du corps ; boxsquat ; none ; box ; x=Stretch your arms forward for balance. ~ Tendez les bras devant vous pour l'équilibre. ; a=Se lever d'une chaise, Assis-debout, Box squat
+barbell-hack-squat ; Hack squat à la barre ; bbhack ; bb-behind ;
+barbell-thruster ; Thruster à la barre ; thruster ; bb-front ; ; a=Squat et développé
+belt-squat ; Squat à la ceinture ; beltsquat ; none ; machine
+bodyweight-squat-to-stand ; Squat profond et extension des jambes ; squatstand ; none ; ; a=Squat to stand
+dumbbell-squat ; Squat avec haltères ; squat ; db-sides ;
+dumbbell-sumo-squat ; Squat sumo avec haltère ; sumosquat ; none ; db ; x=Hold one dumbbell with both hands between your legs. ~ Tenez un haltère à deux mains entre les jambes. ; a=Squat jambes écartées
+dumbbell-front-squat ; Squat avant avec haltères ; squat ; db-shoulders ;
+dumbbell-front-squat-tempo ; Squat avant avec haltères, descente lente ; squat ; db-shoulders ; ; x=Take three to four seconds to go down. ~ Descendez en trois à quatre secondes.
+heel-elevated-dumbbell-front-squat ; Squat avant avec haltères, talons surélevés ; squat ; db-shoulders ; plate ; x=Place your heels on small plates; your knees may travel further forward. ~ Posez les talons sur de petits disques ; les genoux avancent davantage.
+dumbbell-goblet-squat ; Squat gobelet avec haltère ; squat ; db-goblet ; ; a=Goblet squat
+kettlebell-goblet-squat ; Squat gobelet avec kettlebell ; squat ; kb-goblet ; ; a=Goblet squat
+goblet-squat-prying-hold ; Squat gobelet tenu, ouverture des hanches ; pry ; kb-goblet ;
+prying-goblet-squat ; Squat gobelet avec bascule des hanches ; pry ; kb-goblet ;
+dumbbell-overhead-squat ; Squat avec haltères bras tendus ; ohsquat ; none ; db ; a=Overhead squat
+kettlebell-thruster ; Thruster avec kettlebells ; thruster ; kb-rack ; ; a=Squat et développé
+dumbbell-thruster ; Thruster avec haltères ; thruster ; db-shoulders ; ; a=Squat et développé
+band-squat ; Squat avec élastique ; squat ; none ; band ; x=Stand on the band and hold its ends at your shoulders. ~ Placez-vous sur l'élastique et tenez les bouts aux épaules.
+zercher-squat ; Squat Zercher ; squat ; bb-zercher ; rack
+smith-machine-squat ; Squat à la barre guidée ; squat ; smith-back ; ; a=Squat Smith machine
+smith-machine-front-squat ; Squat avant à la barre guidée ; squat ; smith-front ;
+squat-to-calf-raise ; Squat puis montée sur pointes ; squatcalf ; none ;
+wall-sit ; Chaise contre un mur ; wallsit ; none ; wall ; a=La chaise, Wall sit
+alternating-barbell-forward-lunges ; Fentes avant alternées à la barre ; lunge ; bb-back ; ; L=i ; x=Change legs at each repetition. ~ Changez de jambe à chaque répétition.
+forward-lunge ; Fente avant ; lunge ; none ; ; a=Fentes au poids du corps
+dumbbell-alternating-forward-lunge ; Fentes avant alternées avec haltères ; lunge ; db-sides ; ; x=Change legs at each repetition. ~ Changez de jambe à chaque répétition.
+dumbbell-goblet-forward-lunge ; Fente avant, haltère contre la poitrine ; lunge ; db-goblet ;
+plate-forward-lunge ; Fente avant avec disque ; lunge ; plate ;
+barbell-reverse-lunge ; Fente arrière à la barre ; revlunge ; bb-back ;
+bodyweight-reverse-lunge ; Fente arrière ; revlunge ; none ;
+bodyweight-alternating-reverse-lunges ; Fentes arrière alternées ; revlunge ; none ; ; x=Change legs at each repetition. ~ Changez de jambe à chaque répétition.
+dumbbell-reverse-lunge ; Fente arrière avec haltères ; revlunge ; db-sides ;
+dumbbell-goblet-reverse-lunge ; Fente arrière, haltère contre la poitrine ; revlunge ; db-goblet ;
+bodyweight-deficit-reverse-lunge ; Fente arrière sur marche ; revlunge ; none ; step ; x=Start with both feet on a low step and step back down to the floor. ~ Partez les deux pieds sur une marche basse et reculez jusqu'au sol.
+dumbbell-goblet-alternating-curtsy-lunge ; Fentes croisées alternées, haltère contre la poitrine ; curtsy ; db-goblet ; ; a=Fente révérence, Curtsy lunge
+kettlebell-alternating-curtsy-lunge ; Fentes croisées alternées avec kettlebell ; curtsy ; kb-goblet ; ; a=Fente révérence, Curtsy lunge
+walking-lunge ; Fentes marchées ; walklunge ; none ; ; L=b
+barbell-walking-lunge ; Fentes marchées à la barre ; walklunge ; bb-back ;
+dumbbell-walking-lunges ; Fentes marchées avec haltères ; walklunge ; db-sides ; ; L=i
+kettlebell-walking-lunges ; Fentes marchées avec kettlebells ; walklunge ; kb-sides ; ; L=i
+walking-lunge-with-twist ; Fentes marchées avec rotation ; walklunge ; none ; medball ; x=Hold a ball at your chest and turn your trunk towards the front leg at the bottom. ~ Tenez un ballon contre la poitrine et tournez le buste vers la jambe avant en bas.
+barbell-split-squat ; Squat en fente à la barre ; split ; bb-back ; ; a=Split squat, Fente statique
+dumbbell-goblet-split-squat ; Squat en fente, haltère contre la poitrine ; split ; db-goblet ; ; a=Split squat, Fente statique
+split-squat-isometric-hold ; Fente tenue sans bouger ; splithold ; none ; ; a=Fente isométrique
+front-foot-elevated-split-squat ; Squat en fente, pied avant surélevé ; split ; db-sides ; step ; x=Place your front foot on a low step to go deeper. ~ Posez le pied avant sur une marche basse pour descendre plus bas.
+barbell-bulgarian-split-squat ; Squat bulgare à la barre ; bulgarian ; bb-back ; bench ; a=Fente bulgare
+bulgarian-split-squat ; Squat bulgare ; bulgarian ; none ; bench ; a=Fente bulgare, Fente pied arrière surélevé ; L=i
+dumbbell-bulgarian-split-squat ; Squat bulgare avec haltères ; bulgarian ; db-sides ; bench ; a=Fente bulgare
+dumbbell-goblet-bulgarian-split-squat ; Squat bulgare, haltère contre la poitrine ; bulgarian ; db-goblet ; bench ; a=Fente bulgare
+kettlebell-assisted-bulgarian-split-squat ; Squat bulgare avec kettlebell et appui ; bulgarian ; kb-one ; bench pole ; x=Hold a post with the free hand for balance. ~ Tenez un montant de l'autre main pour l'équilibre. ; a=Fente bulgare assistée
+smith-machine-bulgarian-split-squat ; Squat bulgare à la barre guidée ; bulgarian ; smith-back ; bench ; a=Fente bulgare Smith machine
+bodyweight-step-up ; Montée sur caisse ; stepup ; none ; box ; a=Step-up, Montée de marche
+dumbbell-step-up-low ; Montée sur marche basse avec haltères ; stepup ; db-sides ; step ; a=Step-up
+dumbbell-step-up-high ; Montée sur caisse haute avec haltères ; stepup ; db-sides ; box ; a=Step-up
+step-up-with-knee-drive ; Montée sur caisse, genou levé ; stepupdrive ; none ; box ; L=b ; a=Step-up
+barbell-step-up-knee-drive ; Montée sur caisse à la barre, genou levé ; stepupdrive ; bb-back ; box
+barbell-front-rack-step-up-knee-drive ; Montée sur caisse, barre devant, genou levé ; stepupdrive ; bb-front ; box
+pistol-squat ; Squat sur une jambe ; pistol ; none ; ; a=Pistol squat
+assisted-pistol-squat ; Squat sur une jambe avec appui ; pistol ; none ; pole ; x=Hold a post and help as little as you can. ~ Tenez un montant et aidez-vous le moins possible. ; a=Pistol squat assisté
+single-leg-barbell-squat-low-box ; Squat sur une jambe à la barre, caisse basse ; pistol ; bb-back ; box ; L=a ; x=Sit back until you touch the low box behind you. ~ Descendez jusqu'à toucher la caisse basse derrière vous.
+single-leg-step-down ; Descente de marche sur une jambe ; stepdown ; none ; step ; a=Step-down
+bodyweight-alternating-lateral-lunge ; Fentes latérales alternées ; latlunge ; none ; ; a=Fente sur le côté ; L=b
+dumbbell-lateral-lunge ; Fente latérale avec haltère ; latlunge ; db-goblet ; ; a=Fente sur le côté
+cossack-squat ; Squat cosaque ; cossack ; none ; ; a=Cossack squat
+dumbbell-cossack-squat ; Squat cosaque avec haltère ; cossack ; db-goblet ;
+machine-leg-press ; Presse à cuisses inclinée ; legpress ; none ; machine ; a=Leg press
+machine-45-degree-single-leg-press ; Presse à cuisses inclinée, une jambe ; legpress1 ; none ; machine ; a=Leg press une jambe
+machine-horizontal-leg-press ; Presse à cuisses horizontale ; legpress ; none ; machine ; a=Leg press assise
+single-leg-press ; Presse à cuisses horizontale, une jambe ; legpress1 ; none ; machine
+calf-press ; Mollets à la presse ; calfpress ; none ; machine ; L=b
+machine-hack-squat ; Hack squat à la machine ; machinesquat ; none ; machine
+reverse-hack-squat ; Hack squat inversé ; machinesquat ; none ; machine ; x=Face the pads, chest against the machine. ~ Placez-vous face aux coussins, poitrine contre la machine.
+pendulum-squat-v-squat ; Squat pendulaire à la machine ; machinesquat ; none ; machine ; a=V-squat, Pendulum squat
+sissy-squat ; Sissy squat ; sissy ; none ; pole
+machine-goblet-sissy-squat ; Sissy squat au support avec haltère ; sissy ; db-goblet ; machine
+machine-leg-extension ; Extension des jambes à la machine ; legext ; none ; machine ; a=Leg extension
+machine-plate-loaded-leg-extension ; Extension des jambes à disques ; legext ; none ; machine plate ; a=Leg extension
+seated-leg-curl ; Flexion des jambes assis ; legcurlseat ; none ; machine ; a=Leg curl assis
+lying-leg-curl ; Flexion des jambes allongé ; legcurllying ; none ; machine ; a=Leg curl allongé
+hamstring-curl ; Flexion des jambes debout à la machine ; standkick ; none ; machine ; steps=legcurlstand ; a=Leg curl debout
+dumbbell-leg-curl ; Flexion des jambes avec haltère entre les pieds ; legcurllying ; none ; db bench ; x=Hold a dumbbell firmly between your feet. ~ Serrez un haltère entre les pieds.
+band-leg-curl ; Flexion des jambes avec élastique ; legcurllying ; none ; band mat ; x=Fix a band behind you and loop it around your ankles. ~ Fixez un élastique derrière vous et passez-le autour des chevilles.
+cable-single-leg-laying-leg-curl ; Flexion d'une jambe à la poulie, allongé ; legcurllying ; none ; cable bench ; x=Attach the low pulley to one ankle. ~ Attachez la poulie basse à une cheville.
+nordic-hamstring-curl ; Flexion nordique ; nordic ; none ; mat ; a=Nordic curl
+eccentric-nordic-assisted ; Flexion nordique assistée par élastique ; nordic ; none ; band mat ; x=A band fixed above you takes part of your weight. ~ Un élastique fixé en hauteur soulage une partie du poids. ; L=i
+towel-slide-leg-curl ; Flexion des jambes glissée sur serviette ; slidecurl ; none ; towel mat ; L=i
+dumbbell-curl ; Flexion des bras avec haltères ; curl ; db-front ; ; x=Palms face forward. ~ Paumes vers l'avant. ; a=Curl biceps, Curl haltères
+barbell-deadlift ; Soulevé de terre à la barre ; deadlift ; none ; bb ; a=Deadlift
+barbell-rack-pull ; Soulevé de terre partiel sur supports ; deadlift ; none ; bb rack ; x=The bar starts on supports at about knee height. ~ La barre part de supports, à peu près à hauteur de genou. ; a=Rack pull ; L=i
+snatch-grip-deadlift ; Soulevé de terre, prise large ; deadlift ; none ; bb ; x=Take a very wide grip. ~ Prenez la barre très large.
+deficit-deadlift ; Soulevé de terre surélevé ; deadlift ; none ; bb step ; x=Stand on a low, firm step to make the path longer. ~ Placez-vous sur une marche basse et stable pour allonger le trajet.
+sumo-deadlift ; Soulevé de terre sumo ; sumodl ; none ; bb ; a=Sumo deadlift ; L=i
+barbell-romanian-deadlift ; Soulevé de terre roumain à la barre ; rdl ; bb-over ; ; a=RDL, Romanian deadlift
+barbell-stiff-leg-deadlifts ; Soulevé de terre jambes tendues à la barre ; sldl ; bb-over ;
+hip-hinge-speed-romanian-deadlift ; Soulevé de terre roumain rapide ; rdl ; bb-over ; ; x=Use a light weight and stand up fast. ~ Prenez une charge légère et redressez-vous vite.
+deficit-barbell-romanian-deadlift ; Soulevé de terre roumain surélevé à la barre ; rdl ; bb-over ; step ; x=Stand on a low, firm step. ~ Placez-vous sur une marche basse et stable.
+smith-machine-sumo-romanian-deadlift ; Soulevé de terre roumain sumo à la barre guidée ; rdl ; smith ; ; x=Stand with your feet wide and your toes turned out. ~ Écartez les pieds, pointes ouvertes.
+dumbbell-stiff-leg-deadlift ; Soulevé de terre jambes tendues avec haltères ; sldl ; db-front ;
+deficit-dumbbell-romanian-deadlift ; Soulevé de terre roumain surélevé avec haltères ; rdl ; db-front ; step ; x=Stand on a low, firm step. ~ Placez-vous sur une marche basse et stable.
+kettlebell-romanian-deadlift ; Soulevé de terre roumain avec kettlebells ; rdl ; kb-sides ;
+dumbbell-deadlift ; Soulevé de terre avec haltères ; dlight ; db-sides ;
+bodyweight-deadlift ; Flexion de hanches sans charge ; dlight ; none ; ; x=Let your hands slide along your legs. ~ Laissez les mains glisser le long des jambes. ; a=Soulevé de terre sans charge
+dumbbell-cross-body-romanian-deadlift ; Soulevé de terre roumain croisé avec haltère ; rdl ; db-one ; ; x=Lower the weight towards the opposite foot. ~ Descendez la charge vers le pied opposé.
+kickstand-dumbbell-romanian-deadlift ; Soulevé de terre roumain, appui décalé ; kickstand ; db-front ; ; a=B-stance RDL
+single-legged-romanian-deadlifts ; Soulevé de terre sur une jambe ; rdl1 ; none ; ; a=Balance avant, RDL une jambe ; L=i
+single-leg-dumbbell-romanian-deadlift ; Soulevé de terre sur une jambe avec haltères ; rdl1 ; db-front ; ; a=RDL une jambe
+single-leg-dumbbell-romanian-deadlift-deficit ; Soulevé de terre sur une jambe avec haltères, surélevé ; rdl1 ; db-front ; step ; L=a ; x=Stand on a low, firm step. ~ Placez-vous sur une marche basse et stable.
+barbell-spinal-jefferson-curl ; Enroulement du dos avec barre ; jefferson ; bb-over ; box ; a=Jefferson curl
+bodyweight-spinal-jefferson-curl ; Enroulement du dos ; jefferson ; none ; box ; a=Jefferson curl
+dumbbell-spinal-jefferson-curl ; Enroulement du dos avec haltères ; jefferson ; db-front ; box ; a=Jefferson curl
+kettlebell-spinal-jefferson-curl ; Enroulement du dos avec kettlebell ; jefferson ; kb-hands ; box ; a=Jefferson curl
+good-mornings ; Flexion du buste, barre sur le dos ; goodmorning ; bb-back ; rack ; a=Good morning ; L=i
+dumbbell-good-morning ; Flexion du buste avec haltère ; goodmorning ; db-chest ; ; a=Good morning
+band-good-morning ; Flexion du buste avec élastique ; goodmorning ; none ; band ; x=Stand on the band and pass it behind your neck, on your upper back. ~ Placez-vous sur l'élastique et passez-le derrière la nuque, sur le haut du dos. ; a=Good morning
+band-romanian-deadlift ; Soulevé de terre roumain avec élastique ; rdl ; band-feet ;
+hip-hinge-drill ; Apprentissage de la flexion de hanches ; goodmorning ; none ; ; x=Put your fingers in the fold of your hips and push them back with your hips. ~ Placez les doigts dans le pli des hanches et poussez-les vers l'arrière avec le bassin. ; a=Hip hinge
+romanian-deadlift-hamstring-sweeps ; Balayages dynamiques des ischio-jambiers ; hipsweep ; none ;
+kettlebell-sumo-deadlift ; Soulevé de terre sumo avec kettlebell ; sumodl ; none ; kb
+kettlebell-swing ; Balancé de kettlebell ; swing ; none ; kb ; a=Swing russe, Swing kettlebell
+trap-bar-deadlift ; Soulevé de terre à la barre hexagonale ; dlight ; trap ; ; a=Trap bar deadlift
+dumbbell-farmer-carry ; Marche du fermier avec haltères ; carry ; none ; db ; a=Farmer walk, Porter des sacs
+kettlebell-farmers-carry ; Marche du fermier avec kettlebells ; carry ; none ; kb ; a=Farmer walk, Porter des sacs
+trap-bar-carry ; Marche du fermier à la barre hexagonale ; carry ; none ; trap ; a=Farmer walk
+dumbbell-suitcase-carry ; Marche de la valise avec haltère ; suitcase ; none ; db ; a=Suitcase carry, Porter une valise
+kettlebell-suitcase-carry ; Marche de la valise avec kettlebell ; suitcase ; none ; kb ; a=Suitcase carry, Porter une valise
+cable-pull-through ; Tirage entre les jambes à la poulie ; pullthrough ; none ; cable ; a=Pull-through
+band-pull-through ; Tirage entre les jambes avec élastique ; pullthrough ; none ; band ; a=Pull-through
+lever-romanian-deadlift-plate-loaded ; Soulevé de terre roumain à la machine ; rdl ; none ; machine plate ; x=Hold the handles of the machine with straight arms. ~ Tenez les poignées de la machine, bras tendus.
+glute-bridge ; Pont fessier ; bridge ; none ; mat ; a=Relevé de bassin, Pont au sol
+barbell-glute-bridge ; Pont fessier à la barre ; bridge ; bb-hip ; mat
+band-glute-bridge ; Pont fessier avec élastique ; bridge ; none ; band mat ; x=Put a band above your knees and press them out. ~ Placez un élastique au-dessus des genoux et poussez-les vers l'extérieur.
+frog-pump ; Pont fessier en grenouille ; bridge ; none ; mat ; x=Put the soles of your feet together and let your knees fall open. ~ Joignez les plantes des pieds et laissez les genoux s'ouvrir. ; a=Frog pump
+single-leg-glute-bridge ; Pont fessier sur une jambe ; bridge1 ; none ; mat
+barbell-hip-thrust ; Poussée de hanches à la barre ; thrust ; bb-hip ; bench ; a=Hip thrust
+b-stance-hip-thrust ; Poussée de hanches, appui décalé ; thrust ; bb-hip ; bench ; x=Put one foot further forward; it only helps with balance. ~ Avancez un pied, qui sert seulement à l'équilibre. ; a=Hip thrust B-stance
+single-leg-hip-thrust ; Poussée de hanches sur une jambe ; thrust1 ; none ; bench ; a=Hip thrust une jambe
+dumbbell-single-leg-hip-thrust ; Poussée de hanches sur une jambe avec haltère ; thrust1 ; db-hip ; bench ; a=Hip thrust une jambe
+kettlebell-hip-thrust ; Poussée de hanches avec kettlebell ; thrust ; kb-hip ; bench ; a=Hip thrust
+dumbbell-heels-elevated-hip-thrust ; Poussée de hanches, talons surélevés, avec haltère ; thrust ; db-hip ; bench box ; x=Place your heels on a box. ~ Posez les talons sur une caisse.
+dumbbell-figure-four-heels-elevated-hip-thrust ; Poussée de hanches en quatre avec haltère ; thrust1 ; db-hip ; bench box ; x=Place one heel on a box and cross the other ankle over that knee. ~ Posez un talon sur une caisse et croisez l'autre cheville sur ce genou.
+dumbbell-feet-elevated-glute-bridge ; Pont fessier pieds surélevés avec haltère ; bridge ; db-hip ; box mat ; x=Place your feet on a box. ~ Posez les pieds sur une caisse.
+machine-hip-thrust ; Poussée de hanches à la machine ; thrustmachine ; none ; machine ; a=Hip thrust machine
+single-leg-slider-leg-curl ; Flexion d'une jambe glissée ; slidecurl ; none ; slider mat ; L=i ; x=Use one leg and hold the other one in the air. ~ Travaillez une jambe, l'autre reste en l'air.
+stability-ball-leg-curl ; Flexion des jambes sur ballon ; ballcurl ; none ; ball mat ; a=Leg curl swiss ball
+machine-45-degree-back-extension ; Extension du dos à 45 degrés ; backext ; none ; hyper ; a=Hyperextension, Extension lombaire
+back-extension ; Extension du dos à l'horizontale ; backext ; none ; hyper ; a=Hyperextension, Extension lombaire
+b-stance-back-extension ; Extension du dos, appui décalé ; backext ; none ; hyper ; L=i ; x=Keep most of your weight on one leg. ~ Gardez presque tout le poids sur une jambe.
+dumbbell-back-extension ; Extension du dos avec haltère ; backext ; db-chest ; hyper
+machine-back-extension ; Extension du dos à la machine ; backextmachine ; none ; machine
+reverse-hyperextension ; Extension inversée des hanches ; revhyper ; none ; hyper ; a=Reverse hyper
+roman-chair-45-degree-side-bend ; Flexion latérale au banc à 45 degrés ; sidebendchair ; none ; hyper
+supermans ; Superman ; superman ; none ; mat ; a=Extension du dos au sol
+dumbbell-superman ; Superman avec haltères légers ; superman ; none ; db mat ; x=Hold a very light dumbbell in each hand. ~ Tenez un haltère très léger dans chaque main.
+banded-clamshell ; Coquillage avec élastique ; clam ; none ; band mat ; a=Clamshell, Ouverture de hanche
+bodyweight-hip-abduction ; Levée de jambe sur le côté, allongé ; sideleg ; none ; mat ; a=Abduction de hanche
+band-hip-abduction ; Levée de jambe latérale debout avec élastique ; standabd ; none ; band ; x=Put a band around your ankles. ~ Placez un élastique autour des chevilles.
+cable-hip-abduction ; Levée de jambe latérale à la poulie ; standabd ; none ; cable ; x=Attach the low pulley to the outer ankle. ~ Attachez la poulie basse à la cheville extérieure.
+standing-cable-hip-abduction ; Levée de jambe latérale à la poulie, avec appui ; standabd ; none ; cable ; x=Attach the low pulley to the outer ankle and hold the machine. ~ Attachez la poulie basse à la cheville extérieure et tenez la machine.
+cable-kickback ; Extension de hanche à la poulie ; standkick ; none ; cable ; x=Attach the low pulley to one ankle. ~ Attachez la poulie basse à une cheville. ; a=Kickback fessier
+cable-bench-straight-leg-kickback ; Extension de hanche à la poulie, sur banc ; quadkick ; none ; cable bench ; x=Kneel on a bench and attach the low pulley to one ankle; keep that leg straight. ~ Mettez-vous sur un banc et attachez la poulie basse à une cheville ; gardez la jambe tendue.
+glute-kickback-machine ; Extension de hanche à la machine ; standkick ; none ; machine ; x=Place one foot on the plate and your chest on the pad. ~ Posez un pied sur le plateau et la poitrine sur le coussin.
+fire-hydrants ; Ouverture de hanche à quatre pattes ; hydrant ; none ; mat ; a=Fire hydrant
+quadruped-bent-knee-hip-extension ; Extension de hanche à quatre pattes, genou plié ; quadkick ; none ; mat ; x=Keep the knee bent and push the sole of your foot towards the ceiling. ~ Gardez le genou plié et poussez la plante du pied vers le plafond. ; a=Donkey kick
+hip-circles ; Cercles de hanche ; hipcircle ; none ;
+machine-hip-abduction ; Écartement des cuisses à la machine ; hipmachine ; none ; machine ; a=Machine à abducteurs
+machine-hip-adduction ; Rapprochement des cuisses à la machine ; addmachine ; none ; machine ; a=Machine à adducteurs
+slider-adductor-slide ; Fente latérale glissée ; addslide ; none ; slider
+banded-monster-walk ; Marche avec élastique aux jambes ; monster ; none ; band ; a=Monster walk
+kettlebell-calf-raise ; Montée sur pointes avec kettlebells ; calf ; kb-sides ; step ; a=Extension des mollets
+single-leg-standing-calf-raise ; Montée sur pointe, une jambe ; calf1 ; none ; step pole ; a=Extension des mollets
+dumbbell-single-leg-calf-raise ; Montée sur pointe, une jambe, avec haltère ; calf1 ; none ; db step pole ; x=Hold a dumbbell on the side of the working leg. ~ Tenez un haltère du côté de la jambe qui travaille.
+eccentric-calf-lowers ; Descente lente des talons ; calfecc ; none ; step ; a=Mollets excentrique
+standing-calf-raise-machine ; Mollets debout à la machine ; calf ; none ; machine ; x=Place your shoulders under the pads. ~ Placez les épaules sous les coussins.
+standing-calf-raise-machine-shrug ; Haussement d'épaules à la machine à mollets ; shrug ; none ; machine ; x=Place your shoulders under the pads of the calf machine. ~ Placez les épaules sous les coussins de la machine à mollets.
+smith-machine-calf-raise ; Mollets à la barre guidée ; calf ; smith-back ; step
+bent-knee-soleus-raise ; Montée sur pointes, genoux pliés ; soleus ; none ; step
+bodyweight-donkey-calf-raise ; Mollets, buste penché ; donkey ; none ; bench step ; a=Donkey calf raise
+machine-seated-calf-raise ; Mollets assis à la machine ; calfseat ; none ; machine ; L=b
+seated-calf-raise ; Mollets assis avec haltère ; calfseat ; none ; db bench step ; x=Rest a dumbbell on your thigh, just above the knee. ~ Posez un haltère sur la cuisse, juste au-dessus du genou.
+tibialis-raise ; Relevé de l'avant du pied ; tibraise ; none ; wall ; a=Tibial antérieur
+dumbbell-tibialis-raise ; Relevé de l'avant du pied avec haltère ; tibseat ; none ; db bench ; x=Hold a dumbbell between your feet. ~ Serrez un haltère entre les pieds.
+banded-eccentric-tibialis-raise ; Relevé de l'avant du pied avec élastique ; tibseat ; none ; band mat ; x=Loop a band, fixed in front of you, around the top of your foot. ~ Passez un élastique, fixé devant vous, sur le dessus du pied.
+barbell-bench-press ; Développé couché à la barre ; bench ; bb-reverse ; bench rack ; a=Bench press, Couché barre
+wide-grip-barbell-bench-press ; Développé couché, prise large ; bench ; bb-wide ; bench rack
+barbell-close-grip-bench-press ; Développé couché, prise serrée ; bench ; bb-narrow ; bench rack ; x=Keep your elbows close to your sides. ~ Gardez les coudes près du corps.
+reverse-grip-barbell-bench-press ; Développé couché, prise inversée ; bench ; none ; bb bench rack ; x=Hold the bar with your palms facing your head. ~ Tenez la barre paumes tournées vers la tête.
+barbell-incline-bench-press ; Développé incliné à la barre ; bench ; bb-reverse ; incline rack ; x=Set the bench at about 30 degrees; the bar comes down to your upper chest. ~ Réglez le banc à 30 degrés environ ; la barre descend vers le haut de la poitrine.
+barbell-high-incline-bench-press ; Développé très incliné à la barre ; bench ; bb-reverse ; incline rack ; x=Set the bench at about 45 to 60 degrees; the bar comes down to your upper chest. ~ Réglez le banc à 45 à 60 degrés environ ; la barre descend vers le haut de la poitrine.
+decline-barbell-bench-press ; Développé décliné à la barre ; bench ; bb-reverse ; decline rack ; x=Lock your legs; the bar comes down to your lower chest. ~ Calez les jambes ; la barre descend vers le bas de la poitrine.
+smith-machine-bench-press ; Développé couché à la barre guidée ; bench ; smith ; bench
+smith-machine-close-grip-bench-press ; Développé couché serré à la barre guidée ; bench ; smith ; bench ; x=Hands at shoulder width, elbows close to your sides. ~ Mains à largeur d'épaules, coudes près du corps.
+smith-machine-incline-bench-press ; Développé incliné à la barre guidée ; bench ; smith ; incline ; x=Set the bench at about 30 degrees. ~ Réglez le banc à 30 degrés environ.
+smith-machine-decline-bench-press ; Développé décliné à la barre guidée ; bench ; smith ; decline ; x=Lock your legs on the declined bench. ~ Calez les jambes sur le banc décliné.
+jm-press ; JM press ; jmpress ; none ; bb bench rack
+barbell-floor-press ; Développé au sol à la barre ; floorpress ; bb-reverse ; mat ; a=Floor press
+dumbbell-bench-press ; Développé couché avec haltères ; benchdb ; db-over ; bench ; a=Couché haltères
+dumbbell-incline-bench-press ; Développé incliné avec haltères ; benchdb ; db-over ; incline ; x=Set the bench at about 30 degrees. ~ Réglez le banc à 30 degrés environ.
+dumbbell-decline-bench-press ; Développé décliné avec haltères ; benchdb ; db-over ; decline ; x=Lock your legs on the declined bench. ~ Calez les jambes sur le banc décliné.
+neutral-grip-dumbbell-bench-press ; Développé couché avec haltères, prise neutre ; benchdb ; db-over-in ; bench
+dumbbell-neutral-high-incline-bench-press ; Développé très incliné avec haltères, prise neutre ; benchdb ; db-over-in ; incline ; x=Set the bench at about 45 to 60 degrees. ~ Réglez le banc à 45 à 60 degrés environ.
+floor-press ; Développé au sol avec haltères ; floorpress ; db-over ; mat ; a=Floor press
+dumbbell-single-arm-chest-press ; Développé couché à un bras avec haltère ; bench1 ; none ; db bench
+kettlebell-bench-press ; Développé couché avec kettlebells ; benchdb ; kb-over ; bench
+kettlebell-incline-bench-press ; Développé incliné avec kettlebells ; benchdb ; kb-over ; incline ; x=Set the bench at about 30 degrees. ~ Réglez le banc à 30 degrés environ.
+kettlebell-floor-press ; Développé au sol avec kettlebells ; floorpress ; kb-over ; mat
+dumbbell-chest-fly ; Écarté couché avec haltères ; fly ; db-over-in ; bench ; a=Dumbbell fly
+dumbbell-incline-chest-fly ; Écarté incliné avec haltères ; fly ; db-over-in ; incline
+dumbbell-decline-chest-fly ; Écarté décliné avec haltères ; fly ; db-over-in ; decline
+incline-dumbbell-fly-with-twist ; Écarté incliné avec rotation ; fly ; db-over-in ; incline ; x=Turn your little fingers towards each other as you come up. ~ Tournez les petits doigts l'un vers l'autre en remontant.
+cable-bench-chest-fly ; Écarté couché aux poulies ; fly ; none ; cable bench ; x=Hold the low handles of both pulleys. ~ Tenez les poignées basses des deux poulies.
+cable-bench-press ; Développé couché aux poulies ; benchdb ; none ; cable bench ; x=Hold the low handles of both pulleys. ~ Tenez les poignées basses des deux poulies.
+cable-incline-bench-press ; Développé incliné aux poulies ; benchdb ; none ; cable incline ; x=Hold the low handles of both pulleys; bench at about 30 degrees. ~ Tenez les poignées basses des deux poulies ; banc à 30 degrés environ.
+cable-decline-bench-press ; Développé décliné aux poulies ; benchdb ; none ; cable decline ; x=Hold the handles of both pulleys and lock your legs. ~ Tenez les poignées des deux poulies et calez les jambes.
+barbell-pullover ; Pullover à la barre ; pullover ; bb-narrow ; bench
+dumbbell-pullover ; Pullover avec haltère ; pullover ; db-both ; bench
+front-raise-and-pullover ; Élévation avant et pullover à la barre ; pullover ; bb-narrow ; bench ; x=Start at your thighs and continue in one arc until behind your head. ~ Partez des cuisses et continuez en un seul arc jusque derrière la tête.
+band-pullover ; Pullover avec élastique ; pullover ; none ; band mat ; x=Fix the band behind your head and pull it over to your thighs. ~ Fixez l'élastique derrière la tête et tirez-le jusqu'aux cuisses.
+barbell-skullcrusher ; Extension des bras allongé à la barre ; skull ; bb-narrow ; bench ; a=Barre au front, Skullcrusher
+ez-bar-skullcrusher ; Extension des bras allongé à la barre EZ ; skull ; ez ; bench ; a=Barre au front, Skullcrusher
+dumbbell-skullcrusher ; Extension des bras allongé avec haltères ; skull ; db-over-in ; bench ; a=Skullcrusher
+dumbbell-decline-skullcrusher ; Extension des bras décliné avec haltères ; skull ; db-over-in ; decline
+tate-press ; Tate press ; skull ; db-over ; bench ; x=Point your elbows outwards and lower the dumbbells to the middle of your chest. ~ Coudes vers l'extérieur, descendez les haltères vers le milieu de la poitrine.
+push-up ; Pompe ; pushup ; none ; ; a=Pompes, Push-up ; A=Press-up
+wide-push-up ; Pompe mains écartées ; pushup ; none ; ; x=Place your hands clearly wider than your shoulders. ~ Placez les mains nettement plus larges que les épaules.
+bodyweight-knee-push-ups ; Pompe sur les genoux ; pushup ; none ; mat ; x=Put your knees on the floor; the straight line goes from head to knees. ~ Posez les genoux au sol ; la ligne droite va de la tête aux genoux.
+diamond-push-ups ; Pompe diamant ; pushup ; none ; ; L=i ; x=Bring your hands together under your chest, thumbs and index fingers touching. ~ Rapprochez les mains sous la poitrine, pouces et index en contact.
+incline-push-up ; Pompe mains surélevées ; pushup ; none ; bench ; x=Place your hands on a bench: the higher it is, the easier it gets. ~ Posez les mains sur un banc : plus il est haut, plus c'est facile. ; a=Pompe inclinée
+bodyweight-elevated-push-up ; Pompe mains sur caisse ; pushup ; none ; box ; L=b ; x=Place your hands on a firm box. ~ Posez les mains sur une caisse stable.
+close-grip-incline-push-up ; Pompe serrée, mains surélevées ; pushup ; none ; bench ; x=Hands on a bench, close together, elbows along your sides. ~ Mains rapprochées sur un banc, coudes le long du corps.
+wide-incline-push-up ; Pompe large, mains surélevées ; pushup ; none ; bench ; x=Hands wide apart on a bench. ~ Mains écartées sur un banc.
+decline-push-up ; Pompe pieds surélevés ; pushup ; none ; bench ; L=i ; x=Place your feet on a bench. ~ Posez les pieds sur un banc. ; a=Pompe déclinée
+stability-ball-feet-elevated-push-up ; Pompe pieds sur ballon ; pushup ; none ; ball ; x=Place your feet on a large ball. ~ Posez les pieds sur un gros ballon.
+dumbbell-close-grip-push-up ; Pompe serrée sur haltères ; pushup ; none ; db ; x=Hold two dumbbells under your chest, wrists straight. ~ Tenez deux haltères sous la poitrine, poignets droits.
+plyometric-kettlebell-push-up ; Pompe sautée sur kettlebells ; plyopush ; none ; kb ; x=Start with your hands on two kettlebells and land with them on the floor. ~ Partez mains sur deux kettlebells et réceptionnez-vous au sol.
+reverse-grip-incline-push-up ; Pompe inclinée, prise inversée ; pushup ; none ; pullup ; x=Hold a low bar with your palms facing forward. ~ Tenez une barre basse, paumes vers l'avant.
+archer-push-up ; Pompe de l'archer ; pushup ; none ; ; x=Place your hands very wide and lower yourself towards one hand while the other arm stays straight. ~ Mains très écartées, descendez vers une main pendant que l'autre bras reste tendu.
+push-up-plus ; Pompe avec poussée d'omoplates ; pushupplus ; none ; ; a=Push-up plus, Scapular push-up
+plyometric-push-up-test ; Test de la pompe sautée ; plyopush ; none ;
+incline-push-up-depth-jump ; Pompe sautée depuis une caisse ; plyopush ; none ; box ; x=Start with your hands on a low box, drop to the floor and push back up onto the box. ~ Partez mains sur une caisse basse, descendez au sol et repoussez jusque sur la caisse.
+pike-push-up ; Pompe en V ; pike ; none ; ; a=Pike push-up
+parallel-bar-dips ; Dips aux barres parallèles ; dips ; none ; dips ; L=i
+parallel-bar-support-hold ; Appui tenu aux barres parallèles ; supporthold ; none ; dips
+bench-dips ; Dips sur banc ; benchdips ; none ; bench ; L=i
+machine-dips ; Dips à la machine ; dipmachine ; none ; machine

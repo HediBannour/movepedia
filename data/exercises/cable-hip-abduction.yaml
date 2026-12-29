@@ -1,0 +1,56 @@
+id: mv-0163
+slug: cable-hip-abduction
+name: {en: Cable Hip Abduction, fr: Levée de jambe latérale à la poulie}
+aliases:
+  en: [Cable Glute Medius Abduction, Side Cable Hip Abduction, Cable Leg Abduction]
+  fr: []
+pattern: hip_abduction
+position: standing
+level: beginner
+goals: [strength, balance]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall on one leg and hold on if you need to. Attach the low pulley to the outer ankle.
+    - Move the other leg out to the side with the toes pointing forward.
+    - Keep your trunk upright and your hips level.
+    - Return slowly. Change sides.
+  fr:
+    - Tenez-vous droit sur une jambe, en vous tenant si besoin. Attachez la poulie basse à la cheville extérieure.
+    - Écartez l'autre jambe sur le côté, orteils vers l'avant.
+    - Gardez le buste droit et le bassin horizontal.
+    - Revenez lentement. Changez de côté.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: body-leans-away, form: side}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: cable-hip-abduction
+  seconds: 3
+  angles:
+    hip_side: [0, 30]
+    shoulder: [60, 80]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

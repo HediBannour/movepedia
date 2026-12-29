@@ -1,0 +1,59 @@
+id: mv-0614
+slug: frog-rock-backs
+name: {en: Frog Rock Backs, fr: Bascule en grenouille}
+aliases:
+  en: [Frog Rock Back, Frog Rocks]
+  fr: []
+pattern: stretch
+position: quadruped
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel on all fours and spread your knees wide, feet turned out.
+    - Rock your hips slowly back towards your heels.
+    - Stop when the inside of your thighs stretches gently.
+    - Rock forward again.
+  fr:
+    - À quatre pattes, écartez largement les genoux, pieds vers l'extérieur.
+    - Reculez lentement les hanches vers les talons.
+    - Arrêtez-vous à un étirement doux de l'intérieur des cuisses.
+    - Revenez vers l'avant.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: chest-sinks-to-the-floor, form: slouch}
+  - {id: not-far-enough-hips, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: frog-rock-backs
+  seconds: 4.6
+  angles:
+    knee: [105, 150]
+    hip: [75, 105]
+    shoulder: [65, 95]
+    elbow: [5, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

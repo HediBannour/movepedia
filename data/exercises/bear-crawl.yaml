@@ -1,0 +1,61 @@
+id: mv-0495
+slug: bear-crawl
+name: {en: Bear Crawl, fr: Marche de l'ours}
+aliases:
+  en: [Bear Crawls, Bear Walk, Bear Crawling]
+  fr: [Bear crawl]
+pattern: locomotion
+position: quadruped
+level: intermediate
+goals: [conditioning, endurance, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: core, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: quads, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Start on your hands and toes with your knees bent, just above the floor.
+    - Move one hand and the opposite foot forward at the same time.
+    - Take small steps and keep your back flat.
+    - Keep your knees low.
+  fr:
+    - En appui sur les mains et les orteils, genoux pliés juste au-dessus du sol.
+    - Avancez une main et le pied opposé en même temps.
+    - Faites de petits pas, dos plat.
+    - Gardez les genoux bas.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: hips-rise-above-the-shoulders, form: pike}
+  - {id: head-drops-forward, form: neck}
+easier: [army-crawl]
+harder: [lizard-crawl, bear-crawl-sled-drag]
+animation:
+  file: bear-crawl
+  seconds: 1.9
+  angles:
+    knee: [80, 130]
+    hip: [65, 115]
+    ankle: [40, 55]
+    shoulder: [55, 95]
+    elbow: [5, 60]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

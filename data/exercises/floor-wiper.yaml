@@ -1,0 +1,56 @@
+id: mv-0929
+slug: floor-wiper
+name: {en: Floor Wiper, fr: Essuie-sol à la barre}
+aliases:
+  en: [Barbell Floor Wiper, 300 Wiper]
+  fr: [Essuie-glace à la barre]
+pattern: rotation
+position: supine
+level: advanced
+goals: [strength]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back and hold a light bar above your chest with straight arms.
+    - Raise your straight legs towards one end of the bar.
+    - Lower them, then raise them towards the other end.
+    - Keep the bar still all the time.
+  fr:
+    - Allongez-vous sur le dos et tenez une barre légère au-dessus de la poitrine, bras tendus.
+    - Montez les jambes tendues vers une extrémité de la barre.
+    - Redescendez-les, puis montez-les vers l'autre extrémité.
+    - Gardez la barre immobile tout du long.
+breathing: lift
+cautions: [hard, spine]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: floor-wiper
+  seconds: 5
+  angles:
+    hip_side: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

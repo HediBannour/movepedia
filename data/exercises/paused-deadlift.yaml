@@ -1,0 +1,63 @@
+id: mv-0911
+slug: paused-deadlift
+name: {en: Paused Deadlift, fr: Soulevé de terre avec pause}
+aliases:
+  en: [Pause Deadlift]
+  fr: [Soulevé de terre marqué]
+pattern: hinge
+position: standing
+level: advanced
+goals: [strength]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set up as for a normal deadlift, bar over the middle of your feet.
+    - Lift the bar just off the floor and hold it still for one or two seconds.
+    - Without losing your position, finish the lift.
+    - Lower the bar in one controlled movement.
+  fr:
+    - Placez-vous comme pour un soulevé de terre normal, barre au-dessus du milieu des pieds.
+    - Décollez à peine la barre et tenez-la immobile une ou deux secondes.
+    - Sans perdre la position, terminez le mouvement.
+    - Reposez la barre d'un seul geste contrôlé.
+breathing: brace
+cautions: [back, heavy]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-rise-first, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: load-drifts-away}
+  - {id: hips-start-too-low}
+easier: [barbell-deadlift]
+harder: []
+animation:
+  file: paused-deadlift
+  seconds: 6.4
+  angles:
+    knee: [5, 90]
+    hip: [5, 140]
+    ankle: [-5, 20]
+    shoulder: [20, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

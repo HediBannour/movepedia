@@ -1,0 +1,58 @@
+id: mv-1268
+slug: demi-plie
+name: {en: Demi-Plié, fr: Demi-plié}
+aliases:
+  en: [Half Plié]
+  fr: [Plié à la barre]
+pattern: squat
+position: standing
+level: beginner
+goals: [coordination, strength, balance]
+practices: [dance]
+equipment: [support]
+muscles:
+  - {id: quads, role: primary}
+  - {id: adductors, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your heels together and your toes turned out, one hand on a support.
+    - Bend your knees over your toes.
+    - Keep your heels down and your back tall.
+    - Straighten your legs slowly.
+  fr:
+    - Debout, talons joints, pointes ouvertes, une main sur un appui.
+    - Pliez les genoux au-dessus des orteils.
+    - Gardez les talons au sol et le dos droit.
+    - Tendez lentement les jambes.
+breathing: rhythm
+cautions: [knee]
+mistakes:
+  - {id: knee-turns-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: heels-come-off-the-floor, form: heels}
+easier: []
+harder: [grand-plie]
+animation:
+  file: demi-plie
+  seconds: 3.8
+  angles:
+    knee: [10, 65]
+    hip_side: [5, 30]
+    ankle: [10, 35]
+    elbow: [75, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

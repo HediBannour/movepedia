@@ -1,0 +1,58 @@
+id: mv-0174
+slug: banded-monster-walk
+name: {en: Banded Monster Walk, fr: Marche avec élastique aux jambes}
+aliases:
+  en: [Monster Walk, Monster Walks, Mini Band Monster Walk, Band Monster Walk]
+  fr: [Monster walk]
+pattern: hip_abduction
+position: standing
+level: beginner
+goals: [strength, warmup]
+practices: []
+equipment: [band]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Put a band around your legs and stand with your feet hip-width apart, knees slightly bent.
+    - Take wide diagonal steps forward and keep the band tight.
+    - Keep your knees in line with your toes and your trunk still.
+    - Walk back the same way.
+  fr:
+    - Placez un élastique autour des jambes, pieds à largeur de hanches, genoux légèrement pliés.
+    - Avancez à grands pas en diagonale en gardant l'élastique tendu.
+    - Gardez les genoux dans l'axe des orteils et le buste immobile.
+    - Revenez de la même façon.
+breathing: rhythm
+cautions: [band]
+mistakes:
+  - {id: body-leans-to-the-side, form: side}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: steps-too-quick, form: tempo}
+easier: [band-hip-abduction, lateral-band-walk]
+harder: []
+animation:
+  file: banded-monster-walk
+  seconds: 2.6
+  angles:
+    hip: [45, 80]
+    hip_side: [10, 25]
+    ankle: [20, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

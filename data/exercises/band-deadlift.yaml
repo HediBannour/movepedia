@@ -1,0 +1,62 @@
+id: mv-1124
+slug: band-deadlift
+name: {en: Band Deadlift, fr: Soulevé de terre à l'élastique}
+aliases:
+  en: [Resistance Band Deadlift]
+  fr: [Soulevé élastique]
+pattern: hinge
+position: standing
+level: beginner
+goals: [strength, daily]
+practices: []
+equipment: [band]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand on the band and hold it close to your feet.
+    - Push your hips back with a straight back.
+    - Stand up against the band.
+    - Go back down slowly.
+  fr:
+    - Debout sur l'élastique, saisissez-le près des pieds.
+    - Reculez les hanches, dos droit.
+    - Redressez-vous contre la résistance.
+    - Redescendez lentement.
+breathing: brace
+cautions: [band, back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+  - {id: rushing-the-reps}
+easier: []
+harder: [dumbbell-deadlift]
+animation:
+  file: band-deadlift
+  seconds: 4.2
+  angles:
+    knee: [10, 100]
+    hip: [0, 140]
+    ankle: [0, 20]
+    shoulder: [15, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

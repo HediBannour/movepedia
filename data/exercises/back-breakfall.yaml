@@ -1,0 +1,59 @@
+id: mv-1329
+slug: back-breakfall
+name: {en: Back Breakfall, fr: Chute arrière (judo)}
+aliases:
+  en: [Ushiro Ukemi, Backward Breakfall, Back Fall]
+  fr: [Ushiro ukemi]
+pattern: trunk_flexion
+position: standing
+level: intermediate
+goals: [coordination, daily]
+practices: [martial_arts]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: neck, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Squat on a mat with your arms stretched forward and your chin on your chest.
+    - Sit down close to your heels and roll onto your rounded back.
+    - Slap the mat with both arms, palms down, a little away from your body.
+    - Keep your head off the floor, then roll back up.
+  fr:
+    - Accroupissez-vous sur un tapis, bras tendus devant, menton sur la poitrine.
+    - Asseyez-vous près des talons et roulez sur le dos arrondi.
+    - Frappez le tapis des deux bras, paumes vers le bas, un peu écartés du corps.
+    - Gardez la tête décollée du sol, puis revenez.
+breathing: sharp
+cautions: [fall]
+mistakes:
+  - {id: head-falls-back, form: head}
+  - {id: reaching-back-with-the-hands, form: hands}
+easier: []
+harder: []
+animation:
+  file: back-breakfall
+  seconds: 4
+  angles:
+    knee: [40, 155]
+    hip: [40, 150]
+    hip_side: [5, 30]
+    ankle: [-15, 55]
+    shoulder: [40, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

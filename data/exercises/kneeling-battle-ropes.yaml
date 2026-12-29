@@ -1,0 +1,58 @@
+id: mv-1575
+slug: kneeling-battle-ropes
+name: {en: Kneeling Battle Ropes, fr: Cordes ondulatoires à genoux}
+aliases:
+  en: [Kneeling Rope Waves, Tall-Kneeling Battle Rope Waves]
+  fr: [Battle rope à genoux]
+pattern: locomotion
+position: kneeling
+level: intermediate
+goals: [conditioning, endurance, power]
+practices: []
+equipment: [battle_ropes, mat]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: forearms, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel with your trunk upright, one end of the rope in each hand.
+    - Lift and drop one arm after the other quickly.
+    - Send even waves to the anchor.
+    - Tighten your belly and buttocks so that your trunk stays still.
+  fr:
+    - À genoux, buste droit, un bout de corde dans chaque main.
+    - Levez et abaissez vite un bras après l'autre.
+    - Envoyez des vagues régulières jusqu'à l'attache.
+    - Serrez le ventre et les fessiers pour garder le buste stable.
+breathing: rhythm
+cautions: [cardio, back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-sit-back-on-the-heels, form: hips}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: kneeling-battle-ropes
+  seconds: 0.6
+  angles:
+    shoulder: [50, 95]
+    elbow: [15, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

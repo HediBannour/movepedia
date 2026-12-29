@@ -1,0 +1,61 @@
+id: mv-1490
+slug: plate-counterbalance-squat
+name: {en: Plate Counterbalance Squat, fr: Squat avec disque en contrepoids}
+aliases:
+  en: [Counterbalance Squat, Plate Squat]
+  fr: []
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, mobility, balance]
+practices: []
+equipment: [plate]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet about shoulder-width apart, toes turned out a little. Hold a light plate against your chest with both hands.
+    - "Sit down between your heels and push the plate forward at the same time: it keeps you in balance."
+    - Go as low as you can with a flat back and your heels down.
+    - Push the floor away and bring the plate back to your chest as you stand up.
+  fr:
+    - Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. Tenez un disque léger contre la poitrine à deux mains.
+    - "Descendez entre vos talons en poussant le disque vers l'avant : il vous garde en équilibre."
+    - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
+    - Poussez dans le sol et ramenez le disque à la poitrine en remontant.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+easier: []
+harder: []
+animation:
+  file: plate-counterbalance-squat
+  seconds: 4
+  angles:
+    knee: [10, 115]
+    hip: [5, 115]
+    hip_side: [5, 20]
+    ankle: [5, 30]
+    shoulder: [55, 75]
+    elbow: [50, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

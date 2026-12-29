@@ -1,0 +1,10 @@
+# Sentences that many movements share: $NAME = English | French. Called by $NAME in the steps.
+$BACK = Rest the barbell on your upper back, hands just outside your shoulders. | Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules.
+$FRONT = Rest the barbell on the front of your shoulders, elbows high. | Posez la barre sur l'avant des épaules, coudes hauts.
+$ZER = Hold the barbell in the bend of your elbows, close to your body. | Tenez la barre au creux des coudes, près du corps.
+$GOB = Hold one dumbbell upright against your chest, both hands under the top end. | Tenez un haltère à la verticale contre la poitrine, les deux mains sous la partie haute.
+$GOBK = Hold a kettlebell by its sides against your chest. | Tenez un kettlebell par les côtés, contre la poitrine.
+$DBS = Hold a dumbbell in each hand at your sides. | Tenez un haltère dans chaque main, le long du corps.
+$DBF = Hold a dumbbell in each hand at shoulder height. | Tenez un haltère dans chaque main à hauteur d'épaules.
+$KBS = Hold a kettlebell in each hand at your sides. | Tenez un kettlebell dans chaque main, le long du corps.
+$KBF = Hold a kettlebell in each hand at shoulder height, resting against your forearms. | Tenez un kettlebell dans chaque main à hauteur d'épaules, posé contre l'avant-bras.

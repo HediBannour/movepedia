@@ -1,0 +1,59 @@
+id: mv-1345
+slug: two-hands-hold-the-feet
+name: {en: Two Hands Hold the Feet, fr: Tenir les pieds des deux mains}
+aliases:
+  en: [Baduanjin Sixth Piece, Liang Shou Pan Zu]
+  fr: [Baduanjin 6]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility, recovery]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: calves, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall and raise both arms above your head.
+    - Lower your hands along the front of your body.
+    - Bend forward from your hips and slide your hands down your legs to your feet.
+    - Come up slowly, arms first. Bend your knees if your back or legs pull.
+  fr:
+    - Debout, bien droit, levez les deux bras au-dessus de la tête.
+    - Descendez les mains le long du corps.
+    - Penchez-vous à partir des hanches et glissez les mains le long des jambes jusqu'aux pieds.
+    - Remontez lentement, bras en premier. Pliez les genoux si le dos ou les jambes tirent.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: rushing-the-reps, form: tempo}
+  - {id: neck-stays-tense, form: neck}
+easier: []
+harder: []
+animation:
+  file: two-hands-hold-the-feet
+  seconds: 7.4
+  angles:
+    knee: [5, 20]
+    hip: [-5, 135]
+    shoulder: [15, 165]
+    elbow: [5, 115]
+    spine: [0, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

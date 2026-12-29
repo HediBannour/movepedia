@@ -1,0 +1,65 @@
+id: mv-1566
+slug: burpee-broad-jump
+name: {en: Burpee Broad Jump, fr: Burpee avec saut en longueur}
+aliases:
+  en: [Broad Jump Burpee, Burpee Long Jump]
+  fr: []
+pattern: locomotion
+position: standing
+level: advanced
+goals: [conditioning, power]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall, then squat down and put your hands on the floor. Add a push-up at the bottom if you wish.
+    - Jump or step your feet back into a push-up position.
+    - Bring your feet back under you.
+    - Swing your arms and jump forward as far as you can land safely.
+    - Land softly with bent knees and go straight into the next one.
+  fr:
+    - Debout, descendez en squat et posez les mains au sol. Ajoutez une pompe en bas si vous le souhaitez.
+    - Sautez ou reculez les pieds en position de pompe.
+    - Ramenez les pieds sous vous.
+    - Lancez les bras et sautez vers l'avant, aussi loin que vous pouvez atterrir proprement.
+    - Réceptionnez-vous en souplesse, genoux pliés, et enchaînez.
+breathing: sharp
+cautions: [impact, wrist]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: head-drops-forward, form: neck}
+  - {id: speed-without-control, form: tempo}
+easier: [burpee]
+harder: []
+animation:
+  file: burpee-broad-jump
+  seconds: 5
+  angles:
+    knee: [5, 155]
+    hip: [0, 175]
+    ankle: [-20, 60]
+    shoulder: [15, 125]
+    elbow: [5, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

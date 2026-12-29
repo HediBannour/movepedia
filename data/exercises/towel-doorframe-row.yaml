@@ -1,0 +1,59 @@
+id: mv-0421
+slug: towel-doorframe-row
+name: {en: Towel Doorframe Row, fr: Tirage à la serviette autour d'une porte}
+aliases:
+  en: [Doorway Row, Towel Row, Door Row, Towel Door Row]
+  fr: []
+pattern: horizontal_pull
+position: standing
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [towel, wall]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Pass a towel around a solid door post and hold both ends.
+    - Lean back with straight arms and a straight body.
+    - Pull your chest towards the post.
+    - Return slowly.
+  fr:
+    - Passez une serviette autour d'un montant de porte solide et tenez les deux bouts.
+    - Penchez-vous en arrière, bras tendus et corps droit.
+    - Tirez la poitrine vers le montant.
+    - Revenez lentement.
+breathing: lift
+cautions: [anchor]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: chest-stays-far-from-the-door, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: [suspension-row]
+animation:
+  file: towel-doorframe-row
+  seconds: 3.2
+  angles:
+    shoulder: [10, 50]
+    elbow: [20, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

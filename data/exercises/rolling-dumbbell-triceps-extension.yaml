@@ -1,0 +1,52 @@
+id: mv-1947
+slug: rolling-dumbbell-triceps-extension
+name: {en: Rolling Dumbbell Triceps Extension, fr: Extension roulée des triceps avec haltères}
+aliases:
+  en: [Rolling DB Triceps Extension, Rolling Tricep Extension]
+  fr: [Rolling triceps]
+pattern: elbow_extension
+position: supine
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [dumbbell, mat]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the floor with your knees bent, a dumbbell in each hand above your shoulders, palms facing each other.
+    - Bend your elbows and lower the weights beside your head.
+    - Let your upper arms roll back until the weights touch the floor behind you.
+    - Bring your elbows forward again and straighten your arms at the same time.
+  fr:
+    - Allongez-vous au sol, genoux pliés, un haltère dans chaque main au-dessus des épaules, paumes face à face.
+    - Pliez les coudes et descendez les charges de chaque côté de la tête.
+    - Laissez les bras rouler vers l'arrière jusqu'à poser les charges au sol derrière vous.
+    - Ramenez les coudes vers l'avant tout en tendant les bras.
+breathing: lower
+cautions: [elbow]
+mistakes:
+  - {id: elbows-spread-apart, form: flare}
+  - {id: rushing-the-reps, form: tempo}
+easier: [dumbbell-skullcrusher]
+harder: []
+animation:
+  file: rolling-dumbbell-triceps-extension
+  seconds: 4.2
+  angles:
+    shoulder: [95, 130]
+    elbow: [10, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

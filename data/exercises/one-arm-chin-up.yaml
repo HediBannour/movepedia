@@ -1,0 +1,56 @@
+id: mv-1997
+slug: one-arm-chin-up
+name: {en: One-Arm Chin-Up, fr: Traction à un bras}
+aliases:
+  en: [One-Arm Pull-Up, Single-Arm Chin-Up, OAC]
+  fr: [One arm chin-up]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: biceps, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: forearms, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hang from one hand with your palm facing you, the other arm free.
+    - Pull your shoulders down, away from your ears.
+    - Pull your chest towards your hand until your chin is above the bar. Your body may turn a little.
+    - Lower slowly until your arm is straight. Change arms.
+  fr:
+    - Suspendez-vous à une main, paume vers vous, l'autre bras libre.
+    - Abaissez les épaules, loin des oreilles.
+    - Tirez la poitrine vers la main jusqu'à passer le menton au-dessus de la barre. Le corps peut tourner un peu.
+    - Redescendez lentement jusqu'à tendre le bras. Changez de bras.
+breathing: lift
+cautions: [hard, hang, elbow]
+mistakes:
+  - {id: legs-kick-to-help, form: swing}
+  - {id: chin-stays-below-the-bar, form: half}
+easier: [chin-ups]
+harder: []
+animation:
+  file: one-arm-chin-up
+  seconds: 4.2
+  angles:
+    shoulder: [60, 155]
+    elbow: [25, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

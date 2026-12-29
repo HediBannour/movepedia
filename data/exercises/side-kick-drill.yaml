@@ -1,0 +1,58 @@
+id: mv-1686
+slug: side-kick-drill
+name: {en: Side Kick Drill, fr: "Battements sur le côté, dans l'eau"}
+aliases:
+  en: [Side Kicking Drill, Kick on the Side, Side Balance Drill]
+  fr: [Éducatif sur le côté]
+pattern: swim
+position: side
+level: intermediate
+goals: [conditioning, coordination]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your side in the water, lower arm stretched out in front, upper arm along your body.
+    - Rest your head on the lower arm, without lifting it.
+    - Kick with small, quick movements that start at the hips.
+    - Turn your face up to breathe. Change sides at the end of the length.
+  fr:
+    - Allongez-vous sur le côté dans l'eau, bras du dessous tendu devant, bras du dessus le long du corps.
+    - Laissez la tête reposer sur le bras du dessous, sans la relever.
+    - Battez par petits mouvements rapides qui partent des hanches.
+    - Tournez le visage vers le haut pour respirer. Changez de côté à la fin de la longueur.
+breathing: swim
+cautions: [water]
+mistakes:
+  - {id: kicking-from-the-knees, form: knees}
+  - {id: head-lifts-on-the-side, form: head}
+  - {id: body-rolls-onto-the-front, form: flat}
+easier: []
+harder: []
+animation:
+  file: side-kick-drill
+  seconds: 1.2
+  angles:
+    knee: [5, 25]
+    hip: [-15, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-1555
+slug: butt-kick-jump
+name: {en: Butt Kick Jump, fr: Saut talons-fesses}
+aliases:
+  en: [Butt Kicker Jump, Heel-to-Butt Jump, Jumping Butt Kicks]
+  fr: [Talons-fesses sauté]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, conditioning, warmup]
+practices: []
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart.
+    - Bend your knees a little and swing your arms back.
+    - Jump and bring both heels towards your buttocks, thighs pointing down.
+    - Land softly on your whole foot with bent knees.
+  fr:
+    - Debout, pieds à largeur de hanches.
+    - Pliez un peu les genoux et lancez les bras en arrière.
+    - Sautez et ramenez les deux talons vers les fesses, cuisses vers le bas.
+    - Réceptionnez-vous en souplesse, genoux pliés.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: torso-leans-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: butt-kick-jump
+  seconds: 1.4
+  angles:
+    knee: [20, 160]
+    hip: [0, 55]
+    ankle: [-50, 35]
+    shoulder: [15, 55]
+    elbow: [15, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

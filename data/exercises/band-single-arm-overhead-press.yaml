@@ -1,0 +1,57 @@
+id: mv-1893
+slug: band-single-arm-overhead-press
+name: {en: Band Single-Arm Overhead Press, fr: "Développé debout avec élastique, un bras"}
+aliases:
+  en: [Single-Arm Band Shoulder Press, One-Arm Band Overhead Press]
+  fr: []
+pattern: vertical_push
+position: standing
+level: beginner
+goals: [strength, balance]
+practices: []
+equipment: [band]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one end of a band and hold the other end in one hand at shoulder height, feet hip-width apart.
+    - Tighten your trunk so that you do not lean.
+    - Push your hand straight up until the arm is straight.
+    - Lower it slowly to your shoulder. Change arms after your set.
+  fr:
+    - Debout sur une extrémité de l'élastique, tenez l'autre dans une main à hauteur d'épaule, pieds à largeur de hanches.
+    - Serrez le ventre pour ne pas pencher.
+    - Poussez la main à la verticale jusqu'à tendre le bras.
+    - Redescendez lentement à l'épaule. Changez de bras après la série.
+breathing: lift
+cautions: [overhead, band]
+mistakes:
+  - {id: body-tilts-with-the-weight, form: side}
+  - {id: lower-back-arches, form: arch}
+  - {id: arm-stops-short, form: half}
+easier: []
+harder: []
+animation:
+  file: band-single-arm-overhead-press
+  seconds: 3.2
+  angles:
+    shoulder: [30, 170]
+    elbow: [25, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

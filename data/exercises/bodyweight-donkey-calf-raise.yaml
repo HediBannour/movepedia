@@ -1,0 +1,55 @@
+id: mv-0183
+slug: bodyweight-donkey-calf-raise
+name: {en: Bodyweight Donkey Calf Raise, fr: "Mollets, buste penché"}
+aliases:
+  en: [Donkey Calf Raise, Donkey Calf Raises, Bent-Over Calf Raise]
+  fr: [Donkey calf raise]
+pattern: ankle
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [bench, step]
+muscles:
+  - {id: calves, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Bend forward from the hips and rest your hands on a bench, the balls of your feet on a step.
+    - Keep your back flat and your legs almost straight.
+    - Let your heels sink, then rise high onto your toes.
+    - Lower slowly.
+  fr:
+    - Penchez-vous à partir des hanches et posez les mains sur un banc, avant des pieds sur une marche.
+    - Gardez le dos plat et les jambes presque tendues.
+    - Laissez descendre les talons, puis montez haut sur la pointe des pieds.
+    - Redescendez lentement.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: heels-rise-only-half-of-the-way, form: half}
+  - {id: body-rocks-forward, form: soft}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: bodyweight-donkey-calf-raise
+  seconds: 2.8
+  angles:
+    ankle: [-35, 20]
+    elbow: [60, 100]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

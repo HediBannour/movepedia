@@ -1,0 +1,62 @@
+id: mv-1078
+slug: b-skip
+name: {en: B-Skip, fr: Griffé sautillé}
+aliases:
+  en: []
+  fr: [B-skip]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [coordination, warmup]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Skip forward and lift one knee.
+    - Stretch the leg out in front of you.
+    - Pull the foot back down and under your hips, as if you scraped the ground.
+    - Change legs with each hop.
+  fr:
+    - Avancez en sautillant et levez un genou.
+    - Tendez la jambe devant vous.
+    - Ramenez le pied sous les hanches, comme pour griffer le sol.
+    - Changez de jambe à chaque sautillement.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: knees-stay-too-low, form: low}
+  - {id: torso-leans-back, form: back}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: steps-are-too-long}
+  - {id: rushing-the-steps}
+easier: [a-skip, b-march]
+harder: []
+animation:
+  file: b-skip
+  seconds: 1.2
+  angles:
+    knee: [10, 100]
+    hip: [25, 95]
+    ankle: [0, 20]
+    shoulder: [10, 65]
+    elbow: [80, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

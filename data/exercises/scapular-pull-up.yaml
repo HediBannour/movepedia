@@ -1,0 +1,54 @@
+id: mv-0454
+slug: scapular-pull-up
+name: {en: Scapular Pull-Up, fr: Traction des omoplates}
+aliases:
+  en: [Scapular Pull-Ups, Scapula Pull-Up, Shrug Pull-Up]
+  fr: []
+pattern: vertical_pull
+position: hanging
+level: beginner
+goals: [strength, warmup]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: traps, role: primary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms and let your shoulders rise.
+    - Without bending your elbows, pull your shoulder blades down.
+    - Your body rises a few centimetres.
+    - Let it sink again slowly.
+  fr:
+    - Suspendez-vous à la barre, bras tendus, épaules relâchées.
+    - Sans plier les coudes, abaissez les omoplates.
+    - Le corps monte de quelques centimètres.
+    - Relâchez lentement.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: head-pokes-forward, form: neck}
+  - {id: knees-pull-up, form: knees}
+easier: [dead-hang, active-hang]
+harder: [foot-assisted-pull-up]
+animation:
+  file: scapular-pull-up
+  seconds: 2.8
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

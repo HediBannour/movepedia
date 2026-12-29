@@ -1,0 +1,63 @@
+id: mv-1863
+slug: dive-bomber-push-up
+name: {en: Dive-Bomber Push-Up, fr: Pompe du bombardier en piqué}
+aliases:
+  en: [Dive Bomber, Dive Bomber Pushup]
+  fr: [Pompe dive bomber]
+pattern: horizontal_push
+position: plank
+level: advanced
+goals: [endurance, mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: lats, role: secondary}
+  - {id: core, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start with your hips high, hands and feet on the floor.
+    - Bend your elbows and glide your chest forward, close to the floor.
+    - Straighten your arms with your chest up and your hips low.
+    - Bend your elbows and glide back the same way, chest close to the floor, until your hips are high again.
+  fr:
+    - Commencez hanches hautes, mains et pieds au sol.
+    - Pliez les coudes et faites glisser la poitrine vers l'avant, près du sol.
+    - Tendez les bras, poitrine haute et hanches basses.
+    - Pliez les coudes et revenez par le même chemin, poitrine près du sol, jusqu'à relever les hanches.
+breathing: rhythm
+cautions: [shoulder, spine]
+mistakes:
+  - {id: back-moves-in-one-piece, form: back}
+  - {id: elbows-flare-out, form: flare}
+  - {id: rushing-the-reps, form: tempo}
+easier: [hindu-push-up]
+harder: []
+animation:
+  file: dive-bomber-push-up
+  seconds: 5.6
+  angles:
+    knee: [10, 35]
+    hip: [-35, 105]
+    hip_side: [5, 20]
+    ankle: [20, 45]
+    shoulder: [15, 150]
+    elbow: [5, 130]
+    spine: [5, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

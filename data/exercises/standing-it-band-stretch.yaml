@@ -1,0 +1,57 @@
+id: mv-1177
+slug: standing-it-band-stretch
+name: {en: Standing Outer Hip Stretch, fr: Étirement debout de l'extérieur de la hanche}
+aliases:
+  en: [IT Band Stretch, Crossed-Leg Side Stretch]
+  fr: [Étirement du côté de la cuisse]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [wall]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand beside a wall with one hand on it.
+    - Cross the leg closest to the wall behind the other.
+    - Push that hip towards the wall.
+    - Feel the outside of the hip stretch, then change sides.
+  fr:
+    - Debout à côté d'un mur, une main dessus.
+    - Croisez la jambe côté mur derrière l'autre.
+    - Poussez cette hanche vers le mur.
+    - Sentez l'extérieur de la hanche s'étirer, puis changez de côté.
+breathing: calm
+cautions: [balance]
+mistakes:
+  - {id: bending-forward-as-well, form: lean}
+  - {id: not-far-enough-hips, form: half}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: standing-it-band-stretch
+  seconds: 6.4
+  angles:
+    knee: [35, 50]
+    hip_side: [10, 25]
+    elbow: [5, 30]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

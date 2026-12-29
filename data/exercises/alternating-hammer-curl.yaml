@@ -1,0 +1,55 @@
+id: mv-0347
+slug: alternating-hammer-curl
+name: {en: Alternating Hammer Curl, fr: Flexion alternée en prise marteau}
+aliases:
+  en: [Alternating Dumbbell Hammer Curl, DB Alternating Hammer Curl, Alternate Dumbbell Hammer Curl]
+  fr: [Curl marteau alterné]
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: primary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your elbows close to your sides, a dumbbell in each hand, palms facing in.
+    - Bend one elbow and lift the weight towards your shoulder, palm still facing in.
+    - Keep your upper arm and trunk still.
+    - Lower slowly until your arm is straight, then lift the other one.
+  fr:
+    - Debout, coudes près du corps, un haltère dans chaque main, paumes vers l'intérieur.
+    - Pliez un coude et montez la charge vers l'épaule, paume toujours vers l'intérieur.
+    - Gardez le haut du bras et le buste immobiles.
+    - Redescendez lentement jusqu'à tendre le bras, puis montez l'autre.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: elbows-drift-forward, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+easier: []
+harder: []
+animation:
+  file: alternating-hammer-curl
+  seconds: 5.2
+  angles:
+    elbow: [10, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

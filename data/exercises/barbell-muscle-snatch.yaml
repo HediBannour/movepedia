@@ -1,0 +1,66 @@
+id: mv-0525
+slug: barbell-muscle-snatch
+name: {en: Barbell Muscle Snatch, fr: Arraché sans flexion}
+aliases:
+  en: [Muscle Snatch, Strict Muscle Snatch, BB Muscle Snatch]
+  fr: [Muscle snatch]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: traps, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start with a wide grip, the bar close to your legs, back flat.
+    - Stand up fast by straightening your hips, knees and ankles, the bar close to your body.
+    - "Keep your legs straight from then on: you do not drop under the bar."
+    - Turn your elbows under it and press it up until your arms are straight.
+  fr:
+    - Prise large, barre près des jambes, dos plat.
+    - Redressez-vous vite en tendant hanches, genoux et chevilles, la barre près du corps.
+    - "Gardez ensuite les jambes tendues : on ne passe pas sous la barre."
+    - Tournez les coudes dessous et poussez la barre jusqu'à tendre les bras.
+breathing: brace
+cautions: [heavy, technique, overhead]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: arms-pull-too-early, form: arms}
+easier: [snatch-pull]
+harder: [barbell-power-snatch]
+animation:
+  file: barbell-muscle-snatch
+  seconds: 5.4
+  angles:
+    knee: [5, 105]
+    hip: [-5, 150]
+    ankle: [-15, 20]
+    shoulder: [40, 145]
+    elbow: [5, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

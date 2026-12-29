@@ -1,0 +1,51 @@
+id: mv-0823
+slug: wheelchair-cross-body-shoulder-stretch
+name: {en: Wheelchair Cross-Body Shoulder Stretch, fr: "Étirement de l'épaule, bras croisé, en fauteuil"}
+aliases:
+  en: [Seated Posterior Shoulder Stretch]
+  fr: [Étirement de l'arrière de l'épaule]
+pattern: stretch
+position: seated
+level: beginner
+goals: [mobility, recovery]
+practices: []
+equipment: [wheelchair]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit tall and bring one arm across your chest.
+    - Hold it above the elbow with the other hand.
+    - Draw it gently towards you, shoulder low.
+    - Breathe and change sides.
+  fr:
+    - Tenez-vous bien droit et passez un bras devant la poitrine.
+    - Tenez-le au-dessus du coude avec l'autre main.
+    - Ramenez-le doucement vers vous, épaule basse.
+    - Respirez et changez de côté.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: torso-turns-as-well, form: rotate}
+easier: []
+harder: []
+animation:
+  file: wheelchair-cross-body-shoulder-stretch
+  seconds: 5.6
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: [sensitive]
+audience: [wheelchair]
+reviews: []
+translations: {fr: machine}

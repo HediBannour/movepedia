@@ -1,0 +1,46 @@
+id: mv-1227
+slug: short-foot
+name: {en: Short Foot, fr: Pied court}
+aliases:
+  en: [Foot Doming, Arch Lift]
+  fr: [Dôme du pied]
+pattern: balance
+position: seated
+level: beginner
+goals: [balance, posture]
+practices: []
+equipment: [chair]
+muscles:
+  - {id: calves, role: primary}
+  - {id: tibialis, role: primary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit with one bare foot flat on the floor.
+    - Pull the ball of the foot towards the heel without curling your toes.
+    - The arch rises a little.
+    - Hold for a few seconds and release. Change feet.
+  fr:
+    - Asseyez-vous, un pied nu à plat au sol.
+    - Rapprochez l'avant du pied du talon sans crisper les orteils.
+    - La voûte se creuse un peu.
+    - Tenez quelques secondes et relâchez. Changez de pied.
+breathing: hold
+cautions: [comfort]
+mistakes:
+  - {id: toes-curl}
+  - {id: foot-rolls-to-the-side}
+  - {id: holding-the-breath}
+easier: []
+harder: [single-leg-balance]
+animation: null
+sources:
+  - id: movepedia
+    for: [text, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

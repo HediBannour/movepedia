@@ -1,0 +1,53 @@
+id: mv-0767
+slug: seated-cactus-arms
+name: {en: Seated Cactus Arms, fr: "Bras en cactus, assis"}
+aliases:
+  en: [Seated Goalpost Arms, Chest Opener]
+  fr: [Ouverture de poitrine assise]
+pattern: mobility
+position: seated
+level: beginner
+goals: [posture, mobility]
+practices: [office]
+equipment: [chair]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: chest, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall and raise your arms with your elbows bent in front of you.
+    - Open your arms to the sides, elbows at shoulder height.
+    - Draw your shoulder blades together.
+    - Close again slowly.
+  fr:
+    - Asseyez-vous bien droit, bras levés devant vous, coudes pliés.
+    - Ouvrez les bras sur les côtés, coudes à hauteur d'épaules.
+    - Rapprochez les omoplates.
+    - Refermez lentement.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: lower-back-arches, form: arch}
+  - {id: elbows-drop, form: drop}
+easier: []
+harder: []
+animation:
+  file: seated-cactus-arms
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

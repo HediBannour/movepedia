@@ -1,0 +1,60 @@
+id: mv-1590
+slug: side-plank-tree-pose
+name: {en: Side Plank Tree Pose, fr: "Planche latérale, pied sur la cuisse"}
+aliases:
+  en: [Vasisthasana Tree Variation, Side Plank with Tree Leg, Vrksasana Side Plank]
+  fr: [Planche latérale de l'arbre]
+pattern: lateral_trunk
+position: support
+level: intermediate
+goals: [strength, balance, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: abductors, role: primary}
+  - {id: core, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Start in a plank on your hands.
+    - Turn onto one hand and the outside of one foot, feet stacked.
+    - Lift your hips and place the upper foot on the inside of the lower leg, above or below the knee.
+    - Open the upper knee, raise your arm and breathe. Change sides.
+  fr:
+    - Partez en planche sur les mains.
+    - Tournez-vous sur une main et le bord extérieur d'un pied, pieds empilés.
+    - Montez les hanches et posez le pied du dessus à l'intérieur de l'autre jambe, au-dessus ou en dessous du genou.
+    - Ouvrez le genou du dessus, levez le bras et respirez. Changez de côté.
+breathing: hold
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: not-far-enough-hips, form: half}
+easier: []
+harder: []
+animation:
+  file: side-plank-tree-pose
+  seconds: 6.4
+  angles:
+    knee: [10, 100]
+    hip: [5, 30]
+    hip_side: [0, 40]
+    ankle: [-25, -5]
+    shoulder: [5, 115]
+    elbow: [5, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,61 @@
+id: mv-0038
+slug: dumbbell-reverse-lunge
+name: {en: Dumbbell Reverse Lunge, fr: Fente arrière avec haltères}
+aliases:
+  en: [DB Reverse Lunge, Dumbbell Backward Lunge, Rear-Step Dumbbell Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart. Hold a dumbbell in each hand at your sides, palms facing in.
+    - Take a long step back and lower that knee towards the floor.
+    - Keep your weight on the front foot and your trunk upright.
+    - Push through the front heel and bring the back foot forward again. Change legs at each repetition.
+  fr:
+    - Debout, pieds à largeur de hanches. Tenez un haltère dans chaque main, le long du corps, paumes vers l'intérieur.
+    - Faites un grand pas en arrière et descendez ce genou vers le sol.
+    - Gardez le poids sur le pied avant et le buste droit.
+    - Poussez dans le talon avant et ramenez le pied arrière. Changez de jambe à chaque répétition.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [dumbbell-goblet-reverse-lunge]
+harder: [barbell-reverse-lunge]
+animation:
+  file: dumbbell-reverse-lunge
+  seconds: 5.6
+  angles:
+    knee: [10, 110]
+    hip: [-5, 90]
+    ankle: [10, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

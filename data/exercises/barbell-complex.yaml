@@ -1,0 +1,66 @@
+id: mv-0920
+slug: barbell-complex
+name: {en: Barbell Complex, fr: Enchaînement à la barre}
+aliases:
+  en: [Bear Complex, Barbell Flow]
+  fr: [Complexe à la barre]
+pattern: olympic
+position: standing
+level: advanced
+goals: [conditioning, endurance]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - "Choose a light bar and four or five movements: deadlift, row, clean, front squat, press."
+    - Do a few reps of the first one.
+    - Go straight on to the next without putting the bar down.
+    - Rest after the last movement, and stop when your technique fades.
+  fr:
+    - "Choisissez une barre légère et quatre ou cinq gestes : soulevé, tirage, épaulé, squat avant, développé."
+    - Faites quelques répétitions du premier.
+    - Enchaînez avec le suivant sans poser la barre.
+    - Reposez-vous après le dernier, et arrêtez quand la technique se dégrade.
+breathing: brace
+cautions: [hard, technique]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: lower-back-arches, form: arch}
+  - {id: speed-without-control, form: tempo}
+  - {id: load-drifts-away}
+easier: []
+harder: []
+animation:
+  file: barbell-complex
+  seconds: 14.5
+  angles:
+    knee: [5, 130]
+    hip: [-5, 140]
+    hip_side: [5, 20]
+    ankle: [-15, 50]
+    shoulder: [25, 160]
+    elbow: [20, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

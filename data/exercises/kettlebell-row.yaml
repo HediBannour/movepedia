@@ -1,0 +1,60 @@
+id: mv-0403
+slug: kettlebell-row
+name: {en: Kettlebell Row, fr: Tirage buste penché avec kettlebells}
+aliases:
+  en: [KB Row, Bent-Over Kettlebell Row, Double Kettlebell Row, Two-Kettlebell Bent-Over Row]
+  fr: [Rowing kettlebell]
+pattern: horizontal_pull
+position: standing
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a kettlebell in each hand and bend forward from the hips, back flat, knees slightly bent.
+    - Let your arms hang straight.
+    - Pull the weight towards your belly and squeeze your shoulder blades together.
+    - Lower slowly. Your trunk stays still.
+  fr:
+    - Tenez un kettlebell dans chaque main et penchez-vous à partir des hanches, dos plat, genoux légèrement pliés.
+    - Laissez pendre les bras tendus.
+    - Tirez la charge vers le ventre et serrez les omoplates.
+    - Redescendez lentement. Le buste ne bouge pas.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: body-jerks-up, form: swing}
+  - {id: elbows-stop-too-early, form: half}
+easier: []
+harder: []
+animation:
+  file: kettlebell-row
+  seconds: 3.2
+  angles:
+    shoulder: [40, 65]
+    elbow: [15, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

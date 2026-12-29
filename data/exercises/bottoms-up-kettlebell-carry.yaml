@@ -1,0 +1,59 @@
+id: mv-0966
+slug: bottoms-up-kettlebell-carry
+name: {en: Bottoms-Up Kettlebell Carry, fr: Marche kettlebell à l'envers}
+aliases:
+  en: [Bottoms-Up Walk]
+  fr: [Port bottoms-up]
+pattern: carry
+position: standing
+level: intermediate
+goals: [balance, strength]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: rotator_cuff, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Hold a light kettlebell upside down beside your shoulder.
+    - Keep your forearm vertical and your wrist straight.
+    - Walk slowly for a few metres.
+    - Put it down as soon as it starts to tip, then change hands.
+  fr:
+    - Tenez un kettlebell léger à l'envers, à côté de l'épaule.
+    - Gardez l'avant-bras vertical et le poignet droit.
+    - Marchez lentement sur quelques mètres.
+    - Posez-le dès qu'il commence à basculer, puis changez de main.
+breathing: hold
+cautions: [head]
+mistakes:
+  - {id: body-tips-to-one-side, form: side}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: wrist-bends-back}
+easier: []
+harder: []
+animation:
+  file: bottoms-up-kettlebell-carry
+  seconds: 2.8
+  angles:
+    knee: [15, 80]
+    hip: [5, 40]
+    ankle: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

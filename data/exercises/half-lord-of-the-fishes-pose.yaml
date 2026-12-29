@@ -1,0 +1,54 @@
+id: mv-0722
+slug: half-lord-of-the-fishes-pose
+name: {en: Half Lord of the Fishes Pose, fr: Torsion assise}
+aliases:
+  en: [Ardha Matsyendrasana, Seated Twist]
+  fr: [Ardha Matsyendrasana, Demi-pose du seigneur des poissons]
+pattern: rotation
+position: seated
+level: beginner
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit and place one foot on the outside of the other thigh.
+    - Put the hand of the bent-knee side on the floor behind you.
+    - Grow tall, then turn towards the raised knee.
+    - Turn a little more with each breath out. Change sides.
+  fr:
+    - Asseyez-vous et posez un pied à l'extérieur de l'autre cuisse.
+    - Placez la main du même côté au sol derrière vous.
+    - Grandissez-vous, puis tournez vers le genou levé.
+    - Tournez un peu plus à chaque expiration. Changez de côté.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: not-far-enough-torso, form: half}
+easier: [supine-spinal-twist]
+harder: []
+animation:
+  file: half-lord-of-the-fishes-pose
+  seconds: 6.4
+  angles:
+    shoulder: [60, 90]
+    elbow: [20, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

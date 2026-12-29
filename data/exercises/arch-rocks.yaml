@@ -1,0 +1,54 @@
+id: mv-0791
+slug: arch-rocks
+name: {en: Arch Rocks, fr: "Balancement en arc, sur le ventre"}
+aliases:
+  en: [Superman Rocks, Arch Body Rocks]
+  fr: [Bascule en arche]
+pattern: trunk_extension
+position: prone
+level: intermediate
+goals: [strength, coordination]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your stomach and lift your chest, arms and legs.
+    - Keep this curved shape and squeeze your buttocks.
+    - Rock gently from your chest to your thighs.
+    - Keep your neck long and your legs straight.
+  fr:
+    - Sur le ventre, décollez la poitrine, les bras et les jambes.
+    - Gardez cette courbe et serrez les fessiers.
+    - Basculez doucement de la poitrine aux cuisses.
+    - Gardez la nuque longue et les jambes tendues.
+breathing: rhythm
+cautions: [spine]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: head-is-thrown-back, form: neck}
+easier: [arch-hold]
+harder: []
+animation:
+  file: arch-rocks
+  seconds: 1.5
+  angles:
+    hip: [-15, 0]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

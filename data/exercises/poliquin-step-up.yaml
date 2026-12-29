@@ -1,0 +1,57 @@
+id: mv-1753
+slug: poliquin-step-up
+name: {en: Poliquin Step-Up, fr: Montée de marche Poliquin}
+aliases:
+  en: [VMO Step-Up, Heel-Elevated Step-Up, Slant Board Step-Up]
+  fr: [Step-up talon surélevé]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [step]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on a low step with one foot, its heel raised on a wedge. The other leg hangs beside the step, straight, a little forward.
+    - Bend the standing knee over your toes and lower the other heel towards the floor.
+    - Just touch the floor, without pushing from it.
+    - Straighten the standing knee slowly. Do all your repetitions, then change legs.
+  fr:
+    - Montez un pied sur une marche basse, talon surélevé par une cale. L'autre jambe pend à côté de la marche, tendue, un peu en avant.
+    - Pliez le genou d'appui au-dessus des orteils et descendez l'autre talon vers le sol.
+    - Effleurez le sol, sans pousser dessus.
+    - Tendez lentement le genou d'appui. Faites toutes vos répétitions, puis changez de jambe.
+breathing: lift
+cautions: [knee, balance]
+mistakes:
+  - {id: pushing-off-the-lower-foot, form: push}
+  - {id: knee-caves-in, form: knee}
+  - {id: chest-falls-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: poliquin-step-up
+  seconds: 3.6
+  angles:
+    knee: [20, 85]
+    hip: [5, 45]
+    ankle: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

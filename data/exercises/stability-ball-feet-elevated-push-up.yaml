@@ -1,0 +1,58 @@
+id: mv-0238
+slug: stability-ball-feet-elevated-push-up
+name: {en: Stability Ball Feet-Elevated Push-Up, fr: Pompe pieds sur ballon}
+aliases:
+  en: [Swiss Ball Feet-Elevated Push-Up, Stability Ball Decline Push-Up]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, muscle, endurance]
+practices: []
+equipment: [ball]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands on the floor, a little wider than your shoulders, and your feet on a large ball.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor.
+    - Push the floor away until your arms are straight.
+  fr:
+    - Posez les mains au sol, un peu plus écartées que les épaules, et les pieds sur un gros ballon.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol.
+    - Repoussez le sol jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: []
+harder: []
+animation:
+  file: stability-ball-feet-elevated-push-up
+  seconds: 3
+  angles:
+    shoulder: [45, 75]
+    elbow: [5, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-1964
+slug: seated-cable-rope-row
+name: {en: Seated Cable Rope Row, fr: "Tirage horizontal à la poulie, corde"}
+aliases:
+  en: [Rope Seated Row, Seated Rope Cable Row]
+  fr: [Rowing assis à la corde]
+pattern: horizontal_pull
+position: seated
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your feet on the supports and your knees slightly bent. Hold one end of the rope in each hand.
+    - Start with straight arms.
+    - Pull the rope towards your belly, separate your hands at the end and squeeze your shoulder blades together.
+    - Return slowly without rounding your back.
+  fr:
+    - Asseyez-vous droit, pieds sur les supports, genoux légèrement pliés. Tenez un bout de la corde dans chaque main.
+    - Partez bras tendus.
+    - Tirez la corde vers le ventre, écartez les mains à la fin et serrez les omoplates.
+    - Revenez lentement sans arrondir le dos.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: leaning-far-back, form: swing}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: seated-cable-rope-row
+  seconds: 3.2
+  angles:
+    shoulder: [15, 75]
+    elbow: [20, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

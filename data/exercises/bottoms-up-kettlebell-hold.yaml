@@ -1,0 +1,54 @@
+id: mv-1955
+slug: bottoms-up-kettlebell-hold
+name: {en: Bottoms-Up Kettlebell Hold, fr: "Kettlebell à l'envers, tenu à l'épaule"}
+aliases:
+  en: [Bottoms-Up Hold, Upside-Down Kettlebell Hold, Static Bottoms-Up Kettlebell]
+  fr: [Tenue bottoms-up]
+pattern: vertical_push
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: rotator_cuff, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Hold a light kettlebell upside down at your shoulder, its base towards the ceiling.
+    - Squeeze the handle hard and keep your wrist straight.
+    - Keep your forearm vertical and hold still.
+    - Lower the weight away from your face before your grip gets tired. Change arms.
+  fr:
+    - Tenez un kettlebell léger à l'envers à l'épaule, base vers le plafond.
+    - Serrez fort la poignée et gardez le poignet droit.
+    - Gardez l'avant-bras vertical et ne bougez plus.
+    - Redescendez la charge loin du visage avant que la main ne fatigue. Changez de bras.
+breathing: hold
+cautions: [head]
+mistakes:
+  - {id: wrist-bends-back, form: wrist}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: [bottoms-up-kettlebell-press]
+animation:
+  file: bottoms-up-kettlebell-hold
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1880
+slug: viking-press
+name: {en: Viking Press, fr: Développé viking}
+aliases:
+  en: [Strongman Viking Press, Lever Overhead Press]
+  fr: [Viking press]
+pattern: vertical_push
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: [strongman]
+equipment: [strongman]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand facing the lever, feet hip-width apart, and hold both handles at shoulder height, palms facing each other.
+    - Tighten your belly and buttocks.
+    - Push the handles up until your arms are straight.
+    - Lower them slowly to your shoulders.
+  fr:
+    - Debout face au levier, pieds à largeur de hanches, tenez les deux poignées à hauteur d'épaules, paumes face à face.
+    - Serrez le ventre et les fessiers.
+    - Poussez les poignées vers le haut jusqu'à tendre les bras.
+    - Redescendez-les lentement aux épaules.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [landmine-press]
+harder: []
+animation:
+  file: viking-press
+  seconds: 3.2
+  angles:
+    shoulder: [20, 150]
+    elbow: [10, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

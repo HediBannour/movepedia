@@ -1,0 +1,57 @@
+id: mv-1004
+slug: handstand-walk
+name: {en: Handstand Walk, fr: Marche sur les mains}
+aliases:
+  en: [Walking on Hands]
+  fr: [Marche en équilibre]
+pattern: balance
+position: support
+level: advanced
+goals: [balance, coordination, strength]
+practices: [calisthenics]
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: traps, role: primary}
+  - {id: triceps, role: primary}
+  - {id: core, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kick up to a handstand in a clear space.
+    - Lean slightly in the direction you want to go.
+    - Move one hand at a time with small steps.
+    - Turn to the side and step down when you lose balance.
+  fr:
+    - Montez en équilibre sur les mains dans un espace dégagé.
+    - Penchez-vous légèrement dans le sens de la marche.
+    - Avancez une main à la fois, à petits pas.
+    - Tournez de côté et redescendez quand l'équilibre part.
+breathing: hold
+cautions: [hard, wrist]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: elbows-bend, form: bent}
+  - {id: legs-come-apart, form: legs}
+easier: [handstand]
+harder: []
+animation:
+  file: handstand-walk
+  seconds: 1.5
+  angles:
+    hip: [-5, 10]
+    shoulder: [160, 175]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

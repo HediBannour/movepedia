@@ -1,0 +1,57 @@
+id: mv-1823
+slug: quadruped-straight-leg-raise
+name: {en: Quadruped Straight-Leg Raise, fr: Lever de jambe tendue à quatre pattes}
+aliases:
+  en: [Straight-Leg Donkey Kick, Quadruped Straight-Leg Hip Extension, All-Fours Leg Lift]
+  fr: []
+pattern: hinge
+position: quadruped
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel on all fours with your hands under your shoulders, one leg stretched out behind you, toes on the floor.
+    - Tighten your belly.
+    - Lift the straight leg from the hip until it is level with your trunk.
+    - Lower slowly without arching your back. Change sides.
+  fr:
+    - À quatre pattes, mains sous les épaules, une jambe tendue derrière vous, pointe du pied au sol.
+    - Serrez le ventre.
+    - Levez la jambe tendue à partir de la hanche jusqu'à l'axe du buste.
+    - Redescendez lentement sans creuser le dos. Changez de côté.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: hips-roll-open, form: turn}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: quadruped-straight-leg-raise
+  seconds: 2.8
+  angles:
+    knee: [5, 35]
+    hip: [-15, 30]
+    ankle: [-10, 10]
+    elbow: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-0275
+slug: standing-alternating-dumbbell-overhead-press
+name: {en: Standing Alternating Dumbbell Overhead Press, fr: Développé debout alterné avec haltères}
+aliases:
+  en: [Alternating Dumbbell Shoulder Press, Alternating DB Overhead Press, Alternate Arm Dumbbell Press, Standing Alternating Dumbbell Shoulder Press]
+  fr: []
+pattern: vertical_push
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart, a dumbbell in each hand at shoulder height.
+    - Tighten your belly and buttocks.
+    - Push one weight straight up until your arm is straight; the other one stays at your shoulder.
+    - Lower it slowly, then push with the other arm.
+  fr:
+    - Debout, pieds à largeur de hanches, un haltère dans chaque main à hauteur d'épaules.
+    - Serrez le ventre et les fessiers.
+    - Poussez une charge à la verticale jusqu'à tendre le bras ; l'autre reste à l'épaule.
+    - Redescendez-la lentement, puis poussez avec l'autre bras.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: weight-drifts-forward, form: front}
+easier: []
+harder: []
+animation:
+  file: standing-alternating-dumbbell-overhead-press
+  seconds: 5.4
+  angles:
+    shoulder: [30, 170]
+    elbow: [25, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

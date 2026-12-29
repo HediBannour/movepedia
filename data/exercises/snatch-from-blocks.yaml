@@ -1,0 +1,65 @@
+id: mv-0902
+slug: snatch-from-blocks
+name: {en: Snatch from Blocks, fr: Arraché depuis des plots}
+aliases:
+  en: [Block Snatch]
+  fr: [Arraché sur plots]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell, box]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: traps, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place the bar on blocks near knee height and take a wide grip.
+    - Set your back flat and your shoulders over the bar.
+    - Extend fast, then pull yourself under the bar.
+    - Catch it above your head with straight arms and stand up.
+  fr:
+    - Posez la barre sur des plots à hauteur de genoux et prenez une prise large.
+    - Dos plat, épaules au-dessus de la barre.
+    - Tendez-vous vite, puis glissez sous la barre.
+    - Recevez-la au-dessus de la tête, bras tendus, et redressez-vous.
+breathing: sharp
+cautions: [technique, overhead]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: [hang-snatch]
+harder: [barbell-snatch]
+animation:
+  file: snatch-from-blocks
+  seconds: 5.6
+  angles:
+    knee: [5, 130]
+    hip: [-5, 125]
+    hip_side: [5, 20]
+    ankle: [-20, 50]
+    shoulder: [40, 145]
+    elbow: [5, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

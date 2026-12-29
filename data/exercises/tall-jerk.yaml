@@ -1,0 +1,62 @@
+id: mv-1446
+slug: tall-jerk
+name: {en: Tall Jerk, fr: Jeté en fente sans élan}
+aliases:
+  en: [Tall Split Jerk, Jerk from the Tall Position]
+  fr: [Tall jerk]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold an empty or light bar at the height of your forehead, elbows under it, heels lifted.
+    - "Without dipping, drop into a split: one foot forward, the other back."
+    - As your feet land, push yourself under the bar and lock your arms.
+    - Bring the front foot back, then the back foot, and stand tall under the bar.
+  fr:
+    - Tenez une barre vide ou légère à hauteur du front, coudes dessous, talons décollés.
+    - "Sans plier les genoux pour prendre de l'élan, tombez en fente : un pied devant, l'autre derrière."
+    - Quand les pieds se posent, poussez-vous sous la barre et verrouillez les bras.
+    - Ramenez le pied avant, puis le pied arrière, et redressez-vous sous la barre.
+breathing: sharp
+cautions: [technique, overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: knees-cave-in, form: knees}
+  - {id: arms-do-not-lock-out, form: lock}
+easier: []
+harder: []
+animation:
+  file: tall-jerk
+  seconds: 4.9
+  angles:
+    knee: [5, 85]
+    hip: [-5, 65]
+    ankle: [-20, 40]
+    shoulder: [80, 160]
+    elbow: [25, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

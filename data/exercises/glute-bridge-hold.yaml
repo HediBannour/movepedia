@@ -1,0 +1,54 @@
+id: mv-1782
+slug: glute-bridge-hold
+name: {en: Glute Bridge Hold, fr: Pont fessier tenu}
+aliases:
+  en: [Isometric Glute Bridge, Static Glute Bridge]
+  fr: [Pont fessier isométrique]
+pattern: hinge
+position: supine
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet flat, close to your hips.
+    - Tuck your pelvis and tighten your belly.
+    - Push through your heels and lift your hips until your body is straight from knees to shoulders.
+    - Hold still, buttocks tight, and keep breathing. Then lower slowly.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds à plat près des hanches.
+    - Rentrez légèrement le bassin et serrez le ventre.
+    - Poussez dans les talons et montez les hanches jusqu'à aligner genoux, hanches et épaules.
+    - Tenez sans bouger, fessiers serrés, en respirant. Puis redescendez lentement.
+breathing: hold
+cautions: [comfort, hold]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: lower-back-arches, form: arch}
+  - {id: going-in-too-fast, form: tempo}
+easier: []
+harder: []
+animation:
+  file: glute-bridge-hold
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

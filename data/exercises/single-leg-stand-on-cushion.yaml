@@ -1,0 +1,58 @@
+id: mv-1221
+slug: single-leg-stand-on-cushion
+name: {en: One-Leg Stand on a Cushion, fr: Équilibre sur une jambe sur coussin}
+aliases:
+  en: [Foam Pad Balance, Unstable Single-Leg Stand]
+  fr: [Appui sur une jambe sur surface molle]
+pattern: balance
+position: standing
+level: intermediate
+goals: [balance]
+practices: []
+equipment: [balance_pad, support]
+muscles:
+  - {id: calves, role: primary}
+  - {id: tibialis, role: primary}
+  - {id: abductors, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Place a cushion near a wall.
+    - Stand on it with both feet first.
+    - Lift one foot and keep your standing knee soft.
+    - Hold, then step down and change legs.
+  fr:
+    - Placez un coussin près d'un mur.
+    - Montez d'abord dessus avec les deux pieds.
+    - Levez un pied, genou d'appui souple.
+    - Tenez, puis descendez et changez de jambe.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: hip-drops-to-the-side, form: hip}
+  - {id: eyes-go-to-the-floor, form: neck}
+  - {id: knees-stay-locked, form: stiff}
+  - {id: knee-caves-in}
+  - {id: body-tips-to-one-side}
+  - {id: holding-the-breath}
+easier: [single-leg-balance]
+harder: [single-leg-ball-toss, balance-dome-single-leg-stand]
+animation:
+  file: single-leg-stand-on-cushion
+  seconds: 3.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

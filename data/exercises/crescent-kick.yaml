@@ -1,0 +1,58 @@
+id: mv-1645
+slug: crescent-kick
+name: {en: Crescent Kick, fr: Coup de pied en croissant}
+aliases:
+  en: [Inside Crescent Kick, Outside-In Crescent Kick, Mikazuki Geri]
+  fr: [Mikazuki geri]
+pattern: balance
+position: standing
+level: intermediate
+goals: [coordination, mobility, balance]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: adductors, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in your guard.
+    - Swing the back leg out to the side and up, almost straight.
+    - Draw an arc in front of you, from the outside to the inside.
+    - Let the leg come down in front, then return to your guard. Practise with each leg.
+  fr:
+    - En garde.
+    - Lancez la jambe arrière sur le côté et vers le haut, presque tendue.
+    - Dessinez un arc devant vous, de l'extérieur vers l'intérieur.
+    - Laissez redescendre la jambe devant, puis revenez en garde. Entraînez-vous avec chaque jambe.
+breathing: sharp
+cautions: [strike, balance]
+mistakes:
+  - {id: body-falls-back, form: back}
+  - {id: hands-drop-from-the-face, form: guard}
+  - {id: leg-stays-low, form: half}
+easier: [front-kick]
+harder: []
+animation:
+  file: crescent-kick
+  seconds: 2.9
+  angles:
+    knee: [5, 55]
+    hip: [15, 90]
+    hip_side: [0, 25]
+    ankle: [-5, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

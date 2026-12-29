@@ -1,0 +1,56 @@
+id: mv-0861
+slug: hanging-oblique-knee-raise
+name: {en: Hanging Oblique Knee Raise, fr: "Relevé de genoux oblique, suspendu"}
+aliases:
+  en: [Hanging Twisting Knee Raise]
+  fr: [Relevé de genoux en rotation]
+pattern: trunk_flexion
+position: hanging
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from a bar with straight arms.
+    - Raise your knees and turn them to one side.
+    - Lower slowly without swinging.
+    - Change sides.
+  fr:
+    - Suspendez-vous à une barre, bras tendus.
+    - Montez les genoux en les tournant d'un côté.
+    - Redescendez lentement sans vous balancer.
+    - Changez de côté.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: body-swings, form: swing}
+  - {id: only-half-of-the-way-hips, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [hanging-knee-raises]
+harder: [hanging-leg-raise]
+animation:
+  file: hanging-oblique-knee-raise
+  seconds: 5.6
+  angles:
+    knee: [10, 110]
+    hip: [0, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,61 @@
+id: mv-0110
+slug: kickstand-dumbbell-romanian-deadlift
+name: {en: Kickstand Dumbbell Romanian Deadlift, fr: "Soulevé de terre roumain, appui décalé"}
+aliases:
+  en: [B-Stance Dumbbell RDL, Kickstand RDL, B-Stance Dumbbell Romanian Deadlift, Staggered-Stance Dumbbell RDL]
+  fr: [B-stance RDL]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with most of your weight on the front foot; the back foot only helps you balance on its toes. Hold a dumbbell in each hand in front of your thighs.
+    - Push your hips back with a flat back.
+    - Lower the weight along the front leg until the thigh stretches.
+    - Push the front foot into the floor and stand up. Change sides.
+  fr:
+    - Debout, presque tout le poids sur le pied avant ; l'autre, sur la pointe, sert seulement à l'équilibre. Tenez un haltère dans chaque main, devant les cuisses.
+    - Reculez les hanches, dos plat.
+    - Descendez la charge le long de la jambe avant jusqu'à l'étirement.
+    - Poussez sur le pied avant et redressez-vous. Changez de côté.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [kettlebell-romanian-deadlift]
+harder: [single-leg-dumbbell-romanian-deadlift]
+animation:
+  file: kickstand-dumbbell-romanian-deadlift
+  seconds: 4
+  angles:
+    knee: [40, 75]
+    hip: [5, 110]
+    shoulder: [20, 65]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

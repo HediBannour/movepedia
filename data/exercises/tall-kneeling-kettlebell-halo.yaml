@@ -1,0 +1,58 @@
+id: mv-1751
+slug: tall-kneeling-kettlebell-halo
+name: {en: Tall-Kneeling Kettlebell Halo, fr: "Cercle autour de la tête avec kettlebell, à genoux"}
+aliases:
+  en: [Kneeling Kettlebell Halo, Tall-Kneeling Halo]
+  fr: [Halo à genoux]
+pattern: mobility
+position: kneeling
+level: intermediate
+goals: [mobility, warmup, strength]
+practices: []
+equipment: [kettlebell, mat]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel with your knees hip-width apart, hips straight and buttocks tight. Hold the kettlebell by its sides, handle down.
+    - Move the weight slowly around your head, close to it.
+    - Keep your head still and do not arch your lower back.
+    - Come back to the front and change direction.
+  fr:
+    - À genoux, écartés à largeur de hanches, hanches tendues et fessiers contractés. Tenez le kettlebell par les côtés, anse vers le bas.
+    - Faites passer lentement la charge autour de la tête, tout près.
+    - Gardez la tête immobile et ne creusez pas le bas du dos.
+    - Revenez devant et changez de sens.
+breathing: rhythm
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: head-drops-forward, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: tall-kneeling-kettlebell-halo
+  seconds: 3.8
+  angles:
+    shoulder: [55, 165]
+    elbow: [35, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

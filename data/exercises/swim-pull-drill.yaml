@@ -1,0 +1,58 @@
+id: mv-0676
+slug: swim-pull-drill
+name: {en: Swim Pull Drill, fr: "Crawl, bras seuls"}
+aliases:
+  en: [Freestyle Pull Drill, Pull Buoy Drill, Catch Drill]
+  fr: [Pull buoy]
+pattern: swim
+position: prone
+level: intermediate
+goals: [conditioning, endurance]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie flat in the water, body long, eyes on the bottom. Hold a float between your thighs.
+    - Keep your hips near the surface.
+    - Pull the water back with your hand and forearm.
+    - Glide for a moment between strokes.
+  fr:
+    - Allongez-vous dans l'eau, corps long, regard vers le fond. Serrez un flotteur entre les cuisses.
+    - Gardez le bassin près de la surface.
+    - Tirez l'eau vers l'arrière avec la main et l'avant-bras.
+    - Laissez-vous glisser un instant entre les mouvements.
+breathing: swim
+cautions: [water]
+mistakes:
+  - {id: head-lifts-out-of-the-water, form: head}
+  - {id: legs-sink, form: sink}
+easier: [swim-kick-drill]
+harder: [freestyle-swim]
+animation:
+  file: swim-pull-drill
+  seconds: 2.1
+  angles:
+    shoulder: [15, 175]
+    elbow: [5, 80]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

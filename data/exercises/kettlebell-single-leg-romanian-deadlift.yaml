@@ -1,0 +1,61 @@
+id: mv-1774
+slug: kettlebell-single-leg-romanian-deadlift
+name: {en: Kettlebell Single-Leg Romanian Deadlift, fr: Soulevé de terre sur une jambe avec kettlebell}
+aliases:
+  en: [Single-Leg Kettlebell RDL, KB Single-Leg Romanian Deadlift, One-Leg Kettlebell Deadlift]
+  fr: []
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg with the knee slightly bent. Hold a kettlebell in the hand on the side of the free leg.
+    - Tip forward from the hip and let the free leg rise behind you.
+    - Keep your hips level and your back flat until you feel the thigh stretch.
+    - Push the hip forward and return to standing. Change sides.
+  fr:
+    - Debout sur une jambe, genou légèrement plié. Tenez un kettlebell dans la main du côté de la jambe libre.
+    - Basculez vers l'avant à partir de la hanche et laissez la jambe libre monter derrière vous.
+    - Gardez le bassin horizontal et le dos plat jusqu'à l'étirement de la cuisse.
+    - Poussez la hanche vers l'avant et redressez-vous. Changez de côté.
+breathing: brace
+cautions: [back, balance]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: head-is-thrown-back, form: neck}
+easier: []
+harder: []
+animation:
+  file: kettlebell-single-leg-romanian-deadlift
+  seconds: 4.4
+  angles:
+    knee: [15, 45]
+    hip: [5, 110]
+    shoulder: [20, 75]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

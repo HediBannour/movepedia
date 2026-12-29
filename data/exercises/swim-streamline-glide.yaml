@@ -1,0 +1,56 @@
+id: mv-1299
+slug: swim-streamline-glide
+name: {en: Streamline Glide, fr: Coulée}
+aliases:
+  en: [Push and Glide, Streamline Push-Off]
+  fr: [Poussée et glisse]
+pattern: swim
+position: prone
+level: beginner
+goals: [coordination, posture]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: core, role: primary}
+  - {id: lats, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your back to the pool wall.
+    - Stack your hands and squeeze your ears between your arms.
+    - Push off with both feet and glide face down, long and still.
+    - Stand up before you run out of air.
+  fr:
+    - Dos au mur du bassin.
+    - Superposez les mains et serrez les oreilles entre les bras.
+    - Poussez des deux pieds et glissez, visage dans l'eau, long et immobile.
+    - Relevez-vous avant de manquer d'air.
+breathing: swim
+cautions: [water]
+mistakes:
+  - {id: head-lifts-in-the-glide, form: head}
+  - {id: arms-apart, form: open}
+  - {id: legs-sink, form: sink}
+  - {id: body-bends-at-the-hips}
+easier: [back-float]
+harder: [swim-kick-drill]
+animation:
+  file: swim-streamline-glide
+  seconds: 3.2
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

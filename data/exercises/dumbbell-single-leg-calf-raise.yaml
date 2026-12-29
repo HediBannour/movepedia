@@ -1,0 +1,55 @@
+id: mv-0177
+slug: dumbbell-single-leg-calf-raise
+name: {en: Dumbbell Single-Leg Calf Raise, fr: "Montée sur pointe, une jambe, avec haltère"}
+aliases:
+  en: [Single-Leg Dumbbell Calf Raise, One-Leg Dumbbell Calf Raise, Unilateral Dumbbell Calf Raise, DB Single-Leg Calf Raise]
+  fr: []
+pattern: ankle
+position: standing
+level: beginner
+goals: [strength, muscle, balance]
+practices: []
+equipment: [dumbbell, step, support]
+muscles:
+  - {id: calves, role: primary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg with the ball of the foot on a step, and hold on to a support. Hold a dumbbell on the side of the working leg.
+    - Let the heel sink below the step.
+    - Rise as high as you can.
+    - Lower slowly. Change legs.
+  fr:
+    - Debout sur une jambe, avant du pied sur une marche, en vous tenant à un appui. Tenez un haltère du côté de la jambe qui travaille.
+    - Laissez descendre le talon sous la marche.
+    - Montez le plus haut possible.
+    - Redescendez lentement. Changez de jambe.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: heel-stays-low, form: half}
+  - {id: body-rocks-forward, form: soft}
+  - {id: rushing-the-reps, form: tempo}
+easier: [single-leg-standing-calf-raise]
+harder: []
+animation:
+  file: dumbbell-single-leg-calf-raise
+  seconds: 2.8
+  angles:
+    ankle: [-30, 25]
+    elbow: [60, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

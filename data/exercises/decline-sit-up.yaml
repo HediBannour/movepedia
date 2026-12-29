@@ -1,0 +1,57 @@
+id: mv-0483
+slug: decline-sit-up
+name: {en: Decline Sit-Up, fr: Redressement assis sur banc décliné}
+aliases:
+  en: [Decline Bench Sit-Up, Decline Board Sit-Up, Angled Sit-Up]
+  fr: []
+pattern: trunk_flexion
+position: supine
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [decline_bench]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock your feet on the declined bench and lie on your back with your knees bent.
+    - Curl up, first your head, then your shoulders and your back.
+    - Sit up tall.
+    - Roll back down slowly, one part after the other.
+  fr:
+    - Calez les pieds sur le banc décliné et allongez-vous sur le dos, genoux pliés.
+    - "Enroulez-vous : la tête, puis les épaules, puis le dos."
+    - Asseyez-vous bien droit.
+    - Redescendez lentement en déroulant.
+breathing: lift
+cautions: [neck, spine]
+mistakes:
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: only-half-of-the-way-torso, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [ghd-sit-up, weighted-decline-sit-up]
+animation:
+  file: decline-sit-up
+  seconds: 3.6
+  angles:
+    hip: [35, 105]
+    spine: [0, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

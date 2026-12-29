@@ -1,0 +1,63 @@
+id: mv-0922
+slug: tall-snatch
+name: {en: Tall Snatch, fr: Arraché départ debout}
+aliases:
+  en: [Tall Power Snatch]
+  fr: [Arraché sans élan]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, coordination]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: traps, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: quads, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with a light bar and a wide grip, bar against your hips.
+    - Shrug and drop under the bar without dipping first.
+    - Punch your arms straight overhead as you squat.
+    - Stand up with the bar over the middle of your feet.
+  fr:
+    - Debout, prise large, une barre légère contre les hanches.
+    - Haussez les épaules et passez sous la barre sans fléchir avant.
+    - Tendez vivement les bras au-dessus de la tête en descendant.
+    - Relevez-vous, barre au-dessus du milieu des pieds.
+breathing: sharp
+cautions: [technique, overhead]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+  - {id: arms-do-not-lock-out}
+easier: []
+harder: []
+animation:
+  file: tall-snatch
+  seconds: 4.5
+  angles:
+    knee: [5, 125]
+    hip: [-5, 95]
+    hip_side: [5, 20]
+    ankle: [-20, 50]
+    shoulder: [40, 145]
+    elbow: [5, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

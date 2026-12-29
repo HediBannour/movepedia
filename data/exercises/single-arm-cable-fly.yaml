@@ -1,0 +1,56 @@
+id: mv-0261
+slug: single-arm-cable-fly
+name: {en: Single-Arm Cable Fly, fr: "Écarté à la poulie, un bras"}
+aliases:
+  en: [One-Arm Cable Fly, Single-Arm Cable Chest Fly, Unilateral Cable Fly, One-Arm Standing Cable Fly]
+  fr: []
+pattern: chest_fly
+position: standing
+level: intermediate
+goals: [muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with one side to the pulley, one foot in front of the other, the handle in the near hand and the other hand on your hip.
+    - Bend your elbow a little and keep that bend.
+    - Bring your hand in front of your chest in a wide arc.
+    - Open slowly until you feel your chest stretch. Change arms after the set.
+  fr:
+    - Debout, de côté par rapport à la poulie, un pied devant l'autre, la poignée dans la main la plus proche, l'autre main sur la hanche.
+    - Pliez légèrement le coude et gardez cet angle.
+    - Ramenez la main devant la poitrine en un grand arc.
+    - Ouvrez lentement jusqu'à sentir la poitrine s'étirer. Changez de bras après la série.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: elbow-bends-into-a-press, form: bent}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: single-arm-cable-fly
+  seconds: 3.4
+  angles:
+    elbow: [15, 30]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

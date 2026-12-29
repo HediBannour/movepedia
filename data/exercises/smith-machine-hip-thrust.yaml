@@ -1,0 +1,57 @@
+id: mv-1141
+slug: smith-machine-hip-thrust
+name: {en: Smith Machine Hip Thrust, fr: Hip thrust à la barre guidée}
+aliases:
+  en: [Smith Machine Glute Bridge off Bench]
+  fr: [Relevé de bassin à la barre guidée]
+pattern: hinge
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [smith_machine, bench]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit against a bench with the padded bar across your hips.
+    - Unlock the bar and place your feet flat.
+    - Drive your hips up until your body is level.
+    - Lower slowly, chin tucked.
+  fr:
+    - Asseyez-vous contre un banc, la barre rembourrée sur les hanches.
+    - Déverrouillez la barre et posez les pieds à plat.
+    - Poussez les hanches jusqu'à l'horizontale.
+    - Redescendez lentement, menton rentré.
+breathing: lift
+cautions: [lowback]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: smith-machine-hip-thrust
+  seconds: 3.4
+  angles:
+    knee: [95, 110]
+    hip: [0, 75]
+    ankle: [-25, 0]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

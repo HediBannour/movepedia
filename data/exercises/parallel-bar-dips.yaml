@@ -1,0 +1,55 @@
+id: mv-0247
+slug: parallel-bar-dips
+name: {en: Parallel Bar Dips, fr: Dips aux barres parallèles}
+aliases:
+  en: [Dip, Dips]
+  fr: [Dips]
+pattern: vertical_push
+position: support
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [dip_bars]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold yourself up on the bars with straight arms, shoulders down.
+    - Lean forward a little and bend your elbows.
+    - Lower yourself until your upper arms are about level.
+    - Push up until your arms are straight.
+  fr:
+    - Tenez-vous sur les barres, bras tendus, épaules basses.
+    - Penchez-vous légèrement et pliez les coudes.
+    - Descendez jusqu'à ce que les bras soient à peu près horizontaux.
+    - Poussez jusqu'à tendre les bras.
+breathing: lower
+cautions: [shoulder]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-flare-out, form: flare}
+easier: [bench-dips, parallel-bar-support-hold, band-assisted-dips, machine-assisted-dips, scapular-dips]
+harder: [straight-bar-dip, ring-dip, weighted-dips]
+animation:
+  file: parallel-bar-dips
+  seconds: 3.2
+  angles:
+    shoulder: [15, 65]
+    elbow: [25, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,61 @@
+id: mv-1689
+slug: aqua-cross-country-ski
+name: {en: Aqua Cross-Country Ski, fr: Ski de fond dans l'eau}
+aliases:
+  en: [Water Cross-Country Ski, Pool Cross-Country Ski, Aquatic Ski]
+  fr: [Ski de fond en aquagym]
+pattern: swim
+position: standing
+level: beginner
+goals: [conditioning, endurance, coordination]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stay upright in water up to your shoulders, with a flotation belt if you cannot stand.
+    - Swing one leg forward and the other back, almost straight.
+    - Swing the opposite arm forward with each leg.
+    - Make big, smooth movements and keep your chest tall.
+  fr:
+    - Restez à la verticale, de l'eau jusqu'aux épaules, avec une ceinture de flottaison si vous n'avez pas pied.
+    - Envoyez une jambe vers l'avant et l'autre vers l'arrière, presque tendues.
+    - Accompagnez chaque jambe avec le bras opposé.
+    - Faites de grands mouvements fluides et gardez le buste droit.
+breathing: rhythm
+cautions: [water, cardio]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: torso-leans-forward, form: lean}
+  - {id: legs-open-too-little, form: small}
+easier: []
+harder: []
+animation:
+  file: aqua-cross-country-ski
+  seconds: 1.6
+  angles:
+    hip: [-25, 45]
+    hip_side: [0, 15]
+    shoulder: [10, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

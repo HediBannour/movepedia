@@ -1,0 +1,61 @@
+id: mv-0059
+slug: dumbbell-step-up-low
+name: {en: Dumbbell Step-Up (Low), fr: Montée sur marche basse avec haltères}
+aliases:
+  en: [Dumbbell Step-Up, Dumbbell Step Ups, DB Step-Up, Low Box Dumbbell Step-Up]
+  fr: [Step-up]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, balance, daily]
+practices: []
+equipment: [dumbbell, step]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in front of a firm, low box, about half as high as your knee, a dumbbell in each hand at your sides, palms facing in.
+    - Place one whole foot on the box.
+    - Push through that heel and stand up on the box; help as little as possible with the lower leg.
+    - Step down slowly and under control. Change legs after your set.
+  fr:
+    - Placez-vous devant une caisse basse et stable, à mi-hauteur du genou environ, un haltère dans chaque main le long du corps, paumes vers l'intérieur.
+    - Posez tout un pied sur la caisse.
+    - Poussez dans ce talon et montez sur la caisse, en aidant le moins possible avec l'autre jambe.
+    - Redescendez lentement, en contrôlant. Changez de jambe après la série.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: leaning-over-to-push-off, form: lean}
+  - {id: upper-back-slouches, form: slouch}
+easier: [bodyweight-step-up]
+harder: [dumbbell-step-up-high]
+animation:
+  file: dumbbell-step-up-low
+  seconds: 5.6
+  angles:
+    knee: [10, 100]
+    hip: [5, 95]
+    ankle: [10, 50]
+    shoulder: [10, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

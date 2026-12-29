@@ -1,0 +1,58 @@
+id: mv-1020
+slug: stability-ball-knee-tuck
+name: {en: Stability Ball Knee Tuck, fr: Genoux vers la poitrine sur ballon}
+aliases:
+  en: [Ball Tuck, Swiss Ball Knee Tuck]
+  fr: [Regroupé sur ballon]
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [ball]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Take a push-up position with your shins on a large ball.
+    - Pull your knees towards your chest and let the ball roll.
+    - Straighten your legs slowly.
+    - Keep your shoulders above your hands.
+  fr:
+    - En position de pompe, tibias sur un gros ballon.
+    - Ramenez les genoux vers la poitrine en faisant rouler le ballon.
+    - Tendez lentement les jambes.
+    - Gardez les épaules au-dessus des mains.
+breathing: lift
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-hips, form: half}
+  - {id: head-drops-forward, form: neck}
+  - {id: shoulders-sink-to-the-ears}
+  - {id: rushing-the-reps}
+easier: [stability-ball-crunch]
+harder: [stability-ball-pike]
+animation:
+  file: stability-ball-knee-tuck
+  seconds: 3.8
+  angles:
+    knee: [5, 125]
+    hip: [0, 130]
+    shoulder: [80, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

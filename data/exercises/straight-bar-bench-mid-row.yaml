@@ -1,0 +1,60 @@
+id: mv-0425
+slug: straight-bar-bench-mid-row
+name: {en: Straight-Bar Bench Mid Row, fr: "Tirage horizontal à la poulie, barre droite"}
+aliases:
+  en: []
+  fr: []
+pattern: horizontal_pull
+position: seated
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your feet on the supports and your knees slightly bent. Hold a straight bar with your palms down.
+    - Start with straight arms.
+    - Pull the handle towards your belly and squeeze your shoulder blades together.
+    - Return slowly without rounding your back.
+  fr:
+    - Asseyez-vous droit, pieds sur les appuis, genoux légèrement pliés. Tenez une barre droite, paumes vers le bas.
+    - Partez bras tendus.
+    - Tirez la poignée vers le ventre et serrez les omoplates.
+    - Revenez lentement sans arrondir le dos.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: leaning-far-back, form: swing}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: straight-bar-bench-mid-row
+  seconds: 3.2
+  angles:
+    shoulder: [20, 80]
+    elbow: [25, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

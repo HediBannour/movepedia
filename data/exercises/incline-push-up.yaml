@@ -1,0 +1,68 @@
+id: mv-0233
+slug: incline-push-up
+name: {en: Incline Push-Up, fr: Pompe mains surélevées}
+aliases:
+  en: [Incline Pushups, Elevated-Hands Push-Up, Push-Up on a Box]
+  fr: [Pompe inclinée]
+pattern: horizontal_push
+position: plank
+level: beginner
+goals: [strength, muscle, endurance]
+practices: []
+equipment: [bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands on a bench, a little wider than your shoulders, and walk your feet back. The higher the bench, the easier it gets.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor.
+    - Push the floor away until your arms are straight.
+  fr:
+    - Posez les mains sur un banc, un peu plus écartées que les épaules, et reculez les pieds. Plus le banc est haut, plus c'est facile.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol.
+    - Repoussez le sol jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [bodyweight-elevated-push-up, desk-push-up]
+harder: [bodyweight-knee-push-ups, push-up-to-down-dog, stability-ball-push-up]
+animation:
+  file: incline-push-up
+  seconds: 3
+  angles:
+    shoulder: [50, 75]
+    elbow: [5, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1519/JSC.0b013e31820c8587
+    authors: Ebben et al.
+    title: Kinetic analysis of several variations of push-ups
+    year: 2011
+    read: abstract
+    claim:
+      en: In 23 people, push-ups with the hands raised or on the knees put less load on the arms than all the others measured.
+      fr: Chez 23 personnes, les pompes mains surélevées ou sur les genoux chargeaient moins les bras que toutes les autres pompes mesurées.
+    passage: Push-ups with hands elevated and push-ups from the flexed knee position produced a lower GRF than all other push-up variations
+    level: observational
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

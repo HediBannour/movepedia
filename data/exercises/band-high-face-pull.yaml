@@ -1,0 +1,58 @@
+id: mv-0443
+slug: band-high-face-pull
+name: {en: Band High Face Pull, fr: Tirage vers le visage avec élastique}
+aliases:
+  en: [Band Face Pull, Banded Face Pull, High Band Face Pull, Band Rear Delt Face Pull]
+  fr: [Face pull élastique]
+pattern: rear_delt
+position: standing
+level: beginner
+goals: [posture, muscle, warmup]
+practices: []
+equipment: [band]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: traps, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the band at about face height, arms straight.
+    - Pull towards your face with your elbows high.
+    - Turn your hands back at the end and squeeze your shoulder blades.
+    - Return slowly.
+  fr:
+    - Tenez l'élastique à peu près à hauteur du visage, bras tendus.
+    - Tirez vers le visage, coudes hauts.
+    - Tournez les mains vers l'arrière à la fin et serrez les omoplates.
+    - Revenez lentement.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: elbows-drop, form: low}
+  - {id: leaning-back-to-pull, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: band-high-face-pull
+  seconds: 3.2
+  angles:
+    elbow: [20, 135]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

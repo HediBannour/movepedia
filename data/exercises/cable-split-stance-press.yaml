@@ -1,0 +1,60 @@
+id: mv-1120
+slug: cable-split-stance-press
+name: {en: Cable Split-Stance Press, fr: "Développé debout à la poulie, un pied devant"}
+aliases:
+  en: [Standing Two-Arm Cable Press]
+  fr: [Poussée debout à deux poulies]
+pattern: horizontal_push
+position: standing
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your back to two pulleys set at chest height, one foot well in front of the other.
+    - Hold the handles beside your chest.
+    - Push forward until your arms are straight.
+    - Come back slowly and keep your ribs down.
+  fr:
+    - Dos à deux poulies réglées à hauteur de poitrine, un pied nettement devant l'autre.
+    - Tenez les poignées près de la poitrine.
+    - Poussez vers l'avant jusqu'à tendre les bras.
+    - Revenez lentement, côtes basses.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-flare-out, form: flare}
+  - {id: shoulders-round-forward}
+  - {id: lower-back-arches}
+  - {id: torso-follows-the-push}
+easier: []
+harder: []
+animation:
+  file: cable-split-stance-press
+  seconds: 3.2
+  angles:
+    shoulder: [55, 85]
+    elbow: [25, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

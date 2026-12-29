@@ -1,0 +1,60 @@
+id: mv-1667
+slug: high-knee-carioca
+name: {en: High-Knee Carioca, fr: "Pas croisés, genou haut"}
+aliases:
+  en: [High-Knee Karaoke, High Knee Grapevine Run]
+  fr: [Carioca genou haut]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [coordination, warmup, mobility]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: abductors, role: primary}
+  - {id: adductors, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand sideways to your direction, knees soft.
+    - Cross one foot in front of the other and drive that knee up to hip height as you do it.
+    - Open, then cross the same foot low behind the other.
+    - Turn your hips, keep your shoulders still and stay on the front of your feet. Come back facing the same way.
+  fr:
+    - De profil par rapport à la direction, genoux souples.
+    - Croisez un pied devant l'autre en montant le genou à hauteur de hanche.
+    - Ouvrez, puis croisez le même pied derrière, au ras du sol.
+    - Tournez le bassin, épaules immobiles, et restez sur l'avant des pieds. Revenez en restant tourné du même côté.
+breathing: rhythm
+cautions: [space, impact]
+mistakes:
+  - {id: hips-do-not-turn, form: hips}
+  - {id: landing-on-the-whole-foot, form: heavy}
+  - {id: knees-stay-too-low, form: low}
+easier: [carioca]
+harder: []
+animation:
+  file: high-knee-carioca
+  seconds: 1.4
+  angles:
+    knee: [15, 140]
+    hip: [-10, 90]
+    hip_side: [0, 25]
+    ankle: [5, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

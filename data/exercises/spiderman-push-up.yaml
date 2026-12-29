@@ -1,0 +1,64 @@
+id: mv-0987
+slug: spiderman-push-up
+name: {en: Spiderman Push-Up, fr: Pompe araignée}
+aliases:
+  en: [Knee-to-Elbow Push-Up]
+  fr: [Pompe genou vers le coude]
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, coordination]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start in a push-up position.
+    - As you go down, bring one knee towards the elbow on the same side.
+    - Put the foot back as you push up.
+    - Change legs at each rep.
+  fr:
+    - Départ en position de pompe.
+    - En descendant, amenez un genou vers le coude du même côté.
+    - Reposez le pied en remontant.
+    - Changez de jambe à chaque répétition.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+  - {id: hips-rotate}
+  - {id: elbows-flare-out}
+easier: [push-up]
+harder: []
+animation:
+  file: spiderman-push-up
+  seconds: 5.4
+  angles:
+    knee: [5, 115]
+    hip: [0, 120]
+    hip_side: [0, 75]
+    ankle: [-10, 25]
+    shoulder: [45, 80]
+    elbow: [5, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,44 @@
+id: mv-1218
+slug: rib-breathing
+name: {en: Rib Breathing, fr: Respiration dans les côtes}
+aliases:
+  en: [Lateral Breathing, Pilates Breathing]
+  fr: [Respiration latérale]
+pattern: mobility
+position: seated
+level: beginner
+goals: [posture, recovery]
+practices: [breathing]
+equipment: [chair]
+muscles: []
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit tall and place your hands on the sides of your ribs.
+    - Breathe in and push your ribs out into your hands.
+    - Breathe out and feel them come together.
+    - Keep your shoulders low.
+  fr:
+    - Asseyez-vous bien droit et posez les mains sur les côtés des côtes.
+    - Inspirez en écartant les côtes contre les mains.
+    - Expirez et sentez-les se refermer.
+    - Gardez les épaules basses.
+breathing: calm
+cautions: [breath]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears}
+  - {id: forcing-the-breath}
+  - {id: upper-back-slouches}
+easier: []
+harder: []
+animation: null
+sources:
+  - id: movepedia
+    for: [text, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1499
+slug: kettlebell-pistol-squat
+name: {en: Kettlebell Pistol Squat, fr: Squat sur une jambe avec kettlebell}
+aliases:
+  en: [Goblet Pistol Squat, Weighted Pistol Squat]
+  fr: [Pistol squat lesté]
+pattern: squat
+position: standing
+level: advanced
+goals: [strength, balance, mobility]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg with the other leg stretched out in front of you. Hold a kettlebell against your chest with both hands.
+    - Sit down slowly, heel on the floor; the weight in front helps you to balance.
+    - Go as low as you control, then push through the whole foot to stand up.
+  fr:
+    - Debout sur une jambe, l'autre tendue devant vous. Tenez un kettlebell contre la poitrine à deux mains.
+    - Descendez lentement, talon au sol ; la charge devant vous aide à l'équilibre.
+    - Descendez aussi bas que vous contrôlez, puis poussez avec tout le pied pour remonter.
+breathing: lower
+cautions: [hard, balance]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: not-deep-enough, form: half}
+easier: [pistol-squat]
+harder: []
+animation:
+  file: kettlebell-pistol-squat
+  seconds: 4.4
+  angles:
+    knee: [10, 120]
+    hip: [5, 125]
+    ankle: [10, 40]
+    shoulder: [30, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

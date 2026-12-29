@@ -1,0 +1,56 @@
+id: mv-0199
+slug: smith-machine-decline-bench-press
+name: {en: Smith Machine Decline Bench Press, fr: Développé décliné à la barre guidée}
+aliases:
+  en: [Smith Decline Bench, Smith Machine Decline Press, Guided Decline Bench Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [smith_machine, decline_bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock your legs and lie on the declined bench with your shoulder blades pulled together. Grip the guided bar and unlock it.
+    - Lift the bar out and bring it above your shoulders, arms straight.
+    - Lower it slowly to the middle of your chest, elbows at about 45 to 70 degrees from your sides.
+    - Push it back up until your arms are straight.
+  fr:
+    - Calez les jambes et allongez-vous sur le banc décliné, omoplates serrées. Saisissez la barre guidée et déverrouillez-la.
+    - Décrochez la barre et amenez-la au-dessus des épaules, bras tendus.
+    - Descendez-la lentement au milieu de la poitrine, coudes écartés du corps d'environ 45 à 70 degrés.
+    - Repoussez-la jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench, machine]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: []
+harder: []
+animation:
+  file: smith-machine-decline-bench-press
+  seconds: 3.6
+  angles:
+    shoulder: [55, 75]
+    elbow: [15, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

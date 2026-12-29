@@ -1,0 +1,62 @@
+id: mv-1415
+slug: football-instep-kick
+name: {en: Football Instep Kick, fr: Frappe du cou-de-pied au football}
+aliases:
+  en: [Soccer Kick, Soccer Instep Kick, Laces Shot, Instep Drive]
+  fr: [Tir au football, Frappe de balle au pied]
+pattern: balance
+position: standing
+level: intermediate
+goals: [power, coordination, balance]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: core, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Come towards the ball at a slight angle.
+    - Put your standing foot beside the ball, knee soft, and open the opposite arm for balance.
+    - Swing the kicking leg from the hip, toes pointing down, ankle firm.
+    - Hit the middle of the ball with your laces and let the leg swing through.
+  fr:
+    - Approchez du ballon légèrement en biais.
+    - Posez le pied d'appui à côté du ballon, genou souple, et ouvrez le bras opposé pour l'équilibre.
+    - Lancez la jambe de frappe depuis la hanche, orteils vers le bas, cheville ferme.
+    - Frappez le milieu du ballon avec le dessus du pied et laissez la jambe continuer.
+breathing: sharp
+cautions: [gesture, space]
+mistakes:
+  - {id: leaning-back-when-kicking, form: lean}
+  - {id: foot-is-loose, form: toe}
+  - {id: standing-foot-too-far-behind, form: far}
+easier: []
+harder: []
+animation:
+  file: football-instep-kick
+  seconds: 3
+  angles:
+    knee: [10, 95]
+    hip: [-30, 90]
+    hip_side: [0, 25]
+    ankle: [-45, 25]
+    shoulder: [15, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

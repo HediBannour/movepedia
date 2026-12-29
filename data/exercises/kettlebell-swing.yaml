@@ -1,0 +1,73 @@
+id: mv-0125
+slug: kettlebell-swing
+name: {en: Kettlebell Swing, fr: Balancé de kettlebell}
+aliases:
+  en: [KB Swing, Two-Hand Kettlebell Swing, Russian Kettlebell Swing]
+  fr: [Swing russe, Swing kettlebell]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: forearms, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet a little wider than your shoulders, the kettlebell in front of you.
+    - Push your hips back and swing the bell back between your legs, back flat.
+    - Snap your hips forward; the bell floats up to chest height on its own.
+    - Let it fall back and go straight into the next swing.
+  fr:
+    - Debout, pieds un peu plus écartés que les épaules, kettlebell devant vous.
+    - Reculez les hanches et lancez la charge entre les jambes, dos plat.
+    - Poussez vivement les hanches vers l'avant ; la charge monte d'elle-même à hauteur de poitrine.
+    - Laissez-la redescendre et enchaînez.
+breathing: sharp
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: head-is-thrown-back, form: neck}
+easier: [kettlebell-sumo-deadlift]
+harder: [one-arm-kettlebell-swing, overhead-kettlebell-swing, double-kettlebell-swing]
+animation:
+  file: kettlebell-swing
+  seconds: 2
+  angles:
+    knee: [5, 55]
+    hip: [0, 105]
+    ankle: [-5, 10]
+    shoulder: [30, 75]
+    elbow: [20, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1519/JSC.0b013e31825c2c9b
+    authors: Lake and Lauder
+    title: Kettlebell swing training improves maximal and explosive strength
+    year: 2012
+    read: abstract
+    claim:
+      en: In 21 men, six weeks at two sessions a week improved both strength in the squat and jump height.
+      fr: Chez 21 hommes, six semaines à deux séances par semaine ont amélioré la force au squat et la hauteur de saut.
+    passage: 6 weeks of biweekly KB training provides a stimulus that is sufficient to increase both maximum and explosive strength
+    level: trial
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,60 @@
+id: mv-0657
+slug: cycling-warmup
+name: {en: Cycling Warmup, fr: Échauffement à vélo}
+aliases:
+  en: [Easy Spin Warm-Up, Bike Warmup, Warm-Up Ride]
+  fr: []
+pattern: locomotion
+position: seated
+level: beginner
+goals: [conditioning, endurance]
+practices: []
+equipment: [bike]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - "Set the saddle at hip height: your knee stays slightly bent at the bottom. Pedal easily for 5 to 10 minutes and add resistance little by little."
+    - Keep your knees in line with your feet.
+    - Push down and pull through evenly.
+    - Keep your trunk still and your shoulders relaxed.
+  fr:
+    - "Réglez la selle à hauteur de hanche : le genou reste légèrement plié en bas. Pédalez facilement 5 à 10 minutes et augmentez peu à peu la résistance."
+    - Gardez les genoux dans l'axe des pieds.
+    - Poussez et tirez de façon régulière.
+    - Gardez le buste stable et les épaules relâchées.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: knees-point-outwards, form: knees}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: [steady-state-ride]
+animation:
+  file: cycling-warmup
+  seconds: 0.9
+  angles:
+    knee: [30, 120]
+    hip: [60, 115]
+    ankle: [0, 25]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

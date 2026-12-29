@@ -1,0 +1,55 @@
+id: mv-2046
+slug: hanging-windshield-wipers
+name: {en: Hanging Windshield Wipers, fr: Essuie-glaces suspendu}
+aliases:
+  en: [Windshield Wipers, Hanging Wipers, Bar Windshield Wipers]
+  fr: [Essuie-glaces à la barre]
+pattern: rotation
+position: hanging
+level: advanced
+goals: [strength]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from a bar, lean back and lift your legs until your feet are close to the bar.
+    - Lower both legs to one side with control.
+    - Keep your arms straight and your shoulders as still as you can.
+    - Bring your legs back to the middle and go to the other side.
+  fr:
+    - Suspendez-vous à une barre, penchez-vous en arrière et montez les jambes jusqu'à amener les pieds près de la barre.
+    - Descendez les deux jambes d'un côté, avec contrôle.
+    - Gardez les bras tendus et les épaules aussi immobiles que possible.
+    - Ramenez les jambes au milieu et allez de l'autre côté.
+breathing: lift
+cautions: [hard, hang]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: legs-barely-go-to-the-side, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [lying-windshield-wipers]
+harder: []
+animation:
+  file: hanging-windshield-wipers
+  seconds: 4.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

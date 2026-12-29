@@ -1,0 +1,121 @@
+# Lunges, split squats and step-ups that differ from a page by the load, the stance or one more gesture.
+@barbell-step-up|bodyweight-step-up|L=i eq=barbell,box >|Montée sur caisse à la barre|Barbell Box Step-Up, BB Step-Up, Back-Rack Step-Up|Step-up à la barre
+1>$BACK
+1>$BACK
+@goblet-step-up|bodyweight-step-up|eq=dumbbell,box >|Montée sur caisse, haltère contre la poitrine|Dumbbell Goblet Step-Up, Goblet Box Step-Up|Step-up gobelet
+1>$GOB
+1>$GOB
+@kettlebell-step-up|bodyweight-step-up|eq=kettlebell,box >|Montée sur caisse avec kettlebells|KB Step-Up, Double Kettlebell Step-Up|Step-up kettlebell
+1>$KBS
+1>$KBS
+@dumbbell-step-up-with-knee-drive|step-up-with-knee-drive|L=i eq=dumbbell,box >|Montée sur caisse avec haltères, genou levé|DB Step-Up with Knee Drive, Dumbbell High-Knee Step-Up|
+1>$DBS
+1>$DBS
+@lateral-step-up|bodyweight-step-up|L=b|Montée latérale sur caisse|Side Step-Up, Lateral Box Step-Up|Step-up latéral
+1=Stand beside a firm box, one side towards it. | 2=Step sideways and place the whole near foot on the box. | 4=Step down sideways, slowly and under control.
+1=Debout à côté d'une caisse stable, de profil par rapport à elle. | 2=Faites un pas de côté et posez tout le pied le plus proche sur la caisse. | 4=Redescendez de côté, lentement, en contrôlant.
+@dumbbell-lateral-step-up|lateral-step-up|L=i eq=dumbbell,box >|Montée latérale sur caisse avec haltères|DB Lateral Step-Up, Dumbbell Side Step-Up, Weighted Lateral Step-Up|
+1+$DBS
+1+$DBS
+@bodyweight-split-squat|dumbbell-goblet-split-squat|eq=none +common <|Squat en fente|Split Squat, Static Lunge, Stationary Lunge|Fente statique, Split squat
+1>Put your hands on your hips.
+1>Posez les mains sur les hanches.
+@dumbbell-split-squat|bodyweight-split-squat|eq=dumbbell >|Squat en fente avec haltères|DB Split Squat, Dumbbell Static Lunge, Dumbbell Stationary Lunge|Split squat haltères
+1>$DBS
+1>$DBS
+@kettlebell-front-rack-split-squat|bodyweight-split-squat|L=i eq=kettlebell >|Squat en fente, kettlebells aux épaules|KB Front-Rack Split Squat, Double Kettlebell Split Squat|
+1>$KBF | 3+Do not let the weights pull your chest down.
+1>$KBF | 3+Ne laissez pas les charges tirer la poitrine vers le bas.
+@barbell-front-rack-split-squat|barbell-split-squat|>|Squat en fente, barre devant|Barbell Front Split Squat, Front-Loaded Split Squat|
+1>$FRONT
+1>$FRONT
+@zercher-split-squat|barbell-split-squat||Squat en fente Zercher|Barbell Zercher Split Squat|Split squat Zercher
+1>$ZER
+1>$ZER
+@suitcase-split-squat|bodyweight-split-squat|L=i goals=strength,balance eq=dumbbell >|Squat en fente, un seul haltère|Single-Dumbbell Split Squat, Offset Split Squat, Contralateral Split Squat|
+1>Hold one dumbbell at your side, on the side of the back leg, and rest the other hand on your hip. | 3+Do not lean towards the weight.
+1>Tenez un seul haltère le long du corps, du côté de la jambe arrière, l'autre main sur la hanche. | 3+Ne penchez pas du côté de la charge.
+@band-split-squat|bodyweight-split-squat|eq=band ca=balance,band >|Squat en fente avec élastique|Banded Split Squat, Resistance Band Split Squat|Split squat élastique
+1>Stand on the middle of a band with your front foot and hold its ends at shoulder height.
+1>Placez le milieu d'un élastique sous le pied avant et tenez ses extrémités à hauteur d'épaules.
+@cable-split-squat|bodyweight-split-squat|eq=cable >|Squat en fente à la poulie|Cable Static Lunge, Low-Pulley Split Squat|Split squat à la poulie
+1>Face a low pulley and hold the handle against your chest with both hands. | 3+Do not let the cable pull you forward.
+1>Face à une poulie basse, tenez la poignée contre la poitrine à deux mains. | 3+Ne laissez pas le câble vous tirer vers l'avant.
+@barbell-front-foot-elevated-split-squat|barbell-split-squat|eq=barbell,step >|Squat en fente à la barre, pied avant surélevé|Barbell FFE Split Squat, BB Front-Foot-Elevated Split Squat|
+1+Place your front foot on a low step to go deeper.
+1+Posez le pied avant sur une marche basse pour descendre plus bas.
+@kettlebell-bulgarian-split-squat|bulgarian-split-squat|eq=kettlebell,bench >|Squat bulgare avec kettlebells|KB Bulgarian Split Squat, Kettlebell Rear-Foot-Elevated Split Squat|
+1+$KBS
+1+$KBS
+@front-rack-bulgarian-split-squat|barbell-bulgarian-split-squat|L=a >|Squat bulgare, barre devant|Barbell Front-Rack Bulgarian Split Squat, Front-Loaded Bulgarian Split Squat|
+1>$FRONT
+1>$FRONT
+@bulgarian-split-squat-hold|bulgarian-split-squat|goals=strength,endurance br=hold ca=hold +time|Squat bulgare tenu|Isometric Bulgarian Split Squat, Rear-Foot-Elevated Split Squat Hold|Squat bulgare isométrique
+4=Hold still with your trunk upright, then push through the front foot to stand up. Change sides.
+4=Tenez sans bouger, buste droit, puis poussez sur le pied avant pour remonter. Changez de côté.
+@deficit-bulgarian-split-squat|bulgarian-split-squat|L=a eq=dumbbell,bench,plate >|Squat bulgare, pied avant surélevé|Bulgarian Split Squat with Elevated Front Foot, Double-Elevated Split Squat|
+1=Stand a long step in front of a bench with your front foot on a low plate, and rest the top of your back foot on the bench. $DBS | 2=Lower your hips straight down, a little deeper than you could from the floor.
+1=Placez-vous à un grand pas devant un banc, pied avant sur un disque posé à plat, et posez le dessus du pied arrière sur le banc. $DBS | 2=Descendez les hanches à la verticale, un peu plus bas que depuis le sol.
+@dumbbell-front-rack-lunge|forward-lunge|L=i eq=dumbbell >|Fente avant, haltères aux épaules|Front-Rack Dumbbell Lunge, DB Front-Rack Lunge|
+1>$DBF
+1>$DBF
+@dumbbell-overhead-lunge|forward-lunge|L=a goals=strength,balance eq=dumbbell ca=overhead,balance >|Fente avant, haltères au-dessus de la tête|DB Overhead Lunge, Overhead Dumbbell Lunge|
+1>Hold a dumbbell in each hand above your shoulders, arms straight. | 3+Do not let your lower back arch.
+1>Tenez un haltère dans chaque main au-dessus des épaules, bras tendus. | 3+Ne laissez pas le bas du dos se cambrer.
+@kettlebell-front-rack-reverse-lunge|barbell-reverse-lunge|eq=kettlebell|Fente arrière, kettlebells aux épaules|KB Front-Rack Reverse Lunge, Double Kettlebell Reverse Lunge|
+1>$KBF
+1>$KBF
+@barbell-front-rack-reverse-lunge|barbell-reverse-lunge|>|Fente arrière, barre devant|Front-Rack Reverse Lunge, Front-Loaded Reverse Lunge|
+1>$FRONT
+1>$FRONT
+@zercher-reverse-lunge|barbell-reverse-lunge||Fente arrière Zercher|Barbell Zercher Reverse Lunge|
+1>$ZER
+1>$ZER
+@kettlebell-goblet-reverse-lunge|dumbbell-goblet-reverse-lunge|eq=kettlebell|Fente arrière, kettlebell contre la poitrine|KB Goblet Reverse Lunge, Kettlebell Reverse Lunge|
+1>$GOBK
+1>$GOBK
+@dumbbell-suitcase-reverse-lunge|dumbbell-reverse-lunge|goals=strength,balance|Fente arrière, un seul haltère|Single-Dumbbell Reverse Lunge, Offset Reverse Lunge|
+1>Hold one dumbbell at your side, on the side of the leg that steps back, and rest the other hand on your hip. | 3+Do not lean towards the weight.
+1>Tenez un seul haltère le long du corps, du côté de la jambe qui recule, l'autre main sur la hanche. | 3+Ne penchez pas du côté de la charge.
+@barbell-curtsy-lunge|kettlebell-alternating-curtsy-lunge|eq=barbell >|Fente croisée à la barre|BB Curtsy Lunge, Barbell Crossover Lunge|
+1>$BACK
+1>$BACK
+@dumbbell-curtsy-lunge|kettlebell-alternating-curtsy-lunge|eq=dumbbell|Fente croisée avec haltères|DB Curtsy Lunge, Dumbbell Crossover Lunge|
+1>$DBS
+1>$DBS
+@barbell-deficit-reverse-lunge|bodyweight-deficit-reverse-lunge|L=a eq=barbell,step >|Fente arrière sur marche à la barre|BB Deficit Reverse Lunge, Barbell Elevated Reverse Lunge|
+1+$BACK
+1+$BACK
+@dumbbell-deficit-reverse-lunge|bodyweight-deficit-reverse-lunge|eq=dumbbell,step >|Fente arrière sur marche avec haltères|DB Deficit Reverse Lunge, Dumbbell Elevated Reverse Lunge|
+1+$DBS
+1+$DBS
+@reverse-lunge-with-knee-drive|bodyweight-reverse-lunge|L=i goals=strength,power,balance >|Fente arrière, genou levé|Reverse Lunge to Knee Drive, Reverse Lunge to High Knee|
+4=Push through the front heel, stand up and lift the back knee to hip height in one movement.
+4=Poussez dans le talon avant, redressez-vous et levez le genou arrière à hauteur de hanche d'un seul geste.
+@dumbbell-reverse-lunge-with-knee-drive|reverse-lunge-with-knee-drive|eq=dumbbell >|Fente arrière avec haltères, genou levé|DB Reverse Lunge with Knee Drive, Dumbbell Reverse Lunge to High Knee|
+1+$DBS
+1+$DBS
+@reverse-lunge-with-twist|bodyweight-reverse-lunge|L=i goals=strength,mobility,balance eq=medicine_ball >|Fente arrière avec rotation|Reverse Lunge with Rotation, Medicine Ball Reverse Lunge Twist|
+1+Hold a medicine ball in front of your chest, elbows bent. | +3=At the bottom, turn your chest towards the front leg, hips still, then come back to the middle.
+1+Tenez un médecine-ball devant la poitrine, coudes fléchis. | +3=En bas, tournez la poitrine vers la jambe avant, bassin immobile, puis revenez au centre.
+@reverse-lunge-with-overhead-reach|bodyweight-reverse-lunge|goals=strength,mobility,balance >|Fente arrière, bras levés|Reverse Lunge with Reach, Overhead Reach Reverse Lunge|
++3=At the bottom, reach both arms overhead without arching your lower back. | 4=Lower your arms, push through the front heel and bring the back foot forward again.
++3=En bas, levez les deux bras au-dessus de la tête sans cambrer le bas du dos. | 4=Baissez les bras, poussez dans le talon avant et ramenez le pied arrière.
+@lunge-with-biceps-curl|forward-lunge|L=i goals=strength,muscle,balance eq=dumbbell >|Fente avant avec flexion des bras|Dumbbell Lunge with Curl, Lunge Curl, Forward Lunge with Biceps Curl|
+1>$DBS | +3=At the bottom, curl both dumbbells to your shoulders, then lower them again.
+1>$DBS | +3=En bas, montez les deux haltères vers les épaules en pliant les coudes, puis redescendez-les.
+@dumbbell-suitcase-lateral-lunge|dumbbell-lateral-lunge||Fente latérale, haltères le long du corps|DB Suitcase Side Lunge, Two-Dumbbell Lateral Lunge|
+1>$DBS | 2+The dumbbells pass on either side of the bent knee.
+1>$DBS | 2+Les haltères passent de chaque côté du genou plié.
+@barbell-overhead-walking-lunge|barbell-walking-lunge|goals=strength,balance ca=overhead,balance >|Fentes marchées, barre au-dessus de la tête|Overhead Walking Lunge, Overhead Barbell Walking Lunge|
+1>Hold a light barbell above your head with a wide grip, arms straight. | 4+Keep the bar above the middle of your body.
+1>Tenez une barre légère au-dessus de la tête, prise large, bras tendus. | 4+Gardez la barre au-dessus du milieu du corps.
+@goblet-walking-lunge|kettlebell-walking-lunges|eq=dumbbell|Fentes marchées, haltère contre la poitrine|Dumbbell Goblet Walking Lunge, DB Goblet Walking Lunge|
+1>$GOB
+1>$GOB
+@barbell-front-rack-walking-lunge|barbell-walking-lunge|>|Fentes marchées, barre devant|Front-Rack Walking Lunge, Front-Loaded Walking Lunge|
+1>$FRONT
+1>$FRONT
+@sandbag-walking-lunge|kettlebell-walking-lunges|L=i goals=strength,conditioning,daily eq=sandbag|Fentes marchées avec sac de sable|Sandbag Bear-Hug Walking Lunge, Bear-Hug Walking Lunge|
+1>Hug a sandbag against your chest with both arms.
+1>Serrez un sac de sable contre la poitrine, les deux bras autour.

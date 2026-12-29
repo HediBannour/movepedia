@@ -1,0 +1,59 @@
+id: mv-1967
+slug: half-kneeling-single-arm-cable-row
+name: {en: Half-Kneeling Single-Arm Cable Row, fr: "Tirage à la poulie en chevalier servant, un bras"}
+aliases:
+  en: [Half-Kneeling Cable Row, Half-Kneeling One-Arm Row]
+  fr: []
+pattern: horizontal_pull
+position: kneeling
+level: beginner
+goals: [strength, muscle, balance]
+practices: []
+equipment: [cable, mat]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel on one knee facing the pulley, the other foot flat in front. Hold the handle in one hand.
+    - Start with a straight arm, trunk upright.
+    - Pull the handle to your side without turning your trunk.
+    - Return slowly. Change arms.
+  fr:
+    - Posez un genou au sol face à la poulie, l'autre pied à plat devant. Tenez la poignée dans une main.
+    - Partez bras tendu, buste droit.
+    - Tirez la poignée vers le flanc sans tourner le buste.
+    - Revenez lentement. Changez de bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: half-kneeling-single-arm-cable-row
+  seconds: 3.2
+  angles:
+    shoulder: [10, 70]
+    elbow: [15, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

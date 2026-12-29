@@ -1,0 +1,61 @@
+id: mv-0654
+slug: lunge-sprint
+name: {en: Lunge Sprint, fr: Départ de sprint en fente}
+aliases:
+  en: [Sprinter Lunge, Sprinter Start Lunge, Sprinter Lunge with Knee Drive]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in a lunge, one foot in front, arms bent like a sprinter.
+    - Lower your back knee towards the floor, trunk upright.
+    - Push off hard, jump and change legs in the air, swinging your arms.
+    - Land softly and go straight into the next lunge.
+  fr:
+    - Placez-vous en fente, un pied devant, bras pliés comme en sprint.
+    - Descendez le genou arrière vers le sol, buste droit.
+    - Poussez fort, sautez et changez de jambe en l'air en balançant les bras.
+    - Réceptionnez-vous en souplesse et enchaînez la fente suivante.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: knees-stay-too-low, form: low}
+easier: [jumping-lunges]
+harder: []
+animation:
+  file: lunge-sprint
+  seconds: 1.7
+  angles:
+    knee: [75, 95]
+    hip: [15, 80]
+    ankle: [10, 35]
+    shoulder: [10, 50]
+    elbow: [90, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

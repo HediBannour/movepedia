@@ -1,0 +1,58 @@
+id: mv-1538
+slug: kettlebell-goblet-jump-squat
+name: {en: Kettlebell Goblet Jump Squat, fr: Squat sauté goblet avec kettlebell}
+aliases:
+  en: [Goblet Jump Squat, Kettlebell Jump Squat]
+  fr: [Goblet jump squat]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a light kettlebell by its sides against your chest, feet hip-width apart.
+    - Bend your knees quickly to a shallow squat.
+    - Jump up and keep the weight close to your chest.
+    - Land softly, reset, then jump again.
+  fr:
+    - Tenez un kettlebell léger par les côtés, contre la poitrine, pieds à largeur de hanches.
+    - Pliez vite les genoux, sans descendre bas.
+    - Sautez en gardant la charge près de la poitrine.
+    - Atterrissez en douceur, replacez-vous, puis recommencez.
+breathing: sharp
+cautions: [impact, heavy]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: kettlebell-goblet-jump-squat
+  seconds: 1.8
+  angles:
+    knee: [5, 120]
+    hip: [0, 95]
+    ankle: [-30, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

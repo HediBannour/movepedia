@@ -1,0 +1,825 @@
+# Movepedia in Spanish: the long pages.
+# Draft written by an AI on 26 December 2026. Nobody has read it: that is what "fuzzy" means on every text.
+# Take the mark off a text when you have read and corrected it. How it works: docs/TRANSLATING.md
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Source-Language: en\n"
+
+#. French: À propos
+#, fuzzy
+msgctxt "pages/about/title"
+msgid "About"
+msgstr "Acerca de Movepedia"
+
+#. French: Movepedia veut être au mouvement ce que Wikipédia est au savoir, une encyclopédie libre, gratuite et ouverte à tous.
+#, fuzzy
+msgctxt "pages/about/lead"
+msgid "Movepedia wants to be for movement what Wikipedia is for knowledge, a free encyclopedia, open to everyone."
+msgstr "Movepedia quiere ser para el movimiento lo que Wikipedia es para el conocimiento: una enciclopedia libre, abierta a todo el mundo."
+
+#. French: ## Pourquoi
+#, fuzzy
+msgctxt "pages/about/0"
+msgid "## Why"
+msgstr "## Por qué"
+
+#. French: Apprendre un geste demande de le voir. Les bonnes animations sont souvent payantes, réservées à une application ou interdites de réutilisation. Ici, tout le monde peut regarder {animated} exercices en 3D, tourner autour, voir quels muscles travaillent et quelles erreurs éviter. Chacun peut aussi reprendre les données et les animations dans son propre site, son cours ou son livre.
+#, fuzzy
+msgctxt "pages/about/1"
+msgid "To learn a movement, you need to see it. Good animations often cost money, belong to one app or may not be used again. Here everyone can look at {animated} exercises in 3D, turn around them, see which muscles work and which mistakes to avoid. Everyone can also use the data and the animations again in a website, a lesson or a book."
+msgstr "Para aprender un movimiento hay que verlo. Las buenas animaciones suelen costar dinero, pertenecen a una aplicación o no se pueden volver a usar. Aquí cualquiera puede ver {animated} ejercicios en 3D, girar a su alrededor, ver qué músculos trabajan y qué errores evitar. Cualquiera puede también reutilizar los datos y las animaciones en un sitio web, una clase o un libro."
+
+#. French: ## Qui écrit
+#, fuzzy
+msgctxt "pages/about/2"
+msgid "## Who writes"
+msgstr "## Quién escribe"
+
+#. French: Une seule personne a lancé Movepedia, avec l'aide d'outils d'intelligence artificielle. Les textes ont été écrits par une IA à partir de règles et de sources nommées, puis contrôlés par des programmes. **Aucun professionnel de santé ou du sport n'a encore relu les fiches.** Chaque fiche dit où elle en est :
+#, fuzzy
+msgctxt "pages/about/3"
+msgid "One person started Movepedia, with the help of artificial intelligence tools. An AI wrote the texts from rules and named sources, then programs checked them. **No health or sports professional has reviewed the pages yet.** Each page says where it stands:"
+msgstr "Movepedia lo empezó una sola persona, con la ayuda de herramientas de inteligencia artificial. Una IA escribió los textos a partir de reglas y de fuentes identificadas, y después unos programas los comprobaron. **Ningún profesional de la salud o del deporte ha revisado todavía las páginas.** Cada página dice en qué punto está:"
+
+#. French: - **Pas encore relue** : personne ne l'a vérifiée. Les moteurs de recherche ne l'affichent pas.
+#. - **Relue** : une personne nommée a comparé le texte, l'animation et les muscles.
+#. - **Validée par un professionnel** : un kinésithérapeute, un médecin ou un entraîneur diplômé a signé la fiche de son nom.
+#, fuzzy
+msgctxt "pages/about/4"
+msgid ""
+"- **Not reviewed yet**: nobody has checked it. Search engines do not show it.\n"
+"- **Reviewed**: a named person has compared the text, the animation and the muscles.\n"
+"- **Approved by a professional**: a physiotherapist, a doctor or a qualified coach has signed the page with their name."
+msgstr ""
+"- **Aún sin revisar**: nadie la ha comprobado. Los buscadores no la muestran.\n"
+"- **Revisada**: una persona con nombre ha comparado el texto, la animación y los músculos.\n"
+"- **Aprobada por un profesional**: un fisioterapeuta, un médico o un entrenador titulado ha firmado la página con su nombre."
+
+#. French: Les mouvements destinés à des publics fragiles, comme les personnes âgées ou les femmes enceintes, restent cachés tant qu'un professionnel ne les a pas validés.
+#, fuzzy
+msgctxt "pages/about/5"
+msgid "Movements for people who need special care, such as older people or pregnant women, stay hidden until a professional has approved them."
+msgstr "Los movimientos para personas que necesitan un cuidado especial, como las personas mayores o las embarazadas, permanecen ocultos hasta que un profesional los apruebe."
+
+#. French: ## Ce que montrent les animations
+#, fuzzy
+msgctxt "pages/about/6"
+msgid "## What the animations show"
+msgstr "## Lo que muestran las animaciones"
+
+#. French: Les gestes viennent de mouvements dessinés par ordinateur, vérifiés image par image par des calculs : pieds au sol, mains sur la barre, articulations dans leurs limites. Ce ne sont pas des enregistrements de personnes. Les muscles colorés sont une estimation faite d'après le mouvement, pas une mesure.
+#, fuzzy
+msgctxt "pages/about/7"
+msgid "The movements were made by computer and checked picture by picture by calculation: feet on the floor, hands on the bar, joints within their limits. They are not recordings of people. The coloured muscles are an estimate made from the movement, not a measurement."
+msgstr "Los movimientos se hicieron por ordenador y se comprobaron imagen por imagen mediante cálculo: pies en el suelo, manos en la barra, articulaciones dentro de sus límites. No son grabaciones de personas. Los músculos coloreados son una estimación hecha a partir del movimiento, no una medida."
+
+#. French: ## Ce que Movepedia ne fait pas
+#, fuzzy
+msgctxt "pages/about/8"
+msgid "## What Movepedia does not do"
+msgstr "## Lo que Movepedia no hace"
+
+#. French: - Aucune publicité, aucun abonnement, aucune vente de données.
+#. - Aucune inscription obligatoire et aucune caméra.
+#. - Aucun diagnostic et aucun programme contre une douleur, une blessure ou une maladie.
+#. - Aucune promesse de résultat.
+#, fuzzy
+msgctxt "pages/about/9"
+msgid ""
+"- No ads, no subscription, no sale of data.\n"
+"- No sign-up needed and no camera.\n"
+"- No diagnosis, and no programme against pain, an injury or an illness.\n"
+"- No promise of results."
+msgstr ""
+"- Ni publicidad, ni suscripción, ni venta de datos.\n"
+"- Ni registro obligatorio ni cámara.\n"
+"- Ni diagnóstico, ni programa contra un dolor, una lesión o una enfermedad.\n"
+"- Ni promesas de resultados."
+
+#. French: ## Comment aider
+#, fuzzy
+msgctxt "pages/about/10"
+msgid "## How to help"
+msgstr "## Cómo ayudar"
+
+#. French: - **Vous êtes kinésithérapeute, médecin, entraîneur ou professeur de sport ?** Relire dix fiches changerait déjà beaucoup. [Écrivez-nous](../feedback/).
+#. - **Vous avez vu une erreur ou un danger ?** [Dites-le](../feedback/), sans compte.
+#. - **Un mouvement manque ?** [Votez ou proposez-le](../roadmap/).
+#. - **Vous savez écrire, traduire, dessiner ou programmer ?** [Voici comment contribuer](../open/#contribute).
+#, fuzzy
+msgctxt "pages/about/11"
+msgid ""
+"- **Are you a physiotherapist, a doctor, a coach or a sports teacher?** Reviewing ten pages would already change a lot. [Write to us](../feedback/).\n"
+"- **Have you seen a mistake or a danger?** [Say so](../feedback/), without an account.\n"
+"- **Is a movement missing?** [Vote or propose it](../roadmap/).\n"
+"- **Can you write, translate, draw or program?** [Here is how to contribute](../open/#contribute)."
+msgstr ""
+"- **¿Es fisioterapeuta, médico, entrenador o profesor de deporte?** Revisar diez páginas ya cambiaría mucho. [Escríbanos](../feedback/).\n"
+"- **¿Ha visto un error o un peligro?** [Díganoslo](../feedback/), sin cuenta.\n"
+"- **¿Falta un movimiento?** [Vote por él o propóngalo](../roadmap/).\n"
+"- **¿Sabe escribir, traducir, dibujar o programar?** [Así puede contribuir](../open/#contribute)."
+
+#. French: ## Combien cela coûte
+#, fuzzy
+msgctxt "pages/about/12"
+msgid "## What it costs"
+msgstr "## Lo que cuesta"
+
+#. French: Rien pour vous. Le site vit dans les offres gratuites de ses hébergeurs, et il est conçu pour y rester : les pages sont de simples fichiers, et la 3D se calcule sur votre appareil. Si Movepedia disparaissait un jour, ses données et son code, libres, permettraient à d'autres de le rouvrir.
+#, fuzzy
+msgctxt "pages/about/13"
+msgid "Nothing for you. The site lives within the free plans of its hosts, and it is built to stay there: pages are plain files, and your device draws the 3D. If Movepedia disappeared one day, its free data and code would let others open it again."
+msgstr "Nada para usted. El sitio vive con los planes gratuitos de sus proveedores y está hecho para seguir así: las páginas son simples archivos y su dispositivo dibuja el 3D. Si Movepedia desapareciera un día, sus datos y su código libres permitirían a otros volver a abrirlo."
+
+#, fuzzy
+msgctxt "pages/about/14"
+msgid "{donations}"
+msgstr "{donations}"
+
+#. French: Accessibilité
+#, fuzzy
+msgctxt "pages/accessibility/title"
+msgid "Accessibility"
+msgstr "Accesibilidad"
+
+#. French: Movepedia doit servir à tout le monde, y compris sans souris, sans bien voir, sans bien entendre ou sans 3D.
+#, fuzzy
+msgctxt "pages/accessibility/lead"
+msgid "Movepedia must work for everyone, also without a mouse, without good sight, without good hearing or without 3D."
+msgstr "Movepedia debe funcionar para todo el mundo, también sin ratón, sin buena vista, sin buen oído o sin 3D."
+
+#. French: ## Ce que vous pouvez faire
+#, fuzzy
+msgctxt "pages/accessibility/0"
+msgid "## What you can do"
+msgstr "## Lo que puede hacer"
+
+#. French: - **Agrandir** : le bouton « Confort », en haut de chaque page, donne un texte plus grand, des contrastes plus forts et des boutons plus larges. Vous pouvez aussi agrandir la page dans votre navigateur.
+#. - **Ralentir ou arrêter** : chaque animation a un bouton pause et trois vitesses. Si votre appareil demande moins de mouvement, elle ne démarre pas toute seule.
+#. - **Vous passer de la 3D** : chaque fiche donne les étapes, la respiration, les muscles et les erreurs en texte. Si la 3D ne marche pas, trois images montrent le geste.
+#. - **Tout faire au clavier** : les flèches tournent la figure, plus et moins l'approchent, l'espace la met en pause.
+#. - **Écouter** : le bouton « Écouter » lit les consignes avec la voix de votre appareil.
+#. - **Imprimer** : les fiches, les programmes et le carnet s'impriment sans les menus.
+#, fuzzy
+msgctxt "pages/accessibility/1"
+msgid ""
+"- **Enlarge**: the “Comfort” button at the top of each page gives larger text, stronger contrast and wider buttons. You can also zoom the page in your browser.\n"
+"- **Slow down or stop**: every animation has a pause button and three speeds. If your device asks for less motion, it does not start on its own.\n"
+"- **Do without 3D**: every page gives the steps, the breathing, the muscles and the mistakes in text. If 3D does not work, three pictures show the movement.\n"
+"- **Do everything from the keyboard**: arrows turn the figure, plus and minus bring it closer, space pauses it.\n"
+"- **Listen**: the “Listen” button reads the instructions with the voice of your device.\n"
+"- **Print**: exercise pages, programmes and the log print without the menus."
+msgstr ""
+"- **Ampliar**: el botón «Lectura cómoda», arriba en cada página, da un texto más grande, más contraste y botones más anchos. También puede ampliar la página en su navegador.\n"
+"- **Ir más despacio o parar**: cada animación tiene un botón de pausa y tres velocidades. Si su dispositivo pide menos movimiento, no empieza sola.\n"
+"- **Prescindir del 3D**: cada página da en texto los pasos, la respiración, los músculos y los errores. Si el 3D no funciona, tres imágenes muestran el movimiento.\n"
+"- **Hacerlo todo con el teclado**: las flechas giran la figura, más y menos la acercan y la alejan, la barra espaciadora la pausa.\n"
+"- **Escuchar**: el botón «Escuchar» lee las instrucciones con la voz de su dispositivo.\n"
+"- **Imprimir**: las páginas de ejercicios, los programas y el diario se imprimen sin los menús."
+
+#. French: Les lettres sont celles de la police Atkinson Hyperlegible, dessinée par le Braille Institute pour les personnes malvoyantes.
+#, fuzzy
+msgctxt "pages/accessibility/2"
+msgid "The letters are Atkinson Hyperlegible, drawn by the Braille Institute for people with low vision."
+msgstr "Las letras son Atkinson Hyperlegible, dibujadas por el Braille Institute para personas con baja visión."
+
+#. French: ## Où nous en sommes
+#, fuzzy
+msgctxt "pages/accessibility/3"
+msgid "## Where we stand"
+msgstr "## En qué punto estamos"
+
+#. French: Nous visons le niveau AA des règles WCAG 2.2. Le {tested}, un programme (axe) a contrôlé les pages principales en thème clair et sombre et n'a pas trouvé d'erreur grave. Un tel programme ne voit qu'une partie des problèmes. **Aucun audit complet n'a été fait, et aucune personne handicapée n'a encore testé le site.** Movepedia n'affirme donc pas être conforme.
+#, fuzzy
+msgctxt "pages/accessibility/4"
+msgid "We aim for level AA of the WCAG 2.2 rules. On {tested}, a program (axe) checked the main pages in the light and dark themes and found no serious error. Such a program only sees some of the problems. **No full audit has been made, and no disabled person has tested the site yet.** So Movepedia does not claim to conform."
+msgstr "Apuntamos al nivel AA de las reglas WCAG 2.2. El {tested}, un programa (axe) comprobó las páginas principales en los temas claro y oscuro y no encontró ningún error grave. Un programa así solo ve una parte de los problemas. **No se ha hecho ninguna auditoría completa y ninguna persona con discapacidad ha probado todavía el sitio.** Por eso Movepedia no afirma ser conforme."
+
+#. French: ## Ce qui ne va pas encore
+#, fuzzy
+msgctxt "pages/accessibility/5"
+msgid "## What does not work yet"
+msgstr "## Lo que aún no funciona"
+
+#. French: - La figure 3D n'est pas décrite image par image aux lecteurs d'écran. Ils lisent le nom du mouvement et les étapes écrites.
+#. - Les consignes n'existent pas en langue des signes, ni en version facile à lire et à comprendre.
+#. - La voix dépend de votre appareil : certains n'en ont pas en français.
+#, fuzzy
+msgctxt "pages/accessibility/6"
+msgid ""
+"- The 3D figure is not described picture by picture to screen readers. They read the name of the movement and the written steps.\n"
+"- The instructions do not exist in sign language, nor in an easy-to-read version.\n"
+"- The voice depends on your device: some have none in your language."
+msgstr ""
+"- La figura en 3D no se describe imagen por imagen a los lectores de pantalla. Leen el nombre del movimiento y los pasos escritos.\n"
+"- Las instrucciones no existen en lengua de signos ni en lectura fácil.\n"
+"- La voz depende de su dispositivo: algunos no tienen ninguna en su idioma."
+
+#. French: ## Un obstacle ?
+#, fuzzy
+msgctxt "pages/accessibility/7"
+msgid "## Something in your way?"
+msgstr "## ¿Algo le impide usarlo?"
+
+#. French: [Dites-le ici](../feedback/), sans compte. Précisez la page et l'outil que vous utilisez. Si le problème vous empêche d'accéder à une information, nous vous la donnerons d'une autre façon dans notre réponse.
+#, fuzzy
+msgctxt "pages/accessibility/8"
+msgid "[Tell us here](../feedback/), without an account. Say which page and which tool you use. If the problem keeps you from some information, we will give it to you another way in our answer."
+msgstr "[Díganoslo aquí](../feedback/), sin cuenta. Indique qué página y qué herramienta utiliza. Si el problema le impide acceder a una información, se la daremos de otra forma en nuestra respuesta."
+
+#. French: Mentions légales
+#, fuzzy
+msgctxt "pages/legal/title"
+msgid "Legal notice"
+msgstr "Aviso legal"
+
+#. French: Qui publie Movepedia, qui l'héberge et ce que vous pouvez en attendre.
+#, fuzzy
+msgctxt "pages/legal/lead"
+msgid "Who publishes Movepedia, who hosts it and what you can expect from it."
+msgstr "Quién publica Movepedia, quién lo aloja y qué puede esperar de él."
+
+#. French: ## Éditeur
+#, fuzzy
+msgctxt "pages/legal/0"
+msgid "## Publisher"
+msgstr "## Editor"
+
+#, fuzzy
+msgctxt "pages/legal/1"
+msgid "{publisher}"
+msgstr "{publisher}"
+
+#, fuzzy
+msgctxt "pages/legal/2"
+msgid "{contact}"
+msgstr "{contact}"
+
+#. French: ## Hébergeur
+#, fuzzy
+msgctxt "pages/legal/3"
+msgid "## Host"
+msgstr "## Alojamiento"
+
+#. French: Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis. Site : [cloudflare.com](https://www.cloudflare.com/).
+#, fuzzy
+msgctxt "pages/legal/4"
+msgid "Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, United States. Site: [cloudflare.com](https://www.cloudflare.com/)."
+msgstr "Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, Estados Unidos. Sitio: [cloudflare.com](https://www.cloudflare.com/)."
+
+#. French: ## Ce que Movepedia est, et ce qu'il n'est pas
+#, fuzzy
+msgctxt "pages/legal/5"
+msgid "## What Movepedia is, and what it is not"
+msgstr "## Lo que Movepedia es y lo que no es"
+
+#. French: Movepedia informe et accompagne l'activité physique de personnes qui ne cherchent pas à traiter une maladie, une blessure ou une douleur. Ce n'est ni un dispositif médical, ni un avis médical, ni un remplaçant pour un médecin, un kinésithérapeute ou un entraîneur.
+#, fuzzy
+msgctxt "pages/legal/6"
+msgid "Movepedia informs and supports the physical activity of people who are not trying to treat an illness, an injury or pain. It is not a medical device, not medical advice, and it does not replace a doctor, a physiotherapist or a coach."
+msgstr "Movepedia informa y acompaña la actividad física de personas que no buscan tratar una enfermedad, una lesión o un dolor. No es un producto sanitario ni un consejo médico, y no sustituye a un médico, a un fisioterapeuta ni a un entrenador."
+
+#. French: - Demandez l'avis d'un médecin avant de commencer si vous êtes malade, blessé, enceinte, si vous reprenez après une longue pause ou si vous avez un doute.
+#. - Arrêtez aussitôt en cas de douleur vive, de malaise ou de douleur dans la poitrine. En cas d'urgence, appelez le 15 ou le 112.
+#. - La plupart des fiches ont été écrites avec l'aide d'une IA et n'ont pas encore été relues. Chaque fiche indique son état.
+#, fuzzy
+msgctxt "pages/legal/7"
+msgid ""
+"- Ask a doctor before you start if you are ill, injured or pregnant, if you come back after a long break or if you are in doubt.\n"
+"- Stop at once if you feel a sharp pain, faintness or pain in the chest. In an emergency, call 112 in Europe or 911 in North America.\n"
+"- Most pages were written with the help of an AI and have not been reviewed yet. Each page says where it stands."
+msgstr ""
+"- Pregunte a un médico antes de empezar si está enfermo, lesionado o embarazada, si vuelve después de una pausa larga o si tiene dudas.\n"
+"- Pare de inmediato si siente un dolor agudo, un mareo o dolor en el pecho. En una urgencia, llame al 112 en Europa o al 911 en América del Norte.\n"
+"- La mayoría de las páginas se escribieron con ayuda de una IA y aún no se han revisado. Cada página dice en qué punto está."
+
+#. French: Movepedia est donné tel quel, gratuitement. Nous corrigeons les erreurs que l'on nous signale, mais nous ne pouvons pas promettre que tout est exact ni que le site sera toujours disponible. Rien ici ne limite les droits que la loi vous donne.
+#, fuzzy
+msgctxt "pages/legal/8"
+msgid "Movepedia is given as it is, free of charge. We correct the mistakes that are reported to us, but we cannot promise that everything is right or that the site will always be available. Nothing here limits the rights that the law gives you."
+msgstr "Movepedia se ofrece tal cual, gratis. Corregimos los errores que nos señalan, pero no podemos prometer que todo sea exacto ni que el sitio esté siempre disponible. Nada de lo dicho aquí limita los derechos que le da la ley."
+
+#. French: ## Ce que vous nous envoyez
+#, fuzzy
+msgctxt "pages/legal/9"
+msgid "## What you send us"
+msgstr "## Lo que usted nos envía"
+
+#. French: Un avis doit rester poli et légal. En nous envoyant une correction ou une fiche, vous acceptez qu'elle soit publiée sous la licence Creative Commons Attribution 4.0, et vous confirmez que vous en avez le droit. Nous pouvons refuser une contribution et effacer un message illégal ou injurieux.
+#, fuzzy
+msgctxt "pages/legal/10"
+msgid "Feedback must stay polite and legal. When you send us a correction or a page, you agree that it is published under the Creative Commons Attribution 4.0 licence, and you confirm that you have the right to do so. We may refuse a contribution and erase a message that is illegal or abusive."
+msgstr "Los mensajes deben ser educados y legales. Cuando nos envía una corrección o una página, acepta que se publique con la licencia Creative Commons Atribución 4.0 y confirma que tiene derecho a hacerlo. Podemos rechazar una contribución y borrar un mensaje ilegal o abusivo."
+
+#. French: ## Réutiliser Movepedia
+#, fuzzy
+msgctxt "pages/legal/11"
+msgid "## Using Movepedia again"
+msgstr "## Reutilizar Movepedia"
+
+#. French: Les textes et les données suivent la licence Creative Commons Attribution 4.0, et le code la licence MIT. Le détail et les œuvres d'autres auteurs sont sur la page [Licences et crédits](../licences/).
+#, fuzzy
+msgctxt "pages/legal/12"
+msgid "Texts and data follow the Creative Commons Attribution 4.0 licence, and the code the MIT licence. The details and the works of other authors are on the page [Licences and credits](../licences/)."
+msgstr "Los textos y los datos siguen la licencia Creative Commons Atribución 4.0, y el código la licencia MIT. Los detalles y las obras de otros autores están en la página [Licencias y créditos](../licences/)."
+
+#. French: ## Une œuvre à vous, ou un contenu illégal ?
+#, fuzzy
+msgctxt "pages/legal/13"
+msgid "## Your work, or illegal content?"
+msgstr "## ¿Una obra suya o un contenido ilegal?"
+
+#. French: [Écrivez-nous](../feedback/) en donnant la page, ce qui pose problème et pourquoi. Un contenu qui viole un droit est retiré dès que nous l'avons vérifié.
+#, fuzzy
+msgctxt "pages/legal/14"
+msgid "[Write to us](../feedback/) with the page, what is wrong and why. Content that breaks a right is removed as soon as we have checked it."
+msgstr "[Escríbanos](../feedback/) con la página, lo que está mal y por qué. Un contenido que vulnera un derecho se retira en cuanto lo hayamos comprobado."
+
+#. French: ## Droit applicable
+#, fuzzy
+msgctxt "pages/legal/15"
+msgid "## Law"
+msgstr "## Ley"
+
+#. French: Le droit français s'applique, sans retirer aux consommateurs la protection de la loi de leur pays.
+#, fuzzy
+msgctxt "pages/legal/16"
+msgid "French law applies, without taking away from consumers the protection of the law of their country."
+msgstr "Se aplica la ley francesa, sin quitar a los consumidores la protección de la ley de su país."
+
+#. French: Dernière mise à jour : {updated}.
+#, fuzzy
+msgctxt "pages/legal/17"
+msgid "Last update: {updated}."
+msgstr "Última actualización: {updated}."
+
+#. French: Licences et crédits
+#, fuzzy
+msgctxt "pages/licences/title"
+msgid "Licences and credits"
+msgstr "Licencias y créditos"
+
+#. French: Movepedia existe grâce à des personnes qui ont partagé leur travail. Les voici, avec leurs conditions.
+#, fuzzy
+msgctxt "pages/licences/lead"
+msgid "Movepedia exists thanks to people who shared their work. Here they are, with their terms."
+msgstr "Movepedia existe gracias a personas que compartieron su trabajo. Aquí están, con sus condiciones."
+
+#. French: ## Ce que vous pouvez reprendre
+#, fuzzy
+msgctxt "pages/licences/0"
+msgid "## What you may use again"
+msgstr "## Lo que puede reutilizar"
+
+#. French: | Partie | Licence | Ce que vous devez faire |
+#. |---|---|---|
+#. | Textes, traductions, données, images | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr) | Citer Movepedia et signaler vos changements |
+#. | Code du site, du lecteur 3D et des outils | [MIT](https://opensource.org/license/mit) | Garder la notice de licence |
+#. | Mouvements en 3D | MIT, © 2026 Mustafa Cihat Aykaş | Garder la notice de licence |
+#. | Corps anatomiques | CC BY 4.0, Robin Neubauer et BodyParts3D | Citer les auteurs, comme ci-dessous |
+#. | Corps d'autres formes | CC BY 4.0, faits pour Movepedia à partir des corps ci-dessus et des formes libres de MakeHuman | Citer les mêmes auteurs |
+#, fuzzy
+msgctxt "pages/licences/1"
+msgid ""
+"| Part | Licence | What you must do |\n"
+"|---|---|---|\n"
+"| Texts, translations, data, pictures | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Credit Movepedia and point out your changes |\n"
+"| Code of the site, the 3D player and the tools | [MIT](https://opensource.org/license/mit) | Keep the licence notice |\n"
+"| Movements in 3D | MIT, © 2026 Mustafa Cihat Aykaş | Keep the licence notice |\n"
+"| Anatomical bodies | CC BY 4.0, Robin Neubauer and BodyParts3D | Credit the authors, as below |\n"
+"| Bodies of other shapes | CC BY 4.0, made for Movepedia from the bodies above and the free shapes of MakeHuman | Credit the same authors |"
+msgstr ""
+"| Parte | Licencia | Lo que debe hacer |\n"
+"|---|---|---|\n"
+"| Textos, traducciones, datos, imágenes | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Mencionar a Movepedia e indicar sus cambios |\n"
+"| Código del sitio, del reproductor 3D y de las herramientas | [MIT](https://opensource.org/license/mit) | Conservar el aviso de licencia |\n"
+"| Movimientos en 3D | MIT, © 2026 Mustafa Cihat Aykaş | Conservar el aviso de licencia |\n"
+"| Cuerpos anatómicos | CC BY 4.0, Robin Neubauer y BodyParts3D | Mencionar a los autores, como más abajo |\n"
+"| Cuerpos con otras formas | CC BY 4.0, hechos para Movepedia a partir de los cuerpos anteriores y de las formas libres de MakeHuman | Mencionar a los mismos autores |"
+
+#. French: Un film ou une image que vous téléchargez montre un corps et un mouvement. Le crédit complet tient en deux lignes :
+#, fuzzy
+msgctxt "pages/licences/2"
+msgid "A film or a picture that you download shows a body and a movement. The full credit fits on two lines:"
+msgstr "Un vídeo o una imagen que usted descarga muestra un cuerpo y un movimiento. El crédito completo cabe en dos líneas:"
+
+#. French: > Movepedia ({site}), CC BY 4.0. Mouvement : TalktoFit, MIT, © 2026 Mustafa Cihat Aykaş.
+#. > Corps : human-muscle-rig, © 2026 Robin Neubauer, CC BY 4.0, d'après BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
+#, fuzzy
+msgctxt "pages/licences/3"
+msgid ""
+"> Movepedia ({site}), CC BY 4.0. Movement: TalktoFit, MIT, © 2026 Mustafa Cihat Aykaş.\n"
+"> Body: human-muscle-rig, © 2026 Robin Neubauer, CC BY 4.0, adapted from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International."
+msgstr ""
+"> Movepedia ({site}), CC BY 4.0. Movement: TalktoFit, MIT, © 2026 Mustafa Cihat Aykaş.\n"
+"> Body: human-muscle-rig, © 2026 Robin Neubauer, CC BY 4.0, adapted from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International."
+
+#. French: ## Les œuvres utilisées
+#, fuzzy
+msgctxt "pages/licences/4"
+msgid "## The works used here"
+msgstr "## Las obras utilizadas aquí"
+
+#. French: Données ouvertes et API
+#, fuzzy
+msgctxt "pages/open/title"
+msgid "Open data and API"
+msgstr "Datos abiertos y API"
+
+#. French: Les textes, les données et les animations sont à vous. Prenez-les, changez-les, publiez-les, même dans un produit payant, en citant Movepedia.
+#, fuzzy
+msgctxt "pages/open/lead"
+msgid "The texts, the data and the animations are yours. Take them, change them, publish them, even in a product that you sell, and credit Movepedia."
+msgstr "Los textos, los datos y las animaciones son suyos. Tómelos, cámbielos, publíquelos, incluso en un producto que venda, y mencione a Movepedia."
+
+#. French: ## Tout télécharger
+#, fuzzy
+msgctxt "pages/open/0"
+msgid "## Download everything"
+msgstr "## Descargar todo"
+
+#. French: | Fichier | Contenu |
+#. |---|---|
+#. | [exercises.json](../../data/v1/exercises.json) | Les {exercises} exercices, complets, en français et en anglais |
+#. | [exercises.csv](../../data/v1/exercises.csv) | Les mêmes dans un tableau, pour un tableur |
+#. | [movepedia.sqlite](../../data/v1/movepedia.sqlite) | Les mêmes dans une base de données |
+#. | [vocabulary.json](../../data/v1/vocabulary.json) | Muscles, matériel, erreurs fréquentes, consignes |
+#. | [guides.json](../../data/v1/guides.json) | Les guides et leurs citations |
+#. | [tests.json](../../data/v1/tests.json) | Les tests de forme et leurs valeurs de référence |
+#. | [references.json](../../data/v1/references.json) | Les publications scientifiques citées |
+#. | [sources.json](../../data/v1/sources.json) | Les œuvres d'autres auteurs, avec leurs licences |
+#. | [schema.json](../../data/v1/schema.json) | La forme exacte d'un exercice (JSON Schema) |
+#, fuzzy
+msgctxt "pages/open/1"
+msgid ""
+"| File | Content |\n"
+"|---|---|\n"
+"| [exercises.json](../../data/v1/exercises.json) | The {exercises} exercises, complete, in English and French |\n"
+"| [exercises.csv](../../data/v1/exercises.csv) | The same in a table, for a spreadsheet |\n"
+"| [movepedia.sqlite](../../data/v1/movepedia.sqlite) | The same in a database |\n"
+"| [vocabulary.json](../../data/v1/vocabulary.json) | Muscles, equipment, common mistakes, instructions |\n"
+"| [guides.json](../../data/v1/guides.json) | The guides and their quotations |\n"
+"| [tests.json](../../data/v1/tests.json) | The fitness tests and their reference values |\n"
+"| [references.json](../../data/v1/references.json) | The scientific publications that are cited |\n"
+"| [sources.json](../../data/v1/sources.json) | The works of other authors, with their licences |\n"
+"| [schema.json](../../data/v1/schema.json) | The exact shape of an exercise (JSON Schema) |"
+msgstr ""
+"| Archivo | Contenido |\n"
+"|---|---|\n"
+"| [exercises.json](../../data/v1/exercises.json) | Los {exercises} ejercicios, completos, en inglés y en francés |\n"
+"| [exercises.csv](../../data/v1/exercises.csv) | Lo mismo en una tabla, para una hoja de cálculo |\n"
+"| [movepedia.sqlite](../../data/v1/movepedia.sqlite) | Lo mismo en una base de datos |\n"
+"| [vocabulary.json](../../data/v1/vocabulary.json) | Músculos, material, errores frecuentes, instrucciones |\n"
+"| [guides.json](../../data/v1/guides.json) | Las guías y sus citas |\n"
+"| [tests.json](../../data/v1/tests.json) | Las pruebas de forma física y sus valores de referencia |\n"
+"| [references.json](../../data/v1/references.json) | Las publicaciones científicas citadas |\n"
+"| [sources.json](../../data/v1/sources.json) | Las obras de otros autores, con sus licencias |\n"
+"| [schema.json](../../data/v1/schema.json) | La forma exacta de un ejercicio (JSON Schema) |"
+
+#. French: ## Lire un exercice depuis un programme
+#, fuzzy
+msgctxt "pages/open/2"
+msgid "## Read an exercise from a program"
+msgstr "## Leer un ejercicio desde un programa"
+
+#. French: Chaque exercice a une adresse fixe. Il ne faut ni clé, ni compte, et toutes les pages du web peuvent la lire.
+#, fuzzy
+msgctxt "pages/open/3"
+msgid "Every exercise has a fixed address. You need no key and no account, and any page of the web may read it."
+msgstr "Cada ejercicio tiene una dirección fija. No necesita clave ni cuenta, y cualquier página web puede leerla."
+
+#. French: La liste légère qui sert à la recherche existe en deux langues : `index.fr.json` et `index.en.json`. Ces adresses sont de simples fichiers : gardez-en une copie plutôt que de les relire sans cesse. Si leur forme doit changer, une nouvelle adresse `v2` s'ouvrira et `v1` restera en place au moins un an.
+#, fuzzy
+msgctxt "pages/open/5"
+msgid "The light list used for searching exists in two languages: `index.en.json` and `index.fr.json`. These addresses are plain files: keep a copy rather than reading them again and again. If their shape has to change, a new address `v2` will open and `v1` will stay in place for at least a year."
+msgstr "La lista ligera que sirve para buscar existe en dos idiomas: `index.en.json` y `index.fr.json`. Estas direcciones son simples archivos: guarde una copia en lugar de leerlas una y otra vez. Si su forma tuviera que cambiar, se abrirá una nueva dirección `v2` y `v1` seguirá en su sitio al menos un año."
+
+#. French: ## Montrer un exercice sur votre site
+#, fuzzy
+msgctxt "pages/open/6"
+msgid "## Show an exercise on your site"
+msgstr "## Mostrar un ejercicio en su sitio"
+
+#. French: Deux lignes suffisent. La figure reste en 3D, sans cookie ni publicité.
+#, fuzzy
+msgctxt "pages/open/7"
+msgid "Two lines are enough. The figure stays in 3D, without a cookie or an ad."
+msgstr "Bastan dos líneas. La figura sigue en 3D, sin cookies ni publicidad."
+
+#. French: Si votre site n'accepte pas de script, utilisez un cadre :
+#, fuzzy
+msgctxt "pages/open/9"
+msgid "If your site does not accept scripts, use a frame:"
+msgstr "Si su sitio no acepta scripts, use un marco:"
+
+#. French: | Réglage | Valeurs |
+#. |---|---|
+#. | `name` | Le nom qui figure dans l'adresse de la fiche |
+#. | `lang` | `fr` ou `en` |
+#. | `body` | `male` ou `female` ; et, quand l'exercice le permet, `male-large`, `female-large`, `male-old`, `female-old` |
+#. | `view` | `best`, `front`, `side` ou `back` |
+#. | `mistake` | Une erreur de l'exercice, montrée à côté du bon geste |
+#. | `background` | Une couleur, ou `transparent` |
+#. | `paused` | Sans valeur : l'animation attend un clic |
+#, fuzzy
+msgctxt "pages/open/11"
+msgid ""
+"| Setting | Values |\n"
+"|---|---|\n"
+"| `name` | The name in the address of the page |\n"
+"| `lang` | `en` or `fr` |\n"
+"| `body` | `male` or `female`; and, where the exercise allows it, `male-large`, `female-large`, `male-old`, `female-old` |\n"
+"| `view` | `best`, `front`, `side` or `back` |\n"
+"| `mistake` | A mistake of the exercise, shown next to the good form |\n"
+"| `background` | A colour, or `transparent` |\n"
+"| `paused` | No value: the animation waits for a click |"
+msgstr ""
+"| Ajuste | Valores |\n"
+"|---|---|\n"
+"| `name` | El nombre que aparece en la dirección de la página |\n"
+"| `lang` | `en` o `fr` |\n"
+"| `body` | `male` o `female`; y, donde el ejercicio lo permite, `male-large`, `female-large`, `male-old`, `female-old` |\n"
+"| `view` | `best`, `front`, `side` o `back` |\n"
+"| `mistake` | Un error del ejercicio, mostrado junto a la buena ejecución |\n"
+"| `background` | Un color, o `transparent` |\n"
+"| `paused` | Sin valor: la animación espera un clic |"
+
+#. French: Sur la fiche de chaque exercice, la partie « Réutiliser » prépare ces lignes pour vous. Elle donne aussi des films et des images à télécharger, y compris sur fond transparent.
+#, fuzzy
+msgctxt "pages/open/12"
+msgid "On the page of each exercise, the part called “Reuse” prepares these lines for you. It also offers films and pictures to download, also on a transparent background."
+msgstr "En la página de cada ejercicio, la parte llamada «Reutilizar» le prepara estas líneas. También ofrece vídeos e imágenes para descargar, incluso con fondo transparente."
+
+#. French: ## Brancher un agent IA
+#, fuzzy
+msgctxt "pages/open/13"
+msgid "## Connect an AI agent"
+msgstr "## Conectar un agente de IA"
+
+#. French: Movepedia parle le Model Context Protocol (MCP). Un assistant qui le comprend peut chercher un exercice, lire une fiche, trouver une variante et construire un programme pour un adulte en bonne santé.
+#, fuzzy
+msgctxt "pages/open/14"
+msgid "Movepedia speaks the Model Context Protocol (MCP). An assistant that understands it can search for an exercise, read a page, find an alternative and build a programme for a healthy adult."
+msgstr "Movepedia habla el Model Context Protocol (MCP). Un asistente que lo entienda puede buscar un ejercicio, leer una página, encontrar una alternativa y crear un programa para un adulto sano."
+
+#. French: Avec Claude Code, par exemple :
+#, fuzzy
+msgctxt "pages/open/16"
+msgid "With Claude Code, for example:"
+msgstr "Con Claude Code, por ejemplo:"
+
+#. French: Le serveur ne fait que lire. Il ne demande aucun compte et accepte 60 demandes par minute et par adresse.
+#, fuzzy
+msgctxt "pages/open/18"
+msgid "The server only reads. It asks for no account and accepts 60 requests a minute from one address."
+msgstr "El servidor solo lee. No pide cuenta y acepta 60 peticiones por minuto desde una misma dirección."
+
+#. French: ## Citer Movepedia
+#, fuzzy
+msgctxt "pages/open/19"
+msgid "## Credit Movepedia"
+msgstr "## Mencionar a Movepedia"
+
+#. French: Les textes, les données et les images suivent la licence [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Vous pouvez tout faire, à une condition : dire d'où cela vient et signaler vos changements. Une ligne suffit :
+#, fuzzy
+msgctxt "pages/open/20"
+msgid "Texts, data and pictures follow the [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) licence. You may do anything, on one condition: say where it comes from and point out what you changed. One line is enough:"
+msgstr "Los textos, los datos y las imágenes siguen la licencia [Creative Commons Atribución 4.0](https://creativecommons.org/licenses/by/4.0/). Puede hacer cualquier cosa con una condición: diga de dónde viene e indique lo que ha cambiado. Basta con una línea:"
+
+#, fuzzy
+msgctxt "pages/open/21"
+msgid "> Movepedia ({site}), CC BY 4.0"
+msgstr "> Movepedia ({site}), CC BY 4.0"
+
+#. French: Le code suit la licence MIT. Certaines parties viennent d'autres auteurs, qu'il faut aussi citer si vous reprenez les corps ou les mouvements : leurs noms sont sur la page [Licences et crédits](../licences/).
+#, fuzzy
+msgctxt "pages/open/22"
+msgid "The code follows the MIT licence. Some parts come from other authors, who must be credited too if you use the bodies or the movements: their names are on the page [Licences and credits](../licences/)."
+msgstr "El código sigue la licencia MIT. Algunas partes vienen de otros autores, a quienes también hay que mencionar si usa los cuerpos o los movimientos: sus nombres están en la página [Licencias y créditos](../licences/)."
+
+#. French: <h2 id="contribute">Contribuer</h2>
+#, fuzzy
+msgctxt "pages/open/23"
+msgid "<h2 id=\"contribute\">Contribute</h2>"
+msgstr "<h2 id=\"contribute\">Contribuir</h2>"
+
+#, fuzzy
+msgctxt "pages/open/24"
+msgid "{contribute}"
+msgstr "{contribute}"
+
+#. French: - **Une phrase suffit** : une erreur, un meilleur mot, un mouvement qui manque. [Écrivez-la ici](../feedback/), sans compte.
+#. - **Une fiche entière** : chaque exercice est un petit fichier texte. Un programme vérifie sa forme et dit ce qui manque. Une fiche sans animation est utile elle aussi.
+#. - **Une relecture** : comparez une fiche avec votre pratique et signez-la.
+#. - **Une langue** : traduisez les textes avec Poedit ou tout autre programme pour fichiers .po. Les moteurs de recherche montrent une langue quand des personnes qui la parlent ont relu au moins 95 % de ses textes.
+#, fuzzy
+msgctxt "pages/open/25"
+msgid ""
+"- **One sentence is enough**: a mistake, a better word, a missing movement. [Write it here](../feedback/), without an account.\n"
+"- **A whole page**: each exercise is a small text file. A program checks its shape and says what is missing. A page without an animation is useful too.\n"
+"- **A review**: compare a page with your own practice and sign it.\n"
+"- **A language**: translate the texts with Poedit or any other program for .po files. Search engines show a language once people who speak it have read at least 95 % of its texts."
+msgstr ""
+"- **Basta con una frase**: un error, una palabra mejor, un movimiento que falta. [Escríbalo aquí](../feedback/), sin cuenta.\n"
+"- **Una página entera**: cada ejercicio es un pequeño archivo de texto. Un programa comprueba su forma y dice lo que falta. Una página sin animación también es útil.\n"
+"- **Una revisión**: compare una página con su propia práctica y fírmela.\n"
+"- **Un idioma**: traduzca los textos con Poedit o con cualquier otro programa para archivos .po. Los buscadores muestran un idioma cuando personas que lo hablan han leído al menos el 95 % de sus textos."
+
+#. French: N'envoyez que ce que vous avez écrit vous-même ou ce qu'une licence libre vous permet de partager. Une image, une vidéo ou un texte pris dans une application ou un livre ne peut pas entrer dans Movepedia.
+#, fuzzy
+msgctxt "pages/open/26"
+msgid "Send only what you wrote yourself, or what a free licence lets you share. A picture, a video or a text taken from an app or a book cannot enter Movepedia."
+msgstr "Envíe solo lo que ha escrito usted, o lo que una licencia libre permite compartir. Una imagen, un vídeo o un texto sacados de una aplicación o de un libro no pueden entrar en Movepedia."
+
+#. French: Confidentialité
+#, fuzzy
+msgctxt "pages/privacy/title"
+msgid "Privacy"
+msgstr "Privacidad"
+
+#. French: Movepedia ne sait pas qui vous êtes et ne cherche pas à le savoir.
+#, fuzzy
+msgctxt "pages/privacy/lead"
+msgid "Movepedia does not know who you are and does not try to find out."
+msgstr "Movepedia no sabe quién es usted y no intenta averiguarlo."
+
+#. French: ## En bref
+#, fuzzy
+msgctxt "pages/privacy/0"
+msgid "## In short"
+msgstr "## En resumen"
+
+#. French: - Aucun cookie si vous n'ouvrez pas de compte. Aucune publicité, aucun outil de mesure d'une autre entreprise.
+#. - Votre carnet, vos programmes, vos favoris et les résultats de vos tests restent dans votre navigateur.
+#. - Le compte est facultatif. Il ne demande ni nom, ni adresse e-mail, ni mot de passe.
+#. - L'assistant n'envoie rien, sauf si vous cochez la case qui permet d'utiliser une IA.
+#, fuzzy
+msgctxt "pages/privacy/1"
+msgid ""
+"- No cookie unless you open an account. No ads, no measuring tool from another company.\n"
+"- Your log, your programmes, your favourites and the results of your tests stay in your browser.\n"
+"- The account is optional. It asks for no name, no e-mail address and no password.\n"
+"- The assistant sends nothing, unless you tick the box that lets it use an AI."
+msgstr ""
+"- Ninguna cookie, salvo que abra una cuenta. Ni publicidad ni herramienta de medición de otra empresa.\n"
+"- Su diario, sus programas, sus favoritos y los resultados de sus pruebas se quedan en su navegador.\n"
+"- La cuenta es opcional. No pide nombre, ni correo electrónico, ni contraseña.\n"
+"- El asistente no envía nada, salvo que marque la casilla que le permite usar una IA."
+
+#. French: ## Ce qui reste sur votre appareil
+#, fuzzy
+msgctxt "pages/privacy/2"
+msgid "## What stays on your device"
+msgstr "## Lo que se queda en su dispositivo"
+
+#. French: Votre navigateur garde vos favoris, collections, programmes, séances, objectifs, résultats de tests et réglages d'affichage. Nous ne les voyons pas. Vous pouvez tout enregistrer dans un fichier ou tout effacer depuis le [carnet](../log/).
+#, fuzzy
+msgctxt "pages/privacy/3"
+msgid "Your browser keeps your favourites, collections, programmes, sessions, goals, test results and display settings. We do not see them. You can save everything to a file or erase everything from the [log](../log/)."
+msgstr "Su navegador guarda sus favoritos, colecciones, programas, sesiones, objetivos, resultados de pruebas y ajustes de pantalla. Nosotros no los vemos. Puede guardarlo todo en un archivo o borrarlo todo desde el [diario](../log/)."
+
+#. French: Il garde aussi une copie des pages que vous ouvrez, pour les montrer de nouveau sans réseau. Sur un ordinateur partagé, effacez les données du site dans les réglages du navigateur.
+#, fuzzy
+msgctxt "pages/privacy/4"
+msgid "It also keeps a copy of the pages that you open, to show them again without a network. On a shared computer, erase the data of the site in the settings of the browser."
+msgstr "También guarda una copia de las páginas que abre, para volver a mostrarlas sin conexión. En un ordenador compartido, borre los datos del sitio en los ajustes del navegador."
+
+#. French: ## Ce que le serveur reçoit
+#, fuzzy
+msgctxt "pages/privacy/5"
+msgid "## What the server receives"
+msgstr "## Lo que recibe el servidor"
+
+#. French: | Quoi | Pourquoi | Combien de temps |
+#. |---|---|---|
+#. | Une visite sur vingt : l'adresse de la page et le jour, rien d'autre | Savoir quelles pages servent | Des totaux, gardés 25 mois |
+#. | Les erreurs d'affichage : le message technique et la page | Réparer | 90 jours |
+#. | Un avis ou un exercice proposé : votre texte, la page concernée, la langue et la date | Vous répondre, corriger et publier ce que vous proposez | Un an après sa clôture, et un mois de plus dans notre copie de secours |
+#. | Une empreinte de votre adresse IP, faite avec un secret du jour | Éviter les abus | Effacée la nuit suivante |
+#, fuzzy
+msgctxt "pages/privacy/6"
+msgid ""
+"| What | Why | How long |\n"
+"|---|---|---|\n"
+"| One visit out of twenty: the address of the page and the day, nothing else | To know which pages are useful | Totals, kept 25 months |\n"
+"| Display errors: the technical message and the page | To repair | 90 days |\n"
+"| Feedback and proposed exercises: your text, the page, the language and the date | To answer you, to correct and to publish what you propose | One year after it is closed, and one more month in our safety copy |\n"
+"| A fingerprint of your IP address, made with a secret of the day | To prevent abuse | Erased the following night |"
+msgstr ""
+"| Qué | Por qué | Cuánto tiempo |\n"
+"|---|---|---|\n"
+"| Una visita de cada veinte: la dirección de la página y el día, nada más | Para saber qué páginas son útiles | Totales, guardados 25 meses |\n"
+"| Errores de pantalla: el mensaje técnico y la página | Para reparar | 90 días |\n"
+"| Mensajes y ejercicios propuestos: su texto, la página, el idioma y la fecha | Para responderle, corregir y publicar lo que propone | Un año después de cerrarse, y un mes más en nuestra copia de seguridad |\n"
+"| Una huella de su dirección IP, hecha con un secreto del día | Para evitar abusos | Borrada la noche siguiente |"
+
+#. French: Si votre navigateur demande à ne pas être suivi (Do Not Track ou Global Privacy Control), la visite et les erreurs ne sont pas envoyées. Vous pouvez aussi refuser ici, à la fin de cette page.
+#, fuzzy
+msgctxt "pages/privacy/7"
+msgid "If your browser asks not to be tracked (Do Not Track or Global Privacy Control), visits and errors are not sent. You can also refuse here, at the end of this page."
+msgstr "Si su navegador pide que no le rastreen (Do Not Track o Global Privacy Control), las visitas y los errores no se envían. También puede negarse aquí, al final de esta página."
+
+#. French: ## Si vous ouvrez un compte
+#, fuzzy
+msgctxt "pages/privacy/8"
+msgid "## If you open an account"
+msgstr "## Si abre una cuenta"
+
+#. French: Le compte est un numéro tiré au hasard. Il contient la partie publique de vos clés d'accès, une empreinte de votre code de secours, vos votes et une copie de vos favoris, collections, programmes, séances et objectifs. Les résultats de vos tests et vos réglages d'affichage n'y sont jamais envoyés.
+#, fuzzy
+msgctxt "pages/privacy/9"
+msgid "The account is a random number. It holds the public part of your passkeys, a fingerprint of your recovery code, your votes and a copy of your favourites, collections, programmes, sessions and goals. The results of your tests and your display settings are never sent there."
+msgstr "La cuenta es un número al azar. Contiene la parte pública de sus llaves de acceso, una huella de su código de recuperación, sus votos y una copia de sus favoritos, colecciones, programas, sesiones y objetivos. Los resultados de sus pruebas y sus ajustes de pantalla nunca se envían."
+
+#. French: Deux cookies sont alors nécessaires : l'un vous garde connecté, jusqu'à 90 jours après votre dernière visite, l'autre dure cinq minutes pendant l'usage d'une clé d'accès.
+#, fuzzy
+msgctxt "pages/privacy/10"
+msgid "Two cookies are then needed: one keeps you signed in, up to 90 days after your last visit, the other lasts five minutes while a passkey is used."
+msgstr "Entonces hacen falta dos cookies: una mantiene su sesión abierta, hasta 90 días después de su última visita; la otra dura cinco minutos, mientras se usa una llave de acceso."
+
+#. French: Un carnet d'entraînement peut en dire long sur vous. N'ouvrez un compte que si vous voulez le retrouver sur plusieurs appareils, et n'y écrivez rien sur votre santé. Vous pouvez tout télécharger ou tout supprimer à tout moment depuis la page [Compte](../account/). Un compte que personne n'ouvre pendant deux ans est effacé.
+#, fuzzy
+msgctxt "pages/privacy/11"
+msgid "A training log can say a lot about you. Open an account only if you want to find it again on several devices, and write nothing about your health in it. You can download everything or delete everything at any time from the page [Account](../account/). An account that nobody opens for two years is erased."
+msgstr "Un diario de entrenamiento puede decir mucho de usted. Abra una cuenta solo si quiere encontrarlo en varios dispositivos y no escriba en él nada sobre su salud. Puede descargarlo todo o eliminarlo todo en cualquier momento desde la página [Cuenta](../account/). Una cuenta que nadie abre durante dos años se borra."
+
+#. French: ## L'assistant et l'IA
+#, fuzzy
+msgctxt "pages/privacy/12"
+msgid "## The assistant and AI"
+msgstr "## El asistente y la IA"
+
+#. French: Sans la case « Utiliser une IA », votre message est lu par des règles simples, sur votre appareil. Si vous la cochez, votre message et une liste de noms d'exercices partent vers Groq (États-Unis) ou, si Groq ne répond pas, vers Cloudflare. Ces services ne reçoivent ni votre adresse, ni votre compte. Nous ne gardons pas le message.
+#, fuzzy
+msgctxt "pages/privacy/13"
+msgid "Without the box “Use an AI”, your message is read by simple rules on your device. If you tick it, your message and a list of names of exercises go to Groq (United States) or, if Groq does not answer, to Cloudflare. These services receive neither your address nor your account. We do not keep the message."
+msgstr "Sin la casilla «Usar una IA», unas reglas sencillas leen su mensaje en su dispositivo. Si la marca, su mensaje y una lista de nombres de ejercicios van a Groq (Estados Unidos) o, si Groq no responde, a Cloudflare. Estos servicios no reciben ni su dirección ni su cuenta. Nosotros no guardamos el mensaje."
+
+#. French: [Groq dit](https://console.groq.com/docs/your-data) ne pas conserver les messages par défaut, sauf pour traiter une panne ou un abus, 30 jours au plus. [Cloudflare dit](https://developers.cloudflare.com/workers-ai/platform/data-usage/) ne pas les garder et ne pas s'en servir pour entraîner des modèles. Cette case est réservée aux adultes. N'écrivez rien sur votre santé.
+#, fuzzy
+msgctxt "pages/privacy/14"
+msgid "[Groq says](https://console.groq.com/docs/your-data) that it does not keep messages by default, except to deal with a failure or an abuse, for 30 days at most. [Cloudflare says](https://developers.cloudflare.com/workers-ai/platform/data-usage/) that it does not keep them and does not use them to train models. This box is for adults only. Write nothing about your health."
+msgstr "[Groq dice](https://console.groq.com/docs/your-data) que por defecto no guarda los mensajes, salvo para tratar un fallo o un abuso, durante 30 días como máximo. [Cloudflare dice](https://developers.cloudflare.com/workers-ai/platform/data-usage/) que no los guarda ni los usa para entrenar modelos. Esta casilla es solo para adultos. No escriba nada sobre su salud."
+
+#. French: ## Notre hébergeur
+#, fuzzy
+msgctxt "pages/privacy/15"
+msgid "## Our host"
+msgstr "## Nuestro proveedor"
+
+#. French: Cloudflare, Inc. (États-Unis) transporte et protège le site. Comme tout hébergeur, il voit votre adresse IP quand votre navigateur demande une page. Les données du serveur y sont enregistrées, et leurs copies techniques disparaissent sous 7 jours. Nous gardons aussi notre propre copie des avis et des totaux, remplacée chaque mois. Les comptes et leur contenu n'y figurent jamais. Cloudflare s'est engagé dans le [cadre de protection des données entre l'Union européenne et les États-Unis](https://www.cloudflare.com/fr-fr/privacypolicy/).
+#, fuzzy
+msgctxt "pages/privacy/16"
+msgid "Cloudflare, Inc. (United States) carries and protects the site. Like any host, it sees your IP address when your browser asks for a page. The data of the server is stored there, and its technical copies disappear within 7 days. We also keep our own copy of the feedback and of the totals, replaced every month. Accounts and what they hold are never in it. Cloudflare has joined the [data protection framework between the European Union and the United States](https://www.cloudflare.com/privacypolicy/)."
+msgstr "Cloudflare, Inc. (Estados Unidos) transporta y protege el sitio. Como cualquier proveedor, ve su dirección IP cuando su navegador pide una página. Los datos del servidor se guardan allí y sus copias técnicas desaparecen en 7 días. También guardamos nuestra propia copia de los mensajes y de los totales, que se sustituye cada mes. Las cuentas y su contenido nunca figuran en ella. Cloudflare se ha adherido al [marco de protección de datos entre la Unión Europea y Estados Unidos](https://www.cloudflare.com/privacypolicy/)."
+
+#. French: ## Vos droits
+#, fuzzy
+msgctxt "pages/privacy/17"
+msgid "## Your rights"
+msgstr "## Sus derechos"
+
+#. French: Vous pouvez voir, corriger, emporter ou effacer ce qui vous concerne, vous opposer à son usage ou le limiter. Pour le compte, tout se fait seul depuis la page [Compte](../account/). Pour un avis, donnez son code. Comme nous ne savons pas qui vous êtes, nous ne pouvons pas retrouver vos données sans ce code ou sans votre compte.
+#, fuzzy
+msgctxt "pages/privacy/18"
+msgid "You can see, correct, take away or erase what is about you, object to its use or limit it. For the account, you do all of this yourself from the page [Account](../account/). For feedback, give its code. As we do not know who you are, we cannot find your data without this code or without your account."
+msgstr "Puede ver, corregir, llevarse o borrar lo que se refiere a usted, oponerse a su uso o limitarlo. Para la cuenta, lo hace todo usted mismo desde la página [Cuenta](../account/). Para un mensaje, indique su código. Como no sabemos quién es usted, no podemos encontrar sus datos sin este código o sin su cuenta."
+
+#. French: Le compte et la case de l'IA reposent sur votre accord, que vous pouvez reprendre à tout moment. Les totaux de visites, les rapports d'erreurs et la protection contre les abus reposent sur notre intérêt à faire marcher le site.
+#, fuzzy
+msgctxt "pages/privacy/19"
+msgid "The account and the AI box rest on your consent, which you can take back at any time. The totals of visits, the error reports and the protection against abuse rest on our interest in keeping the site working."
+msgstr "La cuenta y la casilla de la IA se basan en su consentimiento, que puede retirar en cualquier momento. Los totales de visitas, los informes de errores y la protección contra los abusos se basan en nuestro interés en que el sitio funcione."
+
+#, fuzzy
+msgctxt "pages/privacy/20"
+msgid "{contact}"
+msgstr "{contact}"
+
+#. French: Si notre réponse ne vous convient pas, vous pouvez saisir la [CNIL](https://www.cnil.fr/fr/plaintes) ou l'autorité de votre pays.
+#, fuzzy
+msgctxt "pages/privacy/21"
+msgid "If our answer does not suit you, you can turn to the [CNIL](https://www.cnil.fr/en) in France or to the authority of your country."
+msgstr "Si nuestra respuesta no le convence, puede dirigirse a la [CNIL](https://www.cnil.fr/en) en Francia o a la autoridad de su país."
+
+#. French: ## Âge
+#, fuzzy
+msgctxt "pages/privacy/22"
+msgid "## Age"
+msgstr "## Edad"
+
+#. French: Il faut avoir 15 ans ou plus pour ouvrir un compte, et 18 ans pour utiliser l'IA. Tout le reste est ouvert à tous.
+#, fuzzy
+msgctxt "pages/privacy/23"
+msgid "You must be 15 or older to open an account, and 18 to use the AI. Everything else is open to everyone."
+msgstr "Hay que tener 15 años o más para abrir una cuenta y 18 para usar la IA. Todo lo demás está abierto a todo el mundo."
+
+#. French: Dernière mise à jour : {updated}.
+#, fuzzy
+msgctxt "pages/privacy/24"
+msgid "Last update: {updated}."
+msgstr "Última actualización: {updated}."

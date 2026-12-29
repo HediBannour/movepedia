@@ -1,0 +1,53 @@
+id: mv-0850
+slug: oblique-crunch
+name: {en: Oblique Crunch, fr: Crunch oblique}
+aliases:
+  en: [Cross Crunch, Twisting Crunch]
+  fr: [Crunch croisé]
+pattern: lateral_trunk
+position: supine
+level: beginner
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your hands beside your head.
+    - Lift one shoulder and turn it towards the opposite knee.
+    - Lower slowly.
+    - Change sides and let your belly do the work, not your arms.
+  fr:
+    - Sur le dos, genoux pliés, mains de chaque côté de la tête.
+    - Décollez une épaule en la tournant vers le genou opposé.
+    - Redescendez lentement.
+    - Changez de côté ; c'est le ventre qui travaille, pas les bras.
+breathing: lift
+cautions: [neck]
+mistakes:
+  - {id: pulling-on-the-neck, form: neck}
+  - {id: only-the-arms-move, form: arms}
+  - {id: rushing-the-reps, form: tempo}
+easier: [lying-heel-touches]
+harder: [bicycle-crunches]
+animation:
+  file: oblique-crunch
+  seconds: 4.6
+  angles:
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

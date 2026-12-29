@@ -1,0 +1,58 @@
+id: mv-1058
+slug: medicine-ball-overhead-throw
+name: {en: Medicine Ball Overhead Throw, fr: Lancer par-dessus la tête}
+aliases:
+  en: [Soccer Throw, Overhead Pass]
+  fr: [Touche au médecine-ball]
+pattern: vertical_push
+position: standing
+level: intermediate
+goals: [power]
+practices: []
+equipment: [medicine_ball, wall]
+muscles:
+  - {id: lats, role: primary}
+  - {id: core, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand facing a wall, one foot forward, the ball above your head.
+    - Lean back a little and tighten your belly.
+    - Throw the ball forward from behind your head.
+    - Catch it on the rebound.
+  fr:
+    - Face à un mur, un pied devant, ballon au-dessus de la tête.
+    - Inclinez-vous un peu vers l'arrière, ventre contracté.
+    - Lancez le ballon vers l'avant depuis l'arrière de la tête.
+    - Rattrapez-le au rebond.
+breathing: sharp
+cautions: [overhead, space]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: speed-without-control, form: tempo}
+  - {id: throwing-with-the-arms-only}
+easier: []
+harder: []
+animation:
+  file: medicine-ball-overhead-throw
+  seconds: 2.4
+  angles:
+    hip: [-5, 20]
+    shoulder: [120, 150]
+    elbow: [15, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

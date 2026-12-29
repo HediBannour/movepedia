@@ -1,0 +1,60 @@
+id: mv-1370
+slug: hamstring-curl-step
+name: {en: Hamstring Curl Step, fr: Pas talon-fesse de côté}
+aliases:
+  en: [Leg Curl Step, Side Step Hamstring Curl, Aerobics Leg Curl]
+  fr: [Leg curl debout]
+pattern: knee_flexion
+position: standing
+level: beginner
+goals: [warmup, conditioning, coordination]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Step to the side, feet wide apart.
+    - Shift your weight onto one leg and bring the other heel towards your buttock.
+    - Put the foot down and go to the other side.
+    - Keep your thighs pointing at the floor and pull your elbows back with each curl.
+  fr:
+    - Faites un pas de côté, pieds écartés.
+    - Passez votre poids sur une jambe et ramenez l'autre talon vers la fesse.
+    - Reposez le pied et passez de l'autre côté.
+    - Gardez les cuisses vers le sol et tirez les coudes en arrière à chaque flexion.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: knee-swings-forward, form: hip}
+  - {id: looking-at-the-feet, form: neck}
+  - {id: knees-stay-locked, form: stiff}
+easier: []
+harder: []
+animation:
+  file: hamstring-curl-step
+  seconds: 2.4
+  angles:
+    knee: [5, 105]
+    hip: [-5, 20]
+    hip_side: [0, 30]
+    ankle: [-15, 25]
+    shoulder: [10, 25]
+    elbow: [40, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

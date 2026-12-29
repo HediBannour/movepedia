@@ -1,0 +1,53 @@
+id: mv-0891
+slug: landmine-curl
+name: {en: Landmine Curl, fr: Flexion des coudes avec une barre fixée au sol}
+aliases:
+  en: [Barbell Landmine Curl]
+  fr: [Curl landmine]
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [landmine]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand facing the bar and hold its end with both hands, arms straight.
+    - Keep your elbows beside your body.
+    - Curl the end of the bar towards your chest.
+    - Lower slowly.
+  fr:
+    - Debout face à la barre, tenez son extrémité à deux mains, bras tendus.
+    - Gardez les coudes le long du corps.
+    - Montez le bout de la barre vers la poitrine.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: landmine-curl
+  seconds: 3.4
+  angles:
+    elbow: [15, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

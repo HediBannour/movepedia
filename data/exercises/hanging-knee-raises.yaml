@@ -1,0 +1,57 @@
+id: mv-0500
+slug: hanging-knee-raises
+name: {en: Hanging Knee Raises, fr: Levée de genoux suspendu}
+aliases:
+  en: [Hanging Knee Raise, Hanging Knee Tucks, Bar Knee Raise]
+  fr: []
+pattern: trunk_flexion
+position: hanging
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms, shoulders down.
+    - Do not swing.
+    - Lift your knees and curl your pelvis up.
+    - Lower your legs slowly.
+  fr:
+    - Suspendez-vous à la barre, bras tendus, épaules basses.
+    - Ne vous balancez pas.
+    - Montez les genoux et enroulez le bassin.
+    - Redescendez lentement les jambes.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: legs-lift-only-a-little, form: half}
+  - {id: body-swings, form: swing}
+easier: [captains-chair-knee-raise, alternating-hanging-knee-raise]
+harder: [hanging-leg-raise, tuck-front-lever, hanging-oblique-knee-raise, weighted-hanging-knee-raise]
+animation:
+  file: hanging-knee-raises
+  seconds: 3.2
+  angles:
+    knee: [10, 110]
+    hip: [0, 110]
+    spine: [0, 15]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

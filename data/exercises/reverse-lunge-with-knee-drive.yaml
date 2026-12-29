@@ -1,0 +1,59 @@
+id: mv-1723
+slug: reverse-lunge-with-knee-drive
+name: {en: Reverse Lunge with Knee Drive, fr: "Fente arrière, genou levé"}
+aliases:
+  en: [Reverse Lunge to Knee Drive, Reverse Lunge to High Knee]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, power, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart.
+    - Take a long step back and lower that knee towards the floor.
+    - Keep your weight on the front foot and your trunk upright.
+    - Push through the front heel, stand up and lift the back knee to hip height in one movement. Change legs after your set.
+  fr:
+    - Debout, pieds à largeur de hanches.
+    - Faites un grand pas en arrière et descendez ce genou vers le sol.
+    - Gardez le poids sur le pied avant et le buste droit.
+    - Poussez dans le talon avant, redressez-vous et levez le genou arrière à hauteur de hanche d'un seul geste. Changez de jambe après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: upper-back-slouches, form: slouch}
+easier: [bodyweight-reverse-lunge]
+harder: [dumbbell-reverse-lunge-with-knee-drive]
+animation:
+  file: reverse-lunge-with-knee-drive
+  seconds: 3.8
+  angles:
+    knee: [15, 110]
+    hip: [5, 85]
+    ankle: [25, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

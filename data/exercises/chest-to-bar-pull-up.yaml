@@ -1,0 +1,58 @@
+id: mv-1992
+slug: chest-to-bar-pull-up
+name: {en: Chest-to-Bar Pull-Up, fr: Traction poitrine à la barre}
+aliases:
+  en: [Chest-to-Bar, C2B Pull-Up, Strict Chest-to-Bar Pull-Up]
+  fr: [Chest to bar]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength, muscle]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms. Palms face away from you, hands a little wider than your shoulders.
+    - Pull your shoulders down, away from your ears.
+    - Pull until your upper chest touches the bar, elbows close behind you.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Suspendez-vous à la barre, bras tendus. Paumes vers l'avant, mains un peu plus larges que les épaules.
+    - Abaissez les épaules, loin des oreilles.
+    - Tirez jusqu'à toucher la barre avec le haut de la poitrine, coudes serrés vers l'arrière.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: chest-stays-far-from-the-bar, form: half}
+  - {id: legs-kick-to-help, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [pull-ups]
+harder: []
+animation:
+  file: chest-to-bar-pull-up
+  seconds: 3
+  angles:
+    shoulder: [60, 155]
+    elbow: [20, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

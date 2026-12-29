@@ -1,0 +1,62 @@
+id: mv-1039
+slug: rope-climb
+name: {en: Rope Climb, fr: Grimper à la corde}
+aliases:
+  en: [Climbing the Rope]
+  fr: [Montée de corde]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength, conditioning]
+practices: [calisthenics]
+equipment: [climbing_rope]
+muscles:
+  - {id: lats, role: primary}
+  - {id: forearms, role: primary}
+  - {id: biceps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: core, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Grip the rope with straight arms, one hand above the other.
+    - Lift your knees and lock the rope between your feet.
+    - Stand up on your feet and move your hands higher.
+    - Come down hand under hand, never sliding.
+  fr:
+    - Saisissez la corde bras tendus, une main au-dessus de l'autre.
+    - Montez les genoux et bloquez la corde entre les pieds.
+    - Poussez sur les pieds et montez les mains.
+    - Redescendez main sous main, sans jamais glisser.
+breathing: rhythm
+cautions: [hard, anchor]
+mistakes:
+  - {id: climbing-with-the-arms-only, form: arms}
+  - {id: dropping-instead-of-lowering, form: tempo}
+  - {id: grip-gives-up-first}
+easier: [seated-rope-climb]
+harder: []
+animation:
+  file: rope-climb
+  seconds: 5.2
+  angles:
+    knee: [55, 145]
+    hip: [25, 90]
+    shoulder: [30, 155]
+    elbow: [5, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

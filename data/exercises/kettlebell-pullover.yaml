@@ -1,0 +1,55 @@
+id: mv-1983
+slug: kettlebell-pullover
+name: {en: Kettlebell Pullover, fr: Pullover avec kettlebell}
+aliases:
+  en: [KB Pullover, Bench Kettlebell Pullover]
+  fr: []
+pattern: vertical_pull
+position: supine
+level: intermediate
+goals: [muscle, mobility]
+practices: []
+equipment: [kettlebell, bench]
+muscles:
+  - {id: lats, role: primary}
+  - {id: chest, role: primary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back on a bench and hold a kettlebell by the sides of its handle above your chest, arms almost straight.
+    - Lower the weight in an arc behind your head.
+    - Stop before your ribs lift or your back arches.
+    - Pull it back above your chest by the same path.
+  fr:
+    - Allongez-vous sur un banc et tenez un kettlebell par les côtés de la poignée au-dessus de la poitrine, bras presque tendus.
+    - Descendez la charge en arc derrière la tête.
+    - Arrêtez-vous avant que les côtes ne montent ou que le dos ne se creuse.
+    - Ramenez-la au-dessus de la poitrine par le même chemin.
+breathing: lower
+cautions: [shoulder]
+mistakes:
+  - {id: ribs-lift-and-the-back-arches, form: arch}
+  - {id: only-half-of-the-way-shoulders, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: kettlebell-pullover
+  seconds: 3.8
+  angles:
+    shoulder: [100, 165]
+    elbow: [20, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

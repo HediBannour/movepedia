@@ -1,0 +1,64 @@
+id: mv-0629
+slug: worlds-greatest-stretch
+name: {en: World's Greatest Stretch, fr: Grande fente avec ouverture du bras}
+aliases:
+  en: [Lunge Thoracic Rotation Stretch, WGS]
+  fr: [World's greatest stretch]
+pattern: stretch
+position: plank
+level: intermediate
+goals: [mobility, warmup]
+practices: []
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: adductors, role: primary}
+  - {id: obliques, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Start in a push-up position.
+    - Step one foot forward next to your hand.
+    - Let your hips sink. Turn your chest and reach one arm to the ceiling.
+    - Step back and change sides.
+  fr:
+    - Partez en position de pompe.
+    - Avancez un pied à côté de la main.
+    - Laissez descendre les hanches. Tournez la poitrine et tendez un bras vers le plafond.
+    - Revenez et changez de côté.
+breathing: calm
+cautions: [wrist]
+mistakes:
+  - {id: chest-sinks-to-the-floor, form: slouch}
+  - {id: not-far-enough-torso, form: half}
+  - {id: going-in-too-fast, form: tempo}
+easier: []
+harder: []
+animation:
+  file: worlds-greatest-stretch
+  seconds: 8
+  angles:
+    knee: [5, 150]
+    hip: [0, 160]
+    hip_side: [5, 65]
+    ankle: [-5, 45]
+    shoulder: [55, 95]
+    elbow: [5, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

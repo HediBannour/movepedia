@@ -1,0 +1,53 @@
+id: mv-0750
+slug: pilates-open-leg-rocker
+name: {en: Pilates Open-Leg Rocker, fr: "Balancier, jambes ouvertes (Pilates)"}
+aliases:
+  en: [Open Leg Rocker]
+  fr: [Open leg rocker]
+pattern: trunk_flexion
+position: seated
+level: advanced
+goals: [coordination, balance]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit, hold your ankles and stretch your legs into a V.
+    - Find your balance just behind your sitting bones.
+    - Round your back and roll back to your shoulder blades.
+    - Roll up to balance again without bending your knees.
+  fr:
+    - Asseyez-vous, tenez les chevilles et tendez les jambes en V.
+    - Trouvez l'équilibre juste derrière les os des fesses.
+    - Arrondissez le dos et roulez jusqu'aux omoplates.
+    - Revenez en équilibre sans plier les genoux.
+breathing: rhythm
+cautions: [spine, hard]
+mistakes:
+  - {id: head-falls-back, form: neck}
+  - {id: knees-bend, form: knees}
+easier: [pilates-seal]
+harder: []
+animation:
+  file: pilates-open-leg-rocker
+  seconds: 3
+  angles:
+    elbow: [5, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

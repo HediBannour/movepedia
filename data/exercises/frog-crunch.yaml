@@ -1,0 +1,54 @@
+id: mv-0858
+slug: frog-crunch
+name: {en: Frog Crunch, fr: Crunch en grenouille}
+aliases:
+  en: [Butterfly Crunch, Frog Sit-Up Crunch]
+  fr: [Crunch papillon]
+pattern: trunk_flexion
+position: supine
+level: beginner
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with the soles of your feet together and your knees open.
+    - Put your hands beside your head.
+    - Lift your shoulders by rounding your upper back.
+    - Lower slowly without pulling on your head.
+  fr:
+    - Sur le dos, plantes des pieds jointes, genoux ouverts.
+    - Placez les mains de chaque côté de la tête.
+    - Décollez les épaules en arrondissant le haut du dos.
+    - Redescendez lentement sans tirer sur la tête.
+breathing: lift
+cautions: [neck]
+mistakes:
+  - {id: pulling-on-the-neck, form: neck}
+  - {id: shoulders-rest-on-the-floor, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [crunches]
+harder: [crunch-with-legs-up]
+animation:
+  file: frog-crunch
+  seconds: 2.8
+  angles:
+    spine: [0, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

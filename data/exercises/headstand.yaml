@@ -1,0 +1,58 @@
+id: mv-1002
+slug: headstand
+name: {en: Headstand, fr: Équilibre sur la tête}
+aliases:
+  en: [Sirsasana, Supported Headstand, Forearm Headstand]
+  fr: [Poirier sur la tête, Sirsasana]
+pattern: balance
+position: support
+level: advanced
+goals: [balance, posture]
+practices: [calisthenics]
+equipment: [mat, wall]
+muscles:
+  - {id: core, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel near a wall and put your forearms on the floor, fingers laced, elbows shoulder-width apart.
+    - Put the top of your head on the floor, the back of it against your hands.
+    - Press into your forearms, straighten your legs and walk your feet in until your hips are above your shoulders.
+    - Lift one knee at a time, then straighten your legs slowly. Come down the same way.
+  fr:
+    - À genoux près d'un mur, posez les avant-bras au sol, doigts croisés, coudes à largeur d'épaules.
+    - Posez le haut de la tête au sol, l'arrière contre les mains.
+    - Appuyez dans les avant-bras, tendez les jambes et rapprochez les pieds jusqu'à amener les hanches au-dessus des épaules.
+    - Montez un genou à la fois, puis tendez lentement les jambes. Redescendez par le même chemin.
+breathing: hold
+cautions: [hard, headstand]
+mistakes:
+  - {id: legs-fall-over-the-head, form: arch}
+  - {id: shoulders-sink-to-the-ears, form: shrug}
+  - {id: pushing-off-with-a-jump}
+easier: [pike-push-up]
+harder: [forearm-stand]
+animation:
+  file: headstand
+  seconds: 6.4
+  angles:
+    knee: [5, 130]
+    hip: [0, 120]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

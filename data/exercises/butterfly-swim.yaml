@@ -1,0 +1,63 @@
+id: mv-0680
+slug: butterfly-swim
+name: {en: Butterfly Swim, fr: Papillon}
+aliases:
+  en: [Butterfly, Butterfly Stroke, Swimming Butterfly]
+  fr: []
+pattern: swim
+position: prone
+level: advanced
+goals: [conditioning, endurance]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: lats, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: chest, role: secondary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie flat in the water, body long, eyes on the bottom.
+    - Keep your hips near the surface.
+    - Move like a wave and bring both arms forward together.
+    - Glide for a moment between strokes.
+  fr:
+    - Allongez-vous dans l'eau, corps long, regard vers le fond.
+    - Gardez le bassin près de la surface.
+    - Ondulez et ramenez les deux bras ensemble vers l'avant.
+    - Laissez-vous glisser un instant entre les mouvements.
+breathing: swim
+cautions: [water]
+mistakes:
+  - {id: head-lifts-too-high-to-breathe, form: head}
+  - {id: legs-sink, form: sink}
+easier: []
+harder: []
+animation:
+  file: butterfly-swim
+  seconds: 1.9
+  angles:
+    knee: [5, 40]
+    hip: [-5, 20]
+    shoulder: [20, 170]
+    elbow: [10, 60]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

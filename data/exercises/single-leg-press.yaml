@@ -1,0 +1,58 @@
+id: mv-0075
+slug: single-leg-press
+name: {en: Single-Leg Press, fr: "Presse à cuisses horizontale, une jambe"}
+aliases:
+  en: [Single Leg Leg Press, Unilateral Leg Press, One-Leg Press Machine, Single-Leg Machine Press]
+  fr: []
+pattern: squat
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Sit with your back and hips flat against the pads and place one foot in the middle of the platform.
+    - Bend the knee slowly towards your chest.
+    - Stop before your hips roll or lift.
+    - Push the platform away. Change legs.
+  fr:
+    - Installez-vous dos et bassin plaqués aux coussins et placez un pied au milieu de la plateforme.
+    - Fléchissez lentement le genou vers la poitrine.
+    - Arrêtez-vous avant que le bassin ne tourne ou ne décolle.
+    - Poussez la plateforme. Changez de jambe.
+breathing: lower
+cautions: [machine]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: only-half-of-the-way-down-knees, form: half}
+easier: [machine-horizontal-leg-press]
+harder: []
+animation:
+  file: single-leg-press
+  seconds: 3.8
+  angles:
+    knee: [35, 115]
+    hip: [85, 125]
+    ankle: [15, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

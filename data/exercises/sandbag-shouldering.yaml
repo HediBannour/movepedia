@@ -1,0 +1,64 @@
+id: mv-1046
+slug: sandbag-shouldering
+name: {en: Sandbag Shouldering, fr: Sac de sable à l'épaule}
+aliases:
+  en: [Sandbag to Shoulder]
+  fr: [Épaulé de sac]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, conditioning]
+practices: [strongman]
+equipment: [sandbag]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand over the bag and grip it with both arms.
+    - Pull it onto your thighs with a straight back.
+    - Drive your hips forward and roll it onto one shoulder.
+    - Guide it back down in front of you and change shoulders.
+  fr:
+    - Placez-vous au-dessus du sac et saisissez-le à deux bras.
+    - Tirez-le sur les cuisses, dos droit.
+    - Avancez vivement les hanches et faites-le rouler sur une épaule.
+    - Ramenez-le devant vous jusqu'au sol et changez d'épaule.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: back-twists-to-lift, form: twist}
+  - {id: stages-run-together, form: tempo}
+  - {id: load-drifts-away}
+easier: [sandbag-bear-hug-squat]
+harder: [sandbag-over-shoulder-throw, atlas-stone-load]
+animation:
+  file: sandbag-shouldering
+  seconds: 10.4
+  angles:
+    knee: [5, 130]
+    hip: [-5, 155]
+    ankle: [0, 25]
+    shoulder: [20, 100]
+    elbow: [5, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

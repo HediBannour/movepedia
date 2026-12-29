@@ -1,0 +1,61 @@
+id: mv-1233
+slug: overhead-shelf-reach
+name: {en: Shelf Reach, fr: Ranger en hauteur}
+aliases:
+  en: [Reach and Place]
+  fr: [Poser un objet sur une étagère]
+pattern: vertical_push
+position: standing
+level: beginner
+goals: [daily, strength]
+practices: []
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: core, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a light object close to your chest.
+    - Put one foot slightly forward.
+    - Lift the object overhead and place it on the shelf.
+    - Bring it back down with both hands.
+  fr:
+    - Tenez un objet léger près de la poitrine.
+    - Avancez légèrement un pied.
+    - Montez l'objet au-dessus de la tête et posez-le sur l'étagère.
+    - Redescendez-le à deux mains.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: load-drifts-away}
+easier: []
+harder: []
+animation:
+  file: overhead-shelf-reach
+  seconds: 5.8
+  angles:
+    knee: [5, 20]
+    ankle: [0, 15]
+    shoulder: [10, 120]
+    elbow: [70, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

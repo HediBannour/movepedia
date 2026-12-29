@@ -1,0 +1,62 @@
+id: mv-1603
+slug: vinyasa-flow
+name: {en: Vinyasa Flow, fr: Enchaînement vinyasa}
+aliases:
+  en: [Vinyasa, Chaturanga to Up Dog to Down Dog, Yoga Push-Up Flow]
+  fr: [Vinyasa]
+pattern: mobility
+position: support
+level: intermediate
+goals: [mobility, strength, endurance]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: lats, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start in Downward-Facing Dog and move forward into a plank.
+    - Lower yourself halfway, elbows close to your ribs.
+    - Roll over your toes, straighten your arms and lift your chest.
+    - Push your hips up and back into Downward-Facing Dog. One breath for each movement.
+  fr:
+    - Partez du chien tête en bas et avancez en planche.
+    - Descendez à mi-hauteur, coudes près des côtes.
+    - Basculez sur le dessus des pieds, tendez les bras et montez la poitrine.
+    - Repoussez les hanches vers le haut et l'arrière jusqu'au chien tête en bas. Une respiration par mouvement.
+breathing: rhythm
+cautions: [spine, wrist]
+mistakes:
+  - {id: back-rounds-or-sags, form: back}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: moving-ahead-of-the-breath, form: tempo}
+easier: []
+harder: []
+animation:
+  file: vinyasa-flow
+  seconds: 8.4
+  angles:
+    knee: [5, 65]
+    hip: [-5, 115]
+    ankle: [-80, 50]
+    shoulder: [15, 160]
+    elbow: [5, 125]
+    spine: [0, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

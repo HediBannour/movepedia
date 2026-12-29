@@ -1,0 +1,60 @@
+id: mv-0028
+slug: squat-to-calf-raise
+name: {en: Squat to Calf Raise, fr: Squat puis montée sur pointes}
+aliases:
+  en: [Bodyweight Squat to Calf Raise, Squat into Heel Raise]
+  fr: []
+pattern: squat
+position: standing
+level: beginner
+goals: [conditioning, warmup]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet shoulder-width apart, arms free.
+    - Squat down with your heels on the floor.
+    - Stand up and continue onto the balls of your feet.
+    - Lower your heels slowly before the next squat.
+  fr:
+    - Debout, pieds à largeur d'épaules, bras libres.
+    - Descendez en squat, talons au sol.
+    - Relevez-vous et continuez jusqu'à la pointe des pieds.
+    - Reposez les talons lentement avant le squat suivant.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+easier: []
+harder: []
+animation:
+  file: squat-to-calf-raise
+  seconds: 4.4
+  angles:
+    knee: [5, 115]
+    hip: [0, 115]
+    hip_side: [5, 20]
+    ankle: [-30, 35]
+    shoulder: [15, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

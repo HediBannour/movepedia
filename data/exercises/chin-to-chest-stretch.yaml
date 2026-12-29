@@ -1,0 +1,52 @@
+id: mv-1622
+slug: chin-to-chest-stretch
+name: {en: Chin-to-Chest Stretch, fr: "Menton vers la poitrine, assis"}
+aliases:
+  en: [Seated Neck Flexion Stretch, Hands-Behind-Head Neck Stretch]
+  fr: [Étirement de la nuque]
+pattern: stretch
+position: seated
+level: beginner
+goals: [mobility, recovery]
+practices: [office]
+equipment: [chair]
+muscles:
+  - {id: neck, role: primary}
+  - {id: traps, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit tall and clasp your hands behind your head.
+    - Let your chin come down towards your chest.
+    - Leave the weight of your hands on your head, without pulling.
+    - Breathe while the back of your neck stretches, then lift your head slowly.
+  fr:
+    - Asseyez-vous bien droit et croisez les doigts derrière la tête.
+    - Laissez descendre le menton vers la poitrine.
+    - Laissez reposer le poids des mains sur la tête, sans tirer.
+    - Respirez pendant que la nuque s'étire, puis relevez lentement la tête.
+breathing: calm
+cautions: [neckcare]
+mistakes:
+  - {id: hand-pulls-on-the-head, form: pull}
+  - {id: upper-back-slouches, form: slouch}
+easier: []
+harder: []
+animation:
+  file: chin-to-chest-stretch
+  seconds: 5.6
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

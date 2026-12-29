@@ -1,0 +1,62 @@
+id: mv-1534
+slug: kettlebell-clean-and-press
+name: {en: Kettlebell Clean and Press, fr: Épaulé et développé à un bras avec kettlebell}
+aliases:
+  en: [KB Clean and Press, Single-Arm Kettlebell Clean and Press, One-Arm Kettlebell Clean and Press]
+  fr: [Clean and press avec kettlebell]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, strength, conditioning]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: glutes, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Swing a kettlebell back between your legs with one hand, back flat.
+    - Drive your hips forward and bring the bell to your shoulder, elbow close to your body.
+    - Steady yourself.
+    - Push it overhead, lower it to your shoulder, then let it swing back. Change arms after your set.
+  fr:
+    - Balancez un kettlebell vers l'arrière entre les jambes, d'une main, dos plat.
+    - Avancez vivement les hanches et amenez la charge à l'épaule, coude près du corps.
+    - Stabilisez-vous.
+    - Poussez-la au-dessus de la tête, ramenez-la à l'épaule, puis laissez-la repartir en balancé. Changez de bras après la série.
+breathing: brace
+cautions: [technique, overhead]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: load-drifts-away, form: far}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: kettlebell-clean-and-press
+  seconds: 4
+  angles:
+    knee: [10, 40]
+    hip: [-5, 95]
+    ankle: [0, 15]
+    shoulder: [25, 170]
+    elbow: [5, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,55 @@
+id: mv-1867
+slug: straddle-planche
+name: {en: Straddle Planche, fr: Planche jambes écartées}
+aliases:
+  en: [Straddled Planche]
+  fr: [Planche écart]
+pattern: horizontal_push
+position: support
+level: advanced
+goals: [strength, balance]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: triceps, role: primary}
+  - {id: chest, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Place your hands on the floor or on low bars, arms straight.
+    - Lean your shoulders forward, past your hands.
+    - Lift your feet and stretch both legs back, spread wide, until your body is level.
+    - Hold with your arms locked, hips level with your shoulders, and keep breathing.
+  fr:
+    - Posez les mains au sol ou sur des barres basses, bras tendus.
+    - Avancez les épaules au-delà des mains.
+    - Décollez les pieds et tendez les deux jambes vers l'arrière, très écartées, jusqu'à être à l'horizontale.
+    - Tenez bras verrouillés, hanches à hauteur d'épaules, en respirant.
+breathing: hold
+cautions: [hard, wrist]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: hips-drop, form: drop}
+easier: [tuck-planche]
+harder: []
+animation:
+  file: straddle-planche
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

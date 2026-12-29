@@ -1,0 +1,61 @@
+id: mv-1430
+slug: spinning-back-kick
+name: {en: Spinning Back Kick, fr: Coup de pied arrière retourné}
+aliases:
+  en: [Turning Back Kick, Spinning Rear Kick, Spin Back Kick]
+  fr: [Coup de pied retourné]
+pattern: rotation
+position: standing
+level: advanced
+goals: [power, coordination, balance]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: quads, role: primary}
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: calves, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in a fighting stance with your hands up.
+    - Turn on your front foot until your back faces the target, and look over your shoulder.
+    - Lift the back knee and drive the heel straight at the target, toes pointing down.
+    - Pull the leg in, finish the turn and come back to your stance, hands up. Practise with each leg.
+  fr:
+    - Mettez-vous en garde, mains hautes.
+    - Pivotez sur le pied avant jusqu'à tourner le dos à la cible et regardez par-dessus l'épaule.
+    - Montez le genou arrière et poussez le talon droit vers la cible, orteils vers le bas.
+    - Repliez la jambe, finissez le tour et revenez en garde, mains hautes. Entraînez-vous avec chaque jambe.
+breathing: sharp
+cautions: [strike, balance]
+mistakes:
+  - {id: kicking-without-looking, form: look}
+  - {id: hands-drop-from-the-face, form: guard}
+  - {id: hips-do-not-turn, form: early}
+easier: []
+harder: []
+animation:
+  file: spinning-back-kick
+  seconds: 3.2
+  angles:
+    knee: [10, 120]
+    hip: [-25, 75]
+    hip_side: [0, 50]
+    ankle: [-55, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

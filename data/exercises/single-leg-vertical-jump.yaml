@@ -1,0 +1,61 @@
+id: mv-1554
+slug: single-leg-vertical-jump
+name: {en: Single-Leg Vertical Jump, fr: Saut vertical sur une jambe}
+aliases:
+  en: [One-Leg Vertical Jump, Single-Leg Countermovement Jump]
+  fr: []
+pattern: jump
+position: standing
+level: advanced
+goals: [power, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg, the other foot off the floor.
+    - Bend your knee and swing your arms back.
+    - Jump straight up and drive the free knee upwards.
+    - Land softly on the same foot with a bent knee and steady yourself. Change legs after your set.
+  fr:
+    - Debout sur une jambe, l'autre pied décollé.
+    - Pliez le genou et lancez les bras en arrière.
+    - Sautez à la verticale en montant le genou libre.
+    - Réceptionnez-vous en souplesse sur le même pied, genou plié, et stabilisez-vous. Changez de jambe après la série.
+breathing: sharp
+cautions: [impact, balance]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [vertical-jump]
+harder: []
+animation:
+  file: single-leg-vertical-jump
+  seconds: 2.8
+  angles:
+    knee: [5, 85]
+    hip: [-5, 75]
+    ankle: [-25, 35]
+    shoulder: [10, 125]
+    elbow: [15, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

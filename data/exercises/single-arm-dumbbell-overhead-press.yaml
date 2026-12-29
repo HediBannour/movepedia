@@ -1,0 +1,59 @@
+id: mv-0273
+slug: single-arm-dumbbell-overhead-press
+name: {en: Single-Arm Dumbbell Overhead Press, fr: "Développé debout avec haltère, un bras"}
+aliases:
+  en: [One-Arm Dumbbell Overhead Press, One-Arm Dumbbell Shoulder Press, Standing One-Arm Dumbbell Press, Dumbbell Single Arm Overhead Press]
+  fr: []
+pattern: vertical_push
+position: standing
+level: beginner
+goals: [strength, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart and hold a dumbbell in one hand at shoulder height.
+    - Tighten your trunk so that you do not lean.
+    - Push the weight up until your arm is straight.
+    - Lower it slowly. Change arms.
+  fr:
+    - Debout, pieds à largeur de hanches, tenez un haltère d'une main à hauteur d'épaule.
+    - Gainez-vous pour ne pas vous pencher.
+    - Poussez la charge jusqu'à tendre le bras.
+    - Redescendez-la lentement. Changez de bras.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arm-stops-short, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [single-arm-landmine-press]
+harder: [single-arm-kettlebell-military-press-to-side, javelin-press]
+animation:
+  file: single-arm-dumbbell-overhead-press
+  seconds: 3.2
+  angles:
+    shoulder: [30, 170]
+    elbow: [25, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

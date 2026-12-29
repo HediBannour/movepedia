@@ -1,0 +1,53 @@
+id: mv-0389
+slug: dumbbell-wrist-extension
+name: {en: Dumbbell Wrist Extension, fr: Extension des poignets avec haltères}
+aliases:
+  en: [DB Wrist Extension, Dumbbell Reverse Wrist Curl, Seated Dumbbell Wrist Extension, Palms-Down Dumbbell Wrist Curl]
+  fr: []
+pattern: wrist
+position: seated
+level: beginner
+goals: [strength]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: forearms, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with a dumbbell in each hand, palms down. Rest your forearms on your thighs, wrists past your knees.
+    - Let your hands drop slowly.
+    - Lift the backs of your hands as far as you can.
+    - Keep your forearms on your legs.
+  fr:
+    - Asseyez-vous, un haltère dans chaque main, paumes vers le bas. Posez les avant-bras sur les cuisses, poignets au-delà des genoux.
+    - Laissez descendre lentement les mains.
+    - Relevez le dos des mains le plus loin possible.
+    - Gardez les avant-bras sur les jambes.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: only-half-of-the-way-wrists, form: half}
+  - {id: forearms-lift-off-the-legs, form: lift}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: dumbbell-wrist-extension
+  seconds: 2.6
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

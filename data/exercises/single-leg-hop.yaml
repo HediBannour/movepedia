@@ -1,0 +1,60 @@
+id: mv-0550
+slug: single-leg-hop
+name: {en: Single-Leg Hop, fr: Saut sur une jambe}
+aliases:
+  en: [Single-Leg Hops, One-Leg Hop, Same-Foot Hop]
+  fr: []
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, balance, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg with the knee slightly bent.
+    - Swing your arms and push off.
+    - Land softly on the same leg, knee in line with your toes.
+    - Steady yourself before the next one. Change legs.
+  fr:
+    - Debout sur une jambe, genou légèrement plié.
+    - Lancez les bras et poussez.
+    - Réceptionnez-vous en souplesse sur la même jambe, genou dans l'axe des orteils.
+    - Stabilisez-vous avant de recommencer. Changez de jambe.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [jump-rope]
+harder: [single-leg-bound]
+animation:
+  file: single-leg-hop
+  seconds: 0.9
+  angles:
+    knee: [25, 55]
+    hip: [15, 40]
+    ankle: [-20, 25]
+    shoulder: [15, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

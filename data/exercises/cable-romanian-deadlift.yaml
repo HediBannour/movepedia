@@ -1,0 +1,59 @@
+id: mv-1111
+slug: cable-romanian-deadlift
+name: {en: Cable Romanian Deadlift, fr: Soulevé de terre roumain à la poulie}
+aliases:
+  en: [Cable RDL]
+  fr: [Soulevé jambes semi-tendues à la poulie]
+pattern: hinge
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a bar on the low pulley and step back until the cable is tight.
+    - Unlock your knees and push your hips back.
+    - Go down until the back of your thighs stretches.
+    - Come back up by tightening your glutes.
+  fr:
+    - Tenez une barre à la poulie basse et reculez jusqu'à tendre le câble.
+    - Déverrouillez les genoux et reculez les hanches.
+    - Descendez jusqu'à étirer l'arrière des cuisses.
+    - Remontez en contractant les fessiers.
+breathing: lower
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: [barbell-romanian-deadlift]
+animation:
+  file: cable-romanian-deadlift
+  seconds: 4
+  angles:
+    knee: [10, 45]
+    hip: [0, 100]
+    shoulder: [15, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-0239
+slug: dumbbell-close-grip-push-up
+name: {en: Dumbbell Close-Grip Push-Up, fr: Pompe serrée sur haltères}
+aliases:
+  en: [Close-Grip Push-Up on a Dumbbell, DB Close-Grip Push-Up]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, muscle, endurance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold two dumbbells on the floor under your chest, wrists straight, and walk your feet back.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor.
+    - Push the floor away until your arms are straight.
+  fr:
+    - Tenez deux haltères au sol sous la poitrine, poignets droits, et reculez les pieds.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol.
+    - Repoussez le sol jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [diamond-push-ups]
+harder: []
+animation:
+  file: dumbbell-close-grip-push-up
+  seconds: 3
+  angles:
+    shoulder: [70, 85]
+    elbow: [10, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

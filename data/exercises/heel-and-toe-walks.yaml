@@ -1,0 +1,56 @@
+id: mv-0641
+slug: heel-and-toe-walks
+name: {en: Heel and Toe Walks, fr: Marche sur les talons et sur les pointes}
+aliases:
+  en: [Toe and Heel Walks, Walking on Heels and Toes, Heel Walks and Toe Walks]
+  fr: []
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, coordination, warmup, daily]
+practices: []
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: tibialis, role: primary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall with some free space in front of you.
+    - Walk a few steps on your heels, toes up.
+    - Then walk a few steps on your toes, heels up.
+    - Keep your trunk tall and take short steps.
+  fr:
+    - Debout, avec un peu d'espace devant vous.
+    - Faites quelques pas sur les talons, orteils relevés.
+    - Puis quelques pas sur la pointe des pieds.
+    - Gardez le buste droit et faites de petits pas.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: steps-too-quick, form: tempo}
+easier: []
+harder: []
+animation:
+  file: heel-and-toe-walks
+  seconds: 6.4
+  angles:
+    knee: [5, 60]
+    hip: [-15, 30]
+    ankle: [-25, 60]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

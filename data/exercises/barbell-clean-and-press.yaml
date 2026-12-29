@@ -1,0 +1,67 @@
+id: mv-0518
+slug: barbell-clean-and-press
+name: {en: Barbell Clean and Press, fr: Épaulé et développé à la barre}
+aliases:
+  en: [Barbell Clean & Press, Clean and Press, Clean & Press]
+  fr: [Clean and press]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, strength, conditioning]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: side_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start with the weight near the floor, back flat.
+    - Stand up fast and bring the weight to your shoulders.
+    - Steady yourself.
+    - Push it overhead, then lower it to your shoulders and to the floor under control.
+  fr:
+    - Partez charge près du sol, dos plat.
+    - Redressez-vous vite et amenez la charge aux épaules.
+    - Stabilisez-vous.
+    - Poussez-la au-dessus de la tête, puis ramenez-la aux épaules et au sol en contrôlant.
+breathing: brace
+cautions: [technique, overhead]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: [hang-clean]
+harder: [barbell-clean-and-jerk]
+animation:
+  file: barbell-clean-and-press
+  seconds: 7.5
+  angles:
+    knee: [5, 105]
+    hip: [-5, 145]
+    ankle: [-15, 30]
+    shoulder: [25, 160]
+    elbow: [20, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

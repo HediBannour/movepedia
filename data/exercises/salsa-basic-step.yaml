@@ -1,0 +1,58 @@
+id: mv-1375
+slug: salsa-basic-step
+name: {en: Salsa Basic Step, fr: Pas de base de la salsa}
+aliases:
+  en: [Salsa Basic, Salsa Forward and Back Basic]
+  fr: [Salsa]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, conditioning]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Step forward with your left foot.
+    - Put your weight back on the right foot, then bring the left one beside it. Pause for one beat.
+    - Step back with your right foot.
+    - Put your weight back on the left foot, then bring the right one beside it. Pause for one beat.
+  fr:
+    - Avancez le pied gauche.
+    - Reposez votre poids sur le pied droit, puis ramenez le gauche à côté. Un temps de pause.
+    - Reculez le pied droit.
+    - Reposez votre poids sur le pied gauche, puis ramenez le droit à côté. Un temps de pause.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: hips-stay-stiff, form: hips}
+  - {id: steps-are-too-long, form: long}
+  - {id: looking-at-the-feet, form: neck}
+easier: []
+harder: []
+animation:
+  file: salsa-basic-step
+  seconds: 3.2
+  angles:
+    knee: [20, 60]
+    hip: [-5, 25]
+    hip_side: [0, 20]
+    ankle: [10, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,52 @@
+id: mv-1133
+slug: band-ankle-eversion
+name: {en: Band Ankle Turn-Out, fr: Éversion de la cheville à l'élastique}
+aliases:
+  en: [Banded Ankle Eversion]
+  fr: [Cheville vers l'extérieur]
+pattern: ankle
+position: seated
+level: beginner
+goals: [strength, balance]
+practices: []
+equipment: [band]
+muscles:
+  - {id: calves, role: primary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Sit with your legs straight and a band around both feet.
+    - Keep your heels on the floor.
+    - Turn the sole of one foot outwards.
+    - Come back slowly; only your ankle moves. Change feet after your set.
+  fr:
+    - Asseyez-vous, jambes tendues, un élastique autour des deux pieds.
+    - Gardez les talons au sol.
+    - Tournez la plante d'un pied vers l'extérieur.
+    - Revenez lentement ; seule la cheville bouge. Changez de pied après la série.
+breathing: rhythm
+cautions: [band]
+mistakes:
+  - {id: whole-leg-turns, form: knees}
+  - {id: foot-turns-only-a-little, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: band-ankle-eversion
+  seconds: 3.2
+  angles:
+    knee: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

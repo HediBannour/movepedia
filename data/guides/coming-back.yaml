@@ -1,0 +1,25 @@
+slug: coming-back
+title: { en: Coming back after a break, fr: Reprendre après une pause }
+short:
+  en: 'You lose less than you fear, and it comes back faster than the first time. Start lighter than before and give it a few weeks.'
+  fr: 'Vous perdez moins que vous ne le craignez, et cela revient plus vite que la première fois. Reprenez plus léger qu''avant et laissez passer quelques semaines.'
+parts:
+  - title: { en: What a break costs, fr: Ce que coûte une pause }
+    text:
+      - en: 'Stopping strength training lowers strength and power, and more so the longer it lasts. The loss is larger after 65.'
+        fr: 'Arrêter le renforcement fait baisser la force et la puissance, d''autant plus que l''arrêt dure. La perte est plus grande après 65 ans.'
+        by: [{ ref: bosquet-2013, passage: 'A dose-response relationship between the amplitude of SMD and the duration of training cessation was identified. The effect of resistance training cessation was found to be larger in older people (> 65 years old).' }]
+  - title: { en: It comes back quickly, fr: Cela revient vite }
+    text:
+      - en: 'In a trial, one group trained 20 weeks in a row. The other took a 10-week break in the middle. Both ended up equally strong, because strength and size came back quickly.'
+        fr: 'Dans un essai, un groupe s''est entraîné 20 semaines de suite. L''autre a fait une pause de 10 semaines au milieu. À la fin, les deux étaient aussi forts, car la force et le muscle sont vite revenus.'
+        by: [{ ref: halonen-2024, passage: 'PRT and CTR ended up in similar postintervention adaptations, as decreased muscle strength and size during detraining in PRT regained rapidly during retraining.' }]
+      - en: 'A smaller trial with 14 young men found the same with breaks of 3 weeks.'
+        fr: 'Un essai plus petit avec 14 jeunes hommes a trouvé la même chose avec des pauses de 3 semaines.'
+        by: [{ ref: ogasawara-2013, passage: '3-week detraining/6-week retraining cycles result in muscle hypertrophy similar to that occurring with continuous resistance training after 24 weeks' }]
+practice:
+  - { en: 'After a few weeks off, start with about half of the sets and clearly lighter loads. Soreness on the first days will be stronger than usual.', fr: 'Après quelques semaines d''arrêt, reprenez avec environ la moitié des séries et des charges nettement plus légères. Les premières courbatures seront plus fortes que d''habitude.' }
+  - { en: 'After an injury, an operation or an illness, ask the person who treated you when to start again and with what.', fr: 'Après une blessure, une opération ou une maladie, demandez à la personne qui vous a soigné quand et comment reprendre.' }
+  - { en: 'Do not try to make up for lost sessions. Just do the next one.', fr: 'Ne cherchez pas à rattraper les séances manquées. Faites simplement la suivante.' }
+exercises: [bodyweight-squat, bodyweight-knee-push-ups, band-row, glute-bridge]
+reviews: []

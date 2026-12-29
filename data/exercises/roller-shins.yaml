@@ -1,0 +1,56 @@
+id: mv-1208
+slug: roller-shins
+name: {en: Shin Foam Rolling, fr: Automassage de l'avant des jambes au rouleau}
+aliases:
+  en: [Foam Rolling the Shins]
+  fr: [Rouleau sur les tibias]
+pattern: mobility
+position: quadruped
+level: beginner
+goals: [recovery]
+practices: [massage]
+equipment: [roller]
+muscles:
+  - {id: tibialis, role: primary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - On your hands, place the front of one lower leg on the roller.
+    - Turn the leg slightly in so that the muscle beside the bone touches the roller.
+    - Roll slowly from below the knee to above the ankle.
+    - Keep most of your weight in your hands. Change legs.
+  fr:
+    - En appui sur les mains, posez l'avant d'une jambe sur le rouleau.
+    - Tournez-la un peu vers l'intérieur pour poser le muscle à côté de l'os.
+    - Roulez lentement du dessous du genou au dessus de la cheville.
+    - Gardez l'essentiel du poids sur les mains. Changez de jambe.
+breathing: calm
+cautions: [massage]
+mistakes:
+  - {id: back-rounds, form: round}
+  - {id: shoulders-sink-to-the-ears, form: sink}
+  - {id: rolling-too-fast, form: tempo}
+  - {id: rolling-over-a-joint}
+  - {id: pressing-too-hard}
+easier: []
+harder: []
+animation:
+  file: roller-shins
+  seconds: 5.6
+  angles:
+    knee: [100, 115]
+    hip: [95, 115]
+    shoulder: [75, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,55 @@
+id: mv-2036
+slug: side-plank-with-leg-raise
+name: {en: Side Plank with Leg Raise, fr: "Planche latérale, jambe levée"}
+aliases:
+  en: [Side Plank Leg Lift, Star Side Plank, Side Plank Abduction]
+  fr: [Planche latérale étoile]
+pattern: lateral_trunk
+position: side
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: obliques, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side and support yourself on one arm, the elbow or hand under your shoulder.
+    - Lift your hips into a straight line.
+    - Keep your hips high and lift the upper leg, straight, without rolling back.
+    - Lower it slowly. Change sides after your set.
+  fr:
+    - Sur le côté, en appui sur un bras, coude ou main sous l'épaule.
+    - Montez le bassin pour former une ligne droite.
+    - Gardez les hanches hautes et montez la jambe du dessus, tendue, sans basculer en arrière.
+    - Redescendez-la lentement. Changez de côté après la série.
+breathing: lift
+cautions: [hold]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: chest-rolls-forward, form: roll}
+  - {id: rushing-the-reps, form: tempo}
+easier: [elbow-side-plank]
+harder: []
+animation:
+  file: side-plank-with-leg-raise
+  seconds: 3.2
+  angles:
+    hip_side: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

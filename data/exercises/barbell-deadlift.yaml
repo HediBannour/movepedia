@@ -1,0 +1,73 @@
+id: mv-0094
+slug: barbell-deadlift
+name: {en: Barbell Deadlift, fr: Soulevé de terre à la barre}
+aliases:
+  en: [Deadlift, Conventional Deadlift, BB Deadlift, Conventional Barbell Deadlift]
+  fr: [SDT, Soulevé de terre, Deadlift]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, muscle, daily]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: quads, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: forearms, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with the middle of your feet under the bar, feet hip-width apart.
+    - Bend your hips and knees and grip the bar with straight arms, back flat.
+    - Tighten your trunk and push the floor away; the bar stays close to your legs.
+    - Stand tall, then lower the bar the same way.
+  fr:
+    - Placez le milieu des pieds sous la barre, pieds à largeur de hanches.
+    - Fléchissez hanches et genoux et saisissez la barre bras tendus, dos plat.
+    - Gainez-vous et poussez dans le sol ; la barre reste près des jambes.
+    - Tenez-vous droit, puis reposez la barre de la même façon.
+breathing: brace
+cautions: [heavy, back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-start-too-low, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [trap-bar-deadlift, barbell-rack-pull, smith-machine-deadlift]
+harder: [deficit-deadlift, snatch-grip-deadlift, barbell-clean-pull, paused-deadlift, axle-deadlift]
+animation:
+  file: barbell-deadlift
+  seconds: 4.2
+  angles:
+    knee: [5, 90]
+    hip: [5, 140]
+    ankle: [-5, 20]
+    shoulder: [20, 60]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1371/journal.pone.0229507
+    authors: Martín-Fuentes et al.
+    title: Electromyographic activity in deadlift exercise and its variants. A systematic review
+    year: 2020
+    read: abstract
+    claim:
+      en: In a review of studies, the lower back and the front of the thighs were the most active muscles, before the glutes and the hamstrings.
+      fr: Dans une revue d'études, le bas du dos et l'avant des cuisses étaient les plus actifs, devant les fessiers et les ischio-jambiers.
+    passage: Erector spinae and quadriceps muscles are more activated than gluteus maximus and biceps femoris muscles within Deadlift exercises
+    level: systematic-review
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

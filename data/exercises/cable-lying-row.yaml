@@ -1,0 +1,60 @@
+id: mv-1118
+slug: cable-lying-row
+name: {en: Lying Cable Row, fr: Tirage couché à la poulie}
+aliases:
+  en: [Supine Cable Row]
+  fr: [Tirage allongé sur le dos]
+pattern: horizontal_pull
+position: supine
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [cable, mat]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back under a pulley placed above your chest.
+    - Hold the bar with straight arms.
+    - Pull it down to your chest and press your shoulder blades into the floor.
+    - Let it go up slowly.
+  fr:
+    - Allongez-vous sur le dos sous une poulie placée au-dessus de la poitrine.
+    - Tenez la barre bras tendus.
+    - Tirez-la vers la poitrine en pressant les omoplates au sol.
+    - Laissez-la remonter lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-leave-the-floor, form: up}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: elbows-flare-out}
+  - {id: shoulders-creep-up-to-the-ears}
+  - {id: wrists-bend-back}
+easier: []
+harder: []
+animation:
+  file: cable-lying-row
+  seconds: 3.2
+  angles:
+    shoulder: [45, 90]
+    elbow: [20, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

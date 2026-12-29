@@ -1,0 +1,57 @@
+id: mv-0881
+slug: clapping-push-up
+name: {en: Clapping Push-Up, fr: Pompe claquée}
+aliases:
+  en: [Clap Push-Up, Plyometric Push-Up]
+  fr: [Pompe avec claquement de mains]
+pattern: horizontal_push
+position: plank
+level: advanced
+goals: [power]
+practices: [calisthenics]
+equipment: [none]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start in a push-up position.
+    - Lower your chest under control.
+    - Push up so fast that your hands leave the floor, and clap once.
+    - Land with soft elbows and find your line before the next one.
+  fr:
+    - Partez en position de pompe.
+    - Descendez la poitrine en contrôlant.
+    - Poussez assez vite pour décoller les mains et claquez-les une fois.
+    - Atterrissez coudes souples et replacez-vous avant la suivante.
+breathing: sharp
+cautions: [hard, wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: head-drops-forward, form: neck}
+easier: [push-up]
+harder: [plyometric-kettlebell-push-up]
+animation:
+  file: clapping-push-up
+  seconds: 2.6
+  angles:
+    ankle: [10, 25]
+    shoulder: [55, 80]
+    elbow: [5, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

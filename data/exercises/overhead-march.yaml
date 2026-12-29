@@ -1,0 +1,59 @@
+id: mv-1449
+slug: overhead-march
+name: {en: Overhead March, fr: "Marche sur place, haltères au-dessus de la tête"}
+aliases:
+  en: [Dumbbell Overhead March, Overhead Marching]
+  fr: [Montées de genoux bras chargés en haut]
+pattern: carry
+position: standing
+level: intermediate
+goals: [strength, balance, posture]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: core, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Press a dumbbell in each hand above your head and lock your arms.
+    - Tighten your belly and lower your ribs so that your back does not arch.
+    - Lift one knee to hip height, pause, then put the foot down quietly.
+    - Change legs while the weights stay still above your shoulders.
+  fr:
+    - Poussez un haltère dans chaque main au-dessus de la tête et verrouillez les bras.
+    - Contractez le ventre et abaissez les côtes pour ne pas creuser le dos.
+    - Montez un genou à hauteur de hanche, marquez une pause, puis reposez le pied sans bruit.
+    - Changez de jambe pendant que les charges restent immobiles au-dessus des épaules.
+breathing: hold
+cautions: [overhead, balance]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: knees-stay-too-low, form: low}
+  - {id: torso-leans-back, form: back}
+easier: []
+harder: []
+animation:
+  file: overhead-march
+  seconds: 2
+  angles:
+    knee: [10, 95]
+    hip: [0, 85]
+    ankle: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

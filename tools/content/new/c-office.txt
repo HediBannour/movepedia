@@ -1,0 +1,81 @@
+@seated-cat-cow|b seated mobility mobility,posture chair calm comfort common|Dos rond, dos creux, sur une chaise|Seated Cat Cow, Chair Cat-Cow|Chat-vache assis
+Sit at the front of a chair with your feet flat and your hands on your thighs. | Breathe out and round your back, chin towards your chest. | Breathe in, tip your pelvis forward and lift your chest. | Move slowly from one to the other.
+Assis au bord d'une chaise, pieds à plat, mains sur les cuisses. | Soufflez et arrondissez le dos, menton vers la poitrine. | Inspirez, basculez le bassin vers l'avant et levez la poitrine. | Passez lentement de l'un à l'autre.
+@seated-spinal-twist-on-a-chair|b seated rotation mobility,posture chair calm back uni time common|Torsion du dos sur une chaise|Chair Twist, Seated Spinal Rotation|Rotation du buste assis
+Sit tall with your feet flat on the floor. | Turn your chest to one side and hold the back of the chair. | Grow taller as you breathe in, turn a little more as you breathe out. | Keep both hips on the seat. Change sides.
+Assis bien droit, pieds à plat au sol. | Tournez la poitrine d'un côté et tenez le dossier. | Grandissez-vous en inspirant, tournez un peu plus en soufflant. | Gardez les deux fesses sur l'assise. Changez de côté.
+@seated-side-bend-on-a-chair|b seated lateral_trunk mobility chair calm comfort uni time|Inclinaison latérale sur une chaise|Chair Side Bend, Seated Side Stretch|Étirement latéral assis
+Sit tall and hold the seat with one hand. | Raise the other arm. | Lean to the side of the hand on the seat. | Keep both hips down and breathe. Change sides.
+Assis bien droit, tenez l'assise d'une main. | Levez l'autre bras. | Penchez-vous du côté de la main posée. | Gardez les deux fesses sur l'assise et respirez. Changez de côté.
+@seated-forward-fold-on-a-chair|b seated stretch mobility,recovery chair calm back time|Flexion avant sur une chaise|Chair Forward Fold|Relâchement du dos assis
+Sit at the front of a chair with your feet flat and apart. | Roll forward slowly, head first, over your thighs. | Let your arms and head hang. | Breathe, then roll up slowly.
+Assis au bord d'une chaise, pieds à plat et écartés. | Enroulez-vous lentement vers l'avant, la tête d'abord, au-dessus des cuisses. | Laissez pendre les bras et la tête. | Respirez, puis déroulez le dos lentement.
+@seated-upper-back-stretch|b seated stretch mobility,posture chair calm comfort time common|Étirement du haut du dos, assis|Seated Upper Back Hug, Rhomboid Stretch|Étirement entre les omoplates
+Sit tall, clasp your hands and stretch your arms forward. | Push your hands away and round your upper back. | Let your head follow gently. | Breathe between your shoulder blades.
+Assis bien droit, joignez les mains et tendez les bras devant. | Poussez les mains au loin et arrondissez le haut du dos. | Laissez la tête suivre doucement. | Respirez entre les omoplates.
+@seated-overhead-reach|b seated stretch mobility,posture chair calm shoulder time|Étirement vers le haut, assis|Seated Overhead Stretch|Grandissement assis
+Sit tall with your feet flat on the floor. | Clasp your hands and turn your palms up. | Push them towards the ceiling. | Keep your ribs down and your shoulders low, and breathe.
+Assis bien droit, pieds à plat au sol. | Joignez les mains et tournez les paumes vers le haut. | Poussez-les vers le plafond. | Gardez les côtes et les épaules basses, et respirez.
+@seated-cactus-arms|b seated mobility posture,mobility chair calm shoulder common|Bras en cactus, assis|Seated Goalpost Arms, Chest Opener|Ouverture de poitrine assise
+Sit tall and raise your arms with your elbows bent in front of you. | Open your arms to the sides, elbows at shoulder height. | Draw your shoulder blades together. | Close again slowly.
+Assis bien droit, bras levés devant vous, coudes pliés. | Ouvrez les bras sur les côtés, coudes à hauteur d'épaules. | Rapprochez les omoplates. | Refermez lentement.
+@seated-eagle-arms|b seated stretch mobility chair calm shoulder uni time|Bras de l'aigle, assis|Seated Garudasana Arms|Garudasana assis
+Sit tall and cross one arm under the other, elbows bent. | Bring your palms or the backs of your hands together. | Lift your elbows a little and move them away from your chest. | Breathe between your shoulder blades. Change sides.
+Assis bien droit, croisez un bras sous l'autre, coudes pliés. | Rapprochez les paumes ou le dos des mains. | Montez un peu les coudes et éloignez-les de la poitrine. | Respirez entre les omoplates. Changez de côté.
+@seated-cross-body-shoulder-stretch|b seated stretch mobility chair calm shoulder uni time|Étirement de l'épaule, bras croisé, assis|Seated Cross-Body Stretch|Étirement de l'arrière de l'épaule assis
+Sit tall and bring one arm across your chest. | Hold it above the elbow with the other hand. | Draw it gently towards you. | Keep your shoulder low and your chest facing forward. Change sides.
+Assis bien droit, passez un bras devant la poitrine. | Tenez-le au-dessus du coude avec l'autre main. | Ramenez-le doucement vers vous. | Gardez l'épaule basse et la poitrine face à l'avant. Changez de côté.
+@seated-neck-rotation|b seated neck mobility,posture chair calm neckcare common|Rotation de la tête, assis|Neck Turns, Seated Head Turns|Tourner la tête assis
+Sit tall with your shoulders relaxed. | Turn your head slowly to one side, chin level. | Pause where it is still comfortable. | Return to the centre and turn to the other side.
+Assis bien droit, épaules relâchées. | Tournez lentement la tête d'un côté, menton à l'horizontale. | Marquez un temps là où c'est encore confortable. | Revenez au centre et tournez de l'autre côté.
+@seated-assisted-neck-stretch|b seated stretch mobility,recovery chair calm neckcare uni time|Étirement du cou avec la main, assis|Seated Upper Trap Stretch, Assisted Neck Side Bend|Étirement du trapèze assis
+Sit tall and hold the seat with one hand. | Tilt your head away from that side. | Rest the other hand on your head without pulling. | Breathe and let the weight of the hand do the work. Change sides.
+Assis bien droit, tenez l'assise d'une main. | Inclinez la tête du côté opposé. | Posez l'autre main sur la tête, sans tirer. | Respirez et laissez agir le poids de la main. Changez de côté.
+@seated-figure-four-stretch|b seated stretch mobility chair calm knee uni time common|Étirement des fessiers sur une chaise|Seated Pigeon, Chair Figure 4, Seated Piriformis Stretch|Pigeon sur une chaise, Étirement en quatre assis
+Sit tall and place one ankle on the other thigh, just above the knee. | Let the raised knee sink without pushing it. | Lean forward from your hips with a long back. | Breathe into your buttock. Change sides.
+Assis bien droit, posez une cheville sur l'autre cuisse, juste au-dessus du genou. | Laissez descendre le genou levé sans appuyer dessus. | Penchez-vous à partir des hanches, dos long. | Respirez dans la fesse. Changez de côté.
+@seated-hamstring-stretch-on-a-chair|b seated stretch mobility chair calm back uni time|Étirement de l'arrière de la cuisse sur une chaise|Chair Hamstring Stretch|Étirement des ischio-jambiers assis
+Sit at the front of a chair and stretch one leg forward, heel on the floor. | Pull your toes towards you. | Lean forward from your hips with a flat back. | Stop when you feel the back of your thigh. Change sides.
+Assis au bord d'une chaise, tendez une jambe devant, talon au sol. | Ramenez les orteils vers vous. | Penchez-vous à partir des hanches, dos plat. | Arrêtez-vous quand vous sentez l'arrière de la cuisse. Changez de côté.
+@seated-marching|b seated trunk_stability daily,warmup chair rhythm comfort common|Marche assise|Seated March, Chair Marching, Seated Knee Lifts|Montées de genoux assis
+Sit tall at the front of a chair, away from the backrest. | Lift one knee a few centimetres. | Lower it and lift the other one. | Keep a steady rhythm and a still trunk.
+Assis bien droit au bord d'une chaise, sans toucher le dossier. | Levez un genou de quelques centimètres. | Reposez-le et levez l'autre. | Gardez un rythme régulier et le buste immobile.
+@seated-leg-extension-on-a-chair|b seated knee_extension strength,daily chair lift knee common|Extension de la jambe sur une chaise|Chair Leg Extension, Seated Knee Extension, Long Arc Quad|Extension du genou assis
+Sit tall with your thighs on the seat. | Straighten one knee until the leg is level. | Tighten your thigh for a moment. | Lower slowly and change legs.
+Assis bien droit, cuisses posées sur l'assise. | Tendez un genou jusqu'à avoir la jambe à l'horizontale. | Serrez la cuisse un instant. | Redescendez lentement et changez de jambe.
+@seated-knee-openers|b seated hip_abduction strength,mobility chair lift comfort|Ouverture des genoux, assis|Seated Hip Abduction, Seated Clamshell|Abduction des hanches assis
+Sit tall with your feet and knees together. | Keep your feet flat and open your knees. | Pause when they are as wide as is comfortable. | Close them slowly.
+Assis bien droit, pieds et genoux joints. | Gardez les pieds à plat et ouvrez les genoux. | Marquez un temps quand ils sont écartés sans forcer. | Refermez lentement.
+@seated-heel-raises|b seated ankle strength,recovery chair rhythm comfort common|Lever des talons, assis|Seated Calf Raise without Weight, Seated Heel Lifts|Montées sur la pointe des pieds assis
+Sit tall with your feet flat under your knees. | Lift both heels as high as you can. | Pause on the balls of your feet. | Lower slowly.
+Assis bien droit, pieds à plat sous les genoux. | Décollez les deux talons le plus haut possible. | Marquez un temps sur l'avant des pieds. | Redescendez lentement.
+@seated-toe-raises|b seated ankle strength,recovery chair rhythm comfort|Lever des orteils, assis|Seated Toe Lifts, Seated Tibialis Raise|Relevés de pointes assis
+Sit tall with your feet flat on the floor. | Keep your heels down and lift the front of both feet. | Pause at the top. | Lower slowly.
+Assis bien droit, pieds à plat au sol. | Gardez les talons au sol et levez l'avant des deux pieds. | Marquez un temps en haut. | Redescendez lentement.
+@sit-to-stand|b standing squat strength,daily chair lower knee common|Se lever d'une chaise|Chair Stand, Chair Squat, Sit-to-Stand Exercise|Assis-debout, Lever de chaise
+Sit at the front of a stable chair with your feet under your knees. | Lean forward until your nose is above your toes. | Push through both feet and stand up tall. | Sit down slowly without dropping onto the seat.
+Assis au bord d'une chaise stable, pieds sous les genoux. | Penchez-vous jusqu'à avoir le nez au-dessus des orteils. | Poussez dans les deux pieds et levez-vous. | Rasseyez-vous lentement, sans vous laisser tomber.
+@desk-push-up|b plank horizontal_push strength,muscle desk lower wrist common|Pompe contre un bureau|Counter Push-Up, Desk Press-Up|Pompe inclinée au bureau
+Put your hands on the edge of a heavy, stable desk, a little wider than your shoulders. | Step back until your body is straight. | Bend your elbows and bring your chest towards the edge. | Push away until your arms are straight.
+Posez les mains au bord d'un bureau lourd et stable, un peu plus larges que les épaules. | Reculez jusqu'à avoir le corps droit. | Pliez les coudes et approchez la poitrine du bord. | Repoussez jusqu'à tendre les bras.
+@standing-shoulder-stretch-at-a-desk|b standing stretch mobility,posture desk calm shoulder time common|Étirement des épaules contre un bureau|Desk Lat Stretch, Desk Downward Dog|Chien tête en bas au bureau
+Stand facing a stable desk and put your hands on it, shoulder-width apart. | Walk back and bend forward from your hips. | Let your chest sink between your arms. | Keep your neck in line with your back and breathe.
+Debout face à un bureau stable, posez les mains dessus, à largeur d'épaules. | Reculez et penchez-vous à partir des hanches. | Laissez descendre la poitrine entre les bras. | Gardez la nuque dans l'axe du dos et respirez.
+@supported-heel-raise|b standing ankle strength,daily support lift balance common|Montée sur la pointe des pieds avec appui|Standing Heel Raise with Support, Bodyweight Calf Raise|Mollets debout avec appui
+Stand tall and rest your fingertips on a stable support. | Rise onto the balls of both feet. | Pause at the top. | Lower slowly until your heels touch the floor.
+Debout, posez le bout des doigts sur un appui stable. | Montez sur l'avant des deux pieds. | Marquez un temps en haut. | Redescendez lentement jusqu'à poser les talons.
+@standing-calf-stretch-at-a-wall|b standing stretch mobility,recovery wall calm comfort uni time common|Étirement du mollet contre un mur|Wall Calf Stretch, Gastrocnemius Stretch|Étirement des mollets debout
+Put your hands on a wall and step one foot back. | Keep the back leg straight and the heel down, toes pointing at the wall. | Bend the front knee and lean forward. | Hold and breathe. Change sides.
+Posez les mains contre un mur et reculez un pied. | Gardez la jambe arrière tendue, talon au sol, orteils vers le mur. | Pliez le genou avant et penchez-vous. | Tenez en respirant. Changez de côté.
+@standing-back-extension|b standing trunk_extension mobility,posture none calm back|Extension du dos debout|Standing Back Bend, Standing Lumbar Extension|Inclinaison arrière debout
+Stand with your feet hip-width apart and your hands on your lower back. | Lift your chest. | Lean back gently over your hands. | Return after a breath. Keep your knees straight and your neck long.
+Debout, pieds à largeur de hanches, mains dans le bas du dos. | Levez la poitrine. | Penchez-vous doucement en arrière au-dessus des mains. | Revenez après une respiration. Gardez les genoux tendus et la nuque longue.
+@standing-quad-stretch|b standing stretch mobility,recovery support calm balance,knee uni time common|Étirement de l'avant de la cuisse debout|Standing Quadriceps Stretch|Étirement du quadriceps debout
+Stand on one leg and hold on to a support. | Take the other ankle behind you. | Bring your heel towards your buttock with your knees side by side. | Stand tall without arching your back. Change sides.
+Debout sur une jambe, tenez-vous à un appui. | Attrapez l'autre cheville derrière vous. | Ramenez le talon vers la fesse, genoux côte à côte. | Restez droit sans creuser le dos. Changez de côté.
+@standing-arm-swings|b standing mobility warmup,mobility none rhythm shoulder|Balancement des bras debout|Arm Swings, Horizontal Arm Swings|Ouverture et fermeture des bras
+Stand tall with your arms out to the sides. | Swing them across your chest, one over the other. | Swing them open again. | Keep it easy and change the upper arm each time.
+Debout bien droit, bras sur les côtés. | Croisez-les devant la poitrine, l'un au-dessus de l'autre. | Rouvrez-les. | Restez souple et changez le bras du dessus à chaque fois.
+@standing-hip-circles|b standing mobility warmup,mobility none rhythm comfort|Cercles du bassin debout|Hip Circles, Hula Circles|Rotation du bassin
+Stand with your feet hip-width apart and your hands on your hips. | Draw a slow circle with your hips. | Keep your shoulders almost still and your knees soft. | Change direction after a few circles.
+Debout, pieds à largeur de hanches, mains sur les hanches. | Tracez un cercle lent avec le bassin. | Gardez les épaules presque immobiles et les genoux souples. | Changez de sens après quelques cercles.

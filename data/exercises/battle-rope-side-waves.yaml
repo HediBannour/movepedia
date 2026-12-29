@@ -1,0 +1,57 @@
+id: mv-1149
+slug: battle-rope-side-waves
+name: {en: Battle Rope Side Waves, fr: Vagues latérales aux cordes}
+aliases:
+  en: [Lateral Battle Rope Waves]
+  fr: [Ondulations de côté]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: []
+equipment: [battle_ropes]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your knees bent and a rope end in each hand.
+    - Move both hands from side to side at waist height.
+    - Make the ropes snake along the floor.
+    - Keep your belly tight and your hips quiet.
+  fr:
+    - Debout, genoux pliés, une extrémité de corde dans chaque main.
+    - Déplacez les deux mains d'un côté à l'autre, à hauteur de taille.
+    - Faites serpenter les cordes au sol.
+    - Gardez le ventre contracté et le bassin calme.
+breathing: rhythm
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: legs-stay-too-straight, form: stiff}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: only-the-arms-move}
+easier: []
+harder: []
+animation:
+  file: battle-rope-side-waves
+  seconds: 0.8
+  angles:
+    elbow: [45, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

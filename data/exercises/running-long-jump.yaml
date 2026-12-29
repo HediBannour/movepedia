@@ -1,0 +1,63 @@
+id: mv-1429
+slug: running-long-jump
+name: {en: Running Long Jump, fr: Saut en longueur avec élan}
+aliases:
+  en: [Long Jump, Track Long Jump, Long Jump with a Run-Up]
+  fr: [Saut en longueur en athlétisme]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: [sports]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: core, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Run up faster and faster towards the board.
+    - Put your take-off foot down flat and push upwards, the other knee high.
+    - Stay tall in the air, then bring your arms and both legs forward.
+    - Land in soft sand on both heels, bend your knees and let your hips pass over your feet.
+  fr:
+    - Courez de plus en plus vite vers la planche.
+    - Posez le pied d'appel à plat et poussez vers le haut, l'autre genou haut.
+    - Grandissez-vous en l'air, puis ramenez les bras et les deux jambes vers l'avant.
+    - Retombez dans le sable sur les deux talons, pliez les genoux et laissez passer les hanches au-dessus des pieds.
+breathing: sharp
+cautions: [impact, space]
+mistakes:
+  - {id: last-step-is-too-long, form: step}
+  - {id: feet-drop-before-landing, form: legs}
+  - {id: landing-on-stiff-legs, form: stiff}
+easier: []
+harder: []
+animation:
+  file: running-long-jump
+  seconds: 3.1
+  angles:
+    knee: [5, 135]
+    hip: [-40, 135]
+    ankle: [-30, 55]
+    shoulder: [10, 165]
+    elbow: [10, 100]
+    spine: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

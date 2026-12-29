@@ -1,0 +1,58 @@
+id: mv-1318
+slug: torso-circles
+name: {en: Torso Circles, fr: Cercles du buste}
+aliases:
+  en: [Trunk Circles, Standing Trunk Circles, Waist Circles]
+  fr: [Rotations du buste]
+pattern: mobility
+position: standing
+level: beginner
+goals: [warmup, mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: core, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet a little wider than your hips and your hands on your hips.
+    - Lean forward slightly, then take your trunk round to one side, back, and to the other side.
+    - Draw one slow circle, legs straight but not locked.
+    - Change direction after a few circles.
+  fr:
+    - Debout, pieds un peu plus larges que les hanches, mains sur les hanches.
+    - Penchez-vous légèrement vers l'avant, puis emmenez le buste d'un côté, en arrière et de l'autre côté.
+    - Tracez un cercle lent, jambes tendues sans les verrouiller.
+    - Changez de sens après quelques cercles.
+breathing: rhythm
+cautions: [spine]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: torso-circles
+  seconds: 4.6
+  angles:
+    hip: [-15, 45]
+    hip_side: [0, 25]
+    ankle: [-5, 10]
+    shoulder: [40, 85]
+    elbow: [105, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

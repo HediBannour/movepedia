@@ -1,0 +1,162 @@
+@squat pattern=squat pos=standing goals=strength,muscle,daily breath=lower caut=squat
+Stand with your feet about shoulder-width apart, toes turned out a little. {h} | Bend your hips and knees together and sit down between your heels, chest up. | Go as low as you can with a flat back and your heels down. | Push the floor away and stand up tall.
+Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. {h} | Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit. | Descendez aussi bas que possible en gardant le dos plat et les talons posés. | Poussez dans le sol et redressez-vous complètement.
+@sumosquat pattern=squat pos=standing goals=strength,muscle breath=lower caut=squat
+Stand with your feet well wider than your shoulders, toes turned out. {h} | Sit straight down and press your knees out over your toes. | Stop when your thighs are close to level with the floor. | Push through your whole foot to stand up.
+Debout, pieds nettement plus écartés que les épaules, pointes ouvertes. {h} | Descendez à la verticale en poussant les genoux au-dessus des orteils. | Arrêtez-vous quand les cuisses approchent de l'horizontale. | Poussez avec tout le pied pour vous relever.
+@boxsquat pattern=squat pos=standing goals=strength,daily breath=lower caut=squat
+Stand in front of a box or a bench, feet shoulder-width apart. {h} | Push your hips back and sit down slowly until you touch the box. | Stay tight for a moment; do not drop or bounce. | Push through your heels and stand up.
+Debout devant une caisse ou un banc, pieds à largeur d'épaules. {h} | Reculez les hanches et asseyez-vous lentement jusqu'à toucher la caisse. | Restez gainé un instant, sans vous laisser tomber ni rebondir. | Poussez dans les talons et relevez-vous.
+@bbhack pattern=squat pos=standing goals=strength,muscle breath=lower caut=heavy,back
+{h} | Sit down with a flat back until your thighs are almost level with the floor. | Push the floor away and let the bar travel up along your legs. | Stand tall without leaning back.
+{h} | Descendez dos plat jusqu'à ce que vos cuisses soient presque à l'horizontale. | Poussez dans le sol et laissez la barre remonter le long des jambes. | Terminez bien droit, sans vous pencher en arrière.
+@thruster pattern=squat pos=standing goals=power,conditioning breath=lower caut=overhead,squat
+Stand with your feet shoulder-width apart. {h} | Squat down with your chest up. | Stand up fast and use that speed to push the weight overhead. | Lock your arms above your head, then bring the weight back to your shoulders as you go down.
+Debout, pieds à largeur d'épaules. {h} | Descendez en squat, buste droit. | Relevez-vous vite et servez-vous de cet élan pour pousser la charge au-dessus de la tête. | Tendez les bras en haut, puis ramenez la charge aux épaules en redescendant.
+@beltsquat pattern=squat pos=standing goals=strength,muscle breath=lower caut=squat
+Clip the belt around your hips and stand on the platform, feet shoulder-width apart. | Release the safety and bend your hips and knees together. | Go down until your thighs are about level, then push the platform away to stand up.
+Attachez la ceinture autour des hanches et placez-vous sur la plateforme, pieds à largeur d'épaules. | Libérez la sécurité et fléchissez hanches et genoux ensemble. | Descendez jusqu'à ce que les cuisses soient à peu près horizontales, puis poussez pour vous relever.
+@squatstand pattern=mobility pos=standing goals=mobility,warmup breath=calm
+Stand with your feet shoulder-width apart, bend over and take hold of your toes. | Keep your hands there and pull your hips down into a deep squat, chest up. | Stay a moment, then lift your hips and straighten your legs as far as is comfortable.
+Debout, pieds à largeur d'épaules, penchez-vous et attrapez vos orteils. | Sans lâcher, tirez les hanches vers le bas jusqu'au squat profond, poitrine relevée. | Restez un instant, puis remontez les hanches et tendez les jambes autant que c'est confortable.
+@pry pattern=mobility pos=standing goals=mobility,warmup breath=calm
+{h} Sink into a deep squat with your heels on the floor. | Place your elbows against the inside of your knees. | Rock gently from side to side and let your hips open. Keep your chest up.
+{h} Descendez en squat profond, talons au sol. | Placez les coudes contre l'intérieur des genoux. | Balancez-vous doucement d'un côté à l'autre pour ouvrir les hanches. Gardez la poitrine relevée.
+@ohsquat pattern=squat pos=standing goals=strength,mobility breath=lower caut=overhead,squat
+Hold the weights above your head with straight arms, feet shoulder-width apart. | Squat down slowly and keep the weights above the middle of your feet. | Go only as low as you can with straight arms and a flat back. | Stand up and stay tight.
+Tenez les charges au-dessus de la tête, bras tendus, pieds à largeur d'épaules. | Descendez lentement en gardant les charges au-dessus du milieu des pieds. | N'allez pas plus bas que ce que permettent des bras tendus et un dos plat. | Remontez en restant gainé.
+@squatcalf pattern=squat pos=standing goals=conditioning,warmup breath=lower caut=squat
+Stand with your feet shoulder-width apart, arms free. | Squat down with your heels on the floor. | Stand up and continue onto the balls of your feet. | Lower your heels slowly before the next squat.
+Debout, pieds à largeur d'épaules, bras libres. | Descendez en squat, talons au sol. | Relevez-vous et continuez jusqu'à la pointe des pieds. | Reposez les talons lentement avant le squat suivant.
+@wallsit pattern=squat pos=standing goals=endurance,strength breath=hold caut=hold
+Lean your whole back against a wall and walk your feet forward. | Slide down until your knees and hips make about a right angle. | Hold the position with your weight on your heels and your back flat on the wall.
+Appuyez tout le dos contre un mur et avancez les pieds. | Glissez vers le bas jusqu'à ce que genoux et hanches forment à peu près un angle droit. | Tenez la position, poids sur les talons et dos plaqué au mur.
+@lunge pattern=lunge pos=standing goals=strength,muscle,balance breath=lower caut=balance uni
+Stand tall with your feet hip-width apart. {h} | Take a long step forward and lower your back knee towards the floor. | Keep your front heel down and your trunk upright. | Push through the front foot and step back to the start.
+Debout, pieds à largeur de hanches. {h} | Faites un grand pas en avant et descendez le genou arrière vers le sol. | Gardez le talon avant au sol et le buste droit. | Poussez sur le pied avant et revenez au départ.
+@revlunge pattern=lunge pos=standing goals=strength,muscle,balance breath=lower caut=balance uni
+Stand tall with your feet hip-width apart. {h} | Take a long step back and lower that knee towards the floor. | Keep your weight on the front foot and your trunk upright. | Push through the front heel and bring the back foot forward again.
+Debout, pieds à largeur de hanches. {h} | Faites un grand pas en arrière et descendez ce genou vers le sol. | Gardez le poids sur le pied avant et le buste droit. | Poussez dans le talon avant et ramenez le pied arrière.
+@curtsy pattern=lunge pos=standing goals=strength,muscle,balance breath=lower caut=balance uni
+Stand tall with your feet hip-width apart. {h} | Step back and across, behind your front leg. | Lower until the back knee is near the floor, hips facing forward. | Push through the front foot and return. Change sides.
+Debout, pieds à largeur de hanches. {h} | Reculez une jambe en la croisant derrière l'autre. | Descendez jusqu'à ce que le genou arrière approche du sol, bassin de face. | Poussez sur le pied avant et revenez. Changez de côté.
+@walklunge pattern=lunge pos=standing goals=strength,conditioning,balance breath=lower caut=balance uni
+Stand tall with free space in front of you. {h} | Take a long step and lower your back knee towards the floor. | Push through the front foot and step straight into the next lunge with the other leg. | Keep your trunk upright from step to step.
+Debout, avec de l'espace devant vous. {h} | Faites un grand pas et descendez le genou arrière vers le sol. | Poussez sur le pied avant et enchaînez directement avec l'autre jambe. | Gardez le buste droit d'un pas à l'autre.
+@split pattern=lunge pos=standing goals=strength,muscle,balance breath=lower caut=balance uni
+Stand in a long stride, one foot in front, the back heel lifted. {h} | Lower straight down until the back knee is just above the floor. | Keep your front heel down and your knee in line with your toes. | Push through the front foot to rise. Your feet stay in place.
+En grande fente, un pied devant, talon arrière décollé. {h} | Descendez à la verticale jusqu'à ce que le genou arrière soit juste au-dessus du sol. | Gardez le talon avant au sol et le genou dans l'axe des orteils. | Poussez sur le pied avant pour remonter. Les pieds ne bougent pas.
+@splithold pattern=lunge pos=standing goals=strength,endurance breath=hold caut=hold uni
+Stand in a long stride, one foot in front, the back heel lifted. | Lower until both knees make about a right angle. | Hold still with your trunk upright and your front heel down. Change sides.
+En grande fente, un pied devant, talon arrière décollé. | Descendez jusqu'à ce que les deux genoux forment à peu près un angle droit. | Tenez sans bouger, buste droit et talon avant au sol. Changez de côté.
+@bulgarian pattern=lunge pos=standing goals=strength,muscle,balance breath=lower caut=balance uni
+Stand a long step in front of a bench and rest the top of your back foot on it. {h} | Lower your hips straight down until your front thigh is about level. | Keep the front heel down and the knee in line with your toes. | Push through the front foot to stand up.
+Placez-vous à un grand pas devant un banc et posez-y le dessus du pied arrière. {h} | Descendez les hanches à la verticale jusqu'à ce que la cuisse avant soit à peu près horizontale. | Gardez le talon avant au sol et le genou dans l'axe des orteils. | Poussez sur le pied avant pour remonter.
+@stepup pattern=lunge pos=standing goals=strength,balance,daily breath=lift caut=balance uni
+Stand in front of a firm box. {h} | Place one whole foot on the box. | Push through that heel and stand up on the box; help as little as possible with the lower leg. | Step down slowly and under control.
+Debout devant une caisse stable. {h} | Posez tout un pied sur la caisse. | Poussez dans ce talon et montez sur la caisse, en aidant le moins possible avec l'autre jambe. | Redescendez lentement, en contrôlant.
+@stepupdrive pattern=lunge pos=standing goals=strength,power,balance breath=lift caut=balance uni
+Stand in front of a firm box. {h} | Place one whole foot on the box and push through the heel. | As you rise, drive the other knee up to hip height and balance. | Step down slowly and under control.
+Debout devant une caisse stable. {h} | Posez tout un pied sur la caisse et poussez dans le talon. | En montant, levez l'autre genou à hauteur de hanche et stabilisez-vous. | Redescendez lentement, en contrôlant.
+@pistol pattern=squat pos=standing goals=strength,balance,mobility breath=lower caut=balance uni
+Stand on one leg with the other leg stretched out in front of you. | Sit down slowly, arms forward for balance, heel on the floor. | Go as low as you control, then push through the whole foot to stand up.
+Debout sur une jambe, l'autre tendue devant vous. | Descendez lentement, bras devant pour l'équilibre, talon au sol. | Descendez aussi bas que vous contrôlez, puis poussez avec tout le pied pour remonter.
+@stepdown pattern=squat pos=standing goals=strength,balance,daily breath=lower caut=balance uni
+Stand on a low step on one leg, the other foot hanging free. {h} | Bend the standing leg slowly and lower the free heel towards the floor. | Keep your hips level and your knee in line with your toes. | Touch lightly and push back up.
+Debout sur une marche basse, sur une jambe, l'autre pied dans le vide. {h} | Fléchissez lentement la jambe d'appui et descendez le talon libre vers le sol. | Gardez le bassin horizontal et le genou dans l'axe des orteils. | Effleurez le sol et remontez.
+@latlunge pattern=lunge pos=standing goals=strength,mobility,balance breath=lower caut=balance uni
+Stand tall with your feet together. {h} | Take a wide step to the side and sit back over that leg. | Keep the other leg straight and both feet flat. | Push off and return to the start.
+Debout, pieds joints. {h} | Faites un grand pas de côté et asseyez-vous sur cette jambe. | Gardez l'autre jambe tendue et les deux pieds à plat. | Poussez et revenez au départ.
+@cossack pattern=lunge pos=standing goals=mobility,strength,balance breath=lower caut=balance uni
+Stand with your feet very wide apart. {h} | Shift your weight to one side and sit down deep over that leg. | Keep the other leg straight, toes pointing up. | Rise and go down on the other side.
+Debout, pieds très écartés. {h} | Portez le poids d'un côté et descendez profondément sur cette jambe. | Gardez l'autre jambe tendue, orteils vers le haut. | Remontez et descendez de l'autre côté.
+@legpress pattern=squat pos=seated goals=strength,muscle breath=lower caut=machine
+Sit with your back and hips flat against the pads, feet shoulder-width apart on the platform. | Release the safety and bend your knees slowly towards your chest. | Stop before your lower back lifts off the pad. | Push the platform away without locking your knees hard.
+Installez-vous dos et bassin plaqués aux coussins, pieds à largeur d'épaules sur la plateforme. | Libérez la sécurité et fléchissez lentement les genoux vers la poitrine. | Arrêtez-vous avant que le bas du dos ne décolle. | Poussez la plateforme sans verrouiller brutalement les genoux.
+@legpress1 pattern=squat pos=seated goals=strength,muscle breath=lower caut=machine uni
+Sit with your back and hips flat against the pads and place one foot in the middle of the platform. | Bend the knee slowly towards your chest. | Stop before your hips roll or lift. | Push the platform away. Change legs.
+Installez-vous dos et bassin plaqués aux coussins et placez un pied au milieu de la plateforme. | Fléchissez lentement le genou vers la poitrine. | Arrêtez-vous avant que le bassin ne tourne ou ne décolle. | Poussez la plateforme. Changez de jambe.
+@calfpress pattern=ankle pos=seated goals=muscle,strength breath=lift caut=machine
+Sit in the leg press and place the balls of your feet on the lower edge of the platform. | Let your heels sink towards you until you feel a stretch. | Push through your toes as far as you can, legs almost straight. | Return slowly.
+Installez-vous à la presse et posez l'avant des pieds sur le bord bas de la plateforme. | Laissez les talons descendre vers vous jusqu'à sentir un étirement. | Poussez sur la pointe des pieds aussi loin que possible, jambes presque tendues. | Revenez lentement.
+@machinesquat pattern=squat pos=standing goals=strength,muscle breath=lower caut=machine
+Stand on the platform with your body flat against the pads and your shoulders under the supports. | Release the safety and bend your hips and knees slowly. | Go as low as you can with your hips and back on the pad. | Push through your whole foot to rise.
+Placez-vous sur la plateforme, corps plaqué aux coussins, épaules sous les appuis. | Libérez la sécurité et fléchissez lentement hanches et genoux. | Descendez aussi bas que possible en gardant bassin et dos en contact. | Poussez avec tout le pied pour remonter.
+@sissy pattern=knee_extension pos=standing goals=muscle,strength breath=lower caut=knee
+Lock your feet and calves in the support and stand tall. {h} | Keep a straight line from your knees to your head and lean back as your knees bend. | Go down as far as you control. | Use the front of your thighs to pull yourself back up.
+Calez les pieds et les mollets dans l'appui et tenez-vous droit. {h} | Gardez une ligne droite des genoux à la tête et inclinez-vous en arrière en pliant les genoux. | Descendez aussi loin que vous contrôlez. | Remontez avec l'avant des cuisses.
+@legext pattern=knee_extension pos=seated goals=muscle,strength breath=lift caut=machine
+Sit with your back against the pad and your knees level with the pivot of the machine. | Place the roller just above your ankles. | Straighten your legs, hold for a moment at the top. | Lower the weight slowly.
+Asseyez-vous dos contre le coussin, genoux alignés avec l'axe de la machine. | Placez le boudin juste au-dessus des chevilles. | Tendez les jambes et marquez un temps en haut. | Redescendez lentement.
+@legcurlseat pattern=knee_flexion pos=seated goals=muscle,strength breath=lift caut=machine
+Sit with your back against the pad, knees level with the pivot, the roller behind your ankles. | Lock the thigh pad. | Bend your knees and pull your heels under the seat. | Return slowly until your legs are almost straight.
+Asseyez-vous dos contre le coussin, genoux alignés avec l'axe, boudin derrière les chevilles. | Bloquez le coussin sur les cuisses. | Pliez les genoux et ramenez les talons sous le siège. | Revenez lentement, jambes presque tendues.
+@legcurllying pattern=knee_flexion pos=prone goals=muscle,strength breath=lift caut=machine
+Lie face down with your knees just past the edge of the bench. {h} | Press your hips into the bench. | Bend your knees and bring your heels towards your buttocks. | Lower slowly until your legs are almost straight.
+Allongez-vous sur le ventre, genoux juste au bord du banc. {h} | Plaquez les hanches sur le banc. | Pliez les genoux et ramenez les talons vers les fesses. | Redescendez lentement, jambes presque tendues.
+@nordic pattern=knee_flexion pos=kneeling goals=strength breath=lower caut=hard
+Kneel on a soft mat with your ankles held firmly. | Keep a straight line from your knees to your head. | Lean forward very slowly and slow yourself down with the back of your thighs. | Catch yourself with your hands, then push back up.
+À genoux sur un tapis souple, chevilles solidement maintenues. | Gardez une ligne droite des genoux à la tête. | Penchez-vous très lentement vers l'avant en freinant avec l'arrière des cuisses. | Rattrapez-vous avec les mains, puis remontez.
+@slidecurl pattern=knee_flexion pos=supine goals=strength,muscle breath=lift caut=
+Lie on your back with your heels on a towel or sliders, knees bent. | Lift your hips into a straight line. | Slide your heels away slowly, hips high. | Pull your heels back under your knees.
+Allongez-vous sur le dos, talons sur une serviette ou des patins, genoux pliés. | Montez les hanches pour former une ligne droite. | Faites glisser lentement les talons vers l'avant, hanches hautes. | Ramenez les talons sous les genoux.
+@deadlift pattern=hinge pos=standing goals=strength,muscle,daily breath=brace caut=heavy,back
+Stand with the middle of your feet under the bar, feet hip-width apart. | Bend your hips and knees and grip the bar with straight arms, back flat. | Tighten your trunk and push the floor away; the bar stays close to your legs. | Stand tall, then lower the bar the same way.
+Placez le milieu des pieds sous la barre, pieds à largeur de hanches. | Fléchissez hanches et genoux et saisissez la barre bras tendus, dos plat. | Gainez-vous et poussez dans le sol ; la barre reste près des jambes. | Tenez-vous droit, puis reposez la barre de la même façon.
+@dlight pattern=hinge pos=standing goals=strength,muscle,daily breath=brace caut=back
+Stand with your feet hip-width apart. {h} | Push your hips back, bend your knees a little and lower the weight close to your legs, back flat. | Stop when the weight is near the floor or your back wants to round. | Push the floor away and stand up tall.
+Debout, pieds à largeur de hanches. {h} | Reculez les hanches, pliez un peu les genoux et descendez la charge près des jambes, dos plat. | Arrêtez-vous quand la charge approche du sol ou que le dos veut s'arrondir. | Poussez dans le sol et redressez-vous.
+@sumodl pattern=hinge pos=standing goals=strength,muscle breath=brace caut=heavy,back
+Stand with your feet wide apart, toes turned out, the weight between your feet. | Bend your hips and knees and grip the weight inside your legs, back flat. | Press your knees out and push the floor away. | Stand tall, then lower the weight under control.
+Debout, pieds très écartés, pointes ouvertes, la charge entre les pieds. | Fléchissez hanches et genoux et saisissez la charge entre les jambes, dos plat. | Poussez les genoux vers l'extérieur et le sol vers le bas. | Tenez-vous droit, puis reposez la charge en contrôlant.
+@rdl pattern=hinge pos=standing goals=strength,muscle breath=brace caut=back
+Stand tall with your feet hip-width apart and your knees slightly bent. {h} | Push your hips back and let the weight slide down along your legs, back flat. | Stop when you feel the back of your thighs stretch. | Push your hips forward to stand up.
+Debout, pieds à largeur de hanches, genoux légèrement pliés. {h} | Reculez les hanches et laissez la charge glisser le long des jambes, dos plat. | Arrêtez-vous quand l'arrière des cuisses s'étire. | Poussez les hanches vers l'avant pour vous redresser.
+@sldl pattern=hinge pos=standing goals=strength,muscle breath=brace caut=back
+Stand tall with your feet hip-width apart and your legs almost straight. {h} | Bend at the hips and lower the weight in front of your legs, back flat. | Go as far as the back of your thighs allows. | Lift your trunk by pushing your hips forward.
+Debout, pieds à largeur de hanches, jambes presque tendues. {h} | Penchez-vous à partir des hanches et descendez la charge devant les jambes, dos plat. | Allez aussi loin que l'arrière des cuisses le permet. | Redressez le buste en poussant les hanches vers l'avant.
+@rdl1 pattern=hinge pos=standing goals=strength,balance breath=brace caut=back,balance uni
+Stand on one leg with the knee slightly bent. {h} | Tip forward from the hip and let the free leg rise behind you. | Keep your hips level and your back flat until you feel the thigh stretch. | Push the hip forward and return to standing. Change sides.
+Debout sur une jambe, genou légèrement plié. {h} | Basculez vers l'avant à partir de la hanche et laissez la jambe libre monter derrière vous. | Gardez le bassin horizontal et le dos plat jusqu'à l'étirement de la cuisse. | Poussez la hanche vers l'avant et redressez-vous. Changez de côté.
+@kickstand pattern=hinge pos=standing goals=strength,balance breath=brace caut=back uni
+Stand with most of your weight on the front foot; the back foot only helps you balance on its toes. {h} | Push your hips back with a flat back. | Lower the weight along the front leg until the thigh stretches. | Push the front foot into the floor and stand up. Change sides.
+Debout, presque tout le poids sur le pied avant ; l'autre, sur la pointe, sert seulement à l'équilibre. {h} | Reculez les hanches, dos plat. | Descendez la charge le long de la jambe avant jusqu'à l'étirement. | Poussez sur le pied avant et redressez-vous. Changez de côté.
+@jefferson pattern=stretch pos=standing goals=mobility breath=calm caut=back,hard
+Stand tall, legs straight. {h} | Tuck your chin and roll down very slowly, one part of your spine after the other. | Let your arms hang and stop where the stretch is comfortable. | Roll back up in the reverse order. Use little or no weight.
+Debout, jambes tendues. {h} | Rentrez le menton et enroulez-vous très lentement, une partie du dos après l'autre. | Laissez pendre les bras et arrêtez-vous là où l'étirement reste confortable. | Déroulez dans l'ordre inverse. Peu ou pas de charge.
+@goodmorning pattern=hinge pos=standing goals=strength,warmup breath=brace caut=back
+Stand with your feet hip-width apart and your knees slightly bent. {h} | Push your hips back and lean your trunk forward with a flat back. | Stop before your back rounds. | Push your hips forward to stand up.
+Debout, pieds à largeur de hanches, genoux légèrement pliés. {h} | Reculez les hanches et penchez le buste vers l'avant, dos plat. | Arrêtez-vous avant que le dos ne s'arrondisse. | Poussez les hanches vers l'avant pour vous redresser.
+@hipsweep pattern=mobility pos=standing goals=warmup,mobility breath=calm uni
+Stand with one heel in front of you, that leg straight, toes up. | Push your hips back with a flat back and sweep both hands past your foot. | Rise as your hands swing up, take a step and change legs.
+Debout, un talon devant vous, jambe tendue, orteils relevés. | Reculez les hanches, dos plat, et balayez avec les deux mains le long du pied. | Remontez avec l'élan des bras, faites un pas et changez de jambe.
+@swing pattern=hinge pos=standing goals=power,conditioning breath=sharp caut=back
+Stand with your feet a little wider than your shoulders, the kettlebell in front of you. | Push your hips back and swing the bell back between your legs, back flat. | Snap your hips forward; the bell floats up to chest height on its own. | Let it fall back and go straight into the next swing.
+Debout, pieds un peu plus écartés que les épaules, kettlebell devant vous. | Reculez les hanches et lancez la charge entre les jambes, dos plat. | Poussez vivement les hanches vers l'avant ; la charge monte d'elle-même à hauteur de poitrine. | Laissez-la redescendre et enchaînez.
+@carry pattern=carry pos=standing goals=strength,daily,conditioning breath=hold caut=back
+Pick up the weights with a flat back and stand tall. | Pull your shoulders down and keep your trunk tight. | Walk with short, even steps without swaying. | Put the weights down with a flat back.
+Soulevez les charges dos plat et tenez-vous droit. | Abaissez les épaules et restez gainé. | Marchez à petits pas réguliers, sans vous balancer. | Reposez les charges dos plat.
+@suitcase pattern=carry pos=standing goals=strength,daily,balance breath=hold caut=back uni
+Pick up one weight with a flat back and stand tall. | Do not lean: your shoulders and hips stay level. | Walk with short, even steps. | Put the weight down and change hands.
+Soulevez une seule charge, dos plat, et tenez-vous droit. | Ne vous penchez pas : épaules et bassin restent horizontaux. | Marchez à petits pas réguliers. | Reposez la charge et changez de main.
+@pullthrough pattern=hinge pos=standing goals=muscle,strength breath=lift caut=back
+Stand with your back to a low anchor, the handle between your legs. | Step forward until you feel tension, knees slightly bent. | Push your hips back with a flat back and let your hands travel between your legs. | Push your hips forward and stand tall; your arms do not pull.
+Dos à une attache basse, la poignée entre les jambes. | Avancez jusqu'à sentir la tension, genoux légèrement pliés. | Reculez les hanches, dos plat, et laissez les mains passer entre les jambes. | Poussez les hanches vers l'avant et redressez-vous ; les bras ne tirent pas.
+@bridge pattern=hinge pos=supine goals=strength,muscle breath=lift caut=
+Lie on your back with your knees bent and your feet flat, close to your hips. {h} | Tuck your pelvis and tighten your belly. | Push through your heels and lift your hips until your body is straight from knees to shoulders. | Lower slowly.
+Allongez-vous sur le dos, genoux pliés, pieds à plat près des hanches. {h} | Rentrez légèrement le bassin et serrez le ventre. | Poussez dans les talons et montez les hanches jusqu'à aligner genoux, hanches et épaules. | Redescendez lentement.
+@bridge1 pattern=hinge pos=supine goals=strength,muscle,balance breath=lift caut= uni
+Lie on your back with one foot flat, close to your hips, and lift the other leg. {h} | Tighten your belly and keep your hips level. | Push through the heel and lift your hips. | Lower slowly. Change sides.
+Allongez-vous sur le dos, un pied à plat près des hanches, l'autre jambe levée. {h} | Serrez le ventre et gardez le bassin horizontal. | Poussez dans le talon et montez les hanches. | Redescendez lentement. Changez de côté.
+@thrust pattern=hinge pos=supine goals=strength,muscle breath=lift caut=
+Sit on the floor with your upper back against a bench, feet flat. {h} | Tuck your chin and tighten your belly. | Push through your heels and lift your hips until your thighs and trunk are level. | Hold for a moment and lower slowly.
+Assis au sol, haut du dos contre un banc, pieds à plat. {h} | Rentrez le menton et serrez le ventre. | Poussez dans les talons et montez les hanches jusqu'à aligner cuisses et buste. | Marquez un temps et redescendez lentement.
+@thrust1 pattern=hinge pos=supine goals=strength,muscle,balance breath=lift caut= uni
+Sit on the floor with your upper back against a bench, one foot flat. {h} | Take the weight off the other leg and keep your hips level. | Push through the working heel and lift your hips until thigh and trunk are level. | Lower slowly. Change sides.
+Assis au sol, haut du dos contre un banc, un pied à plat. {h} | Allégez l'autre jambe et gardez le bassin horizontal. | Poussez dans le talon et montez les hanches jusqu'à aligner cuisse et buste. | Redescendez lentement. Changez de côté.
+@thrustmachine pattern=hinge pos=supine goals=strength,muscle breath=lift caut=machine
+Sit in the machine with your back on the pad and the belt or roller across your hips. | Place your feet flat, shoulder-width apart. | Lift your hips until your trunk and thighs are level. | Hold for a moment and lower slowly.
+Installez-vous dans la machine, dos sur le coussin, ceinture ou boudin sur les hanches. | Posez les pieds à plat, à largeur d'épaules. | Montez les hanches jusqu'à aligner buste et cuisses. | Marquez un temps et redescendez lentement.
+@ballcurl pattern=knee_flexion pos=supine goals=strength,balance breath=lift caut=
+Lie on your back with your heels on a large ball, arms on the floor. | Lift your hips until your body is straight. | Roll the ball towards you with your heels, hips high. | Roll it away slowly.
+Allongez-vous sur le dos, talons sur un gros ballon, bras au sol. | Montez les hanches jusqu'à aligner le corps. | Ramenez le ballon vers vous avec les talons, hanches hautes. | Repoussez-le lentement.

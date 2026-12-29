@@ -1,0 +1,53 @@
+id: mv-1916
+slug: alternating-dumbbell-curl
+name: {en: Alternating Dumbbell Curl, fr: Flexion alternée avec haltères}
+aliases:
+  en: [Alternating DB Curl, Alternate Dumbbell Curl, Alternating Bicep Curl]
+  fr: [Curl alterné]
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with a dumbbell in each hand at your sides, palms facing in, elbows close to your body.
+    - Bend one elbow and lift that weight towards your shoulder, turning your palm up on the way; the other arm stays down.
+    - Keep your upper arms and trunk still.
+    - Lower slowly until the arm is straight, then change arms.
+  fr:
+    - Debout, un haltère dans chaque main le long du corps, paumes vers l'intérieur, coudes près du buste.
+    - Pliez un coude et montez cette charge vers l'épaule en tournant la paume vers le haut ; l'autre bras reste en bas.
+    - Gardez le haut des bras et le buste immobiles.
+    - Redescendez lentement jusqu'à tendre le bras, puis changez de bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: elbows-drift-forward, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+easier: []
+harder: []
+animation:
+  file: alternating-dumbbell-curl
+  seconds: 5.2
+  angles:
+    elbow: [10, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

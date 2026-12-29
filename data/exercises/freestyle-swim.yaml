@@ -1,0 +1,62 @@
+id: mv-0674
+slug: freestyle-swim
+name: {en: Freestyle Swim, fr: Crawl}
+aliases:
+  en: [Swimming, Lap Swimming, Freestyle, Front Crawl, Crawl Stroke]
+  fr: [Nage, Natation, Nage libre, Front crawl]
+pattern: swim
+position: prone
+level: intermediate
+goals: [conditioning, endurance]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: lats, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie flat in the water, body long, eyes on the bottom.
+    - Reach forward with one arm, then pull the water back to your hip; your body rolls with each stroke.
+    - Kick from the hips with loose ankles.
+    - Breathe out in the water and turn your head to the side to breathe in.
+  fr:
+    - Allongez-vous dans l'eau, corps long, regard vers le fond.
+    - Allongez un bras loin devant, puis tirez l'eau jusqu'à la hanche ; le corps roule à chaque mouvement.
+    - Battez des jambes à partir des hanches, chevilles souples.
+    - Soufflez dans l'eau et tournez la tête sur le côté pour inspirer.
+breathing: swim
+cautions: [water]
+mistakes:
+  - {id: head-lifts-out-of-the-water, form: head}
+  - {id: legs-sink, form: sink}
+easier: [swim-pull-drill]
+harder: [swim-sprint-intervals]
+animation:
+  file: freestyle-swim
+  seconds: 1.9
+  angles:
+    knee: [5, 25]
+    hip: [-10, 10]
+    shoulder: [15, 175]
+    elbow: [5, 80]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

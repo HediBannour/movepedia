@@ -1,0 +1,58 @@
+id: mv-0242
+slug: archer-push-up
+name: {en: Archer Push-Up, fr: Pompe de l'archer}
+aliases:
+  en: [Archer Push-Ups, Archer-Style Push-Up, Archer Press-Up]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: advanced
+goals: [strength, muscle, endurance]
+practices: [calisthenics]
+equipment: [none]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Take a push-up position with your hands very wide apart.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend one elbow and lower your chest towards that hand while the other arm stays straight.
+    - Push the floor away until both arms are straight, then change sides.
+  fr:
+    - Placez-vous en position de pompe, mains très écartées.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez un coude et descendez la poitrine vers cette main, pendant que l'autre bras reste tendu.
+    - Repoussez le sol jusqu'à tendre les deux bras, puis changez de côté.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [decline-push-up, diamond-push-ups, staggered-push-up]
+harder: [one-arm-push-up]
+animation:
+  file: archer-push-up
+  seconds: 6
+  angles:
+    shoulder: [45, 80]
+    elbow: [20, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

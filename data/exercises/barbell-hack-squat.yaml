@@ -1,0 +1,61 @@
+id: mv-0008
+slug: barbell-hack-squat
+name: {en: Barbell Hack Squat, fr: Hack squat à la barre}
+aliases:
+  en: [Old-School Hack Squat, Behind-the-Back Barbell Squat, Classic Barbell Hack Squat]
+  fr: []
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand in front of the barbell and hold it behind your legs, arms straight.
+    - Sit down with a flat back until your thighs are almost level with the floor.
+    - Push the floor away and let the bar travel up along your legs.
+    - Stand tall without leaning back.
+  fr:
+    - Placez-vous devant la barre et tenez-la derrière les jambes, bras tendus.
+    - Descendez dos plat jusqu'à ce que vos cuisses soient presque à l'horizontale.
+    - Poussez dans le sol et laissez la barre remonter le long des jambes.
+    - Terminez bien droit, sans vous pencher en arrière.
+breathing: lower
+cautions: [heavy, back]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: squat-is-too-shallow, form: half}
+easier: []
+harder: []
+animation:
+  file: barbell-hack-squat
+  seconds: 4
+  angles:
+    knee: [5, 110]
+    hip: [-5, 85]
+    hip_side: [5, 20]
+    ankle: [15, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

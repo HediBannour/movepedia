@@ -1,0 +1,60 @@
+id: mv-1391
+slug: three-point-start
+name: {en: Three-Point Start, fr: Départ à trois appuis}
+aliases:
+  en: [3-Point Start, Three-Point Stance Start]
+  fr: [Départ de sprint une main au sol]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Put one foot just behind the line and the other a step further back.
+    - Bend down and put the hand opposite the front foot on the ground; the other arm goes back.
+    - Move your weight forward, hips a little higher than your shoulders.
+    - Push with both legs, run out low and straighten up little by little.
+  fr:
+    - Placez un pied juste derrière la ligne et l'autre un pas plus loin.
+    - Penchez-vous et posez au sol la main opposée au pied avant ; l'autre bras part en arrière.
+    - Avancez votre poids, hanches un peu plus hautes que les épaules.
+    - Poussez avec les deux jambes, partez bas et redressez-vous peu à peu.
+breathing: sharp
+cautions: [impact, space]
+mistakes:
+  - {id: torso-comes-up-too-early, form: up}
+  - {id: hips-stay-too-low, form: low}
+  - {id: steps-are-too-long, form: long}
+easier: []
+harder: []
+animation:
+  file: three-point-start
+  seconds: 4.4
+  angles:
+    knee: [20, 120]
+    hip: [0, 145]
+    ankle: [0, 55]
+    shoulder: [10, 95]
+    elbow: [5, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

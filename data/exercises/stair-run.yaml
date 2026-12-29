@@ -1,0 +1,57 @@
+id: mv-1093
+slug: stair-run
+name: {en: Stair Run, fr: Montée d'escaliers en courant}
+aliases:
+  en: [Stair Sprints, Stadium Stairs]
+  fr: [Course dans les escaliers]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, power]
+practices: [running]
+equipment: [step]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en: ["Choose dry, even stairs with a handrail.", "Run up on the front of your feet, one step at a time.", Drive your arms., Walk down slowly to recover.]
+  fr:
+    - Choisissez un escalier sec et régulier, avec une rampe.
+    - Montez en courant sur l'avant des pieds, marche après marche.
+    - Aidez-vous des bras.
+    - Redescendez lentement en marchant pour récupérer.
+breathing: rhythm
+cautions: [cardio, space]
+mistakes:
+  - {id: torso-leans-too-far-forward, form: forward}
+  - {id: looking-at-the-feet, form: neck}
+  - {id: arms-hang-still, form: arms}
+  - {id: rushing-the-steps}
+easier: [stair-climbing]
+harder: [stair-bounding]
+animation:
+  file: stair-run
+  seconds: 0.6
+  angles:
+    knee: [30, 95]
+    hip: [25, 65]
+    ankle: [-10, 25]
+    shoulder: [10, 65]
+    elbow: [85, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

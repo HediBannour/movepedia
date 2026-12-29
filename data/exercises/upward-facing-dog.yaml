@@ -1,0 +1,57 @@
+id: mv-0708
+slug: upward-facing-dog
+name: {en: Upward-Facing Dog, fr: Chien tête en haut}
+aliases:
+  en: [Urdhva Mukha Svanasana, Up Dog]
+  fr: [Urdhva Mukha Svanasana]
+pattern: trunk_extension
+position: support
+level: intermediate
+goals: [mobility, strength]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your stomach with your hands beside your ribs.
+    - Straighten your arms and lift your chest.
+    - Lift your hips and thighs so that only your hands and the tops of your feet touch the floor.
+    - Keep your shoulders away from your ears and breathe.
+  fr:
+    - Allongez-vous sur le ventre, mains à côté des côtes.
+    - Tendez les bras et montez la poitrine.
+    - "Décollez le bassin et les cuisses : seuls les mains et le dessus des pieds touchent le sol."
+    - Éloignez les épaules des oreilles et respirez.
+breathing: calm
+cautions: [spine, wrist]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: neck-folds-back, form: neck}
+easier: [cobra-pose]
+harder: []
+animation:
+  file: upward-facing-dog
+  seconds: 6.4
+  angles:
+    hip: [-5, 15]
+    ankle: [-70, -55]
+    elbow: [5, 90]
+    spine: [15, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

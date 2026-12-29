@@ -1,0 +1,58 @@
+id: mv-1612
+slug: pilates-standing-roll-down
+name: {en: Pilates Standing Roll-Down, fr: "Pilates : déroulé du dos, debout"}
+aliases:
+  en: [Roll-Down, Standing Roll Down, Spine Roll-Down]
+  fr: [Roll-down, Déroulé debout]
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, warmup, posture]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart and your knees soft.
+    - Nod your chin and let your head go down, then your shoulders, then your back, one part at a time.
+    - Let your head and arms hang and take one slow breath.
+    - Roll up from your pelvis; your head comes last.
+  fr:
+    - Debout, bien droit, pieds à largeur de hanches, genoux souples.
+    - Rentrez le menton et laissez descendre la tête, puis les épaules, puis le dos, une partie après l'autre.
+    - Laissez pendre la tête et les bras et prenez une respiration lente.
+    - Redéroulez à partir du bassin ; la tête remonte en dernier.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: back-stays-flat, form: flat}
+  - {id: hips-move-back, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+easier: [pilates-wall-roll-down]
+harder: []
+animation:
+  file: pilates-standing-roll-down
+  seconds: 7.6
+  angles:
+    hip: [5, 120]
+    ankle: [-5, 15]
+    shoulder: [10, 175]
+    elbow: [10, 35]
+    spine: [0, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

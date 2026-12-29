@@ -1,0 +1,53 @@
+id: mv-0390
+slug: loaded-wrist-flexor-eccentric
+name: {en: Loaded Wrist Flexor Eccentric, fr: "Flexion des poignets, descente lente"}
+aliases:
+  en: [Eccentric Wrist Flexion, Dumbbell Eccentric Wrist Curl, Wrist Flexor Eccentric]
+  fr: []
+pattern: wrist
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: forearms, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit and rest your forearms on your thighs, palms up, wrists past your knees. Take about four seconds to lower.
+    - Let your wrists bend back slowly.
+    - Curl your hands up as far as you can.
+    - Keep your forearms on your legs.
+  fr:
+    - Asseyez-vous, avant-bras posés sur les cuisses, paumes vers le haut, poignets au-delà des genoux. Descendez en quatre secondes environ.
+    - Laissez les poignets s'étendre lentement.
+    - Enroulez les mains vers le haut le plus loin possible.
+    - Gardez les avant-bras sur les jambes.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: only-half-of-the-way-wrists, form: half}
+  - {id: forearms-lift-off-the-legs, form: lift}
+  - {id: lowering-too-fast, form: tempo}
+easier: []
+harder: []
+animation:
+  file: loaded-wrist-flexor-eccentric
+  seconds: 5
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

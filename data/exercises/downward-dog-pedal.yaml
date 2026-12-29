@@ -1,0 +1,56 @@
+id: mv-1605
+slug: downward-dog-pedal
+name: {en: Downward Dog Pedal, fr: "Chien tête en bas, talons alternés"}
+aliases:
+  en: [Walking the Dog, Pedal the Feet, Downward Dog Calf Pedal]
+  fr: [Marcher le chien]
+pattern: stretch
+position: support
+level: beginner
+goals: [mobility, warmup]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lats, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Start on your hands and knees with your toes tucked under.
+    - Push the floor away and lift your hips up and back.
+    - Bend one knee and press the other heel towards the floor.
+    - Change slowly from one side to the other and breathe.
+  fr:
+    - À quatre pattes, orteils retournés.
+    - Repoussez le sol et montez les hanches vers le haut et l'arrière.
+    - Pliez un genou et poussez l'autre talon vers le sol.
+    - Passez lentement d'un côté à l'autre en respirant.
+breathing: calm
+cautions: [wrist]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: downward-dog-pedal
+  seconds: 4
+  angles:
+    knee: [20, 55]
+    hip_side: [0, 15]
+    ankle: [25, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

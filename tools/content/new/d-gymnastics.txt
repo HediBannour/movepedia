@@ -1,0 +1,75 @@
+@tuck-hollow-hold|b supine trunk_stability strength,posture mat hold back time|Gainage creux, genoux pliés|Tucked Hollow Body Hold, Tuck Hollow Body|Hollow groupé
+Lie on your back and bring your knees above your hips. | Press your lower back into the mat. | Lift your head and shoulders and stretch your arms towards your feet. | Hold and breathe.
+Sur le dos, amenez les genoux au-dessus des hanches. | Appuyez le bas du dos dans le tapis. | Décollez la tête et les épaules, bras tendus vers les pieds. | Tenez en respirant.
+@hollow-rocks|i supine trunk_stability strength,coordination mat rhythm back common|Balancement en gainage creux|Hollow Body Rocks, Hollow Rock|Bascule en hollow
+Lie on your back, arms and legs stretched, lower back pressed into the mat. | Lift your shoulders and legs into a shallow curve. | Rock forward and back without changing the shape. | Stop when your lower back begins to lift.
+Sur le dos, bras et jambes tendus, bas du dos plaqué au tapis. | Décollez les épaules et les jambes pour former une légère courbe. | Basculez d'avant en arrière sans changer de forme. | Arrêtez-vous quand le bas du dos commence à se décoller.
+@arch-hold|b prone trunk_extension strength,posture mat hold back time|Gainage en arc, sur le ventre|Superman Arch Hold, Arch Body Hold|Tenue en arche
+Lie on your stomach with your arms and legs stretched. | Tighten your buttocks. | Lift your chest, arms and legs together. | Look at the floor, hold and breathe.
+Sur le ventre, bras et jambes tendus. | Serrez les fessiers. | Décollez ensemble la poitrine, les bras et les jambes. | Regardez le sol, tenez et respirez.
+@arch-rocks|i prone trunk_extension strength,coordination mat rhythm back|Balancement en arc, sur le ventre|Superman Rocks, Arch Body Rocks|Bascule en arche
+Lie on your stomach and lift your chest, arms and legs. | Keep this curved shape and squeeze your buttocks. | Rock gently from your chest to your thighs. | Keep your neck long and your legs straight.
+Sur le ventre, décollez la poitrine, les bras et les jambes. | Gardez cette courbe et serrez les fessiers. | Basculez doucement de la poitrine aux cuisses. | Gardez la nuque longue et les jambes tendues.
+@tuck-sit-hold|i support trunk_stability strength mat hold wrist time|Équerre groupée au sol|Tuck L-Sit, Tucked L-Sit|L-sit groupé, Équerre genoux pliés
+Sit with your knees bent and your hands flat beside your hips. | Push the floor away until your arms are straight. | Lift your hips, then your feet. | Keep your shoulders low, hold and breathe.
+Assis, genoux pliés, mains à plat à côté des hanches. | Repoussez le sol jusqu'à tendre les bras. | Décollez les fesses, puis les pieds. | Gardez les épaules basses, tenez et respirez.
+@l-sit-on-the-floor|a support trunk_stability strength mat hold wrist,hard time common|Équerre au sol|L-Sit, Floor L-Sit|L-sit, Équerre jambes tendues
+Sit with your legs straight and your hands flat beside your hips. | Push the floor away and lower your shoulders. | Lift your hips, then both straight legs. | Hold with your toes pointed and keep breathing.
+Assis, jambes tendues, mains à plat à côté des hanches. | Repoussez le sol en abaissant les épaules. | Décollez les fesses, puis les deux jambes tendues. | Tenez, pointes tendues, et continuez à respirer.
+@seated-leg-lifts|i seated trunk_flexion strength,mobility mat lift comfort|Lever des jambes tendues, assis|Pike Leg Lifts, Seated Pike Compressions|Compressions jambes tendues
+Sit with your legs straight and place your hands on the floor beside your thighs. | Sit tall and tighten your thighs. | Lift both legs without leaning back. | Lower them slowly.
+Assis, jambes tendues, mains au sol à côté des cuisses. | Redressez-vous et serrez les cuisses. | Levez les deux jambes sans partir en arrière. | Redescendez lentement.
+@pancake-stretch|i seated stretch mobility mat calm back time|Flexion avant assise, jambes écartées|Straddle Stretch, Seated Straddle Fold, Upavistha Konasana|Pancake, Upavistha Konasana
+Sit with your legs wide apart and straight. | Keep your kneecaps and toes pointing at the ceiling. | Bend forward from your hips with a long back. | Walk your hands forward and breathe.
+Assis, jambes tendues et très écartées. | Gardez les rotules et les orteils vers le plafond. | Penchez-vous à partir des hanches, dos long. | Avancez les mains et respirez.
+@front-split|a seated stretch mobility mat calm hard,comfort uni time|Grand écart avant|Splits, Hanumanasana|Hanumanasana, Grand écart facial avant
+Warm up well, then kneel with one leg forward. | Slide the front heel forward and the back knee backward. | Keep both hips facing forward and hold yourself up with your hands. | Stop as soon as it pulls strongly and breathe. Change sides.
+Échauffez-vous bien, puis à genoux, avancez une jambe. | Glissez le talon avant vers l'avant et le genou arrière vers l'arrière. | Gardez les deux hanches vers l'avant et soutenez-vous avec les mains. | Arrêtez-vous dès que cela tire fort et respirez. Changez de côté.
+@side-split|a seated stretch mobility mat calm hard,comfort time|Grand écart latéral|Middle Split, Straddle Split|Grand écart facial
+Warm up well, then stand with your legs wide and your hands on the floor. | Slide your feet further apart, little by little. | Hold your weight with your hands. | Stop as soon as it pulls strongly and breathe.
+Échauffez-vous bien, puis debout, jambes écartées, mains au sol. | Éloignez les pieds petit à petit. | Portez votre poids avec les mains. | Arrêtez-vous dès que cela tire fort et respirez.
+@bridge|i support trunk_extension mobility,strength mat hold back,wrist time common|Pont|Full Bridge, Wheel Pose, Urdhva Dhanurasana, Backbend|Pont complet, Roue, Urdhva Dhanurasana
+Lie on your back with your feet near your hips and your hands beside your ears. | Push through your hands and feet to lift your hips. | Straighten your arms and open your chest. | Breathe, then tuck your chin and lower slowly.
+Sur le dos, pieds près des fesses, mains à côté des oreilles. | Poussez dans les mains et les pieds pour monter le bassin. | Tendez les bras et ouvrez la poitrine. | Respirez, puis rentrez le menton et redescendez lentement.
+@handstand|a support balance balance,strength mat hold hard,wrist time common|Équilibre sur les mains|Free Handstand, Adho Mukha Vrksasana|Poirier sur les mains, ATR
+Place your hands shoulder-width apart, fingers spread. | Kick up until your hips are above your hands. | Push the floor away, squeeze your legs together and keep your ribs in. | Balance with your fingers. Learn it at a wall first.
+Posez les mains à largeur d'épaules, doigts écartés. | Montez jusqu'à avoir les hanches au-dessus des mains. | Repoussez le sol, serrez les jambes et rentrez les côtes. | Équilibrez-vous avec les doigts. Apprenez d'abord contre un mur.
+@handstand-kick-up|i support balance coordination,balance mat,wall sharp wrist uni|Montée à l'équilibre sur les mains|Kick-Up to Handstand|Montée en ATR
+Take a long step forward and place your hands on the floor. | Keep your arms straight and your shoulders above your hands. | Swing one leg up and push off with the other one. | Come down one leg at a time. Practise in front of a wall.
+Faites un grand pas en avant et posez les mains au sol. | Gardez les bras tendus et les épaules au-dessus des mains. | Lancez une jambe et poussez avec l'autre. | Redescendez une jambe après l'autre. Entraînez-vous devant un mur.
+@handstand-with-heels-on-the-wall|i support balance strength,balance mat,wall hold wrist time|Équilibre sur les mains, talons au mur|Wall Handstand, Back-to-Wall Handstand|Poirier contre un mur, ATR dos au mur
+Place your hands a short distance from a wall, shoulder-width apart. | Kick up until your heels rest on the wall. | Push the floor away and pull your ribs in. | Hold and breathe, then come down one leg at a time.
+Posez les mains à courte distance d'un mur, à largeur d'épaules. | Montez jusqu'à poser les talons contre le mur. | Repoussez le sol et rentrez les côtes. | Tenez en respirant, puis redescendez une jambe après l'autre.
+@chest-to-wall-handstand|i support balance strength,posture mat,wall hold wrist time|Équilibre sur les mains, poitrine au mur|Wall-Facing Handstand, Belly-to-Wall Handstand|ATR face au mur
+Start in a plank with your feet against a wall. | Walk your feet up and your hands towards the wall. | Stop when your chest is close to the wall and your body is straight. | Push the floor away and breathe. Walk back down.
+Partez en planche, pieds contre un mur. | Montez les pieds et approchez les mains du mur. | Arrêtez-vous quand la poitrine est près du mur et le corps droit. | Repoussez le sol et respirez. Redescendez en marchant.
+@handstand-shoulder-shrugs|i support shrug strength mat,wall lift wrist|Haussements d'épaules en équilibre|Handstand Shrugs|Shrugs en ATR
+Hold a handstand against a wall with straight arms. | Let your body sink a little between your shoulders. | Push the floor away until your shoulders touch your ears. | Keep your elbows locked throughout.
+Tenez un équilibre contre un mur, bras tendus. | Laissez le corps descendre un peu entre les épaules. | Repoussez le sol jusqu'à amener les épaules aux oreilles. | Gardez les coudes tendus tout du long.
+@wall-handstand-push-up|a support vertical_push strength,muscle mat,wall lower hard,head|Pompe en équilibre contre un mur|Handstand Push-Up, HSPU|Pompe en ATR
+Kick up to a handstand with your heels on a wall. | Bend your elbows and lower your head slowly towards the mat, a little in front of your hands. | Touch the mat lightly. | Push up until your arms are straight.
+Montez en équilibre, talons contre un mur. | Pliez les coudes et descendez lentement la tête vers le tapis, un peu devant les mains. | Effleurez le tapis. | Poussez jusqu'à tendre les bras.
+@wall-walk|i support vertical_push strength,coordination mat,wall rhythm wrist common|Marche des pieds au mur|Wall Climb, Wall Crawl|Montée au mur
+Lie on your stomach with your feet against a wall. | Push up to a plank and put your feet on the wall. | Walk your feet up and your hands in until your body is steep. | Walk back down with the same control.
+Sur le ventre, pieds contre un mur. | Poussez en planche et posez les pieds sur le mur. | Montez les pieds et rapprochez les mains jusqu'à être presque vertical. | Redescendez avec le même contrôle.
+@planche-lean|i plank horizontal_push strength mat hold wrist time|Planche, épaules avancées|Planche Lean Hold|Planche lean, Bascule avant en planche
+Start in a plank on your hands, fingers pointing out a little. | Keep your arms straight and round your upper back. | Lean forward until your shoulders are well past your hands. | Hold and breathe.
+Partez en planche sur les mains, doigts un peu vers l'extérieur. | Gardez les bras tendus et arrondissez le haut du dos. | Avancez jusqu'à avoir les épaules bien au-delà des mains. | Tenez en respirant.
+@straddle-l-sit|a support trunk_stability strength,mobility mat hold wrist,hard time|Équerre jambes écartées|Straddle Sit Hold, Straddle Press Hold|L-sit écarté
+Sit with your legs wide and your hands flat in front of your hips. | Lean forward a little and push the floor away. | Lift your hips, then both straight legs. | Hold and breathe.
+Assis, jambes écartées, mains à plat devant les hanches. | Penchez-vous un peu et repoussez le sol. | Décollez les fesses, puis les deux jambes tendues. | Tenez en respirant.
+@crab-walk|b support locomotion coordination,conditioning,warmup mat rhythm wrist time common|Marche du crabe|Crab Crawl|Marche en crabe
+Sit, put your hands behind you and your feet flat in front. | Lift your hips. | Walk with the opposite hand and foot together. | Keep your chest open and your hips up.
+Assis, mains derrière vous, pieds à plat devant. | Décollez les hanches. | Avancez en déplaçant ensemble la main et le pied opposés. | Gardez la poitrine ouverte et les hanches hautes.
+@candlestick-roll|i supine trunk_flexion strength,coordination mat rhythm back,neckcare|Roulade en chandelle|Candlestick to Squat, Candlestick Roll-Up|Chandelle puis squat
+Squat down and roll back with a round back. | Send your legs up, weight on your shoulders and not on your neck. | Roll forward and place your feet close to your hips. | Stand up without using your hands if you can.
+Accroupissez-vous et roulez en arrière, dos rond. | Montez les jambes, poids sur les épaules et non sur la nuque. | Roulez vers l'avant et posez les pieds près des fesses. | Levez-vous sans les mains si vous le pouvez.
+@forward-and-backward-roll|i supine mobility coordination mat rhythm neckcare,back|Roulade avant et arrière|Tucked Rock and Roll, Forward Roll|Roulade, Galipette
+Squat, place your hands on the mat and tuck your chin. | Push with your legs and roll over your upper back, never over your head. | Stay round, with your knees close. | Roll back the same way, hands beside your ears.
+Accroupi, posez les mains sur le tapis et rentrez le menton. | Poussez avec les jambes et roulez sur le haut du dos, jamais sur la tête. | Restez en boule, genoux serrés. | Revenez en arrière de la même façon, mains à côté des oreilles.
+@hollow-to-arch-swing|i hanging trunk_stability coordination,strength pullup_bar rhythm hang|Balancement creux et arc, suspendu|Kip Swing, Beat Swing|Kip swing, Balancé à la barre
+Hang from the bar with straight arms. | Pull your chest through and let your legs go behind you. | Close into a hollow shape, legs in front. | Swing from your shoulders with straight legs.
+Suspendez-vous à la barre, bras tendus. | Avancez la poitrine et laissez les jambes partir derrière. | Refermez en creux, jambes devant. | Balancez-vous à partir des épaules, jambes tendues.
+@tuck-front-lever|a hanging vertical_pull strength pullup_bar hold hang,hard time|Planche dorsale groupée|Tucked Front Lever|Front lever groupé
+Hang from the bar with straight arms. | Bring your knees to your chest and lean back. | Pull the bar towards your hips until your back is horizontal. | Hold with straight arms and breathe.
+Suspendez-vous à la barre, bras tendus. | Ramenez les genoux vers la poitrine et basculez en arrière. | Tirez la barre vers les hanches jusqu'à avoir le dos horizontal. | Tenez, bras tendus, et respirez.

@@ -1,0 +1,56 @@
+id: mv-0950
+slug: helms-row
+name: {en: Helms Row, fr: Tirage Helms}
+aliases:
+  en: [Chest-on-Pad Dumbbell Row]
+  fr: [Tirage poitrine en appui sur un banc]
+pattern: horizontal_pull
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell, incline_bench]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand behind a raised bench and rest your chest on its top edge.
+    - Bend your knees and let two dumbbells hang.
+    - Pull your elbows back along your body.
+    - Lower the weights until your arms are straight.
+  fr:
+    - Debout derrière un banc relevé, posez la poitrine sur son bord haut.
+    - Pliez les genoux et laissez pendre deux haltères.
+    - Tirez les coudes vers l'arrière, le long du corps.
+    - Redescendez jusqu'à tendre les bras.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: chest-leaves-the-pad, form: up}
+  - {id: elbows-stop-too-early, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: helms-row
+  seconds: 3.2
+  angles:
+    shoulder: [40, 75]
+    elbow: [15, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

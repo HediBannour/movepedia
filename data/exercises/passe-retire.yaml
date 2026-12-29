@@ -1,0 +1,58 @@
+id: mv-1352
+slug: passe-retire
+name: {en: Passé, fr: Passé (retiré)}
+aliases:
+  en: [Retiré, Retiré Passé, Ballet Passé]
+  fr: [Retiré]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, strength, coordination]
+practices: [dance]
+equipment: [support]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg beside a support, feet turned out.
+    - Slide the toes of the other foot up the standing leg to the knee.
+    - Open the lifted knee to the side and keep your hips level.
+    - Come down by the same path. Change legs.
+  fr:
+    - Debout sur une jambe, près d'un appui, pieds ouverts.
+    - Montez la pointe de l'autre pied le long de la jambe d'appui, jusqu'au genou.
+    - Ouvrez le genou levé sur le côté, bassin à niveau.
+    - Redescendez par le même chemin. Changez de jambe.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: hip-lifts-to-help, form: hitch}
+  - {id: knee-drops-forward, form: knee}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: passe-retire
+  seconds: 3.4
+  angles:
+    knee: [5, 145]
+    hip: [-5, 85]
+    hip_side: [5, 70]
+    ankle: [-45, 5]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

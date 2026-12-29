@@ -1,0 +1,49 @@
+id: mv-1312
+slug: crocodile-pose
+name: {en: Crocodile Pose, fr: Posture du crocodile}
+aliases:
+  en: [Makarasana, Prone Rest Pose]
+  fr: [Makarasana]
+pattern: mobility
+position: prone
+level: beginner
+goals: [recovery]
+practices: [yoga, breathing]
+equipment: [mat]
+muscles: []
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your stomach with your legs relaxed and a little apart.
+    - Fold your arms and rest your forehead on them.
+    - Breathe slowly into your belly so that it presses into the floor.
+    - Let your lower back and shoulders soften with each breath out.
+  fr:
+    - À plat ventre, jambes relâchées, un peu écartées.
+    - Croisez les bras et posez le front dessus.
+    - Respirez lentement dans le ventre, qui pousse contre le sol.
+    - Relâchez le bas du dos et les épaules à chaque expiration.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: head-lifts-off-the-arms, form: neck}
+easier: []
+harder: []
+animation:
+  file: crocodile-pose
+  seconds: 6.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-1256
+slug: crescent-lunge-twist
+name: {en: Crescent Lunge Twist, fr: Fente haute en torsion}
+aliases:
+  en: [Twisted Crescent Lunge, Open-Arm Twist]
+  fr: [Croissant en torsion]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [mobility, balance]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: obliques, role: primary}
+  - {id: glutes, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Take a high lunge with the back heel up.
+    - Bring your arms to shoulder height.
+    - Turn your chest towards the front leg and open your arms.
+    - Come back to the middle and change legs.
+  fr:
+    - Prenez une fente haute, talon arrière levé.
+    - Montez les bras à hauteur d'épaules.
+    - Tournez la poitrine vers la jambe avant et ouvrez les bras.
+    - Revenez au centre et changez de jambe.
+breathing: hold
+cautions: [balance, knee]
+mistakes:
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: knee-caves-in, form: knees}
+  - {id: not-far-enough-torso, form: half}
+  - {id: hips-turn-as-well}
+easier: []
+harder: []
+animation:
+  file: crescent-lunge-twist
+  seconds: 6.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

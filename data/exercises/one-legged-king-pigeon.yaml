@@ -1,0 +1,62 @@
+id: mv-1431
+slug: one-legged-king-pigeon
+name: {en: One-Legged King Pigeon, fr: Posture du pigeon royal}
+aliases:
+  en: [King Pigeon Pose, One-Legged King Pigeon Pose, Full Pigeon Pose, Eka Pada Rajakapotasana]
+  fr: [Pigeon royal, Eka Pada Rajakapotasana]
+pattern: stretch
+position: seated
+level: advanced
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - From pigeon pose, hips level, sit up tall with your hands on the floor or on blocks.
+    - Bend the back knee and catch the foot, first with one hand, then with both.
+    - Point your elbows up and lift your chest, without throwing your head back.
+    - Stay for a few breaths, let go slowly and change sides.
+  fr:
+    - Depuis la posture du pigeon, hanches alignées, redressez-vous, mains au sol ou sur des briques.
+    - Pliez le genou arrière et attrapez le pied, d'abord d'une main, puis des deux.
+    - Dirigez les coudes vers le haut et ouvrez la poitrine, sans jeter la tête en arrière.
+    - Restez quelques respirations, relâchez lentement et changez de côté.
+breathing: calm
+cautions: [spine, knee]
+mistakes:
+  - {id: hips-roll-open, form: open}
+  - {id: neck-folds-back, form: neck}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: one-legged-king-pigeon
+  seconds: 6.4
+  angles:
+    knee: [15, 85]
+    hip: [-85, -65]
+    ankle: [-55, -40]
+    shoulder: [35, 155]
+    elbow: [35, 150]
+    spine: [15, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

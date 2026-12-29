@@ -1,0 +1,59 @@
+id: mv-1641
+slug: low-kick
+name: {en: Low Kick, fr: Coup de pied bas}
+aliases:
+  en: [Leg Kick, Low Roundhouse Kick]
+  fr: [Low kick]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [power, coordination, balance]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: abductors, role: primary}
+  - {id: obliques, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in your guard.
+    - Turn the front foot outwards and shift your weight onto it.
+    - Swing the back leg round from the hip, knee slightly bent.
+    - Aim at thigh height with your shin, then bring the leg back to your guard. Practise with each leg.
+  fr:
+    - En garde.
+    - Tournez le pied avant vers l'extérieur et passez votre poids dessus.
+    - Faites tourner la jambe arrière à partir de la hanche, genou légèrement plié.
+    - Visez à hauteur de cuisse avec le tibia, puis ramenez la jambe en garde. Entraînez-vous avec chaque jambe.
+breathing: sharp
+cautions: [strike, balance]
+mistakes:
+  - {id: standing-foot-does-not-turn, form: pivot}
+  - {id: hands-drop-from-the-face, form: guard}
+  - {id: hips-do-not-turn, form: hips}
+easier: []
+harder: []
+animation:
+  file: low-kick
+  seconds: 2.6
+  angles:
+    knee: [25, 95]
+    hip: [-5, 25]
+    hip_side: [0, 50]
+    ankle: [-55, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-0593
+slug: suspension-mountain-climber
+name: {en: Suspension Mountain Climber, fr: "Grimpeur, pieds dans les sangles"}
+aliases:
+  en: [Suspension Strap Mountain Climber, Suspension Feet-in-Straps Mountain Climber, Suspended Mountain Climber]
+  fr: []
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Put your feet in the straps and take a push-up position.
+    - Make one straight line from your head to your heels.
+    - Tighten your belly and buttocks. Pull one knee in, then the other.
+    - Your hips never sink.
+  fr:
+    - Pieds dans les sangles, prenez la position de pompe.
+    - Formez une ligne droite de la tête aux talons.
+    - Serrez le ventre et les fessiers. Ramenez un genou, puis l'autre.
+    - Le bassin ne s'affaisse jamais.
+breathing: hold
+cautions: [strap, wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-hips, form: half}
+  - {id: hips-are-too-high, form: pike}
+easier: [suspension-high-plank]
+harder: [suspension-body-saw]
+animation:
+  file: suspension-mountain-climber
+  seconds: 1.6
+  angles:
+    knee: [5, 135]
+    hip: [15, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

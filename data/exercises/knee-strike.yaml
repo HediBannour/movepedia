@@ -1,0 +1,61 @@
+id: mv-1285
+slug: knee-strike
+name: {en: Knee Strike, fr: Coup de genou}
+aliases:
+  en: [Straight Knee]
+  fr: [Genou direct]
+pattern: trunk_flexion
+position: standing
+level: beginner
+goals: [power, conditioning, coordination]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: core, role: primary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in your guard with one foot back.
+    - Reach forward as if you held a partner's shoulders.
+    - Pull your hands down and drive the back knee up and forward.
+    - Rise onto your standing toes, then return. Practise with each leg.
+  fr:
+    - En garde, un pied en arrière.
+    - Tendez les mains comme pour tenir les épaules d'un partenaire.
+    - Tirez les mains vers le bas et montez le genou arrière vers l'avant.
+    - Montez sur la pointe du pied d'appui, puis revenez. Entraînez-vous avec chaque jambe.
+breathing: sharp
+cautions: [strike, balance]
+mistakes:
+  - {id: body-falls-back, form: back}
+  - {id: knees-stay-too-low, form: low}
+  - {id: standing-leg-stays-bent, form: flat}
+easier: []
+harder: []
+animation:
+  file: knee-strike
+  seconds: 2.6
+  angles:
+    knee: [40, 125]
+    hip: [10, 105]
+    hip_side: [0, 20]
+    ankle: [-40, 15]
+    shoulder: [10, 90]
+    elbow: [35, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

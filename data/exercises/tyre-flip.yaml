@@ -1,0 +1,66 @@
+id: mv-1042
+slug: tyre-flip
+name: {en: Tyre Flip, fr: Retournement de pneu}
+aliases:
+  en: [Tire Flip]
+  fr: [Renverser un pneu]
+pattern: hinge
+position: standing
+level: advanced
+goals: [strength, power, conditioning]
+practices: [strongman]
+equipment: [strongman]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Squat close to the tyre and put your fingers under it, chest against the rubber.
+    - Keep your back straight and drive forward and up with your legs.
+    - Put one knee under the tyre to keep it rising.
+    - Change your hands and push it over.
+  fr:
+    - Accroupissez-vous près du pneu, doigts dessous, poitrine contre la gomme.
+    - Gardez le dos droit et poussez avec les jambes, vers l'avant et le haut.
+    - Glissez un genou sous le pneu pour qu'il continue de monter.
+    - Changez les mains de sens et poussez-le pour le renverser.
+breathing: brace
+cautions: [back, hard]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: pulling-with-bent-arms, form: arms}
+  - {id: speed-without-control, form: tempo}
+  - {id: swinging-the-weight-with-the-arms}
+easier: []
+harder: []
+animation:
+  file: tyre-flip
+  seconds: 6
+  angles:
+    knee: [15, 135]
+    hip: [-5, 145]
+    hip_side: [15, 40]
+    ankle: [-5, 40]
+    shoulder: [5, 80]
+    elbow: [5, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

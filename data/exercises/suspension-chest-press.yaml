@@ -1,0 +1,58 @@
+id: mv-0578
+slug: suspension-chest-press
+name: {en: Suspension Chest Press, fr: Développé aux sangles}
+aliases:
+  en: [Suspension Strap Chest Press, Suspension Push-Up, Suspended Chest Press]
+  fr: [TRX push-up]
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the handles, turn your back to the anchor and lean forward on straight arms.
+    - Keep one straight line from your head to your heels.
+    - Bend your elbows and lower your chest between your hands.
+    - Push back until your arms are straight.
+  fr:
+    - Tenez les poignées, dos à l'attache, et penchez-vous vers l'avant sur vos bras tendus.
+    - Gardez une ligne droite de la tête aux talons.
+    - Pliez les coudes et descendez la poitrine entre les mains.
+    - Repoussez jusqu'à tendre les bras.
+breathing: lower
+cautions: [strap]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: [suspension-feet-elevated-push-up, suspension-single-leg-chest-press]
+animation:
+  file: suspension-chest-press
+  seconds: 3.2
+  angles:
+    shoulder: [65, 90]
+    elbow: [25, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

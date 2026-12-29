@@ -1,0 +1,29 @@
+---
+// The language of the reader, without a server: the page shows both choices and moves on by itself.
+import '@/styles/global.css'
+import { nameOf, ready } from '@/lib/library'
+const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Movepedia</title>
+    <meta name="description" content="The free, open encyclopedia of human movement. L'encyclopédie libre et gratuite du mouvement humain." />
+    <link rel="canonical" href={new URL(`${base}/`, Astro.site).href} />
+    {ready.map((l) => <link rel="alternate" hreflang={l} href={new URL(`${base}/${l}/`, Astro.site).href} />)}
+    <link rel="icon" href={`${base}/icon.svg`} type="image/svg+xml" />
+    <script is:inline define:vars={{ base, ready }}>
+      const wanted = (navigator.languages || [navigator.language]).map((l) => l.split('-')[0].toLowerCase()).find((l) => ready.includes(l)) || 'en'
+      location.replace(`${base}/${wanted}/${location.search}${location.hash}`)
+    </script>
+  </head>
+  <body>
+    <main class="wrap section">
+      <h1>Movepedia</h1>
+      <p class="row" style="margin-top: 1.5rem">{ready.map((l) => <><a class="button" href={`${base}/${l}/`} lang={l}>{nameOf(l)}</a> </>)}</p>
+    </main>
+  </body>
+</html>

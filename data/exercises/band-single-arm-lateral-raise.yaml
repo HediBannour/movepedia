@@ -1,0 +1,56 @@
+id: mv-0290
+slug: band-single-arm-lateral-raise
+name: {en: Band Single-Arm Lateral Raise, fr: "Élévation latérale avec élastique, un bras"}
+aliases:
+  en: [Single-Arm Band Lateral Raise, Banded Single-Arm Lateral Raise, Unilateral Band Lateral Raise]
+  fr: []
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [band]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one end of the band and hold the other end in one hand, at your side.
+    - Bend your elbow slightly.
+    - Lift your arm out to the side to shoulder height.
+    - Lower slowly. Change arms.
+  fr:
+    - Debout, un pied sur un bout de l'élastique, tenez l'autre bout d'une main, le long du corps.
+    - Pliez légèrement le coude.
+    - Levez le bras sur le côté jusqu'à hauteur d'épaule.
+    - Redescendez lentement. Changez de bras.
+breathing: lift
+cautions: [shoulder, band]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arm-goes-too-high, form: high}
+  - {id: elbow-bends-too-much, form: bent}
+easier: []
+harder: []
+animation:
+  file: band-single-arm-lateral-raise
+  seconds: 3.2
+  angles:
+    shoulder: [10, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

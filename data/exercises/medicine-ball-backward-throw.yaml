@@ -1,0 +1,63 @@
+id: mv-1059
+slug: medicine-ball-backward-throw
+name: {en: Medicine Ball Backward Throw, fr: Lancer arrière par-dessus la tête}
+aliases:
+  en: [Overhead Backward Toss, Backward Scoop Toss]
+  fr: [Lancer arrière]
+pattern: hinge
+position: standing
+level: advanced
+goals: [power]
+practices: []
+equipment: [medicine_ball]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: quads, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Turn your back to an empty field and hold the ball low between your legs.
+    - Push your hips back, back straight.
+    - Extend your legs and hips fast and throw the ball up and behind you.
+    - Follow the ball with your body; you may leave the ground.
+  fr:
+    - Tournez le dos à un terrain vide, ballon bas entre les jambes.
+    - Reculez les hanches, dos droit.
+    - Tendez vivement les jambes et les hanches et lancez le ballon vers le haut et l'arrière.
+    - Accompagnez le lancer ; les pieds peuvent quitter le sol.
+breathing: sharp
+cautions: [back, space]
+mistakes:
+  - {id: back-rounds, form: round}
+  - {id: speed-without-control, form: tempo}
+  - {id: throwing-with-the-arms-only}
+  - {id: lower-back-arches}
+easier: []
+harder: []
+animation:
+  file: medicine-ball-backward-throw
+  seconds: 3.6
+  angles:
+    knee: [5, 100]
+    hip: [-30, 135]
+    ankle: [-25, 25]
+    shoulder: [15, 150]
+    elbow: [15, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

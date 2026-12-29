@@ -1,0 +1,61 @@
+id: mv-0912
+slug: zercher-deadlift
+name: {en: Zercher Deadlift, fr: Soulevé de terre Zercher}
+aliases:
+  en: [Zercher Lift]
+  fr: [Soulevé dans les coudes]
+pattern: hinge
+position: standing
+level: advanced
+goals: [strength]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Raise the bar on blocks and squat down with your elbows under it.
+    - Hold the bar in the bend of your elbows, hands together.
+    - Tighten your belly and keep the bar against you.
+    - Stand up, then lower the bar slowly onto the blocks.
+  fr:
+    - Surélevez la barre sur des cales et descendez, coudes sous la barre.
+    - Tenez-la dans le creux des coudes, mains jointes.
+    - Contractez le ventre et gardez la barre contre vous.
+    - Redressez-vous, puis reposez lentement la barre sur les cales.
+breathing: brace
+cautions: [back, hard, elbow]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-rise-first, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: load-drifts-away}
+easier: []
+harder: []
+animation:
+  file: zercher-deadlift
+  seconds: 4.4
+  angles:
+    knee: [5, 85]
+    hip: [5, 130]
+    ankle: [0, 15]
+    shoulder: [30, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

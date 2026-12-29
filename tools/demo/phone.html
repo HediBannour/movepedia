@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Movepedia: phone test</title>
+<style>
+  :root { font: 1.0625rem/1.5 system-ui, sans-serif; color: #12352f; background: #fff; }
+  body { margin: 0 auto; max-width: 34rem; padding: 1.25rem 1rem 3rem; }
+  h1 { font-size: 1.6rem; line-height: 1.15; margin: 0 0 .5rem; }
+  button { font: inherit; font-weight: 700; color: #fff; background: #0a6455; border: 0; border-radius: 4px; padding: .8rem 1.3rem; min-height: 3rem; }
+  button:focus-visible, a:focus-visible { outline: 3px solid #12352f; outline-offset: 3px; }
+  a { color: #0a6455; }
+  movepedia-exercise { width: 100%; margin: 1rem 0; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: start; padding: .45rem 0; border-bottom: 1px solid #b9cdc6; vertical-align: top; }
+  th { font-weight: 400; padding-inline-end: 1rem; }
+  td { font-weight: 700; }
+  ul { padding-inline-start: 1.2rem; }
+  li { margin-block: .6rem; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<h1 data-t="title"></h1>
+<p data-t="lead"></p>
+<p><button id="start" data-t="start"></button></p>
+<p id="now" role="status"></p>
+<div id="stage"></div>
+<table id="results" hidden></table>
+<section id="after" hidden>
+  <h2 data-t="then"></h2>
+  <ul id="links"></ul>
+</section>
+<script type="module">
+const SITE = '__SITE__'
+const TEXT = {
+  en: { title: 'Does Movepedia run well on this phone?', lead: 'Forty seconds. The page plays four movements in 3D, counts the pictures per second, and sends the result to the computer that shows this page. Nothing else leaves the phone.', start: 'Start the test', loading: 'Loading {x}…', playing: 'Counting: {x}', done: 'Finished. The result is on the computer.', kept: 'Finished. The computer did not answer: take a picture of this table.', then: 'Then try by hand', failed: 'could not be shown', phone: 'Device', graphics: 'Graphics', first: 'First picture', rate: 'Pictures per second', slow: 'Slowest moments', yes: 'yes', no: 'no', without: 'not without https',
+    offline: 'Offline copy', passkey: 'Passkeys', store: 'Keeps the log', awake: 'Screen stays on', voice: 'Reads aloud', film: 'Saves a video', links: ['Search an exercise, turn the figure with one finger, bring it closer with two', 'Choose a mistake and look at it next to the good form', 'Build a programme, then start its first session', 'Write down a session in the log, close the page and come back'] },
+  fr: { title: 'Movepedia tourne-t-il bien sur ce téléphone ?', lead: 'Quarante secondes. La page joue quatre mouvements en 3D, compte les images par seconde et envoie le résultat à l’ordinateur qui affiche cette page. Rien d’autre ne quitte le téléphone.', start: 'Lancer le test', loading: 'Chargement : {x}…', playing: 'Mesure : {x}', done: 'Terminé. Le résultat est sur l’ordinateur.', kept: 'Terminé. L’ordinateur n’a pas répondu : prenez ce tableau en photo.', then: 'Puis essayez à la main', failed: 'n’a pas pu s’afficher', phone: 'Appareil', graphics: 'Carte graphique', first: 'Première image', rate: 'Images par seconde', slow: 'Moments les plus lents', yes: 'oui', no: 'non', without: 'impossible sans https',
+    offline: 'Copie hors ligne', passkey: 'Clés d’accès', store: 'Garde le carnet', awake: 'L’écran reste allumé', voice: 'Lecture à voix haute', film: 'Enregistre une vidéo', links: ['Cherchez un exercice, tournez la figure avec un doigt, rapprochez-la avec deux', 'Choisissez une erreur et comparez-la au bon geste', 'Construisez un programme, puis lancez sa première séance', 'Notez une séance dans le carnet, fermez la page et revenez'] },
+}
+const language = navigator.language.startsWith('fr') ? 'fr' : 'en'
+const t = TEXT[language]
+document.documentElement.lang = language
+document.title = `Movepedia: ${t.title}`
+for (const node of document.querySelectorAll('[data-t]')) node.textContent = t[node.dataset.t]
+const $ = (id) => document.getElementById(id)
+const say = (text, x = '') => { $('now').textContent = text.replace('{x}', x) }
+const wait = (ms) => new Promise((r) => setTimeout(r, ms))
+
+/** Pictures drawn during so many seconds: the browser asks for the next one when the last one is on the screen. */
+const count = (seconds) => new Promise((done) => {
+  const times = []
+  const step = (now) => {
+    times.push(now)
+    if (now - times[0] < seconds * 1000) return requestAnimationFrame(step)
+    const gaps = times.slice(1).map((x, i) => x - times[i]).sort((a, b) => a - b)
+    done({ rate: Math.round((1000 * gaps.length) / (times.at(-1) - times[0])), slow: Math.round(1000 / gaps[Math.floor(gaps.length * 0.98)]) })
+  }
+  requestAnimationFrame(step)
+})
+
+const stored = () => new Promise((done) => {
+  const open = indexedDB.open('movepedia-test', 1)
+  open.onupgradeneeded = () => open.result.createObjectStore('x')
+  open.onerror = () => done(false)
+  open.onsuccess = () => {
+    const work = open.result.transaction('x', 'readwrite')
+    work.objectStore('x').put({ kg: 60 }, 'a')
+    work.oncomplete = () => { open.result.close(); indexedDB.deleteDatabase('movepedia-test'); done(true) }
+    work.onerror = () => done(false)
+  }
+})
+async function about() {
+  const gl = document.createElement('canvas').getContext('webgl2')
+  const info = gl?.getExtension('WEBGL_debug_renderer_info')
+  const voices = 'speechSynthesis' in window ? speechSynthesis.getVoices().map((v) => v.lang.slice(0, 2)) : []
+  return {
+    agent: navigator.userAgent, screen: `${screen.width} x ${screen.height} @ ${devicePixelRatio}`, cores: navigator.hardwareConcurrency ?? null, memory: navigator.deviceMemory ?? null,
+    graphics: gl ? gl.getParameter(info ? info.UNMASKED_RENDERER_WEBGL : gl.RENDERER) : null, secure: isSecureContext, worker: 'serviceWorker' in navigator, passkey: 'PublicKeyCredential' in window, store: await stored().catch(() => false), awake: 'wakeLock' in navigator,
+    voices: { en: voices.includes('en'), fr: voices.includes('fr') }, film: 'VideoEncoder' in window, share: 'share' in navigator, less: matchMedia('(prefers-reduced-motion: reduce)').matches,
+  }
+}
+
+const TESTS = [['push-up', 'male'], ['barbell-squat', 'female'], ['sun-salutation-a', 'male'], ['burpee', 'male-large']]
+$('start').onclick = async () => {
+  $('start').parentElement.hidden = true
+  if ('speechSynthesis' in window) speechSynthesis.getVoices()
+  await import(`${SITE}/player/v1/movepedia.js`)
+  const played = []
+  for (const [name, body] of TESTS) {
+    say(t.loading, name)
+    const figure = Object.assign(document.createElement('movepedia-exercise'), {})
+    for (const [k, v] of Object.entries({ name, body, lang: language })) figure.setAttribute(k, v)
+    const from = performance.now()
+    const shown = new Promise((done) => { figure.addEventListener('movepedia-ready', () => done(true)); figure.addEventListener('movepedia-error', () => done(false)); setTimeout(() => done(false), 30000) })
+    $('stage').replaceChildren(figure)
+    const ok = await shown
+    const first = Math.round(performance.now() - from)
+    if (!ok) { played.push({ name, body, ok }); continue }
+    figure.player?.play(true) // also on a phone that asks for less motion: this is a measure
+    say(t.playing, name)
+    await wait(500)
+    played.push({ name, body, ok, first, ...(await count(8)) })
+  }
+  $('stage').replaceChildren()
+  const device = await about()
+  const yes = (x) => (x ? t.yes : t.no)
+  const rows = [[t.phone, `${device.screen}, ${device.agent.replace(/^Mozilla\/5\.0 \(([^)]*)\).*/, '$1')}`], [t.graphics, device.graphics ?? t.no],
+    ...played.map((p) => [p.name, p.ok ? `${p.rate} ${t.rate.toLowerCase()} (${t.slow.toLowerCase()} : ${p.slow}) ; ${t.first.toLowerCase()} : ${(p.first / 1000).toFixed(1)} s` : t.failed]),
+    [t.store, yes(device.store)], [t.voice, `en ${yes(device.voices.en)}, fr ${yes(device.voices.fr)}`], [t.film, device.secure ? yes(device.film) : t.without], [t.awake, device.secure ? yes(device.awake) : t.without], [t.offline, device.secure ? yes(device.worker) : t.without], [t.passkey, device.secure ? yes(device.passkey) : t.without]]
+  $('results').replaceChildren(...rows.map(([a, b]) => { const tr = document.createElement('tr'); tr.append(Object.assign(document.createElement('th'), { scope: 'row', textContent: a }), Object.assign(document.createElement('td'), { textContent: b })); return tr }))
+  $('results').hidden = $('after').hidden = false
+  const sent = await fetch('/phone', { method: 'POST', body: JSON.stringify({ device, played }) }).then((r) => r.ok, () => false)
+  say(sent ? t.done : t.kept)
+}
+const at = ['/exercises/', '/exercises/barbell-deadlift/', '/program/', '/log/']
+$('links').replaceChildren(...t.links.map((text, i) => { const li = document.createElement('li'); li.append(Object.assign(document.createElement('a'), { href: `${SITE}/${language}${at[i]}`, textContent: text })); return li }))
+</script>
+</body>
+</html>

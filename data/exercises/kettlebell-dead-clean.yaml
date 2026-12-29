@@ -1,0 +1,62 @@
+id: mv-1535
+slug: kettlebell-dead-clean
+name: {en: Kettlebell Dead Clean, fr: Épaulé au kettlebell depuis le sol}
+aliases:
+  en: [KB Dead Clean, Dead-Stop Kettlebell Clean]
+  fr: [Dead clean]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, strength]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with the kettlebell on the floor between your feet. Bend down with a flat back and grip it with one hand.
+    - Stand up fast and bring it straight up, without swinging it back first.
+    - Keep your elbow close to your body and turn your hand around the handle.
+    - Let the bell settle softly on your forearm, then put it back on the floor. Change arms after your set.
+  fr:
+    - Debout, kettlebell au sol entre les pieds. Penchez-vous, dos plat, et saisissez-le d'une main.
+    - Redressez-vous vite et montez-le tout droit, sans le balancer vers l'arrière.
+    - Gardez le coude près du corps et tournez la main autour de la poignée.
+    - Laissez la charge se poser en douceur sur l'avant-bras, puis reposez-la au sol. Changez de bras après la série.
+breathing: sharp
+cautions: [technique]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: load-drifts-away, form: far}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: kettlebell-dead-clean
+  seconds: 2.7
+  angles:
+    knee: [10, 115]
+    hip: [0, 145]
+    ankle: [5, 25]
+    shoulder: [25, 80]
+    elbow: [5, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

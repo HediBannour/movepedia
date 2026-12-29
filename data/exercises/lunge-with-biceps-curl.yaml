@@ -1,0 +1,63 @@
+id: mv-1727
+slug: lunge-with-biceps-curl
+name: {en: Lunge with Biceps Curl, fr: Fente avant avec flexion des bras}
+aliases:
+  en: [Dumbbell Lunge with Curl, Lunge Curl, Forward Lunge with Biceps Curl]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: biceps, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart. Hold a dumbbell in each hand at your sides.
+    - Take a long step forward and lower your back knee towards the floor.
+    - Keep your front heel down and your trunk upright.
+    - At the bottom, curl both dumbbells to your shoulders, then lower them again.
+    - Push through the front foot and step back to the start. Change legs at each repetition.
+  fr:
+    - Debout, pieds à largeur de hanches. Tenez un haltère dans chaque main, le long du corps.
+    - Faites un grand pas en avant et descendez le genou arrière vers le sol.
+    - Gardez le talon avant au sol et le buste droit.
+    - En bas, montez les deux haltères vers les épaules en pliant les coudes, puis redescendez-les.
+    - Poussez sur le pied avant et revenez au départ. Changez de jambe à chaque répétition.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: body-swings-to-help, form: swing}
+easier: [forward-lunge]
+harder: []
+animation:
+  file: lunge-with-biceps-curl
+  seconds: 6.6
+  angles:
+    knee: [5, 110]
+    hip: [-5, 85]
+    ankle: [-5, 40]
+    elbow: [10, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

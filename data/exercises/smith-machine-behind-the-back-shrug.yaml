@@ -1,0 +1,53 @@
+id: mv-1746
+slug: smith-machine-behind-the-back-shrug
+name: {en: Smith Machine Behind-the-Back Shrug, fr: "Haussement d'épaules à la barre guidée, barre derrière"}
+aliases:
+  en: [Smith Machine Rear Shrug, Behind-the-Back Smith Shrug, Smith Machine Back Shrug]
+  fr: [Shrug derrière le dos à la barre guidée]
+pattern: shrug
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [smith_machine]
+muscles:
+  - {id: traps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with the guided bar behind your thighs. Grip it with straight arms, palms facing back, and unlock it.
+    - Lift your shoulders straight up towards your ears.
+    - Hold for a moment. Do not roll them.
+    - Lower slowly.
+  fr:
+    - Placez-vous dos à la barre guidée, à hauteur des cuisses. Saisissez-la bras tendus, paumes vers l'arrière, et déverrouillez-la.
+    - Montez les épaules à la verticale vers les oreilles.
+    - Marquez un temps. Ne les roulez pas.
+    - Redescendez lentement.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: shoulders-roll-forward, form: roll}
+  - {id: shoulders-rise-only-a-little, form: half}
+  - {id: head-pushes-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: smith-machine-behind-the-back-shrug
+  seconds: 2.6
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

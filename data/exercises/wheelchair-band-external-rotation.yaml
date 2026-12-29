@@ -1,0 +1,52 @@
+id: mv-0833
+slug: wheelchair-band-external-rotation
+name: {en: Wheelchair Band External Rotation, fr: "Rotation externe des épaules en fauteuil, élastique"}
+aliases:
+  en: [Seated Band External Rotation]
+  fr: [Rotation externe élastique en fauteuil]
+pattern: shoulder_rotation
+position: seated
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [wheelchair, band]
+muscles:
+  - {id: rotator_cuff, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a light band with your elbows bent and close to your sides.
+    - Turn your forearms out and stretch the band.
+    - Keep your elbows against your body.
+    - Return slowly.
+  fr:
+    - Tenez un élastique léger, coudes pliés contre les côtés.
+    - Tournez les avant-bras vers l'extérieur en étirant l'élastique.
+    - Gardez les coudes contre le corps.
+    - Revenez lentement.
+breathing: lift
+cautions: [band, shoulder]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: wheelchair-band-external-rotation
+  seconds: 3
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: [sensitive]
+audience: [wheelchair]
+reviews: []
+translations: {fr: machine}

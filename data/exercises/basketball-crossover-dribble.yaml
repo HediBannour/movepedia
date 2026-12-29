@@ -1,0 +1,59 @@
+id: mv-1410
+slug: basketball-crossover-dribble
+name: {en: Basketball Crossover Dribble, fr: Dribble croisé au basket}
+aliases:
+  en: [Crossover Dribble, Ball Handling Crossover]
+  fr: [Crossover, Changement de main devant]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [coordination, conditioning]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: quads, role: primary}
+  - {id: forearms, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand low with your feet wide, back long, looking ahead.
+    - Bounce the ball beside your foot with your fingertips, between knee and hip height.
+    - Push it across in front of you, low and quick, towards the other hand.
+    - Control it with that hand and send it back.
+  fr:
+    - Restez bas, pieds écartés, dos long, regard devant vous.
+    - Faites rebondir le ballon à côté du pied, du bout des doigts, entre le genou et la hanche.
+    - Envoyez-le devant vous vers l'autre main, bas et vite.
+    - Contrôlez-le avec cette main et renvoyez-le.
+breathing: rhythm
+cautions: [knee, space]
+mistakes:
+  - {id: eyes-go-to-the-floor, form: neck}
+  - {id: standing-too-tall, form: tall}
+  - {id: slapping-the-ball, form: slap}
+easier: []
+harder: []
+animation:
+  file: basketball-crossover-dribble
+  seconds: 1.5
+  angles:
+    shoulder: [30, 45]
+    elbow: [35, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

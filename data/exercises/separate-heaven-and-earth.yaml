@@ -1,0 +1,60 @@
+id: mv-1342
+slug: separate-heaven-and-earth
+name: {en: Separate Heaven and Earth, fr: Séparer le ciel et la terre}
+aliases:
+  en: [Baduanjin Third Piece, Raising One Hand, Tiao Li Pi Wei]
+  fr: [Baduanjin 3]
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, posture, recovery]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold your hands in front of your belly, palms facing each other.
+    - Raise one hand above your head, palm up.
+    - Press the other one down beside your hip, palm down, and stretch both ways.
+    - Bring your hands back to your belly and change sides.
+  fr:
+    - Tenez les mains devant le ventre, paumes face à face.
+    - Montez une main au-dessus de la tête, paume vers le ciel.
+    - Appuyez l'autre vers le bas, près de la hanche, paume vers le sol, et étirez dans les deux sens.
+    - Ramenez les mains devant le ventre et changez de côté.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: body-leans-to-the-side, form: lean}
+  - {id: lower-back-arches, form: arch}
+easier: []
+harder: []
+animation:
+  file: separate-heaven-and-earth
+  seconds: 6.8
+  angles:
+    knee: [5, 35]
+    hip: [0, 15]
+    ankle: [5, 20]
+    shoulder: [10, 165]
+    elbow: [15, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

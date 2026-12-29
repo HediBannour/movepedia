@@ -1,0 +1,57 @@
+id: mv-0725
+slug: supine-spinal-twist
+name: {en: Supine Spinal Twist, fr: Torsion allongée}
+aliases:
+  en: [Supta Matsyendrasana, Lying Spinal Twist]
+  fr: [Supta Matsyendrasana, Torsion sur le dos]
+pattern: rotation
+position: supine
+level: beginner
+goals: [mobility, recovery]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your back and bend one knee towards your chest.
+    - Guide the knee across your body with the opposite hand.
+    - Stretch the other arm out and keep that shoulder on the floor.
+    - Breathe and let the leg grow heavy. Change sides.
+  fr:
+    - Sur le dos, ramenez un genou vers la poitrine.
+    - Guidez-le de l'autre côté du corps avec la main opposée.
+    - Ouvrez l'autre bras et gardez cette épaule au sol.
+    - Respirez et laissez la jambe s'alourdir. Changez de côté.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: shoulder-lifts-off-the-floor, form: shrug}
+  - {id: not-far-enough-torso, form: half}
+easier: []
+harder: [half-lord-of-the-fishes-pose]
+animation:
+  file: supine-spinal-twist
+  seconds: 6.4
+  angles:
+    knee: [100, 120]
+    hip: [100, 120]
+    hip_side: [5, 25]
+    shoulder: [65, 85]
+    elbow: [50, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

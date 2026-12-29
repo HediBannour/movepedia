@@ -1,0 +1,61 @@
+id: mv-1659
+slug: b-march
+name: {en: B-March, fr: Marche griffée}
+aliases:
+  en: [B Walk]
+  fr: [B-march]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, warmup, mobility]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Walk forward and lift one knee to hip height.
+    - Stretch the leg out in front of you.
+    - Pull the foot back down and under your hips, as if you scraped the ground.
+    - Stay tall and move the opposite arm with each step.
+  fr:
+    - Avancez en marchant et levez un genou à hauteur de hanche.
+    - Tendez la jambe devant vous.
+    - Ramenez le pied sous les hanches, comme pour griffer le sol.
+    - Tenez-vous droit et accompagnez chaque pas avec le bras opposé.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: knees-stay-too-low, form: low}
+  - {id: torso-leans-back, form: back}
+  - {id: foot-lands-too-far-in-front, form: reach}
+easier: []
+harder: [b-skip]
+animation:
+  file: b-march
+  seconds: 1.4
+  angles:
+    knee: [10, 105]
+    hip: [5, 90]
+    ankle: [-10, 30]
+    shoulder: [10, 60]
+    elbow: [85, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

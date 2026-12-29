@@ -1,0 +1,63 @@
+id: mv-1087
+slug: t-drill
+name: {en: T-Drill, fr: Parcours en T}
+aliases:
+  en: [T-Test Agility Drill]
+  fr: [T-test]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [coordination, conditioning]
+practices: [running]
+equipment: [cones]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
+  - {id: adductors, role: primary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place four cones in the shape of a T.
+    - Run forward to the middle cone.
+    - Shuffle to one side, then all the way to the other, then back to the middle.
+    - Run backwards to the start.
+  fr:
+    - Placez quatre plots en forme de T.
+    - Courez vers l'avant jusqu'au plot central.
+    - Allez en pas chassés d'un côté, puis de l'autre, puis revenez au centre.
+    - Revenez au départ à reculons.
+breathing: rhythm
+cautions: [space]
+mistakes:
+  - {id: standing-too-tall, form: tall}
+  - {id: hips-turn-sideways, form: turn}
+  - {id: looking-at-the-feet, form: neck}
+  - {id: feet-cross}
+easier: [pro-agility-drill]
+harder: []
+animation:
+  file: t-drill
+  seconds: 4.8
+  angles:
+    knee: [10, 120]
+    hip: [-10, 110]
+    hip_side: [0, 55]
+    ankle: [-5, 60]
+    shoulder: [5, 65]
+    elbow: [80, 105]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

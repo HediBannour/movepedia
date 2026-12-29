@@ -1,0 +1,58 @@
+id: mv-0441
+slug: cable-rope-kneeling-face-pull
+name: {en: Cable Rope Kneeling Face Pull, fr: Tirage vers le visage à genoux}
+aliases:
+  en: [Kneeling Face Pull, Kneeling Cable Face Pull, Kneeling Rope Face Pull, Half-Kneeling Face Pull]
+  fr: [Face pull]
+pattern: rear_delt
+position: kneeling
+level: beginner
+goals: [posture, muscle, warmup]
+practices: []
+equipment: [cable, mat]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: traps, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel on a mat and hold the rope at about face height, arms straight.
+    - Pull towards your face with your elbows high.
+    - Turn your hands back at the end and squeeze your shoulder blades.
+    - Return slowly.
+  fr:
+    - À genoux sur un tapis, tenez la corde à peu près à hauteur du visage, bras tendus.
+    - Tirez vers le visage, coudes hauts.
+    - Tournez les mains vers l'arrière à la fin et serrez les omoplates.
+    - Revenez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: elbows-drop, form: low}
+  - {id: leaning-back-to-pull, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: cable-rope-kneeling-face-pull
+  seconds: 3.2
+  angles:
+    elbow: [20, 135]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

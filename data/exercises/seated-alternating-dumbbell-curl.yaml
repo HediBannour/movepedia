@@ -1,0 +1,54 @@
+id: mv-1917
+slug: seated-alternating-dumbbell-curl
+name: {en: Seated Alternating Dumbbell Curl, fr: Flexion alternée assis avec haltères}
+aliases:
+  en: [Seated Alternating DB Curl, Alternating Seated Bicep Curl]
+  fr: []
+pattern: elbow_flexion
+position: seated
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Sit with your feet flat and your arms hanging down. Hold a dumbbell in each hand, palms facing in.
+    - Bend one elbow and lift that weight towards your shoulder, turning your palm up on the way; the other arm stays down.
+    - Keep your upper arms still.
+    - Lower slowly until the arm is straight, then change arms.
+  fr:
+    - Asseyez-vous, pieds à plat, bras pendants. Tenez un haltère dans chaque main, paumes vers l'intérieur.
+    - Pliez un coude et montez cette charge vers l'épaule en tournant la paume vers le haut ; l'autre bras reste en bas.
+    - Gardez le haut des bras immobile.
+    - Redescendez lentement jusqu'à tendre le bras, puis changez de bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: elbows-drift-forward, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+easier: []
+harder: []
+animation:
+  file: seated-alternating-dumbbell-curl
+  seconds: 5.2
+  angles:
+    shoulder: [10, 35]
+    elbow: [10, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

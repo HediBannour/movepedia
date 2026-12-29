@@ -1,0 +1,60 @@
+id: mv-2034
+slug: lateral-plank-walk
+name: {en: Lateral Plank Walk, fr: Planche avec déplacement latéral}
+aliases:
+  en: [Plank Walk Sideways, Side-to-Side Plank Walk, Lateral Walking Plank]
+  fr: [Marche latérale en planche]
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength, conditioning, coordination]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Place your hands under your shoulders, arms straight, feet back.
+    - Make one straight line from your head to your heels.
+    - Push the floor away and tighten your belly.
+    - Move one hand and the foot on the same side outwards, then bring the other hand and foot after them.
+    - Take a few steps to one side, then the same number back.
+  fr:
+    - Mains sous les épaules, bras tendus, pieds reculés.
+    - Formez une ligne droite de la tête aux talons.
+    - Repoussez le sol et serrez le ventre.
+    - Déplacez vers l'extérieur une main et le pied du même côté, puis rapprochez l'autre main et l'autre pied.
+    - Faites quelques pas d'un côté, puis autant de l'autre.
+breathing: hold
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: steps-too-quick, form: tempo}
+easier: []
+harder: []
+animation:
+  file: lateral-plank-walk
+  seconds: 4
+  angles:
+    knee: [5, 25]
+    hip_side: [0, 20]
+    elbow: [5, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

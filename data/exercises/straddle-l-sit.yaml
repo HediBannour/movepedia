@@ -1,0 +1,56 @@
+id: mv-0807
+slug: straddle-l-sit
+name: {en: Straddle L-Sit, fr: Équerre jambes écartées}
+aliases:
+  en: [Straddle Sit Hold, Straddle Press Hold]
+  fr: [L-sit écarté]
+pattern: trunk_stability
+position: support
+level: advanced
+goals: [strength, mobility]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: triceps, role: primary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit with your legs wide and your hands flat in front of your hips.
+    - Lean forward a little and push the floor away.
+    - Lift your hips, then both straight legs.
+    - Hold and breathe.
+  fr:
+    - Asseyez-vous, jambes écartées, mains à plat devant les hanches.
+    - Penchez-vous un peu et repoussez le sol.
+    - Décollez les fesses, puis les deux jambes tendues.
+    - Tenez en respirant.
+breathing: hold
+cautions: [wrist, hard]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: legs-drop, form: drop}
+easier: [l-sit-on-the-floor]
+harder: []
+animation:
+  file: straddle-l-sit
+  seconds: 4.6
+  angles:
+    shoulder: [10, 25]
+    elbow: [5, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

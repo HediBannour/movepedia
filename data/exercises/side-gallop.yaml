@@ -1,0 +1,60 @@
+id: mv-1668
+slug: side-gallop
+name: {en: Side Gallop, fr: Galop de côté}
+aliases:
+  en: [Lateral Gallop, Sideways Gallop, Side Slides]
+  fr: [Galop latéral]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, conditioning, warmup]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: abductors, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand side-on to your direction with your arms open.
+    - Step to the side, then push off and bring your feet together in the air.
+    - Land softly and open the leading foot again.
+    - Change sides halfway.
+  fr:
+    - De profil par rapport à la direction, bras ouverts.
+    - Faites un pas de côté, puis poussez et rassemblez les pieds en l'air.
+    - Retombez en souplesse et ouvrez de nouveau le pied de devant.
+    - Changez de côté à mi-parcours.
+breathing: rhythm
+cautions: [space, impact]
+mistakes:
+  - {id: feet-cross, form: cross}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: torso-leans-forward, form: forward}
+easier: []
+harder: []
+animation:
+  file: side-gallop
+  seconds: 0.7
+  angles:
+    knee: [30, 90]
+    hip: [20, 50]
+    hip_side: [0, 25]
+    ankle: [-20, 30]
+    shoulder: [55, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

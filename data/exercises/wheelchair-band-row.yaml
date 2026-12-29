@@ -1,0 +1,56 @@
+id: mv-0829
+slug: wheelchair-band-row
+name: {en: Wheelchair Band Row, fr: "Tirage horizontal en fauteuil, élastique"}
+aliases:
+  en: []
+  fr: [Rowing élastique en fauteuil]
+pattern: horizontal_pull
+position: seated
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [wheelchair, band]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Fix the band in front of you at chest height, lock the brakes and hold both ends.
+    - Pull your elbows back beside your body.
+    - Draw your shoulder blades together.
+    - Let your arms go forward slowly.
+  fr:
+    - Fixez l'élastique devant vous à hauteur de poitrine, bloquez les freins et tenez les deux bouts.
+    - Tirez les coudes vers l'arrière, le long du corps.
+    - Rapprochez les omoplates.
+    - Laissez repartir les bras lentement.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-stop-too-early, form: half}
+easier: [wheelchair-shoulder-blade-squeeze, wheelchair-band-pull-apart]
+harder: []
+animation:
+  file: wheelchair-band-row
+  seconds: 3.2
+  angles:
+    shoulder: [20, 55]
+    elbow: [25, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: [sensitive]
+audience: [wheelchair]
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-0278
+slug: single-arm-kettlebell-military-press-to-side
+name: {en: Single-Arm Kettlebell Military Press to Side, fr: "Développé debout avec kettlebell, un bras"}
+aliases:
+  en: [Single-Arm Kettlebell Press, KB Single-Arm Military Press, One-Arm Kettlebell Overhead Press]
+  fr: []
+pattern: vertical_push
+position: standing
+level: beginner
+goals: [strength, balance]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart and hold a kettlebell in one hand at shoulder height, resting on your forearm.
+    - Tighten your trunk so that you do not lean.
+    - Push the weight up until your arm is straight.
+    - Lower it slowly. Change arms.
+  fr:
+    - Debout, pieds à largeur de hanches, tenez un kettlebell d'une main à hauteur d'épaule, posé sur l'avant-bras.
+    - Gainez-vous pour ne pas vous pencher.
+    - Poussez la charge jusqu'à tendre le bras.
+    - Redescendez-la lentement. Changez de bras.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arm-stops-short, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [single-arm-dumbbell-overhead-press]
+harder: []
+animation:
+  file: single-arm-kettlebell-military-press-to-side
+  seconds: 3.2
+  angles:
+    shoulder: [10, 150]
+    elbow: [15, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

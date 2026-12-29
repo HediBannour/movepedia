@@ -1,0 +1,57 @@
+id: mv-1417
+slug: lateral-step-down
+name: {en: Lateral Step-Down, fr: Descente latérale de marche}
+aliases:
+  en: [Side Step-Down, Eccentric Step-Down]
+  fr: [Step-down latéral]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [step]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one foot at the edge of a low step, the other foot hanging beside it, hands on your hips.
+    - Bend the standing knee slowly until the heel of the free foot lightly touches the floor.
+    - Keep your hips level and your knee in line with your toes.
+    - Push through the standing foot and straighten up. Change sides after your set.
+  fr:
+    - Debout sur un pied au bord d'une marche basse, l'autre pied dans le vide à côté, mains sur les hanches.
+    - Pliez lentement le genou d'appui jusqu'à ce que le talon libre effleure le sol.
+    - Gardez le bassin horizontal et le genou dans l'axe des orteils.
+    - Poussez sur le pied d'appui et redressez-vous. Changez de côté après la série.
+breathing: lower
+cautions: [knee, balance]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: hip-drops-to-the-side, form: hip}
+  - {id: chest-falls-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: lateral-step-down
+  seconds: 4
+  angles:
+    knee: [5, 85]
+    hip: [0, 70]
+    ankle: [10, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

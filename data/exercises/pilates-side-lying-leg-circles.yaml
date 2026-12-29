@@ -1,0 +1,54 @@
+id: mv-0759
+slug: pilates-side-lying-leg-circles
+name: {en: Pilates Side-Lying Leg Circles, fr: Cercles de jambe sur le côté (Pilates)}
+aliases:
+  en: [Side-Lying Leg Circles, Small Leg Circles]
+  fr: [Petits cercles de jambe]
+pattern: hip_abduction
+position: side
+level: beginner
+goals: [strength, coordination]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side with your legs a little in front of you.
+    - Lift the upper leg to hip height.
+    - Draw small circles with the whole leg.
+    - Change direction, then change sides.
+  fr:
+    - Allongez-vous sur le côté, jambes un peu en avant.
+    - Levez la jambe du dessus à hauteur de hanche.
+    - Tracez de petits cercles avec toute la jambe.
+    - Changez de sens, puis de côté.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: hips-roll-back, form: roll}
+  - {id: knees-bend, form: knees}
+easier: [side-lying-leg-raise]
+harder: []
+animation:
+  file: pilates-side-lying-leg-circles
+  seconds: 1.6
+  angles:
+    hip: [0, 25]
+    hip_side: [5, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

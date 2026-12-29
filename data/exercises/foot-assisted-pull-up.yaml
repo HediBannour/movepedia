@@ -1,0 +1,64 @@
+id: mv-0450
+slug: foot-assisted-pull-up
+name: {en: Foot Assisted Pull-Up, fr: Traction avec aide des pieds}
+aliases:
+  en: [Self-Assisted Pull-Up, Box Foot-Assisted Pull-Up]
+  fr: []
+pattern: vertical_pull
+position: hanging
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [pullup_bar, box]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms. Keep your feet on a box and help as little as you need.
+    - Pull your shoulders down, away from your ears.
+    - Pull your chest towards the bar until your chin is above it.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Suspendez-vous à la barre, bras tendus. Gardez les pieds sur une caisse et aidez-vous juste ce qu'il faut.
+    - Abaissez les épaules, loin des oreilles.
+    - Tirez la poitrine vers la barre jusqu'à passer le menton.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: chin-stays-below-the-bar, form: half}
+  - {id: chin-reaches-for-the-bar, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [scapular-pull-up]
+harder: [band-assisted-pull-up, bench-assisted-pull-up]
+animation:
+  file: foot-assisted-pull-up
+  seconds: 3.6
+  angles:
+    knee: [10, 150]
+    hip: [0, 90]
+    ankle: [0, 60]
+    shoulder: [55, 155]
+    elbow: [20, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

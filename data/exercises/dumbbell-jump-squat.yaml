@@ -1,0 +1,59 @@
+id: mv-1537
+slug: dumbbell-jump-squat
+name: {en: Dumbbell Jump Squat, fr: Squat sauté avec haltères}
+aliases:
+  en: [DB Jump Squat, Dumbbell Squat Jump]
+  fr: [Jump squat avec haltères]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a light dumbbell in each hand at your sides, feet hip-width apart.
+    - Bend your knees quickly to a shallow squat.
+    - Jump up with your arms straight and the weights close to your legs.
+    - Land softly, reset, then jump again.
+  fr:
+    - Tenez un haltère léger dans chaque main, le long du corps, pieds à largeur de hanches.
+    - Pliez vite les genoux, sans descendre bas.
+    - Sautez en gardant les bras tendus et les haltères près des jambes.
+    - Atterrissez en douceur, replacez-vous, puis recommencez.
+breathing: sharp
+cautions: [impact, heavy]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: dumbbell-jump-squat
+  seconds: 1.8
+  angles:
+    knee: [5, 110]
+    hip: [0, 100]
+    ankle: [-25, 40]
+    shoulder: [15, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

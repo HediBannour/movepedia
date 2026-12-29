@@ -1,0 +1,56 @@
+id: mv-2035
+slug: side-plank-hip-dips
+name: {en: Side Plank Hip Dips, fr: Planche latérale avec bascule du bassin}
+aliases:
+  en: [Side Plank Dips, Side Plank Hip Lift, Side Plank Raise]
+  fr: [Planche latérale dynamique]
+pattern: lateral_trunk
+position: side
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side and support yourself on one arm, the elbow or hand under your shoulder.
+    - Lift your hips into a straight line.
+    - Lower your hips slowly until they almost touch the floor.
+    - Push them back up a little higher than the straight line. Change sides after your set.
+  fr:
+    - Sur le côté, en appui sur un bras, coude ou main sous l'épaule.
+    - Montez le bassin pour former une ligne droite.
+    - Descendez lentement les hanches jusqu'à frôler le sol.
+    - Remontez-les un peu plus haut que la ligne droite. Changez de côté après la série.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: sag}
+  - {id: chest-rolls-forward, form: roll}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: side-plank-hip-dips
+  seconds: 2.8
+  angles:
+    shoulder: [100, 125]
+    spine: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

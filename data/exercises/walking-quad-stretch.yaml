@@ -1,0 +1,60 @@
+id: mv-1181
+slug: walking-quad-stretch
+name: {en: Walking Quad Stretch, fr: Talon-fesse en marchant}
+aliases:
+  en: [Walking Heel-to-Glute]
+  fr: [Étirement des cuisses en marchant]
+pattern: mobility
+position: standing
+level: beginner
+goals: [warmup, mobility, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Take a step and bend the other knee.
+    - Hold your foot for a moment and stand tall.
+    - Raise the opposite arm for balance.
+    - Let go, step forward and change legs.
+  fr:
+    - Faites un pas et pliez l'autre genou.
+    - Tenez le pied un instant en vous grandissant.
+    - Levez le bras opposé pour l'équilibre.
+    - Lâchez, avancez et changez de jambe.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: knee-drifts-out, form: open}
+  - {id: torso-leans-forward, form: fold}
+  - {id: steps-too-quick}
+easier: []
+harder: []
+animation:
+  file: walking-quad-stretch
+  seconds: 7
+  angles:
+    knee: [5, 135]
+    hip: [-25, 35]
+    ankle: [-25, 35]
+    shoulder: [15, 170]
+    elbow: [25, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

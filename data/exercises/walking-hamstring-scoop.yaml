@@ -1,0 +1,58 @@
+id: mv-1179
+slug: walking-hamstring-scoop
+name: {en: Walking Hamstring Scoop, fr: Balayage des ischios en marchant}
+aliases:
+  en: [Hamstring Sweeps, Heel Scoops]
+  fr: [Ramassage en marchant]
+pattern: mobility
+position: standing
+level: beginner
+goals: [warmup, mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Take a step and place one heel in front, toes up.
+    - Bend the back knee and push your hips back.
+    - Sweep your hands along the floor or your shin.
+    - Stand up, take a step and change legs.
+  fr:
+    - Faites un pas et posez un talon devant, orteils relevés.
+    - Pliez le genou arrière et reculez les hanches.
+    - Balayez le sol ou le tibia avec les mains.
+    - Redressez-vous, faites un pas et changez de jambe.
+breathing: rhythm
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: front-knee-bends, form: bent}
+  - {id: steps-too-quick, form: tempo}
+easier: []
+harder: []
+animation:
+  file: walking-hamstring-scoop
+  seconds: 6
+  angles:
+    knee: [10, 60]
+    hip: [-10, 105]
+    ankle: [-10, 40]
+    shoulder: [10, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

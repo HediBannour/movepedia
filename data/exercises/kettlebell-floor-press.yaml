@@ -1,0 +1,56 @@
+id: mv-0211
+slug: kettlebell-floor-press
+name: {en: Kettlebell Floor Press, fr: Développé au sol avec kettlebells}
+aliases:
+  en: [Two-Kettlebell Floor Press, Double KB Floor Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [kettlebell, mat]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the floor with your knees bent. Hold a kettlebell in each hand above your shoulders.
+    - Lower the weight slowly until your upper arms rest on the floor.
+    - Stay still for a moment.
+    - Push the weight up until your arms are straight.
+  fr:
+    - Allongez-vous au sol, genoux pliés. Tenez un kettlebell dans chaque main au-dessus des épaules.
+    - Descendez lentement la charge jusqu'à ce que les bras touchent le sol.
+    - Restez un instant immobile.
+    - Poussez la charge jusqu'à tendre les bras.
+breathing: lower
+cautions: [heavy]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: arms-stop-above-the-floor, form: half}
+easier: []
+harder: []
+animation:
+  file: kettlebell-floor-press
+  seconds: 3.4
+  angles:
+    shoulder: [50, 90]
+    elbow: [20, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

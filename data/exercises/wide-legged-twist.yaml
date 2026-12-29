@@ -1,0 +1,56 @@
+id: mv-1584
+slug: wide-legged-twist
+name: {en: Wide-Legged Twist, fr: Flexion jambes écartées en torsion}
+aliases:
+  en: [Parivrtta Prasarita Padottanasana, Revolved Wide-Legged Forward Fold, Wide-Legged Forward Fold Twist]
+  fr: [Parivrtta Prasarita Padottanasana]
+pattern: rotation
+position: standing
+level: beginner
+goals: [mobility, balance]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand with your feet wide apart and parallel.
+    - Put your hands on your hips and lengthen your back.
+    - Bend forward from the hips and place one hand on the floor or on a support, under your face.
+    - Turn your chest and raise the other arm. Keep your hips level, breathe, then change sides.
+  fr:
+    - Debout, pieds très écartés et parallèles.
+    - Mains sur les hanches, allongez le dos.
+    - Penchez-vous à partir des hanches et posez une main au sol ou sur un support, sous le visage.
+    - Tournez la poitrine et levez l'autre bras. Gardez les hanches de niveau, respirez, puis changez de côté.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: not-far-enough-torso, form: half}
+easier: []
+harder: []
+animation:
+  file: wide-legged-twist
+  seconds: 6.4
+  angles:
+    hip: [85, 110]
+    shoulder: [45, 85]
+    elbow: [5, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

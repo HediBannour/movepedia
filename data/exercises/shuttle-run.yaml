@@ -1,0 +1,63 @@
+id: mv-1085
+slug: shuttle-run
+name: {en: Shuttle Run, fr: Course navette}
+aliases:
+  en: [Shuttle Sprint]
+  fr: [Navette]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, power]
+practices: [running]
+equipment: [cones]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place two markers a few metres apart.
+    - Run from one to the other.
+    - Lower your hips, touch the line and push off the other way.
+    - Turn on the left foot one time and the right foot the next.
+  fr:
+    - Placez deux repères à quelques mètres l'un de l'autre.
+    - Courez de l'un à l'autre.
+    - Abaissez les hanches, touchez la ligne et repartez dans l'autre sens.
+    - Tournez une fois sur le pied gauche, une fois sur le droit.
+breathing: rhythm
+cautions: [cardio, space]
+mistakes:
+  - {id: standing-too-tall, form: tall}
+  - {id: back-rounds, form: back}
+  - {id: knees-cave-in, form: knees}
+easier: []
+harder: [pro-agility-drill]
+animation:
+  file: shuttle-run
+  seconds: 3.2
+  angles:
+    knee: [25, 125]
+    hip: [0, 160]
+    hip_side: [0, 35]
+    ankle: [-15, 55]
+    shoulder: [10, 85]
+    elbow: [5, 105]
+    spine: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

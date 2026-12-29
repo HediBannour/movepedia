@@ -1,0 +1,56 @@
+id: mv-0685
+slug: halfway-lift
+name: {en: Halfway Lift, fr: "Demi-flexion avant, dos plat"}
+aliases:
+  en: [Ardha Uttanasana, Half Forward Fold, Flat Back]
+  fr: [Ardha Uttanasana, Dos plat]
+pattern: hinge
+position: standing
+level: beginner
+goals: [mobility, posture]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - From a standing forward bend, put your fingertips on your shins or on the floor.
+    - Breathe in and lift your chest until your back is flat.
+    - Look at the floor a little ahead of you.
+    - Breathe out and fold again.
+  fr:
+    - Depuis la flexion avant, posez le bout des doigts sur les tibias ou au sol.
+    - Inspirez et relevez la poitrine jusqu'à avoir le dos plat.
+    - Regardez le sol un peu devant vous.
+    - Soufflez et penchez-vous de nouveau.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: head-is-thrown-back, form: neck}
+easier: []
+harder: [standing-forward-fold]
+animation:
+  file: halfway-lift
+  seconds: 6.4
+  angles:
+    hip: [110, 125]
+    shoulder: [55, 145]
+    elbow: [5, 25]
+    spine: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

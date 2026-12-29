@@ -1,0 +1,58 @@
+id: mv-1486
+slug: goblet-sumo-squat
+name: {en: Goblet Sumo Squat, fr: Squat sumo gobelet}
+aliases:
+  en: [Sumo Goblet Squat, Wide-Stance Goblet Squat]
+  fr: []
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet well wider than your shoulders, toes turned out. Hold one dumbbell upright against your chest, both hands under the top end.
+    - Sit straight down and press your knees out over your toes.
+    - Stop when your thighs are close to level with the floor.
+    - Push through your whole foot to stand up.
+  fr:
+    - Debout, pieds nettement plus écartés que les épaules, pointes ouvertes. Tenez un haltère à la verticale contre la poitrine, les deux mains sous la partie haute.
+    - Descendez à la verticale en poussant les genoux au-dessus des orteils.
+    - Arrêtez-vous quand les cuisses approchent de l'horizontale.
+    - Poussez avec tout le pied pour vous relever.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+easier: []
+harder: []
+animation:
+  file: goblet-sumo-squat
+  seconds: 4
+  angles:
+    knee: [5, 100]
+    hip: [5, 90]
+    hip_side: [15, 35]
+    ankle: [-5, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

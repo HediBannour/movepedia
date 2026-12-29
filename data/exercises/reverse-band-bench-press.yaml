@@ -1,0 +1,54 @@
+id: mv-1834
+slug: reverse-band-bench-press
+name: {en: Reverse Band Bench Press, fr: Développé couché allégé par des élastiques}
+aliases:
+  en: [Lightened Bench Press, Band-Assisted Bench Press]
+  fr: [Bench press élastiques inversés]
+pattern: horizontal_push
+position: supine
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [barbell, bench, rack, band]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench with your eyes under the bar, feet flat, shoulder blades pulled together. Hold the barbell with your palms facing your feet. Bands hung from the top of the rack hold part of the weight, mostly near your chest.
+    - Lift the bar out and bring it above your shoulders, arms straight.
+    - Lower it slowly to the middle of your chest, elbows at about 45 to 70 degrees from your sides.
+    - Push it back up until your arms are straight.
+  fr:
+    - Allongez-vous sur le banc, yeux sous la barre, pieds à plat, omoplates serrées. Tenez la barre paumes tournées vers les pieds. Des élastiques fixés en haut du rack portent une partie de la charge, surtout près de la poitrine.
+    - Décrochez la barre et amenez-la au-dessus des épaules, bras tendus.
+    - Descendez-la lentement au milieu de la poitrine, coudes écartés du corps d'environ 45 à 70 degrés.
+    - Repoussez-la jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench, band]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: []
+harder: []
+animation:
+  file: reverse-band-bench-press
+  seconds: 3.6
+  angles:
+    shoulder: [55, 90]
+    elbow: [15, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

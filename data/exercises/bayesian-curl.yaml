@@ -1,0 +1,55 @@
+id: mv-0359
+slug: bayesian-curl
+name: {en: Bayesian Curl, fr: "Flexion du bras derrière le corps, à la poulie"}
+aliases:
+  en: [Cable Bayesian Curl, Behind-the-Body Cable Curl, Stretch-Position Cable Curl]
+  fr: [Curl bayésien]
+pattern: elbow_flexion
+position: standing
+level: intermediate
+goals: [muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Set the pulley at its lowest point. Stand tall with your back to it, your arm a little behind you.
+    - Bend your elbow and lift the weight towards your shoulder.
+    - Keep your trunk still.
+    - Lower slowly. Change arms.
+  fr:
+    - Réglez la poulie tout en bas. Tenez-vous droit, dos à la poulie, le bras légèrement en arrière.
+    - Pliez le coude et montez la charge vers l'épaule.
+    - Gardez le buste immobile.
+    - Redescendez lentement. Changez de bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: elbow-drifts-forward, form: drift}
+  - {id: wrist-bends-back, form: wrists}
+easier: [dumbbell-incline-curl]
+harder: []
+animation:
+  file: bayesian-curl
+  seconds: 3.2
+  angles:
+    elbow: [10, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,63 @@
+id: mv-0930
+slug: rack-chin-up
+name: {en: Rack Chin-Up, fr: Traction pieds sur un banc}
+aliases:
+  en: [Rack Pull-Up, Feet-Elevated Pull-Up]
+  fr: [Traction dans la cage]
+pattern: vertical_pull
+position: hanging
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, rack, bench]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Fix a bar firmly in a rack at chest height and put a bench in front of it.
+    - Hang from the bar with your heels on the bench.
+    - Pull your chest towards the bar.
+    - Lower yourself until your arms are straight.
+  fr:
+    - Fixez une barre dans une cage à hauteur de poitrine et placez un banc devant.
+    - Suspendez-vous à la barre, talons sur le banc.
+    - Tirez la poitrine vers la barre.
+    - Redescendez jusqu'à tendre les bras.
+breathing: lift
+cautions: [anchor]
+mistakes:
+  - {id: legs-do-the-work, form: push}
+  - {id: chin-stays-below-the-bar, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: only-half-of-the-way-elbows}
+easier: []
+harder: [negative-pull-up]
+animation:
+  file: rack-chin-up
+  seconds: 3.4
+  angles:
+    knee: [5, 115]
+    hip: [20, 150]
+    ankle: [-10, 15]
+    shoulder: [60, 155]
+    elbow: [20, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

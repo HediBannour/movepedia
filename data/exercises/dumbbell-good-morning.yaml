@@ -1,0 +1,58 @@
+id: mv-0119
+slug: dumbbell-good-morning
+name: {en: Dumbbell Good Morning, fr: Flexion du buste avec haltère}
+aliases:
+  en: [DB Good Morning, Dumbbell Good Mornings, Good Morning with Dumbbell]
+  fr: [Good morning]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, warmup]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart and your knees slightly bent. Hold a dumbbell against your chest.
+    - Push your hips back and lean your trunk forward with a flat back.
+    - Stop before your back rounds.
+    - Push your hips forward to stand up.
+  fr:
+    - Debout, pieds à largeur de hanches, genoux légèrement pliés. Tenez un haltère contre la poitrine.
+    - Reculez les hanches et penchez le buste vers l'avant, dos plat.
+    - Arrêtez-vous avant que le dos ne s'arrondisse.
+    - Poussez les hanches vers l'avant pour vous redresser.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [band-good-morning]
+harder: [good-mornings]
+animation:
+  file: dumbbell-good-morning
+  seconds: 4
+  angles:
+    knee: [10, 40]
+    hip: [0, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

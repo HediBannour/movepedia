@@ -1,0 +1,59 @@
+id: mv-1757
+slug: seated-jumping-jacks
+name: {en: Seated Jumping Jacks, fr: Jumping jacks assis}
+aliases:
+  en: [Chair Jumping Jacks, Seated Jacks, Chair Jacks]
+  fr: [Pantin assis]
+pattern: locomotion
+position: seated
+level: beginner
+goals: [conditioning, warmup, daily]
+practices: []
+equipment: [chair]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: abductors, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit tall on the front of a solid chair, feet together and arms by your sides.
+    - Open your feet to the sides and raise your arms overhead.
+    - Bring your feet and arms back.
+    - Keep your back tall and find a steady rhythm.
+  fr:
+    - Asseyez-vous bien droit sur l'avant d'une chaise solide, pieds joints et bras le long du corps.
+    - Écartez les pieds et levez les bras au-dessus de la tête.
+    - Ramenez les pieds et les bras.
+    - Gardez le dos droit et trouvez un rythme régulier.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: arms-stop-too-early, form: small}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: [jumping-jack]
+animation:
+  file: seated-jumping-jacks
+  seconds: 1.7
+  angles:
+    knee: [85, 100]
+    hip_side: [15, 40]
+    ankle: [-5, 10]
+    shoulder: [15, 165]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

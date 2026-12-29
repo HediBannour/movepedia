@@ -1,0 +1,53 @@
+id: mv-1938
+slug: kettlebell-overhead-triceps-extension
+name: {en: Kettlebell Overhead Triceps Extension, fr: Extension des bras debout avec kettlebell}
+aliases:
+  en: [KB Overhead Tricep Extension, Standing Kettlebell Triceps Extension]
+  fr: []
+pattern: elbow_extension
+position: standing
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your belly tight and hold a kettlebell by the sides of its handle above your head, elbows pointing up.
+    - Keep your upper arms still.
+    - Lower the weight slowly behind your head.
+    - Straighten your arms again without arching your back.
+  fr:
+    - Debout, ventre serré, tenez un kettlebell par les côtés de la poignée au-dessus de la tête, coudes vers le haut.
+    - Gardez le haut des bras immobile.
+    - Descendez lentement la charge derrière la tête.
+    - Tendez de nouveau les bras sans creuser le dos.
+breathing: lift
+cautions: [elbow, overhead]
+mistakes:
+  - {id: elbows-spread-apart, form: wide}
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-do-not-straighten, form: half}
+easier: []
+harder: []
+animation:
+  file: kettlebell-overhead-triceps-extension
+  seconds: 3.2
+  angles:
+    shoulder: [165, 180]
+    elbow: [5, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-1190
+slug: floor-angels
+name: {en: Floor Angels, fr: Anges au sol}
+aliases:
+  en: [Lying Snow Angels]
+  fr: [Anges couchés]
+pattern: mobility
+position: supine
+level: beginner
+goals: [posture, mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: lats, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent, arms by your sides.
+    - Slide your arms out and up along the floor.
+    - Stop where they start to lift off.
+    - Slide them back down and keep your ribs low.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, bras le long du corps.
+    - Faites glisser les bras au sol vers l'extérieur et le haut.
+    - Arrêtez-vous là où ils commencent à se décoller.
+    - Ramenez-les en gardant les côtes basses.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: arms-lift-off-the-floor}
+easier: []
+harder: []
+animation:
+  file: floor-angels
+  seconds: 5
+  angles:
+    shoulder: [50, 135]
+    elbow: [35, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

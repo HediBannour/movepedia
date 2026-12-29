@@ -1,0 +1,55 @@
+id: mv-0895
+slug: bodyweight-triceps-extension
+name: {en: Bodyweight Triceps Extension, fr: Extension des triceps au poids du corps}
+aliases:
+  en: [Bodyweight Skull Crusher, Bar Triceps Extension]
+  fr: [Triceps à la barre basse]
+pattern: elbow_extension
+position: plank
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [support]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: core, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a firm bar at waist height and step back until your body is straight.
+    - Bend your elbows and bring your forehead towards the bar.
+    - Keep your elbows narrow.
+    - Push until your arms are straight. Raise the bar to make it easier.
+  fr:
+    - Tenez une barre solide à hauteur de taille et reculez jusqu'à avoir le corps droit.
+    - Pliez les coudes et approchez le front de la barre.
+    - Gardez les coudes serrés.
+    - Poussez jusqu'à tendre les bras. Montez la barre pour simplifier.
+breathing: lift
+cautions: [elbow]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: elbows-spread-apart, form: flare}
+  - {id: rushing-the-reps, form: tempo}
+easier: [diamond-push-ups]
+harder: []
+animation:
+  file: bodyweight-triceps-extension
+  seconds: 3.4
+  angles:
+    shoulder: [90, 105]
+    elbow: [25, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

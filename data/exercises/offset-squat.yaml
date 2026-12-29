@@ -1,0 +1,60 @@
+id: mv-0955
+slug: offset-squat
+name: {en: Offset Squat, fr: Squat charge d'un seul côté}
+aliases:
+  en: [Offset Goblet Squat, One-Arm Front Squat]
+  fr: [Squat asymétrique]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, posture]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: core, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold one weight at one shoulder; leave the other arm free.
+    - Squat down without letting your body lean.
+    - Keep both feet equally loaded.
+    - Stand up; change sides at the next set.
+  fr:
+    - Tenez une charge à une épaule ; l'autre bras reste libre.
+    - Descendez sans laisser le corps pencher.
+    - Gardez le même appui sur les deux pieds.
+    - Remontez ; changez de côté à la série suivante.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: body-tilts-with-the-weight, form: side}
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: upper-back-slouches}
+easier: []
+harder: []
+animation:
+  file: offset-squat
+  seconds: 4
+  angles:
+    knee: [5, 120]
+    hip: [0, 100]
+    hip_side: [5, 20]
+    ankle: [5, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

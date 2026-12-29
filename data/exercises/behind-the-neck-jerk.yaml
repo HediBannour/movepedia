@@ -1,0 +1,63 @@
+id: mv-1525
+slug: behind-the-neck-jerk
+name: {en: Behind-the-Neck Jerk, fr: Jeté depuis la nuque}
+aliases:
+  en: [Behind-Neck Split Jerk, BTN Jerk]
+  fr: [Jeté nuque]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell, rack]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rest the bar on your upper back, trunk upright.
+    - Dip a little by bending your knees.
+    - Straighten your legs fast and drive the bar up.
+    - Drop under it with one foot in front and one behind, lock your arms, then bring your feet back together.
+  fr:
+    - Posez la barre sur le haut du dos, buste droit.
+    - Fléchissez légèrement les genoux.
+    - Tendez vite les jambes et propulsez la barre.
+    - Passez dessous un pied devant, un pied derrière, verrouillez les bras, puis rassemblez les pieds.
+breathing: brace
+cautions: [heavy, technique, shoulder]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: knees-cave-in, form: knees}
+  - {id: arms-do-not-lock-out, form: lock}
+easier: []
+harder: []
+animation:
+  file: behind-the-neck-jerk
+  seconds: 5
+  angles:
+    knee: [5, 80]
+    hip: [0, 65]
+    ankle: [-10, 40]
+    shoulder: [10, 150]
+    elbow: [20, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

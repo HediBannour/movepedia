@@ -1,0 +1,58 @@
+id: mv-1189
+slug: wall-angels
+name: {en: Wall Angels, fr: Anges contre le mur}
+aliases:
+  en: [Wall Slides, Wall Snow Angels]
+  fr: [Glissés de bras au mur]
+pattern: mobility
+position: standing
+level: beginner
+goals: [posture, mobility]
+practices: []
+equipment: [wall]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your back, head and hips against a wall.
+    - Bend your elbows and bring your arms towards the wall, like a goalpost.
+    - Slide your hands up as far as your back stays against the wall.
+    - Slide them back down.
+  fr:
+    - Debout, dos, tête et bassin contre un mur.
+    - Pliez les coudes et rapprochez les bras du mur, en chandelier.
+    - Faites glisser les mains vers le haut tant que le dos reste contre le mur.
+    - Redescendez en glissant.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: arms-leave-the-wall, form: "off"}
+  - {id: head-pushes-forward}
+easier: []
+harder: [prone-y-t-raises]
+animation:
+  file: wall-angels
+  seconds: 5
+  angles:
+    shoulder: [65, 140]
+    elbow: [40, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-1003
+slug: forearm-stand
+name: {en: Forearm Stand, fr: Équilibre sur les avant-bras}
+aliases:
+  en: [Feathered Peacock Pose, Pincha Mayurasana, Elbow Stand]
+  fr: [Pincha Mayurasana, Posture du paon à plumes]
+pattern: balance
+position: support
+level: advanced
+goals: [balance, strength]
+practices: [calisthenics]
+equipment: [mat, wall]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel facing a wall and place your forearms on the floor, shoulder-width apart.
+    - Lift your hips and walk your feet closer.
+    - Lift one leg, then bring the other one up to the wall.
+    - Push the floor away and find a straight line.
+  fr:
+    - À genoux face à un mur, posez les avant-bras au sol, à la largeur des épaules.
+    - Montez les hanches et rapprochez les pieds.
+    - Levez une jambe, puis amenez l'autre au mur.
+    - Repoussez le sol et cherchez une ligne droite.
+breathing: hold
+cautions: [hard, shoulder]
+mistakes:
+  - {id: legs-fall-over-the-head, form: arch}
+  - {id: elbows-spread-apart, form: wide}
+  - {id: lower-back-arches}
+  - {id: shoulders-sink}
+easier: [headstand]
+harder: [handstand]
+animation:
+  file: forearm-stand
+  seconds: 6.4
+  angles:
+    knee: [5, 130]
+    hip: [0, 120]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

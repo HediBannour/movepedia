@@ -1,0 +1,1809 @@
+# Movepedia in Spanish: muscles, equipment and other words.
+# Draft written by an AI on 26 December 2026. Nobody has read it: that is what "fuzzy" means on every text.
+# Take the mark off a text when you have read and corrected it. How it works: docs/TRANSLATING.md
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Source-Language: en\n"
+
+#, fuzzy
+msgctxt "muscles/quads/name"
+msgid "Quadriceps"
+msgstr "Cuádriceps"
+
+#. French: avant de la cuisse
+#, fuzzy
+msgctxt "muscles/quads/plain"
+msgid "front of the thigh"
+msgstr "parte delantera del muslo"
+
+#. French: Tend le genou. L'une de ses quatre parties lève aussi la cuisse.
+#, fuzzy
+msgctxt "muscles/quads/role"
+msgid "Straightens the knee. One of its four parts also lifts the thigh."
+msgstr "Estira la rodilla. Una de sus cuatro partes también levanta el muslo."
+
+#. French: Se lever d'une chaise, monter un escalier.
+#, fuzzy
+msgctxt "muscles/quads/daily"
+msgid "Standing up from a chair, climbing stairs."
+msgstr "Levantarse de una silla, subir escaleras."
+
+#. French: Fessiers
+#, fuzzy
+msgctxt "muscles/glutes/name"
+msgid "Glutes"
+msgstr "Glúteos"
+
+#. French: fesses
+#, fuzzy
+msgctxt "muscles/glutes/plain"
+msgid "buttocks"
+msgstr "nalgas"
+
+#. French: Amène la cuisse vers l'arrière et la tourne vers l'extérieur. Le grand fessier est l'un des muscles les plus puissants du corps.
+#, fuzzy
+msgctxt "muscles/glutes/role"
+msgid "Moves the thigh backwards and turns it outwards. The gluteus maximus is one of the strongest muscles of the body."
+msgstr "Llevan el muslo hacia atrás y lo giran hacia fuera. El glúteo mayor es uno de los músculos más fuertes del cuerpo."
+
+#. French: Se relever, grimper, soulever un objet du sol.
+#, fuzzy
+msgctxt "muscles/glutes/daily"
+msgid "Standing up, climbing, lifting something from the floor."
+msgstr "Levantarse, subir, recoger algo del suelo."
+
+#. French: Adducteurs
+#, fuzzy
+msgctxt "muscles/adductors/name"
+msgid "Adductors"
+msgstr "Aductores"
+
+#. French: intérieur de la cuisse
+#, fuzzy
+msgctxt "muscles/adductors/plain"
+msgid "inner thigh"
+msgstr "parte interior del muslo"
+
+#. French: Rapprochent les cuisses et stabilisent le bassin.
+#, fuzzy
+msgctxt "muscles/adductors/role"
+msgid "Bring the thighs together and steady the pelvis."
+msgstr "Juntan los muslos y estabilizan la pelvis."
+
+#. French: Faire un pas de côté, changer de direction, sortir d'une voiture.
+#, fuzzy
+msgctxt "muscles/adductors/daily"
+msgid "Stepping sideways, changing direction, getting out of a car."
+msgstr "Dar un paso lateral, cambiar de dirección, salir de un coche."
+
+#. French: Ischio-jambiers
+#, fuzzy
+msgctxt "muscles/hamstrings/name"
+msgid "Hamstrings"
+msgstr "Isquiotibiales"
+
+#. French: arrière de la cuisse
+#, fuzzy
+msgctxt "muscles/hamstrings/plain"
+msgid "back of the thigh"
+msgstr "parte trasera del muslo"
+
+#. French: Plient le genou et amènent la cuisse vers l'arrière.
+#, fuzzy
+msgctxt "muscles/hamstrings/role"
+msgid "Bend the knee and move the thigh backwards."
+msgstr "Doblan la rodilla y llevan el muslo hacia atrás."
+
+#. French: Marcher, courir, se pencher en avant.
+#, fuzzy
+msgctxt "muscles/hamstrings/daily"
+msgid "Walking, running, bending forward."
+msgstr "Caminar, correr, inclinarse hacia delante."
+
+#. French: Abducteurs de hanche
+#, fuzzy
+msgctxt "muscles/abductors/name"
+msgid "Hip abductors"
+msgstr "Abductores de la cadera"
+
+#. French: côté de la hanche
+#, fuzzy
+msgctxt "muscles/abductors/plain"
+msgid "side of the hip"
+msgstr "lado de la cadera"
+
+#. French: Écartent la jambe et gardent le bassin à plat sur un seul pied.
+#, fuzzy
+msgctxt "muscles/abductors/role"
+msgid "Move the leg out to the side and keep the pelvis level on one leg."
+msgstr "Separan la pierna hacia el lado y mantienen la pelvis nivelada sobre una pierna."
+
+#. French: Chaque pas, tenir sur un pied.
+#, fuzzy
+msgctxt "muscles/abductors/daily"
+msgid "Every step you take, standing on one foot."
+msgstr "Cada paso que da, mantenerse sobre un pie."
+
+#. French: Fléchisseurs de hanche
+#, fuzzy
+msgctxt "muscles/hip_flexors/name"
+msgid "Hip flexors"
+msgstr "Flexores de la cadera"
+
+#. French: avant de la hanche
+#, fuzzy
+msgctxt "muscles/hip_flexors/plain"
+msgid "front of the hip"
+msgstr "parte delantera de la cadera"
+
+#. French: Lèvent la cuisse vers le buste.
+#, fuzzy
+msgctxt "muscles/hip_flexors/role"
+msgid "Lift the thigh towards the trunk."
+msgstr "Levantan el muslo hacia el tronco."
+
+#. French: Lever le genou, monter une marche, se redresser.
+#, fuzzy
+msgctxt "muscles/hip_flexors/daily"
+msgid "Lifting the knee, climbing a step, sitting up."
+msgstr "Levantar la rodilla, subir un escalón, incorporarse."
+
+#. French: Mollets
+#, fuzzy
+msgctxt "muscles/calves/name"
+msgid "Calves"
+msgstr "Gemelos"
+
+#. French: arrière de la jambe
+#, fuzzy
+msgctxt "muscles/calves/plain"
+msgid "back of the lower leg"
+msgstr "parte trasera de la pierna, bajo la rodilla"
+
+#. French: Tendent le pied et soulèvent le talon.
+#, fuzzy
+msgctxt "muscles/calves/role"
+msgid "Point the foot and lift the heel."
+msgstr "Estiran el pie y levantan el talón."
+
+#. French: Marcher, courir, se mettre sur la pointe des pieds.
+#, fuzzy
+msgctxt "muscles/calves/daily"
+msgid "Walking, running, standing on tiptoe."
+msgstr "Caminar, correr, ponerse de puntillas."
+
+#. French: Tibial antérieur
+#, fuzzy
+msgctxt "muscles/tibialis/name"
+msgid "Shins"
+msgstr "Espinillas"
+
+#. French: avant de la jambe
+#, fuzzy
+msgctxt "muscles/tibialis/plain"
+msgid "front of the lower leg"
+msgstr "parte delantera de la pierna, bajo la rodilla"
+
+#. French: Relève l'avant du pied.
+#, fuzzy
+msgctxt "muscles/tibialis/role"
+msgid "Lifts the front of the foot."
+msgstr "Levanta la parte delantera del pie."
+
+#. French: Éviter d'accrocher le sol avec les orteils à chaque pas.
+#, fuzzy
+msgctxt "muscles/tibialis/daily"
+msgid "Clearing the floor with your toes at every step."
+msgstr "Despegar los dedos del suelo en cada paso."
+
+#. French: Pectoraux
+#, fuzzy
+msgctxt "muscles/chest/name"
+msgid "Chest"
+msgstr "Pecho"
+
+#. French: avant de la poitrine
+#, fuzzy
+msgctxt "muscles/chest/plain"
+msgid "front of the chest"
+msgstr "parte delantera del tórax"
+
+#. French: Amène le bras vers l'avant et en travers du corps.
+#, fuzzy
+msgctxt "muscles/chest/role"
+msgid "Brings the arm forward and across the body."
+msgstr "Lleva el brazo hacia delante y lo cruza por delante del cuerpo."
+
+#. French: Pousser une porte, se relever du sol.
+#, fuzzy
+msgctxt "muscles/chest/daily"
+msgid "Pushing a door, getting up from the floor."
+msgstr "Empujar una puerta, levantarse del suelo."
+
+#. French: Abdominaux
+#, fuzzy
+msgctxt "muscles/core/name"
+msgid "Abdominals"
+msgstr "Abdominales"
+
+#. French: ventre
+#, fuzzy
+msgctxt "muscles/core/plain"
+msgid "belly"
+msgstr "vientre"
+
+#. French: Enroulent le buste et stabilisent la colonne.
+#, fuzzy
+msgctxt "muscles/core/role"
+msgid "Curl the trunk and hold the spine steady."
+msgstr "Enrollan el tronco y mantienen firme la columna."
+
+#. French: Sortir du lit, porter un sac, tousser.
+#, fuzzy
+msgctxt "muscles/core/daily"
+msgid "Getting out of bed, carrying a bag, coughing."
+msgstr "Salir de la cama, llevar una bolsa, toser."
+
+#, fuzzy
+msgctxt "muscles/obliques/name"
+msgid "Obliques"
+msgstr "Oblicuos"
+
+#. French: côtés du ventre
+#, fuzzy
+msgctxt "muscles/obliques/plain"
+msgid "sides of the belly"
+msgstr "lados del vientre"
+
+#. French: Tournent le buste et le penchent sur le côté.
+#, fuzzy
+msgctxt "muscles/obliques/role"
+msgid "Turn and bend the trunk to the side."
+msgstr "Giran el tronco y lo inclinan hacia el lado."
+
+#. French: Se retourner, porter une charge d'un seul côté.
+#, fuzzy
+msgctxt "muscles/obliques/daily"
+msgid "Turning around, carrying weight on one side."
+msgstr "Darse la vuelta, llevar peso en un solo lado."
+
+#. French: Grand dorsal
+#, fuzzy
+msgctxt "muscles/lats/name"
+msgid "Lats"
+msgstr "Dorsales"
+
+#. French: côtés du dos
+#, fuzzy
+msgctxt "muscles/lats/plain"
+msgid "sides of the back"
+msgstr "lados de la espalda"
+
+#. French: Tire le bras vers le bas et vers l'arrière.
+#, fuzzy
+msgctxt "muscles/lats/role"
+msgid "Pulls the arm down and back."
+msgstr "Lleva el brazo hacia abajo y hacia atrás."
+
+#. French: Tirer un objet vers soi, grimper.
+#, fuzzy
+msgctxt "muscles/lats/daily"
+msgid "Pulling something towards you, climbing."
+msgstr "Tirar de algo hacia usted, trepar."
+
+#. French: Haut du dos
+#, fuzzy
+msgctxt "muscles/upper_back/name"
+msgid "Upper back"
+msgstr "Parte alta de la espalda"
+
+#. French: entre les omoplates
+#, fuzzy
+msgctxt "muscles/upper_back/plain"
+msgid "between the shoulder blades"
+msgstr "entre los omóplatos"
+
+#. French: Rapproche les omoplates.
+#, fuzzy
+msgctxt "muscles/upper_back/role"
+msgid "Draws the shoulder blades together."
+msgstr "Acerca los omóplatos entre sí."
+
+#. French: Tirer, garder les épaules en arrière.
+#, fuzzy
+msgctxt "muscles/upper_back/daily"
+msgid "Pulling, keeping the shoulders back."
+msgstr "Tirar, mantener los hombros hacia atrás."
+
+#. French: Trapèzes
+#, fuzzy
+msgctxt "muscles/traps/name"
+msgid "Trapezius"
+msgstr "Trapecio"
+
+#. French: de la nuque au milieu du dos
+#, fuzzy
+msgctxt "muscles/traps/plain"
+msgid "from the neck to the middle of the back"
+msgstr "del cuello al centro de la espalda"
+
+#. French: Soulève, recule et fait tourner les omoplates.
+#, fuzzy
+msgctxt "muscles/traps/role"
+msgid "Lifts, draws back and turns the shoulder blades."
+msgstr "Levanta los omóplatos, los lleva hacia atrás y los gira."
+
+#. French: Porter des sacs, lever les bras.
+#, fuzzy
+msgctxt "muscles/traps/daily"
+msgid "Carrying bags, lifting the arms."
+msgstr "Llevar bolsas, levantar los brazos."
+
+#. French: Bas du dos
+#, fuzzy
+msgctxt "muscles/lower_back/name"
+msgid "Lower back"
+msgstr "Zona lumbar"
+
+#. French: le long de la colonne
+#, fuzzy
+msgctxt "muscles/lower_back/plain"
+msgid "along the spine"
+msgstr "a lo largo de la columna"
+
+#. French: Redresse la colonne et la maintient droite.
+#, fuzzy
+msgctxt "muscles/lower_back/role"
+msgid "Straightens the spine and holds it upright."
+msgstr "Endereza la columna y la mantiene erguida."
+
+#. French: Se tenir droit, se pencher et se redresser.
+#, fuzzy
+msgctxt "muscles/lower_back/daily"
+msgid "Standing upright, bending and coming back up."
+msgstr "Estar de pie, inclinarse y volver a subir."
+
+#. French: Avant de l'épaule
+#, fuzzy
+msgctxt "muscles/front_delts/name"
+msgid "Front shoulder"
+msgstr "Hombro, parte delantera"
+
+#. French: avant de l'épaule
+#, fuzzy
+msgctxt "muscles/front_delts/plain"
+msgid "front of the shoulder"
+msgstr "delante del hombro"
+
+#. French: Lève le bras vers l'avant.
+#, fuzzy
+msgctxt "muscles/front_delts/role"
+msgid "Lifts the arm forward."
+msgstr "Levanta el brazo hacia delante."
+
+#. French: Atteindre une étagère, pousser.
+#, fuzzy
+msgctxt "muscles/front_delts/daily"
+msgid "Reaching for a shelf, pushing."
+msgstr "Alcanzar un estante, empujar."
+
+#. French: Côté de l'épaule
+#, fuzzy
+msgctxt "muscles/side_delts/name"
+msgid "Side shoulder"
+msgstr "Hombro, parte lateral"
+
+#. French: extérieur de l'épaule
+#, fuzzy
+msgctxt "muscles/side_delts/plain"
+msgid "outer shoulder"
+msgstr "exterior del hombro"
+
+#. French: Lève le bras sur le côté.
+#, fuzzy
+msgctxt "muscles/side_delts/role"
+msgid "Lifts the arm to the side."
+msgstr "Levanta el brazo hacia el lado."
+
+#. French: Enfiler un manteau, porter un seau loin du corps.
+#, fuzzy
+msgctxt "muscles/side_delts/daily"
+msgid "Putting on a coat, carrying a bucket away from the body."
+msgstr "Ponerse un abrigo, llevar un cubo separado del cuerpo."
+
+#. French: Arrière de l'épaule
+#, fuzzy
+msgctxt "muscles/rear_delts/name"
+msgid "Rear shoulder"
+msgstr "Hombro, parte trasera"
+
+#. French: arrière de l'épaule
+#, fuzzy
+msgctxt "muscles/rear_delts/plain"
+msgid "back of the shoulder"
+msgstr "detrás del hombro"
+
+#. French: Amène le bras vers l'arrière et vers l'extérieur.
+#, fuzzy
+msgctxt "muscles/rear_delts/role"
+msgid "Moves the arm backwards and outwards."
+msgstr "Lleva el brazo hacia atrás y hacia fuera."
+
+#. French: Ouvrir un rideau, tirer un tiroir.
+#, fuzzy
+msgctxt "muscles/rear_delts/daily"
+msgid "Opening a curtain, pulling a drawer."
+msgstr "Abrir una cortina, tirar de un cajón."
+
+#. French: Coiffe des rotateurs
+#, fuzzy
+msgctxt "muscles/rotator_cuff/name"
+msgid "Rotator cuff"
+msgstr "Manguito rotador"
+
+#. French: épaule profonde
+#, fuzzy
+msgctxt "muscles/rotator_cuff/plain"
+msgid "deep shoulder"
+msgstr "hombro profundo"
+
+#. French: Fait tourner le bras et le garde centré dans son articulation.
+#, fuzzy
+msgctxt "muscles/rotator_cuff/role"
+msgid "Turns the arm and keeps it centred in its socket."
+msgstr "Gira el brazo y lo mantiene centrado en su articulación."
+
+#. French: Se coiffer, attacher sa ceinture.
+#, fuzzy
+msgctxt "muscles/rotator_cuff/daily"
+msgid "Combing your hair, fastening a seat belt."
+msgstr "Peinarse, abrocharse el cinturón de seguridad."
+
+#, fuzzy
+msgctxt "muscles/biceps/name"
+msgid "Biceps"
+msgstr "Bíceps"
+
+#. French: avant du bras
+#, fuzzy
+msgctxt "muscles/biceps/plain"
+msgid "front of the arm"
+msgstr "parte delantera del brazo"
+
+#. French: Plie le coude et tourne la paume vers le haut.
+#, fuzzy
+msgctxt "muscles/biceps/role"
+msgid "Bends the elbow and turns the palm up."
+msgstr "Dobla el codo y gira la palma hacia arriba."
+
+#. French: Soulever un sac de courses, porter un verre à sa bouche.
+#, fuzzy
+msgctxt "muscles/biceps/daily"
+msgid "Lifting a shopping bag, bringing a glass to your mouth."
+msgstr "Levantar una bolsa de la compra, llevarse un vaso a la boca."
+
+#, fuzzy
+msgctxt "muscles/triceps/name"
+msgid "Triceps"
+msgstr "Tríceps"
+
+#. French: arrière du bras
+#, fuzzy
+msgctxt "muscles/triceps/plain"
+msgid "back of the arm"
+msgstr "parte trasera del brazo"
+
+#. French: Tend le coude.
+#, fuzzy
+msgctxt "muscles/triceps/role"
+msgid "Straightens the elbow."
+msgstr "Estira el codo."
+
+#. French: Se relever d'un fauteuil, pousser un chariot.
+#, fuzzy
+msgctxt "muscles/triceps/daily"
+msgid "Pushing yourself out of an armchair, pushing a trolley."
+msgstr "Levantarse de un sillón con las manos, empujar un carrito."
+
+#. French: Avant-bras
+#, fuzzy
+msgctxt "muscles/forearms/name"
+msgid "Forearms"
+msgstr "Antebrazos"
+
+#. French: entre le coude et le poignet
+#, fuzzy
+msgctxt "muscles/forearms/plain"
+msgid "between the elbow and the wrist"
+msgstr "entre el codo y la muñeca"
+
+#. French: Bougent le poignet et les doigts et ferment la main.
+#, fuzzy
+msgctxt "muscles/forearms/role"
+msgid "Move the wrist and fingers and close the hand."
+msgstr "Mueven la muñeca y los dedos y cierran la mano."
+
+#. French: Ouvrir un bocal, tenir une rampe.
+#, fuzzy
+msgctxt "muscles/forearms/daily"
+msgid "Opening a jar, holding a handrail."
+msgstr "Abrir un tarro, agarrarse a una barandilla."
+
+#. French: Cou
+#, fuzzy
+msgctxt "muscles/neck/name"
+msgid "Neck"
+msgstr "Cuello"
+
+#. French: cou et nuque
+#, fuzzy
+msgctxt "muscles/neck/plain"
+msgid "neck"
+msgstr "cuello"
+
+#. French: Bouge la tête et la soutient.
+#, fuzzy
+msgctxt "muscles/neck/role"
+msgid "Moves the head and holds it up."
+msgstr "Mueve la cabeza y la sostiene."
+
+#. French: Regarder autour de soi, tenir la tête droite.
+#, fuzzy
+msgctxt "muscles/neck/daily"
+msgid "Looking around, holding your head up."
+msgstr "Mirar alrededor, mantener la cabeza erguida."
+
+#. French: Sans matériel
+#, fuzzy
+msgctxt "equipment/none/name"
+msgid "No equipment"
+msgstr "Sin material"
+
+#. French: Tapis
+#, fuzzy
+msgctxt "equipment/mat/name"
+msgid "Mat"
+msgstr "Esterilla"
+
+#. French: Chaise
+#, fuzzy
+msgctxt "equipment/chair/name"
+msgid "Chair"
+msgstr "Silla"
+
+#. French: Bureau ou table
+#, fuzzy
+msgctxt "equipment/desk/name"
+msgid "Desk or table"
+msgstr "Escritorio o mesa"
+
+#. French: Fauteuil roulant
+#, fuzzy
+msgctxt "equipment/wheelchair/name"
+msgid "Wheelchair"
+msgstr "Silla de ruedas"
+
+#. French: Mur
+#, fuzzy
+msgctxt "equipment/wall/name"
+msgid "Wall"
+msgstr "Pared"
+
+#. French: Appui stable
+#, fuzzy
+msgctxt "equipment/support/name"
+msgid "Stable support"
+msgstr "Apoyo estable"
+
+#. French: Marche (step)
+#, fuzzy
+msgctxt "equipment/step/name"
+msgid "Step"
+msgstr "Escalón"
+
+#. French: Serviette
+#, fuzzy
+msgctxt "equipment/towel/name"
+msgid "Towel"
+msgstr "Toalla"
+
+#. French: Sac à dos
+#, fuzzy
+msgctxt "equipment/backpack/name"
+msgid "Backpack"
+msgstr "Mochila"
+
+#. French: Bâton
+#, fuzzy
+msgctxt "equipment/dowel/name"
+msgid "Stick"
+msgstr "Palo"
+
+#. French: Élastique
+#, fuzzy
+msgctxt "equipment/band/name"
+msgid "Resistance band"
+msgstr "Banda elástica"
+
+#. French: Haltère
+#, fuzzy
+msgctxt "equipment/dumbbell/name"
+msgid "Dumbbell"
+msgstr "Mancuerna"
+
+#, fuzzy
+msgctxt "equipment/kettlebell/name"
+msgid "Kettlebell"
+msgstr "Pesa rusa"
+
+#. French: Barre
+#, fuzzy
+msgctxt "equipment/barbell/name"
+msgid "Barbell"
+msgstr "Barra"
+
+#. French: Barre EZ
+#, fuzzy
+msgctxt "equipment/ez_bar/name"
+msgid "EZ bar"
+msgstr "Barra EZ"
+
+#. French: Barre hexagonale
+#, fuzzy
+msgctxt "equipment/trap_bar/name"
+msgid "Trap bar"
+msgstr "Barra hexagonal"
+
+#. French: Disque
+#, fuzzy
+msgctxt "equipment/plate/name"
+msgid "Weight plate"
+msgstr "Disco de pesas"
+
+#. French: Supports de barre
+#, fuzzy
+msgctxt "equipment/rack/name"
+msgid "Rack"
+msgstr "Soporte para barra"
+
+#. French: Barre fixée au sol
+#, fuzzy
+msgctxt "equipment/landmine/name"
+msgid "Landmine"
+msgstr "Barra articulada (landmine)"
+
+#. French: Banc plat
+#, fuzzy
+msgctxt "equipment/bench/name"
+msgid "Flat bench"
+msgstr "Banco plano"
+
+#. French: Banc incliné
+#, fuzzy
+msgctxt "equipment/incline_bench/name"
+msgid "Incline bench"
+msgstr "Banco inclinado"
+
+#. French: Banc décliné
+#, fuzzy
+msgctxt "equipment/decline_bench/name"
+msgid "Decline bench"
+msgstr "Banco declinado"
+
+#. French: Pupitre à biceps
+#, fuzzy
+msgctxt "equipment/preacher_bench/name"
+msgid "Preacher bench"
+msgstr "Banco Scott"
+
+#. French: Banc à lombaires
+#, fuzzy
+msgctxt "equipment/hyper_bench/name"
+msgid "Back extension bench"
+msgstr "Banco de extensiones de espalda"
+
+#. French: Roue abdominale
+#, fuzzy
+msgctxt "equipment/ab_wheel/name"
+msgid "Ab wheel"
+msgstr "Rueda abdominal"
+
+#. French: Caisse
+#, fuzzy
+msgctxt "equipment/box/name"
+msgid "Box"
+msgstr "Cajón"
+
+#. French: Barre de traction
+#, fuzzy
+msgctxt "equipment/pullup_bar/name"
+msgid "Pull-up bar"
+msgstr "Barra de dominadas"
+
+#. French: Barres parallèles
+#, fuzzy
+msgctxt "equipment/dip_bars/name"
+msgid "Parallel bars"
+msgstr "Barras paralelas"
+
+#. French: Sangles de suspension
+#, fuzzy
+msgctxt "equipment/straps/name"
+msgid "Suspension straps"
+msgstr "Correas de suspensión"
+
+#. French: Gros ballon
+#, fuzzy
+msgctxt "equipment/ball/name"
+msgid "Large ball"
+msgstr "Pelota grande"
+
+#. French: Médecine-ball
+#, fuzzy
+msgctxt "equipment/medicine_ball/name"
+msgid "Medicine ball"
+msgstr "Balón medicinal"
+
+#. French: Patins de glisse
+#, fuzzy
+msgctxt "equipment/slider/name"
+msgid "Sliders"
+msgstr "Discos deslizantes"
+
+#. French: Rouleau de massage
+#, fuzzy
+msgctxt "equipment/roller/name"
+msgid "Foam roller"
+msgstr "Rodillo de espuma"
+
+#. French: Corde à sauter
+#, fuzzy
+msgctxt "equipment/jump_rope/name"
+msgid "Jump rope"
+msgstr "Comba"
+
+#. French: Enrouleur de poignets
+#, fuzzy
+msgctxt "equipment/wrist_roller/name"
+msgid "Wrist roller"
+msgstr "Rodillo de muñeca"
+
+#. French: Bâtons de marche
+#, fuzzy
+msgctxt "equipment/poles/name"
+msgid "Walking poles"
+msgstr "Bastones de marcha"
+
+#. French: Poulie
+#, fuzzy
+msgctxt "equipment/cable/name"
+msgid "Cable machine"
+msgstr "Polea"
+
+#, fuzzy
+msgctxt "equipment/machine/name"
+msgid "Machine"
+msgstr "Máquina"
+
+#. French: Barre guidée
+#, fuzzy
+msgctxt "equipment/smith_machine/name"
+msgid "Smith machine"
+msgstr "Máquina Smith"
+
+#. French: Tapis roulant
+#, fuzzy
+msgctxt "equipment/treadmill/name"
+msgid "Treadmill"
+msgstr "Cinta de correr"
+
+#. French: Vélo d'intérieur
+#, fuzzy
+msgctxt "equipment/bike/name"
+msgid "Exercise bike"
+msgstr "Bicicleta estática"
+
+#. French: Vélo elliptique
+#, fuzzy
+msgctxt "equipment/elliptical/name"
+msgid "Elliptical trainer"
+msgstr "Elíptica"
+
+#. French: Simulateur d'escalier
+#, fuzzy
+msgctxt "equipment/stair_climber/name"
+msgid "Stair climber"
+msgstr "Escaladora"
+
+#. French: Rameur
+#, fuzzy
+msgctxt "equipment/rower/name"
+msgid "Rowing machine"
+msgstr "Máquina de remo"
+
+#. French: Ergomètre de ski
+#, fuzzy
+msgctxt "equipment/ski_erg/name"
+msgid "Ski machine"
+msgstr "Máquina de esquí"
+
+#. French: Cordes ondulatoires
+#, fuzzy
+msgctxt "equipment/battle_ropes/name"
+msgid "Battle ropes"
+msgstr "Cuerdas de batalla"
+
+#. French: Traîneau
+#, fuzzy
+msgctxt "equipment/sled/name"
+msgid "Sled"
+msgstr "Trineo"
+
+#. French: Piscine
+#, fuzzy
+msgctxt "equipment/pool/name"
+msgid "Pool"
+msgstr "Piscina"
+
+#. French: Anneaux
+#, fuzzy
+msgctxt "equipment/rings/name"
+msgid "Gymnastic rings"
+msgstr "Anillas"
+
+#. French: Barres parallèles basses
+#, fuzzy
+msgctxt "equipment/parallettes/name"
+msgid "Low parallel bars"
+msgstr "Paralelas bajas"
+
+#. French: Corde à grimper
+#, fuzzy
+msgctxt "equipment/climbing_rope/name"
+msgid "Climbing rope"
+msgstr "Cuerda de trepar"
+
+#. French: Sac de sable
+#, fuzzy
+msgctxt "equipment/sandbag/name"
+msgid "Sandbag"
+msgstr "Saco de arena"
+
+#. French: Matériel de strongman (pneu, pierre, rondin)
+#, fuzzy
+msgctxt "equipment/strongman/name"
+msgid "Strongman equipment (tyre, stone, log)"
+msgstr "Material de atletismo de fuerza (neumático, piedra, tronco)"
+
+#. French: Massue
+#, fuzzy
+msgctxt "equipment/club/name"
+msgid "Club or mace"
+msgstr "Maza"
+
+#. French: Plots ou repères
+#, fuzzy
+msgctxt "equipment/cones/name"
+msgid "Cones or markers"
+msgstr "Conos o marcas"
+
+#. French: Échelle de rythme
+#, fuzzy
+msgctxt "equipment/ladder/name"
+msgid "Agility ladder"
+msgstr "Escalera de agilidad"
+
+#. French: Petites haies
+#, fuzzy
+msgctxt "equipment/hurdles/name"
+msgid "Low hurdles"
+msgstr "Vallas bajas"
+
+#. French: Coussin, demi-ballon ou planche d'équilibre
+#, fuzzy
+msgctxt "equipment/balance_pad/name"
+msgid "Balance cushion, dome or board"
+msgstr "Cojín, cúpula o tabla de equilibrio"
+
+#. French: Petite balle de massage
+#, fuzzy
+msgctxt "equipment/massage_ball/name"
+msgid "Small massage ball"
+msgstr "Pelota pequeña de masaje"
+
+#. French: Brique de yoga
+#, fuzzy
+msgctxt "equipment/block/name"
+msgid "Yoga block"
+msgstr "Bloque de yoga"
+
+#. French: Sac de frappe
+#, fuzzy
+msgctxt "equipment/punching_bag/name"
+msgid "Punching bag"
+msgstr "Saco de boxeo"
+
+#. French: Matériel de sport (ballon, raquette, vélo, patins, planche…)
+#, fuzzy
+msgctxt "equipment/sports_gear/name"
+msgid "Sports gear (ball, racket, bike, skates, board…)"
+msgstr "Material deportivo (balón, raqueta, bicicleta, patines, tabla…)"
+
+#, fuzzy
+msgctxt "equipment/mini_trampoline/name"
+msgid "Mini-trampoline"
+msgstr "Minitrampolín"
+
+#, fuzzy
+msgctxt "terms/patterns/squat"
+msgid "Squat"
+msgstr "Sentadilla"
+
+#. French: Fente
+#, fuzzy
+msgctxt "terms/patterns/lunge"
+msgid "Lunge"
+msgstr "Zancada"
+
+#. French: Flexion de hanches
+#, fuzzy
+msgctxt "terms/patterns/hinge"
+msgid "Hip hinge"
+msgstr "Bisagra de cadera"
+
+#. French: Extension du genou
+#, fuzzy
+msgctxt "terms/patterns/knee_extension"
+msgid "Knee extension"
+msgstr "Extensión de rodilla"
+
+#. French: Flexion du genou
+#, fuzzy
+msgctxt "terms/patterns/knee_flexion"
+msgid "Knee flexion"
+msgstr "Flexión de rodilla"
+
+#. French: Écartement de la jambe
+#, fuzzy
+msgctxt "terms/patterns/hip_abduction"
+msgid "Leg out to the side"
+msgstr "Pierna hacia el lado"
+
+#. French: Rapprochement des jambes
+#, fuzzy
+msgctxt "terms/patterns/hip_adduction"
+msgid "Legs together"
+msgstr "Piernas juntas"
+
+#. French: Cheville
+#, fuzzy
+msgctxt "terms/patterns/ankle"
+msgid "Ankle"
+msgstr "Tobillo"
+
+#. French: Poussée horizontale
+#, fuzzy
+msgctxt "terms/patterns/horizontal_push"
+msgid "Horizontal push"
+msgstr "Empuje horizontal"
+
+#. French: Poussée verticale
+#, fuzzy
+msgctxt "terms/patterns/vertical_push"
+msgid "Vertical push"
+msgstr "Empuje vertical"
+
+#. French: Écarté
+#, fuzzy
+msgctxt "terms/patterns/chest_fly"
+msgid "Chest fly"
+msgstr "Apertura de pecho"
+
+#. French: Tirage horizontal
+#, fuzzy
+msgctxt "terms/patterns/horizontal_pull"
+msgid "Horizontal pull"
+msgstr "Tracción horizontal"
+
+#. French: Tirage vertical
+#, fuzzy
+msgctxt "terms/patterns/vertical_pull"
+msgid "Vertical pull"
+msgstr "Tracción vertical"
+
+#. French: Élévation du bras
+#, fuzzy
+msgctxt "terms/patterns/shoulder_raise"
+msgid "Arm raise"
+msgstr "Elevación de brazos"
+
+#. French: Arrière d'épaule
+#, fuzzy
+msgctxt "terms/patterns/rear_delt"
+msgid "Rear shoulder"
+msgstr "Hombro, parte trasera"
+
+#. French: Rotation de l'épaule
+#, fuzzy
+msgctxt "terms/patterns/shoulder_rotation"
+msgid "Shoulder rotation"
+msgstr "Rotación de hombro"
+
+#. French: Haussement d'épaules
+#, fuzzy
+msgctxt "terms/patterns/shrug"
+msgid "Shrug"
+msgstr "Encogimiento de hombros"
+
+#. French: Flexion du coude
+#, fuzzy
+msgctxt "terms/patterns/elbow_flexion"
+msgid "Elbow flexion"
+msgstr "Flexión de codo"
+
+#. French: Extension du coude
+#, fuzzy
+msgctxt "terms/patterns/elbow_extension"
+msgid "Elbow extension"
+msgstr "Extensión de codo"
+
+#. French: Poignet et prise
+#, fuzzy
+msgctxt "terms/patterns/wrist"
+msgid "Wrist and grip"
+msgstr "Muñeca y agarre"
+
+#. French: Enroulement du buste
+#, fuzzy
+msgctxt "terms/patterns/trunk_flexion"
+msgid "Trunk curl"
+msgstr "Flexión del tronco"
+
+#. French: Extension du buste
+#, fuzzy
+msgctxt "terms/patterns/trunk_extension"
+msgid "Trunk extension"
+msgstr "Extensión del tronco"
+
+#. French: Gainage
+#, fuzzy
+msgctxt "terms/patterns/trunk_stability"
+msgid "Trunk stability"
+msgstr "Estabilidad del tronco"
+
+#. French: Flexion latérale
+#, fuzzy
+msgctxt "terms/patterns/lateral_trunk"
+msgid "Side bend"
+msgstr "Inclinación lateral"
+
+#, fuzzy
+msgctxt "terms/patterns/rotation"
+msgid "Rotation"
+msgstr "Rotación"
+
+#. French: Cou
+#, fuzzy
+msgctxt "terms/patterns/neck"
+msgid "Neck"
+msgstr "Cuello"
+
+#. French: Port de charge
+#, fuzzy
+msgctxt "terms/patterns/carry"
+msgid "Carry"
+msgstr "Transporte"
+
+#. French: Geste explosif complet
+#, fuzzy
+msgctxt "terms/patterns/olympic"
+msgid "Fast full-body lift"
+msgstr "Levantamiento rápido de todo el cuerpo"
+
+#. French: Saut
+#, fuzzy
+msgctxt "terms/patterns/jump"
+msgid "Jump"
+msgstr "Salto"
+
+#. French: Équilibre
+#, fuzzy
+msgctxt "terms/patterns/balance"
+msgid "Balance"
+msgstr "Equilibrio"
+
+#. French: Mobilité
+#, fuzzy
+msgctxt "terms/patterns/mobility"
+msgid "Mobility"
+msgstr "Movilidad"
+
+#. French: Étirement
+#, fuzzy
+msgctxt "terms/patterns/stretch"
+msgid "Stretch"
+msgstr "Estiramiento"
+
+#. French: Marche et course
+#, fuzzy
+msgctxt "terms/patterns/locomotion"
+msgid "Walking and running"
+msgstr "Caminar y correr"
+
+#. French: Natation
+#, fuzzy
+msgctxt "terms/patterns/swim"
+msgid "Swimming"
+msgstr "Natación"
+
+#. French: Debout
+#, fuzzy
+msgctxt "terms/positions/standing"
+msgid "Standing"
+msgstr "De pie"
+
+#. French: Assis
+#, fuzzy
+msgctxt "terms/positions/seated"
+msgid "Seated"
+msgstr "Sentado"
+
+#. French: Sur le dos
+#, fuzzy
+msgctxt "terms/positions/supine"
+msgid "On the back"
+msgstr "Boca arriba"
+
+#. French: Sur le ventre
+#, fuzzy
+msgctxt "terms/positions/prone"
+msgid "On the stomach"
+msgstr "Boca abajo"
+
+#. French: Sur le côté
+#, fuzzy
+msgctxt "terms/positions/side"
+msgid "On the side"
+msgstr "De lado"
+
+#. French: À genoux
+#, fuzzy
+msgctxt "terms/positions/kneeling"
+msgid "Kneeling"
+msgstr "De rodillas"
+
+#. French: À quatre pattes
+#, fuzzy
+msgctxt "terms/positions/quadruped"
+msgid "On hands and knees"
+msgstr "A cuatro patas"
+
+#. French: En planche
+#, fuzzy
+msgctxt "terms/positions/plank"
+msgid "Plank"
+msgstr "Plancha"
+
+#. French: Suspendu
+#, fuzzy
+msgctxt "terms/positions/hanging"
+msgid "Hanging"
+msgstr "Colgado"
+
+#. French: En appui sur les mains
+#, fuzzy
+msgctxt "terms/positions/support"
+msgid "Supported on the hands"
+msgstr "Apoyado en las manos"
+
+#. French: Débutant
+#, fuzzy
+msgctxt "terms/levels/beginner"
+msgid "Beginner"
+msgstr "Principiante"
+
+#. French: Intermédiaire
+#, fuzzy
+msgctxt "terms/levels/intermediate"
+msgid "Intermediate"
+msgstr "Intermedio"
+
+#. French: Avancé
+#, fuzzy
+msgctxt "terms/levels/advanced"
+msgid "Advanced"
+msgstr "Avanzado"
+
+#. French: Force
+#, fuzzy
+msgctxt "terms/goals/strength"
+msgid "Strength"
+msgstr "Fuerza"
+
+#. French: Prise de muscle
+#, fuzzy
+msgctxt "terms/goals/muscle"
+msgid "Muscle building"
+msgstr "Ganar músculo"
+
+#, fuzzy
+msgctxt "terms/goals/endurance"
+msgid "Endurance"
+msgstr "Resistencia"
+
+#. French: Condition physique
+#, fuzzy
+msgctxt "terms/goals/conditioning"
+msgid "Conditioning"
+msgstr "Condición física"
+
+#. French: Puissance et vitesse
+#, fuzzy
+msgctxt "terms/goals/power"
+msgid "Power and speed"
+msgstr "Potencia y velocidad"
+
+#. French: Souplesse et mobilité
+#, fuzzy
+msgctxt "terms/goals/mobility"
+msgid "Mobility"
+msgstr "Movilidad"
+
+#. French: Équilibre
+#, fuzzy
+msgctxt "terms/goals/balance"
+msgid "Balance"
+msgstr "Equilibrio"
+
+#, fuzzy
+msgctxt "terms/goals/coordination"
+msgid "Coordination"
+msgstr "Coordinación"
+
+#. French: Maintien du dos et du buste
+#, fuzzy
+msgctxt "terms/goals/posture"
+msgid "Trunk and back support"
+msgstr "Sostén del tronco y la espalda"
+
+#. French: Gestes du quotidien
+#, fuzzy
+msgctxt "terms/goals/daily"
+msgid "Everyday life"
+msgstr "Vida diaria"
+
+#. French: Échauffement
+#, fuzzy
+msgctxt "terms/goals/warmup"
+msgid "Warm-up"
+msgstr "Calentamiento"
+
+#. French: Récupération
+#, fuzzy
+msgctxt "terms/goals/recovery"
+msgid "Recovery"
+msgstr "Recuperación"
+
+#, fuzzy
+msgctxt "terms/practices/yoga"
+msgid "Yoga"
+msgstr "Yoga"
+
+#, fuzzy
+msgctxt "terms/practices/pilates"
+msgid "Pilates"
+msgstr "Pilates"
+
+#. French: Callisthénie et gymnastique
+#, fuzzy
+msgctxt "terms/practices/calisthenics"
+msgid "Calisthenics and gymnastics"
+msgstr "Calistenia y gimnasia"
+
+#. French: Haltérophilie
+#, fuzzy
+msgctxt "terms/practices/weightlifting"
+msgid "Olympic weightlifting"
+msgstr "Halterofilia"
+
+#. French: Épreuves de strongman
+#, fuzzy
+msgctxt "terms/practices/strongman"
+msgid "Strongman events"
+msgstr "Atletismo de fuerza"
+
+#. French: Course à pied
+#, fuzzy
+msgctxt "terms/practices/running"
+msgid "Running"
+msgstr "Carrera"
+
+#. French: Dans l'eau
+#, fuzzy
+msgctxt "terms/practices/water"
+msgid "In the water"
+msgstr "En el agua"
+
+#. French: Danse
+#, fuzzy
+msgctxt "terms/practices/dance"
+msgid "Dance"
+msgstr "Danza"
+
+#. French: Sports de combat et arts martiaux
+#, fuzzy
+msgctxt "terms/practices/martial_arts"
+msgid "Combat sports and martial arts"
+msgstr "Deportes de combate y artes marciales"
+
+#. French: Gestes sportifs
+#, fuzzy
+msgctxt "terms/practices/sports"
+msgid "Sports techniques"
+msgstr "Técnicas deportivas"
+
+#. French: Automassage
+#, fuzzy
+msgctxt "terms/practices/massage"
+msgid "Self-massage"
+msgstr "Automasaje"
+
+#. French: Respiration et relaxation
+#, fuzzy
+msgctxt "terms/practices/breathing"
+msgid "Breathing and relaxation"
+msgstr "Respiración y relajación"
+
+#. French: Au bureau
+#, fuzzy
+msgctxt "terms/practices/office"
+msgid "At a desk"
+msgstr "En el escritorio"
+
+#. French: À la maison
+#, fuzzy
+msgctxt "terms/places/home"
+msgid "At home"
+msgstr "En casa"
+
+#. French: En extérieur
+#, fuzzy
+msgctxt "terms/places/outdoor"
+msgid "Outdoors"
+msgstr "Al aire libre"
+
+#. French: En salle
+#, fuzzy
+msgctxt "terms/places/gym"
+msgid "In a gym"
+msgstr "En un gimnasio"
+
+#. French: En piscine
+#, fuzzy
+msgctxt "terms/places/pool"
+msgid "In a pool"
+msgstr "En una piscina"
+
+#. French: Jambes et hanches
+#, fuzzy
+msgctxt "terms/regions/legs"
+msgid "Legs and hips"
+msgstr "Piernas y caderas"
+
+#. French: Poitrine et ventre
+#, fuzzy
+msgctxt "terms/regions/torso"
+msgid "Chest and belly"
+msgstr "Pecho y vientre"
+
+#. French: Dos et cou
+#, fuzzy
+msgctxt "terms/regions/back"
+msgid "Back and neck"
+msgstr "Espalda y cuello"
+
+#. French: Épaules
+#, fuzzy
+msgctxt "terms/regions/shoulders"
+msgid "Shoulders"
+msgstr "Hombros"
+
+#. French: Bras
+#, fuzzy
+msgctxt "terms/regions/arms"
+msgid "Arms"
+msgstr "Brazos"
+
+#. French: Seniors
+#, fuzzy
+msgctxt "terms/audiences/senior"
+msgid "Older adults"
+msgstr "Personas mayores"
+
+#. French: Personnes en fauteuil roulant
+#, fuzzy
+msgctxt "terms/audiences/wheelchair"
+msgid "Wheelchair users"
+msgstr "Personas en silla de ruedas"
+
+#. French: Grossesse
+#, fuzzy
+msgctxt "terms/audiences/pregnancy"
+msgid "Pregnancy"
+msgstr "Embarazo"
+
+#. French: Enfants
+#, fuzzy
+msgctxt "terms/audiences/child"
+msgid "Children"
+msgstr "Niños"
+
+#. French: Genou
+#, fuzzy
+msgctxt "terms/joints/knee"
+msgid "Knee"
+msgstr "Rodilla"
+
+#. French: Hanche
+#, fuzzy
+msgctxt "terms/joints/hip"
+msgid "Hip"
+msgstr "Cadera"
+
+#. French: Hanche sur le côté
+#, fuzzy
+msgctxt "terms/joints/hip_side"
+msgid "Hip to the side"
+msgstr "Cadera hacia el lado"
+
+#. French: Cheville
+#, fuzzy
+msgctxt "terms/joints/ankle"
+msgid "Ankle"
+msgstr "Tobillo"
+
+#. French: Épaule
+#, fuzzy
+msgctxt "terms/joints/shoulder"
+msgid "Shoulder"
+msgstr "Hombro"
+
+#. French: Coude
+#, fuzzy
+msgctxt "terms/joints/elbow"
+msgid "Elbow"
+msgstr "Codo"
+
+#. French: Colonne
+#, fuzzy
+msgctxt "terms/joints/spine"
+msgid "Spine"
+msgstr "Columna"
+
+#. French: Inspirez en descendant, expirez en remontant.
+#, fuzzy
+msgctxt "guidance/breathing/lower"
+msgid "Breathe in as you go down, breathe out as you come up."
+msgstr "Inspire al bajar y espire al subir."
+
+#. French: Expirez pendant l'effort, inspirez au retour.
+#, fuzzy
+msgctxt "guidance/breathing/lift"
+msgid "Breathe out during the effort, breathe in as you return."
+msgstr "Espire durante el esfuerzo e inspire al volver."
+
+#. French: Inspirez et contractez le ventre avant de soulever, puis expirez vers le haut.
+#, fuzzy
+msgctxt "guidance/breathing/brace"
+msgid "Breathe in and tighten your belly before you lift, then breathe out near the top."
+msgstr "Inspire y contraiga el vientre antes de levantar, y espire cerca del final de la subida."
+
+#. French: Continuez à respirer calmement, sans jamais bloquer.
+#, fuzzy
+msgctxt "guidance/breathing/hold"
+msgid "Keep breathing calmly; never hold your breath."
+msgstr "Siga respirando con calma; no aguante nunca la respiración."
+
+#. French: Respirez lentement et relâchez un peu plus à chaque expiration.
+#, fuzzy
+msgctxt "guidance/breathing/calm"
+msgid "Breathe slowly and relax a little more each time you breathe out."
+msgstr "Respire despacio y relájese un poco más cada vez que espire."
+
+#. French: Expirez vivement pendant la phase rapide.
+#, fuzzy
+msgctxt "guidance/breathing/sharp"
+msgid "Breathe out sharply during the fast part."
+msgstr "Espire con fuerza durante la parte rápida."
+
+#. French: Respirez librement, à un rythme régulier.
+#, fuzzy
+msgctxt "guidance/breathing/rhythm"
+msgid "Breathe freely, with a steady rhythm."
+msgstr "Respire libremente, con un ritmo regular."
+
+#. French: Expirez dans l'eau et inspirez quand la bouche est dehors.
+#, fuzzy
+msgctxt "guidance/breathing/swim"
+msgid "Breathe out in the water and breathe in when your mouth is out."
+msgstr "Espire en el agua e inspire cuando la boca esté fuera."
+
+#. French: Descendez seulement tant que les talons restent au sol et le dos droit.
+#, fuzzy
+msgctxt "guidance/cautions/squat"
+msgid "Go only as low as you can with your heels down and a straight back."
+msgstr "Baje solo hasta donde pueda con los talones apoyados y la espalda recta."
+
+#. French: Apprenez d'abord le geste sans charge ; utilisez des barres de sécurité ou un pareur quand c'est lourd.
+#, fuzzy
+msgctxt "guidance/cautions/heavy"
+msgid "Learn the movement without weight first; use safety bars or a spotter when it gets heavy."
+msgstr "Aprenda primero el movimiento sin peso; use barras de seguridad o un ayudante cuando la carga sea alta."
+
+#. French: Arrêtez si le dos s'arrondit ou si vous ressentez une douleur.
+#, fuzzy
+msgctxt "guidance/cautions/back"
+msgid "Stop if your back rounds or if you feel pain."
+msgstr "Pare si la espalda se redondea o si siente dolor."
+
+#. French: Vérifiez l'espace libre au-dessus de vous et restez dans une amplitude d'épaule confortable.
+#, fuzzy
+msgctxt "guidance/cautions/overhead"
+msgid "Check that there is free space above you, and stay within a comfortable shoulder range."
+msgstr "Compruebe que hay espacio libre por encima de usted y quédese en un margen cómodo para el hombro."
+
+#. French: Gardez un mur ou un appui stable à portée de main.
+#, fuzzy
+msgctxt "guidance/cautions/balance"
+msgid "Keep a wall or a stable support within reach."
+msgstr "Tenga una pared o un apoyo estable al alcance de la mano."
+
+#. French: Arrêtez dès que vous ne tenez plus la position.
+#, fuzzy
+msgctxt "guidance/cautions/hold"
+msgid "Stop as soon as you can no longer keep the position."
+msgstr "Pare en cuanto ya no pueda mantener la posición."
+
+#. French: Réglez la machine et ses butées de sécurité avant de commencer.
+#, fuzzy
+msgctxt "guidance/cautions/machine"
+msgid "Adjust the machine and its safety stops before you start."
+msgstr "Ajuste la máquina y sus topes de seguridad antes de empezar."
+
+#. French: Si les genoux font mal, réduisez le mouvement ou arrêtez.
+#, fuzzy
+msgctxt "guidance/cautions/knee"
+msgid "If your knees hurt, make the movement smaller or stop."
+msgstr "Si le duelen las rodillas, reduzca el recorrido o pare."
+
+#. French: Exercice exigeant : maîtrisez d'abord les versions plus faciles.
+#, fuzzy
+msgctxt "guidance/cautions/hard"
+msgid "This is a demanding exercise: master the easier versions first."
+msgstr "Es un ejercicio exigente: domine primero las versiones más fáciles."
+
+#. French: Vérifiez l'état de l'élastique et sa fixation ; gardez-le loin des yeux.
+#, fuzzy
+msgctxt "guidance/cautions/band"
+msgid "Check the band for cracks and fix it firmly; keep it away from your eyes."
+msgstr "Compruebe que la banda no tiene grietas y fíjela bien; manténgala lejos de los ojos."
+
+#. French: Utilisez un banc stable, et un pareur ou des barres de sécurité quand c'est lourd.
+#, fuzzy
+msgctxt "guidance/cautions/bench"
+msgid "Use a stable bench, and a spotter or safety bars for heavy sets."
+msgstr "Use un banco estable, y un ayudante o barras de seguridad en las series pesadas."
+
+#. French: Prenez plus léger ou plus facile si vos coudes sont sensibles.
+#, fuzzy
+msgctxt "guidance/cautions/elbow"
+msgid "Go lighter or easier if your elbows are sensitive."
+msgstr "Use menos peso o una versión más fácil si tiene los codos sensibles."
+
+#. French: Restez dans une amplitude qui ne pince pas l'épaule.
+#, fuzzy
+msgctxt "guidance/cautions/shoulder"
+msgid "Stay within a range that does not pinch your shoulder."
+msgstr "Quédese en un recorrido que no le pellizque el hombro."
+
+#. French: Échauffez d'abord les poignets. S'ils font mal, prenez des poignées ou arrêtez.
+#, fuzzy
+msgctxt "guidance/cautions/wrist"
+msgid "Warm up your wrists first. If they hurt, use handles or stop."
+msgstr "Caliente primero las muñecas. Si le duelen, use unas asas o pare."
+
+#. French: Gardez la charge à distance de la tête.
+#, fuzzy
+msgctxt "guidance/cautions/head"
+msgid "Keep the path of the weight away from your head."
+msgstr "Mantenga la trayectoria del peso lejos de la cabeza."
+
+#. French: Vérifiez la solidité du point d'attache avant d'y mettre votre poids.
+#, fuzzy
+msgctxt "guidance/cautions/anchor"
+msgid "Check that the attachment is firm before you put your weight on it."
+msgstr "Compruebe que la fijación es firme antes de cargar su peso en ella."
+
+#. French: Vérifiez la solidité de ce qui vous porte et descendez sans vous laisser tomber.
+#, fuzzy
+msgctxt "guidance/cautions/hang"
+msgid "Check that what you hang from is firm, and step down instead of dropping."
+msgstr "Compruebe que aquello de lo que se cuelga es firme y baje con un paso en lugar de dejarse caer."
+
+#. French: Ne tirez pas sur la nuque.
+#, fuzzy
+msgctxt "guidance/cautions/neck"
+msgid "Do not pull on your neck."
+msgstr "No tire del cuello."
+
+#. French: Bougez lentement et en douceur ; arrêtez en cas de vertige, d'engourdissement ou de douleur.
+#, fuzzy
+msgctxt "guidance/cautions/neckcare"
+msgid "Move slowly and gently; stop if you feel dizzy, numb or in pain."
+msgstr "Muévase despacio y con suavidad; pare si siente mareo, hormigueo o dolor."
+
+#. French: Geste technique : apprenez-le barre vide ou avec une charge légère et, si possible, avec un entraîneur.
+#, fuzzy
+msgctxt "guidance/cautions/technique"
+msgid "This is a technical lift: learn it with an empty bar or a light weight and, if possible, a coach."
+msgstr "Es un levantamiento técnico: apréndalo con la barra vacía o con poco peso y, si es posible, con un entrenador."
+
+#. French: Posez les pieds en douceur, sur un sol qui ne glisse pas, et progressez peu à peu.
+#, fuzzy
+msgctxt "guidance/cautions/impact"
+msgid "Land softly on a surface that does not slip, and build up little by little."
+msgstr "Apoye los pies con suavidad en una superficie que no resbale y aumente poco a poco."
+
+#. French: Vérifiez le point d'attache et les sangles avant chaque séance.
+#, fuzzy
+msgctxt "guidance/cautions/strap"
+msgid "Check the anchor and the straps before each session."
+msgstr "Compruebe el anclaje y las correas antes de cada sesión."
+
+#. French: Ne nagez jamais seul ; restez où vous avez pied si vous débutez.
+#, fuzzy
+msgctxt "guidance/cautions/water"
+msgid "Never swim alone; stay where you can stand if you are learning."
+msgstr "No nade nunca solo; si está aprendiendo, quédese donde haga pie."
+
+#. French: Commencez doucement et augmentez peu à peu ; arrêtez en cas de douleur à la poitrine, de vertige ou d'essoufflement inhabituel.
+#, fuzzy
+msgctxt "guidance/cautions/cardio"
+msgid "Start easily and increase little by little; stop if you feel chest pain, dizziness or unusual breathlessness."
+msgstr "Empiece suave y aumente poco a poco; pare si siente dolor en el pecho, mareo o una falta de aire inusual."
+
+#. French: Arrêtez en cas de douleur vive ou inhabituelle.
+#, fuzzy
+msgctxt "guidance/cautions/comfort"
+msgid "Stop if you feel a sharp or unusual pain."
+msgstr "Pare si siente un dolor agudo o inusual."
+
+#. French: Restez sur la partie molle du muscle ; ne roulez jamais sur la colonne, une articulation ou une zone douloureuse ou gonflée.
+#, fuzzy
+msgctxt "guidance/cautions/massage"
+msgid "Stay on the soft part of the muscle; never roll on the spine, a joint or a sore, swollen place."
+msgstr "Quédese en la parte blanda del músculo; no ruede nunca sobre la columna, una articulación o una zona dolorida o hinchada."
+
+#. French: Frappez d'abord lentement, dans le vide ou sur une cible souple ; protégez vos mains et vos pieds avant de taper dans un sac.
+#, fuzzy
+msgctxt "guidance/cautions/strike"
+msgid "Strike the air or a soft target slowly at first; protect your hands and feet before you hit a bag."
+msgstr "Al principio golpee despacio el aire o un blanco blando; proteja las manos y los pies antes de golpear un saco."
+
+#. French: Ne forcez jamais ; reprenez une respiration normale en cas de vertige, et ne pratiquez jamais dans l'eau ou au volant.
+#, fuzzy
+msgctxt "guidance/cautions/breath"
+msgid "Never force; go back to normal breathing if you feel dizzy, and never practise in water or at the wheel."
+msgstr "No fuerce nunca; vuelva a respirar con normalidad si se marea, y no practique jamás en el agua ni al volante."
+
+#. French: Dégagez l'espace autour de vous et vérifiez que le sol ne glisse pas.
+#, fuzzy
+msgctxt "guidance/cautions/space"
+msgid "Clear the space around you and check that the ground does not slip."
+msgstr "Despeje el espacio a su alrededor y compruebe que el suelo no resbala."
+
+#. French: Apprenez le geste lentement avant d'accélérer ; arrêtez si une articulation ou le dos fait mal.
+#, fuzzy
+msgctxt "guidance/cautions/gesture"
+msgid "Learn the movement slowly before you add speed; stop if a joint or your back hurts."
+msgstr "Aprenda el movimiento despacio antes de darle velocidad; pare si le duele una articulación o la espalda."
+
+#. French: Apprenez cette figure avec un entraîneur qui vous aide, sur des tapis souples.
+#, fuzzy
+msgctxt "guidance/cautions/acrobatic"
+msgid "Learn this figure with a coach who supports you, on soft mats."
+msgstr "Aprenda esta figura con un entrenador que le sujete, sobre colchonetas blandas."
+
+#. French: Posez le ballon sur un sol qui ne glisse pas ; vérifiez qu'il est bien gonflé et en bon état.
+#, fuzzy
+msgctxt "guidance/cautions/ball"
+msgid "Place the ball on a floor that does not slip, and check that it is firm and undamaged."
+msgstr "Coloque la pelota en un suelo que no resbale y compruebe que está firme y en buen estado."
+
+#. French: Apprenez près d'un mur, ne chargez pas la nuque et redescendez si la nuque ou la tête fait mal.
+#, fuzzy
+msgctxt "guidance/cautions/headstand"
+msgid "Learn it near a wall, keep the weight off your neck, and come down if your neck or head hurts."
+msgstr "Apréndalo cerca de una pared, no cargue el cuello y baje si le duele el cuello o la cabeza."
+
+#. French: Restez dans une amplitude confortable pour le dos et arrêtez s'il fait mal.
+#, fuzzy
+msgctxt "guidance/cautions/spine"
+msgid "Stay within a range that feels easy for your back, and stop if it hurts."
+msgstr "Quédese en un recorrido cómodo para la espalda y pare si le duele."
+
+#. French: Arrêtez si le bas du dos se cambre ou fait mal.
+#, fuzzy
+msgctxt "guidance/cautions/lowback"
+msgid "Stop if your lower back arches or hurts."
+msgstr "Pare si la zona lumbar se arquea o le duele."
+
+#. French: Gardez le poids sur les épaules, jamais sur la nuque ; arrêtez si la nuque fait mal.
+#, fuzzy
+msgctxt "guidance/cautions/neckload"
+msgid "Keep your weight on your shoulders, never on your neck; stop if your neck hurts."
+msgstr "Mantenga el peso en los hombros, nunca en la nuca; pare si le duele la nuca."
+
+#. French: Descendez lentement pour que la tête ne heurte jamais le sol ; un tapis aide.
+#, fuzzy
+msgctxt "guidance/cautions/headfloor"
+msgid "Lower slowly so that your head never hits the floor; a mat helps."
+msgstr "Baje despacio para que la cabeza nunca golpee el suelo; una colchoneta ayuda."
+
+#. French: Apprenez-la depuis une position basse, sur un tapis, menton rentré pour que la tête ne touche jamais le sol.
+#, fuzzy
+msgctxt "guidance/cautions/fall"
+msgid "Learn it from a low position, on a mat, with your chin tucked so that your head never hits the floor."
+msgstr "Apréndalo desde una posición baja, sobre una colchoneta, con la barbilla metida para que la cabeza nunca toque el suelo."
+
+#. French: Gardez votre casque et apprenez à l'écart de la circulation et de la foule.
+#, fuzzy
+msgctxt "guidance/cautions/helmet"
+msgid "Keep your helmet on, and learn away from traffic and crowds."
+msgstr "Lleve siempre el casco y aprenda lejos del tráfico y de la gente."
+
+#. French: Gardez votre gilet de sauvetage et ne sortez jamais seul.
+#, fuzzy
+msgctxt "guidance/cautions/boat"
+msgid "Keep your life jacket on and never go out alone."
+msgstr "Lleve siempre el chaleco salvavidas y no salga nunca solo."
+
+#. French: Consignes, traductions, classement et nouveaux mouvements
+#, fuzzy
+msgctxt "sources/movepedia/used_for"
+msgid "Instructions, translations, classification and new movements"
+msgstr "Instrucciones, traducciones, clasificación y nuevos movimientos"
+
+#. French: Mouvements, erreurs fréquentes et rôle estimé des muscles
+#, fuzzy
+msgctxt "sources/talktofit/used_for"
+msgid "Movements, common mistakes and estimated muscle roles"
+msgstr "Movimientos, errores frecuentes y función estimada de los músculos"
+
+#. French: Noms anglais, synonymes et difficulté
+#, fuzzy
+msgctxt "sources/movekit/used_for"
+msgid "English names, other names and difficulty"
+msgstr "Nombres en inglés, otros nombres y dificultad"
+
+#. French: Machines et bancs en 3D
+#, fuzzy
+msgctxt "sources/gym3d/used_for"
+msgid "Gym machines and benches in 3D"
+msgstr "Máquinas y bancos de gimnasio en 3D"
+
+#. French: Corps anatomiques en 3D
+#, fuzzy
+msgctxt "sources/muscle-rig/used_for"
+msgid "Anatomical bodies in 3D"
+msgstr "Cuerpos anatómicos en 3D"
+
+#. French: Corps plus ronds et plus âgés en 3D
+#, fuzzy
+msgctxt "sources/anny/used_for"
+msgid "Larger and older bodies in 3D"
+msgstr "Cuerpos más grandes y mayores en 3D"

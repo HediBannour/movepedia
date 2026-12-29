@@ -1,0 +1,58 @@
+id: mv-0246
+slug: pike-push-up
+name: {en: Pike Push-Up, fr: Pompe en V}
+aliases:
+  en: [Pike Push-Ups, Inverted Shoulder Press]
+  fr: [Pike push-up]
+pattern: vertical_push
+position: plank
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start on your hands and feet with your hips high, like an upside-down V.
+    - Bend your elbows and lower the top of your head towards the floor, a little in front of your hands.
+    - Stop just above the floor.
+    - Push back up into the V.
+  fr:
+    - Mains et pieds au sol, hanches hautes, en V renversé.
+    - Pliez les coudes et descendez le haut de la tête vers le sol, un peu devant les mains.
+    - Arrêtez-vous juste au-dessus du sol.
+    - Repoussez jusqu'au V.
+breathing: lower
+cautions: [wrist, headfloor]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: elbows-flare-out, form: flare}
+easier: [decline-push-up]
+harder: [suspension-inverted-shoulder-press, wall-handstand-push-up, headstand, elevated-pike-push-up]
+animation:
+  file: pike-push-up
+  seconds: 3.4
+  angles:
+    shoulder: [105, 135]
+    elbow: [5, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

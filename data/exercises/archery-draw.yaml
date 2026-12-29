@@ -1,0 +1,59 @@
+id: mv-1433
+slug: archery-draw
+name: {en: Archery Draw, fr: Tir à l'arc}
+aliases:
+  en: [Archery Shot, Drawing a Bow, Bow Draw]
+  fr: [Armer un arc, Traction de l'arc]
+pattern: horizontal_pull
+position: standing
+level: intermediate
+goals: [strength, posture, coordination]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand side-on to the target, feet shoulder-width apart, and raise the bow with a straight front arm.
+    - Pull the string with your back muscles, elbow at shoulder height, until your hand reaches your chin.
+    - Keep both shoulders low and your body straight, and aim for a moment.
+    - Relax your fingers to let go. Never release an empty string, and aim only where nobody can pass.
+  fr:
+    - De profil par rapport à la cible, pieds à largeur d'épaules, levez l'arc, bras avant tendu.
+    - Tirez la corde avec les muscles du dos, coude à hauteur d'épaule, jusqu'à ce que la main touche le menton.
+    - Gardez les deux épaules basses et le corps droit, et visez un instant.
+    - Relâchez les doigts pour lâcher. Ne lâchez jamais la corde à vide et ne visez que là où personne ne peut passer.
+breathing: calm
+cautions: [gesture]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shoulder}
+  - {id: elbow-drops-below-the-shoulder, form: elbow}
+  - {id: leaning-back, form: lean}
+easier: []
+harder: []
+animation:
+  file: archery-draw
+  seconds: 6.4
+  angles:
+    shoulder: [50, 90]
+    elbow: [15, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

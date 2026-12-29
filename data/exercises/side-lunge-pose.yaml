@@ -1,0 +1,58 @@
+id: mv-1308
+slug: side-lunge-pose
+name: {en: Side Lunge Pose, fr: Fente latérale de yoga}
+aliases:
+  en: [Skandasana, Yoga Side Lunge, Half Squat Pose]
+  fr: [Skandasana]
+pattern: stretch
+position: standing
+level: intermediate
+goals: [mobility, strength, balance]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand with your feet wide apart, toes slightly out.
+    - Bend one knee and move your hips over that foot; the other leg stays straight.
+    - Bring your hands together, or put them on the floor for support.
+    - Keep your heel down and your chest open, breathe, then change sides.
+  fr:
+    - Debout, pieds très écartés, orteils légèrement vers l'extérieur.
+    - Pliez un genou et amenez les hanches au-dessus de ce pied ; l'autre jambe reste tendue.
+    - Joignez les mains, ou posez-les au sol pour vous aider.
+    - Gardez le talon posé et la poitrine ouverte, respirez, puis changez de côté.
+breathing: calm
+cautions: [knee, balance]
+mistakes:
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-loses-its-length, form: back}
+  - {id: not-deep-enough, form: half}
+easier: []
+harder: []
+animation:
+  file: side-lunge-pose
+  seconds: 6.4
+  angles:
+    knee: [80, 155]
+    hip: [50, 115]
+    hip_side: [45, 75]
+    ankle: [30, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-0612
+slug: cat-camel
+name: {en: Cat Camel, fr: "Dos rond, dos creux"}
+aliases:
+  en: [Cat Cow, Cat-Cow Stretch, Cat Camel Stretch]
+  fr: [Chat-vache, Chat-chameau]
+pattern: mobility
+position: quadruped
+level: beginner
+goals: [mobility, warmup, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: upper_back, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel on all fours with your hands under your shoulders and your knees under your hips.
+    - Breathe out and round your back towards the ceiling.
+    - Breathe in and let it sink gently, chest forward.
+    - Move slowly from one to the other.
+  fr:
+    - À quatre pattes, mains sous les épaules, genoux sous les hanches.
+    - Soufflez et arrondissez le dos vers le plafond.
+    - Inspirez et laissez-le se creuser doucement, poitrine en avant.
+    - Passez lentement de l'un à l'autre.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: back-moves-only-a-little, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [seated-cat-cow]
+harder: []
+animation:
+  file: cat-camel
+  seconds: 5
+  angles:
+    hip: [60, 100]
+    elbow: [5, 25]
+    spine: [0, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

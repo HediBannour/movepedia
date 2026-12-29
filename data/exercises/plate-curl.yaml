@@ -1,0 +1,55 @@
+id: mv-1930
+slug: plate-curl
+name: {en: Plate Curl, fr: Flexion des bras avec un disque}
+aliases:
+  en: [Weight Plate Curl, Two-Hand Plate Curl]
+  fr: [Curl au disque]
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [plate]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your elbows close to your sides. Hold a weight plate flat with both hands in front of your thighs.
+    - Bend your elbows and lift the weight towards your shoulders.
+    - Keep your upper arms and trunk still.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Debout, coudes près du corps. Tenez un disque à plat, à deux mains, devant les cuisses.
+    - Pliez les coudes et montez la charge vers les épaules.
+    - Gardez le haut des bras et le buste immobiles.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: plate-curl
+  seconds: 3.4
+  angles:
+    shoulder: [15, 30]
+    elbow: [25, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

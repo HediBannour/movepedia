@@ -1,0 +1,60 @@
+id: mv-0006
+slug: barbell-box-squats
+name: {en: Barbell Box Squat, fr: Squat sur caisse à la barre}
+aliases:
+  en: [Barbell Box Squat, Box Squat, Back Squat to Box, BB Box Squat]
+  fr: [Box squat]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, daily]
+practices: []
+equipment: [barbell, rack, box]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand in front of a box or a bench, feet shoulder-width apart. Rest the barbell on your upper back, hands just outside your shoulders.
+    - Push your hips back and sit down slowly until you touch the box.
+    - Stay tight for a moment; do not drop or bounce.
+    - Push through your heels and stand up.
+  fr:
+    - Debout devant une caisse ou un banc, pieds à largeur d'épaules. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules.
+    - Reculez les hanches et asseyez-vous lentement jusqu'à toucher la caisse.
+    - Gardez le corps gainé un instant, sans vous laisser tomber ni rebondir.
+    - Poussez dans les talons et relevez-vous.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: stopping-above-the-box, form: half}
+easier: []
+harder: [barbell-squat]
+animation:
+  file: barbell-box-squats
+  seconds: 4.6
+  angles:
+    knee: [5, 110]
+    hip: [-5, 120]
+    ankle: [10, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

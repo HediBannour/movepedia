@@ -1,0 +1,57 @@
+id: mv-2026
+slug: stability-ball-rollout
+name: {en: Stability Ball Rollout, fr: Déroulé à genoux avec ballon}
+aliases:
+  en: [Swiss Ball Rollout, Exercise Ball Rollout, Stability Ball Roll-Out]
+  fr: [Rollout sur ballon]
+pattern: trunk_stability
+position: kneeling
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [ball, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: lats, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel in front of a ball and rest your fists or forearms on it.
+    - Tighten your belly and buttocks.
+    - Roll the ball forward and let your hips follow, without arching your back.
+    - Stop before your back gives way, then pull the ball back.
+  fr:
+    - À genoux devant un ballon, posez-y les poings ou les avant-bras.
+    - Serrez le ventre et les fessiers.
+    - Faites rouler le ballon vers l'avant et laissez suivre les hanches, sans creuser le dos.
+    - Arrêtez-vous avant que le dos ne lâche, puis ramenez le ballon.
+breathing: lift
+cautions: [lowback]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: hips-stay-behind, form: hips}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [ab-wheel-rollout-on-the-knees]
+animation:
+  file: stability-ball-rollout
+  seconds: 3.8
+  angles:
+    knee: [40, 75]
+    shoulder: [40, 115]
+    elbow: [65, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

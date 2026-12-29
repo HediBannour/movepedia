@@ -1,0 +1,59 @@
+id: mv-1440
+slug: rocker-board-side-tilt
+name: {en: Rocker Board Side Tilt, fr: Bascules de côté sur planche à bascule}
+aliases:
+  en: [Rocker Board Side to Side, Tilt Board Side Rocks, Rocker Board Balance]
+  fr: [Planche à bascule de gauche à droite]
+pattern: ankle
+position: standing
+level: beginner
+goals: [balance, strength, coordination]
+practices: []
+equipment: [balance_pad]
+muscles:
+  - {id: calves, role: primary}
+  - {id: abductors, role: primary}
+  - {id: tibialis, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Place the board near a wall or a solid chair and stand on it, feet apart, knees soft.
+    - Press one edge down slowly by tilting your ankles.
+    - Come back through the middle and press the other edge down.
+    - Keep your trunk upright and look ahead.
+  fr:
+    - Placez la planche près d'un mur ou d'une chaise solide et montez dessus, pieds écartés, genoux souples.
+    - Faites descendre lentement un bord en inclinant les chevilles.
+    - Repassez par le milieu et faites descendre l'autre bord.
+    - Gardez le buste droit et regardez devant vous.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: body-leans-to-the-side, form: body}
+  - {id: knees-stay-locked, form: stiff}
+  - {id: eyes-go-to-the-floor, form: neck}
+easier: []
+harder: []
+animation:
+  file: rocker-board-side-tilt
+  seconds: 3
+  angles:
+    knee: [5, 50]
+    hip: [-5, 20]
+    ankle: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

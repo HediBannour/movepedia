@@ -1,0 +1,58 @@
+id: mv-0619
+slug: half-kneeling-hip-flexor-rock
+name: {en: Half-Kneeling Hip Flexor Rock, fr: Étirement de l'avant de la hanche}
+aliases:
+  en: [Half-Kneeling Hip Flexor Stretch, Kneeling Hip Flexor Rock, Rocking Hip Flexor Stretch]
+  fr: [Étirement du psoas]
+pattern: stretch
+position: kneeling
+level: beginner
+goals: [mobility, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Kneel on one knee with the other foot in front.
+    - Tuck your pelvis and tighten the buttock of the back leg.
+    - Move your hips gently forward until the front of the hip stretches.
+    - Breathe slowly. Change sides.
+  fr:
+    - Un genou au sol, l'autre pied devant.
+    - Rentrez le bassin et serrez le fessier de la jambe arrière.
+    - Avancez doucement les hanches jusqu'à étirer l'avant de la hanche.
+    - Respirez lentement. Changez de côté.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: not-far-enough-hips, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: half-kneeling-hip-flexor-rock
+  seconds: 3.6
+  angles:
+    knee: [95, 115]
+    hip: [-25, 0]
+    ankle: [5, 25]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

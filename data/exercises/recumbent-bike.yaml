@@ -1,0 +1,56 @@
+id: mv-0905
+slug: recumbent-bike
+name: {en: Recumbent Bike, fr: Vélo semi-allongé}
+aliases:
+  en: [Recumbent Cycling, Recumbent Exercise Bike]
+  fr: [Vélo couché d'appartement]
+pattern: locomotion
+position: seated
+level: beginner
+goals: [conditioning, endurance]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Adjust the seat so that your knee stays slightly bent when the pedal is furthest away.
+    - Sit with your back against the backrest.
+    - Pedal smoothly with your knees in line with your feet.
+    - Add resistance only when the rhythm feels easy.
+  fr:
+    - Réglez le siège pour garder le genou un peu plié quand la pédale est au plus loin.
+    - Asseyez-vous, dos contre le dossier.
+    - Pédalez avec souplesse, genoux dans l'axe des pieds.
+    - N'ajoutez de la résistance que lorsque le rythme devient facile.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: knees-point-outwards, form: knees}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: [steady-state-ride]
+animation:
+  file: recumbent-bike
+  seconds: 0.9
+  angles:
+    knee: [40, 85]
+    hip: [80, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

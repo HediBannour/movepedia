@@ -1,0 +1,57 @@
+id: mv-1971
+slug: underhand-inverted-row
+name: {en: Underhand Inverted Row, fr: "Tirage horizontal sous la barre, paumes vers soi"}
+aliases:
+  en: [Reverse-Grip Inverted Row, Supinated Inverted Row]
+  fr: [Traction australienne supination]
+pattern: horizontal_pull
+position: hanging
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang under a fixed bar with straight arms, heels on the floor. Palms face you, hands shoulder-width apart.
+    - Make one straight line from your heels to your head.
+    - Pull your chest to the bar and squeeze your shoulder blades.
+    - Lower slowly.
+  fr:
+    - Suspendez-vous sous une barre fixe, bras tendus, talons au sol. Paumes vers vous, mains à largeur d'épaules.
+    - Formez une ligne droite des talons à la tête.
+    - Tirez la poitrine vers la barre et serrez les omoplates.
+    - Redescendez lentement.
+breathing: lift
+cautions: [anchor]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: chest-stays-far-from-the-bar, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: underhand-inverted-row
+  seconds: 3.2
+  angles:
+    shoulder: [10, 40]
+    elbow: [40, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

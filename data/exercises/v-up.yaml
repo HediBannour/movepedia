@@ -1,0 +1,58 @@
+id: mv-0473
+slug: v-up
+name: {en: V-Up, fr: Fermeture en V}
+aliases:
+  en: [V-Ups, Jackknife Sit-Up, Bent-Knee V-Up]
+  fr: [V-up, Portefeuille]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back, arms stretched behind your head, legs straight.
+    - Lift your legs and trunk at the same time.
+    - Reach for your feet.
+    - Lower everything slowly.
+  fr:
+    - Allongez-vous sur le dos, bras tendus derrière la tête, jambes tendues.
+    - Levez en même temps les jambes et le buste.
+    - Allez toucher vos pieds.
+    - Redescendez lentement le tout.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [hollow-body-hold, crunch-with-legs-up, seated-knee-tucks-on-a-bench, single-leg-v-up, tuck-up]
+harder: []
+animation:
+  file: v-up
+  seconds: 3
+  angles:
+    hip: [5, 100]
+    shoulder: [95, 175]
+    spine: [0, 30]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

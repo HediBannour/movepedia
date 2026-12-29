@@ -1,0 +1,61 @@
+id: mv-0033
+slug: dumbbell-goblet-forward-lunge
+name: {en: Dumbbell Goblet Forward Lunge, fr: "Fente avant, haltère contre la poitrine"}
+aliases:
+  en: [Goblet Forward Lunge, DB Goblet Lunge, Goblet-Hold Forward Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, muscle, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart. Hold one dumbbell upright against your chest, both hands under the top end.
+    - Take a long step forward and lower your back knee towards the floor.
+    - Keep your front heel down and your trunk upright.
+    - Push through the front foot and step back to the start. Change legs at each repetition.
+  fr:
+    - Debout, pieds à largeur de hanches. Tenez un haltère à la verticale contre la poitrine, les deux mains sous la partie haute.
+    - Faites un grand pas en avant et descendez le genou arrière vers le sol.
+    - Gardez le talon avant au sol et le buste droit.
+    - Poussez sur le pied avant et revenez au départ. Changez de jambe à chaque répétition.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [forward-lunge]
+harder: [alternating-barbell-forward-lunges]
+animation:
+  file: dumbbell-goblet-forward-lunge
+  seconds: 5.6
+  angles:
+    knee: [5, 110]
+    hip: [0, 85]
+    ankle: [-10, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

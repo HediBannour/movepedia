@@ -1,0 +1,51 @@
+id: mv-0828
+slug: wheelchair-dumbbell-triceps-extension
+name: {en: Wheelchair Dumbbell Triceps Extension, fr: "Extension des triceps en fauteuil, haltère"}
+aliases:
+  en: [Seated Overhead Triceps Extension]
+  fr: [Triceps au-dessus de la tête en fauteuil]
+pattern: elbow_extension
+position: seated
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [wheelchair, dumbbell]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock the brakes and hold one dumbbell above your head with both hands.
+    - Bend your elbows and lower the weight behind your head.
+    - Keep your elbows pointing up.
+    - Straighten your arms again.
+  fr:
+    - Bloquez les freins et tenez un haltère au-dessus de la tête à deux mains.
+    - Pliez les coudes et descendez la charge derrière la tête.
+    - Gardez les coudes vers le haut.
+    - Tendez de nouveau les bras.
+breathing: lift
+cautions: [head, elbow]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: elbows-spread-apart, form: flare}
+easier: []
+harder: []
+animation:
+  file: wheelchair-dumbbell-triceps-extension
+  seconds: 3.2
+  angles:
+    elbow: [10, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: [sensitive]
+audience: [wheelchair]
+reviews: []
+translations: {fr: machine}

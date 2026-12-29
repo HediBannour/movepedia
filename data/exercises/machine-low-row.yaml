@@ -1,0 +1,57 @@
+id: mv-1970
+slug: machine-low-row
+name: {en: Machine Low Row, fr: Tirage bas à la machine}
+aliases:
+  en: [Low Row Machine, Plate-Loaded Low Row, Iso-Lateral Low Row]
+  fr: [Low row]
+pattern: horizontal_pull
+position: seated
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the seat so that your chest rests on the pad, and hold the low handles in front of you.
+    - Start with straight arms.
+    - Pull the handles back and up beside your belly and squeeze your shoulder blades together.
+    - Return slowly.
+  fr:
+    - Réglez le siège pour que la poitrine repose sur le coussin et saisissez les poignées basses devant vous.
+    - Partez bras tendus.
+    - Tirez les poignées vers l'arrière et le haut, de chaque côté du ventre, en serrant les omoplates.
+    - Revenez lentement.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: machine-low-row
+  seconds: 3.2
+  angles:
+    shoulder: [20, 60]
+    elbow: [20, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

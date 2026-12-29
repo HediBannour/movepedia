@@ -1,0 +1,57 @@
+id: mv-1975
+slug: table-row
+name: {en: Table Row, fr: Tirage sous une table}
+aliases:
+  en: [Under-Table Row, Table Inverted Row, Desk Row]
+  fr: [Traction australienne sous une table]
+pattern: horizontal_pull
+position: hanging
+level: beginner
+goals: [strength, muscle, daily]
+practices: []
+equipment: [desk]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie under a heavy, stable table and hold its edge with straight arms, knees bent and feet flat. Test the table before you hang on it.
+    - Make one straight line from your knees to your head.
+    - Pull your chest to the edge of the table and squeeze your shoulder blades.
+    - Lower slowly.
+  fr:
+    - Allongez-vous sous une table lourde et stable et saisissez le bord, bras tendus, genoux pliés, pieds à plat. Testez la table avant de vous y suspendre.
+    - Alignez les genoux, les hanches et la tête.
+    - Tirez la poitrine vers le bord de la table en serrant les omoplates.
+    - Redescendez lentement.
+breathing: lift
+cautions: [anchor]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: elbows-stop-too-early, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: table-row
+  seconds: 3.2
+  angles:
+    knee: [65, 85]
+    elbow: [25, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

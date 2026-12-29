@@ -1,0 +1,56 @@
+id: mv-1374
+slug: easy-walk
+name: {en: Easy Walk, fr: Marche avant et arrière}
+aliases:
+  en: [Aerobics Easy Walk, Walk Forward and Back, Forward and Back March]
+  fr: [Easy walk]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [warmup, coordination, daily]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Step forward with one foot, then with the other.
+    - Step back with the first foot, then with the second.
+    - Keep your knees soft and let your arms move.
+    - Change the leading foot after a few rounds.
+  fr:
+    - Avancez un pied, puis l'autre.
+    - Reculez le premier pied, puis le second.
+    - Gardez les genoux souples et laissez bouger les bras.
+    - Changez de pied de départ après quelques passages.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: looking-at-the-feet, form: neck}
+  - {id: knees-stay-locked, form: stiff}
+  - {id: steps-are-too-long, form: long}
+easier: []
+harder: []
+animation:
+  file: easy-walk
+  seconds: 2.4
+  angles:
+    knee: [10, 50]
+    hip: [-20, 40]
+    ankle: [-15, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

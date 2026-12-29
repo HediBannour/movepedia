@@ -1,0 +1,64 @@
+id: mv-1508
+slug: squat-clean
+name: {en: Squat Clean, fr: Épaulé en squat}
+aliases:
+  en: [Full Clean, Clean, Olympic Clean, Barbell Squat Clean]
+  fr: [Épaulé complet, Squat clean]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start with the bar close to your legs, back flat, arms straight.
+    - Stand up fast by straightening your hips, knees and ankles.
+    - Pull yourself under the bar and drop into a full front squat, elbows forward.
+    - Catch it on the front of your shoulders at the bottom, then stand tall.
+  fr:
+    - Partez barre près des jambes, dos plat, bras tendus.
+    - Redressez-vous vite en tendant hanches, genoux et chevilles.
+    - Tirez-vous sous la barre et descendez en squat avant complet, coudes vers l'avant.
+    - Recevez-la sur l'avant des épaules en bas, puis redressez-vous.
+breathing: brace
+cautions: [heavy, technique]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: []
+harder: []
+animation:
+  file: squat-clean
+  seconds: 6.3
+  angles:
+    knee: [5, 135]
+    hip: [0, 140]
+    hip_side: [5, 20]
+    ankle: [-15, 45]
+    shoulder: [30, 95]
+    elbow: [20, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

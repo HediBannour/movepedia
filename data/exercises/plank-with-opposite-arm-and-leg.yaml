@@ -1,0 +1,57 @@
+id: mv-0840
+slug: plank-with-opposite-arm-and-leg
+name: {en: Plank with Opposite Arm and Leg, fr: "Planche, bras et jambe opposés levés"}
+aliases:
+  en: [Two-Point Plank, Plank Bird Dog, Superman Plank]
+  fr: [Planche sur deux appuis]
+pattern: trunk_stability
+position: plank
+level: advanced
+goals: [strength, balance, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start in a plank on your hands with your feet apart.
+    - Lift one arm forward and the opposite leg.
+    - Hold for a moment with your hips level.
+    - Put them down softly and change sides.
+  fr:
+    - Partez en planche sur les mains, pieds écartés.
+    - Levez un bras devant et la jambe opposée.
+    - Tenez un instant, bassin horizontal.
+    - Reposez en douceur et changez de côté.
+breathing: lift
+cautions: [hold, wrist]
+mistakes:
+  - {id: hips-rotate, form: rotate}
+  - {id: hips-drop, form: sag}
+  - {id: rushing-the-reps, form: tempo}
+easier: [plank-shoulder-taps, bird-dog]
+harder: []
+animation:
+  file: plank-with-opposite-arm-and-leg
+  seconds: 5.2
+  angles:
+    hip: [-15, 0]
+    shoulder: [65, 170]
+    elbow: [5, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1856
+slug: medicine-ball-push-up
+name: {en: Medicine Ball Push-Up, fr: "Pompe, mains sur un médecine-ball"}
+aliases:
+  en: [Med Ball Push-Up, Two-Hand Medicine Ball Push-Up]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [medicine_ball]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place both hands on a medicine ball under your chest, on a floor that does not slip, and walk your feet back.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows close to your sides and lower your chest towards the ball.
+    - Push up until your arms are straight, without letting the ball roll.
+  fr:
+    - Posez les deux mains sur un médecine-ball sous la poitrine, sur un sol qui ne glisse pas, et reculez les pieds.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes près du corps et descendez la poitrine vers le ballon.
+    - Poussez jusqu'à tendre les bras, sans laisser rouler le ballon.
+breathing: lower
+cautions: [wrist, ball]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [push-up]
+harder: []
+animation:
+  file: medicine-ball-push-up
+  seconds: 3
+  angles:
+    ankle: [0, 15]
+    shoulder: [35, 75]
+    elbow: [5, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

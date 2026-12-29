@@ -1,0 +1,44 @@
+id: mv-0928
+slug: barbell-finger-curl
+name: {en: Barbell Finger Curl, fr: Flexion des doigts à la barre}
+aliases:
+  en: [Finger Roll]
+  fr: [Enroulement des doigts]
+pattern: wrist
+position: standing
+level: beginner
+goals: [strength]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: forearms, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a bar in front of your thighs with straight arms, palms forward.
+    - Open your hands and let the bar roll to your fingertips.
+    - Close your fingers to roll it back into your palms.
+    - Squeeze, then start again.
+  fr:
+    - Tenez une barre devant les cuisses, bras tendus, paumes vers l'avant.
+    - Ouvrez les mains et laissez rouler la barre jusqu'au bout des doigts.
+    - Refermez les doigts pour la ramener dans les paumes.
+    - Serrez, puis recommencez.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: only-half-of-the-way-wrists}
+  - {id: rushing-the-reps}
+easier: []
+harder: []
+animation: null
+sources:
+  - id: movepedia
+    for: [text, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

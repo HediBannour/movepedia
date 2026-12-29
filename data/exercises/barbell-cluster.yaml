@@ -1,0 +1,69 @@
+id: mv-0919
+slug: barbell-cluster
+name: {en: Barbell Cluster, fr: Épaulé et thruster}
+aliases:
+  en: [Squat Clean Thruster, Cluster]
+  fr: [Cluster à la barre]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, conditioning]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: side_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lift the bar from the floor and catch it on your shoulders in a squat.
+    - Stand up fast.
+    - Use that speed to press the bar overhead.
+    - Bring it back to your shoulders, then to the floor, and start again.
+  fr:
+    - Soulevez la barre du sol et recevez-la sur les épaules en squat.
+    - Relevez-vous vite.
+    - Profitez de cet élan pour pousser la barre au-dessus de la tête.
+    - Ramenez-la aux épaules, puis au sol, et recommencez.
+breathing: brace
+cautions: [technique, hard]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: speed-without-control, form: tempo}
+  - {id: load-drifts-away}
+  - {id: elbows-fall-in-the-rack}
+easier: []
+harder: []
+animation:
+  file: barbell-cluster
+  seconds: 7.6
+  angles:
+    knee: [5, 135]
+    hip: [-5, 145]
+    hip_side: [5, 20]
+    ankle: [-15, 45]
+    shoulder: [25, 160]
+    elbow: [20, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

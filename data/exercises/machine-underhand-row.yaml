@@ -1,0 +1,58 @@
+id: mv-0438
+slug: machine-underhand-row
+name: {en: Machine Underhand Row, fr: "Tirage à la machine, paumes vers le haut"}
+aliases:
+  en: [Underhand Grip Row Machine, Supinated Row Machine, Reverse Grip Row Machine]
+  fr: []
+pattern: horizontal_pull
+position: seated
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: primary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the seat so that the handles are level with your chest, and rest your chest on the pad. Your palms face up.
+    - Start with straight arms.
+    - Pull the handles back and squeeze your shoulder blades together.
+    - Return slowly.
+  fr:
+    - Réglez le siège pour que les poignées soient à hauteur de poitrine, poitrine sur le coussin. Les paumes sont vers le haut.
+    - Partez bras tendus.
+    - Tirez les poignées vers l'arrière et serrez les omoplates.
+    - Revenez lentement.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: elbows-stop-too-early, form: half}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: machine-underhand-row
+  seconds: 3.2
+  angles:
+    shoulder: [35, 100]
+    elbow: [5, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

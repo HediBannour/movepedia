@@ -1,0 +1,58 @@
+id: mv-1264
+slug: pilates-boomerang
+name: {en: Pilates Boomerang, fr: "Pilates : boomerang"}
+aliases:
+  en: [Boomerang]
+  fr: [Boomerang au sol]
+pattern: trunk_flexion
+position: seated
+level: advanced
+goals: [strength, coordination, mobility]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your legs straight and crossed at the ankles.
+    - Roll back until your legs pass over your head.
+    - Swap the crossing of your feet, then roll up into a V.
+    - Stretch your arms behind you and lower your legs with control.
+  fr:
+    - Asseyez-vous, jambes tendues, chevilles croisées.
+    - Roulez en arrière jusqu'à passer les jambes au-dessus de la tête.
+    - Changez le croisement des pieds, puis remontez en V.
+    - Étirez les bras derrière vous et descendez les jambes en contrôlant.
+breathing: rhythm
+cautions: [hard, neckload]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: head-falls-back, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [pilates-control-balance]
+harder: []
+animation:
+  file: pilates-boomerang
+  seconds: 9
+  angles:
+    hip: [85, 125]
+    shoulder: [15, 170]
+    elbow: [5, 35]
+    spine: [5, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

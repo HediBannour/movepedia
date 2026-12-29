@@ -1,0 +1,51 @@
+id: mv-0900
+slug: cable-reverse-wrist-curl
+name: {en: Cable Reverse Wrist Curl, fr: Extension des poignets à la poulie}
+aliases:
+  en: [Cable Wrist Extension]
+  fr: [Curl des poignets inversé à la poulie]
+pattern: wrist
+position: seated
+level: beginner
+goals: [strength]
+practices: []
+equipment: [cable, bench]
+muscles:
+  - {id: forearms, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit in front of a low pulley and rest your forearms on your thighs, palms down.
+    - Hold the bar with your wrists over your knees.
+    - Lift the backs of your hands.
+    - Lower slowly.
+  fr:
+    - Asseyez-vous devant une poulie basse, avant-bras posés sur les cuisses, paumes vers le bas.
+    - Tenez la barre, poignets au-delà des genoux.
+    - Montez le dos des mains.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: only-half-of-the-way-wrists, form: half}
+  - {id: forearms-lift-off-the-legs, form: lift}
+  - {id: rushing-the-reps, form: tempo}
+easier: [cable-wrist-curl]
+harder: []
+animation:
+  file: cable-reverse-wrist-curl
+  seconds: 2.6
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

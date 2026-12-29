@@ -1,0 +1,51 @@
+id: mv-0927
+slug: behind-the-back-wrist-curl
+name: {en: Behind-the-Back Wrist Curl, fr: Flexion des poignets barre dans le dos}
+aliases:
+  en: [Standing Wrist Curl Behind the Back]
+  fr: [Curl des poignets derrière le dos]
+pattern: wrist
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: forearms, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with a bar behind your thighs, palms facing back.
+    - Let the bar roll down towards your fingers.
+    - Close your hands and curl your wrists up.
+    - Lower slowly; your arms stay straight.
+  fr:
+    - Debout, une barre derrière les cuisses, paumes vers l'arrière.
+    - Laissez la barre rouler vers les doigts.
+    - Refermez les mains et enroulez les poignets vers le haut.
+    - Redescendez lentement ; les bras restent tendus.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: elbows-bend, form: bend}
+  - {id: only-half-of-the-way-wrists, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: behind-the-back-wrist-curl
+  seconds: 2.6
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

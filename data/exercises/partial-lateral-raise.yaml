@@ -1,0 +1,54 @@
+id: mv-1898
+slug: partial-lateral-raise
+name: {en: Partial Lateral Raise, fr: Élévation latérale partielle}
+aliases:
+  en: [Partial Side Raise, Lateral Raise Partials, Bottom-Half Lateral Raise]
+  fr: []
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with a dumbbell in each hand at your sides, palms facing in.
+    - Bend your elbows slightly.
+    - Lift your arms out to the sides only about halfway to shoulder height.
+    - Lower slowly without swinging.
+  fr:
+    - Debout, bien droit, un haltère dans chaque main le long du corps, paumes vers l'intérieur.
+    - Pliez légèrement les coudes.
+    - Levez les bras sur les côtés jusqu'à mi-hauteur seulement.
+    - Redescendez lentement, sans élan.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: partial-lateral-raise
+  seconds: 2.2
+  angles:
+    shoulder: [10, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-1679
+slug: low-plate-push
+name: {en: Low Plate Push, fr: Poussée de disque au sol}
+aliases:
+  en: [Plate Push, Towel Plate Push, Plate Sled Push]
+  fr: [Pousser un disque au sol]
+pattern: locomotion
+position: quadruped
+level: intermediate
+goals: [conditioning, strength, power]
+practices: []
+equipment: [plate, towel]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: calves, role: primary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Put a weight plate on a towel on a smooth floor.
+    - Place both hands on it, arms straight, hips above your shoulders.
+    - Run forward with small, strong steps.
+    - Keep your back flat and stop before your hips drop.
+  fr:
+    - Posez un disque sur une serviette, sur un sol lisse.
+    - Placez les deux mains dessus, bras tendus, hanches plus hautes que les épaules.
+    - Avancez en courant, à petits pas puissants.
+    - Gardez le dos plat et arrêtez avant que les hanches ne descendent.
+breathing: rhythm
+cautions: [wrist, cardio]
+mistakes:
+  - {id: back-rounds, form: round}
+  - {id: elbows-bend, form: bent}
+  - {id: steps-are-too-long, form: long}
+easier: []
+harder: []
+animation:
+  file: low-plate-push
+  seconds: 1
+  angles:
+    knee: [70, 125]
+    hip: [110, 170]
+    ankle: [0, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

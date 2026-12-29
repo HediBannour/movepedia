@@ -1,0 +1,61 @@
+id: mv-1110
+slug: cable-deadlift
+name: {en: Cable Deadlift, fr: Soulevé de terre à la poulie}
+aliases:
+  en: [Low Pulley Deadlift]
+  fr: [Soulevé à la poulie basse]
+pattern: hinge
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Fix a bar to the low pulley and stand facing it, a step away.
+    - Push your hips back and bend your knees a little.
+    - Stand up by driving your hips forward.
+    - Let the cable pull you back slowly, back straight.
+  fr:
+    - Fixez une barre à la poulie basse et placez-vous face à elle, à un pas.
+    - Reculez les hanches et pliez un peu les genoux.
+    - Redressez-vous en avançant les hanches.
+    - Laissez le câble vous ramener lentement, dos droit.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: []
+animation:
+  file: cable-deadlift
+  seconds: 4.2
+  angles:
+    knee: [10, 80]
+    hip: [5, 130]
+    ankle: [0, 15]
+    shoulder: [15, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-0716
+slug: pigeon-pose
+name: {en: Pigeon Pose, fr: Posture du pigeon}
+aliases:
+  en: [Half Pigeon, Half Pigeon Pose, Ardha Kapotasana]
+  fr: [Demi-pigeon]
+pattern: stretch
+position: seated
+level: intermediate
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: abductors, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - From your hands and knees, bring one knee forward behind your wrist.
+    - Slide the other leg straight back.
+    - Keep your hips level; put a cushion under the hip if it does not reach the floor.
+    - Bend forward if you like and breathe. Change sides.
+  fr:
+    - À quatre pattes, amenez un genou vers l'avant, derrière le poignet.
+    - Glissez l'autre jambe loin derrière.
+    - Gardez le bassin horizontal ; mettez un coussin sous la hanche si elle ne touche pas le sol.
+    - Penchez-vous si vous le souhaitez et respirez. Changez de côté.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: hips-roll-open, form: open}
+easier: [seated-figure-four-stretch, supine-figure-four-stretch]
+harder: []
+animation:
+  file: pigeon-pose
+  seconds: 6.4
+  angles:
+    hip: [-35, -20]
+    shoulder: [40, 75]
+    elbow: [35, 120]
+    spine: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

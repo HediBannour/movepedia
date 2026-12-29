@@ -1,0 +1,53 @@
+id: mv-0892
+slug: overhead-cable-curl
+name: {en: Overhead Cable Curl, fr: Flexion des coudes à la poulie haute}
+aliases:
+  en: [High Cable Curl, Crucifix Curl]
+  fr: [Curl poulie haute, Curl crucifix]
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand between two high pulleys and hold a handle in each hand, arms out to the sides.
+    - Keep your upper arms still at shoulder height.
+    - Bend your elbows and bring your hands towards your head.
+    - Straighten slowly.
+  fr:
+    - Entre deux poulies hautes, une poignée dans chaque main, bras sur les côtés.
+    - Gardez le haut des bras immobile, à hauteur d'épaules.
+    - Pliez les coudes et amenez les mains vers la tête.
+    - Tendez lentement.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: elbows-drop, form: drop}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: overhead-cable-curl
+  seconds: 3.2
+  angles:
+    elbow: [15, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

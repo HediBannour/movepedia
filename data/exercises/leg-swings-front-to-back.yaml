@@ -1,0 +1,58 @@
+id: mv-0623
+slug: leg-swings-front-to-back
+name: {en: Leg Swings (Front to Back), fr: Balancement de jambe d'avant en arrière}
+aliases:
+  en: [Front-to-Back Leg Swings, Forward and Backward Leg Swings, Sagittal Leg Swings]
+  fr: []
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, warmup]
+practices: []
+equipment: [support]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg and hold on to a support.
+    - Swing the other leg forward and back, loosely.
+    - Start small and make it larger little by little.
+    - Keep your trunk tall. Change legs.
+  fr:
+    - Debout sur une jambe, tenez-vous à un appui.
+    - Balancez l'autre jambe d'avant en arrière, sans raideur.
+    - Commencez petit et augmentez peu à peu.
+    - Gardez le buste droit. Changez de jambe.
+breathing: calm
+cautions: [balance]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: swing-is-forced, form: tempo}
+easier: []
+harder: []
+animation:
+  file: leg-swings-front-to-back
+  seconds: 1.9
+  angles:
+    knee: [10, 40]
+    hip: [-25, 60]
+    ankle: [-10, 10]
+    elbow: [30, 45]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

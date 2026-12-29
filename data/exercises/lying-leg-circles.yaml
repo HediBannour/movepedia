@@ -1,0 +1,55 @@
+id: mv-0856
+slug: lying-leg-circles
+name: {en: Lying Leg Circles, fr: Cercles de jambes sur le dos}
+aliases:
+  en: [Leg Circles, Double Leg Circles]
+  fr: [Cercles des deux jambes]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your hands beside your hips and your legs raised.
+    - Draw a circle with both legs together.
+    - Keep your lower back on the mat.
+    - Make the circle smaller if you need to, and change direction.
+  fr:
+    - Sur le dos, mains à côté des hanches, jambes levées.
+    - Tracez un cercle avec les deux jambes jointes.
+    - Gardez le bas du dos au sol.
+    - Réduisez le cercle si besoin et changez de sens.
+breathing: rhythm
+cautions: [lowback]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [lying-scissor-kicks]
+harder: []
+animation:
+  file: lying-leg-circles
+  seconds: 2.6
+  angles:
+    hip: [25, 55]
+    hip_side: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

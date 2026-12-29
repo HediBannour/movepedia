@@ -1,0 +1,65 @@
+id: mv-0957
+slug: kettlebell-clean
+name: {en: Kettlebell Clean, fr: Épaulé au kettlebell}
+aliases:
+  en: [One-Arm Kettlebell Clean]
+  fr: [Clean kettlebell]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with the kettlebell a little in front of you and grip it with one hand.
+    - Swing it back between your legs.
+    - Drive your hips forward and keep your elbow close to your body.
+    - Turn your hand around the handle so that the bell settles softly on your forearm. Change arms after your set.
+  fr:
+    - Debout, kettlebell légèrement devant vous, saisissez-le d'une main.
+    - Balancez-le entre les jambes.
+    - Avancez vivement les hanches et gardez le coude près du corps.
+    - Tournez la main autour de la poignée pour qu'il se pose en douceur sur l'avant-bras. Changez de bras après la série.
+breathing: sharp
+cautions: [technique]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: load-drifts-away, form: far}
+  - {id: speed-without-control, form: tempo}
+  - {id: weight-crashes-on-the-forearm}
+  - {id: swinging-the-weight-with-the-arms}
+  - {id: squatting-instead-of-hinging}
+easier: [one-arm-kettlebell-swing]
+harder: [kettlebell-high-pull, kettlebell-jerk, double-kettlebell-clean]
+animation:
+  file: kettlebell-clean
+  seconds: 2.4
+  angles:
+    knee: [10, 40]
+    hip: [-5, 95]
+    ankle: [0, 15]
+    shoulder: [20, 60]
+    elbow: [5, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

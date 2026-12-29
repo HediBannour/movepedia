@@ -1,0 +1,63 @@
+id: mv-0021
+slug: dumbbell-overhead-squat
+name: {en: Dumbbell Overhead Squat, fr: Squat avec haltères bras tendus}
+aliases:
+  en: [DB Overhead Squat, Dumbbell OHS, Two-Dumbbell Overhead Squat]
+  fr: [Overhead squat]
+pattern: squat
+position: standing
+level: advanced
+goals: [strength, mobility]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the weights above your head with straight arms, feet shoulder-width apart.
+    - Squat down slowly and keep the weights above the middle of your feet.
+    - Go only as low as you can with straight arms and a flat back.
+    - Stand up and stay tight.
+  fr:
+    - Tenez les charges au-dessus de la tête, bras tendus, pieds à largeur d'épaules.
+    - Descendez lentement en gardant les charges au-dessus du milieu des pieds.
+    - N'allez pas plus bas que ce que permettent des bras tendus et un dos plat.
+    - Remontez en gardant le corps gainé.
+breathing: lower
+cautions: [overhead, squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+easier: [dumbbell-goblet-squat]
+harder: [barbell-overhead-squat]
+animation:
+  file: dumbbell-overhead-squat
+  seconds: 4.4
+  angles:
+    knee: [5, 120]
+    hip: [0, 95]
+    hip_side: [5, 20]
+    ankle: [5, 45]
+    shoulder: [150, 170]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

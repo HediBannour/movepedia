@@ -1,0 +1,63 @@
+id: mv-1565
+slug: dumbbell-burpee
+name: {en: Dumbbell Burpee, fr: Burpee avec haltères}
+aliases:
+  en: [DB Burpee, Weighted Burpee]
+  fr: [Burpee haltères]
+pattern: locomotion
+position: standing
+level: advanced
+goals: [conditioning, strength]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with a dumbbell in each hand, then squat down and put them on the floor, wrists straight.
+    - Jump or step your feet back into a push-up position, hands on the handles, and do a push-up.
+    - Bring your feet back under you, back flat.
+    - Stand up with the weights at your sides.
+  fr:
+    - Debout, un haltère dans chaque main, descendez en squat et posez-les au sol, poignets droits.
+    - Sautez ou reculez les pieds en position de pompe, mains sur les poignées, et faites une pompe.
+    - Ramenez les pieds sous vous, dos plat.
+    - Relevez-vous, haltères le long du corps.
+breathing: rhythm
+cautions: [impact, wrist]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: head-drops-forward, form: neck}
+  - {id: speed-without-control, form: tempo}
+easier: [burpee]
+harder: []
+animation:
+  file: dumbbell-burpee
+  seconds: 4.6
+  angles:
+    knee: [5, 155]
+    hip: [0, 170]
+    ankle: [-20, 60]
+    shoulder: [20, 75]
+    elbow: [15, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

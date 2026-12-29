@@ -1,0 +1,42 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // One Worker for everything: the pages are files, and only /api and /mcp run code.
+  "name": "movepedia",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-24",
+  "compatibility_flags": ["nodejs_compat"],
+  // One address only: accounts and passkeys belong to it.
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "movepedia.sillageresearch.com", "custom_domain": true }],
+  "assets": {
+    "directory": "../site/dist",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*", "/mcp"]
+  },
+  "d1_databases": [
+    // Not a secret. A copy of this site needs its own: see docs/DEPLOY.md.
+    { "binding": "DB", "database_name": "movepedia", "database_id": "1dd5b7fa-1eee-41e7-a5b3-4dce08fe0f55", "migrations_dir": "migrations" }
+  ],
+  // Used only when Groq is out of reach, and never past ASSISTANT_CLOUDFLARE_DAY requests a day: that stays inside the free allocation.
+  "ai": { "binding": "AI" },
+  "ratelimits": [
+    { "name": "PER_MINUTE", "namespace_id": "39201", "simple": { "limit": 60, "period": 60 } },
+    // What the pages send by themselves, each time with one row in the database.
+    { "name": "COUNTS", "namespace_id": "39202", "simple": { "limit": 10, "period": 60 } }
+  ],
+  "triggers": { "crons": ["17 3 * * *"] },
+  "vars": {
+    "ORIGIN": "https://movepedia.sillageresearch.com",
+    "GROQ_URL": "https://api.groq.com/openai/v1/chat/completions",
+    "GROQ_MODELS": "openai/gpt-oss-20b,openai/gpt-oss-120b",
+    // The free plan of Groq allows 100 requests a day for each model.
+    "ASSISTANT_GROQ_DAY": "90",
+    "ASSISTANT_CLOUDFLARE_DAY": "120"
+  },
+  // GROQ_API_KEY is a secret: `wrangler secret put GROQ_API_KEY`. Without it the assistant answers with rules.
+  // Addresses can hold the code that follows a feedback, so neither requests nor traces are recorded: only the lines that src/ writes on purpose.
+  "observability": { "enabled": true, "redact_query_string": true, "logs": { "enabled": true, "invocation_logs": false }, "traces": { "enabled": false } }
+}

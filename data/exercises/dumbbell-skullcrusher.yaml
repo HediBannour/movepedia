@@ -1,0 +1,54 @@
+id: mv-0226
+slug: dumbbell-skullcrusher
+name: {en: Dumbbell Skullcrusher, fr: Extension des bras allongé avec haltères}
+aliases:
+  en: [Dumbbell Skull Crusher, Lying Dumbbell Tricep Extension, Lying Dumbbell Triceps Extension, DB Skullcrusher]
+  fr: [Skullcrusher]
+pattern: elbow_extension
+position: supine
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench and hold a dumbbell in each hand above your shoulders, arms straight, palms facing each other.
+    - Keep your upper arms still and bend only your elbows.
+    - Lower the weight slowly towards the top of your head.
+    - Straighten your arms again.
+  fr:
+    - Allongez-vous sur le banc, un haltère dans chaque main au-dessus des épaules, bras tendus, paumes face à face.
+    - Gardez le haut des bras immobile et pliez seulement les coudes.
+    - Descendez lentement la charge vers le haut de la tête.
+    - Tendez de nouveau les bras.
+breathing: lower
+cautions: [elbow]
+mistakes:
+  - {id: elbows-spread-apart, form: wide}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: hips-come-off-the-bench, form: hips}
+easier: [cable-rope-overhead-tricep-extension]
+harder: [barbell-skullcrusher, rolling-dumbbell-triceps-extension]
+animation:
+  file: dumbbell-skullcrusher
+  seconds: 3.4
+  angles:
+    elbow: [10, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

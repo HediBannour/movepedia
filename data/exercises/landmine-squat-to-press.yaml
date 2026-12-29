@@ -1,0 +1,63 @@
+id: mv-0935
+slug: landmine-squat-to-press
+name: {en: Landmine Squat to Press, fr: Squat et poussée à la barre fixée au sol}
+aliases:
+  en: [Landmine Thruster]
+  fr: [Thruster landmine]
+pattern: squat
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [landmine]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the end of the bar with both hands against your chest.
+    - Squat down, heels on the floor.
+    - Stand up fast and push the bar up and forward.
+    - Bring it back to your chest as you go down again.
+  fr:
+    - Tenez l'extrémité de la barre à deux mains contre la poitrine.
+    - Descendez en squat, talons au sol.
+    - Remontez vite et poussez la barre vers le haut et l'avant.
+    - Ramenez-la à la poitrine en redescendant.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: speed-without-control, form: tempo}
+  - {id: elbows-flare-out}
+  - {id: heels-come-off-the-floor}
+easier: []
+harder: []
+animation:
+  file: landmine-squat-to-press
+  seconds: 4.4
+  angles:
+    knee: [10, 120]
+    hip: [20, 90]
+    hip_side: [10, 25]
+    ankle: [0, 45]
+    shoulder: [25, 115]
+    elbow: [5, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

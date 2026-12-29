@@ -1,0 +1,58 @@
+id: mv-1036
+slug: ring-push-up
+name: {en: Ring Push-Up, fr: Pompe aux anneaux}
+aliases:
+  en: [Gymnastic Ring Push-Up]
+  fr: [Pompe sur anneaux]
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength]
+practices: [calisthenics]
+equipment: [rings]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the rings just above the floor and take a push-up position on them.
+    - Lower your chest between the rings.
+    - Keep the straps still.
+    - Push up and bring the rings close together.
+  fr:
+    - Réglez les anneaux juste au-dessus du sol et placez-vous en position de pompe.
+    - Descendez la poitrine entre les anneaux.
+    - Gardez les sangles immobiles.
+    - Repoussez en rapprochant les anneaux.
+breathing: lower
+cautions: [anchor]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+  - {id: elbows-flare-out}
+  - {id: shoulders-sink-to-the-ears}
+easier: [push-up]
+harder: []
+animation:
+  file: ring-push-up
+  seconds: 3
+  angles:
+    ankle: [5, 20]
+    elbow: [15, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

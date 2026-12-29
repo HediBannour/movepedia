@@ -1,0 +1,64 @@
+id: mv-0668
+slug: rowing-sprint
+name: {en: Rowing Sprint, fr: Sprint au rameur}
+aliases:
+  en: [Erg Sprint, Sprint Row, All-Out Row, Max Effort Row]
+  fr: []
+pattern: locomotion
+position: seated
+level: intermediate
+goals: [conditioning, endurance]
+practices: []
+equipment: [rower]
+muscles:
+  - {id: quads, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Strap in your feet and hold the handle, arms straight, back flat. Short, very hard pieces with full recovery; keep the same technique.
+    - Push with your legs first.
+    - Then lean back slightly and pull the handle to your lower ribs.
+    - "Return in the reverse order: arms, trunk, legs."
+  fr:
+    - Attachez les pieds et tenez la poignée, bras tendus, dos plat. Efforts courts et très durs, récupération complète, même technique.
+    - Poussez d'abord avec les jambes.
+    - Inclinez-vous ensuite légèrement et tirez la poignée vers le bas des côtes.
+    - "Revenez dans l'ordre inverse : bras, buste, jambes."
+breathing: rhythm
+cautions: [cardio, back]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: leaning-too-far-back, form: over}
+easier: [rowing-intervals]
+harder: []
+animation:
+  file: rowing-sprint
+  seconds: 1.7
+  angles:
+    knee: [40, 130]
+    hip: [75, 155]
+    ankle: [-10, 55]
+    shoulder: [25, 120]
+    elbow: [5, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

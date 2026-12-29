@@ -1,0 +1,60 @@
+id: mv-1628
+slug: half-kneeling-side-reach-stretch
+name: {en: Half-Kneeling Side Reach Stretch, fr: "Étirement de la hanche et du flanc, un genou au sol"}
+aliases:
+  en: [Half-Kneeling Hip Flexor Side Reach, Kneeling Hip Flexor and Lat Stretch]
+  fr: [Étirement du psoas avec inclinaison]
+pattern: stretch
+position: kneeling
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: lats, role: primary}
+  - {id: obliques, role: primary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Kneel on one knee with the other foot flat in front of you.
+    - Tighten the glute of the back leg and move your hips slightly forward.
+    - Raise the arm on the kneeling side and lean towards the front leg.
+    - Keep your ribs down and breathe. Change sides.
+  fr:
+    - Un genou au sol, l'autre pied à plat devant vous.
+    - Contractez le fessier de la jambe arrière et avancez un peu les hanches.
+    - Levez le bras du côté du genou au sol et inclinez-vous vers la jambe avant.
+    - Gardez les côtes basses et respirez. Changez de côté.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: hips-push-out-to-the-side, form: hips}
+easier: []
+harder: []
+animation:
+  file: half-kneeling-side-reach-stretch
+  seconds: 6.4
+  angles:
+    knee: [100, 120]
+    hip: [-20, 0]
+    ankle: [5, 25]
+    shoulder: [15, 170]
+    elbow: [10, 35]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

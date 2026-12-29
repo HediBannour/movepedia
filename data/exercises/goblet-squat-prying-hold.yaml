@@ -1,0 +1,55 @@
+id: mv-0019
+slug: goblet-squat-prying-hold
+name: {en: Goblet Squat Prying Hold, fr: "Squat gobelet tenu, ouverture des hanches"}
+aliases:
+  en: [Kettlebell Goblet Squat Hold with Hip Pry, Kettlebell Hip-Opener Squat Hold, Goblet Squat Pry Hold]
+  fr: []
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, warmup]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hold a kettlebell by its sides against your chest and sink into a deep squat with your heels on the floor.
+    - Place your elbows against the inside of your knees and stay at the bottom.
+    - Rock gently from side to side and let your hips open. Keep your chest up.
+  fr:
+    - Tenez un kettlebell par les côtés, contre la poitrine, et descendez en squat profond, talons au sol.
+    - Placez les coudes contre l'intérieur des genoux et restez en bas.
+    - Balancez-vous doucement d'un côté à l'autre pour ouvrir les hanches. Gardez la poitrine relevée.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+easier: []
+harder: []
+animation:
+  file: goblet-squat-prying-hold
+  seconds: 4
+  angles:
+    ankle: [10, 25]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

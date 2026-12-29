@@ -1,0 +1,55 @@
+id: mv-0799
+slug: handstand
+name: {en: Handstand, fr: Équilibre sur les mains}
+aliases:
+  en: [Free Handstand, Adho Mukha Vrksasana]
+  fr: [Poirier sur les mains, ATR]
+pattern: balance
+position: support
+level: advanced
+goals: [balance, strength]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: forearms, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Place your hands shoulder-width apart, fingers spread.
+    - Kick up until your hips are above your hands.
+    - Push the floor away, squeeze your legs together and keep your ribs in.
+    - Balance with your fingers. Learn it at a wall first.
+  fr:
+    - Posez les mains à largeur d'épaules, doigts écartés.
+    - Montez jusqu'à avoir les hanches au-dessus des mains.
+    - Repoussez le sol, serrez les jambes et rentrez les côtes.
+    - Équilibrez-vous avec les doigts. Apprenez d'abord contre un mur.
+breathing: hold
+cautions: [hard, wrist]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: shoulders-sink, form: sink}
+  - {id: elbows-bend, form: bent}
+easier: [handstand-with-heels-on-the-wall, forearm-stand]
+harder: [handstand-walk]
+animation:
+  file: handstand
+  seconds: 3.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

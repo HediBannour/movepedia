@@ -1,0 +1,63 @@
+id: mv-1522
+slug: drop-snatch
+name: {en: Drop Snatch, fr: Chute d'arraché sans élan}
+aliases:
+  en: [Pressing Drop Snatch, No-Dip Snatch Balance]
+  fr: [Drop snatch]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, coordination]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the bar on your upper back with a wide grip.
+    - "Stand tall and do not dip: the bar is not pushed up first."
+    - Drop fast into a squat and punch your arms straight under the bar.
+    - Find your balance, then stand up.
+  fr:
+    - Tenez la barre sur le haut du dos, prise large.
+    - "Tenez-vous droit, sans fléchir : la barre n'est pas poussée avant."
+    - Descendez vite en squat et tendez vivement les bras sous la barre.
+    - Trouvez l'équilibre, puis relevez-vous.
+breathing: brace
+cautions: [technique, overhead]
+mistakes:
+  - {id: arms-do-not-lock-out, form: soft}
+  - {id: weight-drifts-forward, form: forward}
+  - {id: speed-without-control, form: tempo}
+easier: [snatch-balance]
+harder: []
+animation:
+  file: drop-snatch
+  seconds: 4.3
+  angles:
+    knee: [5, 135]
+    hip: [-5, 95]
+    hip_side: [5, 20]
+    ankle: [10, 55]
+    shoulder: [30, 145]
+    elbow: [5, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

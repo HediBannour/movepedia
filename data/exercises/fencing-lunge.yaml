@@ -1,0 +1,62 @@
+id: mv-1324
+slug: fencing-lunge
+name: {en: Fencing Lunge, fr: Fente d'escrime}
+aliases:
+  en: [Lunge in Fencing, Epee Lunge, Foil Lunge]
+  fr: [Se fendre (escrime)]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [power, coordination, mobility]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - "Stand on guard: feet at a right angle, knees bent, weapon arm half bent in front of you. An empty hand is enough to practise."
+    - Straighten the arm first, towards the target.
+    - Throw the front foot forward while the back leg pushes and straightens.
+    - Land heel first, knee above the foot, then push back on guard.
+  fr:
+    - "En garde : pieds à angle droit, genoux pliés, bras armé à moitié plié devant vous. Une main vide suffit pour s'exercer."
+    - Tendez d'abord le bras vers la cible.
+    - Lancez le pied avant pendant que la jambe arrière pousse et se tend.
+    - Posez le talon en premier, genou au-dessus du pied, puis repoussez pour revenir en garde.
+breathing: sharp
+cautions: [knee]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-leg-stays-bent, form: bent}
+easier: []
+harder: []
+animation:
+  file: fencing-lunge
+  seconds: 3
+  angles:
+    knee: [25, 85]
+    hip: [30, 85]
+    hip_side: [35, 70]
+    ankle: [-25, 25]
+    shoulder: [25, 115]
+    elbow: [15, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

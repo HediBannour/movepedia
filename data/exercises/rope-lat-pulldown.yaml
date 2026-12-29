@@ -1,0 +1,57 @@
+id: mv-1978
+slug: rope-lat-pulldown
+name: {en: Rope Lat Pulldown, fr: Tirage vertical à la corde}
+aliases:
+  en: [Rope Pulldown for Lats, Lat Pulldown with Rope]
+  fr: []
+pattern: vertical_pull
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your thighs under the pads and hold one end of the rope in each hand, arms straight.
+    - Lean back very slightly, chest up.
+    - Pull down to the top of your chest and separate your hands at the end, elbows towards your sides.
+    - Let the handle rise slowly until your arms are straight.
+  fr:
+    - Asseyez-vous, cuisses calées, et tenez un bout de la corde dans chaque main, bras tendus.
+    - Inclinez-vous à peine en arrière, poitrine haute.
+    - Tirez vers le haut de la poitrine et écartez les mains à la fin, coudes vers les côtés.
+    - Laissez remonter lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: leaning-far-back, form: swing}
+  - {id: hands-stop-too-high, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: rope-lat-pulldown
+  seconds: 3.4
+  angles:
+    hip: [70, 85]
+    shoulder: [25, 160]
+    elbow: [15, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-0694
+slug: warrior-i
+name: {en: Warrior I, fr: Guerrier I}
+aliases:
+  en: [Virabhadrasana I]
+  fr: [Virabhadrasana I]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: front_delts, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Step one foot far back and turn it out slightly, heel down.
+    - Bend the front knee above the ankle.
+    - Turn your chest to the front and raise your arms.
+    - Hold and breathe, then change sides.
+  fr:
+    - Reculez loin un pied, légèrement ouvert, talon au sol.
+    - Pliez le genou avant au-dessus de la cheville.
+    - Tournez la poitrine vers l'avant et levez les bras.
+    - Tenez en respirant, puis changez de côté.
+breathing: hold
+cautions: [knee]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: lower-back-arches, form: arch}
+easier: []
+harder: [warrior-iii]
+animation:
+  file: warrior-i
+  seconds: 6.4
+  angles:
+    knee: [35, 80]
+    hip: [55, 80]
+    ankle: [-20, 0]
+    shoulder: [15, 170]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

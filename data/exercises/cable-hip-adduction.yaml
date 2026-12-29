@@ -1,0 +1,53 @@
+id: mv-1113
+slug: cable-hip-adduction
+name: {en: Cable Hip Adduction, fr: Adduction de hanche à la poulie}
+aliases:
+  en: [Standing Cable Adduction, Cable Inner Thigh Pull]
+  fr: [Rapprochement de jambe à la poulie]
+pattern: hip_adduction
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: adductors, role: primary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand sideways to the low pulley with the cuff on the ankle closest to it.
+    - Hold a support and let the leg move out.
+    - Pull it in and slightly across the other leg.
+    - Go back slowly. Change legs after your set.
+  fr:
+    - De profil par rapport à la poulie basse, la sangle à la cheville la plus proche.
+    - Tenez-vous et laissez la jambe s'écarter.
+    - Ramenez-la jusqu'à croiser légèrement l'autre jambe.
+    - Revenez lentement. Changez de jambe après la série.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: body-leans-to-the-side, form: swing}
+  - {id: leg-lifts-only-a-little, form: half}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: hips-turn-with-the-leg}
+easier: []
+harder: []
+animation:
+  file: cable-hip-adduction
+  seconds: 3
+  angles:
+    hip_side: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

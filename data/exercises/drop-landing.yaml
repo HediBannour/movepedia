@@ -1,0 +1,60 @@
+id: mv-1548
+slug: drop-landing
+name: {en: Drop Landing, fr: Réception amortie depuis une caisse}
+aliases:
+  en: [Depth Drop, Altitude Landing, Drop and Stick]
+  fr: [Drop landing]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: []
+equipment: [box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand on a low box.
+    - Step off, without jumping.
+    - Land on both feet at once, bend your hips and knees and stop without a sound.
+    - Hold for two seconds, knees in line with your toes, then stand up.
+  fr:
+    - Debout sur une caisse basse.
+    - Descendez d'un pas, sans sauter.
+    - Posez les deux pieds en même temps, pliez hanches et genoux et arrêtez-vous sans bruit.
+    - Tenez deux secondes, genoux dans l'axe des orteils, puis redressez-vous.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: []
+harder: [depth-jump]
+animation:
+  file: drop-landing
+  seconds: 4.4
+  angles:
+    knee: [5, 120]
+    hip: [-5, 90]
+    hip_side: [5, 20]
+    ankle: [-45, 55]
+    shoulder: [10, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

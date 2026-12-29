@@ -1,0 +1,58 @@
+id: mv-0558
+slug: suspension-y-raise
+name: {en: Suspension Y Raise, fr: Élévation en Y aux sangles}
+aliases:
+  en: [Suspension Strap Y Raise, Suspension Y-Deltoid Fly, Suspended Y Raise]
+  fr: []
+pattern: rear_delt
+position: standing
+level: beginner
+goals: [posture, muscle]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: traps, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the handles and lean back with straight arms and a straight body.
+    - Pull your shoulder blades together.
+    - Lift your straight arms up and out, like a Y, as your body comes up.
+    - Return slowly.
+  fr:
+    - Tenez les poignées et penchez-vous en arrière, bras tendus et corps droit.
+    - Serrez les omoplates.
+    - Montez les bras tendus en les écartant, comme un Y, pendant que le corps remonte.
+    - Revenez lentement.
+breathing: lift
+cautions: [strap]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-shoulders, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: [cable-y-raise]
+animation:
+  file: suspension-y-raise
+  seconds: 3.2
+  angles:
+    shoulder: [90, 140]
+    elbow: [15, 80]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

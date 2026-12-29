@@ -1,0 +1,52 @@
+id: mv-0896
+slug: standing-barbell-overhead-triceps-extension
+name: {en: Standing Barbell Overhead Triceps Extension, fr: Extension des triceps debout avec une barre}
+aliases:
+  en: [French Press, Standing French Press, Barbell Overhead Extension]
+  fr: [French press debout, Barre au front debout]
+pattern: elbow_extension
+position: standing
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with one foot forward and hold a light barbell above your head, hands close.
+    - Bend your elbows and lower the bar behind your head.
+    - Keep your elbows pointing up and your ribs down.
+    - Straighten your arms.
+  fr:
+    - Debout, un pied devant, tenez une barre légère au-dessus de la tête, mains serrées.
+    - Pliez les coudes et descendez la barre derrière la tête.
+    - Gardez les coudes vers le haut et les côtes basses.
+    - Tendez les bras.
+breathing: lift
+cautions: [head, elbow]
+mistakes:
+  - {id: elbows-spread-apart, form: flare}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [barbell-skullcrusher]
+harder: []
+animation:
+  file: standing-barbell-overhead-triceps-extension
+  seconds: 3.2
+  angles:
+    elbow: [10, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

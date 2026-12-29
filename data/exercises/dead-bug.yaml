@@ -1,0 +1,58 @@
+id: mv-0478
+slug: dead-bug
+name: {en: Dead Bug, fr: "Gainage sur le dos, bras et jambes opposés"}
+aliases:
+  en: [Dead Bugs, Supine Dead Bug, Unweighted Dead Bug]
+  fr: [Dead bug]
+pattern: trunk_stability
+position: supine
+level: beginner
+goals: [strength, posture, warmup]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: front_delts, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your back, arms pointing up, knees above your hips.
+    - Press your lower back gently into the floor.
+    - Lower one arm and the opposite leg slowly towards the floor.
+    - Return and change sides. Your back does not move.
+  fr:
+    - Allongez-vous sur le dos, bras vers le plafond, genoux au-dessus des hanches.
+    - Appuyez doucement le bas du dos au sol.
+    - Descendez lentement un bras et la jambe opposée vers le sol.
+    - Revenez et changez de côté. Le dos ne bouge pas.
+breathing: lower
+cautions: [comfort]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [dead-bug-heel-taps, pilates-toe-taps]
+harder: [dead-bug-weighted, pilates-hundred, stability-ball-dead-bug]
+animation:
+  file: dead-bug
+  seconds: 5.6
+  angles:
+    knee: [10, 90]
+    hip: [15, 95]
+    shoulder: [90, 170]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

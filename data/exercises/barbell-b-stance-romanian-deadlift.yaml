@@ -1,0 +1,60 @@
+id: mv-1769
+slug: barbell-b-stance-romanian-deadlift
+name: {en: Barbell B-Stance Romanian Deadlift, fr: "Soulevé de terre roumain à la barre, appui décalé"}
+aliases:
+  en: [Barbell Kickstand Romanian Deadlift, Barbell B-Stance RDL, Staggered-Stance Barbell RDL]
+  fr: []
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your weight on one leg and the toes of the other foot resting just behind you, like a kickstand. Hold the barbell in front of your thighs, palms facing you.
+    - Push your hips back with a flat back.
+    - Lower the weight along the front leg until the thigh stretches.
+    - Push the front foot into the floor and stand up. Change sides.
+  fr:
+    - Debout, le poids sur une jambe, la pointe de l'autre pied posée juste derrière, comme une béquille. Tenez la barre devant les cuisses, paumes vers vous.
+    - Reculez les hanches, dos plat.
+    - Descendez la charge le long de la jambe avant jusqu'à l'étirement.
+    - Poussez sur le pied avant et redressez-vous. Changez de côté.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: []
+animation:
+  file: barbell-b-stance-romanian-deadlift
+  seconds: 4
+  angles:
+    knee: [15, 50]
+    hip: [5, 105]
+    shoulder: [20, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

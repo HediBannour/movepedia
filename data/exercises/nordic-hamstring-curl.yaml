@@ -1,0 +1,68 @@
+id: mv-0090
+slug: nordic-hamstring-curl
+name: {en: Nordic Hamstring Curl, fr: Flexion nordique}
+aliases:
+  en: [Nordic Curl, Nordic Hamstring Raise, Russian Leg Curl]
+  fr: [Nordic curl]
+pattern: knee_flexion
+position: kneeling
+level: advanced
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: lower_back, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel on a soft mat with your ankles held firmly.
+    - Keep a straight line from your knees to your head.
+    - Lean forward very slowly and slow yourself down with the back of your thighs.
+    - Catch yourself with your hands, then push back up.
+  fr:
+    - À genoux sur un tapis souple, chevilles solidement maintenues.
+    - Gardez une ligne droite des genoux à la tête.
+    - Penchez-vous très lentement vers l'avant en freinant avec l'arrière des cuisses.
+    - Rattrapez-vous avec les mains, puis remontez.
+breathing: lower
+cautions: [hard]
+mistakes:
+  - {id: hips-bend, form: hips}
+  - {id: stopping-too-early, form: half}
+easier: [eccentric-nordic-assisted, glute-ham-raise]
+harder: []
+animation:
+  file: nordic-hamstring-curl
+  seconds: 4.6
+  angles:
+    knee: [25, 90]
+    shoulder: [25, 75]
+    elbow: [80, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1136/bjsports-2018-100045
+    authors: van Dyk et al.
+    title: "Including the Nordic hamstring exercise in injury prevention programmes halves the rate of hamstring injuries: a systematic review and meta-analysis of 8459 athletes"
+    year: 2019
+    read: abstract
+    claim:
+      en: Across several sports, training programmes that include this exercise go with about half as many hamstring injuries.
+      fr: Dans plusieurs sports, les programmes qui contiennent cet exercice vont avec environ deux fois moins de blessures aux ischio-jambiers.
+    passage: The NHE essentially halves the rate of hamstring injuries across multiple sports in different athletes.
+    level: meta-analysis
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-1957
+slug: alternating-kettlebell-row
+name: {en: Alternating Kettlebell Row, fr: Tirage buste penché alterné avec kettlebells}
+aliases:
+  en: [Alternating KB Row, Alternating Bent-Over Kettlebell Row]
+  fr: [Rowing kettlebell alterné]
+pattern: horizontal_pull
+position: standing
+level: beginner
+goals: [strength, muscle, balance]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Bend forward from the hips with a flat back and slightly bent knees. Hold a kettlebell in each hand at your sides.
+    - Let your arms hang straight.
+    - Pull one weight towards your belly while the other arm stays straight.
+    - Lower slowly, then change arms. Your trunk does not turn.
+  fr:
+    - Penchez-vous à partir des hanches, dos plat, genoux légèrement pliés. Tenez un kettlebell dans chaque main, le long du corps.
+    - Laissez pendre les bras tendus.
+    - Tirez une charge vers le ventre pendant que l'autre bras reste tendu.
+    - Redescendez lentement, puis changez de bras. Le buste ne tourne pas.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: body-jerks-up, form: swing}
+  - {id: elbows-stop-too-early, form: half}
+easier: []
+harder: []
+animation:
+  file: alternating-kettlebell-row
+  seconds: 5.2
+  angles:
+    shoulder: [40, 65]
+    elbow: [15, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

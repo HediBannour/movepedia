@@ -1,0 +1,58 @@
+id: mv-1571
+slug: kneeling-medicine-ball-slam
+name: {en: Kneeling Medicine Ball Slam, fr: Lancer de ballon au sol à genoux}
+aliases:
+  en: [Tall-Kneeling Slam, Kneeling Ball Slam]
+  fr: [Slam à genoux]
+pattern: trunk_flexion
+position: kneeling
+level: beginner
+goals: [power, conditioning]
+practices: []
+equipment: [medicine_ball, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: lats, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Use a ball that does not bounce.
+    - Kneel with your trunk upright and raise the ball overhead.
+    - Throw it hard to the floor in front of you while you curl your trunk.
+    - Pick it up with a straight back and start again.
+  fr:
+    - Prenez un ballon qui ne rebondit pas.
+    - À genoux, buste droit, levez le ballon au-dessus de la tête.
+    - Jetez-le fort au sol devant vous en enroulant le buste.
+    - Ramassez-le, dos droit, et recommencez.
+breathing: sharp
+cautions: [back, space]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: kneeling-medicine-ball-slam
+  seconds: 2.6
+  angles:
+    knee: [115, 155]
+    hip: [-10, 95]
+    shoulder: [65, 145]
+    elbow: [30, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,63 @@
+id: mv-1103
+slug: rucking
+name: {en: Rucking, fr: Marche avec sac chargé}
+aliases:
+  en: [Weighted Walk, Backpack Walk]
+  fr: [Marche lestée]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [endurance, strength, daily]
+practices: []
+equipment: [backpack]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Pack a light load high and close to your back.
+    - Tighten the straps so that the bag does not move.
+    - Walk tall with short steps.
+    - Add weight or distance, never both at once.
+  fr:
+    - Placez une charge légère en haut du sac, près du dos.
+    - Serrez les bretelles pour que le sac ne bouge pas.
+    - Marchez droit, à petits pas.
+    - Ajoutez du poids ou de la distance, jamais les deux à la fois.
+breathing: rhythm
+cautions: [back]
+mistakes:
+  - {id: torso-leans-too-far-forward, form: forward}
+  - {id: head-drops-forward, form: head}
+  - {id: steps-are-too-long, form: long}
+  - {id: upper-back-slouches}
+easier: [nordic-walking]
+harder: []
+animation:
+  file: rucking
+  seconds: 1.1
+  angles:
+    knee: [5, 85]
+    hip: [5, 50]
+    ankle: [-5, 25]
+    shoulder: [10, 30]
+    elbow: [20, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

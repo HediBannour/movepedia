@@ -1,0 +1,56 @@
+id: mv-0964
+slug: kettlebell-around-the-body-pass
+name: {en: Kettlebell Around-the-Body Pass, fr: Tour du corps au kettlebell}
+aliases:
+  en: [Kettlebell Slingshot, Around the World Pass]
+  fr: [Passage autour du corps]
+pattern: rotation
+position: standing
+level: beginner
+goals: [coordination, warmup]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: core, role: primary}
+  - {id: forearms, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall and hold a kettlebell in front of you.
+    - Pass it around your waist from one hand to the other.
+    - Keep your hips and shoulders still.
+    - Do a few turns, then change direction.
+  fr:
+    - Debout, bien droit, tenez un kettlebell devant vous.
+    - Faites-le passer autour de la taille, d'une main à l'autre.
+    - Gardez les hanches et les épaules immobiles.
+    - Faites quelques tours, puis changez de sens.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: sway}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: kettlebell-around-the-body-pass
+  seconds: 2.8
+  angles:
+    shoulder: [25, 55]
+    elbow: [20, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,54 @@
+id: mv-1833
+slug: bench-press-with-bands
+name: {en: Bench Press with Bands, fr: Développé couché avec élastiques}
+aliases:
+  en: [Banded Bench Press, Bench Press Against Bands]
+  fr: [Bench press avec élastiques]
+pattern: horizontal_push
+position: supine
+level: intermediate
+goals: [strength, power]
+practices: []
+equipment: [barbell, bench, rack, band]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench with your eyes under the bar, feet flat, shoulder blades pulled together. Hold the barbell with your palms facing your feet. Bands run from the floor over both ends of the bar and pull harder as you push.
+    - Lift the bar out and bring it above your shoulders, arms straight.
+    - Lower it slowly to the middle of your chest, elbows at about 45 to 70 degrees from your sides.
+    - Push it back up until your arms are straight.
+  fr:
+    - Allongez-vous sur le banc, yeux sous la barre, pieds à plat, omoplates serrées. Tenez la barre paumes tournées vers les pieds. Des élastiques relient le sol aux deux bouts de la barre et tirent plus fort quand vous poussez.
+    - Décrochez la barre et amenez-la au-dessus des épaules, bras tendus.
+    - Descendez-la lentement au milieu de la poitrine, coudes écartés du corps d'environ 45 à 70 degrés.
+    - Repoussez-la jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench, band]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: [barbell-bench-press]
+harder: []
+animation:
+  file: bench-press-with-bands
+  seconds: 3.6
+  angles:
+    shoulder: [55, 90]
+    elbow: [10, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

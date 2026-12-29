@@ -1,0 +1,55 @@
+id: mv-0732
+slug: side-plank-pose
+name: {en: Side Plank Pose, fr: Planche latérale de yoga}
+aliases:
+  en: [Vasisthasana]
+  fr: [Vasisthasana]
+pattern: lateral_trunk
+position: support
+level: intermediate
+goals: [strength, balance]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Start in a plank on your hands.
+    - Turn onto one hand and the outside of one foot, feet stacked.
+    - Lift your hips and raise the upper arm.
+    - Keep your body in one line and breathe. Change sides.
+  fr:
+    - Partez en planche sur les mains.
+    - Tournez-vous sur une main et le bord extérieur d'un pied, pieds empilés.
+    - Montez les hanches et levez le bras du dessus.
+    - Gardez le corps aligné et respirez. Changez de côté.
+breathing: hold
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: chest-rolls-forward, form: roll}
+easier: [elbow-side-plank]
+harder: []
+animation:
+  file: side-plank-pose
+  seconds: 6.4
+  angles:
+    shoulder: [5, 115]
+    elbow: [5, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,55 @@
+id: mv-1162
+slug: toe-squat-stretch
+name: {en: Kneeling Toe Stretch, fr: Étirement de la plante des pieds à genoux}
+aliases:
+  en: [Toe Squat, Broken Toe Pose]
+  fr: [Étirement des orteils]
+pattern: stretch
+position: kneeling
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: calves, role: primary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel with your toes tucked under.
+    - Sit back slowly until the soles of your feet stretch.
+    - Take some weight on your hands if it is too strong.
+    - Come out gently and shake your feet.
+  fr:
+    - À genoux, orteils retournés vers l'avant.
+    - Asseyez-vous lentement jusqu'à étirer la plante des pieds.
+    - Reprenez du poids sur les mains si c'est trop fort.
+    - Sortez en douceur et secouez les pieds.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: not-far-enough-hips, form: half}
+  - {id: bouncing}
+  - {id: holding-the-breath}
+easier: []
+harder: []
+animation:
+  file: toe-squat-stretch
+  seconds: 6.4
+  angles:
+    knee: [135, 160]
+    hip: [30, 50]
+    elbow: [40, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

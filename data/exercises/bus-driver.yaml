@@ -1,0 +1,56 @@
+id: mv-1903
+slug: bus-driver
+name: {en: Bus Driver, fr: "Le volant, avec un disque"}
+aliases:
+  en: [Plate Steering Wheel, Bus Drivers, Plate Bus Driver]
+  fr: [Conducteur de bus]
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle, endurance]
+practices: []
+equipment: [plate]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall, belly tight. Hold a weight plate by its sides in front of you at shoulder height.
+    - Keep your arms almost straight.
+    - Turn the plate to one side like a steering wheel, then to the other.
+    - Keep it at shoulder height all the time and do not lean back.
+  fr:
+    - Debout, ventre serré. Tenez un disque par les côtés devant vous, à hauteur d'épaules.
+    - Gardez les bras presque tendus.
+    - Tournez le disque d'un côté comme un volant, puis de l'autre.
+    - Gardez-le à hauteur d'épaules tout du long, sans vous pencher en arrière.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: arms-sink, form: drop}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: bus-driver
+  seconds: 3.6
+  angles:
+    shoulder: [70, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

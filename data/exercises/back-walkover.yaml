@@ -1,0 +1,63 @@
+id: mv-1421
+slug: back-walkover
+name: {en: Back Walkover, fr: Souplesse arrière}
+aliases:
+  en: [Backward Walkover, Gymnastics Back Walkover]
+  fr: [Souplesse arrière en gymnastique]
+pattern: balance
+position: standing
+level: advanced
+goals: [mobility, coordination, balance]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with one foot slightly in front, arms up beside your ears.
+    - Look at your hands, push your hips forward and arch back until your hands reach the floor.
+    - Swing the front leg over, then the other, arms straight and legs wide apart.
+    - Bring your feet down one after the other and stand up, arms still beside your ears.
+  fr:
+    - Debout, un pied légèrement devant, bras levés près des oreilles.
+    - Regardez vos mains, poussez le bassin vers l'avant et cambrez-vous jusqu'à poser les mains au sol derrière vous.
+    - Passez la jambe avant, puis l'autre, bras tendus et jambes bien écartées.
+    - Reposez les pieds l'un après l'autre et relevez-vous, bras toujours près des oreilles.
+breathing: rhythm
+cautions: [acrobatic, spine]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: hips-stay-behind-the-hands, form: low}
+  - {id: elbows-bend, form: collapse}
+easier: []
+harder: []
+animation:
+  file: back-walkover
+  seconds: 4.6
+  angles:
+    knee: [5, 75]
+    hip: [-95, 65]
+    ankle: [-45, 40]
+    shoulder: [125, 180]
+    elbow: [5, 75]
+    spine: [0, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

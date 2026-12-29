@@ -1,0 +1,61 @@
+id: mv-1147
+slug: sled-row
+name: {en: Sled Row, fr: Tirage du traîneau}
+aliases:
+  en: [Sled Pull Row, Standing Sled Rope Row]
+  fr: [Tirage horizontal du traîneau]
+pattern: horizontal_pull
+position: standing
+level: intermediate
+goals: [strength, conditioning]
+practices: []
+equipment: [sled]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Face the sled with a strap in each hand and bend your knees.
+    - Pull your elbows back fast so that the sled slides to you.
+    - Step back until your arms are straight again.
+    - Repeat without rounding your back.
+  fr:
+    - Face au traîneau, une sangle dans chaque main, genoux pliés.
+    - Tirez vite les coudes en arrière pour faire glisser le traîneau.
+    - Reculez jusqu'à retendre les bras.
+    - Recommencez sans arrondir le dos.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: legs-stay-too-straight, form: stand}
+  - {id: elbows-stop-too-early, form: half}
+  - {id: leaning-back-to-pull}
+easier: []
+harder: []
+animation:
+  file: sled-row
+  seconds: 2
+  angles:
+    hip: [55, 90]
+    shoulder: [20, 90]
+    elbow: [20, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

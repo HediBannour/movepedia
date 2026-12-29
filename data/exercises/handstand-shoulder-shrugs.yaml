@@ -1,0 +1,53 @@
+id: mv-0803
+slug: handstand-shoulder-shrugs
+name: {en: Handstand Shoulder Shrugs, fr: Haussements d'épaules en équilibre}
+aliases:
+  en: [Handstand Shrugs]
+  fr: [Shrugs en ATR]
+pattern: shrug
+position: support
+level: intermediate
+goals: [strength]
+practices: [calisthenics]
+equipment: [mat, wall]
+muscles:
+  - {id: traps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a handstand against a wall with straight arms.
+    - Let your body sink a little between your shoulders.
+    - Push the floor away until your shoulders touch your ears.
+    - Keep your elbows locked throughout.
+  fr:
+    - Tenez un équilibre contre un mur, bras tendus.
+    - Laissez le corps descendre un peu entre les épaules.
+    - Repoussez le sol jusqu'à amener les épaules aux oreilles.
+    - Gardez les coudes tendus tout du long.
+breathing: lift
+cautions: [wrist]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: rushing-the-reps, form: tempo}
+easier: [chest-to-wall-handstand]
+harder: [wall-handstand-push-up]
+animation:
+  file: handstand-shoulder-shrugs
+  seconds: 2.8
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

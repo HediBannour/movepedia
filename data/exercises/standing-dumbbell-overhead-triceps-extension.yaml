@@ -1,0 +1,52 @@
+id: mv-1937
+slug: standing-dumbbell-overhead-triceps-extension
+name: {en: Standing Dumbbell Overhead Triceps Extension, fr: "Extension des bras debout, haltère à deux mains"}
+aliases:
+  en: [Tricep Extension, Triceps Extension, Standing Two-Hand Dumbbell Extension, Standing DB Overhead Tricep Extension]
+  fr: [Extension nuque debout]
+pattern: elbow_extension
+position: standing
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your belly tight and hold one dumbbell above your head with both hands, elbows pointing up.
+    - Keep your upper arms still.
+    - Lower the weight slowly behind your head.
+    - Straighten your arms again without arching your back.
+  fr:
+    - Debout, ventre serré, tenez un haltère au-dessus de la tête à deux mains, coudes vers le haut.
+    - Gardez le haut des bras immobile.
+    - Descendez lentement la charge derrière la tête.
+    - Tendez de nouveau les bras sans creuser le dos.
+breathing: lift
+cautions: [elbow, overhead]
+mistakes:
+  - {id: elbows-spread-apart, form: wide}
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-do-not-straighten, form: half}
+easier: []
+harder: []
+animation:
+  file: standing-dumbbell-overhead-triceps-extension
+  seconds: 3.2
+  angles:
+    elbow: [20, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

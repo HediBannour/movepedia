@@ -1,0 +1,59 @@
+id: mv-0139
+slug: single-leg-glute-bridge
+name: {en: Single-Leg Glute Bridge, fr: Pont fessier sur une jambe}
+aliases:
+  en: [One-Leg Glute Bridge, Unilateral Glute Bridge, Single-Leg Hip Bridge]
+  fr: []
+pattern: hinge
+position: supine
+level: beginner
+goals: [strength, muscle, balance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: core, role: secondary}
+  - {id: abductors, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your back with one foot flat, close to your hips, and lift the other leg.
+    - Tighten your belly and keep your hips level.
+    - Push through the heel and lift your hips.
+    - Lower slowly. Change sides.
+  fr:
+    - Allongez-vous sur le dos, un pied à plat près des hanches, l'autre jambe levée.
+    - Serrez le ventre et gardez le bassin horizontal.
+    - Poussez dans le talon et montez les hanches.
+    - Redescendez lentement. Changez de côté.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [glute-bridge]
+harder: [single-leg-hip-thrust]
+animation:
+  file: single-leg-glute-bridge
+  seconds: 3.2
+  angles:
+    knee: [85, 110]
+    hip: [-5, 60]
+    shoulder: [20, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

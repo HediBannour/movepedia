@@ -1,0 +1,54 @@
+id: mv-0765
+slug: seated-upper-back-stretch
+name: {en: Seated Upper Back Stretch, fr: "Étirement du haut du dos, assis"}
+aliases:
+  en: [Seated Upper Back Hug, Rhomboid Stretch]
+  fr: [Étirement entre les omoplates]
+pattern: stretch
+position: seated
+level: beginner
+goals: [mobility, posture]
+practices: [office]
+equipment: [chair]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit tall, clasp your hands and stretch your arms forward.
+    - Push your hands away and round your upper back.
+    - Let your head follow gently.
+    - Breathe between your shoulder blades.
+  fr:
+    - Asseyez-vous bien droit, joignez les mains et tendez les bras devant.
+    - Poussez les mains au loin et arrondissez le haut du dos.
+    - Laissez la tête suivre doucement.
+    - Respirez entre les omoplates.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: bending-from-the-hips, form: lean}
+easier: []
+harder: []
+animation:
+  file: seated-upper-back-stretch
+  seconds: 5.4
+  angles:
+    shoulder: [80, 110]
+    spine: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

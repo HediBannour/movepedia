@@ -1,0 +1,58 @@
+id: mv-1688
+slug: vertical-kicking
+name: {en: Vertical Kicking, fr: Battements à la verticale}
+aliases:
+  en: [Vertical Flutter Kick, Vertical Kick Drill]
+  fr: [Battements debout en eau profonde]
+pattern: swim
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - In deep water near the edge, stay upright with your arms crossed on your chest.
+    - Kick with small, quick movements that start at the hips.
+    - Keep your knees almost straight and your ankles loose.
+    - Grow tall, chin above the water. Stop and hold the edge as soon as you need to.
+  fr:
+    - En eau profonde, près du bord, restez à la verticale, bras croisés sur la poitrine.
+    - Battez par petits mouvements rapides qui partent des hanches.
+    - Gardez les genoux presque tendus et les chevilles souples.
+    - Grandissez-vous, menton hors de l'eau. Arrêtez-vous et tenez le bord dès que vous en avez besoin.
+breathing: rhythm
+cautions: [water]
+mistakes:
+  - {id: kicking-from-the-knees, form: knees}
+  - {id: torso-leans-forward, form: lean}
+  - {id: legs-pedal-instead-of-kicking, form: bike}
+easier: [treading-water]
+harder: []
+animation:
+  file: vertical-kicking
+  seconds: 0.7
+  angles:
+    knee: [5, 20]
+    hip: [-5, 10]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

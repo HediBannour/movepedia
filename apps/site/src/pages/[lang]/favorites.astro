@@ -1,0 +1,15 @@
+---
+import type { Language } from '@movepedia/data'
+import ServicePage from '@/components/ServicePage.astro'
+import { favorites } from '@/i18n/favorites'
+import Favorites from '@/islands/Favorites'
+import { languages, plate } from '@/lib/library'
+
+export const getStaticPaths = () => languages.map((lang) => ({ params: { lang } }))
+const language = Astro.params.lang as Language
+const t = favorites[language]
+---
+
+<ServicePage language={language} title={t.title} lead={t.lead} path="/favorites/" section="favorites" index={false}>
+  <Favorites client:load language={language} plate={plate(language)} />
+</ServicePage>

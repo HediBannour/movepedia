@@ -1,0 +1,60 @@
+id: mv-1280
+slug: hook-punch
+name: {en: Hook, fr: Crochet}
+aliases:
+  en: [Lead Hook]
+  fr: [Crochet du bras avant]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [power, coordination, conditioning]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: chest, role: primary}
+  - {id: obliques, role: primary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Start in your guard.
+    - Lift the elbow to shoulder height, bent at a right angle.
+    - Turn your front foot and hips so that the fist travels across.
+    - Stop in front of you and return to your guard.
+  fr:
+    - Depuis la garde.
+    - Montez le coude à hauteur d'épaule, plié à angle droit.
+    - Tournez le pied avant et le bassin pour faire passer le poing en travers.
+    - Arrêtez-vous devant vous et revenez en garde.
+breathing: sharp
+cautions: [strike, shoulder]
+mistakes:
+  - {id: guard-hand-drops, form: guard}
+  - {id: elbow-drops-below-the-shoulder, form: elbow}
+  - {id: hips-do-not-turn, form: hips}
+easier: [cross-punch]
+harder: [uppercut]
+animation:
+  file: hook-punch
+  seconds: 2.2
+  angles:
+    knee: [40, 60]
+    hip: [10, 35]
+    hip_side: [15, 40]
+    ankle: [-5, 15]
+    shoulder: [50, 110]
+    elbow: [90, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

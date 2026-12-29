@@ -1,0 +1,53 @@
+id: mv-0768
+slug: seated-eagle-arms
+name: {en: Seated Eagle Arms, fr: "Bras de l'aigle, assis"}
+aliases:
+  en: [Seated Garudasana Arms]
+  fr: [Garudasana assis]
+pattern: stretch
+position: seated
+level: beginner
+goals: [mobility]
+practices: [office]
+equipment: [chair]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit tall and cross one arm under the other, elbows bent.
+    - Bring your palms or the backs of your hands together.
+    - Lift your elbows a little and move them away from your chest.
+    - Breathe between your shoulder blades. Change sides.
+  fr:
+    - Asseyez-vous bien droit et croisez un bras sous l'autre, coudes pliés.
+    - Rapprochez les paumes ou le dos des mains.
+    - Montez un peu les coudes et éloignez-les de la poitrine.
+    - Respirez entre les omoplates. Changez de côté.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: upper-back-slouches, form: slouch}
+easier: []
+harder: []
+animation:
+  file: seated-eagle-arms
+  seconds: 5
+  angles:
+    shoulder: [85, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

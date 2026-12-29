@@ -1,0 +1,52 @@
+id: mv-1815
+slug: smith-machine-single-leg-calf-raise
+name: {en: Smith Machine Single-Leg Calf Raise, fr: "Montée sur pointe à la barre guidée, une jambe"}
+aliases:
+  en: [Single-Leg Smith Machine Calf Raise, One-Leg Smith Calf Raise]
+  fr: []
+pattern: ankle
+position: standing
+level: intermediate
+goals: [strength, muscle, daily]
+practices: []
+equipment: [smith_machine, step]
+muscles:
+  - {id: calves, role: primary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg with the ball of the foot on a step. Set the guided bar on your upper back and unlock it.
+    - Let the heel sink below the step until you feel a stretch.
+    - Rise as high as you can onto your toes, hips level.
+    - Hold for a moment and lower slowly. Change legs.
+  fr:
+    - Debout sur une jambe, l'avant du pied sur une marche. Placez la barre guidée sur le haut du dos et déverrouillez-la.
+    - Laissez descendre le talon sous la marche jusqu'à sentir un étirement.
+    - Montez le plus haut possible sur la pointe, bassin horizontal.
+    - Marquez un temps et redescendez lentement. Changez de jambe.
+breathing: lift
+cautions: [balance, machine]
+mistakes:
+  - {id: heel-stays-low, form: half}
+  - {id: body-rocks-forward, form: soft}
+  - {id: rushing-the-reps, form: tempo}
+easier: [smith-machine-calf-raise]
+harder: []
+animation:
+  file: smith-machine-single-leg-calf-raise
+  seconds: 2.8
+  angles:
+    ankle: [-30, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

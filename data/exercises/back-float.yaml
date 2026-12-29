@@ -1,0 +1,53 @@
+id: mv-1300
+slug: back-float
+name: {en: Back Float, fr: Étoile de mer sur le dos}
+aliases:
+  en: [Floating on the Back, Starfish Float]
+  fr: [Flotter sur le dos]
+pattern: swim
+position: supine
+level: beginner
+goals: [recovery, coordination, daily]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: core, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - In shallow water, lean back with someone beside you at first.
+    - Rest your ears in the water and look at the ceiling.
+    - Push your belly up and open your arms and legs.
+    - Breathe calmly; bend your knees to stand up again.
+  fr:
+    - Dans une eau peu profonde, penchez-vous en arrière, d'abord avec quelqu'un à côté.
+    - Posez les oreilles dans l'eau et regardez le plafond.
+    - Montez le ventre et ouvrez les bras et les jambes.
+    - Respirez calmement ; pliez les genoux pour vous relever.
+breathing: calm
+cautions: [water]
+mistakes:
+  - {id: hips-drop-as-if-sitting, form: sit}
+  - {id: head-lifts-on-the-back, form: head}
+  - {id: holding-the-breath}
+easier: []
+harder: [swim-streamline-glide]
+animation:
+  file: back-float
+  seconds: 4.2
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

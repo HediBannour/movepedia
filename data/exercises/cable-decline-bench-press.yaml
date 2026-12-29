@@ -1,0 +1,56 @@
+id: mv-0219
+slug: cable-decline-bench-press
+name: {en: Cable Decline Bench Press, fr: Développé décliné aux poulies}
+aliases:
+  en: [Decline Cable Press, Cable Decline Press, Decline Cable Chest Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable, decline_bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the declined bench with your legs locked and your shoulder blades pulled together. Hold the handles of both pulleys.
+    - Bend your elbows and lower the weights slowly beside your chest.
+    - Keep your wrists straight above your elbows.
+    - Push the weights up until your arms are straight.
+  fr:
+    - Allongez-vous sur le banc décliné, jambes calées, omoplates serrées. Tenez les poignées des deux poulies.
+    - Pliez les coudes et descendez lentement les charges de chaque côté de la poitrine.
+    - Gardez les poignets droits, au-dessus des coudes.
+    - Poussez les charges jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: []
+harder: []
+animation:
+  file: cable-decline-bench-press
+  seconds: 3.4
+  angles:
+    shoulder: [55, 85]
+    elbow: [25, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

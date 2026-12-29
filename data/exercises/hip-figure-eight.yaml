@@ -1,0 +1,56 @@
+id: mv-1388
+slug: hip-figure-eight
+name: {en: Hip Figure Eight, fr: Huit avec les hanches}
+aliases:
+  en: [Belly Dance Figure Eight, Horizontal Hip Eight]
+  fr: [Huit horizontal (danse orientale)]
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, coordination, warmup]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your knees soft and your arms open.
+    - Take one hip forward, then round towards the back.
+    - "Do the same with the other hip: together they draw an eight."
+    - Keep your shoulders still and your feet flat.
+  fr:
+    - Debout, genoux souples, bras ouverts.
+    - Avancez une hanche, puis emmenez-la vers l'arrière en arrondi.
+    - "Faites la même chose avec l'autre hanche : elles dessinent un huit."
+    - Gardez les épaules immobiles et les pieds à plat.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-move-with-the-hips, form: chest}
+  - {id: knees-stay-locked, form: stiff}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: hip-figure-eight
+  seconds: 3
+  angles:
+    hip: [10, 25]
+    hip_side: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-1619
+slug: open-the-gate
+name: {en: Open the Gate, fr: Ouverture de hanche debout}
+aliases:
+  en: [Gate Openers, Standing Hip Openers, Opening the Gate]
+  fr: [Ouvrir la barrière]
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, warmup, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: adductors, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart.
+    - Lift one knee in front of you to hip height.
+    - Turn the knee out to the side, as if you were opening a gate.
+    - Put the foot down and repeat, keeping your pelvis facing forward. Change legs.
+  fr:
+    - Debout, bien droit, pieds à largeur de hanches.
+    - Levez un genou devant vous à hauteur de hanche.
+    - Ouvrez le genou sur le côté, comme pour ouvrir une barrière.
+    - Reposez le pied et recommencez, bassin face à vous. Changez de jambe.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: body-leans-away, form: lean}
+  - {id: knees-stay-too-low, form: low}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: open-the-gate
+  seconds: 2.8
+  angles:
+    knee: [35, 105]
+    hip: [10, 100]
+    hip_side: [0, 55]
+    ankle: [-10, 5]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

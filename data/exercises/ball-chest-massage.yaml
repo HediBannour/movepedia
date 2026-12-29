@@ -1,0 +1,58 @@
+id: mv-1212
+slug: ball-chest-massage
+name: {en: Chest Massage on a Ball, fr: Massage des pectoraux avec une balle}
+aliases:
+  en: [Pec Ball Release]
+  fr: [Balle sur les pectoraux contre un mur]
+pattern: mobility
+position: standing
+level: beginner
+goals: [recovery, mobility]
+practices: [massage]
+equipment: [massage_ball, wall]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Face a wall with a small ball on the muscle below your collarbone, near the shoulder.
+    - Lean lightly on it.
+    - Make small circles.
+    - Move your arm slowly behind you to stretch a little more. Change sides.
+  fr:
+    - Face à un mur, une petite balle sur le muscle sous la clavicule, près de l'épaule.
+    - Appuyez-vous légèrement.
+    - Faites de petits cercles.
+    - Passez lentement le bras derrière vous pour étirer un peu plus. Changez de côté.
+breathing: calm
+cautions: [massage, shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: forcing-until-it-hurts, form: press}
+  - {id: rolling-too-fast, form: tempo}
+  - {id: rolling-over-a-joint}
+  - {id: holding-the-breath}
+easier: []
+harder: []
+animation:
+  file: ball-chest-massage
+  seconds: 4
+  angles:
+    knee: [5, 30]
+    hip: [0, 15]
+    ankle: [10, 25]
+    elbow: [15, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

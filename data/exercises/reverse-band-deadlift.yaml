@@ -1,0 +1,61 @@
+id: mv-1760
+slug: reverse-band-deadlift
+name: {en: Reverse Band Deadlift, fr: Soulevé de terre allégé par des élastiques}
+aliases:
+  en: [Lightened Deadlift, Band-Assisted Deadlift]
+  fr: [Deadlift élastiques inversés]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [barbell, rack, band]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with the middle of your feet under the bar, feet hip-width apart. Bands hung from the top of a rack hold part of the weight, mostly near the floor.
+    - Bend your hips and knees and grip the bar with straight arms, back flat.
+    - Tighten your trunk and push the floor away; the bar stays close to your legs.
+    - Stand tall, then lower the bar the same way.
+  fr:
+    - Placez le milieu des pieds sous la barre, pieds à largeur de hanches. Des élastiques fixés en haut d'un rack portent une partie de la charge, surtout près du sol.
+    - Fléchissez hanches et genoux et saisissez la barre bras tendus, dos plat.
+    - Gainez-vous et poussez dans le sol ; la barre reste près des jambes.
+    - Tenez-vous droit, puis reposez la barre de la même façon.
+breathing: brace
+cautions: [heavy, back, band]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-start-too-low, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: []
+animation:
+  file: reverse-band-deadlift
+  seconds: 4.2
+  angles:
+    knee: [5, 90]
+    hip: [5, 140]
+    ankle: [-5, 20]
+    shoulder: [20, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

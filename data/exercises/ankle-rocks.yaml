@@ -1,0 +1,55 @@
+id: mv-1186
+slug: ankle-rocks
+name: {en: Half-Kneeling Ankle Rock, fr: Bascule de cheville un genou au sol}
+aliases:
+  en: [Knee-Over-Toe Ankle Rock, Ankle Dorsiflexion Rock]
+  fr: [Mobilité de cheville en chevalier servant]
+pattern: mobility
+position: kneeling
+level: beginner
+goals: [mobility, warmup]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: calves, role: primary}
+  - {id: tibialis, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel on one knee, the other foot flat in front.
+    - Move the front knee slowly forward over your toes.
+    - Keep the heel down.
+    - Come back and repeat, then change sides.
+  fr:
+    - Un genou au sol, l'autre pied à plat devant.
+    - Avancez lentement le genou avant au-dessus des orteils.
+    - Gardez le talon au sol.
+    - Revenez et répétez, puis changez de côté.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: heel-comes-off-the-floor, form: heels}
+  - {id: knee-caves-in, form: knees}
+  - {id: rushing-the-reps}
+easier: []
+harder: []
+animation:
+  file: ankle-rocks
+  seconds: 3.4
+  angles:
+    knee: [95, 120]
+    hip: [-10, 10]
+    ankle: [10, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,49 @@
+id: mv-1063
+slug: medicine-ball-over-under
+name: {en: Medicine Ball Over-and-Under Pass, fr: Passe dessus-dessous dos à dos}
+aliases:
+  en: [Partner Over-Under]
+  fr: [Passe de ballon à deux]
+pattern: mobility
+position: standing
+level: beginner
+goals: [coordination, warmup, mobility]
+practices: []
+equipment: [medicine_ball]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand back to back with a partner, one step apart.
+    - Pass the ball over your heads.
+    - Bend your hips and pass it back between your legs.
+    - Keep a steady rhythm, then change direction.
+  fr:
+    - Placez-vous dos à dos avec un partenaire, à un pas de distance.
+    - Passez le ballon par-dessus les têtes.
+    - Pliez les hanches et rendez-le entre les jambes.
+    - Gardez un rythme régulier, puis changez de sens.
+breathing: rhythm
+cautions: [spine]
+mistakes:
+  - {id: back-rounds}
+  - {id: speed-without-control}
+  - {id: lower-back-arches}
+easier: []
+harder: []
+animation: null
+sources:
+  - id: movepedia
+    for: [text, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

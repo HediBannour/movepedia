@@ -1,0 +1,57 @@
+id: mv-0200
+slug: jm-press
+name: {en: JM Press, fr: JM press}
+aliases:
+  en: [Barbell JM Press, JM Triceps Press, Close-Grip JM Press]
+  fr: []
+pattern: elbow_extension
+position: supine
+level: advanced
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, bench, rack]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench and hold the bar above your chest, hands shoulder-width apart.
+    - Bend your elbows and lower the bar towards your throat, elbows pointing forward.
+    - Stop when your forearms meet your upper arms.
+    - Straighten your arms and bring the bar back above your chest.
+  fr:
+    - Allongez-vous sur le banc et tenez la barre au-dessus de la poitrine, mains à largeur d'épaules.
+    - Pliez les coudes et descendez la barre vers la gorge, coudes vers l'avant.
+    - Arrêtez-vous quand l'avant-bras rejoint le bras.
+    - Tendez les bras et ramenez la barre au-dessus de la poitrine.
+breathing: lower
+cautions: [bench, elbow]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: hips-come-off-the-bench, form: hips}
+easier: [barbell-close-grip-bench-press, smith-machine-jm-press]
+harder: []
+animation:
+  file: jm-press
+  seconds: 3.6
+  angles:
+    shoulder: [15, 80]
+    elbow: [25, 150]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

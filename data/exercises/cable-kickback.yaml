@@ -1,0 +1,58 @@
+id: mv-0165
+slug: cable-kickback
+name: {en: Cable Kickback, fr: Extension de hanche à la poulie}
+aliases:
+  en: [Standing Cable Kickback, Cable Glute Kickback, Low Cable Kickback]
+  fr: [Kickback fessier]
+pattern: hinge
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand facing the machine and hold on, trunk leaning slightly forward. Attach the low pulley to one ankle.
+    - Push one leg straight back from the hip.
+    - Stop before your lower back arches.
+    - Return slowly. Change sides.
+  fr:
+    - Debout face à la machine, tenez-vous, buste légèrement incliné. Attachez la poulie basse à une cheville.
+    - Poussez une jambe vers l'arrière à partir de la hanche.
+    - Arrêtez-vous avant que le bas du dos ne se creuse.
+    - Revenez lentement. Changez de côté.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: hips-roll-open, form: open}
+  - {id: leg-stops-halfway, form: half}
+easier: [quadruped-bent-knee-hip-extension, standing-band-kickback]
+harder: []
+animation:
+  file: cable-kickback
+  seconds: 3
+  angles:
+    knee: [5, 25]
+    hip: [-10, 45]
+    shoulder: [55, 70]
+    elbow: [35, 70]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-0867
+slug: jumping-lunges
+name: {en: Jumping Lunges, fr: Fentes sautées}
+aliases:
+  en: [Jump Lunges, Split Jumps, Lunge Jumps, Jumping Split Squat]
+  fr: [Fentes sautées alternées]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start in a lunge with your trunk upright.
+    - Jump up and swap your legs in the air.
+    - Land softly in a lunge on the other side.
+    - Find your balance before the next jump.
+  fr:
+    - Partez en fente, buste droit.
+    - Sautez et changez de jambe en l'air.
+    - Atterrissez en douceur en fente de l'autre côté.
+    - Retrouvez l'équilibre avant le saut suivant.
+breathing: sharp
+cautions: [impact, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [lunge-pulses]
+harder: [lunge-sprint]
+animation:
+  file: jumping-lunges
+  seconds: 1.7
+  angles:
+    knee: [50, 110]
+    hip: [25, 85]
+    ankle: [-5, 35]
+    shoulder: [15, 55]
+    elbow: [60, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

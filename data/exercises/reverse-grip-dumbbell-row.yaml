@@ -1,0 +1,57 @@
+id: mv-1958
+slug: reverse-grip-dumbbell-row
+name: {en: Reverse-Grip Dumbbell Row, fr: "Tirage buste penché avec haltères, paumes vers l'avant"}
+aliases:
+  en: [Underhand Dumbbell Row, Supinated-Grip Dumbbell Row, Reverse-Grip DB Row]
+  fr: [Rowing haltères supination]
+pattern: horizontal_pull
+position: standing
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Bend forward from the hips with a flat back and slightly bent knees. Hold a dumbbell in each hand with your palms facing forward.
+    - Let your arms hang straight.
+    - Pull the weight towards your belly and squeeze your shoulder blades together. Keep your elbows close to your sides.
+    - Lower slowly. Your trunk stays still.
+  fr:
+    - Penchez-vous à partir des hanches, dos plat, genoux légèrement pliés. Tenez un haltère dans chaque main, paumes vers l'avant.
+    - Laissez pendre les bras tendus.
+    - Tirez la charge vers le ventre et serrez les omoplates. Gardez les coudes près du corps.
+    - Redescendez lentement. Le buste ne bouge pas.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: body-jerks-up, form: swing}
+  - {id: elbows-stop-too-early, form: half}
+easier: []
+harder: []
+animation:
+  file: reverse-grip-dumbbell-row
+  seconds: 3.2
+  angles:
+    shoulder: [20, 55]
+    elbow: [10, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-2041
+slug: pallof-press-with-rotation
+name: {en: Pallof Press with Rotation, fr: Poussée Pallof avec rotation}
+aliases:
+  en: [Pallof Press Rotation, Pallof Press and Twist]
+  fr: [Pallof press avec rotation]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [strength, coordination]
+practices: []
+equipment: [band]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand sideways to the anchor and hold the handle at your chest with both hands. Fix the band at chest height.
+    - Tighten your trunk.
+    - Push your hands straight forward and keep your arms long.
+    - Turn your chest slowly away from the anchor, then come back to the middle.
+    - Bring your hands back to your chest. Change sides after your set.
+  fr:
+    - De côté par rapport à l'attache, tenez la poignée à deux mains contre la poitrine. Fixez l'élastique à hauteur de poitrine.
+    - Gainez-vous.
+    - Poussez les mains droit devant vous et gardez les bras tendus.
+    - Tournez lentement la poitrine à l'opposé du point d'attache, puis revenez au milieu.
+    - Ramenez les mains à la poitrine. Changez de côté après la série.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: only-the-arms-move, form: arms}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: pallof-press-with-rotation
+  seconds: 5.4
+  angles:
+    shoulder: [20, 70]
+    elbow: [15, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

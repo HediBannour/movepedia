@@ -1,0 +1,58 @@
+id: mv-1156
+slug: single-knee-to-chest
+name: {en: Single Knee to Chest, fr: Genou vers la poitrine}
+aliases:
+  en: [Lying Knee Hug, Wind-Relieving Pose]
+  fr: [Un genou à la poitrine]
+pattern: stretch
+position: supine
+level: beginner
+goals: [mobility, recovery]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your back with both legs long.
+    - Bring one knee towards your chest and hold it with both hands.
+    - Keep the other leg heavy on the floor.
+    - Breathe out slowly, then change legs.
+  fr:
+    - Allongez-vous sur le dos, jambes longues.
+    - Ramenez un genou vers la poitrine et tenez-le à deux mains.
+    - Gardez l'autre jambe lourde au sol.
+    - Expirez lentement, puis changez de jambe.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: head-lifts-off-the-mat, form: neck}
+  - {id: lying-leg-bends, form: knees}
+  - {id: hips-lift-off-the-floor}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: single-knee-to-chest
+  seconds: 6.4
+  angles:
+    knee: [110, 135]
+    hip: [115, 145]
+    shoulder: [40, 90]
+    elbow: [45, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

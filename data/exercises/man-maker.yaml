@@ -1,0 +1,66 @@
+id: mv-0534
+slug: man-maker
+name: {en: Man Maker, fr: "Enchaînement pompe, tirage et développé"}
+aliases:
+  en: [Dumbbell Man Maker, Man Makers, DB Man Maker, Renegade Row to Overhead Press Complex]
+  fr: [Man maker]
+pattern: locomotion
+position: standing
+level: advanced
+goals: [conditioning, strength]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: chest, role: primary}
+  - {id: quads, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Take a push-up position on two dumbbells.
+    - Do one push-up, then pull each dumbbell to your hip once.
+    - Jump your feet forward and stand up with the weights at your shoulders.
+    - Push them overhead, then start again.
+  fr:
+    - Position de pompe sur deux haltères.
+    - Faites une pompe, puis tirez chaque haltère une fois vers la hanche.
+    - Ramenez les pieds et relevez-vous, charges aux épaules.
+    - Poussez-les au-dessus de la tête, puis recommencez.
+breathing: rhythm
+cautions: [hard, overhead]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: head-drops-forward, form: neck}
+  - {id: speed-without-control, form: tempo}
+easier: [dumbbell-renegade-row]
+harder: []
+animation:
+  file: man-maker
+  seconds: 8.6
+  angles:
+    knee: [5, 155]
+    hip: [-5, 175]
+    hip_side: [0, 15]
+    ankle: [-20, 60]
+    shoulder: [15, 170]
+    elbow: [15, 140]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

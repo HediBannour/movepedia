@@ -1,0 +1,60 @@
+id: mv-1564
+slug: dumbbell-press-jack
+name: {en: Dumbbell Press Jack, fr: Saut avec écart et poussée d'haltères}
+aliases:
+  en: [Press Jack, Dumbbell Jumping Jack Press, Weighted Jumping Jack]
+  fr: [Press jack]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: calves, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet together and hold a light dumbbell in each hand at your shoulders.
+    - Jump your feet apart and push the weights overhead.
+    - Jump back and bring the weights to your shoulders.
+    - Land softly and keep a steady rhythm.
+  fr:
+    - Debout, pieds joints, tenez un haltère léger dans chaque main à hauteur d'épaules.
+    - Sautez en écartant les pieds et poussez les charges au-dessus de la tête.
+    - Revenez en sautant et ramenez les charges aux épaules.
+    - Atterrissez en souplesse, à un rythme régulier.
+breathing: rhythm
+cautions: [impact, overhead]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: arms-stop-too-early, form: half}
+  - {id: torso-leans-forward, form: lean}
+easier: [jumping-jack]
+harder: []
+animation:
+  file: dumbbell-press-jack
+  seconds: 1.5
+  angles:
+    hip_side: [0, 20]
+    ankle: [-10, 15]
+    shoulder: [25, 165]
+    elbow: [25, 155]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

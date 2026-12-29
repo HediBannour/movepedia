@@ -1,0 +1,64 @@
+id: mv-0082
+slug: machine-leg-extension
+name: {en: Machine Leg Extension, fr: Extension des jambes à la machine}
+aliases:
+  en: [Leg Extension, Leg Extension Machine, Quad Extension Machine, Knee Extension Machine, Selectorized Leg Extension]
+  fr: [Leg extension]
+pattern: knee_extension
+position: seated
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: quads, role: primary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your back against the pad and your knees level with the pivot of the machine.
+    - Place the roller just above your ankles.
+    - Straighten your legs, hold for a moment at the top.
+    - Lower the weight slowly.
+  fr:
+    - Asseyez-vous dos contre le coussin, genoux alignés avec l'axe de la machine.
+    - Placez le boudin juste au-dessus des chevilles.
+    - Tendez les jambes et marquez un temps en haut.
+    - Redescendez lentement.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: knees-do-not-straighten, form: half}
+  - {id: back-leaves-the-pad, form: lift}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: machine-leg-extension
+  seconds: 3.4
+  angles:
+    knee: [10, 80]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1080/02640414.2024.2444713
+    authors: Larsen et al.
+    title: The effects of hip flexion angle on quadriceps femoris muscle hypertrophy in the leg extension exercise
+    year: 2025
+    read: abstract
+    claim:
+      en: In 22 untrained men, leaning the trunk back made one muscle of the thigh, the rectus femoris, grow more. Another one grew about as much both ways.
+      fr: Chez 22 hommes non entraînés, incliner le buste en arrière a fait grossir davantage un muscle de la cuisse, le droit fémoral. Un autre a grossi à peu près autant des deux façons.
+    passage: when training for maximizing rectus femoris hypertrophy among untrained men, we suggest training with a reduced hip flexion in the leg extension exercise
+    level: trial
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-0588
+slug: suspension-high-plank
+name: {en: Suspension High Plank, fr: "Planche, pieds dans les sangles"}
+aliases:
+  en: [Suspension Strap High Plank, Suspension Feet-in-Straps Plank, Suspended High Plank]
+  fr: []
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Put your feet in the straps and take a push-up position.
+    - Make one straight line from your head to your heels.
+    - Tighten your belly and buttocks. Hold and breathe.
+    - Your hips never sink.
+  fr:
+    - Pieds dans les sangles, prenez la position de pompe.
+    - Formez une ligne droite de la tête aux talons.
+    - Serrez le ventre et les fessiers. Tenez en respirant.
+    - Le bassin ne s'affaisse jamais.
+breathing: hold
+cautions: [strap, wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: head-drops-forward, form: neck}
+  - {id: hips-are-too-high, form: pike}
+easier: []
+harder: [suspension-mountain-climber]
+animation:
+  file: suspension-high-plank
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

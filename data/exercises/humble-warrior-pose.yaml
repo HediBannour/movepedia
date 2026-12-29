@@ -1,0 +1,61 @@
+id: mv-1252
+slug: humble-warrior-pose
+name: {en: Humble Warrior Pose, fr: Posture du guerrier humble}
+aliases:
+  en: [Bound Warrior, Baddha Virabhadrasana]
+  fr: [Guerrier humble]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, mobility]
+practices: [yoga]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: chest, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Take a warrior stance, front knee bent, back leg straight.
+    - Clasp your hands behind your back.
+    - Open your chest, then bow inside the front knee.
+    - Let your arms rise and keep the front knee over the foot. Change sides.
+  fr:
+    - En position du guerrier, genou avant plié, jambe arrière tendue.
+    - Croisez les mains dans le dos.
+    - Ouvrez la poitrine, puis penchez-vous à l'intérieur du genou avant.
+    - Laissez monter les bras et gardez le genou au-dessus du pied. Changez de côté.
+breathing: calm
+cautions: [shoulder, balance]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: back-loses-its-length, form: back}
+  - {id: shoulders-creep-up-to-the-ears}
+  - {id: back-leg-stays-bent}
+easier: []
+harder: []
+animation:
+  file: humble-warrior-pose
+  seconds: 6.4
+  angles:
+    knee: [60, 80]
+    hip: [80, 165]
+    shoulder: [35, 65]
+    elbow: [30, 50]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

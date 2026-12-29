@@ -1,0 +1,58 @@
+id: mv-1524
+slug: jerk-dip-squat
+name: {en: Jerk Dip Squat, fr: Flexion et impulsion du jeté}
+aliases:
+  en: [Jerk Dip, Jerk Dip and Drive, Jerk Drive]
+  fr: [Jerk dip squat]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell, rack]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rest the bar on the front of your shoulders, trunk upright.
+    - Dip straight down a few centimetres, heels on the floor, trunk upright.
+    - Drive up fast onto your toes; the bar stays on your shoulders.
+    - Come back to flat feet and find your balance before the next one.
+  fr:
+    - Barre posée sur l'avant des épaules, buste droit.
+    - Fléchissez de quelques centimètres, talons au sol, buste droit.
+    - Poussez vite jusque sur la pointe des pieds ; la barre reste sur les épaules.
+    - Reposez les talons et stabilisez-vous avant de recommencer.
+breathing: brace
+cautions: [heavy, technique]
+mistakes:
+  - {id: chest-falls-forward, form: lean}
+  - {id: elbows-fall-in-the-rack, form: elbows}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: [push-jerk]
+animation:
+  file: jerk-dip-squat
+  seconds: 3.1
+  angles:
+    knee: [5, 70]
+    hip: [-5, 35]
+    ankle: [-15, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

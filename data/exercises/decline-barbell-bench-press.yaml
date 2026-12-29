@@ -1,0 +1,56 @@
+id: mv-0195
+slug: decline-barbell-bench-press
+name: {en: Decline Barbell Bench Press, fr: Développé décliné à la barre}
+aliases:
+  en: [Decline Bench Press, Decline BB Bench Press, Decline Barbell Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, decline_bench, rack]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock your legs and lie on the declined bench with your shoulder blades pulled together. Hold the barbell with your palms facing your feet; it comes down to your lower chest.
+    - Lift the bar out and bring it above your shoulders, arms straight.
+    - Lower it slowly to the middle of your chest, elbows at about 45 to 70 degrees from your sides.
+    - Push it back up until your arms are straight.
+  fr:
+    - Calez les jambes et allongez-vous sur le banc décliné, omoplates serrées. Tenez la barre, paumes vers les pieds ; elle descend vers le bas de la poitrine.
+    - Décrochez la barre et amenez-la au-dessus des épaules, bras tendus.
+    - Descendez-la lentement au milieu de la poitrine, coudes écartés du corps d'environ 45 à 70 degrés.
+    - Repoussez-la jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: []
+harder: []
+animation:
+  file: decline-barbell-bench-press
+  seconds: 3.6
+  angles:
+    shoulder: [60, 85]
+    elbow: [15, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,62 @@
+id: mv-0647
+slug: running-cooldown
+name: {en: Running Cooldown, fr: Retour au calme en trottinant}
+aliases:
+  en: [Cooldown Jog, Post-Run Cooldown, Recovery Jog]
+  fr: []
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, endurance]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall, eyes forward, shoulders relaxed. Slow down little by little for 5 to 10 minutes.
+    - Take short, light steps and land under your body.
+    - Swing your bent arms from the shoulders.
+    - Keep a pace at which you control your breathing.
+  fr:
+    - Tenez-vous droit, regard devant, épaules relâchées. Ralentissez peu à peu pendant 5 à 10 minutes.
+    - Faites des pas courts et légers, le pied sous le corps.
+    - Balancez les bras pliés à partir des épaules.
+    - Gardez une allure où vous contrôlez votre respiration.
+breathing: rhythm
+cautions: [cardio, impact]
+mistakes:
+  - {id: foot-lands-too-far-in-front, form: stride}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: too-much-up-and-down, form: bounce}
+easier: [hiking]
+harder: [long-run]
+animation:
+  file: running-cooldown
+  seconds: 0.8
+  angles:
+    knee: [15, 105]
+    hip: [10, 50]
+    ankle: [0, 25]
+    shoulder: [10, 30]
+    elbow: [80, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

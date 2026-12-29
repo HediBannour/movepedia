@@ -1,0 +1,56 @@
+id: mv-1601
+slug: half-shoulder-stand
+name: {en: Half Shoulder Stand, fr: Demi-chandelle}
+aliases:
+  en: [Ardha Sarvangasana, Half Shoulderstand, Viparita Karani Mudra]
+  fr: [Ardha Sarvangasana]
+pattern: balance
+position: support
+level: intermediate
+goals: [balance, recovery]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back and roll your hips up, hands on your back.
+    - Rest your hips in your hands, elbows at shoulder width, your back at a slant.
+    - Stretch your legs upwards and slightly over your head.
+    - Keep the weight on your shoulders, never on your neck, and do not turn your head.
+  fr:
+    - Sur le dos, montez le bassin, mains dans le dos.
+    - Posez les hanches dans les mains, coudes à la largeur des épaules, dos en oblique.
+    - Tendez les jambes vers le haut, légèrement au-dessus de la tête.
+    - Gardez le poids sur les épaules, jamais sur la nuque, et ne tournez pas la tête.
+breathing: hold
+cautions: [neckload]
+mistakes:
+  - {id: knees-bend, form: half}
+  - {id: elbows-spread-apart, form: wide}
+easier: []
+harder: [supported-shoulder-stand]
+animation:
+  file: half-shoulder-stand
+  seconds: 6.4
+  angles:
+    knee: [5, 60]
+    hip: [50, 80]
+    elbow: [55, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

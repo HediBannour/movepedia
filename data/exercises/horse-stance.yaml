@@ -1,0 +1,55 @@
+id: mv-1291
+slug: horse-stance
+name: {en: Horse Stance, fr: Position du cavalier}
+aliases:
+  en: [Ma Bu, Kiba-Dachi]
+  fr: [Ma bu, Kiba-dachi]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, endurance, posture]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: adductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet about twice as wide as your shoulders.
+    - Turn your toes forward or slightly out.
+    - Bend your knees and sit straight down.
+    - Keep your back upright and hold.
+  fr:
+    - Debout, pieds à environ deux largeurs d'épaules.
+    - Tournez les orteils vers l'avant ou légèrement vers l'extérieur.
+    - Pliez les genoux et descendez à la verticale.
+    - Gardez le dos droit et tenez.
+breathing: hold
+cautions: [knee]
+mistakes:
+  - {id: chest-falls-forward, form: lean}
+  - {id: knees-cave-in, form: knees}
+  - {id: not-deep-enough, form: high}
+  - {id: holding-the-breath}
+easier: [bodyweight-sumo-squat]
+harder: [sumo-leg-stomp]
+animation:
+  file: horse-stance
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,54 @@
+id: mv-2037
+slug: kneeling-side-plank
+name: {en: Kneeling Side Plank, fr: Planche latérale sur les genoux}
+aliases:
+  en: [Side Plank on Knees, Modified Side Plank, Half Side Plank]
+  fr: [Gainage latéral sur les genoux]
+pattern: lateral_trunk
+position: side
+level: beginner
+goals: [strength, endurance, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your side with your knees bent and support yourself on one forearm, the elbow under your shoulder.
+    - Lift your hips until your body is straight from your knees to your head.
+    - Keep your chest open and your hips high.
+    - Hold and breathe. Change sides.
+  fr:
+    - Allongez-vous sur le côté, genoux pliés, en appui sur un avant-bras, coude sous l'épaule.
+    - Montez les hanches jusqu'à aligner les genoux, le bassin et la tête.
+    - Gardez la poitrine ouverte et le bassin haut.
+    - Tenez en respirant. Changez de côté.
+breathing: hold
+cautions: [hold]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: chest-rolls-forward, form: roll}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: [elbow-side-plank]
+animation:
+  file: kneeling-side-plank
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

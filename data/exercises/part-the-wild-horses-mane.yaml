@@ -1,0 +1,61 @@
+id: mv-1335
+slug: part-the-wild-horses-mane
+name: {en: Part the Wild Horse's Mane, fr: Séparer la crinière du cheval sauvage}
+aliases:
+  en: [Ye Ma Fen Zong, Parting the Wild Horse's Mane]
+  fr: [Ye ma fen zong]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, coordination, mobility]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Put your weight on one leg and hold your hands one above the other, as if around a ball.
+    - Step forward with the other foot, heel first.
+    - Move your weight onto it while the lower hand rises in front of you and the upper hand goes down beside your hip.
+    - Stay upright and slow, then change sides.
+  fr:
+    - Passez votre poids sur une jambe et tenez les mains l'une au-dessus de l'autre, comme autour d'un ballon.
+    - Avancez l'autre pied, talon en premier.
+    - Passez votre poids dessus pendant que la main du bas monte devant vous et que celle du haut descend près de la hanche.
+    - Gardez le buste droit et allez lentement, puis changez de côté.
+breathing: calm
+cautions: [balance]
+mistakes:
+  - {id: feet-on-one-line, form: line}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: part-the-wild-horses-mane
+  seconds: 6.8
+  angles:
+    knee: [30, 75]
+    hip: [-15, 35]
+    hip_side: [5, 35]
+    ankle: [-25, 20]
+    shoulder: [25, 80]
+    elbow: [10, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

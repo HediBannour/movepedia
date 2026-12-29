@@ -1,0 +1,58 @@
+id: mv-0580
+slug: suspension-split-fly
+name: {en: Suspension Split Fly, fr: Développé et écarté alternés aux sangles}
+aliases:
+  en: [Suspension Strap Split Fly, Suspension Alternating Vertical Fly, Suspended Split Fly]
+  fr: []
+pattern: chest_fly
+position: plank
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: chest, role: primary}
+  - {id: core, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the handles, turn your back to the anchor, put one foot in front of the other and lean forward on straight arms.
+    - Bend your elbows a little and keep that bend.
+    - Open your arms slowly and lower your body in one straight line.
+    - Bring your hands together to rise. Change the front foot after the set.
+  fr:
+    - Tenez les poignées, dos à l'attache, un pied devant l'autre, et penchez-vous vers l'avant sur vos bras tendus.
+    - Pliez légèrement les coudes et gardez cet angle.
+    - Ouvrez lentement les bras en descendant, corps bien droit.
+    - Rapprochez les mains pour remonter. Changez le pied avant après la série.
+breathing: lower
+cautions: [strap, shoulder]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-shoulders, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: suspension-split-fly
+  seconds: 3.2
+  angles:
+    knee: [70, 85]
+    ankle: [35, 60]
+    elbow: [20, 80]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,53 @@
+id: mv-0637
+slug: seated-wrist-flexor-stretch
+name: {en: Seated Wrist Flexor Stretch, fr: Étirement du dessous de l'avant-bras}
+aliases:
+  en: [Wrist Flexor Stretch, Assisted Seated Wrist Flexor Stretch, Finger-Assisted Wrist Flexor Stretch]
+  fr: []
+pattern: stretch
+position: seated
+level: beginner
+goals: [mobility, daily, recovery]
+practices: []
+equipment: [chair]
+muscles:
+  - {id: forearms, role: primary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit tall on a firm chair with your feet flat.
+    - Stretch one arm forward, palm up, and pull the fingers gently back with the other hand.
+    - Stop at a gentle stretch, never at pain.
+    - Hold and breathe slowly. Change sides.
+  fr:
+    - Asseyez-vous droit sur une chaise stable, pieds à plat.
+    - Tendez un bras devant, paume vers le haut, et ramenez doucement les doigts avec l'autre main.
+    - Arrêtez-vous à un étirement doux, jamais à la douleur.
+    - Tenez et respirez lentement. Changez de côté.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: not-far-enough-wrists, form: half}
+  - {id: going-in-too-fast, form: tempo}
+easier: []
+harder: [kneeling-wrist-flexor-stretch]
+animation:
+  file: seated-wrist-flexor-stretch
+  seconds: 5.4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

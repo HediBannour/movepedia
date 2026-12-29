@@ -1,0 +1,102 @@
+# Short lists of terms. Each entry has an English and a French name.
+patterns:
+  squat: { en: Squat, fr: Squat }
+  lunge: { en: Lunge, fr: Fente }
+  hinge: { en: Hip hinge, fr: Flexion de hanches }
+  knee_extension: { en: Knee extension, fr: Extension du genou }
+  knee_flexion: { en: Knee flexion, fr: Flexion du genou }
+  hip_abduction: { en: Leg out to the side, fr: Écartement de la jambe }
+  hip_adduction: { en: Legs together, fr: Rapprochement des jambes }
+  ankle: { en: Ankle, fr: Cheville }
+  horizontal_push: { en: Horizontal push, fr: Poussée horizontale }
+  vertical_push: { en: Vertical push, fr: Poussée verticale }
+  chest_fly: { en: Chest fly, fr: Écarté }
+  horizontal_pull: { en: Horizontal pull, fr: Tirage horizontal }
+  vertical_pull: { en: Vertical pull, fr: Tirage vertical }
+  shoulder_raise: { en: Arm raise, fr: Élévation du bras }
+  rear_delt: { en: Rear shoulder, fr: Arrière d'épaule }
+  shoulder_rotation: { en: Shoulder rotation, fr: Rotation de l'épaule }
+  shrug: { en: Shrug, fr: Haussement d'épaules }
+  elbow_flexion: { en: Elbow flexion, fr: Flexion du coude }
+  elbow_extension: { en: Elbow extension, fr: Extension du coude }
+  wrist: { en: Wrist and grip, fr: Poignet et prise }
+  trunk_flexion: { en: Trunk curl, fr: Enroulement du buste }
+  trunk_extension: { en: Trunk extension, fr: Extension du buste }
+  trunk_stability: { en: Trunk stability, fr: Gainage }
+  lateral_trunk: { en: Side bend, fr: Flexion latérale }
+  rotation: { en: Rotation, fr: Rotation }
+  neck: { en: Neck, fr: Cou }
+  carry: { en: Carry, fr: Port de charge }
+  olympic: { en: Fast full-body lift, fr: Geste explosif complet }
+  jump: { en: Jump, fr: Saut }
+  balance: { en: Balance, fr: Équilibre }
+  mobility: { en: Mobility, fr: Mobilité }
+  stretch: { en: Stretch, fr: Étirement }
+  locomotion: { en: Walking and running, fr: Marche et course }
+  swim: { en: Swimming, fr: Natation }
+positions:
+  standing: { en: Standing, fr: Debout }
+  seated: { en: Seated, fr: Assis }
+  supine: { en: On the back, fr: Sur le dos }
+  prone: { en: On the stomach, fr: Sur le ventre }
+  side: { en: On the side, fr: Sur le côté }
+  kneeling: { en: Kneeling, fr: À genoux }
+  quadruped: { en: On hands and knees, fr: À quatre pattes }
+  plank: { en: Plank, fr: En planche }
+  hanging: { en: Hanging, fr: Suspendu }
+  support: { en: Supported on the hands, fr: En appui sur les mains }
+levels:
+  beginner: { en: Beginner, fr: Débutant }
+  intermediate: { en: Intermediate, fr: Intermédiaire }
+  advanced: { en: Advanced, fr: Avancé }
+goals:
+  strength: { en: Strength, fr: Force }
+  muscle: { en: Muscle building, fr: Prise de muscle }
+  endurance: { en: Endurance, fr: Endurance }
+  conditioning: { en: Conditioning, fr: Condition physique }
+  power: { en: Power and speed, fr: Puissance et vitesse }
+  mobility: { en: Mobility, fr: Souplesse et mobilité }
+  balance: { en: Balance, fr: Équilibre }
+  coordination: { en: Coordination, fr: Coordination }
+  posture: { en: Trunk and back support, fr: Maintien du dos et du buste }
+  daily: { en: Everyday life, fr: Gestes du quotidien }
+  warmup: { en: Warm-up, fr: Échauffement }
+  recovery: { en: Recovery, fr: Récupération }
+practices:
+  yoga: { en: Yoga, fr: Yoga }
+  pilates: { en: Pilates, fr: Pilates }
+  calisthenics: { en: Calisthenics and gymnastics, fr: Callisthénie et gymnastique }
+  weightlifting: { en: Olympic weightlifting, fr: Haltérophilie }
+  strongman: { en: Strongman events, fr: Épreuves de strongman }
+  running: { en: Running, fr: Course à pied }
+  water: { en: In the water, fr: "Dans l'eau" }
+  dance: { en: Dance, fr: Danse }
+  martial_arts: { en: Combat sports and martial arts, fr: Sports de combat et arts martiaux }
+  sports: { en: Sports techniques, fr: Gestes sportifs }
+  massage: { en: Self-massage, fr: Automassage }
+  breathing: { en: Breathing and relaxation, fr: Respiration et relaxation }
+  office: { en: At a desk, fr: Au bureau }
+places:
+  home: { en: At home, fr: À la maison }
+  outdoor: { en: Outdoors, fr: En extérieur }
+  gym: { en: In a gym, fr: En salle }
+  pool: { en: In a pool, fr: En piscine }
+regions:
+  legs: { en: Legs and hips, fr: Jambes et hanches }
+  torso: { en: Chest and belly, fr: Poitrine et ventre }
+  back: { en: Back and neck, fr: Dos et cou }
+  shoulders: { en: Shoulders, fr: Épaules }
+  arms: { en: Arms, fr: Bras }
+joints:
+  knee: { en: Knee, fr: Genou, note: { en: 0° is a straight leg, fr: 0° = jambe tendue } }
+  hip: { en: Hip, fr: Hanche, note: { en: 0° is a thigh in line with the trunk, fr: 0° = cuisse dans l'axe du buste } }
+  hip_side: { en: Hip to the side, fr: Hanche sur le côté, note: { en: 0° is a leg straight under you, fr: 0° = jambe sous le corps } }
+  ankle: { en: Ankle, fr: Cheville, note: { en: 0° is a foot at a right angle, fr: 0° = pied à angle droit } }
+  shoulder: { en: Shoulder, fr: Épaule, note: { en: 0° is an arm along the body, fr: 0° = bras le long du corps } }
+  elbow: { en: Elbow, fr: Coude, note: { en: 0° is a straight arm, fr: 0° = bras tendu } }
+  spine: { en: Spine, fr: Colonne, note: { en: 0° is a straight back, fr: 0° = dos droit } }
+audiences:
+  senior: { en: Older adults, fr: Seniors }
+  wheelchair: { en: Wheelchair users, fr: Personnes en fauteuil roulant }
+  pregnancy: { en: Pregnancy, fr: Grossesse }
+  child: { en: Children, fr: Enfants }

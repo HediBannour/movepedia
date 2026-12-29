@@ -1,0 +1,64 @@
+id: mv-1289
+slug: technical-stand-up
+name: {en: Technical Stand-Up, fr: Relevé technique}
+aliases:
+  en: [Get-Up in Base]
+  fr: [Se relever en garde]
+pattern: locomotion
+position: support
+level: beginner
+goals: [coordination, strength, daily]
+practices: [martial_arts]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: side_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Sit with one knee bent, the opposite hand on the floor behind you.
+    - Lift your hips on that hand and foot.
+    - Pass the free leg back under your body.
+    - Stand up without losing sight of what is in front of you. Practise on both sides.
+  fr:
+    - Asseyez-vous, un genou plié, la main opposée au sol derrière vous.
+    - Levez les hanches sur cette main et ce pied.
+    - Passez la jambe libre en arrière sous le corps.
+    - Relevez-vous sans quitter des yeux ce qui est devant vous. Entraînez-vous des deux côtés.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: hips-stay-too-low, form: hips}
+  - {id: guard-hand-drops, form: guard}
+  - {id: eyes-go-to-the-floor, form: neck}
+  - {id: speed-without-control}
+easier: []
+harder: []
+animation:
+  file: technical-stand-up
+  seconds: 5.4
+  angles:
+    knee: [5, 160]
+    hip: [-15, 135]
+    hip_side: [0, 70]
+    ankle: [-20, 55]
+    shoulder: [20, 70]
+    elbow: [5, 120]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

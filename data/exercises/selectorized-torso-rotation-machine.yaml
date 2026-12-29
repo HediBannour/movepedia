@@ -1,0 +1,54 @@
+id: mv-0488
+slug: selectorized-torso-rotation-machine
+name: {en: Selectorized Torso Rotation Machine, fr: Rotation du buste à la machine}
+aliases:
+  en: [Rotary Torso Machine, Torso Rotation Machine, Oblique Rotation Machine, Twist Machine]
+  fr: []
+pattern: rotation
+position: seated
+level: beginner
+goals: [strength]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Sit tall with your legs fixed and your chest or arms against the pad.
+    - Start with a small range and a light weight.
+    - Turn your trunk slowly to one side.
+    - Return slowly. Change sides.
+  fr:
+    - Asseyez-vous droit, jambes fixes, poitrine ou bras contre le coussin.
+    - Commencez avec une petite amplitude et une charge légère.
+    - Tournez lentement le buste d'un côté.
+    - Revenez lentement. Changez de côté.
+breathing: lift
+cautions: [machine, spine]
+mistakes:
+  - {id: only-the-arms-move, form: arms}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: selectorized-torso-rotation-machine
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

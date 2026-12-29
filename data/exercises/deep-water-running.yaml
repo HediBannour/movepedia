@@ -1,0 +1,63 @@
+id: mv-1295
+slug: deep-water-running
+name: {en: Deep Water Running, fr: Course en eau profonde}
+aliases:
+  en: [Aqua Jogging, Pool Running, Water Running]
+  fr: [Aquajogging]
+pattern: swim
+position: standing
+level: beginner
+goals: [conditioning, endurance]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Wear a flotation belt in water where you cannot stand.
+    - Stay upright, water at your shoulders.
+    - Run on the spot with a full movement of your legs.
+    - Move your arms as when you run.
+  fr:
+    - Portez une ceinture de flottaison dans une eau où vous n'avez pas pied.
+    - Gardez le corps vertical, l'eau aux épaules.
+    - Courez sur place avec un mouvement complet des jambes.
+    - Bougez les bras comme en course.
+breathing: rhythm
+cautions: [water, cardio]
+mistakes:
+  - {id: torso-leans-forward, form: lean}
+  - {id: knees-stay-too-low, form: small}
+  - {id: paddling-with-the-hands, form: paddle}
+  - {id: chin-sinks-into-the-water}
+easier: [water-walking]
+harder: []
+animation:
+  file: deep-water-running
+  seconds: 1.3
+  angles:
+    knee: [5, 105]
+    hip: [-20, 75]
+    hip_side: [0, 20]
+    ankle: [-35, 5]
+    shoulder: [15, 60]
+    elbow: [80, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

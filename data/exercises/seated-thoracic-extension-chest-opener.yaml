@@ -1,0 +1,57 @@
+id: mv-0635
+slug: seated-thoracic-extension-chest-opener
+name: {en: Seated Thoracic Extension Chest Opener, fr: Ouverture de la poitrine assis}
+aliases:
+  en: [Chair Thoracic Extension Stretch, Chair Chest Opener, Backrest Thoracic Extension]
+  fr: []
+pattern: mobility
+position: seated
+level: beginner
+goals: [mobility, posture, daily]
+practices: []
+equipment: [chair]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: chest, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall on a firm chair with your feet flat.
+    - Put your hands behind your head and lift your chest towards the ceiling.
+    - Move slowly and without force.
+    - Repeat calmly and keep breathing.
+  fr:
+    - Asseyez-vous droit sur une chaise stable, pieds à plat.
+    - Placez les mains derrière la tête et levez la poitrine vers le plafond.
+    - Bougez lentement, sans forcer.
+    - Répétez calmement en respirant.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: not-far-enough-torso, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: seated-thoracic-extension-chest-opener
+  seconds: 5
+  angles:
+    shoulder: [105, 120]
+    spine: [0, 20]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

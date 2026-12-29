@@ -1,0 +1,52 @@
+id: mv-1953
+slug: reverse-barbell-wrist-curl
+name: {en: Reverse Barbell Wrist Curl, fr: Extension des poignets à la barre}
+aliases:
+  en: [Barbell Wrist Extension, Barbell Reverse Wrist Curl, Palms-Down Barbell Wrist Curl]
+  fr: []
+pattern: wrist
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, bench]
+muscles:
+  - {id: forearms, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit and rest your forearms on your thighs, palms down, wrists past your knees.
+    - Let your hands drop slowly.
+    - Lift the backs of your hands as far as you can.
+    - Keep your forearms on your legs.
+  fr:
+    - Asseyez-vous et posez les avant-bras sur les cuisses, paumes vers le bas, poignets au-delà des genoux.
+    - Laissez descendre lentement les mains.
+    - Relevez le dos des mains le plus haut possible.
+    - Gardez les avant-bras sur les jambes.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: only-half-of-the-way-wrists, form: half}
+  - {id: forearms-lift-off-the-legs, form: lift}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: reverse-barbell-wrist-curl
+  seconds: 2.6
+  angles:
+    elbow: [80, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,53 @@
+id: mv-1853
+slug: push-up-hold
+name: {en: Push-Up Hold, fr: Pompe tenue en bas}
+aliases:
+  en: [Low Push-Up Hold, Isometric Push-Up, Bottom Push-Up Hold]
+  fr: [Pompe isométrique]
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, endurance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Place your hands on the floor under your shoulders or a little wider, and walk your feet back.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows, lower your chest close to the floor and stay there.
+    - Hold still and keep breathing, then push the floor away or put your knees down.
+  fr:
+    - Mains au sol sous les épaules ou un peu plus larges, pieds reculés.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes, descendez la poitrine près du sol et restez là.
+    - Tenez sans bouger, en respirant, puis repoussez le sol ou posez les genoux.
+breathing: hold
+cautions: [hold, wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+easier: [push-up]
+harder: []
+animation:
+  file: push-up-hold
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

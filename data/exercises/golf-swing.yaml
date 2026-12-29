@@ -1,0 +1,63 @@
+id: mv-1399
+slug: golf-swing
+name: {en: Golf Swing, fr: Swing de golf}
+aliases:
+  en: [Full Golf Swing, Golf Drive]
+  fr: [Swing complet au golf]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [coordination, mobility, power]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet shoulder-width apart, lean forward from the hips and let your arms hang; hold the club with both hands.
+    - Turn your shoulders away from the target and swing the club back and up, front arm long.
+    - Start down with your hips, then your chest, then your arms, and let the club sweep the ball away.
+    - Finish tall, facing the target, your weight on the front foot.
+  fr:
+    - Debout, pieds à largeur d'épaules, penchez-vous depuis les hanches et laissez pendre les bras ; tenez le club à deux mains.
+    - Tournez les épaules à l'opposé de la cible et montez le club vers l'arrière, bras avant allongé.
+    - Redescendez en commençant par les hanches, puis le buste, puis les bras, et laissez le club balayer la balle.
+    - Finissez bien droit, face à la cible, le poids sur le pied avant.
+breathing: rhythm
+cautions: [gesture, space]
+mistakes:
+  - {id: body-rises-before-contact, form: up}
+  - {id: hips-slide-sideways, form: sway}
+  - {id: only-the-arm-works, form: arm}
+easier: []
+harder: []
+animation:
+  file: golf-swing
+  seconds: 4.6
+  angles:
+    knee: [5, 60]
+    hip: [-25, 75]
+    hip_side: [0, 75]
+    ankle: [-25, 25]
+    shoulder: [20, 95]
+    elbow: [5, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

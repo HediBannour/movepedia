@@ -1,0 +1,63 @@
+id: mv-1231
+slug: box-lift-from-floor
+name: {en: Lifting a Box, fr: Soulever un carton}
+aliases:
+  en: [Safe Lifting, Everyday Lift]
+  fr: [Ramasser une charge]
+pattern: hinge
+position: standing
+level: beginner
+goals: [daily, strength]
+practices: []
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand close to the box, feet on each side.
+    - Bend your hips and knees and grip it with both hands.
+    - Bring it close to your body, then stand up.
+    - Turn with your feet, not with your back.
+  fr:
+    - Placez-vous près du carton, un pied de chaque côté.
+    - Pliez les hanches et les genoux et saisissez-le à deux mains.
+    - Ramenez-le contre vous, puis levez-vous.
+    - Tournez avec les pieds, pas avec le dos.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: bending-the-back-legs-straight, form: back}
+  - {id: load-drifts-away, form: far}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: box-lift-from-floor
+  seconds: 5
+  angles:
+    knee: [5, 120]
+    hip: [0, 145]
+    hip_side: [10, 25]
+    ankle: [5, 25]
+    shoulder: [35, 80]
+    elbow: [10, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

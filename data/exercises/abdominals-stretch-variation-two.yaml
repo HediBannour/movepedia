@@ -1,0 +1,58 @@
+id: mv-0618
+slug: abdominals-stretch-variation-two
+name: {en: Kneeling Abdominal Stretch, fr: Étirement du ventre à genoux}
+aliases:
+  en: [Kneeling Back Bend]
+  fr: []
+pattern: stretch
+position: kneeling
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel with your knees hip-width apart, hands on the back of your hips.
+    - Push your hips forward and lift your chest.
+    - Lean back only a little and keep your neck long.
+    - Breathe slowly and return.
+  fr:
+    - À genoux, genoux à largeur de hanches, mains à l'arrière du bassin.
+    - Avancez les hanches et relevez la poitrine.
+    - Inclinez-vous à peine en arrière, nuque longue.
+    - Respirez lentement et revenez.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: neck-folds-back, form: neck}
+easier: []
+harder: []
+animation:
+  file: abdominals-stretch-variation-two
+  seconds: 6
+  angles:
+    hip: [-15, 0]
+    shoulder: [60, 85]
+    elbow: [75, 100]
+    spine: [0, 25]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

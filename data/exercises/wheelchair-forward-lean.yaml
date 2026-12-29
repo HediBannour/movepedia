@@ -1,0 +1,56 @@
+id: mv-0815
+slug: wheelchair-forward-lean
+name: {en: Wheelchair Forward Lean, fr: Inclinaison vers l'avant en fauteuil}
+aliases:
+  en: [Forward Lean Weight Shift]
+  fr: [Report d'appui vers l'avant]
+pattern: hinge
+position: seated
+level: beginner
+goals: [mobility, daily]
+practices: []
+equipment: [wheelchair]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock the brakes and place your feet firmly on the footrest or the floor.
+    - Lean your chest towards your thighs.
+    - Rest your arms on your legs.
+    - Push on your thighs to come back up.
+  fr:
+    - Bloquez les freins, pieds bien posés sur le repose-pieds ou au sol.
+    - Penchez la poitrine vers les cuisses.
+    - Posez les bras sur les jambes.
+    - Remontez en poussant sur les cuisses.
+breathing: calm
+cautions: [balance]
+mistakes:
+  - {id: not-far-enough-torso, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: wheelchair-forward-lean
+  seconds: 7
+  angles:
+    hip: [95, 155]
+    shoulder: [25, 95]
+    elbow: [40, 60]
+    spine: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: [sensitive]
+audience: [wheelchair]
+reviews: []
+translations: {fr: machine}

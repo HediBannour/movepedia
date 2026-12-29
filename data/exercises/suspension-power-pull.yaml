@@ -1,0 +1,62 @@
+id: mv-0565
+slug: suspension-power-pull
+name: {en: Suspension Power Pull, fr: Tirage puissant avec rotation aux sangles}
+aliases:
+  en: [Suspension Strap Power Pull, Suspension Rotational Single-Arm Row, Suspended Power Pull]
+  fr: []
+pattern: horizontal_pull
+position: standing
+level: intermediate
+goals: [strength, muscle, posture]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: obliques, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold the handle with one hand, walk your feet forward and lean back with your arm straight.
+    - Keep one straight line from your heels to your head.
+    - Pull your chest up fast and reach towards the ceiling with the other hand.
+    - Return slowly. Change arms after the set.
+  fr:
+    - Tenez la poignée d'une main, avancez les pieds et penchez-vous en arrière, bras tendu.
+    - Gardez une ligne droite des talons à la tête.
+    - Tirez vite la poitrine vers la main et levez l'autre main vers le plafond.
+    - Revenez lentement. Changez de bras après la série.
+breathing: lift
+cautions: [strap]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: elbow-stops-too-early, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [suspension-single-arm-row]
+harder: []
+animation:
+  file: suspension-power-pull
+  seconds: 3.2
+  angles:
+    ankle: [-15, 0]
+    shoulder: [20, 120]
+    elbow: [20, 140]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

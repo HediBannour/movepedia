@@ -1,0 +1,58 @@
+id: mv-0264
+slug: barbell-overhead-press
+name: {en: Barbell Overhead Press, fr: Développé militaire à la barre}
+aliases:
+  en: [OHP, Overhead Press, Military Press, Standing Barbell Press]
+  fr: [Développé militaire, Développé épaules, Overhead press]
+pattern: vertical_push
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart, the weight at shoulder height. Move your head back a little to let the bar pass.
+    - Tighten your belly and buttocks.
+    - Push the weight straight up until your arms are straight above your head.
+    - Lower it slowly to your shoulders.
+  fr:
+    - Debout, pieds à largeur de hanches, la charge à hauteur d'épaules. Reculez un peu la tête pour laisser passer la barre.
+    - Serrez le ventre et les fessiers.
+    - Poussez la charge à la verticale jusqu'à tendre les bras au-dessus de la tête.
+    - Redescendez-la lentement aux épaules.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: weight-drifts-forward, form: front}
+easier: [standing-dumbbell-overhead-press, smith-machine-overhead-shoulder-press]
+harder: [z-press, overhead-pin-press]
+animation:
+  file: barbell-overhead-press
+  seconds: 3.4
+  angles:
+    shoulder: [20, 155]
+    elbow: [25, 150]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

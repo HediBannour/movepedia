@@ -1,0 +1,56 @@
+id: mv-2022
+slug: standing-cable-crunch
+name: {en: Standing Cable Crunch, fr: Enroulement debout à la poulie}
+aliases:
+  en: [Cable Standing Crunch, Standing Rope Crunch]
+  fr: [Crunch debout à la poulie]
+pattern: trunk_flexion
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand facing the high pulley with slightly bent knees and hold the rope beside your head.
+    - Keep your hips still.
+    - Curl your trunk and bring your elbows towards your thighs.
+    - Rise slowly.
+  fr:
+    - Debout face à la poulie haute, genoux légèrement pliés, tenez la corde de chaque côté de la tête.
+    - Gardez les hanches immobiles.
+    - Enroulez le buste et amenez les coudes vers les cuisses.
+    - Remontez lentement.
+breathing: lift
+cautions: [neck]
+mistakes:
+  - {id: hips-sit-back-to-pull, form: hips}
+  - {id: arms-pull-instead, form: arms}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: standing-cable-crunch
+  seconds: 3
+  angles:
+    knee: [30, 45]
+    hip: [25, 45]
+    ankle: [0, 20]
+    spine: [0, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

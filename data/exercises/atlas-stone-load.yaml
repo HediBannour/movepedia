@@ -1,0 +1,66 @@
+id: mv-1043
+slug: atlas-stone-load
+name: {en: Atlas Stone Load, fr: Chargement de pierre}
+aliases:
+  en: [Atlas Stone Lift, Stone to Shoulder]
+  fr: [Lever de pierre d'Atlas]
+pattern: hinge
+position: standing
+level: advanced
+goals: [strength, power]
+practices: [strongman]
+equipment: [strongman]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand over the stone, feet beside it, and wrap your arms around it.
+    - Pull it into your lap and sit back with it on your thighs.
+    - Hug it high against your chest.
+    - Stand up by driving your hips forward and place it on the platform.
+  fr:
+    - Placez-vous au-dessus de la pierre, pieds de part et d'autre, et entourez-la des bras.
+    - Tirez-la sur vos cuisses et asseyez-vous dessous.
+    - Serrez-la haut contre la poitrine.
+    - Redressez-vous en avançant les hanches et posez-la sur la plateforme.
+breathing: brace
+cautions: [back, hard]
+mistakes:
+  - {id: pulling-with-bent-arms, form: arms}
+  - {id: hips-stay-back, form: hips}
+  - {id: stages-run-together, form: tempo}
+  - {id: back-rounds}
+  - {id: load-drifts-away}
+easier: [sandbag-shouldering]
+harder: []
+animation:
+  file: atlas-stone-load
+  seconds: 9.4
+  angles:
+    knee: [5, 105]
+    hip: [-20, 130]
+    ankle: [0, 30]
+    shoulder: [65, 105]
+    elbow: [20, 45]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

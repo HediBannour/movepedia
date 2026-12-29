@@ -1,0 +1,60 @@
+id: mv-0841
+slug: plank-with-knee-to-elbow
+name: {en: Plank with Knee to Elbow, fr: "Planche, genou au coude"}
+aliases:
+  en: [Spiderman Plank, Plank Knee to Elbow]
+  fr: [Planche spiderman]
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength, conditioning]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start in a plank on your hands.
+    - Bring one knee out and up towards the elbow on the same side.
+    - Return the foot and change sides.
+    - Keep your hips low and your shoulders above your hands.
+  fr:
+    - Partez en planche sur les mains.
+    - Amenez un genou par l'extérieur vers le coude du même côté.
+    - Reposez le pied et changez de côté.
+    - Gardez les hanches basses et les épaules au-dessus des mains.
+breathing: lift
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: hips-are-too-high, form: pike}
+easier: [hand-plank, mountain-climber]
+harder: []
+animation:
+  file: plank-with-knee-to-elbow
+  seconds: 4
+  angles:
+    knee: [5, 135]
+    hip: [0, 90]
+    hip_side: [0, 70]
+    ankle: [5, 20]
+    shoulder: [70, 85]
+    elbow: [5, 50]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

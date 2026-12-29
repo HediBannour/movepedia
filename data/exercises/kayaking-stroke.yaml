@@ -1,0 +1,60 @@
+id: mv-1108
+slug: kayaking-stroke
+name: {en: Kayak Paddling, fr: Pagaie en kayak}
+aliases:
+  en: [Forward Kayak Stroke]
+  fr: [Coup de pagaie avant]
+pattern: locomotion
+position: seated
+level: intermediate
+goals: [conditioning, endurance]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: lats, role: primary}
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit tall with your feet on the footrests and wear a life jacket.
+    - Turn your chest and put the blade in the water near your feet.
+    - Pull by turning your body, until the blade reaches your hip.
+    - Lift it out and do the other side.
+  fr:
+    - Asseyez-vous bien droit, pieds sur les cale-pieds, gilet de sauvetage fermé.
+    - Tournez la poitrine et plantez la pale près des pieds.
+    - Tirez en tournant le buste, jusqu'à la hanche.
+    - Sortez la pale et changez de côté.
+breathing: rhythm
+cautions: [boat]
+mistakes:
+  - {id: only-the-arms-move, form: arms}
+  - {id: back-rounds, form: round}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: torso-leans-back}
+easier: []
+harder: []
+animation:
+  file: kayaking-stroke
+  seconds: 2.6
+  angles:
+    shoulder: [35, 120]
+    elbow: [65, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

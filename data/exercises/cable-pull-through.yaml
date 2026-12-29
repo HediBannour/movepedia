@@ -1,0 +1,59 @@
+id: mv-0132
+slug: cable-pull-through
+name: {en: Cable Pull-Through, fr: Tirage entre les jambes à la poulie}
+aliases:
+  en: [Cable Pullthrough, Rope Pull-Through, Glute Pull-Through]
+  fr: [Pull-through]
+pattern: hinge
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your back to a low anchor, the handle between your legs.
+    - Step forward until you feel tension, knees slightly bent.
+    - Push your hips back with a flat back and let your hands travel between your legs.
+    - Push your hips forward and stand tall; your arms do not pull.
+  fr:
+    - Dos à une attache basse, la poignée entre les jambes.
+    - Avancez jusqu'à sentir la tension, genoux légèrement pliés.
+    - Reculez les hanches, dos plat, et laissez les mains passer entre les jambes.
+    - Poussez les hanches vers l'avant et redressez-vous ; les bras ne tirent pas.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: []
+animation:
+  file: cable-pull-through
+  seconds: 3.6
+  angles:
+    knee: [5, 50]
+    hip: [-10, 105]
+    shoulder: [20, 45]
+    elbow: [20, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

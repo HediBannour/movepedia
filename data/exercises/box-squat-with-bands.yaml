@@ -1,0 +1,58 @@
+id: mv-1476
+slug: box-squat-with-bands
+name: {en: Box Squat with Bands, fr: Squat sur caisse avec élastiques}
+aliases:
+  en: [Banded Box Squat]
+  fr: [Box squat avec élastiques]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, power]
+practices: []
+equipment: [barbell, rack, box, band]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand in front of a box or a bench, feet shoulder-width apart. Rest the barbell on your upper back, hands just outside your shoulders. The bands pull harder as you rise.
+    - Push your hips back and sit down slowly until you touch the box.
+    - Stay tight for a moment; do not drop or bounce.
+    - Push through your heels and stand up.
+  fr:
+    - Debout devant une caisse ou un banc, pieds à largeur d'épaules. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules. Les élastiques tirent plus fort en montant.
+    - Reculez les hanches et asseyez-vous lentement jusqu'à toucher la caisse.
+    - Gardez le corps gainé un instant, sans vous laisser tomber ni rebondir.
+    - Poussez dans les talons et relevez-vous.
+breathing: lower
+cautions: [squat, band]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: stopping-above-the-box, form: half}
+easier: []
+harder: []
+animation:
+  file: box-squat-with-bands
+  seconds: 4.6
+  angles:
+    knee: [5, 110]
+    hip: [-5, 120]
+    ankle: [10, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

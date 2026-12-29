@@ -1,0 +1,51 @@
+id: mv-1944
+slug: incline-skullcrusher
+name: {en: Incline Skullcrusher, fr: Extension des bras sur banc incliné à la barre EZ}
+aliases:
+  en: [Incline EZ-Bar Triceps Extension, Incline Skull Crusher]
+  fr: [Skullcrusher incliné]
+pattern: elbow_extension
+position: supine
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [ez_bar, incline_bench]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie back on an inclined bench and hold the EZ bar by its angled parts above your shoulders, arms straight.
+    - Keep your upper arms still and bend only your elbows.
+    - Lower the weight slowly behind the top of your head.
+    - Straighten your arms again.
+  fr:
+    - Allongez-vous sur un banc incliné et tenez la barre EZ par ses parties coudées au-dessus des épaules, bras tendus.
+    - Gardez le haut des bras immobile et pliez seulement les coudes.
+    - Descendez lentement la charge derrière le sommet de la tête.
+    - Tendez de nouveau les bras.
+breathing: lower
+cautions: [elbow, overhead]
+mistakes:
+  - {id: elbows-spread-apart, form: wide}
+  - {id: only-half-of-the-way-elbows, form: half}
+easier: []
+harder: []
+animation:
+  file: incline-skullcrusher
+  seconds: 3.4
+  angles:
+    elbow: [10, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

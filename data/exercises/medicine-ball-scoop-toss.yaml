@@ -1,0 +1,63 @@
+id: mv-1060
+slug: medicine-ball-scoop-toss
+name: {en: Medicine Ball Scoop Toss, fr: Lancer en cuillère}
+aliases:
+  en: [Scoop Throw]
+  fr: [Lancer bas en rotation]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [power]
+practices: []
+equipment: [medicine_ball, wall]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand sideways to a wall and hold the ball at your back hip with low hands.
+    - Push off the back leg.
+    - Swing the ball up and forward with straight arms.
+    - Let it go at chest height and catch it again. Change sides after your set.
+  fr:
+    - De profil par rapport à un mur, tenez le ballon près de la hanche arrière, mains basses.
+    - Poussez sur la jambe arrière.
+    - Montez le ballon vers l'avant, bras tendus.
+    - Lâchez-le à hauteur de poitrine et rattrapez-le. Changez de côté après la série.
+breathing: sharp
+cautions: [space, back]
+mistakes:
+  - {id: back-rounds, form: round}
+  - {id: speed-without-control, form: tempo}
+  - {id: throwing-with-the-arms-only}
+  - {id: hips-do-not-turn}
+easier: []
+harder: []
+animation:
+  file: medicine-ball-scoop-toss
+  seconds: 2.4
+  angles:
+    knee: [5, 65]
+    hip: [-10, 75]
+    hip_side: [5, 45]
+    ankle: [-5, 20]
+    shoulder: [20, 60]
+    elbow: [15, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

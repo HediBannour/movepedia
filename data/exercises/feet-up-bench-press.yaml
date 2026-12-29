@@ -1,0 +1,55 @@
+id: mv-1831
+slug: feet-up-bench-press
+name: {en: Feet-Up Bench Press, fr: "Développé couché, pieds levés"}
+aliases:
+  en: [Feet-Up Barbell Bench Press, Legs-Up Bench Press, Feet-In-The-Air Bench Press]
+  fr: [Bench press pieds levés]
+pattern: horizontal_push
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, bench, rack]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench with your eyes under the bar and your shoulder blades pulled together. Lift your feet, hips and knees bent. Hold the barbell with your palms facing your feet.
+    - Lift the bar out and bring it above your shoulders, arms straight.
+    - Lower it slowly to the middle of your chest, elbows at about 45 to 70 degrees from your sides. Keep your lower back on the bench.
+    - Push it back up until your arms are straight.
+  fr:
+    - Allongez-vous sur le banc, les yeux sous la barre, omoplates serrées. Levez les pieds, hanches et genoux pliés. Tenez la barre paumes vers les pieds.
+    - Décrochez la barre et amenez-la au-dessus des épaules, bras tendus.
+    - Descendez-la lentement au milieu de la poitrine, coudes écartés du corps d'environ 45 à 70 degrés. Gardez le bas du dos sur le banc.
+    - Repoussez-la jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: [barbell-bench-press]
+harder: []
+animation:
+  file: feet-up-bench-press
+  seconds: 3.6
+  angles:
+    shoulder: [55, 90]
+    elbow: [15, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

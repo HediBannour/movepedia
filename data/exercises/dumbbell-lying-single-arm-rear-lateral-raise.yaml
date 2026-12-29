@@ -1,0 +1,55 @@
+id: mv-0296
+slug: dumbbell-lying-single-arm-rear-lateral-raise
+name: {en: Dumbbell Lying Single-Arm Rear Lateral Raise, fr: Élévation arrière allongé sur le côté}
+aliases:
+  en: [Lying Single-Arm Rear Lateral Raise, Chest-Supported Single-Arm Rear Delt Raise, One-Arm Lying Rear Lateral Raise]
+  fr: []
+pattern: shoulder_raise
+position: side
+level: intermediate
+goals: [muscle]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: side_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side on the bench with a light dumbbell in the upper hand. Start with your arm in front of your chest.
+    - Bend your elbow slightly.
+    - Lift your arm until it points up.
+    - Lower slowly. Change sides.
+  fr:
+    - Allongez-vous sur le côté sur le banc, un haltère léger dans la main du dessus. Partez bras devant la poitrine.
+    - Pliez légèrement le coude.
+    - Levez le bras jusqu'à la verticale.
+    - Redescendez lentement. Changez de côté.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: elbow-bends-too-much, form: bent}
+  - {id: head-drops-back, form: neck}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: dumbbell-lying-single-arm-rear-lateral-raise
+  seconds: 3.2
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

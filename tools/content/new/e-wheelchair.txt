@@ -1,0 +1,63 @@
+@wheelchair-propulsion|b seated locomotion endurance,daily wheelchair rhythm shoulder time|Propulsion en fauteuil|Wheelchair Pushing|Pousser son fauteuil
+Sit tall and place your hands on the rims, a little behind the top of the wheels. | Push forward with a long, smooth stroke. | Let go near the front and let your hands drop below the rims. | Bring them back relaxed and start again.
+Assis bien droit, mains sur les mains courantes, un peu en arrière du haut des roues. | Poussez vers l'avant d'un geste long et fluide. | Lâchez vers l'avant et laissez les mains passer sous les mains courantes. | Ramenez-les relâchées et recommencez.
+@wheelchair-push-up|i seated elbow_extension strength,daily wheelchair lift shoulder|Soulèvement en appui sur les bras, en fauteuil|Wheelchair Press-Up, Seated Lift|Push-up en fauteuil
+Lock the brakes and place your hands on the armrests or the wheels. | Lean forward a little. | Push down and straighten your arms to lift your hips. | Lower yourself slowly onto the seat.
+Bloquez les freins et posez les mains sur les accoudoirs ou les roues. | Penchez-vous un peu en avant. | Appuyez et tendez les bras pour décoller les fesses. | Redescendez lentement sur l'assise.
+@wheelchair-forward-lean|b seated hinge mobility,daily wheelchair calm balance|Inclinaison vers l'avant en fauteuil|Forward Lean Weight Shift|Report d'appui vers l'avant
+Lock the brakes and place your feet firmly on the footrest or the floor. | Lean your chest towards your thighs. | Rest your arms on your legs. | Push on your thighs to come back up.
+Bloquez les freins, pieds bien posés sur le repose-pieds ou au sol. | Penchez la poitrine vers les cuisses. | Posez les bras sur les jambes. | Remontez en poussant sur les cuisses.
+@wheelchair-side-lean|b seated lateral_trunk mobility,daily wheelchair calm balance|Inclinaison sur le côté en fauteuil|Side Lean Weight Shift|Report d'appui sur le côté
+Lock the brakes and hold one wheel or armrest. | Lean to that side until the opposite hip becomes light. | Stay for a few breaths. | Push back to the centre and change sides.
+Bloquez les freins et tenez une roue ou un accoudoir. | Penchez-vous de ce côté jusqu'à alléger la fesse opposée. | Restez quelques respirations. | Revenez au centre en poussant et changez de côté.
+@wheelchair-trunk-rotation|b seated rotation mobility,posture wheelchair calm back|Rotation du buste en fauteuil|Seated Trunk Rotation|Torsion en fauteuil
+Lock the brakes and sit as tall as you can. | Bring your hands in front of your chest or hold an armrest. | Turn your chest slowly to one side. | Return and turn to the other side.
+Bloquez les freins et redressez-vous le plus possible. | Placez les mains devant la poitrine ou tenez un accoudoir. | Tournez lentement la poitrine d'un côté. | Revenez et tournez de l'autre côté.
+@wheelchair-side-bend|b seated lateral_trunk mobility wheelchair calm balance|Étirement latéral en fauteuil|Seated Side Stretch|Flexion latérale en fauteuil
+Lock the brakes and hold a wheel or an armrest with one hand. | Raise the other arm. | Bend to the side of the lower hand. | Breathe, return and change sides.
+Bloquez les freins et tenez une roue ou un accoudoir d'une main. | Levez l'autre bras. | Inclinez-vous du côté de la main posée. | Respirez, revenez et changez de côté.
+@wheelchair-chest-opener|b seated stretch mobility,posture wheelchair calm shoulder|Ouverture de la poitrine en fauteuil|Seated Chest Stretch|Étirement de la poitrine en fauteuil
+Lock the brakes and sit as tall as you can. | Take your arms back and out to the sides, palms forward. | Lift your chest and draw your shoulder blades together. | Breathe and relax.
+Bloquez les freins et redressez-vous le plus possible. | Ouvrez les bras vers l'arrière et les côtés, paumes vers l'avant. | Levez la poitrine et rapprochez les omoplates. | Respirez et relâchez.
+@wheelchair-shoulder-blade-squeeze|b seated horizontal_pull posture,strength wheelchair lift shoulder|Serrage des omoplates en fauteuil|Scapular Squeeze, Scapular Retraction|Rapprochement des omoplates
+Sit tall with your elbows bent beside your body. | Pull your elbows back. | Draw your shoulder blades together for a moment. | Relax slowly without lifting your shoulders.
+Assis bien droit, coudes pliés le long du corps. | Tirez les coudes vers l'arrière. | Rapprochez les omoplates un instant. | Relâchez lentement sans monter les épaules.
+@wheelchair-arm-circles|b seated mobility warmup,mobility wheelchair rhythm shoulder|Cercles de bras en fauteuil|Seated Arm Circles|Rotation des bras en fauteuil
+Sit tall and stretch your arms out to the sides. | Draw small circles with your arms. | Make them a little larger if it is comfortable. | Change direction.
+Assis bien droit, bras tendus sur les côtés. | Tracez de petits cercles avec les bras. | Agrandissez-les un peu si c'est confortable. | Changez de sens.
+@wheelchair-punches|b seated locomotion conditioning,coordination wheelchair sharp shoulder time|Coups de poing en fauteuil|Seated Boxing, Seated Punches|Boxe en fauteuil
+Lock the brakes and raise your fists to your chin. | Punch forward with one arm and turn your trunk a little. | Bring the fist straight back to your chin. | Alternate at a steady rhythm.
+Bloquez les freins et montez les poings au menton. | Frappez devant avec un bras en tournant un peu le buste. | Ramenez le poing directement au menton. | Alternez à un rythme régulier.
+@wheelchair-cross-body-shoulder-stretch|b seated stretch mobility,recovery wheelchair calm shoulder uni time|Étirement de l'épaule, bras croisé, en fauteuil|Seated Posterior Shoulder Stretch|Étirement de l'arrière de l'épaule
+Sit tall and bring one arm across your chest. | Hold it above the elbow with the other hand. | Draw it gently towards you, shoulder low. | Breathe and change sides.
+Assis bien droit, passez un bras devant la poitrine. | Tenez-le au-dessus du coude avec l'autre main. | Ramenez-le doucement vers vous, épaule basse. | Respirez et changez de côté.
+@wheelchair-dumbbell-overhead-press|i seated vertical_push strength wheelchair,dumbbell lift overhead,balance|Développé au-dessus de la tête en fauteuil, haltères|Seated Shoulder Press|Développé épaules en fauteuil
+Lock the brakes and hold the dumbbells at shoulder height. | Tighten your belly and keep your back against the backrest. | Press the weights above your head. | Lower them slowly to your shoulders.
+Bloquez les freins et tenez les haltères à hauteur d'épaules. | Serrez le ventre, dos contre le dossier. | Poussez les charges au-dessus de la tête. | Redescendez lentement jusqu'aux épaules.
+@wheelchair-dumbbell-lateral-raise|b seated shoulder_raise strength,muscle wheelchair,dumbbell lift shoulder|Élévation latérale en fauteuil, haltères|Seated Lateral Raise|Élévations latérales en fauteuil
+Lock the brakes and hold a light dumbbell in each hand beside the wheels. | Raise your arms out to the sides, elbows slightly bent. | Stop at shoulder height. | Lower slowly without touching the wheels.
+Bloquez les freins, un haltère léger dans chaque main à côté des roues. | Levez les bras sur les côtés, coudes à peine pliés. | Arrêtez-vous à hauteur d'épaules. | Redescendez lentement sans toucher les roues.
+@wheelchair-dumbbell-front-raise|b seated shoulder_raise strength,muscle wheelchair,dumbbell lift shoulder|Élévation avant en fauteuil, haltères|Seated Front Raise|Élévations frontales en fauteuil
+Lock the brakes and hold a light dumbbell in each hand above your thighs. | Raise your arms in front of you. | Stop at shoulder height. | Lower slowly and keep your trunk still.
+Bloquez les freins, un haltère léger dans chaque main au-dessus des cuisses. | Levez les bras devant vous. | Arrêtez-vous à hauteur d'épaules. | Redescendez lentement, buste immobile.
+@wheelchair-dumbbell-curl|b seated elbow_flexion strength,muscle wheelchair,dumbbell lift elbow|Flexion des coudes en fauteuil, haltères|Seated Biceps Curl|Curl biceps en fauteuil
+Lock the brakes and hold a dumbbell in each hand beside the wheels, palms forward. | Bend your elbows and lift the weights towards your shoulders. | Keep your elbows beside your body. | Lower slowly until your arms are straight.
+Bloquez les freins, un haltère dans chaque main à côté des roues, paumes vers l'avant. | Pliez les coudes et montez les charges vers les épaules. | Gardez les coudes le long du corps. | Redescendez lentement jusqu'à tendre les bras.
+@wheelchair-dumbbell-triceps-extension|i seated elbow_extension strength,muscle wheelchair,dumbbell lift head,elbow|Extension des triceps en fauteuil, haltère|Seated Overhead Triceps Extension|Triceps au-dessus de la tête en fauteuil
+Lock the brakes and hold one dumbbell above your head with both hands. | Bend your elbows and lower the weight behind your head. | Keep your elbows pointing up. | Straighten your arms again.
+Bloquez les freins et tenez un haltère au-dessus de la tête à deux mains. | Pliez les coudes et descendez la charge derrière la tête. | Gardez les coudes vers le haut. | Tendez de nouveau les bras.
+@wheelchair-band-row|b seated horizontal_pull strength,posture wheelchair,band lift band|Tirage horizontal en fauteuil, élastique|Seated Band Row|Rowing élastique en fauteuil
+Fix the band in front of you at chest height, lock the brakes and hold both ends. | Pull your elbows back beside your body. | Draw your shoulder blades together. | Let your arms go forward slowly.
+Fixez l'élastique devant vous à hauteur de poitrine, bloquez les freins et tenez les deux bouts. | Tirez les coudes vers l'arrière, le long du corps. | Rapprochez les omoplates. | Laissez repartir les bras lentement.
+@wheelchair-band-pulldown|b seated vertical_pull strength,muscle wheelchair,band lift band|Tirage vertical en fauteuil, élastique|Seated Band Lat Pulldown|Tirage haut élastique en fauteuil
+Fix the band above and in front of you, lock the brakes and hold both ends. | Pull your elbows down towards your sides. | Keep your chest up and your shoulders low. | Let your arms rise slowly.
+Fixez l'élastique en hauteur devant vous, bloquez les freins et tenez les deux bouts. | Tirez les coudes vers le bas, vers les côtés. | Gardez la poitrine haute et les épaules basses. | Laissez remonter les bras lentement.
+@wheelchair-band-chest-press|b seated horizontal_push strength,muscle wheelchair,band lift band|Poussée vers l'avant en fauteuil, élastique|Seated Band Chest Press|Développé poitrine élastique en fauteuil
+Pass the band behind the backrest, lock the brakes and hold both ends at chest height. | Push your hands forward until your arms are straight. | Keep your back against the backrest. | Return slowly.
+Passez l'élastique derrière le dossier, bloquez les freins et tenez les deux bouts à hauteur de poitrine. | Poussez les mains devant jusqu'à tendre les bras. | Gardez le dos contre le dossier. | Revenez lentement.
+@wheelchair-band-pull-apart|b seated rear_delt posture,strength wheelchair,band lift band|Écartement de l'élastique en fauteuil|Seated Band Pull Apart|Ouverture élastique en fauteuil
+Hold a light band in front of you with straight arms at shoulder height. | Open your arms and stretch the band to your chest. | Draw your shoulder blades together. | Close slowly.
+Tenez un élastique léger devant vous, bras tendus à hauteur d'épaules. | Ouvrez les bras et étirez l'élastique jusqu'à la poitrine. | Rapprochez les omoplates. | Refermez lentement.
+@wheelchair-band-external-rotation|b seated shoulder_rotation strength,posture wheelchair,band lift band,shoulder|Rotation externe des épaules en fauteuil, élastique|Seated Band External Rotation|Rotation externe élastique en fauteuil
+Hold a light band with your elbows bent and close to your sides. | Turn your forearms out and stretch the band. | Keep your elbows against your body. | Return slowly.
+Tenez un élastique léger, coudes pliés contre les côtés. | Tournez les avant-bras vers l'extérieur en étirant l'élastique. | Gardez les coudes contre le corps. | Revenez lentement.

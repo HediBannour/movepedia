@@ -1,0 +1,220 @@
+---
+import '@/styles/global.css'
+import font from '@fontsource-variable/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-wght-normal.woff2?url'
+import type { Language } from '@movepedia/data'
+import { Icon } from '@/components/Icon'
+import { fill, ui } from '@/i18n/ui'
+import { addition, languages, nameOf, ready } from '@/lib/library'
+
+interface Props {
+  language: Language
+  title: string
+  description: string
+  /** Address without the language: "/exercises/push-up/". */
+  path: string
+  /** Pages that no person has reviewed stay out of search engines. */
+  index?: boolean
+  image?: string | null
+  data?: object | null
+  section?: 'exercises' | 'muscles' | 'program' | 'log' | 'tools' | 'guides' | 'favorites' | 'assistant' | 'account'
+  bare?: boolean
+  /** The languages in which this page exists, when it does not exist in all of them. */
+  only?: readonly Language[]
+}
+const { language, title, description, path, image, data, section, bare = false, only = languages } = Astro.props
+const t = ui[language]
+const added = addition(language)
+const index = (Astro.props.index ?? true) && (added?.open ?? true)
+const others = only.filter((l) => l !== language)
+const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+const at = (p: string, l: Language = language) => `${base}/${l}${p}`
+const full = (p: string) => new URL(p, Astro.site).href
+const menu = [
+  ['exercises', '/exercises/', t.nav.exercises],
+  ['muscles', '/muscles/', t.nav.muscles],
+  ['program', '/program/', t.nav.program],
+  ['log', '/log/', t.nav.log],
+  ['tools', '/tools/', t.nav.tools],
+  ['guides', '/guides/', t.nav.guides],
+] as const
+const pageTitle = title === t.site.name ? `${t.site.name} – ${t.site.tagline}` : `${title} – ${t.site.name}`
+---
+
+<!doctype html>
+<html lang={language}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    {!index && <meta name="robots" content="noindex, follow" />}
+    <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />
+    <link rel="canonical" href={full(at(path))} />
+    {only.filter((l) => ready.includes(l)).map((l) => <link rel="alternate" hreflang={l} href={full(at(path, l))} />)}
+    <link rel="alternate" hreflang="x-default" href={full(at(path, 'en'))} />
+    <link rel="icon" href={`${base}/icon.svg`} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={`${base}/icon-180.png`} />
+    <link rel="manifest" href={`${base}/${language}.webmanifest`} />
+    <meta name="theme-color" content="#d6e7e1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1d4a41" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={t.site.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={full(at(path))} />
+    <meta property="og:locale" content={language === 'fr' ? 'fr_FR' : language === 'en' ? 'en_US' : language} />
+    <meta property="og:image" content={full(image ?? `${base}/share.png`)} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {data && <script type="application/ld+json" is:inline set:html={JSON.stringify(data).replaceAll('<', '\\u003c')} />}
+    <script is:inline>
+      // Before the first picture, so that the page never flashes.
+      try {
+        const look = JSON.parse(localStorage.getItem('movepedia:look') || '{}')
+        if (look.theme) document.documentElement.dataset.theme = look.theme
+        if (look.comfort) document.documentElement.dataset.comfort = ''
+      } catch {}
+    </script>
+    <slot name="head" />
+  </head>
+  <body>
+    {
+      !bare && (
+        <>
+          <a class="hidden skip" href="#content">{t.nav.skip}</a>
+          <header class="top">
+            <div class="wrap bar">
+              <a class="mark" href={at('/')} aria-label={`${t.site.name}, ${t.nav.home}`}>
+                <svg viewBox="0 0 44 32" aria-hidden="true">
+                  <path class="trace" d="M9 26A17 17 0 0 1 34 12" />
+                  <path class="limb far" d="M22 28L9 26" />
+                  <path class="limb" d="M22 28L34 11" />
+                  <circle cx="34" cy="11" r="4" />
+                  <path class="ground" d="M1 29.500h42" />
+                </svg>
+                <span>Movepedia</span>
+              </a>
+              <nav class="wide" aria-label={t.nav.main}>
+                {menu.map(([id, href, label]) => (
+                  <a href={at(href)} aria-current={section === id ? 'page' : undefined}>{label}</a>
+                ))}
+              </nav>
+              <div class="looks">
+                <button type="button" data-look="comfort" aria-pressed="false" title={t.nav.comfortOn}><Icon name="text" /><span>{t.nav.comfort}</span></button>
+                <button type="button" data-look="theme" title={t.nav.theme}><Icon name="sun" /><span class="hidden">{t.nav.theme}</span></button>
+                {others.length === 1 ? (
+                  <a class="language" href={at(path, others[0])} hreflang={others[0]} lang={others[0]} title={added ? undefined : t.nav.languageLabel}><span class="long">{nameOf(others[0])}</span><span class="short">{others[0].toUpperCase()}</span></a>
+                ) : (
+                  <details class="languages">
+                    <summary title={t.nav.languages}><span class="hidden">{t.nav.languages}</span><span class="long" lang={language}>{nameOf(language)}</span><span class="short" aria-hidden="true">{language.toUpperCase()}</span></summary>
+                    <ul>{others.map((l) => <li><a href={at(path, l)} hreflang={l} lang={l}>{nameOf(l)}</a></li>)}</ul>
+                  </details>
+                )}
+              </div>
+              <details class="narrow">
+                <summary><Icon name="menu" /><span>{t.nav.menu}</span></summary>
+                <nav aria-label={t.nav.main}>
+                  {menu.map(([id, href, label]) => (
+                    <a href={at(href)} aria-current={section === id ? 'page' : undefined}>{label}</a>
+                  ))}
+                  {([['favorites', '/favorites/', t.footer.favorites], ['assistant', '/assistant/', t.footer.assistant], ['account', '/account/', t.footer.account]] as const).map(([id, href, label]) => (
+                    <a href={at(href)} aria-current={section === id ? 'page' : undefined}>{label}</a>
+                  ))}
+                </nav>
+              </details>
+            </div>
+          </header>
+        </>
+      )
+    }
+    <main id="content" tabindex="-1">
+      {added && !added.open && !bare && <p class="wrap unfinished">{fill(t.nav.unfinished, { n: Math.floor(added.read * 100) })}</p>}
+      <slot />
+    </main>
+    {
+      !bare && (
+        <footer class="bottom">
+          <div class="wrap">
+            <p class="promise">{t.footer.promise}</p>
+            <p class="read">{t.footer.use}</p>
+            <ul class="row">
+              <li><a href={at('/about/')}>{t.footer.about}</a></li>
+              <li><a href={at('/favorites/')}>{t.footer.favorites}</a></li>
+              <li><a href={at('/assistant/')}>{t.footer.assistant}</a></li>
+              <li><a href={at('/account/')}>{t.footer.account}</a></li>
+              <li><a href={at('/offline/')}>{t.footer.offline}</a></li>
+              <li><a href={at('/feedback/')}>{t.footer.feedback}</a></li>
+              <li><a href={at('/roadmap/')}>{t.footer.roadmap}</a></li>
+              <li><a href={at('/open/')}>{t.footer.open}</a></li>
+              <li><a href={at('/licences/')}>{t.footer.licences}</a></li>
+              <li><a href={at('/accessibility/')}>{t.footer.accessibility}</a></li>
+              <li><a href={at('/privacy/')}>{t.footer.privacy}</a></li>
+              <li><a href={at('/legal/')}>{t.footer.legal}</a></li>
+            </ul>
+            <p class="small">{t.footer.words}</p>
+          </div>
+        </footer>
+      )
+    }
+    <script>
+      import '@/lib/page'
+    </script>
+  </body>
+</html>
+
+<style>
+  /* The foot of the page starts under the first screen: what the programs draw later never pushes it. */
+  main { min-height: calc(100vh - 8rem); min-height: calc(100svh - 8rem); }
+  @media print { main { min-height: 0; } }
+  main:focus { outline: none; box-shadow: none; }
+  .top { background: var(--paper); border-bottom: 2px solid var(--ink); position: relative; z-index: 10; }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s5); min-height: 4rem; }
+  .mark { display: inline-flex; align-items: center; gap: var(--s2); color: var(--ink); text-decoration: none; font-size: 1.35rem; font-weight: 780; letter-spacing: -0.02em; margin-inline-end: auto; }
+  .mark svg { width: 2.75rem; height: 2rem; fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
+  .mark circle { fill: var(--ink); stroke: none; }
+  .mark .far { opacity: 0.35; }
+  .mark .trace { stroke-width: 2; stroke-dasharray: 0.1 4.5; }
+  .mark .ground { stroke: var(--tape); stroke-width: 4; stroke-linecap: butt; }
+  .wide { display: flex; gap: var(--s1); }
+  .wide a, .looks a, .looks button { display: inline-flex; align-items: center; gap: var(--s1); min-height: var(--tap); padding-inline: 0.7rem; color: var(--ink); text-decoration: none; font-weight: 600; background: none; border: 0; border-radius: 4px; cursor: pointer; }
+  .wide a:hover, .looks a:hover, .looks button:hover { background: var(--stage-low); }
+  .wide a[aria-current] { box-shadow: inset 0 -4px 0 var(--tape); }
+  .looks { display: flex; align-items: center; }
+  .looks button[aria-pressed='true'] { background: var(--ink); color: var(--paper); }
+  .languages { position: relative; }
+  .languages summary { display: inline-flex; align-items: center; min-height: var(--tap); padding-inline: 0.7rem; font-weight: 600; cursor: pointer; }
+  .languages ul { position: absolute; inset-inline-end: 0; z-index: 11; background: var(--paper); border: 2px solid var(--ink); border-radius: 6px; padding: var(--s1); }
+  .unfinished { background: var(--stage); border-inline-start: 6px solid var(--tape); padding-block: var(--s3); margin-top: var(--s4); }
+  .narrow { display: none; }
+  .narrow summary { display: inline-flex; align-items: center; gap: var(--s2); min-height: var(--tap); padding-inline: var(--s3); font-weight: 650; cursor: pointer; list-style: none; border: 2px solid var(--ink); border-radius: 6px; }
+  .narrow summary::-webkit-details-marker { display: none; }
+  .narrow nav { position: absolute; inset-inline: 0; top: 100%; background: var(--paper); border-bottom: 2px solid var(--ink); padding: var(--s3) var(--edge) var(--s5); display: grid; }
+  .narrow nav a { padding-block: 0.7rem; font-size: 1.2rem; font-weight: 650; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .narrow nav a[aria-current] { box-shadow: inset 6px 0 0 var(--tape); padding-inline-start: var(--s4); }
+  @media (max-width: 68rem) {
+    .wide { display: none; }
+    .narrow { display: block; }
+    .bar { gap: 0 var(--s2); }
+  }
+  @media (max-width: 36rem) {
+    .looks button span:not(.hidden), .looks .language { font-size: 0.95rem; }
+    .looks button[data-look='comfort'] span { display: none; }
+    .looks a, .looks button { padding-inline: 0.45rem; }
+    .mark { font-size: 1.15rem; }
+    .mark svg { width: 2.2rem; }
+    .narrow summary { padding-inline: 0.5rem; }
+    .narrow summary span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }      /* still read aloud */
+  }
+  .short { display: none; }
+  @media (max-width: 26rem) {
+    .bar { gap: 0 var(--s1); }
+    .short { display: inline; }
+    .long { display: none; }
+    :root[data-comfort] .mark span { display: none; }
+  }
+  @media (max-width: 21rem) { :root:not([data-comfort]) .mark svg { display: none; } }
+  .bottom { border-top: 2px solid var(--ink); margin-top: var(--s7); padding-block: var(--s6); }
+  .bottom .wrap > * + * { margin-top: var(--s4); }
+  .promise { font-size: 1.25rem; font-weight: 700; }
+  .bottom ul { gap: 0 var(--s5); }
+  .bottom li a { display: inline-flex; min-height: var(--tap); align-items: center; }
+</style>

@@ -1,0 +1,58 @@
+id: mv-1503
+slug: smith-machine-sumo-squat
+name: {en: Smith Machine Sumo Squat, fr: Squat sumo à la barre guidée}
+aliases:
+  en: [Smith Sumo Squat, Smith Machine Wide Squat]
+  fr: []
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [smith_machine]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: adductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet well wider than your shoulders, toes turned out. Set the guided bar on your upper back and unlock it.
+    - Sit straight down and press your knees out over your toes.
+    - Go as low as you can with a flat back and your heels down.
+    - Push the floor away and stand up tall.
+  fr:
+    - Debout, pieds nettement plus écartés que les épaules, pointes ouvertes. Placez la barre guidée sur le haut du dos et déverrouillez-la.
+    - Descendez à la verticale en poussant les genoux au-dessus des orteils.
+    - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
+    - Poussez dans le sol et redressez-vous complètement.
+breathing: lower
+cautions: [squat, machine]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: squat-is-too-shallow, form: half}
+easier: []
+harder: []
+animation:
+  file: smith-machine-sumo-squat
+  seconds: 4
+  angles:
+    knee: [10, 105]
+    hip: [5, 80]
+    hip_side: [20, 40]
+    ankle: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

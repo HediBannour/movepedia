@@ -1,0 +1,14 @@
+name: Review by a professional
+description: You are a doctor, physiotherapist, coach or another professional and agree to check pages. En français aussi.
+labels: [review]
+body:
+  - type: markdown
+    attributes: { value: 'Your name and profession will appear on the pages that you approve, after you have agreed in writing. Do not post your phone number or a document here: a maintainer will write to you.' }
+  - type: input
+    id: profession
+    attributes: { label: Your profession and country }
+    validations: { required: true }
+  - type: textarea
+    id: field
+    attributes: { label: 'Which movements or which people do you know best?' }
+    validations: { required: true }

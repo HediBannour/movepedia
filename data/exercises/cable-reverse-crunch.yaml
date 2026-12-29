@@ -1,0 +1,55 @@
+id: mv-1115
+slug: cable-reverse-crunch
+name: {en: Cable Reverse Crunch, fr: Crunch inversé à la poulie}
+aliases:
+  en: [Lying Cable Knee Tuck]
+  fr: [Enroulement du bassin à la poulie]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [cable, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your feet towards the low pulley and the cuffs on your ankles.
+    - Bend your knees above your hips.
+    - Curl your hips off the floor and bring your knees towards your chest.
+    - Lower slowly without arching.
+  fr:
+    - Allongez-vous sur le dos, pieds vers la poulie basse, sangles aux chevilles.
+    - Pliez les genoux au-dessus des hanches.
+    - Enroulez le bassin et amenez les genoux vers la poitrine.
+    - Redescendez lentement sans cambrer.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: legs-swing-to-help, form: swing}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: cable-reverse-crunch
+  seconds: 3.2
+  angles:
+    knee: [90, 110]
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

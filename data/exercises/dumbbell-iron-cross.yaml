@@ -1,0 +1,56 @@
+id: mv-0946
+slug: dumbbell-iron-cross
+name: {en: Dumbbell Iron Cross, fr: Croix de fer aux haltères}
+aliases:
+  en: [Standing Iron Cross]
+  fr: [Croix aux haltères]
+pattern: shoulder_raise
+position: standing
+level: intermediate
+goals: [muscle, endurance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: traps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with light dumbbells held straight in front of you at shoulder height.
+    - Open your arms to the sides without lowering them.
+    - Bring them back in front of you.
+    - Lower the weights after the last rep.
+  fr:
+    - Debout, haltères légers tenus bras tendus devant vous, à hauteur d'épaules.
+    - Ouvrez les bras sur les côtés sans les baisser.
+    - Ramenez-les devant vous.
+    - Baissez les charges après la dernière répétition.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: arms-sink, form: drop}
+  - {id: lower-back-arches, form: arch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-bend-too-much}
+  - {id: body-swings-to-help}
+easier: []
+harder: []
+animation:
+  file: dumbbell-iron-cross
+  seconds: 3.8
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

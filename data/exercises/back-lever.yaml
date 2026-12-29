@@ -1,0 +1,57 @@
+id: mv-0981
+slug: back-lever
+name: {en: Back Lever, fr: Planche arrière à la barre}
+aliases:
+  en: [Full Back Lever]
+  fr: [Back lever]
+pattern: trunk_stability
+position: hanging
+level: advanced
+goals: [strength, posture]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: core, role: primary}
+  - {id: chest, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hang from a bar and pass your legs between your arms to turn upside down.
+    - Lower your body slowly behind you, face to the floor.
+    - Stop when it is flat, arms straight.
+    - Hold briefly, then come back the way you went.
+  fr:
+    - Suspendez-vous à une barre et passez les jambes entre les bras pour vous renverser.
+    - Descendez lentement le corps derrière vous, visage vers le sol.
+    - Arrêtez-vous à l'horizontale, bras tendus.
+    - Tenez brièvement, puis revenez par le même chemin.
+breathing: hold
+cautions: [hard, hang, shoulder]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: hips-drop, form: low}
+easier: [tuck-front-lever, skin-the-cat, inverted-hang, german-hang]
+harder: []
+animation:
+  file: back-lever
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

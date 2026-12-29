@@ -1,0 +1,63 @@
+id: mv-1513
+slug: split-clean
+name: {en: Split Clean, fr: Épaulé en fente}
+aliases:
+  en: [Split-Style Clean]
+  fr: [Split clean]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, coordination]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start with the bar close to your legs, back flat, arms straight.
+    - Stand up fast by straightening your hips, knees and ankles.
+    - Pull yourself under the bar and land with one foot in front and one behind, elbows forward.
+    - Catch the bar on the front of your shoulders, stand up and bring your feet back side by side. Change the front leg from time to time.
+  fr:
+    - Partez barre près des jambes, dos plat, bras tendus.
+    - Redressez-vous vite en tendant hanches, genoux et chevilles.
+    - Tirez-vous sous la barre et réceptionnez-vous un pied devant, un pied derrière, coudes vers l'avant.
+    - Recevez la barre sur l'avant des épaules, relevez-vous et ramenez les pieds côte à côte. Changez parfois de jambe avant.
+breathing: brace
+cautions: [heavy, technique]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: []
+harder: []
+animation:
+  file: split-clean
+  seconds: 6.4
+  angles:
+    knee: [5, 105]
+    hip: [-5, 140]
+    ankle: [-20, 40]
+    shoulder: [25, 85]
+    elbow: [25, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

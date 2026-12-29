@@ -1,0 +1,137 @@
+# French names of the parts of the 3D body (English and Latin names come with the body itself).
+rectus_abdominis: Droit de l'abdomen
+external_oblique: Oblique externe
+internal_oblique: Oblique interne
+transversus_abdominis: Transverse de l'abdomen
+quadratus_lumborum: Carré des lombes
+pelvic_floor: Plancher pelvien
+latissimus_dorsi: Grand dorsal
+serratus_anterior: Dentelé antérieur
+pectoralis_major_clavicular: Grand pectoral, partie claviculaire
+pectoralis_major_sternocostal: Grand pectoral, partie sterno-costale
+pectoralis_major_abdominal: Grand pectoral, partie abdominale
+pectoralis_minor: Petit pectoral
+trapezius_middle: Trapèze, partie moyenne
+trapezius_lower: Trapèze, partie inférieure
+trapezius_upper: Trapèze, partie supérieure
+rhomboids: Rhomboïdes
+teres_major: Grand rond
+erector_spinae: Érecteur du rachis
+deep_spinal_muscles: Muscles profonds de la colonne (multifides)
+serratus_posterior_inferior: Dentelé postérieur inférieur
+intercostals: Muscles intercostaux
+sternocleidomastoid: Sterno-cléido-mastoïdien
+scalenes: Scalènes
+levator_scapulae: Élévateur de la scapula
+splenius: Splénius
+semispinalis_capitis: Semi-épineux de la tête
+infrahyoid_muscles: Muscles infra-hyoïdiens
+deltoid_anterior: Deltoïde, partie antérieure
+deltoid_lateral: Deltoïde, partie moyenne
+deltoid_posterior: Deltoïde, partie postérieure
+supraspinatus: Supra-épineux
+infraspinatus: Infra-épineux
+teres_minor: Petit rond
+subscapularis: Subscapulaire
+biceps_brachii_long: Biceps brachial, chef long
+biceps_brachii_short: Biceps brachial, chef court
+coracobrachialis: Coraco-brachial
+brachialis: Brachial
+triceps_long: Triceps brachial, chef long
+triceps_lateral: Triceps brachial, chef latéral
+triceps_medial: Triceps brachial, chef médial
+anconeus: Anconé
+brachioradialis: Brachio-radial
+extensor_carpi_radialis_longus: Long extenseur radial du carpe
+extensor_carpi_radialis_brevis: Court extenseur radial du carpe
+extensor_digitorum: Extenseur des doigts
+extensor_carpi_ulnaris: Extenseur ulnaire du carpe
+supinator: Supinateur
+thumb_extensors: Muscles longs du pouce (abducteur et extenseurs)
+pronator_teres: Rond pronateur
+flexor_carpi_radialis: Fléchisseur radial du carpe
+palmaris_longus: Long palmaire
+flexor_carpi_ulnaris: Fléchisseur ulnaire du carpe
+flexor_digitorum_superficialis: Fléchisseur superficiel des doigts
+flexor_digitorum_profundus: Fléchisseur profond des doigts
+flexor_pollicis_longus: Long fléchisseur du pouce
+pronator_quadratus: Carré pronateur
+gluteus_maximus: Grand fessier
+gluteus_medius: Moyen fessier
+gluteus_minimus: Petit fessier
+tensor_fasciae_latae: Tenseur du fascia lata
+piriformis: Piriforme
+deep_hip_rotators: Rotateurs profonds de la hanche
+iliacus: Iliaque
+psoas_major: Grand psoas
+sartorius: Sartorius
+rectus_femoris: Droit fémoral
+vastus_lateralis: Vaste latéral
+vastus_medialis: Vaste médial
+vastus_intermedius: Vaste intermédiaire
+adductor_longus: Long adducteur
+adductor_brevis: Court adducteur
+adductor_magnus: Grand adducteur
+gracilis: Gracile
+pectineus: Pectiné
+biceps_femoris_long: Biceps fémoral, chef long
+biceps_femoris_short: Biceps fémoral, chef court
+semitendinosus: Semi-tendineux
+semimembranosus: Semi-membraneux
+gastrocnemius_medial: Gastrocnémien, chef médial
+gastrocnemius_lateral: Gastrocnémien, chef latéral
+soleus: Soléaire
+popliteus: Poplité
+tibialis_posterior: Tibial postérieur
+flexor_digitorum_longus: Long fléchisseur des orteils
+flexor_hallucis_longus: Long fléchisseur de l'hallux
+tibialis_anterior: Tibial antérieur
+extensor_digitorum_longus: Long extenseur des orteils
+extensor_hallucis_longus: Long extenseur de l'hallux
+fibularis_longus: Long fibulaire
+fibularis_brevis: Court fibulaire
+thenar_muscles: Muscles thénariens
+adductor_pollicis: Adducteur du pouce
+hypothenar_muscles: Muscles hypothénariens
+interossei_hand: Interosseux de la main
+lumbricals_hand: Lombricaux de la main
+abductor_hallucis: Abducteur de l'hallux
+flexor_digitorum_brevis: Court fléchisseur des orteils
+little_toe_muscles: Muscles du petit orteil
+flexor_hallucis_brevis: Court fléchisseur de l'hallux
+adductor_hallucis: Adducteur de l'hallux
+extensor_hallucis_brevis: Court extenseur de l'hallux
+interossei_foot: Interosseux et lombricaux du pied
+hip_bone: Os coxal
+sacrum: Sacrum
+lumbar_vertebrae: Vertèbres lombaires
+thoracic_vertebrae: Vertèbres thoraciques
+cervical_vertebrae: Vertèbres cervicales
+intervertebral_discs: Disques intervertébraux
+ribs: Côtes
+costal_cartilage: Cartilages costaux
+sternum: Sternum
+scapula: Scapula (omoplate)
+clavicle: Clavicule
+humerus: Humérus
+radius: Radius
+ulna: Ulna
+skull: Crâne
+mandible: Mandibule
+hand_bones: Os de la main
+femur: Fémur
+patella: Patella (rotule)
+tibia: Tibia
+fibula: Fibula (péroné)
+foot_bones: Os du pied
+linea_alba: Ligne blanche
+thoracolumbar_fascia: Fascia thoraco-lombaire
+iliotibial_tract: Tractus ilio-tibial
+calcaneal_tendon: Tendon calcanéen (d'Achille)
+patellar_ligament: Ligament patellaire
+larynx: Larynx
+flexor_retinaculum: Rétinaculum des fléchisseurs
+long_plantar_ligament: Ligament plantaire long
+head: Tête
+hand: Main
+foot: Pied

@@ -1,0 +1,53 @@
+id: mv-1932
+slug: single-arm-cable-curl
+name: {en: Single-Arm Cable Curl, fr: Flexion d'un bras à la poulie basse}
+aliases:
+  en: [One-Arm Cable Curl, Single-Arm Low-Pulley Curl, Unilateral Cable Curl]
+  fr: [Curl poulie à un bras]
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall facing the low pulley with the handle in one hand, elbow close to your side, palm up.
+    - Bend that elbow and lift the handle towards your shoulder.
+    - Keep your upper arm and trunk still.
+    - Lower slowly until the arm is straight. Change arms after your set.
+  fr:
+    - Debout face à la poulie basse, la poignée dans une main, coude près du corps, paume vers le haut.
+    - Pliez ce coude et montez la poignée vers l'épaule.
+    - Gardez le haut du bras et le buste immobiles.
+    - Redescendez lentement jusqu'à tendre le bras. Changez de bras après la série.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: elbow-drifts-forward, form: drift}
+  - {id: arm-does-not-straighten, form: half}
+easier: []
+harder: []
+animation:
+  file: single-arm-cable-curl
+  seconds: 3.2
+  angles:
+    elbow: [10, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

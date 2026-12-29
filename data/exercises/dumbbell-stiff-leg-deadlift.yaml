@@ -1,0 +1,61 @@
+id: mv-0104
+slug: dumbbell-stiff-leg-deadlift
+name: {en: Dumbbell Stiff-Leg Deadlift, fr: Soulevé de terre jambes tendues avec haltères}
+aliases:
+  en: [Straight-Leg Dumbbell Deadlift, DB Stiff-Leg Deadlift, Dumbbell Straight-Leg Deadlift]
+  fr: []
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart and your legs almost straight. Hold a dumbbell in each hand in front of your thighs.
+    - Bend at the hips and lower the weight in front of your legs, back flat.
+    - Go as far as the back of your thighs allows.
+    - Lift your trunk by pushing your hips forward.
+  fr:
+    - Debout, pieds à largeur de hanches, jambes presque tendues. Tenez un haltère dans chaque main, devant les cuisses.
+    - Penchez-vous à partir des hanches et descendez la charge devant les jambes, dos plat.
+    - Allez aussi loin que l'arrière des cuisses le permet.
+    - Redressez le buste en poussant les hanches vers l'avant.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [kettlebell-romanian-deadlift]
+harder: [barbell-romanian-deadlift]
+animation:
+  file: dumbbell-stiff-leg-deadlift
+  seconds: 4
+  angles:
+    hip: [0, 100]
+    ankle: [-15, 10]
+    shoulder: [20, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

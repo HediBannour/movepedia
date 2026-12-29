@@ -1,0 +1,55 @@
+id: mv-1176
+slug: frog-stretch
+name: {en: Frog Stretch, fr: Étirement de la grenouille}
+aliases:
+  en: [Kneeling Groin Stretch, Frog Pose]
+  fr: [Posture de la grenouille]
+pattern: stretch
+position: quadruped
+level: intermediate
+goals: [mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - On all fours, slide your knees apart, shins in line with your thighs.
+    - Rest on your forearms.
+    - Push your hips back gently until your inner thighs stretch.
+    - Come out by bringing your knees closer first.
+  fr:
+    - À quatre pattes, écartez les genoux, tibias dans l'axe des cuisses.
+    - Posez les avant-bras.
+    - Reculez doucement les hanches jusqu'à étirer l'intérieur des cuisses.
+    - Sortez en rapprochant d'abord les genoux.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: not-far-enough-hips, form: half}
+  - {id: bouncing}
+easier: [bound-angle-pose]
+harder: []
+animation:
+  file: frog-stretch
+  seconds: 6.4
+  angles:
+    hip_side: [40, 55]
+    shoulder: [115, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

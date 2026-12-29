@@ -1,0 +1,65 @@
+id: mv-1403
+slug: badminton-smash
+name: {en: Badminton Smash, fr: Smash au badminton}
+aliases:
+  en: [Badminton Jump Smash, Jumping Smash]
+  fr: [Smash sauté au badminton]
+pattern: jump
+position: standing
+level: advanced
+goals: [power, coordination]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: obliques, role: primary}
+  - {id: lats, role: secondary}
+  - {id: core, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Turn side-on under the shuttle, racket up and the other arm pointing at it.
+    - Bend your knees, then jump and turn your body towards the net.
+    - Hit the shuttle as high as you can, in front of you, with a quick turn of the forearm.
+    - Land softly with bent knees and get ready for the next shot.
+  fr:
+    - Placez-vous de profil sous le volant, raquette haute et l'autre bras pointé vers lui.
+    - Pliez les genoux, puis sautez en tournant le corps vers le filet.
+    - Frappez le volant le plus haut possible, devant vous, d'une rotation rapide de l'avant-bras.
+    - Retombez en souplesse, genoux pliés, et préparez-vous pour le coup suivant.
+breathing: sharp
+cautions: [gesture, impact]
+mistakes:
+  - {id: only-the-arm-works, form: arm}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: contact-is-too-low, form: low}
+easier: []
+harder: []
+animation:
+  file: badminton-smash
+  seconds: 2.9
+  angles:
+    knee: [45, 75]
+    hip: [5, 45]
+    hip_side: [0, 55]
+    ankle: [-15, 35]
+    shoulder: [40, 160]
+    elbow: [5, 125]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

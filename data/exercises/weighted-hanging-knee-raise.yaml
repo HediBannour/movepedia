@@ -1,0 +1,57 @@
+id: mv-2044
+slug: weighted-hanging-knee-raise
+name: {en: Weighted Hanging Knee Raise, fr: "Levée de genoux suspendu, lestée"}
+aliases:
+  en: [Loaded Hanging Knee Raise, Dumbbell Hanging Knee Raise]
+  fr: []
+pattern: trunk_flexion
+position: hanging
+level: advanced
+goals: [strength]
+practices: []
+equipment: [pullup_bar, dumbbell]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms, shoulders down. Hold a light dumbbell between your feet.
+    - Do not swing.
+    - Lift your knees and curl your pelvis up.
+    - Lower your legs slowly.
+  fr:
+    - Suspendez-vous à la barre, bras tendus, épaules basses. Tenez un haltère léger entre les pieds.
+    - Ne vous balancez pas.
+    - Montez les genoux et enroulez le bassin.
+    - Redescendez lentement les jambes.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: legs-lift-only-a-little, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [hanging-knee-raises]
+harder: []
+animation:
+  file: weighted-hanging-knee-raise
+  seconds: 3.2
+  angles:
+    knee: [10, 110]
+    hip: [0, 110]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

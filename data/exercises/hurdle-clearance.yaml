@@ -1,0 +1,64 @@
+id: mv-1428
+slug: hurdle-clearance
+name: {en: Hurdle Clearance, fr: Passage de haie}
+aliases:
+  en: [Hurdling, Hurdle Stride, Running over Hurdles]
+  fr: [Franchissement de haie, Course de haies]
+pattern: jump
+position: standing
+level: advanced
+goals: [power, coordination, mobility]
+practices: [sports]
+equipment: [hurdles]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: abductors, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Run towards the hurdle and take off well before it, without slowing down.
+    - Drive your front knee up, then stretch the leg over the hurdle and lean your chest forward.
+    - Bring the back leg round to the side, knee and foot at the same height, toes up.
+    - Put the front foot down quickly under you and run on.
+  fr:
+    - Courez vers la haie et prenez votre appel bien avant, sans ralentir.
+    - Montez le genou avant, puis tendez la jambe au-dessus de la haie en penchant le buste vers l'avant.
+    - Ramenez la jambe arrière par le côté, genou et pied à la même hauteur, orteils relevés.
+    - Reposez vite le pied avant sous vous et continuez à courir.
+breathing: sharp
+cautions: [impact, space]
+mistakes:
+  - {id: jumping-over-instead-of-running-over, form: high}
+  - {id: trail-knee-stays-down, form: trail}
+  - {id: torso-too-upright, form: upright}
+easier: []
+harder: []
+animation:
+  file: hurdle-clearance
+  seconds: 1.5
+  angles:
+    knee: [5, 115]
+    hip: [-30, 140]
+    hip_side: [0, 65]
+    ankle: [-30, 20]
+    shoulder: [15, 90]
+    elbow: [15, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

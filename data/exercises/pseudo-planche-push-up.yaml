@@ -1,0 +1,60 @@
+id: mv-0985
+slug: pseudo-planche-push-up
+name: {en: Pseudo Planche Push-Up, fr: Pompe épaules en avant}
+aliases:
+  en: [Lean Push-Up, Planche Push-Up on Feet]
+  fr: [Pompe pseudo-planche]
+pattern: horizontal_push
+position: plank
+level: advanced
+goals: [strength]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: core, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Take a push-up position with your hands beside your waist, fingers turned out.
+    - Lean forward so that your shoulders pass your hands.
+    - Lower your chest, keeping the lean.
+    - Push up without moving back.
+  fr:
+    - En position de pompe, placez les mains à hauteur de la taille, doigts vers l'extérieur.
+    - Penchez-vous vers l'avant pour que les épaules dépassent les mains.
+    - Descendez la poitrine en gardant cette inclinaison.
+    - Repoussez sans reculer.
+breathing: lower
+cautions: [wrist, hard]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+  - {id: elbows-flare-out}
+  - {id: head-drops-forward}
+easier: [planche-lean]
+harder: [tuck-planche]
+animation:
+  file: pseudo-planche-push-up
+  seconds: 3
+  angles:
+    ankle: [15, 30]
+    shoulder: [10, 45]
+    elbow: [5, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

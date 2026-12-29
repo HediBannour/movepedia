@@ -1,0 +1,55 @@
+id: mv-1899
+slug: lu-raise
+name: {en: Lu Raise, fr: Élévation latérale jusqu'au-dessus de la tête}
+aliases:
+  en: [Full-Range Lateral Raise, Overhead Lateral Raise, Lateral Raise to Overhead]
+  fr: [Lu raise]
+pattern: shoulder_raise
+position: standing
+level: intermediate
+goals: [muscle, mobility]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with a dumbbell in each hand at your sides, palms facing in.
+    - Bend your elbows slightly.
+    - Lift your arms out to the sides and keep going, turning your palms up, until they are straight above your head.
+    - Lower slowly the same way.
+  fr:
+    - Debout, bien droit, un haltère dans chaque main le long du corps, paumes vers l'intérieur.
+    - Pliez légèrement les coudes.
+    - Levez les bras sur les côtés et continuez, paumes tournées vers le haut, jusqu'à les tendre au-dessus de la tête.
+    - Redescendez lentement par le même chemin.
+breathing: lift
+cautions: [shoulder, overhead]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-bend-too-much, form: bent}
+easier: [dumbbell-lateral-raise]
+harder: []
+animation:
+  file: lu-raise
+  seconds: 4.6
+  angles:
+    shoulder: [15, 170]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

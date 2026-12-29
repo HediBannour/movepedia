@@ -1,0 +1,54 @@
+id: mv-0763
+slug: seated-side-bend-on-a-chair
+name: {en: Seated Side Bend on a Chair, fr: Inclinaison latérale sur une chaise}
+aliases:
+  en: [Chair Side Bend, Seated Side Stretch]
+  fr: [Étirement latéral assis]
+pattern: lateral_trunk
+position: seated
+level: beginner
+goals: [mobility]
+practices: [office]
+equipment: [chair]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit tall and hold the seat with one hand.
+    - Raise the other arm.
+    - Lean to the side of the hand on the seat.
+    - Keep both hips down and breathe. Change sides.
+  fr:
+    - Asseyez-vous bien droit et tenez l'assise d'une main.
+    - Levez l'autre bras.
+    - Penchez-vous du côté de la main posée.
+    - Gardez les deux fesses sur l'assise et respirez. Changez de côté.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: bending-forward-as-well, form: lean}
+  - {id: hips-come-off-the-seat, form: hips}
+easier: []
+harder: [standing-side-stretch]
+animation:
+  file: seated-side-bend-on-a-chair
+  seconds: 5.6
+  angles:
+    shoulder: [25, 60]
+    elbow: [40, 85]
+    spine: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

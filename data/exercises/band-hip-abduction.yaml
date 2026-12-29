@@ -1,0 +1,56 @@
+id: mv-0162
+slug: band-hip-abduction
+name: {en: Band Hip Abduction, fr: Levée de jambe latérale debout avec élastique}
+aliases:
+  en: [Banded Hip Abduction, Band Side Hip Abduction, Standing Band Hip Abduction]
+  fr: []
+pattern: hip_abduction
+position: standing
+level: beginner
+goals: [strength, balance]
+practices: []
+equipment: [band]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall on one leg and hold on if you need to. Put a band around your ankles.
+    - Move the other leg out to the side with the toes pointing forward.
+    - Keep your trunk upright and your hips level.
+    - Return slowly. Change sides.
+  fr:
+    - Tenez-vous droit sur une jambe, en vous tenant si besoin. Placez un élastique autour des chevilles.
+    - Écartez l'autre jambe sur le côté, orteils vers l'avant.
+    - Gardez le buste droit et le bassin horizontal.
+    - Revenez lentement. Changez de côté.
+breathing: lift
+cautions: [balance, band]
+mistakes:
+  - {id: body-leans-away, form: side}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [bodyweight-hip-abduction, standing-hip-abduction]
+harder: [banded-monster-walk]
+animation:
+  file: band-hip-abduction
+  seconds: 2.8
+  angles:
+    hip_side: [10, 30]
+    shoulder: [60, 80]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

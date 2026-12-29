@@ -1,0 +1,58 @@
+id: mv-1676
+slug: seal-crawl
+name: {en: Seal Crawl, fr: Marche du phoque}
+aliases:
+  en: [Seal Walk, Walrus Walk]
+  fr: [Phoque]
+pattern: locomotion
+position: prone
+level: intermediate
+goals: [strength, conditioning]
+practices: []
+equipment: [none]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: chest, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your stomach on a smooth floor and straighten your arms, hands under your shoulders.
+    - Keep your legs long and let the tops of your feet slide.
+    - Walk forward with your hands only.
+    - Tighten your belly and glutes so that your lower back does not sag.
+  fr:
+    - À plat ventre sur un sol lisse, tendez les bras, mains sous les épaules.
+    - Gardez les jambes longues et laissez glisser le dessus des pieds.
+    - Avancez seulement avec les mains.
+    - Serrez le ventre et les fessiers pour ne pas creuser le bas du dos.
+breathing: rhythm
+cautions: [wrist, spine]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: lower-back-arches, form: sag}
+  - {id: legs-help, form: legs}
+easier: []
+harder: []
+animation:
+  file: seal-crawl
+  seconds: 1.7
+  angles:
+    shoulder: [10, 35]
+    elbow: [40, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,26 @@
+slug: anatomy
+title: { en: Muscles in a few words, fr: Les muscles en quelques mots }
+short:
+  en: 'A muscle can only pull. It moves the joints that it crosses. That is why muscles work in pairs and in teams, and why one exercise trains several at once.'
+  fr: 'Un muscle ne sait que tirer. Il fait bouger les articulations qu''il croise. C''est pourquoi les muscles travaillent par paires et en équipe, et pourquoi un exercice en fait travailler plusieurs.'
+parts:
+  - title: { en: 'Pulling, never pushing', fr: 'Tirer, jamais pousser' }
+    text:
+      - { en: 'A muscle is fixed to bones on both sides of a joint. When it shortens, it brings them closer. To push something away, the triceps pulls the elbow straight.', fr: 'Un muscle s''attache à des os de part et d''autre d''une articulation. Quand il se raccourcit, il les rapproche. Pour repousser un objet, le triceps tire et tend le coude.' }
+      - { en: 'The muscle on the other side does the opposite. The biceps bends the elbow, the triceps straightens it. Train both sides.', fr: 'Le muscle de l''autre côté fait l''inverse. Le biceps plie le coude, le triceps le tend. Travaillez les deux côtés.' }
+  - title: { en: Three ways to work, fr: Trois façons de travailler }
+    text:
+      - { en: 'A muscle works while it shortens (standing up), while it holds (staying halfway), and while it lengthens under a load (sitting down slowly). New movements with a lot of lowering are the ones that make you sore.', fr: 'Un muscle travaille en se raccourcissant (se lever), en tenant (rester à mi-hauteur) et en s''allongeant sous une charge (s''asseoir lentement). Ce sont les mouvements nouveaux avec beaucoup de descente qui donnent des courbatures.' }
+  - title: { en: How much muscle, fr: Quelle quantité de muscle }
+    text:
+      - en: 'In 468 adults measured by MRI, muscle made up about 38% of body weight in men and 31% in women.'
+        fr: 'Chez 468 adultes mesurés par IRM, le muscle représentait environ 38 % du poids du corps chez les hommes et 31 % chez les femmes.'
+        by: [{ ref: janssen-2000, passage: 'Men had significantly (P < 0.001) more SM in comparison to women in both absolute terms (33.0 vs. 21.0 kg) and relative to body mass (38.4 vs. 30.6%).' }]
+      - en: 'The amount falls clearly from about the age of 50, above all in the legs.'
+        fr: 'Cette quantité baisse nettement à partir de 50 ans environ, surtout dans les jambes.'
+        by: [{ ref: janssen-2000, passage: 'a noticeable decrease in absolute SM mass was not observed until the end of the fifth decade. This decrease was primarily attributed to a decrease in lower body SM.' }]
+practice:
+  - { en: 'Open the page Muscles, turn the body and click: each muscle shows what it does and which exercises train it.', fr: 'Ouvrez la page Muscles, tournez le corps et cliquez : chaque muscle montre à quoi il sert et quels exercices le travaillent.' }
+  - { en: 'On Movepedia, red shows the muscles that lead the movement and orange stripes those that help. It is an estimate from the movement, not a measurement.', fr: 'Sur Movepedia, le rouge montre les muscles qui mènent le mouvement et les hachures orange ceux qui aident. C''est une estimation d''après le mouvement, pas une mesure.' }
+exercises: [push-up, bodyweight-squat, inverted-row]
+reviews: []

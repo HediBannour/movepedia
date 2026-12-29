@@ -1,0 +1,61 @@
+id: mv-0100
+slug: barbell-stiff-leg-deadlifts
+name: {en: Barbell Stiff-Leg Deadlift, fr: Soulevé de terre jambes tendues à la barre}
+aliases:
+  en: [Barbell Stiff Leg Deadlift, Stiff-Legged Barbell Deadlift, SLDL Barbell]
+  fr: []
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart and your legs almost straight. Hold the barbell in front of your thighs, palms facing you.
+    - Bend at the hips and lower the weight in front of your legs, back flat.
+    - Go as far as the back of your thighs allows.
+    - Lift your trunk by pushing your hips forward.
+  fr:
+    - Debout, pieds à largeur de hanches, jambes presque tendues. Tenez la barre devant les cuisses, paumes vers vous.
+    - Penchez-vous à partir des hanches et descendez la charge devant les jambes, dos plat.
+    - Allez aussi loin que l'arrière des cuisses le permet.
+    - Redressez le buste en poussant les hanches vers l'avant.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: [wide-stance-stiff-leg-deadlift]
+animation:
+  file: barbell-stiff-leg-deadlifts
+  seconds: 4
+  angles:
+    knee: [10, 25]
+    hip: [5, 110]
+    shoulder: [20, 60]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

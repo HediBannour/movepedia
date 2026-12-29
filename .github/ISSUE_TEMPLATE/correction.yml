@@ -1,0 +1,15 @@
+name: Something is wrong on a page
+description: A sentence, a movement, a muscle, a translation. En français aussi.
+labels: [content]
+body:
+  - type: input
+    id: page
+    attributes: { label: Address of the page }
+    validations: { required: true }
+  - type: textarea
+    id: wrong
+    attributes: { label: 'What is wrong, and what should it say?' }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: 'How do you know?', description: 'A publication, your profession, your own practice. Please do not send health details about yourself.' }

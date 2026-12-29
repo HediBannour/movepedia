@@ -1,0 +1,54 @@
+id: mv-0883
+slug: dumbbell-squeeze-press
+name: {en: Dumbbell Squeeze Press, fr: "Développé, haltères serrés l'un contre l'autre"}
+aliases:
+  en: [Crush Press, Hex Press, Champagne Press]
+  fr: [Squeeze press, Hex press]
+pattern: horizontal_push
+position: supine
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on a bench and hold two dumbbells above your chest, palms facing each other.
+    - Press the dumbbells firmly together.
+    - Lower them to your chest without losing contact.
+    - Press up while still squeezing.
+  fr:
+    - Allongez-vous sur un banc et tenez deux haltères au-dessus de la poitrine, paumes face à face.
+    - Serrez fort les haltères l'un contre l'autre.
+    - Descendez-les vers la poitrine sans perdre le contact.
+    - Remontez en serrant toujours.
+breathing: lift
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: [plate-squeeze-press]
+harder: [dumbbell-bench-press]
+animation:
+  file: dumbbell-squeeze-press
+  seconds: 3.4
+  angles:
+    shoulder: [35, 90]
+    elbow: [20, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

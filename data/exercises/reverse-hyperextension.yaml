@@ -1,0 +1,58 @@
+id: mv-0156
+slug: reverse-hyperextension
+name: {en: Reverse Hyperextension, fr: Extension inversée des hanches}
+aliases:
+  en: [Reverse Hyper, Reverse Hyperextensions]
+  fr: [Reverse hyper]
+pattern: hinge
+position: prone
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [hyper_bench]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie face down on a high bench with your hips at the edge, and hold on.
+    - Let your legs hang, then lift them together with your buttocks.
+    - Stop when your legs are in line with your trunk.
+    - Lower slowly without swinging.
+  fr:
+    - Allongez-vous sur le ventre sur un banc haut, hanches au bord, et tenez-vous.
+    - Laissez pendre les jambes, puis levez-les ensemble avec les fessiers.
+    - Arrêtez-vous quand les jambes sont dans l'axe du buste.
+    - Redescendez lentement, sans élan.
+breathing: lift
+cautions: [lowback]
+mistakes:
+  - {id: going-up-too-far, form: over}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [reverse-hyperextension-on-a-bench]
+harder: []
+animation:
+  file: reverse-hyperextension
+  seconds: 3.6
+  angles:
+    knee: [5, 20]
+    hip: [0, 95]
+    elbow: [25, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

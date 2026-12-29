@@ -1,0 +1,62 @@
+id: mv-0959
+slug: one-arm-kettlebell-swing
+name: {en: One-Arm Kettlebell Swing, fr: Swing à un bras}
+aliases:
+  en: [Single-Arm Kettlebell Swing]
+  fr: [Balancier kettlebell à un bras]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold the kettlebell in one hand, feet wider than your hips.
+    - Push your hips back and let it pass between your legs.
+    - Stand up fast; the bell floats to chest height.
+    - Keep your shoulders facing forward all the time. Change arms after your set.
+  fr:
+    - Tenez le kettlebell d'une main, pieds plus larges que les hanches.
+    - Reculez les hanches et laissez-le passer entre les jambes.
+    - Redressez-vous vite ; il flotte à hauteur de poitrine.
+    - Gardez les épaules face à l'avant tout du long. Changez de bras après la série.
+breathing: sharp
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: lower-back-arches, form: arch}
+  - {id: body-turns}
+easier: [kettlebell-swing]
+harder: [alternating-kettlebell-swing, kettlebell-clean]
+animation:
+  file: one-arm-kettlebell-swing
+  seconds: 2
+  angles:
+    knee: [5, 50]
+    hip: [-5, 105]
+    shoulder: [25, 75]
+    elbow: [20, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

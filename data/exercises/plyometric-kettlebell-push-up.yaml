@@ -1,0 +1,59 @@
+id: mv-0240
+slug: plyometric-kettlebell-push-up
+name: {en: Plyometric Kettlebell Push-Up, fr: Pompe sautée sur kettlebells}
+aliases:
+  en: [KB Plyo Push-Up, Alternating Kettlebell Push-Up, Explosive Kettlebell Push-Up]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: advanced
+goals: [power, strength]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start at the top of a push-up, body straight, hands on the handles of two kettlebells that cannot roll.
+    - Lower your chest under control.
+    - Push hard enough for your hands to get light and just leave the handles.
+    - Land with soft elbows and go straight into the next one. Stop if a kettlebell tips.
+  fr:
+    - Partez en haut d'une pompe, corps droit, mains sur les poignées de deux kettlebells bien stables.
+    - Descendez la poitrine en contrôlant.
+    - Poussez assez fort pour alléger les mains, qui quittent à peine les poignées.
+    - Réceptionnez-vous coudes souples et enchaînez. Arrêtez si un kettlebell bascule.
+breathing: sharp
+cautions: [wrist, hard]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [push-up, clapping-push-up]
+harder: [incline-push-up-depth-jump]
+animation:
+  file: plyometric-kettlebell-push-up
+  seconds: 3
+  angles:
+    ankle: [0, 15]
+    shoulder: [70, 85]
+    elbow: [15, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,62 @@
+id: mv-0642
+slug: treadmill-run
+name: {en: Treadmill Run, fr: Course sur tapis roulant}
+aliases:
+  en: [Treadmill, Treadmill Running, Indoor Run, Treadmill Jog]
+  fr: [Tapis de course]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, endurance]
+practices: [running]
+equipment: [treadmill]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall, eyes forward, shoulders relaxed. Use the safety clip and start slowly.
+    - Take short, light steps and land under your body.
+    - Swing your bent arms from the shoulders.
+    - Keep a pace at which you control your breathing.
+  fr:
+    - Tenez-vous droit, regard devant, épaules relâchées. Attachez la clé de sécurité et commencez lentement.
+    - Faites des pas courts et légers, le pied sous le corps.
+    - Balancez les bras pliés à partir des épaules.
+    - Gardez une allure où vous contrôlez votre respiration.
+breathing: rhythm
+cautions: [cardio, impact]
+mistakes:
+  - {id: foot-lands-too-far-in-front, form: stride}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: too-much-up-and-down, form: bounce}
+easier: []
+harder: []
+animation:
+  file: treadmill-run
+  seconds: 0.7
+  angles:
+    knee: [5, 125]
+    hip: [5, 65]
+    ankle: [-5, 40]
+    shoulder: [10, 50]
+    elbow: [80, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

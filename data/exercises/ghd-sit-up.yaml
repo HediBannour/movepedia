@@ -1,0 +1,57 @@
+id: mv-1136
+slug: ghd-sit-up
+name: {en: GHD Sit-Up, fr: Redressement au banc GHD}
+aliases:
+  en: [Glute-Ham Bench Sit-Up]
+  fr: [GHD sit-up]
+pattern: trunk_flexion
+position: seated
+level: advanced
+goals: [strength, power]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Fix your feet in the machine and sit with your hips just past the pad.
+    - Lean back slowly, only as far as you control.
+    - Straighten your knees to come back up.
+    - Start with a small range and few reps.
+  fr:
+    - Bloquez les pieds dans la machine, hanches juste au-delà du coussin.
+    - Penchez-vous lentement en arrière, seulement tant que vous contrôlez.
+    - Tendez les genoux pour remonter.
+    - Commencez avec peu d'amplitude et peu de répétitions.
+breathing: lift
+cautions: [hard, spine]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: head-drops-back, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [decline-sit-up]
+harder: []
+animation:
+  file: ghd-sit-up
+  seconds: 3.8
+  angles:
+    knee: [5, 25]
+    hip: [5, 90]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

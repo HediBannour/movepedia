@@ -1,0 +1,55 @@
+id: mv-0792
+slug: tuck-sit-hold
+name: {en: Tuck Sit Hold, fr: Équerre groupée au sol}
+aliases:
+  en: [Tuck L-Sit, Tucked L-Sit]
+  fr: [L-sit groupé, Équerre genoux pliés]
+pattern: trunk_stability
+position: support
+level: intermediate
+goals: [strength]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit with your knees bent and your hands flat beside your hips.
+    - Push the floor away until your arms are straight.
+    - Lift your hips, then your feet.
+    - Keep your shoulders low, hold and breathe.
+  fr:
+    - Asseyez-vous, genoux pliés, mains à plat à côté des hanches.
+    - Repoussez le sol jusqu'à tendre les bras.
+    - Décollez les fesses, puis les pieds.
+    - Gardez les épaules basses, tenez et respirez.
+breathing: hold
+cautions: [wrist]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: hips-stay-too-low, form: half}
+easier: []
+harder: [l-sit-on-the-floor]
+animation:
+  file: tuck-sit-hold
+  seconds: 4.6
+  angles:
+    ankle: [-25, 5]
+    elbow: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

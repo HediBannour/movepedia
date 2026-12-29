@@ -1,0 +1,29 @@
+---
+/** Written as /fr/404.html and /en/404.html by tools/finish.mjs: the server shows the nearest one. */
+import type { Language } from '@movepedia/data'
+import { texts } from '@/i18n/texts'
+import { ui } from '@/i18n/ui'
+import Page from '@/layouts/Page.astro'
+import { languages } from '@/lib/library'
+
+export const getStaticPaths = () => languages.map((lang) => ({ params: { lang } }))
+const language = Astro.params.lang as Language
+const t = texts[language]
+const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${language}`
+---
+
+<Page language={language} title={t.lost} description={t.lostText} path="/" index={false}>
+  <div class="wrap page">
+    <h1>{t.lost}</h1>
+    <p>{t.lostText}</p>
+    <form action={`${base}/exercises/`} role="search">
+      <div class="field"><label for="q">{t.search}</label><input class="input" id="q" name="q" type="search" autocomplete="off" /></div>
+      <button class="button">{ui[language].home.go}</button>
+    </form>
+    <p><a href={`${base}/`}>{t.home}</a></p>
+  </div>
+</Page>
+<style>
+  .page { padding-block: var(--s6); display: grid; gap: var(--s4); justify-items: start; }
+  form { display: flex; flex-wrap: wrap; gap: var(--s3); align-items: end; }
+</style>

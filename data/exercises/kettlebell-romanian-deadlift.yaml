@@ -1,0 +1,61 @@
+id: mv-0106
+slug: kettlebell-romanian-deadlift
+name: {en: Kettlebell Romanian Deadlift, fr: Soulevé de terre roumain avec kettlebells}
+aliases:
+  en: [KB RDL, Kettlebell RDL, Single Kettlebell Romanian Deadlift, Double-Handed Kettlebell RDL]
+  fr: []
+pattern: hinge
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart and your knees slightly bent. Hold a kettlebell in each hand at your sides.
+    - Push your hips back and let the weight slide down along your legs, back flat.
+    - Stop when you feel the back of your thighs stretch.
+    - Push your hips forward to stand up.
+  fr:
+    - Debout, pieds à largeur de hanches, genoux légèrement pliés. Tenez un kettlebell dans chaque main, le long du corps.
+    - Reculez les hanches et laissez la charge glisser le long des jambes, dos plat.
+    - Arrêtez-vous quand l'arrière des cuisses s'étire.
+    - Poussez les hanches vers l'avant pour vous redresser.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [bodyweight-deadlift]
+harder: [dumbbell-stiff-leg-deadlift, kickstand-dumbbell-romanian-deadlift]
+animation:
+  file: kettlebell-romanian-deadlift
+  seconds: 4
+  angles:
+    knee: [10, 40]
+    hip: [0, 105]
+    shoulder: [15, 70]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

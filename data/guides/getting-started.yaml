@@ -1,0 +1,33 @@
+slug: getting-started
+title: { en: Getting started, fr: Débuter }
+short:
+  en: Start with less than you think you need, and come back. A little regular movement already counts, and the talk test tells you how hard to go.
+  fr: 'Commencez par moins que ce que vous imaginez, et revenez. Un peu de mouvement régulier compte déjà, et le test de la parole vous dit à quel point forcer.'
+parts:
+  - title: { en: How much to aim for, fr: Quelle quantité viser }
+    text:
+      - en: 'For adults, the World Health Organization suggests 150 to 300 minutes of moderate activity a week, or 75 to 150 minutes of vigorous activity.'
+        fr: 'Pour les adultes, l''Organisation mondiale de la santé propose 150 à 300 minutes d''activité modérée par semaine, ou 75 à 150 minutes d''activité intense.'
+        by: [{ ref: who-2020, passage: 'All adults should undertake 150-300 min of moderate-intensity, or 75-150 min of vigorous-intensity physical activity, or some equivalent combination of moderate-intensity and vigorous-intensity aerobic physical activity, per week.' }]
+      - en: 'If that is far away, start anyway: some activity is better than none.'
+        fr: 'Si vous en êtes loin, commencez quand même : un peu d''activité vaut mieux que rien.'
+        by: [{ ref: who-2020, passage: 'some physical activity is better than none' }]
+      - en: Add strength work for the large muscles 2 or 3 days a week. Weights, elastic bands or your own body all work.
+        fr: Ajoutez du renforcement pour les grands muscles 2 ou 3 jours par semaine. Poids, élastiques ou votre propre corps, tout marche.
+        by: [{ ref: garber-2011, passage: 'On 2-3 d·wk, adults should also perform resistance exercises for each of the major muscle groups' }, { ref: currier-2026, passage: 'equipment type, exercise complexity, set structure, time under tension, blood flow restriction, and periodization did not consistently impact training outcomes' }]
+  - title: { en: How hard to go, fr: À quel point forcer }
+    text:
+      - en: 'Try to talk. If speech stays comfortable, the effort is moderate. If you can only say a few words, it is hard.'
+        fr: 'Essayez de parler. Si parler reste facile, l''effort est modéré. Si vous ne pouvez dire que quelques mots, il est intense.'
+        by: [{ ref: reed-2014, passage: 'comfortable speech is likely possible [...] when exercise intensity is below the ventilatory or lactate threshold, and not likely possible [...] when exercise intensity exceeds the ventilatory or lactate threshold' }]
+  - title: { en: The smallest useful dose of strength work, fr: La plus petite dose utile de renforcement }
+    text:
+      - en: 'In men who already trained, a single hard set of 6 to 12 repetitions, 2 or 3 times a week, was enough to get stronger on the squat and the bench press. More work gives more, but one set is not nothing.'
+        fr: 'Chez des hommes déjà entraînés, une seule série difficile de 6 à 12 répétitions, 2 ou 3 fois par semaine, suffisait pour gagner en force au squat et au développé couché. Davantage de travail donne davantage, mais une série n''est pas rien.'
+        by: [{ ref: androulakis-2020, passage: 'performing a single set of 6-12 repetitions with loads ranging from approximately 70-85% 1RM 2-3 times per week with high intensity of effort (reaching volitional or momentary failure) for 8-12 weeks can produce suboptimal, yet significant increases in SQ and BP 1RM strength in resistance-trained men' }]
+practice:
+  - { en: 'Choose a few movements that you can do without thinking: one to push, one to pull, one for the legs, one for the trunk.', fr: 'Choisissez quelques mouvements que vous pouvez faire sans y penser : un pour pousser, un pour tirer, un pour les jambes, un pour le tronc.' }
+  - { en: Stop each set while the movement still looks like the first one., fr: Arrêtez chaque série tant que le geste ressemble encore au premier. }
+  - { en: Put your sessions on fixed days. Forgetting is a more common problem than a bad programme., fr: Placez vos séances à jours fixes. Oublier est un problème plus courant qu'un mauvais programme. }
+exercises: [bodyweight-box-squat, incline-push-up, band-row, glute-bridge, bird-dog]
+reviews: []

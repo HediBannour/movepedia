@@ -1,0 +1,62 @@
+id: mv-1516
+slug: clean-high-pull
+name: {en: Clean High Pull, fr: "Tirage haut, prise d'épaulé"}
+aliases:
+  en: [Clean-Grip High Pull, Barbell High Pull]
+  fr: [Clean high pull]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: traps, role: primary}
+  - {id: glutes, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start with your hands just outside your legs, the bar close to them, back flat.
+    - Push the floor away and keep the bar close.
+    - Straighten your hips, knees and ankles fast and lift your shoulders. Finish by pulling your elbows high.
+    - Lower the bar under control.
+  fr:
+    - Mains juste à l'extérieur des jambes, barre tout près, dos plat.
+    - Poussez dans le sol en gardant la barre près du corps.
+    - Tendez vite hanches, genoux et chevilles et haussez les épaules. Finissez en montant les coudes.
+    - Redescendez la barre en contrôlant.
+breathing: brace
+cautions: [heavy, technique]
+mistakes:
+  - {id: arms-pull-too-early, form: arms}
+  - {id: back-rounds, form: back}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: clean-high-pull
+  seconds: 4.4
+  angles:
+    knee: [5, 100]
+    hip: [-5, 140]
+    ankle: [-15, 20]
+    shoulder: [25, 110]
+    elbow: [20, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

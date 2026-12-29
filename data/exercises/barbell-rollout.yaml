@@ -1,0 +1,57 @@
+id: mv-0835
+slug: barbell-rollout
+name: {en: Barbell Rollout, fr: "Déroulé avec une barre, à genoux"}
+aliases:
+  en: [Barbell Ab Rollout, Kneeling Barbell Rollout]
+  fr: [Rollout à la barre]
+pattern: trunk_stability
+position: kneeling
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: lats, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Load a bar with round plates and kneel behind it, hands shoulder-width apart.
+    - Tighten your belly and buttocks.
+    - Roll the bar forward and let your hips follow, back straight.
+    - Pull the bar back under your shoulders.
+  fr:
+    - Chargez une barre de disques ronds et placez-vous à genoux derrière, mains à largeur d'épaules.
+    - Serrez le ventre et les fessiers.
+    - Roulez la barre vers l'avant en laissant suivre les hanches, dos droit.
+    - Ramenez la barre sous les épaules.
+breathing: lift
+cautions: [lowback]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: hips-stay-behind, form: hips}
+  - {id: rushing-the-reps, form: tempo}
+easier: [ab-wheel-rollout-on-the-knees]
+harder: []
+animation:
+  file: barbell-rollout
+  seconds: 3.8
+  angles:
+    knee: [35, 80]
+    shoulder: [50, 150]
+    elbow: [25, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

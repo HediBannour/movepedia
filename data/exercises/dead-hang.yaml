@@ -1,0 +1,54 @@
+id: mv-0453
+slug: dead-hang
+name: {en: Dead Hang, fr: Suspension bras tendus}
+aliases:
+  en: [Dead Hangs, Passive Hang, Bar Hang]
+  fr: [Dead hang]
+pattern: vertical_pull
+position: hanging
+level: beginner
+goals: [endurance, mobility, strength]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: lats, role: secondary}
+  - {id: upper_back, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hang with straight arms.
+    - Pull your shoulders slightly down, away from your ears.
+    - Keep your body still and breathe.
+    - Step down before your grip gives way.
+  fr:
+    - Suspendez-vous, bras tendus.
+    - Abaissez légèrement les épaules, loin des oreilles.
+    - Gardez le corps immobile et respirez.
+    - Descendez avant que la prise ne lâche.
+breathing: hold
+cautions: [hang]
+mistakes:
+  - {id: head-pokes-forward, form: neck}
+  - {id: knees-pull-up, form: knees}
+easier: []
+harder: [scapular-pull-up, hollow-to-arch-swing, active-hang]
+animation:
+  file: dead-hang
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

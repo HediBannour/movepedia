@@ -1,0 +1,61 @@
+id: mv-1356
+slug: attitude-derriere
+name: {en: Attitude, fr: Attitude derrière}
+aliases:
+  en: [Back Attitude, Ballet Attitude]
+  fr: [Attitude]
+pattern: balance
+position: standing
+level: intermediate
+goals: [balance, strength, mobility]
+practices: [dance]
+equipment: [support]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand on one leg beside a support.
+    - Lift the other leg behind you with the knee bent.
+    - Turn that knee out to the side, as high as the foot if you can.
+    - Keep your chest and your free arm lifted. Hold, then change sides.
+  fr:
+    - Debout sur une jambe, près d'un appui.
+    - Levez l'autre jambe derrière vous, genou plié.
+    - Ouvrez ce genou sur le côté, à la hauteur du pied si possible.
+    - Gardez la poitrine et le bras libre levés. Tenez, puis changez de côté.
+breathing: hold
+cautions: [balance, spine]
+mistakes:
+  - {id: knee-points-to-the-floor, form: knee}
+  - {id: hip-lifts-to-help, form: hitch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: attitude-derriere
+  seconds: 5.4
+  angles:
+    knee: [5, 90]
+    hip: [-50, 0]
+    hip_side: [5, 30]
+    ankle: [-55, 5]
+    shoulder: [70, 140]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

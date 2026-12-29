@@ -1,0 +1,55 @@
+id: mv-0577
+slug: suspension-resisted-rotation
+name: {en: Suspension Resisted Rotation, fr: Rotation résistée aux sangles}
+aliases:
+  en: [Suspension Strap Anti-Rotation, Suspension Standing Pallof Rotation, Suspended Resisted Rotation]
+  fr: []
+pattern: rotation
+position: standing
+level: intermediate
+goals: [strength, power]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand sideways to the anchor with your feet wide apart and hold the handle with both hands. Lean slightly away from the anchor, arms straight.
+    - Keep your arms almost straight.
+    - Turn your hips and trunk together and move the handle across your body.
+    - Return slowly. Change sides.
+  fr:
+    - De côté par rapport à l'attache, pieds écartés, tenez la poignée à deux mains. Penchez-vous légèrement à l'opposé de l'attache, bras tendus.
+    - Gardez les bras presque tendus.
+    - Tournez ensemble les hanches et le buste et faites passer la poignée devant vous.
+    - Revenez lentement. Changez de côté.
+breathing: lift
+cautions: [back, strap]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: suspension-resisted-rotation
+  seconds: 3.6
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

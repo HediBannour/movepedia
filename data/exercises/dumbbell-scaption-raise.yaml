@@ -1,0 +1,57 @@
+id: mv-0945
+slug: dumbbell-scaption-raise
+name: {en: Dumbbell Scaption Raise, fr: Élévation en V aux haltères}
+aliases:
+  en: [Scaption, Full Can Raise, V Raise]
+  fr: [Élévation dans le plan de l'omoplate]
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with light dumbbells beside your thighs, thumbs up.
+    - Raise your arms in a V, halfway between the front and the side.
+    - Stop at shoulder height.
+    - Lower slowly.
+  fr:
+    - Debout, haltères légers le long des cuisses, pouces vers le haut.
+    - Montez les bras en V, à mi-chemin entre l'avant et le côté.
+    - Arrêtez-vous à hauteur d'épaules.
+    - Redescendez lentement.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arms-go-too-high, form: high}
+  - {id: elbows-bend-too-much, form: bent}
+  - {id: shoulders-creep-up-to-the-ears}
+easier: []
+harder: []
+animation:
+  file: dumbbell-scaption-raise
+  seconds: 3.2
+  angles:
+    shoulder: [15, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

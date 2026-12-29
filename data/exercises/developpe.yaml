@@ -1,0 +1,58 @@
+id: mv-1353
+slug: developpe
+name: {en: Développé, fr: Développé (danse)}
+aliases:
+  en: [Battement Développé, Ballet Leg Extension]
+  fr: [Battement développé]
+pattern: balance
+position: standing
+level: intermediate
+goals: [strength, balance, mobility]
+practices: [dance]
+equipment: [support]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg beside a support, feet turned out.
+    - Draw the toes of the other foot up to your knee.
+    - Unfold the leg slowly in front of you, only as high as your hips stay level.
+    - Hold for a moment, then lower the straight leg. Change legs.
+  fr:
+    - Debout sur une jambe, près d'un appui, pieds ouverts.
+    - Montez la pointe de l'autre pied jusqu'au genou.
+    - Dépliez lentement la jambe devant vous, seulement tant que le bassin reste à niveau.
+    - Tenez un instant, puis redescendez la jambe tendue. Changez de jambe.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: torso-leans-back, form: back}
+  - {id: hip-lifts-to-help, form: hitch}
+  - {id: leg-does-not-straighten, form: knees}
+easier: []
+harder: []
+animation:
+  file: developpe
+  seconds: 6
+  angles:
+    knee: [5, 145]
+    hip: [-5, 90]
+    hip_side: [0, 70]
+    ankle: [-65, 5]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

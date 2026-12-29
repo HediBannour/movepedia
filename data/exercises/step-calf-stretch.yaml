@@ -1,0 +1,56 @@
+id: mv-1160
+slug: step-calf-stretch
+name: {en: Calf Stretch on a Step, fr: Étirement des mollets sur une marche}
+aliases:
+  en: [Heel Drop Stretch]
+  fr: [Talons dans le vide]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [step]
+muscles:
+  - {id: calves, role: primary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hold a handrail and stand with the front of your feet on a step.
+    - Let your heels go down slowly.
+    - Hold where your calves stretch.
+    - Come back up and step down.
+  fr:
+    - Tenez une rampe, avant des pieds sur une marche.
+    - Laissez descendre lentement les talons.
+    - Tenez quand les mollets s'étirent.
+    - Remontez et descendez de la marche.
+breathing: calm
+cautions: [balance]
+mistakes:
+  - {id: heels-sink-only-half-of-the-way, form: half}
+  - {id: knees-bend, form: knees}
+  - {id: going-in-too-fast, form: tempo}
+  - {id: dropping-instead-of-lowering}
+  - {id: foot-rolls-to-the-side}
+  - {id: bouncing}
+easier: [standing-calf-stretch-at-a-wall]
+harder: []
+animation:
+  file: step-calf-stretch
+  seconds: 6
+  angles:
+    knee: [55, 70]
+    ankle: [40, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

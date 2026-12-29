@@ -1,0 +1,56 @@
+id: mv-0346
+slug: seated-dumbbell-curl
+name: {en: Seated Dumbbell Curl, fr: Flexion des bras assis avec haltères}
+aliases:
+  en: [DB Seated Curl, Seated Bicep Curl with Dumbbell, Seated Dumbbell Bicep Curl, Back-Supported Dumbbell Curl]
+  fr: []
+pattern: elbow_flexion
+position: seated
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your feet flat and your arms hanging down. Hold a dumbbell in each hand, palms facing forward.
+    - Bend your elbows and lift the weights towards your shoulders.
+    - Keep your upper arms still.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Asseyez-vous, pieds à plat, bras pendants. Tenez un haltère dans chaque main, paumes vers l'avant.
+    - Pliez les coudes et montez les charges vers les épaules.
+    - Gardez le haut des bras immobile.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: elbows-drift-forward, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+easier: []
+harder: []
+animation:
+  file: seated-dumbbell-curl
+  seconds: 3.2
+  angles:
+    shoulder: [15, 30]
+    elbow: [10, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

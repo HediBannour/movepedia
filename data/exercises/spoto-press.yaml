@@ -1,0 +1,56 @@
+id: mv-0914
+slug: spoto-press
+name: {en: Spoto Press, fr: Développé couché sans toucher}
+aliases:
+  en: [Paused-Off-Chest Bench Press]
+  fr: [Développé couché Spoto]
+pattern: horizontal_push
+position: supine
+level: advanced
+goals: [strength]
+practices: []
+equipment: [barbell, bench, rack]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench and unrack the bar with straight arms.
+    - Lower it until it is just above your chest, without touching.
+    - Hold it still for a moment.
+    - Press it back up without a bounce.
+  fr:
+    - Allongez-vous sur le banc et décrochez la barre, bras tendus.
+    - Descendez-la juste au-dessus de la poitrine, sans la toucher.
+    - Tenez-la immobile un instant.
+    - Repoussez-la sans rebond.
+breathing: brace
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+  - {id: wrists-bend-back}
+  - {id: rushing-the-reps}
+easier: [barbell-bench-press]
+harder: []
+animation:
+  file: spoto-press
+  seconds: 4.6
+  angles:
+    shoulder: [55, 90]
+    elbow: [15, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

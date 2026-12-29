@@ -1,0 +1,66 @@
+id: mv-1567
+slug: box-jump-burpee
+name: {en: Box Jump Burpee, fr: Burpee avec saut sur caisse}
+aliases:
+  en: [Burpee Box Jump]
+  fr: []
+pattern: locomotion
+position: standing
+level: advanced
+goals: [conditioning, power]
+practices: []
+equipment: [box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand in front of a firm box, squat down and put your hands on the floor.
+    - Jump or step your feet back into a push-up position.
+    - Bring your feet back under you.
+    - Swing your arms and jump onto the box, both feet whole on it.
+    - Stand up, then step down one foot at a time.
+  fr:
+    - Debout devant une caisse stable, descendez en squat et posez les mains au sol.
+    - Sautez ou reculez les pieds en position de pompe.
+    - Ramenez les pieds sous vous.
+    - Lancez les bras et sautez sur la caisse, les deux pieds entiers dessus.
+    - Redressez-vous, puis descendez un pied après l'autre.
+breathing: sharp
+cautions: [impact, wrist]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: head-drops-forward, form: neck}
+  - {id: speed-without-control, form: tempo}
+easier: [burpee]
+harder: []
+animation:
+  file: box-jump-burpee
+  seconds: 7.2
+  angles:
+    knee: [5, 150]
+    hip: [-5, 175]
+    hip_side: [0, 15]
+    ankle: [-20, 60]
+    shoulder: [15, 115]
+    elbow: [5, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

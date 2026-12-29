@@ -1,0 +1,63 @@
+id: mv-0063
+slug: barbell-front-rack-step-up-knee-drive
+name: {en: Barbell Front-Rack Step-Up Knee Drive, fr: "Montée sur caisse, barre devant, genou levé"}
+aliases:
+  en: [Front-Rack Step-Up with Knee Drive, Front Rack Barbell Step-Up, Barbell Front-Rack Step-Up with Knee Drive]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, power, balance]
+practices: []
+equipment: [barbell, box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in front of a firm box. Rest the barbell on the front of your shoulders, elbows high.
+    - Place one whole foot on the box and push through the heel.
+    - As you rise, drive the other knee up to hip height and balance.
+    - Step down slowly and under control. Change legs after your set.
+  fr:
+    - Debout devant une caisse stable. Posez la barre sur l'avant des épaules, coudes hauts.
+    - Posez tout un pied sur la caisse et poussez dans le talon.
+    - En montant, levez l'autre genou à hauteur de hanche et stabilisez-vous.
+    - Redescendez lentement, en contrôlant. Changez de jambe après la série.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: leaning-over-to-push-off, form: lean}
+  - {id: upper-back-slouches, form: slouch}
+easier: []
+harder: []
+animation:
+  file: barbell-front-rack-step-up-knee-drive
+  seconds: 6.7
+  angles:
+    knee: [10, 115]
+    hip: [5, 100]
+    hip_side: [0, 15]
+    ankle: [0, 55]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

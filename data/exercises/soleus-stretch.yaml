@@ -1,0 +1,56 @@
+id: mv-1159
+slug: soleus-stretch
+name: {en: Bent-Knee Calf Stretch, fr: Étirement du mollet genou plié}
+aliases:
+  en: [Soleus Stretch, Lower Calf Stretch]
+  fr: [Étirement du soléaire]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [wall]
+muscles:
+  - {id: calves, role: primary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand facing a wall with one foot behind the other.
+    - Bend both knees and keep the back heel down.
+    - Bring your hips over the back foot.
+    - Feel the stretch low in the calf. Change legs.
+  fr:
+    - Face à un mur, un pied derrière l'autre.
+    - Pliez les deux genoux en gardant le talon arrière au sol.
+    - Amenez les hanches au-dessus du pied arrière.
+    - Cherchez l'étirement en bas du mollet. Changez de jambe.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: heel-comes-off-the-floor, form: heels}
+  - {id: back-foot-turns-out, form: foot}
+  - {id: lower-back-arches, form: arch}
+  - {id: foot-rolls-to-the-side}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: soleus-stretch
+  seconds: 6
+  angles:
+    knee: [30, 65]
+    hip: [40, 55]
+    ankle: [30, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

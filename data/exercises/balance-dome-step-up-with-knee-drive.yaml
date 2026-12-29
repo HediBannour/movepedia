@@ -1,0 +1,61 @@
+id: mv-1735
+slug: balance-dome-step-up-with-knee-drive
+name: {en: Balance Dome Step-Up with Knee Drive, fr: "Montée sur demi-ballon, genou levé"}
+aliases:
+  en: [BOSU Step-Up, BOSU Step-Up with Knee Drive]
+  fr: [Montée sur BOSU]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, power, balance]
+practices: []
+equipment: [balance_pad]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in front of the dome, flat side down.
+    - Place one whole foot in the middle and lean slightly forward.
+    - Push through that foot, stand up and lift the other knee to hip height.
+    - Find your balance for a moment, then step down slowly. Change legs after your set.
+  fr:
+    - Debout face au demi-ballon, côté plat au sol.
+    - Posez un pied entier au milieu et penchez-vous légèrement en avant.
+    - Poussez dans ce pied, redressez-vous et montez l'autre genou à hauteur de hanche.
+    - Trouvez l'équilibre un instant, puis redescendez lentement. Changez de jambe après la série.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: pushing-off-the-lower-foot, form: push}
+easier: [step-up-with-knee-drive]
+harder: []
+animation:
+  file: balance-dome-step-up-with-knee-drive
+  seconds: 4
+  angles:
+    knee: [10, 100]
+    hip: [5, 95]
+    ankle: [-15, 30]
+    shoulder: [10, 45]
+    elbow: [55, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

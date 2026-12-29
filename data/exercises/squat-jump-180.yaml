@@ -1,0 +1,60 @@
+id: mv-1076
+slug: squat-jump-180
+name: {en: 180-Degree Squat Jump, fr: Saut demi-tour}
+aliases:
+  en: [Half-Turn Jump, Rotational Jump]
+  fr: [Squat sauté avec demi-tour]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: core, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Bend your knees and turn your arms slightly to one side.
+    - Jump up and turn your whole body half a turn.
+    - Land softly, facing the other way.
+    - Jump back in the other direction.
+  fr:
+    - Pliez les genoux et armez légèrement les bras d'un côté.
+    - Sautez en faisant un demi-tour avec tout le corps.
+    - Atterrissez en douceur, face à l'opposé.
+    - Repartez dans l'autre sens.
+breathing: sharp
+cautions: [impact, space]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [jump-squats]
+harder: []
+animation:
+  file: squat-jump-180
+  seconds: 3.6
+  angles:
+    knee: [15, 85]
+    hip: [5, 80]
+    ankle: [-20, 35]
+    shoulder: [15, 70]
+    elbow: [50, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

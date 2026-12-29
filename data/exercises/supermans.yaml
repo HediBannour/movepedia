@@ -1,0 +1,60 @@
+id: mv-0158
+slug: supermans
+name: {en: Supermans, fr: Superman}
+aliases:
+  en: [Superman, Superman Raise, Superman Extension]
+  fr: [Extension du dos au sol]
+pattern: trunk_extension
+position: prone
+level: beginner
+goals: [strength, daily]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: rear_delts, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your stomach with your arms stretched out in front.
+    - Lift your arms, chest and legs a little off the floor.
+    - Look at the floor so your neck stays long.
+    - Hold for a moment and lower gently.
+  fr:
+    - Allongez-vous sur le ventre, bras tendus devant.
+    - Décollez légèrement les bras, la poitrine et les jambes.
+    - Regardez le sol pour garder la nuque longue.
+    - Tenez un instant et reposez doucement.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: lifting-too-high, form: over}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [bird-dog]
+harder: [dumbbell-superman, pilates-swimming, arch-hold, prone-swimmers]
+animation:
+  file: supermans
+  seconds: 3.8
+  angles:
+    knee: [5, 20]
+    hip: [-15, 10]
+    spine: [0, 20]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,62 @@
+id: mv-0545
+slug: snap-down-landing
+name: {en: Snap Down Landing, fr: Apprentissage de la réception}
+aliases:
+  en: [Snap Down, Snapdown, Reactive Snap-Down]
+  fr: [Snap down]
+pattern: jump
+position: standing
+level: beginner
+goals: [power, balance, warmup]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rise onto your toes with your arms up.
+    - Drop quickly into a half squat.
+    - Land with your whole foot on the floor, knees in line with your toes.
+    - Freeze for two seconds.
+  fr:
+    - Montez sur la pointe des pieds, bras levés.
+    - Descendez d'un coup en demi-squat.
+    - Réceptionnez-vous sur tout le pied, genoux dans l'axe des orteils.
+    - Restez immobile deux secondes.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: []
+harder: [vertical-jump, 2-to-1-landing]
+animation:
+  file: snap-down-landing
+  seconds: 3.6
+  angles:
+    knee: [5, 95]
+    hip: [-10, 100]
+    ankle: [-25, 30]
+    shoulder: [25, 175]
+    elbow: [5, 20]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-1496
+slug: squat-with-mini-band
+name: {en: Squat with Mini Band, fr: Squat avec mini-bande}
+aliases:
+  en: [Mini-Band Squat, Loop Band Squat, Knee-Banded Squat]
+  fr: [Squat avec élastique aux genoux]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, warmup]
+practices: []
+equipment: [band]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: abductors, role: primary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet about shoulder-width apart, toes turned out a little. Stretch your arms forward for balance. Put a short loop band just above your knees.
+    - Bend your hips and knees together and sit down, pressing your knees out against the band.
+    - Go as low as you can with a flat back and your heels down.
+    - Push the floor away and stand up tall.
+  fr:
+    - Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. Tendez les bras devant vous pour l'équilibre. Placez une bande élastique en boucle juste au-dessus des genoux.
+    - Fléchissez hanches et genoux ensemble et descendez, en poussant les genoux vers l'extérieur contre la bande.
+    - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
+    - Poussez dans le sol et redressez-vous complètement.
+breathing: lower
+cautions: [squat, band]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+easier: [bodyweight-squat]
+harder: []
+animation:
+  file: squat-with-mini-band
+  seconds: 4
+  angles:
+    knee: [5, 115]
+    hip: [0, 120]
+    hip_side: [5, 20]
+    ankle: [5, 35]
+    shoulder: [15, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

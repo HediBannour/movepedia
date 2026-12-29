@@ -1,0 +1,58 @@
+id: mv-0154
+slug: dumbbell-back-extension
+name: {en: Dumbbell Back Extension, fr: Extension du dos avec haltère}
+aliases:
+  en: [Weighted Back Extension, DB Back Extension, 45-Degree Dumbbell Back Extension, Loaded Hyperextension]
+  fr: []
+pattern: hinge
+position: prone
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell, hyper_bench]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the pad just below your hip bones and lock your feet. Hold a dumbbell against your chest.
+    - Bend forward from the hips with a flat back.
+    - Lift your trunk until your body is straight.
+    - Stop there; do not lean back further.
+  fr:
+    - Réglez le coussin juste sous les os du bassin et calez les pieds. Tenez un haltère contre la poitrine.
+    - Penchez-vous à partir des hanches, dos plat.
+    - Relevez le buste jusqu'à ce que le corps soit droit.
+    - Arrêtez-vous là, sans partir en arrière.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: going-up-too-far, form: over}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [back-extension]
+harder: []
+animation:
+  file: dumbbell-back-extension
+  seconds: 3.8
+  angles:
+    hip: [0, 60]
+    shoulder: [45, 60]
+    spine: [0, 20]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

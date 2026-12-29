@@ -1,0 +1,60 @@
+id: mv-0554
+slug: suspension-row
+name: {en: Suspension Row, fr: Tirage aux sangles}
+aliases:
+  en: [Suspension Strap Row, Inverted Suspension Row, Suspended Row]
+  fr: [TRX row]
+pattern: horizontal_pull
+position: standing
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the handles, walk your feet forward and lean back with straight arms.
+    - Keep one straight line from your heels to your head.
+    - Pull your chest to your hands and squeeze your shoulder blades.
+    - Return slowly. The further you walk forward, the harder it gets.
+  fr:
+    - Tenez les poignées, avancez les pieds et penchez-vous en arrière, bras tendus.
+    - Gardez une ligne droite des talons à la tête.
+    - Tirez la poitrine vers les mains et serrez les omoplates.
+    - Revenez lentement. Plus vous avancez les pieds, plus c'est difficile.
+breathing: lift
+cautions: [strap]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: elbows-stop-too-early, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [towel-doorframe-row]
+harder: [inverted-row, suspension-single-arm-row]
+animation:
+  file: suspension-row
+  seconds: 3.2
+  angles:
+    ankle: [-15, 0]
+    shoulder: [30, 95]
+    elbow: [20, 135]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

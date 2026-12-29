@@ -1,0 +1,57 @@
+id: mv-0583
+slug: suspension-standing-triceps-extension
+name: {en: Suspension Standing Triceps Extension, fr: Extension des bras debout aux sangles}
+aliases:
+  en: [Suspension Strap Triceps Extension, Suspension Standing Skullcrusher, Suspended Standing Triceps Extension]
+  fr: []
+pattern: elbow_extension
+position: plank
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: core, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the handles, turn your back to the anchor and lean forward on straight arms.
+    - Keep your elbows pointing forward.
+    - Bend only your elbows until your hands are beside your head.
+    - Straighten your arms again.
+  fr:
+    - Tenez les poignées, dos à l'attache, et penchez-vous vers l'avant sur vos bras tendus.
+    - Gardez les coudes vers l'avant.
+    - Pliez seulement les coudes jusqu'à avoir les mains près de la tête.
+    - Tendez de nouveau les bras.
+breathing: lower
+cautions: [strap, elbow]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: [suspension-kneeling-triceps-extension]
+harder: []
+animation:
+  file: suspension-standing-triceps-extension
+  seconds: 3.2
+  angles:
+    shoulder: [70, 95]
+    elbow: [25, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

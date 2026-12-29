@@ -1,0 +1,60 @@
+id: mv-1247
+slug: revolved-side-angle-pose
+name: {en: Revolved Side Angle Pose, fr: Posture de l'angle latéral en torsion}
+aliases:
+  en: [Parivrtta Parsvakonasana, Twisted Lunge]
+  fr: [Fente en torsion]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [mobility, balance, strength]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Step back into a long lunge.
+    - Join your hands in front of your chest.
+    - Turn and place the opposite elbow outside the front thigh.
+    - Keep the back leg strong, or put the knee down. Change sides.
+  fr:
+    - Reculez un pied en longue fente.
+    - Joignez les mains devant la poitrine.
+    - Tournez et placez le coude opposé à l'extérieur de la cuisse avant.
+    - Gardez la jambe arrière active, ou posez le genou. Changez de côté.
+breathing: hold
+cautions: [balance, knee]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: knee-caves-in, form: knees}
+  - {id: not-far-enough-torso, form: half}
+  - {id: heel-comes-off-the-floor}
+easier: [extended-side-angle]
+harder: []
+animation:
+  file: revolved-side-angle-pose
+  seconds: 6.4
+  angles:
+    knee: [55, 80]
+    hip: [85, 135]
+    ankle: [-15, 0]
+    shoulder: [35, 55]
+    elbow: [50, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

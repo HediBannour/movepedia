@@ -1,0 +1,57 @@
+id: mv-1219
+slug: tandem-stand
+name: {en: Heel-to-Toe Stand, fr: Pieds l'un devant l'autre}
+aliases:
+  en: [Tandem Stance]
+  fr: [Équilibre en ligne]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, daily]
+practices: []
+equipment: [support]
+muscles:
+  - {id: calves, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: tibialis, role: secondary}
+  - {id: core, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand near a wall or a table.
+    - Place one foot straight in front of the other, heel against toes.
+    - Look ahead and stay still.
+    - Change the front foot.
+  fr:
+    - Debout près d'un mur ou d'une table.
+    - Placez un pied juste devant l'autre, talon contre orteils.
+    - Regardez devant vous et restez immobile.
+    - Changez le pied de devant.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: eyes-go-to-the-floor, form: neck}
+  - {id: feet-land-side-by-side, form: apart}
+  - {id: knees-stay-locked}
+  - {id: holding-the-breath}
+  - {id: body-tips-to-one-side}
+easier: []
+harder: [tandem-walk]
+animation:
+  file: tandem-stand
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

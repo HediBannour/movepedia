@@ -1,0 +1,64 @@
+id: mv-0521
+slug: split-jerk
+name: {en: Split Jerk, fr: Jeté en fente}
+aliases:
+  en: [Barbell Split Jerk, Olympic Split Jerk, Full Split Jerk]
+  fr: [Split jerk]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell, rack]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rest the bar on the front of your shoulders, trunk upright.
+    - Dip a little by bending your knees.
+    - Straighten your legs fast and drive the bar up.
+    - Drop under it with one foot in front and one behind, arms locked, then bring your feet back together.
+  fr:
+    - Barre posée sur l'avant des épaules, buste droit.
+    - Fléchissez légèrement les genoux.
+    - Tendez vite les jambes et propulsez la barre.
+    - Passez dessous, un pied devant et un pied derrière, bras verrouillés, puis ramenez les pieds.
+breathing: brace
+cautions: [heavy, technique, overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: [push-jerk]
+harder: []
+animation:
+  file: split-jerk
+  seconds: 5
+  angles:
+    knee: [5, 80]
+    hip: [-5, 65]
+    ankle: [-10, 40]
+    shoulder: [35, 160]
+    elbow: [20, 140]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

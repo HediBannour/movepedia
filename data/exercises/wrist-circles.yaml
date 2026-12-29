@@ -1,0 +1,51 @@
+id: mv-1184
+slug: wrist-circles
+name: {en: Wrist Circles, fr: Cercles des poignets}
+aliases:
+  en: [Wrist Rolls, Wrist Rotations]
+  fr: [Rotations des poignets]
+pattern: mobility
+position: standing
+level: beginner
+goals: [warmup, mobility, daily]
+practices: []
+equipment: [none]
+muscles:
+  - {id: forearms, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold your arms in front of you, hands relaxed or clasped.
+    - Draw slow circles with your hands.
+    - Make them as large as is comfortable.
+    - Change direction.
+  fr:
+    - Tendez les bras devant vous, mains relâchées ou jointes.
+    - Dessinez lentement des cercles avec les mains.
+    - Faites-les aussi grands que c'est confortable.
+    - Changez de sens.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: circles-are-too-small, form: small}
+  - {id: rushing-the-reps}
+easier: []
+harder: []
+animation:
+  file: wrist-circles
+  seconds: 1.8
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

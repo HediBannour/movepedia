@@ -1,0 +1,56 @@
+id: mv-0980
+slug: front-lever
+name: {en: Front Lever, fr: Planche avant à la barre}
+aliases:
+  en: [Full Front Lever]
+  fr: [Front lever]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength, posture]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: core, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hang from a bar with straight arms.
+    - Pull your body up until it lies flat, face to the ceiling.
+    - Keep your legs together and your body in one line.
+    - Hold for a few seconds, then lower slowly.
+  fr:
+    - Suspendez-vous à une barre, bras tendus.
+    - Montez le corps jusqu'à l'horizontale, visage vers le plafond.
+    - Gardez les jambes serrées et le corps en une seule ligne.
+    - Tenez quelques secondes, puis redescendez lentement.
+breathing: hold
+cautions: [hard, hang]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: hips-drop, form: low}
+easier: [tuck-front-lever, straddle-front-lever, one-leg-front-lever]
+harder: []
+animation:
+  file: front-lever
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

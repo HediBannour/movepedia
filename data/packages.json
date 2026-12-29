@@ -1,0 +1,72 @@
+[
+ {
+  "name": "@fontsource-variable/atkinson-hyperlegible-next",
+  "version": "5.3.1",
+  "license": "OFL-1.1",
+  "author": "Google Inc.",
+  "url": "https://fontsource.org/fonts/atkinson-hyperlegible-next"
+ },
+ {
+  "name": "@modelcontextprotocol/sdk",
+  "version": "1.32.3",
+  "license": "MIT",
+  "author": "Anthropic, PBC",
+  "url": "https://modelcontextprotocol.io"
+ },
+ {
+  "name": "@simplewebauthn/browser",
+  "version": "14.2.0",
+  "license": "MIT",
+  "author": "Matthew Miller",
+  "url": "https://github.com/MasterKale/SimpleWebAuthn/tree/master/packages/browser#readme"
+ },
+ {
+  "name": "@simplewebauthn/server",
+  "version": "14.2.1",
+  "license": "MIT",
+  "author": "Matthew Miller",
+  "url": "https://github.com/MasterKale/SimpleWebAuthn/tree/master/packages/server#readme"
+ },
+ {
+  "name": "gifenc",
+  "version": "1.0.3",
+  "license": "MIT",
+  "author": "Matt DesLauriers",
+  "url": "https://github.com/mattdesl/gifenc"
+ },
+ {
+  "name": "hono",
+  "version": "5.0.5",
+  "license": "MIT",
+  "author": "Yusuke Wada",
+  "url": "https://hono.dev"
+ },
+ {
+  "name": "mediabunny",
+  "version": "1.66.8",
+  "license": "MPL-2.0",
+  "author": "Vanilagy",
+  "url": "https://mediabunny.dev/"
+ },
+ {
+  "name": "preact",
+  "version": "11.3.0",
+  "license": "MIT",
+  "author": "",
+  "url": "https://preactjs.com"
+ },
+ {
+  "name": "three",
+  "version": "0.188.0",
+  "license": "MIT",
+  "author": "mrdoob",
+  "url": "https://threejs.org/"
+ },
+ {
+  "name": "zod",
+  "version": "4.6.7",
+  "license": "MIT",
+  "author": "Colin McDonnell",
+  "url": "https://zod.dev"
+ }
+]

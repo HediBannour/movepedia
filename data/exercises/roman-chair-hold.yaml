@@ -1,0 +1,53 @@
+id: mv-1793
+slug: roman-chair-hold
+name: {en: Roman Chair Hold, fr: Extension du dos tenue}
+aliases:
+  en: [Back Extension Hold, Isometric Back Extension, Horizontal Back Hold]
+  fr: [Test de Sorensen]
+pattern: hinge
+position: prone
+level: beginner
+goals: [strength, endurance, posture]
+practices: []
+equipment: [hyper_bench]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Set the pad just below your hip bones and lock your feet.
+    - Rest your fingertips at your temples and tighten your buttocks.
+    - Lift your trunk until your body is straight.
+    - Hold still and keep breathing. Come down before your back gets tired.
+  fr:
+    - Réglez le coussin juste sous les os du bassin et calez les pieds.
+    - Placez le bout des doigts aux tempes et serrez les fessiers.
+    - Relevez le buste jusqu'à ce que le corps soit droit.
+    - Tenez sans bouger, en respirant. Redescendez avant que le dos ne fatigue.
+breathing: hold
+cautions: [back, hold]
+mistakes:
+  - {id: trunk-drops, form: sag}
+  - {id: lower-back-arches, form: arch}
+  - {id: head-is-thrown-back, form: neck}
+easier: []
+harder: []
+animation:
+  file: roman-chair-hold
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

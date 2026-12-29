@@ -1,0 +1,64 @@
+id: mv-0009
+slug: barbell-thruster
+name: {en: Barbell Thruster, fr: Thruster à la barre}
+aliases:
+  en: [Thruster, BB Thruster, Barbell Front Squat to Press]
+  fr: [Squat et développé]
+pattern: squat
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet shoulder-width apart. Rest the barbell on the front of your shoulders, elbows high.
+    - Squat down with your chest up.
+    - Stand up fast and use that speed to push the weight overhead.
+    - Lock your arms above your head, then bring the weight back to your shoulders as you go down.
+  fr:
+    - Debout, pieds à largeur d'épaules. Posez la barre sur l'avant des épaules, coudes hauts.
+    - Descendez en squat, buste droit.
+    - Relevez-vous vite et servez-vous de cet élan pour pousser la charge au-dessus de la tête.
+    - Tendez les bras en haut, puis ramenez la charge aux épaules en redescendant.
+breathing: lower
+cautions: [overhead, squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: squat-is-too-shallow, form: half}
+easier: [dumbbell-thruster]
+harder: []
+animation:
+  file: barbell-thruster
+  seconds: 4
+  angles:
+    knee: [5, 115]
+    hip: [-5, 105]
+    hip_side: [5, 20]
+    ankle: [5, 40]
+    shoulder: [45, 155]
+    elbow: [40, 135]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

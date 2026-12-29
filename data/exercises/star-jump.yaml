@@ -1,0 +1,61 @@
+id: mv-1068
+slug: star-jump
+name: {en: Star Jump, fr: Saut en étoile}
+aliases:
+  en: [X Jump]
+  fr: [Saut en X]
+pattern: jump
+position: standing
+level: beginner
+goals: [conditioning, power]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: side_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Squat down a little, arms close to your body.
+    - Jump up and open your arms and legs into a star.
+    - Bring them back before you land.
+    - Land softly with bent knees.
+  fr:
+    - Descendez un peu en squat, bras près du corps.
+    - Sautez en ouvrant les bras et les jambes en étoile.
+    - Refermez avant la réception.
+    - Atterrissez en douceur, genoux pliés.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: torso-leans-forward, form: lean}
+easier: []
+harder: [squat-jumps-in-and-out]
+animation:
+  file: star-jump
+  seconds: 2
+  angles:
+    knee: [10, 110]
+    hip: [-5, 115]
+    hip_side: [5, 35]
+    ankle: [-25, 35]
+    shoulder: [25, 125]
+    elbow: [5, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

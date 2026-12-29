@@ -1,0 +1,5967 @@
+# Movepedia in Spanish: the words of the site.
+# Draft written by an AI on 26 December 2026. Nobody has read it: that is what "fuzzy" means on every text.
+# Take the mark off a text when you have read and corrected it. How it works: docs/TRANSLATING.md
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Source-Language: en\n"
+
+#. French: Compte
+#, fuzzy
+msgctxt "account/title"
+msgid "Account"
+msgstr "Cuenta"
+
+#. French: Movepedia fonctionne sans compte. Un compte sert à deux choses : garder vos programmes, votre carnet et vos favoris identiques sur plusieurs appareils, et voter.
+#, fuzzy
+msgctxt "account/lead"
+msgid "Movepedia works without an account. An account does two things: it keeps your programmes, log and favourites the same on several devices, and it lets you vote."
+msgstr "Movepedia funciona sin cuenta. Una cuenta sirve para dos cosas: mantiene iguales sus programas, su diario y sus favoritos en varios dispositivos, y le permite votar."
+
+#. French: Ni nom, ni adresse e-mail, ni mot de passe. Une clé d'accès ouvre le compte : votre empreinte, votre visage ou le code de votre appareil, qui n'en sortent jamais.
+#, fuzzy
+msgctxt "account/how"
+msgid "No name, no e-mail address, no password. A passkey opens the account: your fingerprint, your face or the code of your device, which never leave it."
+msgstr "Ni nombre, ni correo electrónico, ni contraseña. Una llave de acceso abre la cuenta: su huella, su rostro o el código de su dispositivo, que nunca salen de él."
+
+#. French: J'ai 15 ans ou plus
+#, fuzzy
+msgctxt "account/age"
+msgid "I am 15 or older"
+msgstr "Tengo 15 años o más"
+
+#. French: Créer un compte
+#, fuzzy
+msgctxt "account/create"
+msgid "Create an account"
+msgstr "Crear una cuenta"
+
+#. French: Se connecter
+#, fuzzy
+msgctxt "account/enter"
+msgid "Sign in"
+msgstr "Iniciar sesión"
+
+#. French: J'ai déjà un compte
+#, fuzzy
+msgctxt "account/have"
+msgid "I already have an account"
+msgstr "Ya tengo una cuenta"
+
+#. French: J'ai perdu ma clé d'accès
+#, fuzzy
+msgctxt "account/lost"
+msgid "I have lost my passkey"
+msgstr "He perdido mi llave de acceso"
+
+#. French: Tapez le code de secours reçu à la création du compte.
+#, fuzzy
+msgctxt "account/lostText"
+msgid "Type the recovery code that you received when you created the account."
+msgstr "Escriba el código de recuperación que recibió al crear la cuenta."
+
+#. French: Ouvrir avec le code
+#, fuzzy
+msgctxt "account/recover"
+msgid "Open with the code"
+msgstr "Abrir con el código"
+
+#. French: Code de secours
+#, fuzzy
+msgctxt "account/codeLabel"
+msgid "Recovery code"
+msgstr "Código de recuperación"
+
+#. French: Gardez ce code de secours
+#, fuzzy
+msgctxt "account/recovery"
+msgid "Keep this recovery code"
+msgstr "Guarde este código de recuperación"
+
+#. French: C'est le seul moyen de revenir si vous perdez votre clé d'accès. Personne ne pourra vous le renvoyer, car nous ne savons pas qui vous êtes. Notez-le ou enregistrez-le, puis continuez.
+#, fuzzy
+msgctxt "account/recoveryText"
+msgid "It is the only way back if you lose your passkey. Nobody can send it to you again, because we do not know who you are. Write it down or save it, then continue."
+msgstr "Es la única forma de volver si pierde su llave de acceso. Nadie podrá enviárselo de nuevo, porque no sabemos quién es usted. Anótelo o guárdelo y luego continúe."
+
+#. French: Copier
+#, fuzzy
+msgctxt "account/copy"
+msgid "Copy"
+msgstr "Copiar"
+
+#. French: Copié
+#, fuzzy
+msgctxt "account/copied"
+msgid "Copied"
+msgstr "Copiado"
+
+#. French: Enregistrer en fichier
+#, fuzzy
+msgctxt "account/file"
+msgid "Save as a file"
+msgstr "Guardar como archivo"
+
+#. French: Je l'ai gardé
+#, fuzzy
+msgctxt "account/written"
+msgid "I have kept it"
+msgstr "Lo he guardado"
+
+#. French: Voici votre nouveau code. L'ancien cesse de fonctionner dans un quart d'heure.
+#, fuzzy
+msgctxt "account/newCode"
+msgid "Here is your new code. The old one stops working in a quarter of an hour."
+msgstr "Este es su nuevo código. El antiguo deja de funcionar dentro de un cuarto de hora."
+
+#. French: Ajoutez une clé d'accès sur cet appareil : vous n'aurez plus besoin du code.
+#, fuzzy
+msgctxt "account/addNow"
+msgid "Add a passkey on this device, so that you do not need the code next time."
+msgstr "Añada una llave de acceso en este dispositivo para no necesitar el código la próxima vez."
+
+#. French: Il ouvre le compte si vous perdez vos clés d'accès. Si vous ne le retrouvez plus, créez-en un nouveau tant que le compte est ouvert ici.
+#, fuzzy
+msgctxt "account/codeText"
+msgid "It opens the account if you lose your passkeys. If you cannot find it any more, make a new one while the account is open here."
+msgstr "Abre la cuenta si pierde sus llaves de acceso. Si ya no lo encuentra, cree uno nuevo mientras la cuenta esté abierta aquí."
+
+#. French: Créer un nouveau code
+#, fuzzy
+msgctxt "account/codeNew"
+msgid "Make a new code"
+msgstr "Crear un código nuevo"
+
+#. French: À qui sont ces données ?
+#, fuzzy
+msgctxt "account/whose"
+msgid "Whose data is this?"
+msgstr "¿De quién son estos datos?"
+
+#. French: Cet appareil garde déjà un document qui ne vient pas de ce compte : une séance, un programme, un favori… Rien n'est envoyé avant votre choix.
+#, fuzzy
+msgctxt "account/whoseText/one"
+msgid "This device already holds one document that does not come from this account: a session, a programme, a favourite… Nothing is sent before you choose."
+msgstr "Este dispositivo ya guarda un documento que no viene de esta cuenta: una sesión, un programa, un favorito… No se envía nada antes de que usted elija."
+
+#. French: Cet appareil garde déjà {n} documents qui ne viennent pas de ce compte : séances, programmes, favoris… Rien n'est envoyé avant votre choix.
+#, fuzzy
+msgctxt "account/whoseText/other"
+msgid "This device already holds {n} documents that do not come from this account: sessions, programmes, favourites… Nothing is sent before you choose."
+msgstr "Este dispositivo ya guarda {n} documentos que no vienen de esta cuenta: sesiones, programas, favoritos… No se envía nada antes de que usted elija."
+
+#. French: Elles sont à moi : les ajouter à ce compte
+#, fuzzy
+msgctxt "account/whoseMine"
+msgid "It is mine: add it to this account"
+msgstr "Son míos: añadirlos a esta cuenta"
+
+#. French: Les effacer de cet appareil
+#, fuzzy
+msgctxt "account/whoseErase"
+msgid "Erase it from this device"
+msgstr "Borrarlos de este dispositivo"
+
+#. French: Ce qui n'est enregistré nulle part ailleurs sera perdu.
+#, fuzzy
+msgctxt "account/whoseLost"
+msgid "What is not saved anywhere else will be lost."
+msgstr "Lo que no esté guardado en ningún otro sitio se perderá."
+
+#. French: Vos appareils
+#, fuzzy
+msgctxt "account/sync"
+msgid "Your devices"
+msgstr "Sus dispositivos"
+
+#. French: À jour, {d}
+#, fuzzy
+msgctxt "account/upToDate"
+msgid "Up to date, {d}"
+msgstr "Al día, {d}"
+
+#. French: Synchronisation…
+#, fuzzy
+msgctxt "account/syncing"
+msgid "Synchronising…"
+msgstr "Sincronizando…"
+
+#. French: Pas encore synchronisé
+#, fuzzy
+msgctxt "account/never"
+msgid "Not synchronised yet"
+msgstr "Aún sin sincronizar"
+
+#. French: Synchroniser maintenant
+#, fuzzy
+msgctxt "account/now"
+msgid "Synchronise now"
+msgstr "Sincronizar ahora"
+
+#. French: {n} document dans le compte
+#, fuzzy
+msgctxt "account/docs/one"
+msgid "{n} document in the account"
+msgstr "{n} documento en la cuenta"
+
+#. French: {n} documents dans le compte
+#, fuzzy
+msgctxt "account/docs/other"
+msgid "{n} documents in the account"
+msgstr "{n} documentos en la cuenta"
+
+#. French: {n} documents n'ont pas pu être envoyés. Ils restent sur cet appareil.
+#, fuzzy
+msgctxt "account/refused"
+msgid "{n} documents could not be sent. They stay on this device."
+msgstr "No se han podido enviar {n} documentos. Se quedan en este dispositivo."
+
+#. French: Si deux appareils modifient le même programme hors ligne, les deux versions sont gardées.
+#, fuzzy
+msgctxt "account/kept"
+msgid "If two devices change the same programme while offline, both versions are kept."
+msgstr "Si dos dispositivos cambian el mismo programa sin conexión, se conservan las dos versiones."
+
+#. French: Les résultats de vos tests et vos réglages d'affichage ne sont jamais envoyés. Ils restent sur cet appareil.
+#, fuzzy
+msgctxt "account/stays"
+msgid "The results of your tests and your display settings are never sent. They stay on this device."
+msgstr "Los resultados de sus pruebas y sus ajustes de pantalla nunca se envían. Se quedan en este dispositivo."
+
+#. French: Clés d'accès
+#, fuzzy
+msgctxt "account/keys"
+msgid "Passkeys"
+msgstr "Llaves de acceso"
+
+#. French: Ajoutée le {d}
+#, fuzzy
+msgctxt "account/key"
+msgid "Added on {d}"
+msgstr "Añadida el {d}"
+
+#. French: Ajouter une clé d'accès
+#, fuzzy
+msgctxt "account/add"
+msgid "Add a passkey"
+msgstr "Añadir una llave de acceso"
+
+#. French: Retirer
+#, fuzzy
+msgctxt "account/remove"
+msgid "Remove"
+msgstr "Quitar"
+
+#. French: Ajoutez-en une pour chaque appareil ou gestionnaire de mots de passe que vous utilisez.
+#, fuzzy
+msgctxt "account/keysText"
+msgid "Add one for each device or password manager that you use."
+msgstr "Añada una por cada dispositivo o gestor de contraseñas que utilice."
+
+#. French: Vos données
+#, fuzzy
+msgctxt "account/data"
+msgid "Your data"
+msgstr "Sus datos"
+
+#. French: Télécharger tout ce que contient le compte
+#, fuzzy
+msgctxt "account/export"
+msgid "Download everything the account holds"
+msgstr "Descargar todo lo que contiene la cuenta"
+
+#. French: Se déconnecter
+#, fuzzy
+msgctxt "account/leave"
+msgid "Sign out"
+msgstr "Cerrar sesión"
+
+#. French: Me déconnecter et garder mes données sur cet appareil
+#, fuzzy
+msgctxt "account/leaveKeep"
+msgid "Sign out and keep my data on this device"
+msgstr "Cerrar sesión y conservar mis datos en este dispositivo"
+
+#. French: Me déconnecter et effacer mes données de cet appareil
+#, fuzzy
+msgctxt "account/leaveClear"
+msgid "Sign out and erase my data from this device"
+msgstr "Cerrar sesión y borrar mis datos de este dispositivo"
+
+#. French: Déconnecter tous les appareils
+#, fuzzy
+msgctxt "account/leaveAll"
+msgid "Sign out on all devices"
+msgstr "Cerrar sesión en todos los dispositivos"
+
+#. French: Supprimer le compte
+#, fuzzy
+msgctxt "account/delete"
+msgid "Delete the account"
+msgstr "Eliminar la cuenta"
+
+#. French: Le compte, ses clés d'accès, ses votes et tous ses documents sont effacés du serveur aussitôt. Les copies techniques de notre hébergeur disparaissent sous 7 jours. Les données de cet appareil restent.
+#, fuzzy
+msgctxt "account/deleteText"
+msgid "The account, its passkeys, its votes and all its documents are erased from the server at once. Technical copies made by our host disappear within 7 days. The data on this device stays."
+msgstr "La cuenta, sus llaves de acceso, sus votos y todos sus documentos se borran del servidor al instante. Las copias técnicas de nuestro proveedor desaparecen en 7 días. Los datos de este dispositivo se quedan."
+
+#. French: Oui, supprimer le compte
+#, fuzzy
+msgctxt "account/deleteSure"
+msgid "Yes, delete the account"
+msgstr "Sí, eliminar la cuenta"
+
+#. French: Annuler
+#, fuzzy
+msgctxt "account/cancel"
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. French: Le compte est supprimé. Les données de cet appareil sont toujours là.
+#, fuzzy
+msgctxt "account/deleted"
+msgid "The account is deleted. The data on this device is still here."
+msgstr "La cuenta se ha eliminado. Los datos de este dispositivo siguen aquí."
+
+#. French: La session est fermée.
+#, fuzzy
+msgctxt "account/left"
+msgid "You are signed out."
+msgstr "Ha cerrado la sesión."
+
+#. French: Un compte que personne n'ouvre pendant deux ans est effacé.
+#, fuzzy
+msgctxt "account/idle"
+msgid "An account that nobody opens for two years is erased."
+msgstr "Una cuenta que nadie abre durante dos años se borra."
+
+#. French: Ce que Movepedia sait de vous
+#, fuzzy
+msgctxt "account/privacy"
+msgid "What Movepedia knows about you"
+msgstr "Lo que Movepedia sabe de usted"
+
+#, fuzzy
+msgctxt "assistant/title"
+msgid "Assistant"
+msgstr "Asistente"
+
+#. French: Dites ce que vous voulez avec vos mots. L'assistant comprend votre objectif, votre temps et votre matériel, puis laisse les règles construire le programme.
+#, fuzzy
+msgctxt "assistant/lead"
+msgid "Say what you want in your own words. The assistant understands your goal, your time and your equipment, then hands over to the rules that build the programme."
+msgstr "Diga lo que quiere con sus propias palabras. El asistente entiende su objetivo, su tiempo y su material, y deja que las reglas construyan el programa."
+
+#. French: Que cherchez-vous ?
+#, fuzzy
+msgctxt "assistant/label"
+msgid "What are you looking for?"
+msgstr "¿Qué busca?"
+
+#. French: Je veux gagner en force, trois fois par semaine, 40 minutes, avec des haltères
+#, fuzzy
+msgctxt "assistant/placeholder"
+msgid "I want to get stronger, three times a week, 40 minutes, with dumbbells"
+msgstr "Quiero ganar fuerza, tres veces por semana, 40 minutos, con mancuernas"
+
+#. French: Demander
+#, fuzzy
+msgctxt "assistant/send"
+msgid "Ask"
+msgstr "Preguntar"
+
+#. French: Lecture…
+#, fuzzy
+msgctxt "assistant/thinking"
+msgid "Reading…"
+msgstr "Leyendo…"
+
+#. French: Par exemple
+#, fuzzy
+msgctxt "assistant/examples"
+msgid "For example"
+msgstr "Por ejemplo"
+
+#. French: Un programme doux pour débuter, deux fois par semaine, sans matériel
+#, fuzzy
+msgctxt "assistant/example/0"
+msgid "A gentle programme for a beginner, twice a week, without equipment"
+msgstr "Un programa suave para principiantes, dos veces por semana, sin material"
+
+#. French: Des exercices pour les fessiers avec un élastique
+#, fuzzy
+msgctxt "assistant/example/1"
+msgid "Exercises for the glutes with a resistance band"
+msgstr "Ejercicios para los glúteos con una banda elástica"
+
+#. French: Comment s'échauffer ?
+#, fuzzy
+msgctxt "assistant/example/2"
+msgid "How do I warm up?"
+msgstr "¿Cómo caliento?"
+
+#. French: Utiliser une IA (18 ans et plus)
+#, fuzzy
+msgctxt "assistant/ai"
+msgid "Use an AI (18 and older)"
+msgstr "Usar una IA (a partir de 18 años)"
+
+#. French: Sans cette case, votre message est lu par des règles simples et ne quitte jamais votre appareil. Avec elle, il est envoyé à un service d'IA gratuit, Groq aux États-Unis ou Cloudflare, seulement pour remplir les champs ci-dessous. Il n'est pas relié à vous et nous ne le gardons pas. N'écrivez rien sur votre santé.
+#, fuzzy
+msgctxt "assistant/aiText"
+msgid "Without this box, your message is read by simple rules and never leaves your device. With it, your message goes to a free AI service, Groq in the United States or Cloudflare, only to fill in the fields below. It is not linked to you and we do not keep it. Do not write anything about your health."
+msgstr "Sin esta casilla, unas reglas sencillas leen su mensaje, que nunca sale de su dispositivo. Con ella, su mensaje va a un servicio de IA gratuito, Groq en Estados Unidos o Cloudflare, solo para rellenar los campos de abajo. No se relaciona con usted y no lo guardamos. No escriba nada sobre su salud."
+
+#. French: Compris par des règles simples, sur votre appareil.
+#, fuzzy
+msgctxt "assistant/by/rules"
+msgid "Understood by simple rules, on your device."
+msgstr "Entendido por reglas sencillas, en su dispositivo."
+
+#. French: Compris avec une IA (Groq). Elle peut se tromper : vérifiez ci-dessous.
+#, fuzzy
+msgctxt "assistant/by/groq"
+msgid "Understood with an AI (Groq). It may be wrong: check below."
+msgstr "Entendido con una IA (Groq). Puede equivocarse: compruébelo abajo."
+
+#. French: Compris avec une IA (Cloudflare). Elle peut se tromper : vérifiez ci-dessous.
+#, fuzzy
+msgctxt "assistant/by/cloudflare"
+msgid "Understood with an AI (Cloudflare). It may be wrong: check below."
+msgstr "Entendido con una IA (Cloudflare). Puede equivocarse: compruébelo abajo."
+
+#. French: Aucune IA n'est disponible pour le moment : des règles simples ont lu votre message. Le programme sera tout aussi complet.
+#, fuzzy
+msgctxt "assistant/noAi"
+msgid "No AI is available now, so simple rules read your message. The programme is just as complete."
+msgstr "Ahora no hay ninguna IA disponible, así que unas reglas sencillas han leído su mensaje. El programa es igual de completo."
+
+#. French: Vous avez utilisé vos cinq demandes d'IA du jour : des règles simples ont lu votre message.
+#, fuzzy
+msgctxt "assistant/limit"
+msgid "You have used your five AI requests for today, so simple rules read your message."
+msgstr "Ya ha usado sus cinco peticiones de IA de hoy, así que unas reglas sencillas han leído su mensaje."
+
+#. French: Ce que j'ai compris
+#, fuzzy
+msgctxt "assistant/understood"
+msgid "What I understood"
+msgstr "Lo que he entendido"
+
+#. French: Corrigez ce qui est faux, puis continuez. Les questions sur votre santé viennent d'abord.
+#, fuzzy
+msgctxt "assistant/check"
+msgid "Correct what is wrong, then continue. The questions about your health come first."
+msgstr "Corrija lo que esté mal y continúe. Primero vienen las preguntas sobre su salud."
+
+#. French: vous ne l'avez pas dit
+#, fuzzy
+msgctxt "assistant/unsaid"
+msgid "you did not say"
+msgstr "no lo ha dicho"
+
+#. French: Continuer vers le programme
+#, fuzzy
+msgctxt "assistant/next"
+msgid "Continue to the programme"
+msgstr "Continuar hacia el programa"
+
+#. French: Exercices à favoriser
+#, fuzzy
+msgctxt "assistant/prefer"
+msgid "Exercises to favour"
+msgstr "Ejercicios preferidos"
+
+#. French: Exercices qui correspondent
+#, fuzzy
+msgctxt "assistant/found"
+msgid "Exercises that match"
+msgstr "Ejercicios que coinciden"
+
+#. French: Chercher dans tous les exercices
+#, fuzzy
+msgctxt "assistant/all"
+msgid "Search in all exercises"
+msgstr "Buscar en todos los ejercicios"
+
+#. French: Ce guide répond à votre question
+#, fuzzy
+msgctxt "assistant/guide"
+msgid "This guide answers your question"
+msgstr "Esta guía responde a su pregunta"
+
+#. French: Je n'ai pas compris. Je peux préparer un programme, trouver des exercices ou ouvrir un guide : dites ce que vous voulez faire, à quel rythme, ou citez une partie du corps. L'alimentation n'est pas traitée ici.
+#, fuzzy
+msgctxt "assistant/unclear"
+msgid "I did not understand. I can prepare a programme, find exercises or open a guide: say what you want to do, how often, or name a part of the body. Food is not covered here."
+msgstr "No lo he entendido. Puedo preparar un programa, encontrar ejercicios o abrir una guía: diga qué quiere hacer, con qué frecuencia, o nombre una parte del cuerpo. Aquí no se trata la alimentación."
+
+#. French: Ajoutez une précision : « avec un kettlebell aussi », « seulement 20 minutes »…
+#, fuzzy
+msgctxt "assistant/refine"
+msgid "Add something: “with a kettlebell too”, “only 20 minutes”…"
+msgstr "Añada algo: «también con una pesa rusa», «solo 20 minutos»…"
+
+#. French: Recommencer
+#, fuzzy
+msgctxt "assistant/again"
+msgid "Start again"
+msgstr "Volver a empezar"
+
+#. French: Ce que vous décrivez peut être une urgence. Arrêtez tout effort. Appelez les secours maintenant : 15 ou 112 en France, 112 en Europe.
+#, fuzzy
+msgctxt "assistant/stops/emergency"
+msgid "What you describe can be an emergency. Stop all effort. Call the emergency number of your country now: 112 in Europe, 911 in North America."
+msgstr "Lo que describe puede ser una urgencia. Detenga todo esfuerzo. Llame ahora al número de emergencias de su país: 112 en Europa, 911 en América del Norte."
+
+#. French: Vous comptez, et vous n'avez pas à porter cela sans aide. Parlez à quelqu'un maintenant : le 3114 en France, gratuit, jour et nuit. Ailleurs, findahelpline.com indique une ligne d'écoute dans votre pays. En cas de danger, appelez le 15 ou le 112.
+#, fuzzy
+msgctxt "assistant/stops/distress"
+msgid "You matter, and you do not have to stay alone with this. Talk to someone now: 988 in the United States and Canada, 116 123 in many European countries, or find a helpline for your country at findahelpline.com. In danger, call 112 or 911."
+msgstr "Usted importa y no tiene que quedarse solo con esto. Hable con alguien ahora: 988 en Estados Unidos y Canadá, 116 123 en muchos países europeos, o busque una línea de ayuda de su país en findahelpline.com. Si hay peligro, llame al 112 o al 911."
+
+#. French: Ce que vous décrivez mérite un vrai soutien, pas un programme d'exercices. Parlez-en à un médecin ou à une personne de confiance.
+#, fuzzy
+msgctxt "assistant/stops/eating"
+msgid "What you describe deserves real support, not an exercise programme. Talk to a doctor or to someone you trust."
+msgstr "Lo que describe merece un apoyo de verdad, no un programa de ejercicios. Hable con un médico o con alguien de confianza."
+
+#. French: Il faut ici un professionnel qui puisse vous examiner. Movepedia ne crée pas de programme contre une douleur, une blessure ou une maladie. Demandez à votre médecin ou à un kinésithérapeute quels mouvements vous conviennent.
+#, fuzzy
+msgctxt "assistant/stops/health"
+msgid "This needs a professional who can examine you. Movepedia does not build programmes against pain, an injury or an illness. Ask your doctor or a physiotherapist which movements suit you."
+msgstr "Esto necesita a un profesional que pueda examinarle. Movepedia no crea programas contra un dolor, una lesión o una enfermedad. Pregunte a su médico o a un fisioterapeuta qué movimientos le convienen."
+
+#. French: Pendant une grossesse et dans les mois qui suivent un accouchement, demandez à votre médecin ou à votre sage-femme quels mouvements vous conviennent. Movepedia ne crée pas de programme dans ce cas.
+#, fuzzy
+msgctxt "assistant/stops/pregnancy"
+msgid "During a pregnancy and in the months after a birth, ask your doctor or midwife which movements suit you. Movepedia does not build a programme in this case."
+msgstr "Durante un embarazo y en los meses después de un parto, pregunte a su médico o a su matrona qué movimientos le convienen. Movepedia no crea programas en este caso."
+
+#. French: Les programmes de Movepedia sont faits pour des adultes. Demandez à un parent, à un professeur de sport ou à un entraîneur.
+#, fuzzy
+msgctxt "assistant/stops/minor"
+msgid "The programmes of Movepedia are made for adults. Ask a parent, a sports teacher or a coach."
+msgstr "Los programas de Movepedia están hechos para adultos. Pregunte a su padre, a su madre, a un profesor de deporte o a un entrenador."
+
+#. French: Vous pouvez toujours consulter toutes les fiches.
+#, fuzzy
+msgctxt "assistant/look"
+msgid "You can still look at every exercise page."
+msgstr "Puede seguir consultando todas las páginas de ejercicios."
+
+#. French: L'assistant a besoin d'un navigateur plus récent : sur iPhone ou iPad, iOS 16.4 ou plus. Les programmes et la liste des exercices marchent sur celui-ci.
+#, fuzzy
+msgctxt "assistant/old"
+msgid "The assistant needs a more recent browser: on an iPhone or iPad, iOS 16.4 or later. The programmes and the list of exercises work on this one."
+msgstr "El asistente necesita un navegador más reciente: en un iPhone o iPad, iOS 16.4 o posterior. Los programas y la lista de ejercicios funcionan en este."
+
+#. French: Movepedia ne répond pas. Vérifiez votre connexion et réessayez.
+#, fuzzy
+msgctxt "errors/offline"
+msgid "Movepedia could not be reached. Check your connection and try again."
+msgstr "No se ha podido contactar con Movepedia. Compruebe su conexión e inténtelo de nuevo."
+
+#. French: Un problème est survenu de notre côté. Réessayez dans quelques minutes.
+#, fuzzy
+msgctxt "errors/server"
+msgid "Something went wrong on our side. Try again in a few minutes."
+msgstr "Algo ha fallado por nuestra parte. Inténtelo de nuevo en unos minutos."
+
+#. French: Trop de demandes en une minute. Attendez un peu et réessayez.
+#, fuzzy
+msgctxt "errors/slow_down"
+msgid "Too many requests in one minute. Wait a little and try again."
+msgstr "Demasiadas peticiones en un minuto. Espere un poco e inténtelo de nuevo."
+
+#. French: Vous avez atteint la limite du jour. Elle repart demain : d'ici là, ce qui est sur cet appareil y reste.
+#, fuzzy
+msgctxt "errors/visitor_limit"
+msgid "You have reached today's limit. It starts again tomorrow: what is on this device stays there until then."
+msgstr "Ha alcanzado el límite de hoy. Mañana vuelve a empezar: hasta entonces, lo que está en este dispositivo se queda en él."
+
+#. French: Movepedia a atteint la limite de son service gratuit pour aujourd'hui. Elle repart demain, et tout le reste fonctionne.
+#, fuzzy
+msgctxt "errors/day_limit"
+msgid "Movepedia has reached the limit of its free service for today. It starts again tomorrow, and everything else still works."
+msgstr "Movepedia ha alcanzado el límite de su servicio gratuito por hoy. Mañana vuelve a empezar, y todo lo demás sigue funcionando."
+
+#. French: Il manque quelque chose. Relisez le formulaire.
+#, fuzzy
+msgctxt "errors/incomplete"
+msgid "Something is missing. Read the form again."
+msgstr "Falta algo. Revise el formulario."
+
+#. French: C'est trop long.
+#, fuzzy
+msgctxt "errors/too_large"
+msgid "This is too long."
+msgstr "Es demasiado largo."
+
+#. French: Cette demande ne vient pas de Movepedia.
+#, fuzzy
+msgctxt "errors/other_site"
+msgid "This request does not come from Movepedia."
+msgstr "Esta petición no viene de Movepedia."
+
+#. French: La session est terminée. Connectez-vous de nouveau.
+#, fuzzy
+msgctxt "errors/signed_out"
+msgid "You are not signed in any more. Sign in again."
+msgstr "Su sesión se ha cerrado. Iníciela de nuevo."
+
+#. French: Le délai est passé. Recommencez.
+#, fuzzy
+msgctxt "errors/too_late"
+msgid "This took too long. Start again."
+msgstr "Ha tardado demasiado. Vuelva a empezar."
+
+#. French: La clé d'accès n'a pas été acceptée. Réessayez.
+#, fuzzy
+msgctxt "errors/passkey"
+msgid "The passkey was not accepted. Try again."
+msgstr "La llave de acceso no se ha aceptado. Inténtelo de nuevo."
+
+#. French: Cette clé d'accès appartient à un compte qui n'existe plus.
+#, fuzzy
+msgctxt "errors/no_account"
+msgid "This passkey belongs to an account that no longer exists."
+msgstr "Esta llave de acceso pertenece a una cuenta que ya no existe."
+
+#. French: Aucun compte n'a ce code de secours. Vérifiez-le lettre par lettre.
+#, fuzzy
+msgctxt "errors/wrong_code"
+msgid "No account has this recovery code. Check it letter by letter."
+msgstr "Ninguna cuenta tiene este código de recuperación. Compruébelo letra por letra."
+
+#. French: C'est votre seule clé d'accès : ajoutez-en d'abord une autre.
+#, fuzzy
+msgctxt "errors/last_passkey"
+msgid "This is your only passkey: add another one first."
+msgstr "Es su única llave de acceso: añada otra primero."
+
+#. French: Un compte a dix clés d'accès au plus. Retirez-en d'abord une.
+#, fuzzy
+msgctxt "errors/too_many_passkeys"
+msgid "An account holds ten passkeys at most. Remove one first."
+msgstr "Una cuenta admite diez llaves de acceso como máximo. Quite una primero."
+
+#. French: Il faut avoir 15 ans ou plus pour créer un compte.
+#, fuzzy
+msgctxt "errors/too_young"
+msgid "You must be 15 or older to create an account."
+msgstr "Hay que tener 15 años o más para crear una cuenta."
+
+#. French: Votre compte est plein. Supprimez d'anciens documents, ou gardez votre carnet sur cet appareil seulement.
+#, fuzzy
+msgctxt "errors/full"
+msgid "Your account is full. Delete old documents, or keep your log on this device only."
+msgstr "Su cuenta está llena. Elimine documentos antiguos o guarde su diario solo en este dispositivo."
+
+#. French: Un autre appareil enregistre au même moment. Réessayez.
+#, fuzzy
+msgctxt "errors/busy"
+msgid "Another device is saving at the same moment. Try again."
+msgstr "Otro dispositivo está guardando en este mismo momento. Inténtelo de nuevo."
+
+#. French: Rien n'a été trouvé sous ce nom.
+#, fuzzy
+msgctxt "errors/unknown"
+msgid "Nothing was found under this name."
+msgstr "No se ha encontrado nada con este nombre."
+
+#. French: Aucune IA n'est disponible pour le moment.
+#, fuzzy
+msgctxt "errors/no_ai"
+msgid "No AI is available now."
+msgstr "Ahora no hay ninguna IA disponible."
+
+#. French: Rien n'a été fait : la fenêtre de la clé d'accès a été fermée.
+#, fuzzy
+msgctxt "errors/cancelled"
+msgid "Nothing was done: the passkey window was closed."
+msgstr "No se ha hecho nada: se ha cerrado la ventana de la llave de acceso."
+
+#. French: Ce navigateur ne sait pas utiliser les clés d'accès. Mettez-le à jour, ou prenez un téléphone ou un ordinateur récent.
+#, fuzzy
+msgctxt "errors/unsupported"
+msgid "This browser cannot use passkeys. Update it, or use a recent phone or computer."
+msgstr "Este navegador no puede usar llaves de acceso. Actualícelo o use un teléfono u ordenador reciente."
+
+#. French: Le contenu n'a pas pu être lu.
+#, fuzzy
+msgctxt "errors/not_json"
+msgid "This could not be read."
+msgstr "Esto no se ha podido leer."
+
+#. French: Il manque quelque chose.
+#, fuzzy
+msgctxt "errors/empty"
+msgid "Something is missing."
+msgstr "Falta algo."
+
+#. French: Favoris et collections
+#, fuzzy
+msgctxt "favorites/title"
+msgid "Favourites and collections"
+msgstr "Favoritos y colecciones"
+
+#. French: Les exercices que vous voulez retrouver. Tout reste sur cet appareil, sauf si vous ouvrez un compte.
+#, fuzzy
+msgctxt "favorites/lead"
+msgid "The exercises that you want to find again. Everything stays on this device, unless you open an account."
+msgstr "Los ejercicios que quiere volver a encontrar. Todo se queda en este dispositivo, salvo que abra una cuenta."
+
+#. French: Favoris
+#, fuzzy
+msgctxt "favorites/favorites"
+msgid "Favourites"
+msgstr "Favoritos"
+
+#. French: Pas encore de favori. Sur la fiche d'un exercice, appuyez sur le cœur.
+#, fuzzy
+msgctxt "favorites/none"
+msgid "No favourite yet. On the page of an exercise, press the heart."
+msgstr "Aún no hay favoritos. En la página de un ejercicio, pulse el corazón."
+
+#, fuzzy
+msgctxt "favorites/collections"
+msgid "Collections"
+msgstr "Colecciones"
+
+#. French: Des listes que vous nommez vous-même : « dos au bureau », « à essayer avec le club ».
+#, fuzzy
+msgctxt "favorites/collectionsText"
+msgid "Lists that you name yourself: “back at the office”, “to try with the club”."
+msgstr "Listas a las que usted pone nombre: «espalda en la oficina», «probar con el club»."
+
+#. French: Pas encore de collection.
+#, fuzzy
+msgctxt "favorites/noCollections"
+msgid "No collection yet."
+msgstr "Aún no hay colecciones."
+
+#. French: Nom de la collection
+#, fuzzy
+msgctxt "favorites/name"
+msgid "Name of the collection"
+msgstr "Nombre de la colección"
+
+#. French: Créer
+#, fuzzy
+msgctxt "favorites/create"
+msgid "Create"
+msgstr "Crear"
+
+#. French: Ajouter un exercice
+#, fuzzy
+msgctxt "favorites/add"
+msgid "Add an exercise"
+msgstr "Añadir un ejercicio"
+
+#. French: Nom de l'exercice
+#, fuzzy
+msgctxt "favorites/find"
+msgid "Name of the exercise"
+msgstr "Nombre del ejercicio"
+
+#. French: Retirer {x}
+#, fuzzy
+msgctxt "favorites/remove"
+msgid "Remove {x}"
+msgstr "Quitar {x}"
+
+#. French: Supprimer cette collection
+#, fuzzy
+msgctxt "favorites/delete"
+msgid "Delete this collection"
+msgstr "Eliminar esta colección"
+
+#. French: Supprimer « {x} » ?
+#, fuzzy
+msgctxt "favorites/sure"
+msgid "Delete “{x}”?"
+msgstr "¿Eliminar «{x}»?"
+
+#. French: Oui, supprimer
+#, fuzzy
+msgctxt "favorites/yes"
+msgid "Yes, delete"
+msgstr "Sí, eliminar"
+
+#. French: Annuler
+#, fuzzy
+msgctxt "favorites/cancel"
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. French: Renommer
+#, fuzzy
+msgctxt "favorites/rename"
+msgid "Rename"
+msgstr "Cambiar el nombre"
+
+#. French: Cette collection est vide.
+#, fuzzy
+msgctxt "favorites/empty"
+msgid "This collection is empty."
+msgstr "Esta colección está vacía."
+
+#. French: {n} exercice
+#, fuzzy
+msgctxt "favorites/count/one"
+msgid "{n} exercise"
+msgstr "{n} ejercicio"
+
+#. French: {n} exercices
+#, fuzzy
+msgctxt "favorites/count/other"
+msgid "{n} exercises"
+msgstr "{n} ejercicios"
+
+#. French: Imprimer
+#, fuzzy
+msgctxt "favorites/print"
+msgid "Print"
+msgstr "Imprimir"
+
+#. French: Ajouter à une collection
+#, fuzzy
+msgctxt "favorites/toCollection"
+msgid "Add to a collection"
+msgstr "Añadir a una colección"
+
+#. French: Ajouté à {x}
+#, fuzzy
+msgctxt "favorites/added"
+msgid "Added to {x}"
+msgstr "Añadido a {x}"
+
+#. French: Nouvelle collection
+#, fuzzy
+msgctxt "favorites/newOne"
+msgid "New collection"
+msgstr "Nueva colección"
+
+#. French: En faire un programme
+#, fuzzy
+msgctxt "favorites/program"
+msgid "Make a programme with it"
+msgstr "Hacer un programa con ella"
+
+#. French: Vos favoris n'ont pas pu être lus. Cette fenêtre interdit peut-être de garder des données.
+#, fuzzy
+msgctxt "favorites/failed"
+msgid "Your favourites could not be read. This window may forbid keeping data."
+msgstr "No se han podido leer sus favoritos. Puede que esta ventana no permita guardar datos."
+
+#. French: Donner un avis
+#, fuzzy
+msgctxt "feedback/title"
+msgid "Give feedback"
+msgstr "Dar su opinión"
+
+#. French: Signalez un danger, une erreur ou un mouvement manquant, ou proposez une idée. Sans compte et sans adresse : vous recevez un code pour suivre votre message.
+#, fuzzy
+msgctxt "feedback/lead"
+msgid "Report a danger, a mistake or a missing movement, or tell us your idea. No account, no address: you get a code to follow your message."
+msgstr "Avise de un peligro, de un error o de un movimiento que falta, o cuéntenos su idea. Sin cuenta ni dirección: recibe un código para seguir su mensaje."
+
+#. French: De quoi s'agit-il ?
+#, fuzzy
+msgctxt "feedback/what"
+msgid "What is it about?"
+msgstr "¿De qué se trata?"
+
+#. French: Un danger
+#, fuzzy
+msgctxt "feedback/kinds/danger"
+msgid "A danger"
+msgstr "Un peligro"
+
+#. French: Une erreur
+#, fuzzy
+msgctxt "feedback/kinds/error"
+msgid "A mistake"
+msgstr "Un error"
+
+#. French: Un mouvement manquant
+#, fuzzy
+msgctxt "feedback/kinds/missing"
+msgid "A missing movement"
+msgstr "Un movimiento que falta"
+
+#. French: Une idée
+#, fuzzy
+msgctxt "feedback/kinds/idea"
+msgid "An idea"
+msgstr "Una idea"
+
+#. French: Autre chose
+#, fuzzy
+msgctxt "feedback/kinds/other"
+msgid "Something else"
+msgstr "Otra cosa"
+
+#. French: Un exercice proposé
+#, fuzzy
+msgctxt "feedback/kinds/page"
+msgid "A proposed exercise"
+msgstr "Un ejercicio propuesto"
+
+#. French: Un mouvement montré ici peut blesser quelqu'un, ou une consigne est risquée. La fiche dira aussitôt qu'un signalement est à l'étude.
+#, fuzzy
+msgctxt "feedback/dangerText"
+msgid "A movement shown here can hurt someone, or an instruction is unsafe. The page will say at once that a report is being examined."
+msgstr "Un movimiento mostrado aquí puede hacer daño a alguien, o una instrucción es peligrosa. La página dirá enseguida que se está examinando un aviso."
+
+#. French: Si quelqu'un est blessé en ce moment, appelez d'abord les secours : 15 ou 112 en France, 112 en Europe.
+#, fuzzy
+msgctxt "feedback/emergency"
+msgid "If someone is hurt now, call the emergency number of your country first: 112 in Europe, 911 in North America."
+msgstr "Si alguien está herido ahora, llame primero al número de emergencias de su país: 112 en Europa, 911 en América del Norte."
+
+#, fuzzy
+msgctxt "feedback/page"
+msgid "Page"
+msgstr "Página"
+
+#. French: Votre message
+#, fuzzy
+msgctxt "feedback/text"
+msgid "Your message"
+msgstr "Su mensaje"
+
+#. French: Dites ce que vous avez vu et, si possible, ce qu'il faudrait. N'écrivez ni votre nom, ni votre adresse, ni rien sur votre santé.
+#, fuzzy
+msgctxt "feedback/textHelp"
+msgid "Say what you saw and, if you can, what it should be. Do not write your name, your address or anything about your health."
+msgstr "Diga lo que ha visto y, si puede, cómo debería ser. No escriba su nombre, su dirección ni nada sobre su salud."
+
+#. French: Encore {n} caractères
+#, fuzzy
+msgctxt "feedback/left"
+msgid "{n} characters left"
+msgstr "Quedan {n} caracteres"
+
+#. French: Laissez ce champ vide
+#, fuzzy
+msgctxt "feedback/website"
+msgid "Leave this empty"
+msgstr "Deje esto vacío"
+
+#. French: Envoyer
+#, fuzzy
+msgctxt "feedback/send"
+msgid "Send"
+msgstr "Enviar"
+
+#. French: Envoi…
+#, fuzzy
+msgctxt "feedback/sending"
+msgid "Sending…"
+msgstr "Enviando…"
+
+#. French: Merci. Votre message est arrivé.
+#, fuzzy
+msgctxt "feedback/sent"
+msgid "Thank you. Your message has arrived."
+msgstr "Gracias. Su mensaje ha llegado."
+
+#. French: Son code : {x}
+#, fuzzy
+msgctxt "feedback/code"
+msgid "Its code: {x}"
+msgstr "Su código: {x}"
+
+#. French: Avec ce code, vous lirez la réponse sur cette page. Il est aussi gardé sur cet appareil.
+#, fuzzy
+msgctxt "feedback/codeText"
+msgid "With this code you can read the answer on this page. It is also kept on this device."
+msgstr "Con este código puede leer la respuesta en esta página. También se guarda en este dispositivo."
+
+#. French: Écrire un autre message
+#, fuzzy
+msgctxt "feedback/another"
+msgid "Write another message"
+msgstr "Escribir otro mensaje"
+
+#. French: L'écrire plutôt sur GitHub
+#, fuzzy
+msgctxt "feedback/elsewhere"
+msgid "Write it on GitHub instead"
+msgstr "Escribirlo mejor en GitHub"
+
+#. French: Vous connaissez bien ce mouvement ? Écrivez sa fiche vous-même.
+#, fuzzy
+msgctxt "feedback/write"
+msgid "You know this movement well? Write its page yourself."
+msgstr "¿Conoce bien este movimiento? Escriba usted la página."
+
+#. French: Suivre un message
+#, fuzzy
+msgctxt "feedback/follow"
+msgid "Follow a message"
+msgstr "Seguir un mensaje"
+
+#, fuzzy
+msgctxt "feedback/codeLabel"
+msgid "Code"
+msgstr "Código"
+
+#. French: Voir
+#, fuzzy
+msgctxt "feedback/look"
+msgid "Look"
+msgstr "Ver"
+
+#. French: Reçu, pas encore lu
+#, fuzzy
+msgctxt "feedback/status/new"
+msgid "Received, not read yet"
+msgstr "Recibido, aún sin leer"
+
+#. French: À l'étude
+#, fuzzy
+msgctxt "feedback/status/open"
+msgid "Being examined"
+msgstr "En examen"
+
+#. French: Traité
+#, fuzzy
+msgctxt "feedback/status/done"
+msgid "Done"
+msgstr "Hecho"
+
+#. French: Clos sans changement
+#, fuzzy
+msgctxt "feedback/status/refused"
+msgid "Closed without a change"
+msgstr "Cerrado sin cambios"
+
+#. French: Réponse
+#, fuzzy
+msgctxt "feedback/reply"
+msgid "Answer"
+msgstr "Respuesta"
+
+#. French: Pas encore de réponse.
+#, fuzzy
+msgctxt "feedback/noReply"
+msgid "No answer yet."
+msgstr "Aún no hay respuesta."
+
+#. French: Envoyé le {d}
+#, fuzzy
+msgctxt "feedback/on"
+msgid "Sent on {d}"
+msgstr "Enviado el {d}"
+
+#. French: Envoyés depuis cet appareil
+#, fuzzy
+msgctxt "feedback/mine"
+msgid "Sent from this device"
+msgstr "Enviados desde este dispositivo"
+
+#. French: Un danger signalé est examiné sous 7 jours, et la fiche est masquée si le danger est réel. Pour le reste, aucune date n'est promise : une seule personne, bénévole, lit les messages.
+#, fuzzy
+msgctxt "feedback/delays"
+msgid "A reported danger is examined within 7 days, and the page is hidden if the danger is real. For the rest, there is no promised date: one volunteer reads the messages."
+msgstr "Un peligro señalado se examina en 7 días y la página se oculta si el peligro es real. Para lo demás no hay fecha prometida: una sola persona voluntaria lee los mensajes."
+
+#, fuzzy
+msgctxt "guides/title"
+msgid "Guides"
+msgstr "Guías"
+
+#. French: Des textes courts. Chaque chiffre vient d'une étude que vous pouvez ouvrir, avec les mots exacts qui l'appuient.
+#, fuzzy
+msgctxt "guides/lead"
+msgid "Short texts. Each number comes from a study that you can open, with the exact words that support it."
+msgstr "Textos cortos. Cada cifra viene de un estudio que puede abrir, con las palabras exactas que la respaldan."
+
+#. French: En pratique
+#, fuzzy
+msgctxt "guides/practice"
+msgid "In practice"
+msgstr "En la práctica"
+
+#. French: Des conseils tirés de la pratique. Aucune étude n'est citée pour eux.
+#, fuzzy
+msgctxt "guides/practiceText"
+msgid "Advice from practice. No study is cited for it."
+msgstr "Consejos nacidos de la práctica. No se cita ningún estudio para ellos."
+
+#. French: Exercices pour cela
+#, fuzzy
+msgctxt "guides/exercises"
+msgid "Exercises for this"
+msgstr "Ejercicios para esto"
+
+#. French: Tous les guides
+#, fuzzy
+msgctxt "guides/all"
+msgid "All the guides"
+msgstr "Todas las guías"
+
+#. French: À lire aussi
+#, fuzzy
+msgctxt "guides/next"
+msgid "Read also"
+msgstr "Lea también"
+
+#. French: Écrit avec l'aide d'une IA. Aucun professionnel de santé n'a encore relu ce guide.
+#, fuzzy
+msgctxt "guides/unreviewed"
+msgid "Written with the help of an AI. No health professional has reviewed this guide yet."
+msgstr "Escrita con ayuda de una IA. Ningún profesional de la salud ha revisado todavía esta guía."
+
+#. French: seul le résumé de l'étude a été lu
+#, fuzzy
+msgctxt "guides/abstract"
+msgid "only the abstract of the study was read"
+msgstr "solo se leyó el resumen del estudio"
+
+#. French: le texte entier a été lu
+#, fuzzy
+msgctxt "guides/full"
+msgid "the whole text was read"
+msgstr "se leyó el texto completo"
+
+#. French: Méta-analyse
+#, fuzzy
+msgctxt "guides/levels/meta-analysis"
+msgid "Meta-analysis"
+msgstr "Metaanálisis"
+
+#. French: Revue systématique
+#, fuzzy
+msgctxt "guides/levels/systematic-review"
+msgid "Systematic review"
+msgstr "Revisión sistemática"
+
+#. French: Essai
+#, fuzzy
+msgctxt "guides/levels/trial"
+msgid "Trial"
+msgstr "Ensayo"
+
+#. French: Étude d'observation
+#, fuzzy
+msgctxt "guides/levels/observational"
+msgid "Observational study"
+msgstr "Estudio observacional"
+
+#. French: Consensus d'experts
+#, fuzzy
+msgctxt "guides/levels/consensus"
+msgid "Expert consensus"
+msgstr "Consenso de expertos"
+
+#. French: Revue narrative
+#, fuzzy
+msgctxt "guides/levels/review"
+msgid "Narrative review"
+msgstr "Revisión narrativa"
+
+#. French: Texte officiel ou d'experts
+#, fuzzy
+msgctxt "guides/levels/expert"
+msgid "Official or expert text"
+msgstr "Texto oficial o de expertos"
+
+#. French: Que vaut une étude ?
+#, fuzzy
+msgctxt "guides/howTitle"
+msgid "How strong is a study?"
+msgstr "¿Qué solidez tiene un estudio?"
+
+#. French: De la plus solide à la plus fragile : une méta-analyse additionne plusieurs essais, un essai compare des groupes tirés au sort, une étude d'observation ne fait que regarder, un consensus donne l'avis d'experts.
+#, fuzzy
+msgctxt "guides/how"
+msgid "From the strongest to the weakest: a meta-analysis adds up several trials, a trial compares groups drawn by lot, an observational study only watches, a consensus gives the opinion of experts."
+msgstr "Del más sólido al más débil: un metaanálisis suma varios ensayos, un ensayo compara grupos formados por sorteo, un estudio observacional solo mira, un consenso da la opinión de expertos."
+
+#. French: Ces guides s'adressent à des personnes en bonne santé. Douleur, maladie, grossesse ou opération récente : demandez à un professionnel de santé.
+#, fuzzy
+msgctxt "guides/care"
+msgid "These guides are for people in good health. Pain, illness, pregnancy or a recent operation: ask a health professional."
+msgstr "Estas guías son para personas con buena salud. Dolor, enfermedad, embarazo u operación reciente: pregunte a un profesional de la salud."
+
+#. French: Ouvrir l'étude
+#, fuzzy
+msgctxt "guides/open"
+msgid "Open the study"
+msgstr "Abrir el estudio"
+
+#. French: Quatre tests pour suivre votre évolution au fil des mois. Ils ne donnent ni diagnostic ni note : comparez seulement avec vos propres résultats.
+#, fuzzy
+msgctxt "tests/lead"
+msgid "Four tests to follow yourself over the months. They give no diagnosis and no mark: only compare with your own results."
+msgstr "Cuatro pruebas para seguir su evolución a lo largo de los meses. No dan diagnóstico ni nota: compárese solo con sus propios resultados."
+
+#. French: À faire chez soi
+#, fuzzy
+msgctxt "tests/alone"
+msgid "To do at home"
+msgstr "Para hacer en casa"
+
+#. French: Il vous faut
+#, fuzzy
+msgctxt "tests/need"
+msgid "You need"
+msgstr "Necesita"
+
+#. French: Comment faire
+#, fuzzy
+msgctxt "tests/how"
+msgid "How to do it"
+msgstr "Cómo se hace"
+
+#. French: Précaution
+#, fuzzy
+msgctxt "tests/care"
+msgid "Take care"
+msgstr "Precaución"
+
+#. French: Quel changement compte
+#, fuzzy
+msgctxt "tests/change"
+msgid "What change counts"
+msgstr "Qué cambio cuenta"
+
+#. French: Protocole et études
+#, fuzzy
+msgctxt "tests/source"
+msgid "Protocol and studies"
+msgstr "Protocolo y estudios"
+
+#. French: Voir le mouvement en 3D
+#, fuzzy
+msgctxt "tests/shown"
+msgid "See the movement in 3D"
+msgstr "Ver el movimiento en 3D"
+
+#. French: Gauche
+#, fuzzy
+msgctxt "tests/left"
+msgid "Left"
+msgstr "Izquierda"
+
+#. French: Droite
+#, fuzzy
+msgctxt "tests/right"
+msgid "Right"
+msgstr "Derecha"
+
+#. French: Résultat
+#, fuzzy
+msgctxt "tests/result"
+msgid "Result"
+msgstr "Resultado"
+
+#. French: Jour
+#, fuzzy
+msgctxt "tests/day"
+msgid "Day"
+msgstr "Día"
+
+#. French: Enregistrer le résultat
+#, fuzzy
+msgctxt "tests/save"
+msgid "Save the result"
+msgstr "Guardar el resultado"
+
+#. French: Résultat enregistré sur cet appareil.
+#, fuzzy
+msgctxt "tests/saved"
+msgid "Result saved on this device."
+msgstr "Resultado guardado en este dispositivo."
+
+#. French: Entrez un nombre entre 0 et {n}.
+#, fuzzy
+msgctxt "tests/bad"
+msgid "Type a number between 0 and {n}."
+msgstr "Escriba un número entre 0 y {n}."
+
+#. French: secondes
+#, fuzzy
+msgctxt "tests/units/seconds"
+msgid "seconds"
+msgstr "segundos"
+
+#. French: fois
+#, fuzzy
+msgctxt "tests/units/reps"
+msgid "times"
+msgstr "veces"
+
+#, fuzzy
+msgctxt "tests/units/cm"
+msgid "cm"
+msgstr "cm"
+
+#. French: Lancer le chronomètre
+#, fuzzy
+msgctxt "tests/go"
+msgid "Start the clock"
+msgstr "Poner en marcha el reloj"
+
+#. French: Arrêter
+#, fuzzy
+msgctxt "tests/stop"
+msgid "Stop"
+msgstr "Parar"
+
+#. French: Utiliser pour
+#, fuzzy
+msgctxt "tests/fill"
+msgid "Use for"
+msgstr "Usar para"
+
+#. French: Lancer 30 secondes
+#, fuzzy
+msgctxt "tests/chair"
+msgid "Start 30 seconds"
+msgstr "Empezar 30 segundos"
+
+#. French: Allez !
+#, fuzzy
+msgctxt "tests/chairGo"
+msgid "Go!"
+msgstr "¡Ya!"
+
+#. French: Temps écoulé ! Notez le nombre.
+#, fuzzy
+msgctxt "tests/chairDone"
+msgid "Time! Write down how many."
+msgstr "¡Tiempo! Anote cuántas."
+
+#. French: Préparez-vous : {n}
+#, fuzzy
+msgctxt "tests/soon"
+msgid "Get ready: {n}"
+msgstr "Prepárese: {n}"
+
+#. French: Vos résultats
+#, fuzzy
+msgctxt "tests/history"
+msgid "Your results"
+msgstr "Sus resultados"
+
+#. French: Côté
+#, fuzzy
+msgctxt "tests/side"
+msgid "Side"
+msgstr "Lado"
+
+#. French: Depuis le {d} :
+#, fuzzy
+msgctxt "tests/since"
+msgid "Since {d}:"
+msgstr "Desde el {d}:"
+
+#. French: {n} de plus
+#, fuzzy
+msgctxt "tests/more"
+msgid "{n} more"
+msgstr "{n} más"
+
+#. French: {n} de moins
+#, fuzzy
+msgctxt "tests/less"
+msgid "{n} less"
+msgstr "{n} menos"
+
+#. French: aucun changement
+#, fuzzy
+msgctxt "tests/same"
+msgid "no change"
+msgstr "sin cambio"
+
+#. French: Cela peut venir du seul hasard.
+#, fuzzy
+msgctxt "tests/chance"
+msgid "This can come from chance alone."
+msgstr "Esto puede deberse solo al azar."
+
+#. French: C'est plus que ce que le hasard explique d'habitude.
+#, fuzzy
+msgctxt "tests/real"
+msgid "This is more than chance alone usually explains."
+msgstr "Es más de lo que suele explicar el azar."
+
+#. French: Voir les nombres
+#, fuzzy
+msgctxt "tests/table"
+msgid "See the numbers"
+msgstr "Ver las cifras"
+
+#, fuzzy
+msgctxt "tests/date"
+msgid "Date"
+msgstr "Fecha"
+
+#. French: Enregistrez un deuxième résultat plus tard, dans un mois par exemple, pour voir un changement.
+#, fuzzy
+msgctxt "tests/first"
+msgid "Save a second result later, a month from now for example, to see a change."
+msgstr "Guarde un segundo resultado más adelante, por ejemplo dentro de un mes, para ver un cambio."
+
+#. French: Retirer le dernier résultat
+#, fuzzy
+msgctxt "tests/remove"
+msgid "Remove the last result"
+msgstr "Quitar el último resultado"
+
+#. French: Avec un professionnel
+#, fuzzy
+msgctxt "tests/pro"
+msgid "With a professional"
+msgstr "Con un profesional"
+
+#. French: Ces tests demandent une formation, un instrument ou quelqu'un pour vous tenir. Movepedia montre le mouvement, pas la façon de lire le résultat.
+#, fuzzy
+msgctxt "tests/proText"
+msgid "These tests need training, an instrument, or someone to hold you. Movepedia shows the movement, not how to read the result."
+msgstr "Estas pruebas piden formación, un instrumento o alguien que le sujete. Movepedia muestra el movimiento, no cómo leer el resultado."
+
+#. French: Nous n'avons pas encore vérifié de protocole publié pour ce test.
+#, fuzzy
+msgctxt "tests/none"
+msgid "We have not checked a published protocol for this test yet."
+msgstr "Aún no hemos comprobado un protocolo publicado para esta prueba."
+
+#. French: Carnet d'entraînement
+#, fuzzy
+msgctxt "log/title"
+msgid "Training log"
+msgstr "Diario de entrenamiento"
+
+#. French: Notez vos séances et voyez vos progrès. Tout reste sur votre appareil.
+#, fuzzy
+msgctxt "log/lead"
+msgid "Write down your sessions and see your progress. Everything stays on your device."
+msgstr "Anote sus sesiones y vea su progreso. Todo se queda en su dispositivo."
+
+#. French: Commencer une séance
+#, fuzzy
+msgctxt "log/start"
+msgid "Start a session"
+msgstr "Empezar una sesión"
+
+#. French: Ajouter une séance passée
+#, fuzzy
+msgctxt "log/past"
+msgid "Add a past session"
+msgstr "Añadir una sesión pasada"
+
+#. French: Ou suivre un de vos programmes
+#, fuzzy
+msgctxt "log/plans"
+msgid "Or follow one of your programmes"
+msgstr "O siga uno de sus programas"
+
+#. French: Créer un programme
+#, fuzzy
+msgctxt "log/plan"
+msgid "Build a programme"
+msgstr "Crear un programa"
+
+#. French: Vous avez une séance en cours
+#, fuzzy
+msgctxt "log/running"
+msgid "You have a session in progress"
+msgstr "Tiene una sesión en curso"
+
+#. French: La reprendre
+#, fuzzy
+msgctxt "log/resume"
+msgid "Go back to it"
+msgstr "Volver a ella"
+
+#. French: L'abandonner
+#, fuzzy
+msgctxt "log/drop"
+msgid "Throw it away"
+msgstr "Descartarla"
+
+#. French: Vous avez déjà une séance en cours. Commencer celle-ci à la place ?
+#, fuzzy
+msgctxt "log/replace"
+msgid "You already have a session in progress. Start this one instead?"
+msgstr "Ya tiene una sesión en curso. ¿Empezar esta en su lugar?"
+
+#. French: Commencer la nouvelle
+#, fuzzy
+msgctxt "log/replaceYes"
+msgid "Start the new one"
+msgstr "Empezar la nueva"
+
+#. French: Garder la première
+#, fuzzy
+msgctxt "log/replaceNo"
+msgid "Keep the first one"
+msgstr "Seguir con la primera"
+
+#. French: Séance
+#, fuzzy
+msgctxt "log/blank"
+msgid "Session"
+msgstr "Sesión"
+
+#. French: Modifier la séance
+#, fuzzy
+msgctxt "log/edit"
+msgid "Edit the session"
+msgstr "Modificar la sesión"
+
+#. French: Nom de la séance
+#, fuzzy
+msgctxt "log/name"
+msgid "Name of the session"
+msgstr "Nombre de la sesión"
+
+#. French: Date et heure
+#, fuzzy
+msgctxt "log/when"
+msgid "Date and time"
+msgstr "Fecha y hora"
+
+#. French: Durée (minutes)
+#, fuzzy
+msgctxt "log/minutes"
+msgid "Length (minutes)"
+msgstr "Duración (minutos)"
+
+#, fuzzy
+msgctxt "log/note"
+msgid "Notes"
+msgstr "Notas"
+
+#. French: Vos sensations, ce que vous voulez changer la prochaine fois.
+#, fuzzy
+msgctxt "log/noteHelp"
+msgid "How it felt, what to change next time."
+msgstr "Cómo se ha sentido, qué cambiar la próxima vez."
+
+#. French: Ajouter un exercice
+#, fuzzy
+msgctxt "log/add"
+msgid "Add an exercise"
+msgstr "Añadir un ejercicio"
+
+#. French: Nom de l'exercice
+#, fuzzy
+msgctxt "log/find"
+msgid "Name of the exercise"
+msgstr "Nombre del ejercicio"
+
+#. French: Garder ce nom tel quel
+#, fuzzy
+msgctxt "log/own"
+msgid "Keep this name as it is"
+msgstr "Dejar este nombre tal cual"
+
+#. French: La dernière fois
+#, fuzzy
+msgctxt "log/last"
+msgid "Last time"
+msgstr "La última vez"
+
+#. French: Prévu
+#, fuzzy
+msgctxt "log/planned"
+msgid "Planned"
+msgstr "Previsto"
+
+#. French: Série
+#, fuzzy
+msgctxt "log/set"
+msgid "Set"
+msgstr "Serie"
+
+#. French: Série
+#, fuzzy
+msgctxt "log/kinds/work"
+msgid "Set"
+msgstr "Serie"
+
+#. French: Échauffement
+#, fuzzy
+msgctxt "log/kinds/warmup"
+msgid "Warm-up"
+msgstr "Calentamiento"
+
+#. French: Éch.
+#, fuzzy
+msgctxt "log/warmShort"
+msgid "Warm"
+msgstr "Cal."
+
+#. French: Rép.
+#, fuzzy
+msgctxt "log/repsShort"
+msgid "Reps"
+msgstr "Rep."
+
+#. French: Poids
+#, fuzzy
+msgctxt "log/weight"
+msgid "Weight"
+msgstr "Peso"
+
+#. French: Répétitions
+#, fuzzy
+msgctxt "log/reps"
+msgid "Repetitions"
+msgstr "Repeticiones"
+
+#. French: Secondes
+#, fuzzy
+msgctxt "log/seconds"
+msgid "Seconds"
+msgstr "Segundos"
+
+#, fuzzy
+msgctxt "log/distance"
+msgid "Distance (km)"
+msgstr "Distancia (km)"
+
+#. French: Temps
+#, fuzzy
+msgctxt "log/time"
+msgid "Time"
+msgstr "Tiempo"
+
+#, fuzzy
+msgctxt "log/effort"
+msgid "Effort"
+msgstr "Esfuerzo"
+
+#. French: De 1, très facile, à 10, impossible d'en faire plus. Laissez vide si vous ne voulez pas le noter.
+#, fuzzy
+msgctxt "log/effortHelp"
+msgid "From 1, very easy, to 10, nothing left. Leave empty if you do not want to write it."
+msgstr "De 1, muy fácil, a 10, no queda nada. Déjelo vacío si no quiere anotarlo."
+
+#. French: Série {n} faite
+#, fuzzy
+msgctxt "log/tick"
+msgid "Set {n} done"
+msgstr "Serie {n} hecha"
+
+#. French: Ajouter une série
+#, fuzzy
+msgctxt "log/addSet"
+msgid "Add a set"
+msgstr "Añadir una serie"
+
+#. French: Ajouter une série d'échauffement
+#, fuzzy
+msgctxt "log/addWarm"
+msgid "Add a warm-up set"
+msgstr "Añadir una serie de calentamiento"
+
+#. French: Retirer la série {n}
+#, fuzzy
+msgctxt "log/removeSet"
+msgid "Remove set {n}"
+msgstr "Quitar la serie {n}"
+
+#. French: Retirer {x}
+#, fuzzy
+msgctxt "log/removeExercise"
+msgid "Remove {x}"
+msgstr "Quitar {x}"
+
+#. French: Monter {x}
+#, fuzzy
+msgctxt "log/up"
+msgid "Move {x} up"
+msgstr "Subir {x}"
+
+#. French: Repos
+#, fuzzy
+msgctxt "log/rest"
+msgid "Rest"
+msgstr "Descanso"
+
+#. French: Passer le repos
+#, fuzzy
+msgctxt "log/skip"
+msgid "Skip the rest"
+msgstr "Saltar el descanso"
+
+#, fuzzy
+msgctxt "log/more"
+msgid "+30 s"
+msgstr "+30 s"
+
+#. French: C'est reparti
+#, fuzzy
+msgctxt "log/over"
+msgid "Go"
+msgstr "Adelante"
+
+#. French: Terminer
+#, fuzzy
+msgctxt "log/finish"
+msgid "Finish"
+msgstr "Terminar"
+
+#. French: Enregistrer la séance
+#, fuzzy
+msgctxt "log/save"
+msgid "Save the session"
+msgstr "Guardar la sesión"
+
+#. French: {n} série n'est pas cochée : elle ne sera pas enregistrée.
+#, fuzzy
+msgctxt "log/open/one"
+msgid "{n} set is not ticked: it will not be saved."
+msgstr "{n} serie no está marcada: no se guardará."
+
+#. French: {n} séries ne sont pas cochées : elles ne seront pas enregistrées.
+#, fuzzy
+msgctxt "log/open/other"
+msgid "{n} sets are not ticked: they will not be saved."
+msgstr "{n} series no están marcadas: no se guardarán."
+
+#. French: Cochez au moins une série avant d'enregistrer.
+#, fuzzy
+msgctxt "log/nothing"
+msgid "Tick at least one set before saving."
+msgstr "Marque al menos una serie antes de guardar."
+
+#. French: Annuler
+#, fuzzy
+msgctxt "log/cancel"
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. French: Douleur vive, malaise, douleur dans la poitrine : arrêtez tout de suite.
+#, fuzzy
+msgctxt "log/stop"
+msgid "Sharp pain, faintness, chest pain: stop at once."
+msgstr "Dolor agudo, mareo, dolor en el pecho: pare de inmediato."
+
+#. French: Séance enregistrée
+#, fuzzy
+msgctxt "log/done"
+msgid "Session saved"
+msgstr "Sesión guardada"
+
+#. French: {sets} série en {minutes} min.
+#, fuzzy
+msgctxt "log/doneText/one"
+msgid "{sets} set in {minutes} min."
+msgstr "{sets} serie en {minutes} min."
+
+#. French: {sets} séries en {minutes} min.
+#, fuzzy
+msgctxt "log/doneText/other"
+msgid "{sets} sets in {minutes} min."
+msgstr "{sets} series en {minutes} min."
+
+#. French: Votre meilleur résultat : {x}
+#, fuzzy
+msgctxt "log/best"
+msgid "Best so far: {x}"
+msgstr "Su mejor marca: {x}"
+
+#. French: Vos semaines
+#, fuzzy
+msgctxt "log/weeks"
+msgid "Your weeks"
+msgstr "Sus semanas"
+
+#. French: séances
+#, fuzzy
+msgctxt "log/sessions"
+msgid "sessions"
+msgstr "sesiones"
+
+#. French: Semaine
+#, fuzzy
+msgctxt "log/week"
+msgid "Week"
+msgstr "Semana"
+
+#. French: semaine du {d}
+#, fuzzy
+msgctxt "log/weekOf"
+msgid "week of {d}"
+msgstr "semana del {d}"
+
+#. French: Cette semaine
+#, fuzzy
+msgctxt "log/this"
+msgid "This week"
+msgstr "Esta semana"
+
+#. French: {n} semaine de suite
+#, fuzzy
+msgctxt "log/streak/one"
+msgid "{n} week in a row"
+msgstr "{n} semana seguida"
+
+#. French: {n} semaines de suite
+#, fuzzy
+msgctxt "log/streak/other"
+msgid "{n} weeks in a row"
+msgstr "{n} semanas seguidas"
+
+#. French: Une semaine compte quand vous atteignez votre objectif.
+#, fuzzy
+msgctxt "log/streakNone"
+msgid "A week counts when you reach your goal."
+msgstr "Una semana cuenta cuando alcanza su objetivo."
+
+#. French: Séances par semaine
+#, fuzzy
+msgctxt "log/goal"
+msgid "Sessions a week"
+msgstr "Sesiones por semana"
+
+#. French: Objectif {n}
+#, fuzzy
+msgctxt "log/goalLabel"
+msgid "Goal {n}"
+msgstr "Objetivo {n}"
+
+#. French: Pas d'objectif
+#, fuzzy
+msgctxt "log/noGoal"
+msgid "No goal"
+msgstr "Sin objetivo"
+
+#. French: Voir les chiffres
+#, fuzzy
+msgctxt "log/table"
+msgid "See the numbers"
+msgstr "Ver las cifras"
+
+#, fuzzy
+msgctxt "log/minutesOf"
+msgid "{n} min"
+msgstr "{n} min"
+
+#. French: Progrès
+#, fuzzy
+msgctxt "log/progress"
+msgid "Progress"
+msgstr "Progreso"
+
+#. French: Exercice
+#, fuzzy
+msgctxt "log/exercise"
+msgid "Exercise"
+msgstr "Ejercicio"
+
+#. French: Ce qu'il faut montrer
+#, fuzzy
+msgctxt "log/measure"
+msgid "What to show"
+msgstr "Qué mostrar"
+
+#. French: Répétition la plus lourde, estimée
+#, fuzzy
+msgctxt "log/what/max"
+msgid "Estimated heaviest repetition"
+msgstr "Repetición máxima estimada"
+
+#. French: Poids le plus lourd
+#, fuzzy
+msgctxt "log/what/weight"
+msgid "Heaviest weight"
+msgstr "Peso máximo"
+
+#. French: Plus grand nombre de répétitions
+#, fuzzy
+msgctxt "log/what/reps"
+msgid "Most repetitions"
+msgstr "Más repeticiones"
+
+#. French: Temps le plus long
+#, fuzzy
+msgctxt "log/what/seconds"
+msgid "Longest time"
+msgstr "Tiempo más largo"
+
+#. French: Distance la plus longue
+#, fuzzy
+msgctxt "log/what/meters"
+msgid "Longest distance"
+msgstr "Distancia más larga"
+
+#. French: Poids multiplié par les répétitions
+#, fuzzy
+msgctxt "log/what/volume"
+msgid "Weight times repetitions"
+msgstr "Peso por repeticiones"
+
+#. French: répétitions
+#, fuzzy
+msgctxt "log/units/reps"
+msgid "repetitions"
+msgstr "repeticiones"
+
+#, fuzzy
+msgctxt "log/units/seconds"
+msgid "s"
+msgstr "s"
+
+#. French: Calculée d'après les séries de dix répétitions au plus, avec deux formules publiées. C'est une estimation.
+#, fuzzy
+msgctxt "log/estimate"
+msgid "Worked out from sets of ten repetitions at most, with two published formulas. It is an estimate."
+msgstr "Calculado con series de diez repeticiones como máximo y dos fórmulas publicadas. Es una estimación."
+
+#. French: Mon objectif
+#, fuzzy
+msgctxt "log/target"
+msgid "My goal"
+msgstr "Mi objetivo"
+
+#. French: Fixer
+#, fuzzy
+msgctxt "log/targetSet"
+msgid "Set"
+msgstr "Fijar"
+
+#. French: Retirer l'objectif
+#, fuzzy
+msgctxt "log/targetOff"
+msgid "Remove the goal"
+msgstr "Quitar el objetivo"
+
+#. French: Objectif {n}
+#, fuzzy
+msgctxt "log/targetLabel"
+msgid "Goal {n}"
+msgstr "Objetivo {n}"
+
+#. French: Après deux séances avec le même exercice, ses progrès s'affichent ici.
+#, fuzzy
+msgctxt "log/noProgress"
+msgid "After two sessions with the same exercise, its progress shows here."
+msgstr "Después de dos sesiones con el mismo ejercicio, su progreso aparece aquí."
+
+#, fuzzy
+msgctxt "log/date"
+msgid "Date"
+msgstr "Fecha"
+
+#. French: Séances
+#, fuzzy
+msgctxt "log/history"
+msgid "Sessions"
+msgstr "Sesiones"
+
+#. French: Rien pour l'instant. Votre première séance apparaîtra ici.
+#, fuzzy
+msgctxt "log/none"
+msgid "Nothing here yet. Your first session will show up in this place."
+msgstr "Aún no hay nada. Su primera sesión aparecerá aquí."
+
+#. French: En voir plus
+#, fuzzy
+msgctxt "log/showMore"
+msgid "Show more"
+msgstr "Ver más"
+
+#. French: La refaire
+#, fuzzy
+msgctxt "log/again"
+msgid "Do it again"
+msgstr "Repetirla"
+
+#. French: Modifier
+#, fuzzy
+msgctxt "log/change"
+msgid "Edit"
+msgstr "Modificar"
+
+#. French: Supprimer
+#, fuzzy
+msgctxt "log/delete"
+msgid "Delete"
+msgstr "Eliminar"
+
+#. French: Supprimer cette séance ?
+#, fuzzy
+msgctxt "log/sure"
+msgid "Delete this session?"
+msgstr "¿Eliminar esta sesión?"
+
+#. French: Oui, supprimer
+#, fuzzy
+msgctxt "log/yes"
+msgid "Yes, delete"
+msgstr "Sí, eliminar"
+
+#. French: Non
+#, fuzzy
+msgctxt "log/no"
+msgid "No"
+msgstr "No"
+
+#. French: de {x}
+#, fuzzy
+msgctxt "log/from"
+msgid "from {x}"
+msgstr "de {x}"
+
+#. French: Protéger votre carnet
+#, fuzzy
+msgctxt "log/keep"
+msgid "Keep your log safe"
+msgstr "Proteja su diario"
+
+#. French: Votre carnet se trouve dans ce navigateur. Si vous effacez les données du navigateur, ou si vous changez de téléphone, il est perdu. Enregistrez un fichier de temps en temps.
+#, fuzzy
+msgctxt "log/keepText"
+msgid "Your log lives in this browser. If you clear the data of your browser, or change phones, it is lost. Save a file from time to time."
+msgstr "Su diario vive en este navegador. Si borra los datos del navegador o cambia de teléfono, se pierde. Guarde un archivo de vez en cuando."
+
+#. French: Plus d'un mois sans copie de votre carnet. En enregistrer une maintenant ?
+#, fuzzy
+msgctxt "log/due"
+msgid "More than a month without a copy of your log. Save one now?"
+msgstr "Más de un mes sin una copia de su diario. ¿Guardar una ahora?"
+
+#. French: Tout enregistrer dans un fichier
+#, fuzzy
+msgctxt "log/export"
+msgid "Save everything to a file"
+msgstr "Guardar todo en un archivo"
+
+#. French: Dernière copie : {d}
+#, fuzzy
+msgctxt "log/exported"
+msgid "Last copy: {d}"
+msgstr "Última copia: {d}"
+
+#. French: Aucune copie pour l'instant
+#, fuzzy
+msgctxt "log/never"
+msgid "No copy yet"
+msgstr "Aún sin copia"
+
+#. French: Reprendre un fichier
+#, fuzzy
+msgctxt "log/import"
+msgid "Bring back a file"
+msgstr "Recuperar un archivo"
+
+#. French: Une copie faite par Movepedia, ou un export de Strong ou Hevy (CSV).
+#, fuzzy
+msgctxt "log/importText"
+msgid "A copy made by Movepedia, or an export of Strong or Hevy (CSV)."
+msgstr "Una copia hecha por Movepedia, o una exportación de Strong o Hevy (CSV)."
+
+#. French: Installer Movepedia sur cet appareil
+#, fuzzy
+msgctxt "log/install"
+msgid "Install Movepedia on this device"
+msgstr "Instalar Movepedia en este dispositivo"
+
+#. French: Sur iPhone ou iPad : touchez Partager, puis Sur l'écran d'accueil. Safari peut effacer les données d'un site que vous n'avez pas ouvert depuis sept jours ; un site installé est épargné.
+#, fuzzy
+msgctxt "log/installText"
+msgid "On an iPhone or iPad: touch Share, then Add to Home Screen. Safari may erase the data of a website that you have not opened for seven days; an installed one is spared."
+msgstr "En un iPhone o iPad: toque Compartir y luego Añadir a pantalla de inicio. Safari puede borrar los datos de un sitio que no ha abierto en siete días; uno instalado se libra."
+
+#. French: Movepedia ne sait pas lire ce fichier.
+#, fuzzy
+msgctxt "log/bad"
+msgid "Movepedia cannot read this file."
+msgstr "Movepedia no puede leer este archivo."
+
+#. French: Ce fichier est trop lourd.
+#, fuzzy
+msgctxt "log/big"
+msgid "This file is too large."
+msgstr "Este archivo es demasiado grande."
+
+#. French: {n} éléments repris.
+#, fuzzy
+msgctxt "log/restored"
+msgid "{n} items brought back."
+msgstr "{n} elementos recuperados."
+
+#. French: Tout ce que contient ce fichier était déjà là.
+#, fuzzy
+msgctxt "log/same"
+msgid "Everything in this file was already here."
+msgstr "Todo lo que hay en este archivo ya estaba aquí."
+
+#. French: {n} éléments abîmés ont été laissés de côté.
+#, fuzzy
+msgctxt "log/refused"
+msgid "{n} damaged items were left out."
+msgstr "{n} elementos dañados se han dejado fuera."
+
+#. French: {n} séances trouvées dans ce fichier {x}.
+#, fuzzy
+msgctxt "log/found"
+msgid "{n} sessions found in this {x} file."
+msgstr "{n} sesiones encontradas en este archivo de {x}."
+
+#. French: {n} sont déjà dans votre carnet.
+#, fuzzy
+msgctxt "log/already"
+msgid "{n} are already in your log."
+msgstr "{n} ya están en su diario."
+
+#. French: Ces noms ne correspondent à aucun exercice de Movepedia. Ils sont gardés tels quels :
+#, fuzzy
+msgctxt "log/unknown"
+msgid "These names match no exercise of Movepedia. They are kept as they are:"
+msgstr "Estos nombres no corresponden a ningún ejercicio de Movepedia. Se conservan tal cual:"
+
+#. French: {n} lignes n'ont pas pu être lues : {x}.
+#, fuzzy
+msgctxt "log/problems"
+msgid "{n} lines could not be read: {x}."
+msgstr "No se han podido leer {n} líneas: {x}."
+
+#. French: Le fichier ne dit pas si les poids sont en kilogrammes ou en livres. Que faut-il choisir ?
+#, fuzzy
+msgctxt "log/unit"
+msgid "The file does not say if weights are in kilograms or pounds. Which are they?"
+msgstr "El archivo no dice si los pesos están en kilogramos o en libras. ¿Cuál es?"
+
+#. French: Ajouter {n} séances
+#, fuzzy
+msgctxt "log/bring"
+msgid "Add {n} sessions"
+msgstr "Añadir {n} sesiones"
+
+#. French: {n} séances ajoutées.
+#, fuzzy
+msgctxt "log/added"
+msgid "{n} sessions added."
+msgstr "{n} sesiones añadidas."
+
+#. French: Poids en
+#, fuzzy
+msgctxt "log/units2"
+msgid "Weights in"
+msgstr "Pesos en"
+
+#. French: kilogrammes (kg)
+#, fuzzy
+msgctxt "log/kg"
+msgid "kilograms (kg)"
+msgstr "kilogramos (kg)"
+
+#. French: livres (lb)
+#, fuzzy
+msgctxt "log/lb"
+msgid "pounds (lb)"
+msgstr "libras (lb)"
+
+#. French: Ce navigateur ne laisse pas les sites garder des données. La navigation privée en est souvent la cause.
+#, fuzzy
+msgctxt "log/storage"
+msgid "This browser does not let websites keep data. Private browsing is often the reason."
+msgstr "Este navegador no deja que los sitios guarden datos. La navegación privada suele ser la causa."
+
+#. French: Sans réseau
+#, fuzzy
+msgctxt "offline/title"
+msgid "Without a network"
+msgstr "Sin conexión"
+
+#. French: Gardez Movepedia sur cet appareil : tous les exercices, leurs figures en 3D, les guides et les outils s'ouvrent alors sans connexion.
+#, fuzzy
+msgctxt "offline/lead"
+msgid "Keep Movepedia on this device: all the exercises, their figures in 3D, the guides and the tools then open without a connection."
+msgstr "Guarde Movepedia en este dispositivo: todos los ejercicios, sus figuras en 3D, las guías y las herramientas se abren entonces sin conexión."
+
+#. French: Vous êtes hors ligne.
+#, fuzzy
+msgctxt "offline/now"
+msgid "You are offline."
+msgstr "No tiene conexión."
+
+#. French: La page demandée n'est pas encore sur cet appareil. Les pages que vous avez déjà ouvertes marchent toujours.
+#, fuzzy
+msgctxt "offline/missing"
+msgid "The page that you asked for is not on this device yet. The pages that you have already opened still work."
+msgstr "La página que pide aún no está en este dispositivo. Las páginas que ya ha abierto siguen funcionando."
+
+#. French: Tout télécharger ({n} Mo)
+#, fuzzy
+msgctxt "offline/get"
+msgid "Download everything ({n} MB)"
+msgstr "Descargar todo ({n} MB)"
+
+#. French: De préférence en Wi-Fi. La copie occupe environ {n} Mo sur cet appareil, dans cette langue seulement.
+#, fuzzy
+msgctxt "offline/getText"
+msgid "Better on Wi-Fi. The copy takes about {n} MB on this device, and only in this language."
+msgstr "Mejor con wifi. La copia ocupa unos {n} MB en este dispositivo, y solo en este idioma."
+
+#. French: Téléchargement, {n} %
+#, fuzzy
+msgctxt "offline/getting"
+msgid "Downloading, {n} %"
+msgstr "Descargando, {n} %"
+
+#. French: Arrêter
+#, fuzzy
+msgctxt "offline/stop"
+msgid "Stop"
+msgstr "Parar"
+
+#. French: Tout est sur cet appareil.
+#, fuzzy
+msgctxt "offline/done"
+msgid "Everything is on this device."
+msgstr "Todo está en este dispositivo."
+
+#. French: Le site a changé depuis votre copie.
+#, fuzzy
+msgctxt "offline/old"
+msgid "The site has changed since your copy."
+msgstr "El sitio ha cambiado desde su copia."
+
+#. French: Mettre à jour ({n} Mo)
+#, fuzzy
+msgctxt "offline/update"
+msgid "Update ({n} MB)"
+msgstr "Actualizar ({n} MB)"
+
+#. French: Télécharger la suite ({n} Mo)
+#, fuzzy
+msgctxt "offline/rest"
+msgid "Download the rest ({n} MB)"
+msgstr "Descargar el resto ({n} MB)"
+
+#. French: Effacer la copie
+#, fuzzy
+msgctxt "offline/remove"
+msgid "Erase the copy"
+msgstr "Borrar la copia"
+
+#. French: La copie est effacée.
+#, fuzzy
+msgctxt "offline/removed"
+msgid "The copy is erased."
+msgstr "La copia se ha borrado."
+
+#. French: Le téléchargement s'est arrêté. Ce qui est arrivé est gardé : réessayez pour continuer.
+#, fuzzy
+msgctxt "offline/failed"
+msgid "The download stopped. What has arrived is kept: try again to continue."
+msgstr "La descarga se ha detenido. Lo que ha llegado se conserva: inténtelo de nuevo para continuar."
+
+#. French: Il n'y a pas assez de place sur cet appareil.
+#, fuzzy
+msgctxt "offline/full"
+msgid "There is not enough space on this device."
+msgstr "No hay espacio suficiente en este dispositivo."
+
+#. French: Ce navigateur ne peut pas garder le site. Les fenêtres privées le refusent souvent.
+#, fuzzy
+msgctxt "offline/unsupported"
+msgid "This browser cannot keep the site. Private windows often refuse."
+msgstr "Este navegador no puede guardar el sitio. Las ventanas privadas suelen negarse."
+
+#. French: Votre carnet, vos programmes et vos favoris marchent toujours hors ligne, avec ou sans cette copie.
+#, fuzzy
+msgctxt "offline/keep"
+msgid "Your log, programmes and favourites always work offline, with or without this copy."
+msgstr "Su diario, sus programas y sus favoritos siempre funcionan sin conexión, con o sin esta copia."
+
+#. French: Voir les exercices
+#, fuzzy
+msgctxt "offline/exercises"
+msgid "See the exercises"
+msgstr "Ver los ejercicios"
+
+#. French: Pour ouvrir Movepedia comme une application, installez-le depuis la page du carnet.
+#, fuzzy
+msgctxt "offline/install"
+msgid "To open Movepedia like an app, install it from the page of the log."
+msgstr "Para abrir Movepedia como una aplicación, instálela desde la página del diario."
+
+#, fuzzy
+msgctxt "program/title"
+msgid "Programmes"
+msgstr "Programas"
+
+#. French: Répondez à quelques questions. Movepedia construit des séances avec des règles simples, explique la raison de chaque exercice, et vous laisse tout modifier.
+#, fuzzy
+msgctxt "program/lead"
+msgid "Answer a few questions. Movepedia builds sessions with simple rules, tells you why each exercise is there, and lets you change everything."
+msgstr "Responda a unas preguntas. Movepedia construye sesiones con reglas sencillas, le dice por qué está cada ejercicio y le deja cambiarlo todo."
+
+#. French: Mes programmes
+#, fuzzy
+msgctxt "program/mine"
+msgid "My programmes"
+msgstr "Mis programas"
+
+#. French: Vous n'avez pas encore de programme.
+#, fuzzy
+msgctxt "program/none"
+msgid "You have no programme yet."
+msgstr "Aún no tiene ningún programa."
+
+#. French: Créer un programme
+#, fuzzy
+msgctxt "program/create"
+msgid "Build a programme"
+msgstr "Crear un programa"
+
+#. French: Partir d'un programme vide
+#, fuzzy
+msgctxt "program/blank"
+msgid "Start from an empty programme"
+msgstr "Empezar con un programa vacío"
+
+#. French: Ouvrir un fichier de programme
+#, fuzzy
+msgctxt "program/read"
+msgid "Open a programme file"
+msgstr "Abrir un archivo de programa"
+
+#. French: Programme reçu par un lien
+#, fuzzy
+msgctxt "program/shared"
+msgid "Programme received by link"
+msgstr "Programa recibido por enlace"
+
+#. French: Garder ce programme
+#, fuzzy
+msgctxt "program/keep"
+msgid "Keep this programme"
+msgstr "Guardar este programa"
+
+#. French: Gardé sur cet appareil
+#, fuzzy
+msgctxt "program/kept"
+msgid "Kept on this device"
+msgstr "Guardado en este dispositivo"
+
+#. French: Ce lien ne contient pas de programme que Movepedia sache lire.
+#, fuzzy
+msgctxt "program/opened"
+msgid "This link does not hold a programme that Movepedia can read."
+msgstr "Este enlace no contiene un programa que Movepedia pueda leer."
+
+#. French: Ce fichier n'est pas un programme Movepedia.
+#, fuzzy
+msgctxt "program/badFile"
+msgid "This file is not a Movepedia programme."
+msgstr "Este archivo no es un programa de Movepedia."
+
+#. French: Avant de commencer
+#, fuzzy
+msgctxt "program/check"
+msgid "Before you start"
+msgstr "Antes de empezar"
+
+#. French: Cochez ce qui vous concerne.
+#, fuzzy
+msgctxt "program/checkText"
+msgid "Tick what applies to you."
+msgstr "Marque lo que se aplica a usted."
+
+#. French: Rien de tout cela ne me concerne
+#, fuzzy
+msgctxt "program/nothing"
+msgid "Nothing of all this applies to me"
+msgstr "Nada de esto se aplica a mí"
+
+#. French: Continuer
+#, fuzzy
+msgctxt "program/next"
+msgid "Continue"
+msgstr "Continuar"
+
+#. French: Retour
+#, fuzzy
+msgctxt "program/back"
+msgid "Back"
+msgstr "Atrás"
+
+#. French: J'ai mal quelque part en ce moment
+#, fuzzy
+msgctxt "program/questions/pain"
+msgid "Something hurts at the moment"
+msgstr "Me duele algo en este momento"
+
+#. French: J'ai une blessure, ou je me remets d'une blessure ou d'une opération
+#, fuzzy
+msgctxt "program/questions/injury"
+msgid "I have an injury, or I am recovering from one or from surgery"
+msgstr "Tengo una lesión, o me recupero de una lesión o de una operación"
+
+#. French: J'ai une maladie, ou je prends un traitement
+#, fuzzy
+msgctxt "program/questions/illness"
+msgid "I have an illness, or I take medicines for one"
+msgstr "Tengo una enfermedad, o tomo medicamentos para una"
+
+#. French: J'ai déjà eu une douleur dans la poitrine, un malaise ou un essoufflement anormal à l'effort
+#, fuzzy
+msgctxt "program/questions/heart"
+msgid "I have had chest pain, fainting or unusual breathlessness during effort"
+msgstr "He tenido dolor en el pecho, desmayos o una falta de aire inusual durante el esfuerzo"
+
+#. French: Je suis enceinte, ou j'ai accouché ces derniers mois
+#, fuzzy
+msgctxt "program/questions/pregnancy"
+msgid "I am pregnant, or I have given birth in the last months"
+msgstr "Estoy embarazada, o he dado a luz en los últimos meses"
+
+#. French: J'ai moins de 18 ans
+#, fuzzy
+msgctxt "program/questions/minor"
+msgid "I am under 18"
+msgstr "Tengo menos de 18 años"
+
+#. French: Un professionnel de santé m'a dit de limiter mes efforts
+#, fuzzy
+msgctxt "program/questions/advice"
+msgid "A health professional has told me to limit effort"
+msgstr "Un profesional de la salud me ha dicho que limite el esfuerzo"
+
+#. French: Parlez-en d'abord à un professionnel
+#, fuzzy
+msgctxt "program/stop"
+msgid "Talk to a professional first"
+msgstr "Hable primero con un profesional"
+
+#. French: Dans ce cas, Movepedia ne crée pas de programme : les bons exercices dépendent d'un examen qu'un site ne peut pas faire. Demandez à votre médecin ou à un kinésithérapeute quels mouvements vous conviennent. Vous pouvez toujours consulter toutes les fiches et les leur montrer.
+#, fuzzy
+msgctxt "program/stopText"
+msgid "Movepedia does not build a programme in this case: the right exercises depend on an examination that a website cannot do. Ask your doctor or a physiotherapist which movements suit you. You can still look at every exercise page and show it to them."
+msgstr "Movepedia no crea un programa en este caso: los ejercicios adecuados dependen de un examen que un sitio web no puede hacer. Pregunte a su médico o a un fisioterapeuta qué movimientos le convienen. Puede seguir consultando todas las páginas de ejercicios y enseñárselas."
+
+#. French: Les programmes de Movepedia sont faits pour des adultes. Demandez à un parent, à un professeur de sport ou à un club : ils sauront créer des séances adaptées à votre âge.
+#, fuzzy
+msgctxt "program/stopMinor"
+msgid "The programmes of Movepedia are made for adults. Ask a parent, a sports teacher or a club: they can build sessions that suit your age."
+msgstr "Los programas de Movepedia están hechos para adultos. Pregunte a su padre, a su madre, a un profesor de deporte o a un club: pueden preparar sesiones adecuadas a su edad."
+
+#. French: Douleur dans la poitrine, malaise ou essoufflement anormal : voyez un médecin avant tout effort. Si cela arrive en ce moment, appelez le 15 ou le 112.
+#, fuzzy
+msgctxt "program/stopHeart"
+msgid "Chest pain, fainting or unusual breathlessness: see a doctor before any effort. If it is happening now, call the emergency number of your country."
+msgstr "Dolor en el pecho, desmayos o falta de aire inusual: vea a un médico antes de cualquier esfuerzo. Si le está pasando ahora, llame al número de emergencias de su país."
+
+#. French: Voir les exercices
+#, fuzzy
+msgctxt "program/look"
+msgid "Look at the exercises"
+msgstr "Ver los ejercicios"
+
+#. French: Que voulez-vous ?
+#, fuzzy
+msgctxt "program/goal"
+msgid "What do you want?"
+msgstr "¿Qué quiere?"
+
+#. French: Être en forme
+#, fuzzy
+msgctxt "program/goals/health"
+msgid "To feel fit"
+msgstr "Sentirme en forma"
+
+#. French: Gagner en force
+#, fuzzy
+msgctxt "program/goals/strength"
+msgid "To get stronger"
+msgstr "Ganar fuerza"
+
+#. French: Prendre du muscle
+#, fuzzy
+msgctxt "program/goals/muscle"
+msgid "To build muscle"
+msgstr "Ganar músculo"
+
+#. French: Tenir plus longtemps
+#, fuzzy
+msgctxt "program/goals/endurance"
+msgid "To last longer"
+msgstr "Aguantar más tiempo"
+
+#. French: Gagner en souplesse
+#, fuzzy
+msgctxt "program/goals/mobility"
+msgid "To move more freely"
+msgstr "Moverme con más libertad"
+
+#. French: Un peu de tout, pour tout le corps.
+#, fuzzy
+msgctxt "program/goalText/health"
+msgid "A bit of everything, for the whole body."
+msgstr "Un poco de todo, para todo el cuerpo."
+
+#. French: Peu de répétitions, charges lourdes, longs repos.
+#, fuzzy
+msgctxt "program/goalText/strength"
+msgid "Few repetitions, heavy loads, long rests."
+msgstr "Pocas repeticiones, cargas altas, descansos largos."
+
+#. French: Plus de séries, charges moyennes.
+#, fuzzy
+msgctxt "program/goalText/muscle"
+msgid "More sets, medium loads."
+msgstr "Más series, cargas medias."
+
+#. French: Surtout course, vélo ou rameur, avec un peu de renforcement.
+#, fuzzy
+msgctxt "program/goalText/endurance"
+msgid "Mostly running, cycling or rowing, with some strength."
+msgstr "Sobre todo correr, pedalear o remar, con algo de fuerza."
+
+#. French: Mouvements doux et étirements.
+#, fuzzy
+msgctxt "program/goalText/mobility"
+msgid "Gentle movements and stretches."
+msgstr "Movimientos suaves y estiramientos."
+
+#. French: Votre expérience
+#, fuzzy
+msgctxt "program/level"
+msgid "Your experience"
+msgstr "Su experiencia"
+
+#. French: Séances par semaine
+#, fuzzy
+msgctxt "program/days"
+msgid "Sessions a week"
+msgstr "Sesiones por semana"
+
+#. French: Deux ou plus, si vous le pouvez. Une seule compte déjà.
+#, fuzzy
+msgctxt "program/daysText"
+msgid "Two or more, if you can. One already counts."
+msgstr "Dos o más, si puede. Una ya cuenta."
+
+#. French: Durée d'une séance
+#, fuzzy
+msgctxt "program/minutes"
+msgid "Length of a session"
+msgstr "Duración de una sesión"
+
+#, fuzzy
+msgctxt "program/minute"
+msgid "{n} minutes"
+msgstr "{n} minutos"
+
+#. French: De quoi disposez-vous ?
+#, fuzzy
+msgctxt "program/equipment"
+msgid "What do you have?"
+msgstr "¿Qué tiene?"
+
+#. French: Le sol, un mur et une chaise sont toujours comptés.
+#, fuzzy
+msgctxt "program/equipmentText"
+msgid "The floor, a wall and a chair are always counted in."
+msgstr "El suelo, una pared y una silla siempre se dan por hechos."
+
+#. French: Rien de particulier
+#, fuzzy
+msgctxt "program/kitNone"
+msgid "Nothing special"
+msgstr "Nada especial"
+
+#. French: Une salle de sport
+#, fuzzy
+msgctxt "program/kitGym"
+msgid "A gym"
+msgstr "Un gimnasio"
+
+#. French: Autre matériel
+#, fuzzy
+msgctxt "program/kitMore"
+msgid "Other equipment"
+msgstr "Otro material"
+
+#. French: {n} coché
+#, fuzzy
+msgctxt "program/kitTicked/one"
+msgid "{n} ticked"
+msgstr "{n} marcado"
+
+#. French: {n} cochés
+#, fuzzy
+msgctxt "program/kitTicked/other"
+msgid "{n} ticked"
+msgstr "{n} marcados"
+
+#. French: Exercices à favoriser
+#, fuzzy
+msgctxt "program/prefer"
+msgid "Exercises to favour"
+msgstr "Ejercicios preferidos"
+
+#. French: Ils passent en premier, là où ils conviennent à la séance.
+#, fuzzy
+msgctxt "program/preferText"
+msgid "They come first wherever they fit the session."
+msgstr "Van primero siempre que encajen en la sesión."
+
+#. French: Sans sauts ni course sur place (voisins, petite pièce)
+#, fuzzy
+msgctxt "program/quiet"
+msgid "No jumps, no running on the spot (neighbours, small room)"
+msgstr "Sin saltos ni carrera en el sitio (vecinos, habitación pequeña)"
+
+#. French: Créer mon programme
+#, fuzzy
+msgctxt "program/make"
+msgid "Build my programme"
+msgstr "Crear mi programa"
+
+#. French: Les exercices n'ont pas pu être chargés. Vérifiez votre connexion.
+#, fuzzy
+msgctxt "program/failed"
+msgid "The exercises could not be loaded. Check your connection."
+msgstr "No se han podido cargar los ejercicios. Compruebe su conexión."
+
+#. French: Être en forme
+#, fuzzy
+msgctxt "program/names/health"
+msgid "Feel fit"
+msgstr "Sentirse en forma"
+
+#. French: Gagner en force
+#, fuzzy
+msgctxt "program/names/strength"
+msgid "Get stronger"
+msgstr "Ganar fuerza"
+
+#. French: Prendre du muscle
+#, fuzzy
+msgctxt "program/names/muscle"
+msgid "Build muscle"
+msgstr "Ganar músculo"
+
+#. French: Tenir plus longtemps
+#, fuzzy
+msgctxt "program/names/endurance"
+msgid "Last longer"
+msgstr "Aguantar más"
+
+#. French: Gagner en souplesse
+#, fuzzy
+msgctxt "program/names/mobility"
+msgid "Move freely"
+msgstr "Moverse con libertad"
+
+#. French: Mon programme
+#, fuzzy
+msgctxt "program/names/blank"
+msgid "My programme"
+msgstr "Mi programa"
+
+#. French: Corps entier
+#, fuzzy
+msgctxt "program/sessions/whole"
+msgid "Whole body"
+msgstr "Todo el cuerpo"
+
+#. French: Jambes et tronc
+#, fuzzy
+msgctxt "program/sessions/lower"
+msgid "Legs and trunk"
+msgstr "Piernas y tronco"
+
+#. French: Haut du corps
+#, fuzzy
+msgctxt "program/sessions/upper"
+msgid "Upper body"
+msgstr "Parte superior del cuerpo"
+
+#. French: Mobilité
+#, fuzzy
+msgctxt "program/sessions/mobility"
+msgid "Mobility"
+msgstr "Movilidad"
+
+#. French: Endurance facile
+#, fuzzy
+msgctxt "program/sessions/steady"
+msgid "Easy endurance"
+msgstr "Resistencia suave"
+
+#. French: Fractionné
+#, fuzzy
+msgctxt "program/sessions/hard"
+msgid "Intervals"
+msgstr "Intervalos"
+
+#. French: Nouvelle séance
+#, fuzzy
+msgctxt "program/sessions/blank"
+msgid "New session"
+msgstr "Nueva sesión"
+
+#. French: Séance {n}
+#, fuzzy
+msgctxt "program/session"
+msgid "Session {n}"
+msgstr "Sesión {n}"
+
+#. French: Échauffement
+#, fuzzy
+msgctxt "program/parts/warmup"
+msgid "Warm-up"
+msgstr "Calentamiento"
+
+#. French: Exercices principaux
+#, fuzzy
+msgctxt "program/parts/main"
+msgid "Main exercises"
+msgstr "Ejercicios principales"
+
+#. French: Compléments
+#, fuzzy
+msgctxt "program/parts/extra"
+msgid "More exercises"
+msgstr "Más ejercicios"
+
+#, fuzzy
+msgctxt "program/parts/cardio"
+msgid "Endurance"
+msgstr "Resistencia"
+
+#. French: Mobilité
+#, fuzzy
+msgctxt "program/parts/loose"
+msgid "Mobility"
+msgstr "Movilidad"
+
+#. French: environ {n} min
+#, fuzzy
+msgctxt "program/about"
+msgid "about {n} min"
+msgstr "unos {n} min"
+
+#, fuzzy
+msgctxt "program/dose"
+msgid "{s} × {r}"
+msgstr "{s} × {r}"
+
+#. French: de chaque côté
+#, fuzzy
+msgctxt "program/side"
+msgid "each side"
+msgstr "por lado"
+
+#. French: repos {n} s
+#, fuzzy
+msgctxt "program/rest"
+msgid "rest {n} s"
+msgstr "descanso {n} s"
+
+#. French: Séries
+#, fuzzy
+msgctxt "program/sets"
+msgid "Sets"
+msgstr "Series"
+
+#. French: Répétitions
+#, fuzzy
+msgctxt "program/reps"
+msgid "Repetitions"
+msgstr "Repeticiones"
+
+#. French: De
+#, fuzzy
+msgctxt "program/from"
+msgid "From"
+msgstr "De"
+
+#. French: à
+#, fuzzy
+msgctxt "program/to"
+msgid "to"
+msgstr "a"
+
+#. French: Secondes
+#, fuzzy
+msgctxt "program/seconds"
+msgid "Seconds"
+msgstr "Segundos"
+
+#. French: Repos (s)
+#, fuzzy
+msgctxt "program/restLabel"
+msgid "Rest (s)"
+msgstr "Descanso (s)"
+
+#. French: Plie les genoux : cuisses et fessiers.
+#, fuzzy
+msgctxt "program/jobs/knee"
+msgid "Bends the knees: thighs and buttocks."
+msgstr "Dobla las rodillas: muslos y glúteos."
+
+#. French: Plie les hanches : arrière des cuisses, fessiers, dos.
+#, fuzzy
+msgctxt "program/jobs/hip"
+msgid "Bends the hips: back of the thighs, buttocks, back."
+msgstr "Dobla las caderas: parte trasera de los muslos, glúteos, espalda."
+
+#. French: Pousse : poitrine, épaules, arrière des bras.
+#, fuzzy
+msgctxt "program/jobs/push"
+msgid "Pushes away: chest, shoulders, back of the arms."
+msgstr "Empuja: pecho, hombros, parte trasera de los brazos."
+
+#. French: Tire vers soi : dos et avant des bras. Équilibre les poussées.
+#, fuzzy
+msgctxt "program/jobs/pull"
+msgid "Pulls towards you: back and front of the arms. Balances the pushing."
+msgstr "Tira hacia usted: espalda y parte delantera de los brazos. Compensa los empujes."
+
+#. French: Maintient ou fait bouger le tronc.
+#, fuzzy
+msgctxt "program/jobs/core"
+msgid "Holds or moves the trunk."
+msgstr "Sostiene o mueve el tronco."
+
+#. French: Fait travailler les mollets ou l'avant de la jambe.
+#, fuzzy
+msgctxt "program/jobs/calf"
+msgid "Works the calves or the front of the shin."
+msgstr "Trabaja las pantorrillas o la parte delantera de la espinilla."
+
+#. French: Complète le travail des épaules.
+#, fuzzy
+msgctxt "program/jobs/shoulder"
+msgid "Rounds off the shoulders."
+msgstr "Completa los hombros."
+
+#. French: Plie les coudes.
+#, fuzzy
+msgctxt "program/jobs/biceps"
+msgid "Bends the elbows."
+msgstr "Dobla los codos."
+
+#. French: Tend les coudes.
+#, fuzzy
+msgctxt "program/jobs/triceps"
+msgid "Straightens the elbows."
+msgstr "Estira los codos."
+
+#. French: Fait travailler les hanches sur le côté, utile pour l'équilibre.
+#, fuzzy
+msgctxt "program/jobs/side_hip"
+msgid "Works the hips to the side, useful for balance."
+msgstr "Trabaja las caderas hacia el lado, útil para el equilibrio."
+
+#. French: Vitesse et détente.
+#, fuzzy
+msgctxt "program/jobs/jump"
+msgid "Speed and spring."
+msgstr "Velocidad y rebote."
+
+#. French: Équilibre, utile tous les jours.
+#, fuzzy
+msgctxt "program/jobs/balance"
+msgid "Balance, useful every day."
+msgstr "Equilibrio, útil todos los días."
+
+#. French: Porte une charge : prise et tronc.
+#, fuzzy
+msgctxt "program/jobs/carry"
+msgid "Carries: grip and trunk."
+msgstr "Transporta: agarre y tronco."
+
+#. French: À une allure où vous pouvez encore parler.
+#, fuzzy
+msgctxt "program/jobs/steady"
+msgid "At a pace that still lets you talk."
+msgstr "A un ritmo que todavía le deja hablar."
+
+#. French: Fort, puis facile : quelques mots au plus pendant l'effort.
+#, fuzzy
+msgctxt "program/jobs/hard"
+msgid "Hard, then easy: a few words at most during the effort."
+msgstr "Fuerte y luego suave: unas pocas palabras como mucho durante el esfuerzo."
+
+#. French: Réveille les articulations et le cœur.
+#, fuzzy
+msgctxt "program/jobs/warmup"
+msgid "Wakes the joints and the heart."
+msgstr "Despierta las articulaciones y el corazón."
+
+#. French: Lentement, sans forcer.
+#, fuzzy
+msgctxt "program/jobs/loose"
+msgid "Slowly, without forcing."
+msgstr "Despacio, sin forzar."
+
+#. French: Sans barre, sans élastique et sans poids, rien ici ne fait vraiment tirer. Un élastique ou une barre de traction comblerait ce manque.
+#, fuzzy
+msgctxt "program/missing/pull"
+msgid "Without a bar, a band or weights, nothing here really pulls. A resistance band or a pull-up bar would fill this gap."
+msgstr "Sin una barra, una banda o pesas, nada aquí tira de verdad. Una banda elástica o una barra de dominadas llenaría este hueco."
+
+#. French: Aucun exercice avec votre matériel ne plie les genoux.
+#, fuzzy
+msgctxt "program/missing/knee"
+msgid "No exercise with your equipment bends the knees."
+msgstr "Ningún ejercicio con su material dobla las rodillas."
+
+#. French: Aucun exercice avec votre matériel ne plie les hanches.
+#, fuzzy
+msgctxt "program/missing/hip"
+msgid "No exercise with your equipment bends the hips."
+msgstr "Ningún ejercicio con su material dobla las caderas."
+
+#. French: Aucun exercice avec votre matériel ne fait pousser.
+#, fuzzy
+msgctxt "program/missing/push"
+msgid "No exercise with your equipment pushes."
+msgstr "Ningún ejercicio con su material empuja."
+
+#. French: Aucun exercice avec votre matériel ne fait travailler le tronc.
+#, fuzzy
+msgctxt "program/missing/core"
+msgid "No exercise with your equipment works the trunk."
+msgstr "Ningún ejercicio con su material trabaja el tronco."
+
+#. French: Remplacer
+#, fuzzy
+msgctxt "program/swap"
+msgid "Swap"
+msgstr "Cambiar"
+
+#. French: À la place de {x}
+#, fuzzy
+msgctxt "program/swapFor"
+msgid "Instead of {x}"
+msgstr "En lugar de {x}"
+
+#. French: Aucun autre exercice ne joue le même rôle avec ce matériel.
+#, fuzzy
+msgctxt "program/noSwap"
+msgid "No other exercise does the same job with this equipment."
+msgstr "Ningún otro ejercicio hace lo mismo con este material."
+
+#. French: Monter
+#, fuzzy
+msgctxt "program/up"
+msgid "Move up"
+msgstr "Subir"
+
+#. French: Descendre
+#, fuzzy
+msgctxt "program/down"
+msgid "Move down"
+msgstr "Bajar"
+
+#. French: Retirer
+#, fuzzy
+msgctxt "program/remove"
+msgid "Remove"
+msgstr "Quitar"
+
+#. French: Ajouter un exercice
+#, fuzzy
+msgctxt "program/addExercise"
+msgid "Add an exercise"
+msgstr "Añadir un ejercicio"
+
+#. French: Ajouter « {x} » à…
+#, fuzzy
+msgctxt "program/addTo"
+msgid "Add “{x}” to…"
+msgstr "Añadir «{x}» a…"
+
+#. French: Ajouté à {x}
+#, fuzzy
+msgctxt "program/added"
+msgid "Added to {x}"
+msgstr "Añadido a {x}"
+
+#. French: Ajouter une séance
+#, fuzzy
+msgctxt "program/addSession"
+msgid "Add a session"
+msgstr "Añadir una sesión"
+
+#. French: Retirer cette séance
+#, fuzzy
+msgctxt "program/removeSession"
+msgid "Remove this session"
+msgstr "Quitar esta sesión"
+
+#. French: Nom
+#, fuzzy
+msgctxt "program/rename"
+msgid "Name"
+msgstr "Nombre"
+
+#. French: Nom de l'exercice
+#, fuzzy
+msgctxt "program/find"
+msgid "Name of the exercise"
+msgstr "Nombre del ejercicio"
+
+#. French: un nouveau programme
+#, fuzzy
+msgctxt "program/newProgram"
+msgid "a new programme"
+msgstr "un programa nuevo"
+
+#. French: Enregistrer
+#, fuzzy
+msgctxt "program/save"
+msgid "Save"
+msgstr "Guardar"
+
+#. French: Enregistré sur cet appareil
+#, fuzzy
+msgctxt "program/saved"
+msgid "Saved on this device"
+msgstr "Guardado en este dispositivo"
+
+#. French: Pas encore enregistré
+#, fuzzy
+msgctxt "program/unsaved"
+msgid "Not saved yet"
+msgstr "Aún sin guardar"
+
+#. French: Une autre version
+#, fuzzy
+msgctxt "program/another"
+msgid "Another version"
+msgstr "Otra versión"
+
+#. French: Copier le lien
+#, fuzzy
+msgctxt "program/share"
+msgid "Copy the link"
+msgstr "Copiar el enlace"
+
+#. French: Lien copié
+#, fuzzy
+msgctxt "program/copied"
+msgid "Link copied"
+msgstr "Enlace copiado"
+
+#. French: Tout le programme est dans le lien. Rien n'est gardé sur un serveur.
+#, fuzzy
+msgctxt "program/shareText"
+msgid "The whole programme is inside the link. Nothing is stored on a server."
+msgstr "Todo el programa está dentro del enlace. No se guarda nada en un servidor."
+
+#. French: Imprimer
+#, fuzzy
+msgctxt "program/print"
+msgid "Print"
+msgstr "Imprimir"
+
+#. French: Calendrier
+#, fuzzy
+msgctxt "program/calendar"
+msgid "Calendar"
+msgstr "Calendario"
+
+#. French: Enregistrer en fichier
+#, fuzzy
+msgctxt "program/file"
+msgid "Save as a file"
+msgstr "Guardar como archivo"
+
+#. French: Supprimer
+#, fuzzy
+msgctxt "program/delete"
+msgid "Delete"
+msgstr "Eliminar"
+
+#. French: Supprimer ce programme ? Les séances déjà notées restent.
+#, fuzzy
+msgctxt "program/sure"
+msgid "Delete this programme? Sessions already logged stay."
+msgstr "¿Eliminar este programa? Las sesiones ya anotadas se quedan."
+
+#. French: Oui, supprimer
+#, fuzzy
+msgctxt "program/yes"
+msgid "Yes, delete"
+msgstr "Sí, eliminar"
+
+#. French: Non
+#, fuzzy
+msgctxt "program/no"
+msgid "No"
+msgstr "No"
+
+#. French: Commencer cette séance
+#, fuzzy
+msgctxt "program/train"
+msgid "Start this session"
+msgstr "Empezar esta sesión"
+
+#. French: Tous les programmes
+#, fuzzy
+msgctxt "program/all"
+msgid "All programmes"
+msgstr "Todos los programas"
+
+#. French: Mettre les séances dans votre calendrier
+#, fuzzy
+msgctxt "program/calendarTitle"
+msgid "Put the sessions in your calendar"
+msgstr "Ponga las sesiones en su calendario"
+
+#. French: Choisissez un jour et une heure pour chaque séance. Le fichier s'ouvre dans le calendrier de votre téléphone ou de votre ordinateur.
+#, fuzzy
+msgctxt "program/calendarText"
+msgid "Choose a day and a time for each session. The file opens in the calendar of your phone or computer."
+msgstr "Elija un día y una hora para cada sesión. El archivo se abre en el calendario de su teléfono u ordenador."
+
+#. French: Première semaine
+#, fuzzy
+msgctxt "program/first"
+msgid "First week"
+msgstr "Primera semana"
+
+#. French: Heure
+#, fuzzy
+msgctxt "program/time"
+msgid "Time"
+msgstr "Hora"
+
+#. French: Télécharger le calendrier
+#, fuzzy
+msgctxt "program/make2"
+msgid "Download the calendar"
+msgstr "Descargar el calendario"
+
+#. French: Jour
+#, fuzzy
+msgctxt "program/weekday"
+msgid "Day"
+msgstr "Día"
+
+#. French: Comment progresser
+#, fuzzy
+msgctxt "program/how"
+msgid "How to progress"
+msgstr "Cómo progresar"
+
+#. French: Semaines 1 et 2 : arrêtez-vous quand vous pourriez encore faire deux ou trois répétitions. Apprenez les gestes.
+#, fuzzy
+msgctxt "program/howText/0"
+msgid "Weeks 1 and 2: stop when you could still do two or three more repetitions. Learn the movements."
+msgstr "Semanas 1 y 2: pare cuando aún podría hacer dos o tres repeticiones más. Aprenda los movimientos."
+
+#. French: Quand toutes les séries atteignent le haut de la fourchette avec un bon geste, deux séances de suite, ajoutez un peu de poids, ou passez à une variante plus difficile.
+#, fuzzy
+msgctxt "program/howText/1"
+msgid "When every set reaches the top of the range with good form, two sessions in a row, add a little weight, or move to a harder variant."
+msgstr "Cuando todas las series lleguen al máximo del margen con buena ejecución, dos sesiones seguidas, añada un poco de peso o pase a una variante más difícil."
+
+#. French: Si vous manquez des séances, reprenez un cran en dessous.
+#, fuzzy
+msgctxt "program/howText/2"
+msgid "If you miss sessions, start again one step lower."
+msgstr "Si se salta sesiones, vuelva a empezar un paso más abajo."
+
+#. French: Après environ huit semaines, créez une nouvelle version : changez quelques exercices, gardez ceux que vous aimez.
+#, fuzzy
+msgctxt "program/howText/3"
+msgid "After about eight weeks, build a new version: change a few exercises, keep those you like."
+msgstr "Después de unas ocho semanas, cree una versión nueva: cambie algunos ejercicios y conserve los que le gustan."
+
+#. French: Pourquoi ce programme
+#, fuzzy
+msgctxt "program/why"
+msgid "Why this plan"
+msgstr "Por qué este plan"
+
+#. French: Séries par semaine pour chaque muscle
+#, fuzzy
+msgctxt "program/volume"
+msgid "Sets a week for each muscle"
+msgstr "Series por semana para cada músculo"
+
+#. French: Douleur vive, malaise, douleur dans la poitrine : arrêtez tout de suite.
+#, fuzzy
+msgctxt "program/stopRule"
+msgid "Sharp pain, faintness, chest pain: stop at once."
+msgstr "Dolor agudo, mareo, dolor en el pecho: pare de inmediato."
+
+#. French: Les règles suivent des recommandations publiées. Pour le renforcement : chaque grand groupe musculaire, deux fois par semaine ou plus, des charges lourdes pour gagner en force, environ dix séries par semaine pour prendre du muscle, et pas besoin d'aller à l'échec (American College of Sports Medicine, 2026). Pour l'endurance : au moins 150 minutes d'activité modérée par semaine (OMS, 2020). Quand la recherche ne donne pas de chiffre clair, par exemple pour les repos, Movepedia a choisi une valeur courante. Aucun professionnel n'a relu ce programme.
+#, fuzzy
+msgctxt "program/rules"
+msgid "The rules follow published recommendations. For strength work: every large muscle group, twice a week or more, heavy loads to get stronger, about ten sets a week to build muscle, and no need to go to failure (American College of Sports Medicine, 2026). For endurance: at least 150 minutes of moderate activity a week (WHO, 2020). Where research gives no clear number, for example for the rests, Movepedia chose a common one. No professional has reviewed this programme."
+msgstr "Las reglas siguen recomendaciones publicadas. Para la fuerza: todos los grandes grupos musculares, dos veces por semana o más, cargas altas para ganar fuerza, unas diez series por semana para ganar músculo, y sin necesidad de llegar al fallo (American College of Sports Medicine, 2026). Para la resistencia: al menos 150 minutos de actividad moderada por semana (OMS, 2020). Donde la investigación no da una cifra clara, por ejemplo para los descansos, Movepedia eligió una habitual. Ningún profesional ha revisado este programa."
+
+#. French: Proposer un exercice
+#, fuzzy
+msgctxt "propose/title"
+msgid "Propose an exercise"
+msgstr "Proponer un ejercicio"
+
+#. French: Écrivez la fiche d'un exercice qui manque. Sans compte : vous recevez un code pour suivre votre proposition.
+#, fuzzy
+msgctxt "propose/lead"
+msgid "Write the page of an exercise that is missing. No account: you get a code to follow your proposal."
+msgstr "Escriba la página de un ejercicio que falta. Sin cuenta: recibe un código para seguir su propuesta."
+
+#. French: Avant d'écrire
+#, fuzzy
+msgctxt "propose/rules"
+msgid "Before you write"
+msgstr "Antes de escribir"
+
+#. French: Écrivez avec vos propres mots. Ne copiez jamais un site, un livre ou une application.
+#, fuzzy
+msgctxt "propose/rule/0"
+msgid "Write with your own words. Never copy a site, a book or an application."
+msgstr "Escriba con sus propias palabras. No copie nunca un sitio, un libro ni una aplicación."
+
+#. French: Ne promettez rien pour la santé : pas de traitement, pas de « bon pour le mal de dos ».
+#, fuzzy
+msgctxt "propose/rule/1"
+msgid "Promise nothing about health: no treatment, no \"good for back pain\"."
+msgstr "No prometa nada sobre la salud: ningún tratamiento, ningún «bueno para el dolor de espalda»."
+
+#. French: Une personne lit chaque proposition. Elle est publiée, complétée ou refusée, avec une raison. Rien n'apparaît sur le site avant.
+#, fuzzy
+msgctxt "propose/rule/2"
+msgid "A person reads every proposal. It is published, completed or refused, with a reason. Nothing appears on the site before that."
+msgstr "Una persona lee cada propuesta. Se publica, se completa o se rechaza, con un motivo. Nada aparece en el sitio antes de eso."
+
+#. French: Nom de l'exercice
+#, fuzzy
+msgctxt "propose/name"
+msgid "Name of the exercise"
+msgstr "Nombre del ejercicio"
+
+#. French: Ces fiches existent déjà. Est-ce l'une d'elles ?
+#, fuzzy
+msgctxt "propose/known"
+msgid "These pages exist already. Is it one of them?"
+msgstr "Estas páginas ya existen. ¿Es una de ellas?"
+
+#. French: Autres noms
+#, fuzzy
+msgctxt "propose/aliases"
+msgid "Other names"
+msgstr "Otros nombres"
+
+#. French: Séparés par des virgules. Vous pouvez laisser ce champ vide.
+#, fuzzy
+msgctxt "propose/aliasesHelp"
+msgid "Separated by commas. You can leave this empty."
+msgstr "Separados por comas. Puede dejarlo vacío."
+
+#, fuzzy
+msgctxt "propose/position"
+msgid "Position"
+msgstr "Posición"
+
+#. French: Niveau
+#, fuzzy
+msgctxt "propose/level"
+msgid "Level"
+msgstr "Nivel"
+
+#. French: Il se compte en
+#, fuzzy
+msgctxt "propose/measure"
+msgid "It is counted in"
+msgstr "Se cuenta en"
+
+#. French: Répétitions
+#, fuzzy
+msgctxt "propose/measures/reps"
+msgid "Repetitions"
+msgstr "Repeticiones"
+
+#. French: Temps
+#, fuzzy
+msgctxt "propose/measures/time"
+msgid "Time"
+msgstr "Tiempo"
+
+#, fuzzy
+msgctxt "propose/measures/distance"
+msgid "Distance"
+msgstr "Distancia"
+
+#. French: Choisir…
+#, fuzzy
+msgctxt "propose/choose"
+msgid "Choose…"
+msgstr "Elija…"
+
+#. French: Un bras ou une jambe à la fois
+#, fuzzy
+msgctxt "propose/oneSided"
+msgid "One arm or one leg at a time"
+msgstr "Un brazo o una pierna cada vez"
+
+#. French: À quoi il sert
+#, fuzzy
+msgctxt "propose/goals"
+msgid "What it is for"
+msgstr "Para qué sirve"
+
+#. French: Matériel
+#, fuzzy
+msgctxt "propose/equipment"
+msgid "Equipment"
+msgstr "Material"
+
+#. French: Muscles qui travaillent le plus
+#, fuzzy
+msgctxt "propose/main"
+msgid "Muscles that work most"
+msgstr "Músculos que más trabajan"
+
+#. French: Muscles qui aident
+#, fuzzy
+msgctxt "propose/helping"
+msgid "Muscles that help"
+msgstr "Músculos que ayudan"
+
+#. French: Ajouter…
+#, fuzzy
+msgctxt "propose/add"
+msgid "Add…"
+msgstr "Añadir…"
+
+#. French: Retirer {x}
+#, fuzzy
+msgctxt "propose/remove"
+msgid "Remove {x}"
+msgstr "Quitar {x}"
+
+#. French: Étapes
+#, fuzzy
+msgctxt "propose/steps"
+msgid "Steps"
+msgstr "Pasos"
+
+#. French: Trois à six consignes courtes, de la position de départ à la fin.
+#, fuzzy
+msgctxt "propose/stepsHelp"
+msgid "Three to six short orders, from the starting position to the end."
+msgstr "De tres a seis órdenes cortas, desde la posición inicial hasta el final."
+
+#. French: Étape {n}
+#, fuzzy
+msgctxt "propose/step"
+msgid "Step {n}"
+msgstr "Paso {n}"
+
+#. French: Ajouter une étape
+#, fuzzy
+msgctxt "propose/addStep"
+msgid "Add a step"
+msgstr "Añadir un paso"
+
+#. French: Retirer la dernière étape
+#, fuzzy
+msgctxt "propose/removeStep"
+msgid "Remove the last step"
+msgstr "Quitar el último paso"
+
+#. French: Erreurs fréquentes
+#, fuzzy
+msgctxt "propose/mistakes"
+msgid "Usual mistakes"
+msgstr "Errores habituales"
+
+#. French: Ce que l'on fait souvent mal, et comment le corriger. Vous pouvez laisser ce champ vide.
+#, fuzzy
+msgctxt "propose/mistakesHelp"
+msgid "What people often do wrong, and how to correct it. You can leave this empty."
+msgstr "Lo que la gente suele hacer mal y cómo corregirlo. Puede dejarlo vacío."
+
+#. French: J'ai écrit ce texte moi-même et j'autorise Movepedia à le publier sous la licence libre CC BY 4.0, au nom de « Movepedia ».
+#, fuzzy
+msgctxt "propose/own"
+msgid "I wrote this text myself, and I allow Movepedia to publish it under the free licence CC BY 4.0, under the name \"Movepedia\"."
+msgstr "He escrito este texto yo mismo y permito que Movepedia lo publique con la licencia libre CC BY 4.0, bajo el nombre \"Movepedia\"."
+
+#. French: Envoyer ma proposition
+#, fuzzy
+msgctxt "propose/send"
+msgid "Send my proposal"
+msgstr "Enviar mi propuesta"
+
+#. French: Envoi…
+#, fuzzy
+msgctxt "propose/sending"
+msgid "Sending…"
+msgstr "Enviando…"
+
+#. French: Il manque encore : {x}.
+#, fuzzy
+msgctxt "propose/missing"
+msgid "Still missing: {x}."
+msgstr "Aún falta: {x}."
+
+#. French: Ce que vous écrivez est gardé dans cet onglet jusqu'à l'envoi.
+#, fuzzy
+msgctxt "propose/kept"
+msgid "What you write is kept in this tab until you send it."
+msgstr "Lo que escribe se guarda en esta pestaña hasta que lo envíe."
+
+#. French: Tout effacer
+#, fuzzy
+msgctxt "propose/clear"
+msgid "Erase everything"
+msgstr "Borrar todo"
+
+#. French: Merci. Votre proposition est arrivée.
+#, fuzzy
+msgctxt "propose/sent"
+msgid "Thank you. Your proposal has arrived."
+msgstr "Gracias. Su propuesta ha llegado."
+
+#. French: Cherchez ce code sur la page « Donner un avis » pour lire la décision. Il est aussi gardé sur cet appareil.
+#, fuzzy
+msgctxt "propose/codeText"
+msgid "Look at this code on the page \"Give feedback\" to read the decision. It is also kept on this device."
+msgstr "Consulte este código en la página «Dar su opinión» para leer la decisión. También se guarda en este dispositivo."
+
+#. French: Suivre ma proposition
+#, fuzzy
+msgctxt "propose/follow"
+msgid "Follow my proposal"
+msgstr "Seguir mi propuesta"
+
+#. French: Proposer un autre exercice
+#, fuzzy
+msgctxt "propose/another"
+msgid "Propose another exercise"
+msgstr "Proponer otro ejercicio"
+
+#. French: Laissez ce champ vide
+#, fuzzy
+msgctxt "propose/website"
+msgid "Leave this empty"
+msgstr "Deje esto vacío"
+
+#. French: Enregistrer un fichier
+#, fuzzy
+msgctxt "reuse/save"
+msgid "Save as a file"
+msgstr "Guardar como archivo"
+
+#, fuzzy
+msgctxt "reuse/format"
+msgid "Format"
+msgstr "Formato"
+
+#. French: Vidéo (MP4)
+#, fuzzy
+msgctxt "reuse/formats/mp4"
+msgid "Film (MP4)"
+msgstr "Vídeo (MP4)"
+
+#. French: Vidéo transparente (WebM)
+#, fuzzy
+msgctxt "reuse/formats/webm"
+msgid "Transparent film (WebM)"
+msgstr "Vídeo transparente (WebM)"
+
+#. French: Image animée transparente (PNG)
+#, fuzzy
+msgctxt "reuse/formats/apng"
+msgid "Transparent moving picture (PNG)"
+msgstr "Imagen animada transparente (PNG)"
+
+#. French: Image animée (GIF)
+#, fuzzy
+msgctxt "reuse/formats/gif"
+msgid "Moving picture (GIF)"
+msgstr "Imagen animada (GIF)"
+
+#. French: Image fixe (PNG)
+#, fuzzy
+msgctxt "reuse/formats/png"
+msgid "Still picture (PNG)"
+msgstr "Imagen fija (PNG)"
+
+#. French: Modèle 3D (GLB)
+#, fuzzy
+msgctxt "reuse/formats/glb"
+msgid "3D model (GLB)"
+msgstr "Modelo 3D (GLB)"
+
+#. French: Tout pour une application (ZIP)
+#, fuzzy
+msgctxt "reuse/formats/zip"
+msgid "Everything for an app (ZIP)"
+msgstr "Todo para una aplicación (ZIP)"
+
+#. French: Se lit partout. Répétitions entières : la vidéo tourne en boucle.
+#, fuzzy
+msgctxt "reuse/help/mp4"
+msgid "Plays everywhere. Whole repetitions, so it loops."
+msgstr "Se ve en todas partes. Repeticiones enteras, así que se repite en bucle."
+
+#. French: Pour Chrome, Edge, Firefox et Android. Safari la montre sans sa transparence : choisissez-y le PNG animé.
+#, fuzzy
+msgctxt "reuse/help/webm"
+msgid "For Chrome, Edge, Firefox and Android. Safari shows it without its transparency: choose the moving PNG there."
+msgstr "Para Chrome, Edge, Firefox y Android. Safari lo muestra sin transparencia: elija allí el PNG animado."
+
+#. French: Transparente partout, iPhone et Safari compris. Sans son et sans lecteur.
+#, fuzzy
+msgctxt "reuse/help/apng"
+msgid "Transparent everywhere, iPhone and Safari included. No sound, no player needed."
+msgstr "Transparente en todas partes, también en iPhone y Safari. Sin sonido ni reproductor."
+
+#. French: Pour les messages et les présentations. 128 couleurs.
+#, fuzzy
+msgctxt "reuse/help/gif"
+msgid "For messages and slides. 128 colours."
+msgstr "Para mensajes y presentaciones. 128 colores."
+
+#. French: L'instant que vous voyez. Mettez d'abord en pause pour le choisir.
+#, fuzzy
+msgctxt "reuse/help/png"
+msgid "The moment that you see now. Pause first to choose it."
+msgstr "El momento que ve ahora. Ponga pausa antes para elegirlo."
+
+#. French: Pour Blender, les moteurs de jeu et les visionneuses 3D. Le corps, le matériel et le mouvement.
+#, fuzzy
+msgctxt "reuse/help/glb"
+msgid "For Blender, game engines and 3D viewers. The body, the equipment and the movement."
+msgstr "Para Blender, motores de juegos y visores 3D. El cuerpo, el material y el movimiento."
+
+#. French: Vidéo en deux tailles, vidéo transparente, image transparente, textes dans les deux langues (JSON) et mention à citer.
+#, fuzzy
+msgctxt "reuse/help/zip"
+msgid "Film in two sizes, transparent film, transparent picture, texts in both languages (JSON) and the credit to give."
+msgstr "Vídeo en dos tamaños, vídeo transparente, imagen transparente, textos en dos idiomas (JSON) y el crédito que debe indicar."
+
+#. French: Taille
+#, fuzzy
+msgctxt "reuse/size"
+msgid "Size"
+msgstr "Tamaño"
+
+#. French: 320 px, très légère
+#, fuzzy
+msgctxt "reuse/sizes/320"
+msgid "320 px, very light"
+msgstr "320 px, muy ligero"
+
+#. French: 480 px, légère
+#, fuzzy
+msgctxt "reuse/sizes/480"
+msgid "480 px, light"
+msgstr "480 px, ligero"
+
+#, fuzzy
+msgctxt "reuse/sizes/720"
+msgid "720 px"
+msgstr "720 px"
+
+#. French: 1080 px, nette
+#, fuzzy
+msgctxt "reuse/sizes/1080"
+msgid "1080 px, sharp"
+msgstr "1080 px, nítido"
+
+#. French: 2160 px, très nette
+#, fuzzy
+msgctxt "reuse/sizes/2160"
+msgid "2160 px, very sharp"
+msgstr "2160 px, muy nítido"
+
+#. French: Forme
+#, fuzzy
+msgctxt "reuse/shape"
+msgid "Shape"
+msgstr "Forma"
+
+#. French: Carré
+#, fuzzy
+msgctxt "reuse/shapes/square"
+msgid "Square"
+msgstr "Cuadrado"
+
+#. French: Paysage, 16:9
+#, fuzzy
+msgctxt "reuse/shapes/wide"
+msgid "Wide, 16:9"
+msgstr "Horizontal, 16:9"
+
+#. French: Portrait, 9:16
+#, fuzzy
+msgctxt "reuse/shapes/tall"
+msgid "Tall, 9:16"
+msgstr "Vertical, 9:16"
+
+#. French: Fond
+#, fuzzy
+msgctxt "reuse/background"
+msgid "Background"
+msgstr "Fondo"
+
+#. French: Vert Movepedia
+#, fuzzy
+msgctxt "reuse/backgrounds/site"
+msgid "Movepedia green"
+msgstr "Verde Movepedia"
+
+#. French: Blanc
+#, fuzzy
+msgctxt "reuse/backgrounds/white"
+msgid "White"
+msgstr "Blanco"
+
+#. French: Sombre
+#, fuzzy
+msgctxt "reuse/backgrounds/dark"
+msgid "Dark"
+msgstr "Oscuro"
+
+#. French: Vert à détourer
+#, fuzzy
+msgctxt "reuse/backgrounds/key"
+msgid "Green to cut out"
+msgstr "Verde para recortar"
+
+#, fuzzy
+msgctxt "reuse/backgrounds/clear"
+msgid "Transparent"
+msgstr "Transparente"
+
+#. French: Une autre couleur
+#, fuzzy
+msgctxt "reuse/backgrounds/own"
+msgid "Another colour"
+msgstr "Otro color"
+
+#. French: Couleur
+#, fuzzy
+msgctxt "reuse/own"
+msgid "Colour"
+msgstr "Color"
+
+#. French: Écrire la mention sur l'image
+#, fuzzy
+msgctxt "reuse/signed"
+msgid "Write the credit on the picture"
+msgstr "Escribir el crédito en la imagen"
+
+#. French: La licence demande cette mention. Écrivez-la à côté de l'image, ou dans les crédits de votre application :
+#, fuzzy
+msgctxt "reuse/unsigned"
+msgid "The licence asks for this credit. Write it next to the picture, or in the credits of your app:"
+msgstr "La licencia pide este crédito. Escríbalo junto a la imagen o en los créditos de su aplicación:"
+
+#. French: Copier la mention
+#, fuzzy
+msgctxt "reuse/copy"
+msgid "Copy the credit"
+msgstr "Copiar el crédito"
+
+#. French: Créer le fichier
+#, fuzzy
+msgctxt "reuse/make"
+msgid "Make the file"
+msgstr "Crear el archivo"
+
+#. French: Préparation du fichier… {n} %
+#, fuzzy
+msgctxt "reuse/working"
+msgid "Preparing the file… {n} %"
+msgstr "Preparando el archivo… {n} %"
+
+#. French: {x}, {n} Mo, est dans vos téléchargements.
+#, fuzzy
+msgctxt "reuse/done"
+msgid "{x}, {n} MB, is in your downloads."
+msgstr "{x}, {n} MB, está en sus descargas."
+
+#. French: Le fichier est créé sur votre appareil. L'angle, le corps et l'erreur montrée sont ceux que vous voyez en ce moment.
+#, fuzzy
+msgctxt "reuse/stays"
+msgid "The file is made on your device. The angle, the body and the mistake shown are those that you see now."
+msgstr "El archivo se crea en su dispositivo. El ángulo, el cuerpo y el error mostrados son los que ve ahora."
+
+#. French: Ce navigateur ne sait pas créer ce fichier. Essayez un autre format ou une taille plus petite, ou une version récente de Chrome, Edge ou Safari.
+#, fuzzy
+msgctxt "reuse/cannot"
+msgid "This browser cannot make this file. Try another format or a smaller size, or a recent Chrome, Edge or Safari."
+msgstr "Este navegador no puede crear este archivo. Pruebe otro formato, un tamaño menor o una versión reciente de Chrome, Edge o Safari."
+
+#. French: L'utiliser sur votre site ou dans votre application
+#, fuzzy
+msgctxt "reuse/title"
+msgid "Use it on your site or in your app"
+msgstr "Úselo en su sitio o en su aplicación"
+
+#. French: Gratuit, même dans un produit que vous vendez. Citez la mention, sans rien demander.
+#, fuzzy
+msgctxt "reuse/text"
+msgid "Free, also for a product that you sell. Give the credit, and no permission is needed."
+msgstr "Gratis, también para un producto que usted vende. Indique el crédito y no necesita permiso."
+
+#. French: Site web
+#, fuzzy
+msgctxt "reuse/tabs/web"
+msgid "Website"
+msgstr "Sitio web"
+
+#. French: Cadre
+#, fuzzy
+msgctxt "reuse/tabs/frame"
+msgid "Frame"
+msgstr "Marco"
+
+#. French: Vidéo
+#, fuzzy
+msgctxt "reuse/tabs/video"
+msgid "Film"
+msgstr "Vídeo"
+
+#, fuzzy
+msgctxt "reuse/tabs/ios"
+msgid "iPhone"
+msgstr "iPhone"
+
+#, fuzzy
+msgctxt "reuse/tabs/android"
+msgid "Android"
+msgstr "Android"
+
+#. French: Données
+#, fuzzy
+msgctxt "reuse/tabs/data"
+msgid "Data"
+msgstr "Datos"
+
+#. French: Une ligne charge le lecteur, une ligne montre l'exercice. Chacun peut le faire tourner.
+#, fuzzy
+msgctxt "reuse/about/web"
+msgid "One line loads the player, one line shows the exercise. People can turn it."
+msgstr "Una línea carga el reproductor, otra muestra el ejercicio. Cualquiera puede girarlo."
+
+#. French: Pour les créateurs de sites qui acceptent un cadre mais pas de script.
+#, fuzzy
+msgctxt "reuse/about/frame"
+msgid "For site builders that accept a frame but no script."
+msgstr "Para los creadores de sitios que aceptan un marco pero no un script."
+
+#. French: Avec les fichiers du ZIP ci-dessus : la vidéo, ou l'image transparente, que tous les navigateurs affichent.
+#, fuzzy
+msgctxt "reuse/about/video"
+msgid "With the files of the ZIP above: the film, or the transparent picture, which every browser shows."
+msgstr "Con los archivos del ZIP de arriba: el vídeo, o la imagen transparente, que todos los navegadores muestran."
+
+#. French: En SwiftUI, la page prévue pour les cadres. Il faut une connexion. Pour un usage hors ligne, lisez le fichier MP4 avec AVPlayer.
+#, fuzzy
+msgctxt "reuse/about/ios"
+msgid "In SwiftUI, the page made for frames. It needs a connection. For use offline, play the MP4 file with AVPlayer."
+msgstr "En SwiftUI, la página hecha para marcos. Necesita conexión. Para usarlo sin conexión, reproduzca el archivo MP4 con AVPlayer."
+
+#. French: En Jetpack Compose avec Media3, une vidéo du ZIP, placée dans res/raw. Pour une figure que l'on peut tourner, ouvrez la page prévue pour les cadres dans une WebView.
+#, fuzzy
+msgctxt "reuse/about/android"
+msgid "In Jetpack Compose with Media3, a film from the ZIP, put in res/raw. For a figure that people can turn, open the page made for frames in a WebView."
+msgstr "En Jetpack Compose con Media3, un vídeo del ZIP, colocado en res/raw. Para una figura que se pueda girar, abra la página hecha para marcos en un WebView."
+
+#. French: Noms, étapes, muscles, matériel et erreurs, dans chaque langue. Sans clé.
+#, fuzzy
+msgctxt "reuse/about/data"
+msgid "Names, steps, muscles, equipment and mistakes, in every language. No key."
+msgstr "Nombres, pasos, músculos, material y errores, en todos los idiomas. Sin clave."
+
+#. French: Copier le code
+#, fuzzy
+msgctxt "reuse/code"
+msgid "Copy the code"
+msgstr "Copiar el código"
+
+#. French: Copié
+#, fuzzy
+msgctxt "reuse/copied"
+msgid "Copied"
+msgstr "Copiado"
+
+#. French: Toutes les données ouvertes
+#, fuzzy
+msgctxt "reuse/more"
+msgid "All the open data"
+msgstr "Todos los datos abiertos"
+
+#. French: Télécharger cette liste (CSV)
+#, fuzzy
+msgctxt "reuse/csv"
+msgid "Download this list (CSV)"
+msgstr "Descargar esta lista (CSV)"
+
+#. French: Demander un exercice manquant
+#, fuzzy
+msgctxt "reuse/missing"
+msgid "Ask for a missing exercise"
+msgstr "Pedir un ejercicio que falta"
+
+#. French: Feuille de route
+#, fuzzy
+msgctxt "roadmap/title"
+msgid "Roadmap"
+msgstr "Próximos pasos"
+
+#. French: Ce qui vient ensuite, ce qui manque et ce qui a changé. Les votes éclairent nos choix, sans décider à notre place.
+#, fuzzy
+msgctxt "roadmap/lead"
+msgid "What comes next, what is missing, and what has changed. Votes inform our choices; they do not make them."
+msgstr "Lo que viene, lo que falta y lo que ha cambiado. Los votos orientan nuestras decisiones; no las toman."
+
+#. French: La suite
+#, fuzzy
+msgctxt "roadmap/ideas"
+msgid "Next"
+msgstr "Después"
+
+#. French: Idée
+#, fuzzy
+msgctxt "roadmap/status/idea"
+msgid "Idea"
+msgstr "Idea"
+
+#. French: Décidé
+#, fuzzy
+msgctxt "roadmap/status/planned"
+msgid "Decided"
+msgstr "Decidido"
+
+#. French: En cours
+#, fuzzy
+msgctxt "roadmap/status/doing"
+msgid "In progress"
+msgstr "En curso"
+
+#. French: Fait
+#, fuzzy
+msgctxt "roadmap/status/done"
+msgid "Done"
+msgstr "Hecho"
+
+#, fuzzy
+msgctxt "roadmap/votes/one"
+msgid "{n} vote"
+msgstr "{n} voto"
+
+#, fuzzy
+msgctxt "roadmap/votes/other"
+msgid "{n} votes"
+msgstr "{n} votos"
+
+#. French: Voter pour « {x} »
+#, fuzzy
+msgctxt "roadmap/vote"
+msgid "Vote for “{x}”"
+msgstr "Votar por «{x}»"
+
+#. French: Retirer mon vote pour « {x} »
+#, fuzzy
+msgctxt "roadmap/unvote"
+msgid "Take back my vote for “{x}”"
+msgstr "Retirar mi voto por «{x}»"
+
+#. French: Voter
+#, fuzzy
+msgctxt "roadmap/voteShort"
+msgid "Vote"
+msgstr "Votar"
+
+#. French: Voté
+#, fuzzy
+msgctxt "roadmap/voted"
+msgid "Voted"
+msgstr "Votado"
+
+#. French: Une personne, un vote : il faut un compte pour voter, sans nom ni adresse e-mail.
+#, fuzzy
+msgctxt "roadmap/account"
+msgid "One person, one vote: voting needs an account, without a name or an e-mail address."
+msgstr "Una persona, un voto: para votar hace falta una cuenta, sin nombre ni correo electrónico."
+
+#. French: Ouvrir un compte
+#, fuzzy
+msgctxt "roadmap/open"
+msgid "Open an account"
+msgstr "Abrir una cuenta"
+
+#. French: Les votes ne peuvent pas être lus pour le moment.
+#, fuzzy
+msgctxt "roadmap/noVotes"
+msgid "Votes cannot be read at the moment."
+msgstr "Ahora no se pueden leer los votos."
+
+#. French: Mouvements encore manquants
+#, fuzzy
+msgctxt "roadmap/wanted"
+msgid "Movements still missing"
+msgstr "Movimientos que aún faltan"
+
+#. French: Ces mouvements sont connus et attendus, mais personne ne les a encore écrits ou animés.
+#, fuzzy
+msgctxt "roadmap/wantedText"
+msgid "These movements are known and expected, but nobody has written or animated them yet."
+msgstr "Estos movimientos son conocidos y esperados, pero nadie los ha escrito ni animado todavía."
+
+#. French: Citer un autre mouvement manquant
+#, fuzzy
+msgctxt "roadmap/propose"
+msgid "Name another missing movement"
+msgstr "Nombrar otro movimiento que falta"
+
+#. French: Écrire la fiche d'un exercice
+#, fuzzy
+msgctxt "roadmap/write"
+msgid "Write the page of an exercise"
+msgstr "Escribir la página de un ejercicio"
+
+#. French: Ce qui a changé
+#, fuzzy
+msgctxt "roadmap/changes"
+msgid "What has changed"
+msgstr "Lo que ha cambiado"
+
+#. French: Pour écrire à la personne responsable du site et de vos données : {x}.
+#, fuzzy
+msgctxt "texts/contact"
+msgid "To write to the person responsible for the site and for your data: {x}."
+msgstr "Para escribir a la persona responsable del sitio y de sus datos: {x}."
+
+#. French: L'adresse de la personne responsable du site et de vos données sera publiée ici avant l'ouverture du site. D'ici là, utilisez la page des avis.
+#, fuzzy
+msgctxt "texts/noContact"
+msgid "The address of the person responsible for the site and for your data will be published here before the site opens. Until then, use the feedback page."
+msgstr "La dirección de la persona responsable del sitio y de sus datos se publicará aquí antes de que el sitio abra. Hasta entonces, use la página de opiniones."
+
+#. French: Movepedia est publié par une personne qui n'en tire aucun revenu. Comme la loi le permet, elle reste anonyme ici : notre hébergeur connaît son nom et son adresse.
+#, fuzzy
+msgctxt "texts/anonymous"
+msgid "Movepedia is published by a person who earns nothing from it. As French law allows, they stay anonymous here: our host knows their name and address."
+msgstr "Movepedia lo publica una persona que no gana nada con ello. Como permite la ley francesa, aquí permanece anónima: nuestro proveedor conoce su nombre y su dirección."
+
+#. French: Tout le projet est public :
+#, fuzzy
+msgctxt "texts/repository"
+msgid "The whole project is public:"
+msgstr "Todo el proyecto es público:"
+
+#. French: Le dépôt public ouvre en même temps que le site. D'ici là, passez par la page des avis.
+#, fuzzy
+msgctxt "texts/noRepository"
+msgid "The public repository opens together with the site. Until then, the feedback page is the way in."
+msgstr "El repositorio público se abre al mismo tiempo que el sitio. Hasta entonces, la entrada es la página de opiniones."
+
+#. French: Si vous voulez partager les frais, vous pouvez donner ici : {x}. Les comptes sont publics. Un don ne donne droit à rien : ni badge, ni fonction en plus, ni influence sur le contenu des fiches.
+#, fuzzy
+msgctxt "texts/donations"
+msgid "If you want to share the costs, you can give here: {x}. The accounts are public. A gift buys nothing: no badge, no extra function, no say in what the pages tell."
+msgstr "Si quiere compartir los gastos, puede donar aquí: {x}. Las cuentas son públicas. Un donativo no compra nada: ni insignia, ni función extra, ni influencia en lo que dicen las páginas."
+
+#. French: Movepedia ne reçoit pas d'argent. Une heure de relecture vaut mieux.
+#, fuzzy
+msgctxt "texts/noDonations"
+msgid "Movepedia does not take money. An hour of review is worth more."
+msgstr "Movepedia no acepta dinero. Una hora de revisión vale más."
+
+#. French: les lettres du site
+#, fuzzy
+msgctxt "texts/font"
+msgid "the letters of the site"
+msgstr "las letras del sitio"
+
+#. French: Programmes utilisés dans le site
+#, fuzzy
+msgctxt "texts/packages"
+msgid "Programs inside the site"
+msgstr "Programas dentro del sitio"
+
+#. French: Ces programmes libres tournent dans votre navigateur ou sur notre serveur.
+#, fuzzy
+msgctxt "texts/packagesText"
+msgid "These free programs run in your browser or on our server."
+msgstr "Estos programas libres funcionan en su navegador o en nuestro servidor."
+
+#. French: Liste complète avec le texte des licences
+#, fuzzy
+msgctxt "texts/all"
+msgid "Full list with the text of the licences"
+msgstr "Lista completa con el texto de las licencias"
+
+#. French: Sur ce navigateur, ne pas compter mes visites et ne pas envoyer les erreurs.
+#, fuzzy
+msgctxt "texts/quiet"
+msgid "On this browser, do not count my visits and do not send errors."
+msgstr "En este navegador, no contar mis visitas ni enviar errores."
+
+#. French: Cette page n'existe pas
+#, fuzzy
+msgctxt "texts/lost"
+msgid "This page does not exist"
+msgstr "Esta página no existe"
+
+#. French: Elle a peut-être changé de nom, ou l'adresse contient une erreur.
+#, fuzzy
+msgctxt "texts/lostText"
+msgid "It may have changed its name, or the address has a mistake."
+msgstr "Puede que haya cambiado de nombre o que la dirección tenga un error."
+
+#. French: Chercher un exercice
+#, fuzzy
+msgctxt "texts/search"
+msgid "Search for an exercise"
+msgstr "Buscar un ejercicio"
+
+#. French: Aller à l'accueil
+#, fuzzy
+msgctxt "texts/home"
+msgid "Go to the first page"
+msgstr "Ir a la página de inicio"
+
+#. French: Outils
+#, fuzzy
+msgctxt "tools/title"
+msgid "Tools"
+msgstr "Herramientas"
+
+#. French: De petites aides qui marchent sur votre appareil, même hors ligne. Rien de ce que vous tapez n'est envoyé.
+#, fuzzy
+msgctxt "tools/lead"
+msgid "Small helpers that work on your device, also offline. Nothing that you type is sent."
+msgstr "Pequeñas ayudas que funcionan en su dispositivo, también sin conexión. Nada de lo que escribe se envía."
+
+#. French: Minuteur
+#, fuzzy
+msgctxt "tools/timer/title"
+msgid "Timer"
+msgstr "Temporizador"
+
+#. French: Intervalles, circuits et chronomètre, avec des sons.
+#, fuzzy
+msgctxt "tools/timer/text"
+msgid "Intervals, circuits and a stopwatch, with sounds."
+msgstr "Intervalos, circuitos y un cronómetro, con sonidos."
+
+#. French: Choisissez un modèle ou réglez le vôtre. Le temps suit l'horloge de l'appareil : il reste juste même si l'écran s'éteint.
+#, fuzzy
+msgctxt "tools/timer/lead"
+msgid "Choose a pattern or set your own. The time follows the clock of the device: it stays right even when the screen sleeps."
+msgstr "Elija un modelo o cree el suyo. El tiempo sigue el reloj del dispositivo: es exacto incluso cuando la pantalla se apaga."
+
+#. French: Modèle
+#, fuzzy
+msgctxt "tools/timer/preset"
+msgid "Pattern"
+msgstr "Modelo"
+
+#. French: Court et intense : 20 s d'effort, 10 s de repos, 8 fois
+#, fuzzy
+msgctxt "tools/timer/tabata"
+msgid "Short and hard: 20 s on, 10 s off, 8 times"
+msgstr "Corto e intenso: 20 s de esfuerzo, 10 s de descanso, 8 veces"
+
+#. French: Régulier : 30 s d'effort, 30 s de repos, 10 fois
+#, fuzzy
+msgctxt "tools/timer/even"
+msgid "Even: 30 s on, 30 s off, 10 times"
+msgstr "Igualado: 30 s de esfuerzo, 30 s de descanso, 10 veces"
+
+#. French: Circuit : 3 tours de 6 ateliers
+#, fuzzy
+msgctxt "tools/timer/circuit"
+msgid "Circuit: 3 rounds of 6 stations"
+msgstr "Circuito: 3 vueltas de 6 estaciones"
+
+#. French: Chaque minute, pendant 10 minutes
+#, fuzzy
+msgctxt "tools/timer/minute"
+msgid "Every minute, for 10 minutes"
+msgstr "Cada minuto, durante 10 minutos"
+
+#. French: Mes réglages
+#, fuzzy
+msgctxt "tools/timer/own"
+msgid "My own"
+msgstr "El mío"
+
+#. French: Chronomètre
+#, fuzzy
+msgctxt "tools/timer/watch"
+msgid "Stopwatch"
+msgstr "Cronómetro"
+
+#. French: Préparation (secondes)
+#, fuzzy
+msgctxt "tools/timer/ready"
+msgid "Get ready (seconds)"
+msgstr "Preparación (segundos)"
+
+#. French: Effort (secondes)
+#, fuzzy
+msgctxt "tools/timer/work"
+msgid "Effort (seconds)"
+msgstr "Esfuerzo (segundos)"
+
+#. French: Repos (secondes)
+#, fuzzy
+msgctxt "tools/timer/rest"
+msgid "Rest (seconds)"
+msgstr "Descanso (segundos)"
+
+#. French: Répétitions
+#, fuzzy
+msgctxt "tools/timer/rounds"
+msgid "Repeats"
+msgstr "Repeticiones"
+
+#. French: Tours
+#, fuzzy
+msgctxt "tools/timer/blocks"
+msgid "Rounds"
+msgstr "Vueltas"
+
+#. French: Pause entre les tours (secondes)
+#, fuzzy
+msgctxt "tools/timer/pause"
+msgid "Pause between rounds (seconds)"
+msgstr "Pausa entre vueltas (segundos)"
+
+#. French: Durée totale : {t}
+#, fuzzy
+msgctxt "tools/timer/whole"
+msgid "Whole length: {t}"
+msgstr "Duración total: {t}"
+
+#. French: Démarrer
+#, fuzzy
+msgctxt "tools/timer/start"
+msgid "Start"
+msgstr "Empezar"
+
+#, fuzzy
+msgctxt "tools/timer/hold"
+msgid "Pause"
+msgstr "Pausa"
+
+#. French: Continuer
+#, fuzzy
+msgctxt "tools/timer/go"
+msgid "Continue"
+msgstr "Continuar"
+
+#. French: Arrêter
+#, fuzzy
+msgctxt "tools/timer/stop"
+msgid "Stop"
+msgstr "Parar"
+
+#. French: Encore une fois
+#, fuzzy
+msgctxt "tools/timer/again"
+msgid "Once more"
+msgstr "Otra vez"
+
+#. French: Préparez-vous
+#, fuzzy
+msgctxt "tools/timer/kinds/ready"
+msgid "Get ready"
+msgstr "Prepárese"
+
+#, fuzzy
+msgctxt "tools/timer/kinds/work"
+msgid "Effort"
+msgstr "Esfuerzo"
+
+#. French: Repos
+#, fuzzy
+msgctxt "tools/timer/kinds/rest"
+msgid "Rest"
+msgstr "Descanso"
+
+#, fuzzy
+msgctxt "tools/timer/kinds/pause"
+msgid "Pause"
+msgstr "Pausa"
+
+#. French: Terminé
+#, fuzzy
+msgctxt "tools/timer/done"
+msgid "Finished"
+msgstr "Terminado"
+
+#. French: {n} sur {m}
+#, fuzzy
+msgctxt "tools/timer/round"
+msgid "{n} of {m}"
+msgstr "{n} de {m}"
+
+#. French: tour {n} sur {m}
+#, fuzzy
+msgctxt "tools/timer/block"
+msgid "round {n} of {m}"
+msgstr "vuelta {n} de {m}"
+
+#. French: Ensuite : {x}
+#, fuzzy
+msgctxt "tools/timer/next"
+msgid "Next: {x}"
+msgstr "Después: {x}"
+
+#. French: Sons
+#, fuzzy
+msgctxt "tools/timer/sound"
+msgid "Sounds"
+msgstr "Sonidos"
+
+#. French: Tour
+#, fuzzy
+msgctxt "tools/timer/lap"
+msgid "Lap"
+msgstr "Vuelta"
+
+#. French: Tours
+#, fuzzy
+msgctxt "tools/timer/laps"
+msgid "Laps"
+msgstr "Vueltas"
+
+#. French: L'écran reste allumé pendant le minuteur.
+#, fuzzy
+msgctxt "tools/timer/screen"
+msgid "The screen stays on while the timer runs."
+msgstr "La pantalla sigue encendida mientras el temporizador funciona."
+
+#. French: Charges
+#, fuzzy
+msgctxt "tools/strength/title"
+msgid "Loads"
+msgstr "Cargas"
+
+#. French: Estimez votre charge maximale, trouvez une charge, chargez la barre.
+#, fuzzy
+msgctxt "tools/strength/text"
+msgid "Estimate your heaviest repetition, find a load, load the bar."
+msgstr "Estime su repetición máxima, encuentre una carga, prepare la barra."
+
+#. French: À partir d'une série déjà faite, estimez ce que vous pourriez soulever une seule fois, et ce qu'il faut mettre sur la barre.
+#, fuzzy
+msgctxt "tools/strength/lead"
+msgid "From a set that you have already done, find out what you could lift once, and what to put on the bar."
+msgstr "A partir de una serie que ya ha hecho, descubra lo que podría levantar una sola vez y qué poner en la barra."
+
+#. French: Unité
+#, fuzzy
+msgctxt "tools/strength/unit"
+msgid "Unit"
+msgstr "Unidad"
+
+#. French: Charge
+#, fuzzy
+msgctxt "tools/strength/weight"
+msgid "Load"
+msgstr "Carga"
+
+#. French: Répétitions faites
+#, fuzzy
+msgctxt "tools/strength/reps"
+msgid "Repetitions done"
+msgstr "Repeticiones hechas"
+
+#. French: Charge maximale estimée
+#, fuzzy
+msgctxt "tools/strength/max"
+msgid "Estimated heaviest repetition"
+msgstr "Repetición máxima estimada"
+
+#. French: entre {a} et {b} {u}
+#, fuzzy
+msgctxt "tools/strength/between"
+msgid "between {a} and {b} {u}"
+msgstr "entre {a} y {b} {u}"
+
+#. French: Au-delà de {n} répétitions, l'estimation ne vaut plus rien. Prenez une série plus lourde de {n} répétitions ou moins.
+#, fuzzy
+msgctxt "tools/strength/refuse"
+msgid "Beyond {n} repetitions the estimate is no longer worth anything. Take a heavier set of {n} repetitions or fewer."
+msgstr "Por encima de {n} repeticiones, la estimación ya no vale nada. Tome una serie más pesada de {n} repeticiones o menos."
+
+#. French: Entrez une charge et un nombre de répétitions.
+#, fuzzy
+msgctxt "tools/strength/type"
+msgid "Enter a load and a number of repetitions."
+msgstr "Escriba una carga y un número de repeticiones."
+
+#. French: Charges pour d'autres séries
+#, fuzzy
+msgctxt "tools/strength/table"
+msgid "Loads for other sets"
+msgstr "Cargas para otras series"
+
+#. French: Répétitions
+#, fuzzy
+msgctxt "tools/strength/times"
+msgid "Repetitions"
+msgstr "Repeticiones"
+
+#. French: Charge
+#, fuzzy
+msgctxt "tools/strength/load"
+msgid "Load"
+msgstr "Carga"
+
+#. French: Part du maximum
+#, fuzzy
+msgctxt "tools/strength/share"
+msgid "Share of the heaviest"
+msgstr "Parte de la máxima"
+
+#. French: Epley (charge × (1 + répétitions ÷ 30)) et Brzycki (charge × 36 ÷ (37 − répétitions)) donnent les deux bornes. Deux personnes qui font la même série peuvent différer nettement : c'est un point de départ. Ne testez jamais votre charge maximale sans personne à côté de vous.
+#, fuzzy
+msgctxt "tools/strength/how"
+msgid "Epley (load × (1 + repetitions ÷ 30)) and Brzycki (load × 36 ÷ (37 − repetitions)) give the two ends. Two people who do the same set can differ clearly: treat it as a starting point, and never test your heaviest load alone."
+msgstr "Epley (carga × (1 + repeticiones ÷ 30)) y Brzycki (carga × 36 ÷ (37 − repeticiones)) dan los dos extremos. Dos personas que hacen la misma serie pueden ser claramente distintas: tómelo como un punto de partida y nunca pruebe a solas su carga máxima."
+
+#. French: Charger la barre
+#, fuzzy
+msgctxt "tools/strength/plates"
+msgid "Load the bar"
+msgstr "Preparar la barra"
+
+#. French: Poids voulu
+#, fuzzy
+msgctxt "tools/strength/target"
+msgid "Weight wanted"
+msgstr "Peso deseado"
+
+#. French: Poids de la barre
+#, fuzzy
+msgctxt "tools/strength/bar"
+msgid "Weight of the bar"
+msgstr "Peso de la barra"
+
+#. French: Disques dont je dispose (paires)
+#, fuzzy
+msgctxt "tools/strength/own"
+msgid "Plates that I have (pairs)"
+msgstr "Discos que tengo (pares)"
+
+#. French: De chaque côté
+#, fuzzy
+msgctxt "tools/strength/side"
+msgid "On each side"
+msgstr "En cada lado"
+
+#. French: rien : la barre seule
+#, fuzzy
+msgctxt "tools/strength/none"
+msgid "nothing: the bar alone"
+msgstr "nada: la barra sola"
+
+#. French: Total : {t} {u}
+#, fuzzy
+msgctxt "tools/strength/total"
+msgid "Total: {t} {u}"
+msgstr "Total: {t} {u}"
+
+#. French: Avec ces disques, le poids le plus proche est {t} {u}. Il manque {m} {u}.
+#, fuzzy
+msgctxt "tools/strength/missing"
+msgid "With these plates the closest weight is {t} {u}. {m} {u} are missing."
+msgstr "Con estos discos, el peso más cercano es {t} {u}. Faltan {m} {u}."
+
+#. French: La barre seule est déjà plus lourde.
+#, fuzzy
+msgctxt "tools/strength/low"
+msgid "The bar alone is heavier than that."
+msgstr "La barra sola pesa más que eso."
+
+#. French: Charger la barre avec
+#, fuzzy
+msgctxt "tools/strength/use"
+msgid "Load the bar with it"
+msgstr "Preparar la barra con esta carga"
+
+#. French: Besoins en énergie
+#, fuzzy
+msgctxt "tools/energy/title"
+msgid "Energy needs"
+msgstr "Necesidades de energía"
+
+#. French: Ce que votre corps dépense en un jour, avec sa marge d'erreur.
+#, fuzzy
+msgctxt "tools/energy/text"
+msgid "What your body uses in a day, with its margin of error."
+msgstr "Lo que su cuerpo gasta en un día, con su margen de error."
+
+#. French: Une estimation pour des adultes en bonne santé. Elle ne dit rien de votre santé, de votre valeur ni du poids que vous devriez faire.
+#, fuzzy
+msgctxt "tools/energy/lead"
+msgid "An estimate for healthy adults. It says nothing about your health, your worth or the weight that you should have."
+msgstr "Una estimación para adultos con buena salud. No dice nada de su salud, de su valor ni del peso que debería tener."
+
+#. French: Quel âge avez-vous ?
+#, fuzzy
+msgctxt "tools/energy/gate"
+msgid "How old are you?"
+msgstr "¿Qué edad tiene?"
+
+#. French: Cet outil est réservé aux adultes.
+#, fuzzy
+msgctxt "tools/energy/gateText"
+msgid "This tool is for adults only."
+msgstr "Esta herramienta es solo para adultos."
+
+#. French: Continuer
+#, fuzzy
+msgctxt "tools/energy/next"
+msgid "Continue"
+msgstr "Continuar"
+
+#. French: Cet outil n'est pas pour vous : un corps qui grandit encore a besoin de plus que ce que disent ces formules. Si l'alimentation ou votre poids vous inquiète, parlez-en à quelqu'un de confiance : un parent, l'infirmerie de l'école, un médecin.
+#, fuzzy
+msgctxt "tools/energy/young"
+msgid "This tool is not for you: bodies that are still growing need more than these formulas say. If food or your weight worries you, talk to someone you trust: a parent, a school nurse, a doctor."
+msgstr "Esta herramienta no es para usted: un cuerpo que todavía crece necesita más de lo que dicen estas fórmulas. Si la comida o su peso le preocupan, hable con alguien de confianza: su padre, su madre, la enfermería del colegio, un médico."
+
+#. French: Formule
+#, fuzzy
+msgctxt "tools/energy/sex"
+msgid "Formula"
+msgstr "Fórmula"
+
+#. French: pour les hommes
+#, fuzzy
+msgctxt "tools/energy/male"
+msgid "for men"
+msgstr "para hombres"
+
+#. French: pour les femmes
+#, fuzzy
+msgctxt "tools/energy/female"
+msgid "for women"
+msgstr "para mujeres"
+
+#. French: Âge
+#, fuzzy
+msgctxt "tools/energy/age"
+msgid "Age"
+msgstr "Edad"
+
+#. French: Poids (kg)
+#, fuzzy
+msgctxt "tools/energy/weight"
+msgid "Weight (kg)"
+msgstr "Peso (kg)"
+
+#. French: Taille (cm)
+#, fuzzy
+msgctxt "tools/energy/height"
+msgid "Height (cm)"
+msgstr "Altura (cm)"
+
+#. French: Vos journées
+#, fuzzy
+msgctxt "tools/energy/activity"
+msgid "Your days"
+msgstr "Sus días"
+
+#. French: Surtout assis, peu de sport
+#, fuzzy
+msgctxt "tools/energy/low"
+msgid "Mostly seated, little sport"
+msgstr "Casi siempre sentado, poco deporte"
+
+#. French: Debout, ou du sport presque chaque jour
+#, fuzzy
+msgctxt "tools/energy/active"
+msgid "On your feet, or sport most days"
+msgstr "De pie, o deporte casi todos los días"
+
+#. French: Travail physique, ou entraînement intense chaque jour
+#, fuzzy
+msgctxt "tools/energy/very"
+msgid "Physical work, or hard training every day"
+msgstr "Trabajo físico, o entrenamiento duro a diario"
+
+#. French: Au repos
+#, fuzzy
+msgctxt "tools/energy/rest"
+msgid "At rest"
+msgstr "En reposo"
+
+#. French: Ce que le corps dépense allongé, toute la journée : à 10 % près pour la plupart des gens, davantage pour certains.
+#, fuzzy
+msgctxt "tools/energy/restText"
+msgid "What the body uses lying still, all day long: give or take 10 % for most people, more for some."
+msgstr "Lo que el cuerpo gasta tumbado y quieto, todo el día: con un margen del 10 % para la mayoría, más para algunas personas."
+
+#. French: En un jour
+#, fuzzy
+msgctxt "tools/energy/day"
+msgid "In a day"
+msgstr "En un día"
+
+#. French: Avec votre activité.
+#, fuzzy
+msgctxt "tools/energy/dayText"
+msgid "With your activity."
+msgstr "Con su actividad."
+
+#. French: Un peu moins
+#, fuzzy
+msgctxt "tools/energy/less"
+msgid "A little less"
+msgstr "Un poco menos"
+
+#. French: Un dixième sous vos besoins, jamais en dessous de ce que votre corps dépense au repos.
+#, fuzzy
+msgctxt "tools/energy/lessText"
+msgid "A tenth below your needs, never under what your body uses at rest."
+msgstr "Una décima parte por debajo de sus necesidades, nunca por debajo de lo que su cuerpo gasta en reposo."
+
+#. French: Un peu plus
+#, fuzzy
+msgctxt "tools/energy/more"
+msgid "A little more"
+msgstr "Un poco más"
+
+#. French: Un dixième au-dessus de vos besoins.
+#, fuzzy
+msgctxt "tools/energy/moreText"
+msgid "A tenth above your needs."
+msgstr "Una décima parte por encima de sus necesidades."
+
+#. French: Pour votre taille, votre poids est déjà bas. Cet outil ne propose pas de manger moins.
+#, fuzzy
+msgctxt "tools/energy/thin"
+msgid "For your height, your weight is already low. This tool does not suggest eating less."
+msgstr "Para su altura, su peso ya es bajo. Esta herramienta no propone comer menos."
+
+#, fuzzy
+msgctxt "tools/energy/kcal"
+msgid "kcal"
+msgstr "kcal"
+
+#. French: Vérifiez les nombres : quelque chose ne correspond pas à un adulte.
+#, fuzzy
+msgctxt "tools/energy/bad"
+msgid "Check the numbers: something does not fit an adult."
+msgstr "Compruebe los números: algo no corresponde a un adulto."
+
+#. French: Formule de Mifflin et St Jeor (1990), construite sur 498 personnes en bonne santé de 19 à 78 ans. Une revue d'études l'a trouvée la plus fiable des quatre formules courantes, avec des erreurs qui restent notables pour une personne donnée. Activité : fourchettes du rapport FAO, OMS et UNU (2001).
+#, fuzzy
+msgctxt "tools/energy/how"
+msgid "Formula of Mifflin and St Jeor (1990), built on 498 healthy people aged 19 to 78. A review of studies found it the most reliable of the four common formulas, with errors that remain noteworthy for a given person. Activity: ranges of the FAO, WHO and UNU report (2001)."
+msgstr "Fórmula de Mifflin y St Jeor (1990), hecha con 498 personas sanas de 19 a 78 años. Una revisión de estudios la consideró la más fiable de las cuatro fórmulas habituales, con errores que siguen siendo notables para una persona concreta. Actividad: márgenes del informe de la FAO, la OMS y la UNU (2001)."
+
+#. French: Une grossesse, une maladie, des médicaments ou une inquiétude autour de l'alimentation changent tout : demandez à un médecin ou à un diététicien. Si compter vous angoisse, vous n'avez pas besoin de ce nombre.
+#, fuzzy
+msgctxt "tools/energy/help"
+msgid "Pregnancy, illness, medicines, or worries about food change everything: ask a doctor or a dietitian. If counting makes you anxious, you do not need this number."
+msgstr "El embarazo, una enfermedad, los medicamentos o una preocupación por la comida lo cambian todo: pregunte a un médico o a un dietista. Si contar le angustia, no necesita este número."
+
+#. French: Zones d'effort
+#, fuzzy
+msgctxt "tools/effort/title"
+msgid "Effort zones"
+msgstr "Zonas de esfuerzo"
+
+#. French: Fréquence cardiaque, effort ressenti et test de la parole.
+#, fuzzy
+msgctxt "tools/effort/text"
+msgid "Heart rate, felt effort, and the talk test."
+msgstr "Pulso, esfuerzo sentido y la prueba de hablar."
+
+#. French: Trois façons de savoir à quel point vous forcez. La plus simple ne demande aucun appareil : essayez de parler.
+#, fuzzy
+msgctxt "tools/effort/lead"
+msgid "Three ways to know how hard you are working. The simplest needs no device: try to talk."
+msgstr "Tres formas de saber con qué intensidad trabaja. La más sencilla no necesita ningún aparato: intente hablar."
+
+#. French: Âge
+#, fuzzy
+msgctxt "tools/effort/age"
+msgid "Age"
+msgstr "Edad"
+
+#. French: Pouls au repos (facultatif)
+#, fuzzy
+msgctxt "tools/effort/resting"
+msgid "Heart rate at rest (optional)"
+msgstr "Pulso en reposo (opcional)"
+
+#. French: Mesuré le matin avant de se lever. Les zones vous correspondent alors mieux.
+#, fuzzy
+msgctxt "tools/effort/restingText"
+msgid "Measured in the morning, before getting up. The zones then fit you better."
+msgstr "Medido por la mañana, antes de levantarse. Así las zonas se ajustan mejor a usted."
+
+#. French: Fréquence maximale estimée : {n} battements par minute, à {s} près environ.
+#, fuzzy
+msgctxt "tools/effort/top"
+msgid "Estimated highest rate: {n} beats a minute, give or take about {s}."
+msgstr "Pulso máximo estimado: {n} latidos por minuto, con un margen de unos {s}."
+
+#, fuzzy
+msgctxt "tools/effort/zone"
+msgid "Zone"
+msgstr "Zona"
+
+#. French: Battements par minute
+#, fuzzy
+msgctxt "tools/effort/rate"
+msgid "Beats a minute"
+msgstr "Latidos por minuto"
+
+#. French: Effort ressenti (6 à 20)
+#, fuzzy
+msgctxt "tools/effort/felt"
+msgid "Felt effort (6 to 20)"
+msgstr "Esfuerzo sentido (6 a 20)"
+
+#. French: Test de la parole
+#, fuzzy
+msgctxt "tools/effort/talk"
+msgid "Talk test"
+msgstr "Prueba de hablar"
+
+#. French: Léger
+#, fuzzy
+msgctxt "tools/effort/light"
+msgid "Light"
+msgstr "Ligero"
+
+#. French: Modéré
+#, fuzzy
+msgctxt "tools/effort/moderate"
+msgid "Moderate"
+msgstr "Moderado"
+
+#. French: Intense
+#, fuzzy
+msgctxt "tools/effort/vigorous"
+msgid "Vigorous"
+msgstr "Intenso"
+
+#. French: Vous pouvez chanter.
+#, fuzzy
+msgctxt "tools/effort/talkLight"
+msgid "You can sing."
+msgstr "Puede cantar."
+
+#. French: Vous pouvez parler, pas chanter.
+#, fuzzy
+msgctxt "tools/effort/talkModerate"
+msgid "You can talk, not sing."
+msgstr "Puede hablar, pero no cantar."
+
+#. French: Quelques mots, puis il faut respirer.
+#, fuzzy
+msgctxt "tools/effort/talkVigorous"
+msgid "A few words, then you need to breathe."
+msgstr "Unas pocas palabras y necesita respirar."
+
+#. French: Fréquence maximale : 208 − 0,7 × âge, d'après 351 études (Tanaka, 2001). Zones : American College of Sports Medicine (2011).
+#, fuzzy
+msgctxt "tools/effort/how"
+msgid "Highest rate: 208 − 0.7 × age, from 351 studies (Tanaka, 2001). Zones: American College of Sports Medicine (2011)."
+msgstr "Pulso máximo: 208 − 0,7 × edad, a partir de 351 estudios (Tanaka, 2001). Zonas: American College of Sports Medicine (2011)."
+
+#. French: Certains médicaments, les bêtabloquants par exemple, ralentissent le cœur : ces nombres sont alors faux. Fiez-vous à l'effort ressenti et demandez à votre médecin. Douleur dans la poitrine, malaise ou essoufflement inhabituel : arrêtez tout de suite et appelez les secours.
+#, fuzzy
+msgctxt "tools/effort/care"
+msgid "Some medicines, beta blockers for example, slow the heart: these numbers are then wrong. Use felt effort, and ask your doctor. Chest pain, faintness or unusual breathlessness: stop at once and call for help."
+msgstr "Algunos medicamentos, por ejemplo los betabloqueantes, frenan el corazón: estas cifras son entonces falsas. Use el esfuerzo sentido y pregunte a su médico. Dolor en el pecho, mareo o falta de aire inusual: pare de inmediato y pida ayuda."
+
+#. French: Ces zones sont faites pour des adultes.
+#, fuzzy
+msgctxt "tools/effort/adult"
+msgid "These zones are for adults."
+msgstr "Estas zonas son para adultos."
+
+#. French: Vérifiez les nombres.
+#, fuzzy
+msgctxt "tools/effort/bad"
+msgid "Check the numbers."
+msgstr "Compruebe los números."
+
+#. French: Tests de mobilité et d'équilibre
+#, fuzzy
+msgctxt "tools/tests/title"
+msgid "Mobility and balance tests"
+msgstr "Pruebas de movilidad y equilibrio"
+
+#. French: Des tests simples, tirés de protocoles publiés, pour suivre votre évolution.
+#, fuzzy
+msgctxt "tools/tests/text"
+msgid "Simple tests from published protocols, to follow yourself over time."
+msgstr "Pruebas sencillas de protocolos publicados, para seguir su evolución."
+
+#, fuzzy
+msgctxt "tools/source"
+msgid "Sources"
+msgstr "Fuentes"
+
+#, fuzzy
+msgctxt "ui/site/name"
+msgid "Movepedia"
+msgstr "Movepedia"
+
+#. French: L'encyclopédie libre et gratuite du mouvement humain
+#, fuzzy
+msgctxt "ui/site/tagline"
+msgid "The free, open encyclopedia of human movement"
+msgstr "La enciclopedia libre y gratuita del movimiento humano"
+
+#. French: Exercices
+#, fuzzy
+msgctxt "ui/nav/exercises"
+msgid "Exercises"
+msgstr "Ejercicios"
+
+#, fuzzy
+msgctxt "ui/nav/muscles"
+msgid "Muscles"
+msgstr "Músculos"
+
+#, fuzzy
+msgctxt "ui/nav/program"
+msgid "Programme"
+msgstr "Programa"
+
+#. French: Carnet
+#, fuzzy
+msgctxt "ui/nav/log"
+msgid "Log"
+msgstr "Diario"
+
+#. French: Outils
+#, fuzzy
+msgctxt "ui/nav/tools"
+msgid "Tools"
+msgstr "Herramientas"
+
+#, fuzzy
+msgctxt "ui/nav/guides"
+msgid "Guides"
+msgstr "Guías"
+
+#, fuzzy
+msgctxt "ui/nav/menu"
+msgid "Menu"
+msgstr "Menú"
+
+#. French: Menu principal
+#, fuzzy
+msgctxt "ui/nav/main"
+msgid "Main menu"
+msgstr "Menú principal"
+
+#. French: Aller au contenu
+#, fuzzy
+msgctxt "ui/nav/skip"
+msgid "Skip to content"
+msgstr "Ir al contenido"
+
+#. French: Read in English
+#, fuzzy
+msgctxt "ui/nav/languageLabel"
+msgid "Lire en français"
+msgstr "Leer en francés"
+
+#. French: Langue
+#, fuzzy
+msgctxt "ui/nav/languages"
+msgid "Language"
+msgstr "Idioma"
+
+#. French: Cette traduction n'est pas finie : une personne en a relu {n} %. Le reste vient d'une machine, ou est encore en anglais.
+#, fuzzy
+msgctxt "ui/nav/unfinished"
+msgid "This translation is not finished: a person has read {n} % of it. The rest was translated by a machine, or is still in English."
+msgstr "Esta traducción no está terminada: una persona ha leído el {n} %. El resto lo tradujo una máquina o sigue en inglés."
+
+#. French: Cette page ne marche qu'en français et en anglais, pour l'instant.
+#, fuzzy
+msgctxt "ui/nav/inTwo"
+msgid "This page works in English and in French only, for now."
+msgstr "Por ahora, esta página solo funciona en inglés y en francés."
+
+#. French: Confort
+#, fuzzy
+msgctxt "ui/nav/comfort"
+msgid "Comfort"
+msgstr "Lectura cómoda"
+
+#. French: Texte plus grand et contraste renforcé
+#, fuzzy
+msgctxt "ui/nav/comfortOn"
+msgid "Larger text and stronger contrast"
+msgstr "Texto más grande y más contraste"
+
+#. French: Thème
+#, fuzzy
+msgctxt "ui/nav/theme"
+msgid "Theme"
+msgstr "Tema"
+
+#. French: Accueil
+#, fuzzy
+msgctxt "ui/nav/home"
+msgid "Home"
+msgstr "Inicio"
+
+#. French: Rechercher
+#, fuzzy
+msgctxt "ui/nav/search"
+msgid "Search"
+msgstr "Buscar"
+
+#. French: À propos
+#, fuzzy
+msgctxt "ui/footer/about"
+msgid "About"
+msgstr "Acerca de Movepedia"
+
+#. French: Données ouvertes et API
+#, fuzzy
+msgctxt "ui/footer/open"
+msgid "Open data and API"
+msgstr "Datos abiertos y API"
+
+#. French: Donner un avis
+#, fuzzy
+msgctxt "ui/footer/feedback"
+msgid "Give feedback"
+msgstr "Dar su opinión"
+
+#. French: Feuille de route
+#, fuzzy
+msgctxt "ui/footer/roadmap"
+msgid "Roadmap"
+msgstr "Próximos pasos"
+
+#, fuzzy
+msgctxt "ui/footer/assistant"
+msgid "Assistant"
+msgstr "Asistente"
+
+#. French: Compte
+#, fuzzy
+msgctxt "ui/footer/account"
+msgid "Account"
+msgstr "Cuenta"
+
+#. French: Favoris
+#, fuzzy
+msgctxt "ui/footer/favorites"
+msgid "Favourites"
+msgstr "Favoritos"
+
+#. French: Utiliser sans réseau
+#, fuzzy
+msgctxt "ui/footer/offline"
+msgid "Use without a network"
+msgstr "Usar sin conexión"
+
+#. French: Confidentialité
+#, fuzzy
+msgctxt "ui/footer/privacy"
+msgid "Privacy"
+msgstr "Privacidad"
+
+#. French: Mentions légales
+#, fuzzy
+msgctxt "ui/footer/legal"
+msgid "Legal notice"
+msgstr "Aviso legal"
+
+#. French: Licences et crédits
+#, fuzzy
+msgctxt "ui/footer/licences"
+msgid "Licences and credits"
+msgstr "Licencias y créditos"
+
+#. French: Accessibilité
+#, fuzzy
+msgctxt "ui/footer/accessibility"
+msgid "Accessibility"
+msgstr "Accesibilidad"
+
+#. French: Gratuit pour tous. Sans publicité, sans abonnement, sans inscription obligatoire.
+#, fuzzy
+msgctxt "ui/footer/promise"
+msgid "Free for everyone. No ads, no subscription, no sign-up needed."
+msgstr "Gratis para todo el mundo. Sin publicidad, sin suscripción y sin registro obligatorio."
+
+#. French: Movepedia informe et accompagne l'activité physique de personnes qui ne cherchent pas à traiter une maladie, une blessure ou une douleur. Le site ne remplace pas un professionnel de santé.
+#, fuzzy
+msgctxt "ui/footer/use"
+msgid "Movepedia informs and supports the physical activity of people who are not trying to treat an illness, an injury or pain. It does not replace a health professional."
+msgstr "Movepedia informa y acompaña la actividad física de personas que no buscan tratar una enfermedad, una lesión o un dolor. No sustituye a un profesional de la salud."
+
+#. French: Textes et données : CC BY 4.0. Code : MIT.
+#, fuzzy
+msgctxt "ui/footer/words"
+msgid "Texts and data: CC BY 4.0. Code: MIT."
+msgstr "Textos y datos: CC BY 4.0. Código: MIT."
+
+#. French: Voyez comment bouger
+#, fuzzy
+msgctxt "ui/home/title"
+msgid "See how to move"
+msgstr "Vea cómo moverse"
+
+#. French: {n} exercices et tests, dont {seen} en 3D. Tournez autour, ralentissez, voyez quels muscles travaillent et quelles erreurs éviter.
+#, fuzzy
+msgctxt "ui/home/lead"
+msgid "{n} exercises and tests, {seen} of them in 3D. Turn them, slow them down, see which muscles work and which mistakes to avoid."
+msgstr "{n} ejercicios y pruebas, {seen} de ellos en 3D. Gírelos, vaya más despacio, vea qué músculos trabajan y qué errores evitar."
+
+#. French: Quel exercice cherchez-vous ?
+#, fuzzy
+msgctxt "ui/home/search"
+msgid "Which exercise are you looking for?"
+msgstr "¿Qué ejercicio busca?"
+
+#. French: squat, pompe…
+#, fuzzy
+msgctxt "ui/home/placeholder"
+msgid "squat, push-up…"
+msgstr "sentadilla, flexión…"
+
+#. French: Chercher
+#, fuzzy
+msgctxt "ui/home/go"
+msgid "Search"
+msgstr "Buscar"
+
+#. French: Choisir un muscle
+#, fuzzy
+msgctxt "ui/home/muscle"
+msgid "Choose a muscle"
+msgstr "Elija un músculo"
+
+#. French: Partez de la zone du corps que vous voulez faire travailler.
+#, fuzzy
+msgctxt "ui/home/muscleText"
+msgid "Pick the part of the body that you want to move."
+msgstr "Parta de la zona del cuerpo que quiere mover."
+
+#. French: Pour commencer
+#, fuzzy
+msgctxt "ui/home/start"
+msgid "Good places to start"
+msgstr "Para empezar"
+
+#. French: Les mouvements les plus recherchés.
+#, fuzzy
+msgctxt "ui/home/startText"
+msgid "The movements that most people look for."
+msgstr "Los movimientos que más se buscan."
+
+#. French: Voir les {n} exercices
+#, fuzzy
+msgctxt "ui/home/all"
+msgid "See all {n} exercises"
+msgstr "Ver los {n} ejercicios"
+
+#. French: Par discipline
+#, fuzzy
+msgctxt "ui/home/practices"
+msgid "By discipline"
+msgstr "Por disciplina"
+
+#. French: {n}, à compléter
+#, fuzzy
+msgctxt "ui/home/few"
+msgid "{n}, incomplete"
+msgstr "{n}, incompleta"
+
+#. French: Chez soi, sans matériel
+#, fuzzy
+msgctxt "ui/home/home"
+msgid "At home, without equipment"
+msgstr "En casa, sin material"
+
+#. French: Rien à acheter : le sol et le poids du corps.
+#, fuzzy
+msgctxt "ui/home/homeText"
+msgid "Nothing to buy: the floor and your own weight."
+msgstr "Nada que comprar: el suelo y el peso del cuerpo."
+
+#. French: Et aussi
+#, fuzzy
+msgctxt "ui/home/more"
+msgid "And also"
+msgstr "Y también"
+
+#. French: Créer un programme
+#, fuzzy
+msgctxt "ui/home/program"
+msgid "Build a programme"
+msgstr "Crear un programa"
+
+#. French: Indiquez votre temps et votre matériel. Vous obtenez des séances qui expliquent leurs choix.
+#, fuzzy
+msgctxt "ui/home/programText"
+msgid "Say how much time and what equipment you have. You get sessions that explain their choices."
+msgstr "Diga cuánto tiempo y qué material tiene. Recibe sesiones que explican sus elecciones."
+
+#. French: Tenir un carnet
+#, fuzzy
+msgctxt "ui/home/log"
+msgid "Keep a log"
+msgstr "Llevar un diario"
+
+#. French: Notez vos séances. Tout reste sur votre appareil.
+#, fuzzy
+msgctxt "ui/home/logText"
+msgid "Write down your sessions. Everything stays on your device."
+msgstr "Anote sus sesiones. Todo se queda en su dispositivo."
+
+#. French: Utiliser les outils
+#, fuzzy
+msgctxt "ui/home/tools"
+msgid "Use the tools"
+msgstr "Usar las herramientas"
+
+#. French: Minuteur, disques à charger, zones d'effort, besoins en énergie.
+#, fuzzy
+msgctxt "ui/home/toolsText"
+msgid "Timer, weights to load, effort zones, energy needs."
+msgstr "Temporizador, discos que cargar, zonas de esfuerzo, necesidades de energía."
+
+#. French: Lire les guides
+#, fuzzy
+msgctxt "ui/home/guides"
+msgid "Read the guides"
+msgstr "Leer las guías"
+
+#. French: Échauffement, respiration, récupération : des textes courts avec leurs sources.
+#, fuzzy
+msgctxt "ui/home/guidesText"
+msgid "Warm-up, breathing, recovery: short texts with their sources."
+msgstr "Calentamiento, respiración, recuperación: textos cortos con sus fuentes."
+
+#. French: Mettre le mouvement en pause
+#, fuzzy
+msgctxt "ui/home/pause"
+msgid "Pause the movement"
+msgstr "Pausar el movimiento"
+
+#. French: Lancer le mouvement
+#, fuzzy
+msgctxt "ui/home/play"
+msgid "Play the movement"
+msgstr "Reproducir el movimiento"
+
+#. French: Exercices
+#, fuzzy
+msgctxt "ui/list/title"
+msgid "Exercises"
+msgstr "Ejercicios"
+
+#. French: Cherchez par nom, ou combinez les filtres.
+#, fuzzy
+msgctxt "ui/list/lead"
+msgid "Search by name, or combine filters."
+msgstr "Busque por nombre o combine filtros."
+
+#. French: Rechercher
+#, fuzzy
+msgctxt "ui/list/search"
+msgid "Search"
+msgstr "Buscar"
+
+#. French: Nom, muscle, matériel…
+#, fuzzy
+msgctxt "ui/list/placeholder"
+msgid "Name, muscle, equipment…"
+msgstr "Nombre, músculo, material…"
+
+#. French: Filtres
+#, fuzzy
+msgctxt "ui/list/filters"
+msgid "Filters"
+msgstr "Filtros"
+
+#. French: Effacer les filtres
+#, fuzzy
+msgctxt "ui/list/clear"
+msgid "Clear filters"
+msgstr "Quitar los filtros"
+
+#. French: {n} exercice
+#, fuzzy
+msgctxt "ui/list/results/one"
+msgid "{n} exercise"
+msgstr "{n} ejercicio"
+
+#. French: {n} exercices
+#, fuzzy
+msgctxt "ui/list/results/other"
+msgid "{n} exercises"
+msgstr "{n} ejercicios"
+
+#. French: Aucun exercice ne correspond.
+#, fuzzy
+msgctxt "ui/list/none"
+msgid "No exercise matches."
+msgstr "Ningún ejercicio coincide."
+
+#. French: Retirez un filtre, ou essayez un autre mot.
+#, fuzzy
+msgctxt "ui/list/noneHelp"
+msgid "Remove a filter, or try another word."
+msgstr "Quite un filtro o pruebe con otra palabra."
+
+#. French: En voir plus
+#, fuzzy
+msgctxt "ui/list/more"
+msgid "Show more"
+msgstr "Ver más"
+
+#. French: Aller aux résultats
+#, fuzzy
+msgctxt "ui/list/toResults"
+msgid "Go to the results"
+msgstr "Ir a los resultados"
+
+#, fuzzy
+msgctxt "ui/list/muscle"
+msgid "Muscle"
+msgstr "Músculo"
+
+#. French: Matériel dont je dispose
+#, fuzzy
+msgctxt "ui/list/equipment"
+msgid "Equipment I have"
+msgstr "Material que tengo"
+
+#. French: Lieu
+#, fuzzy
+msgctxt "ui/list/place"
+msgid "Place"
+msgstr "Lugar"
+
+#. French: Niveau
+#, fuzzy
+msgctxt "ui/list/level"
+msgid "Level"
+msgstr "Nivel"
+
+#, fuzzy
+msgctxt "ui/list/position"
+msgid "Position"
+msgstr "Posición"
+
+#. French: Objectif
+#, fuzzy
+msgctxt "ui/list/goal"
+msgid "Goal"
+msgstr "Objetivo"
+
+#, fuzzy
+msgctxt "ui/list/practice"
+msgid "Discipline"
+msgstr "Disciplina"
+
+#. French: Mouvement
+#, fuzzy
+msgctxt "ui/list/pattern"
+msgid "Movement"
+msgstr "Movimiento"
+
+#. French: Peu importe
+#, fuzzy
+msgctxt "ui/list/any"
+msgid "Any"
+msgstr "Cualquiera"
+
+#. French: Les filtres demandent JavaScript. Voici la liste complète.
+#, fuzzy
+msgctxt "ui/list/noscript"
+msgid "Filters need JavaScript. Here is the whole list."
+msgstr "Los filtros necesitan JavaScript. Aquí está la lista completa."
+
+#. French: Mes favoris seulement
+#, fuzzy
+msgctxt "ui/list/favorites"
+msgid "My favourites only"
+msgstr "Solo mis favoritos"
+
+#. French: Avec animation 3D seulement
+#, fuzzy
+msgctxt "ui/list/seen"
+msgid "With 3D animation only"
+msgstr "Solo con animación 3D"
+
+#. French: Tous les noms sur une page
+#, fuzzy
+msgctxt "ui/list/everything"
+msgid "All names on one page"
+msgstr "Todos los nombres en una página"
+
+#. French: Voir les {n} exercices en anglais
+#, fuzzy
+msgctxt "ui/list/inEnglish"
+msgid "See all {n} exercises in English"
+msgstr "Ver los {n} ejercicios en inglés"
+
+#. French: Sortes de mouvement
+#, fuzzy
+msgctxt "ui/list/groups"
+msgid "Kinds of movement"
+msgstr "Tipos de movimiento"
+
+#. French: Pas encore d'animation
+#, fuzzy
+msgctxt "ui/list/noPicture"
+msgid "No animation yet"
+msgstr "Aún sin animación"
+
+#. French: Comment faire
+#, fuzzy
+msgctxt "ui/exercise/steps"
+msgid "How to do it"
+msgstr "Cómo se hace"
+
+#. French: Respiration
+#, fuzzy
+msgctxt "ui/exercise/breathing"
+msgid "Breathing"
+msgstr "Respiración"
+
+#. French: Précautions
+#, fuzzy
+msgctxt "ui/exercise/cautions"
+msgid "Take care"
+msgstr "Precauciones"
+
+#. French: Erreurs fréquentes
+#, fuzzy
+msgctxt "ui/exercise/mistakes"
+msgid "Common mistakes"
+msgstr "Errores frecuentes"
+
+#. French: Choisissez-en une pour la voir à côté du bon geste.
+#, fuzzy
+msgctxt "ui/exercise/mistakesText"
+msgid "Choose one to see it next to the good form."
+msgstr "Elija uno para verlo junto a la buena ejecución."
+
+#. French: Bon geste
+#, fuzzy
+msgctxt "ui/exercise/good"
+msgid "Good form"
+msgstr "Buena ejecución"
+
+#. French: Côte à côte
+#, fuzzy
+msgctxt "ui/exercise/compare"
+msgid "Side by side"
+msgstr "Lado a lado"
+
+#. French: Que faire
+#, fuzzy
+msgctxt "ui/exercise/fix"
+msgid "What to do"
+msgstr "Qué hacer"
+
+#, fuzzy
+msgctxt "ui/exercise/muscles"
+msgid "Muscles"
+msgstr "Músculos"
+
+#. French: Muscles principaux
+#, fuzzy
+msgctxt "ui/exercise/primary"
+msgid "Main muscles"
+msgstr "Músculos principales"
+
+#. French: Muscles qui aident
+#, fuzzy
+msgctxt "ui/exercise/secondary"
+msgid "Helping muscles"
+msgstr "Músculos que ayudan"
+
+#. French: Muscles étirés
+#, fuzzy
+msgctxt "ui/exercise/stretched"
+msgid "Stretched muscles"
+msgstr "Músculos estirados"
+
+#. French: Muscles massés
+#, fuzzy
+msgctxt "ui/exercise/massaged"
+msgid "Massaged muscles"
+msgstr "Músculos masajeados"
+
+#. French: Autres muscles concernés
+#, fuzzy
+msgctxt "ui/exercise/involved"
+msgid "Other muscles involved"
+msgstr "Otros músculos implicados"
+
+#. French: Aucun muscle à faire travailler ici : le but est de respirer et de relâcher.
+#, fuzzy
+msgctxt "ui/exercise/rest"
+msgid "No muscle to train here: the aim is to breathe and to let go."
+msgstr "Aquí no hay ningún músculo que entrenar: se trata de respirar y de soltar."
+
+#. French: Estimation d'après le mouvement, non mesurée sur des personnes.
+#, fuzzy
+msgctxt "ui/exercise/estimate"
+msgid "Estimated from the movement, not measured on people."
+msgstr "Estimados a partir del movimiento, no medidos en personas."
+
+#. French: En bref
+#, fuzzy
+msgctxt "ui/exercise/facts"
+msgid "In short"
+msgstr "En resumen"
+
+#. French: Niveau
+#, fuzzy
+msgctxt "ui/exercise/level"
+msgid "Level"
+msgstr "Nivel"
+
+#. French: Matériel
+#, fuzzy
+msgctxt "ui/exercise/equipment"
+msgid "Equipment"
+msgstr "Material"
+
+#, fuzzy
+msgctxt "ui/exercise/position"
+msgid "Position"
+msgstr "Posición"
+
+#. French: Objectifs
+#, fuzzy
+msgctxt "ui/exercise/goals"
+msgid "Goals"
+msgstr "Objetivos"
+
+#, fuzzy
+msgctxt "ui/exercise/practices"
+msgid "Discipline"
+msgstr "Disciplina"
+
+#. French: Mouvement
+#, fuzzy
+msgctxt "ui/exercise/pattern"
+msgid "Movement"
+msgstr "Movimiento"
+
+#. French: Autres noms
+#, fuzzy
+msgctxt "ui/exercise/other"
+msgid "Other names"
+msgstr "Otros nombres"
+
+#. French: Angles des articulations dans l'animation
+#, fuzzy
+msgctxt "ui/exercise/angles"
+msgid "Joint angles in the animation"
+msgstr "Ángulos de las articulaciones en la animación"
+
+#. French: Angles parcourus par l'animation, arrondis à 5°. Ce n'est pas un objectif à atteindre.
+#, fuzzy
+msgctxt "ui/exercise/anglesText"
+msgid "Angles that the animation goes through, rounded to 5°. They are not a target."
+msgstr "Ángulos por los que pasa la animación, redondeados a 5°. No son un objetivo."
+
+#. French: Articulation
+#, fuzzy
+msgctxt "ui/exercise/joint"
+msgid "Joint"
+msgstr "Articulación"
+
+#. French: De
+#, fuzzy
+msgctxt "ui/exercise/from"
+msgid "From"
+msgstr "De"
+
+#. French: À
+#, fuzzy
+msgctxt "ui/exercise/to"
+msgid "To"
+msgstr "A"
+
+#. French: Plus facile
+#, fuzzy
+msgctxt "ui/exercise/easier"
+msgid "Easier"
+msgstr "Más fácil"
+
+#. French: Plus difficile
+#, fuzzy
+msgctxt "ui/exercise/harder"
+msgid "Harder"
+msgstr "Más difícil"
+
+#. French: Voir les {n} autres
+#, fuzzy
+msgctxt "ui/exercise/others"
+msgid "See the {n} others"
+msgstr "Ver los otros {n}"
+
+#. French: À la place de cet exercice
+#, fuzzy
+msgctxt "ui/exercise/alternatives"
+msgid "Instead of this exercise"
+msgstr "En lugar de este ejercicio"
+
+#. French: Références scientifiques
+#, fuzzy
+msgctxt "ui/exercise/evidence"
+msgid "Scientific references"
+msgstr "Referencias científicas"
+
+#. French: Aucune référence scientifique n'a encore été vérifiée pour cette fiche.
+#, fuzzy
+msgctxt "ui/exercise/noEvidence"
+msgid "No scientific reference has been checked for this page yet."
+msgstr "Todavía no se ha comprobado ninguna referencia científica para esta página."
+
+#. French: D'où vient cette fiche
+#, fuzzy
+msgctxt "ui/exercise/sources"
+msgid "Where this page comes from"
+msgstr "De dónde viene esta página"
+
+#. French: Pas encore relue
+#, fuzzy
+msgctxt "ui/exercise/unreviewed"
+msgid "Not reviewed yet"
+msgstr "Aún sin revisar"
+
+#. French: Écrite avec l'aide d'une IA. Aucune personne n'a encore relu cette fiche.
+#, fuzzy
+msgctxt "ui/exercise/unreviewedText"
+msgid "Written with the help of an AI. No person has reviewed this page yet."
+msgstr "Escrita con ayuda de una IA. Ninguna persona ha revisado todavía esta página."
+
+#. French: Relue par {by} le {on}
+#, fuzzy
+msgctxt "ui/exercise/peer"
+msgid "Reviewed by {by} on {on}"
+msgstr "Revisada por {by} el {on}"
+
+#. French: Validée par {by}, {profession}, le {on}
+#, fuzzy
+msgctxt "ui/exercise/professional"
+msgid "Approved by {by}, {profession}, on {on}"
+msgstr "Aprobada por {by}, {profession}, el {on}"
+
+#. French: Signaler une erreur ou un danger
+#, fuzzy
+msgctxt "ui/exercise/report"
+msgid "Report a mistake or a danger"
+msgstr "Avisar de un error o de un peligro"
+
+#. French: Un danger a été signalé sur cette fiche. Nous l'examinons.
+#, fuzzy
+msgctxt "ui/exercise/alert"
+msgid "A danger was reported on this page. We are looking into it."
+msgstr "Alguien ha avisado de un peligro en esta página. Lo estamos examinando."
+
+#. French: Ajouter à un programme
+#, fuzzy
+msgctxt "ui/exercise/add"
+msgid "Add to a programme"
+msgstr "Añadir a un programa"
+
+#. French: Ajouter aux favoris
+#, fuzzy
+msgctxt "ui/exercise/favorite"
+msgid "Add to favourites"
+msgstr "Añadir a favoritos"
+
+#. French: Retirer des favoris
+#, fuzzy
+msgctxt "ui/exercise/favoriteOff"
+msgid "Remove from favourites"
+msgstr "Quitar de favoritos"
+
+#. French: Partager
+#, fuzzy
+msgctxt "ui/exercise/share"
+msgid "Share"
+msgstr "Compartir"
+
+#. French: Lien copié
+#, fuzzy
+msgctxt "ui/exercise/copied"
+msgid "Link copied"
+msgstr "Enlace copiado"
+
+#. French: Écouter
+#, fuzzy
+msgctxt "ui/exercise/listen"
+msgid "Listen"
+msgstr "Escuchar"
+
+#. French: Arrêter
+#, fuzzy
+msgctxt "ui/exercise/stopListening"
+msgid "Stop"
+msgstr "Parar"
+
+#. French: Un côté à la fois
+#, fuzzy
+msgctxt "ui/exercise/oneSided"
+msgid "One side at a time"
+msgstr "Un lado cada vez"
+
+#, fuzzy
+msgctxt "ui/exercise/animation"
+msgid "Animation"
+msgstr "Animación"
+
+#. French: Données de cette fiche (JSON)
+#, fuzzy
+msgctxt "ui/exercise/data"
+msgid "Data of this page (JSON)"
+msgstr "Datos de esta página (JSON)"
+
+#. French: Télécharger
+#, fuzzy
+msgctxt "ui/exercise/download"
+msgid "Download"
+msgstr "Descargar"
+
+#. French: Enregistré
+#, fuzzy
+msgctxt "ui/exercise/saved"
+msgid "Saved"
+msgstr "Guardado"
+
+#. French: Cet exercice n'a pas encore d'animation.
+#, fuzzy
+msgctxt "ui/exercise/noAnimation"
+msgid "This exercise has no animation yet."
+msgstr "Este ejercicio aún no tiene animación."
+
+#. French: Voulez-vous en créer une ? Un mouvement s'écrit sous forme de texte.
+#, fuzzy
+msgctxt "ui/exercise/noAnimationText"
+msgid "Would you like to make one? A movement is written as text."
+msgstr "¿Le gustaría hacer una? Un movimiento se escribe como un texto."
+
+#. French: Identifiant
+#, fuzzy
+msgctxt "ui/exercise/id"
+msgid "Identifier"
+msgstr "Identificador"
+
+#. French: Animation 3D : {name}
+#, fuzzy
+msgctxt "ui/player/label"
+msgid "3D animation: {name}"
+msgstr "Animación 3D: {name}"
+
+#. French: Lecture
+#, fuzzy
+msgctxt "ui/player/play"
+msgid "Play"
+msgstr "Reproducir"
+
+#, fuzzy
+msgctxt "ui/player/pause"
+msgid "Pause"
+msgstr "Pausa"
+
+#. French: Vitesse
+#, fuzzy
+msgctxt "ui/player/slower"
+msgid "Speed"
+msgstr "Velocidad"
+
+#. French: Image précédente
+#, fuzzy
+msgctxt "ui/player/back"
+msgid "Previous picture"
+msgstr "Imagen anterior"
+
+#. French: Image suivante
+#, fuzzy
+msgctxt "ui/player/next"
+msgid "Next picture"
+msgstr "Imagen siguiente"
+
+#. French: Position dans le mouvement
+#, fuzzy
+msgctxt "ui/player/time"
+msgid "Place in the movement"
+msgstr "Momento del movimiento"
+
+#. French: Face
+#, fuzzy
+msgctxt "ui/player/front"
+msgid "Front"
+msgstr "De frente"
+
+#. French: Profil
+#, fuzzy
+msgctxt "ui/player/side"
+msgid "Side"
+msgstr "De perfil"
+
+#. French: Dos
+#, fuzzy
+msgctxt "ui/player/behind"
+msgid "Back"
+msgstr "De espaldas"
+
+#. French: Meilleure vue
+#, fuzzy
+msgctxt "ui/player/best"
+msgid "Best view"
+msgstr "Mejor vista"
+
+#. French: Rapprocher
+#, fuzzy
+msgctxt "ui/player/zoomIn"
+msgid "Zoom in"
+msgstr "Acercar"
+
+#. French: Éloigner
+#, fuzzy
+msgctxt "ui/player/zoomOut"
+msgid "Zoom out"
+msgstr "Alejar"
+
+#. French: Voir les muscles profonds
+#, fuzzy
+msgctxt "ui/player/deep"
+msgid "See deep muscles"
+msgstr "Ver los músculos profundos"
+
+#. French: Corps
+#, fuzzy
+msgctxt "ui/player/body"
+msgid "Body"
+msgstr "Cuerpo"
+
+#. French: Femme
+#, fuzzy
+msgctxt "ui/player/bodies/female"
+msgid "Female"
+msgstr "Mujer"
+
+#. French: Homme
+#, fuzzy
+msgctxt "ui/player/bodies/male"
+msgid "Male"
+msgstr "Hombre"
+
+#. French: Femme, corps plus rond
+#, fuzzy
+msgctxt "ui/player/bodies/female-large"
+msgid "Female, larger body"
+msgstr "Mujer, cuerpo más grande"
+
+#. French: Homme, corps plus rond
+#, fuzzy
+msgctxt "ui/player/bodies/male-large"
+msgid "Male, larger body"
+msgstr "Hombre, cuerpo más grande"
+
+#. French: Femme âgée
+#, fuzzy
+msgctxt "ui/player/bodies/female-old"
+msgid "Female, older body"
+msgstr "Mujer mayor"
+
+#. French: Homme âgé
+#, fuzzy
+msgctxt "ui/player/bodies/male-old"
+msgid "Male, older body"
+msgstr "Hombre mayor"
+
+#. French: Cette silhouette change l'image, pas l'exercice : rien ici n'a été adapté ni relu pour une personne en particulier.
+#, fuzzy
+msgctxt "ui/player/shapeNote"
+msgid "This body changes the picture, not the exercise: nothing here was adapted or reviewed for a particular person."
+msgstr "Este cuerpo cambia la imagen, no el ejercicio: nada aquí se ha adaptado ni revisado para una persona en particular."
+
+#. French: Chargement de la figure 3D…
+#, fuzzy
+msgctxt "ui/player/loading"
+msgid "Loading the 3D figure…"
+msgstr "Cargando la figura en 3D…"
+
+#. French: Afficher en 3D
+#, fuzzy
+msgctxt "ui/player/start"
+msgid "Show in 3D"
+msgstr "Ver en 3D"
+
+#. French: La figure 3D n'a pas pu être chargée.
+#, fuzzy
+msgctxt "ui/player/failed"
+msgid "The 3D figure could not be loaded."
+msgstr "No se ha podido cargar la figura en 3D."
+
+#. French: Réessayer
+#, fuzzy
+msgctxt "ui/player/retry"
+msgid "Try again"
+msgstr "Volver a intentarlo"
+
+#. French: Votre navigateur ne peut pas afficher la 3D. Voici trois moments du mouvement.
+#, fuzzy
+msgctxt "ui/player/unsupported"
+msgid "Your browser cannot show 3D. Here are three moments of the movement."
+msgstr "Su navegador no puede mostrar 3D. Aquí tiene tres momentos del movimiento."
+
+#. French: Glissez pour tourner. Cliquez sur un muscle pour connaître son nom.
+#, fuzzy
+msgctxt "ui/player/help"
+msgid "Drag to turn. Click a muscle to know its name."
+msgstr "Arrastre para girar. Haga clic en un músculo para saber su nombre."
+
+#. French: Clavier : flèches pour tourner, + et − pour zoomer, espace pour la pause, virgule et point pour avancer image par image.
+#, fuzzy
+msgctxt "ui/player/keys"
+msgid "Keyboard: arrows turn, + and − zoom, space pauses, comma and full stop move picture by picture."
+msgstr "Teclado: las flechas giran, + y − acercan y alejan, la barra espaciadora pausa, la coma y el punto pasan imagen a imagen."
+
+#. French: Vue
+#, fuzzy
+msgctxt "ui/player/view"
+msgid "View"
+msgstr "Vista"
+
+#. French: Voir ses exercices
+#, fuzzy
+msgctxt "ui/player/see"
+msgid "See its exercises"
+msgstr "Ver sus ejercicios"
+
+#. French: Erreur
+#, fuzzy
+msgctxt "ui/player/wrong"
+msgid "Mistake"
+msgstr "Error"
+
+#. French: Fermer
+#, fuzzy
+msgctxt "ui/player/close"
+msgid "Close"
+msgstr "Cerrar"
+
+#. French: Enregistrer un fichier
+#, fuzzy
+msgctxt "ui/player/export"
+msgid "Save as a file"
+msgstr "Guardar como archivo"
+
+#. French: Plein écran
+#, fuzzy
+msgctxt "ui/player/full"
+msgid "Full screen"
+msgstr "Pantalla completa"
+
+#, fuzzy
+msgctxt "ui/muscles/title"
+msgid "Muscles"
+msgstr "Músculos"
+
+#. French: Tournez le corps et cliquez sur un muscle, ou choisissez-le dans la liste.
+#, fuzzy
+msgctxt "ui/muscles/lead"
+msgid "Turn the body and click a muscle, or choose it in the list."
+msgstr "Gire el cuerpo y haga clic en un músculo, o elíjalo en la lista."
+
+#. French: À quoi il sert
+#, fuzzy
+msgctxt "ui/muscles/role"
+msgid "What it does"
+msgstr "Para qué sirve"
+
+#. French: Au quotidien
+#, fuzzy
+msgctxt "ui/muscles/daily"
+msgid "In everyday life"
+msgstr "En la vida diaria"
+
+#. French: Exercices qui le font le plus travailler
+#, fuzzy
+msgctxt "ui/muscles/exercises"
+msgid "Exercises that work it most"
+msgstr "Ejercicios que más lo trabajan"
+
+#. French: Il aide aussi dans
+#, fuzzy
+msgctxt "ui/muscles/also"
+msgid "It also helps in"
+msgstr "También ayuda en"
+
+#. French: Tout voir
+#, fuzzy
+msgctxt "ui/muscles/all"
+msgid "See all"
+msgstr "Ver todos"
+
+#. French: Parties
+#, fuzzy
+msgctxt "ui/muscles/parts"
+msgid "Parts"
+msgstr "Partes"
+
+#. French: Où il se trouve
+#, fuzzy
+msgctxt "ui/muscles/where"
+msgid "Where it is"
+msgstr "Dónde está"
+
+#. French: Corps à cliquer
+#, fuzzy
+msgctxt "ui/muscles/map"
+msgid "Body to click"
+msgstr "Cuerpo en el que hacer clic"
+
+#. French: Étirements et mobilité
+#, fuzzy
+msgctxt "ui/muscles/stretch"
+msgid "Stretches and mobility"
+msgstr "Estiramientos y movilidad"
+
+#. French: Muscle choisi
+#, fuzzy
+msgctxt "ui/muscles/chosen"
+msgid "Chosen muscle"
+msgstr "Músculo elegido"
+
+#. French: Cliquez sur un muscle du corps.
+#, fuzzy
+msgctxt "ui/muscles/none"
+msgid "Click a muscle on the body."
+msgstr "Haga clic en un músculo del cuerpo."
+
+#. French: Tous les muscles
+#, fuzzy
+msgctxt "ui/muscles/back"
+msgid "All muscles"
+msgstr "Todos los músculos"
+
+#. French: {n} exercices
+#, fuzzy
+msgctxt "ui/muscles/count"
+msgid "{n} exercises"
+msgstr "{n} ejercicios"
+
+#. French: La liste n'a pas pu être chargée. Vérifiez votre connexion, puis rechargez la page.
+#, fuzzy
+msgctxt "ui/common/offline"
+msgid "The list could not be loaded. Check your connection, then load the page again."
+msgstr "No se ha podido cargar la lista. Compruebe su conexión y vuelva a cargar la página."
+
+#. French: Enregistrer
+#, fuzzy
+msgctxt "ui/common/save"
+msgid "Save"
+msgstr "Guardar"
+
+#. French: Annuler
+#, fuzzy
+msgctxt "ui/common/cancel"
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. French: Retirer
+#, fuzzy
+msgctxt "ui/common/remove"
+msgid "Remove"
+msgstr "Quitar"
+
+#. French: Modifier
+#, fuzzy
+msgctxt "ui/common/edit"
+msgid "Edit"
+msgstr "Modificar"
+
+#. French: Terminé
+#, fuzzy
+msgctxt "ui/common/done"
+msgid "Done"
+msgstr "Hecho"
+
+#. French: Fermer
+#, fuzzy
+msgctxt "ui/common/close"
+msgid "Close"
+msgstr "Cerrar"
+
+#. French: Chargement…
+#, fuzzy
+msgctxt "ui/common/loading"
+msgid "Loading…"
+msgstr "Cargando…"
+
+#. French: Un problème est survenu. Réessayez.
+#, fuzzy
+msgctxt "ui/common/error"
+msgid "Something went wrong. Try again."
+msgstr "Algo ha fallado. Vuelva a intentarlo."
+
+#. French: deuxième version, modifiée le {d}
+#, fuzzy
+msgctxt "ui/common/second"
+msgid "second version, changed on {d}"
+msgstr "segunda versión, modificada el {d}"
+
+#. French: Imprimer
+#, fuzzy
+msgctxt "ui/common/print"
+msgid "Print"
+msgstr "Imprimir"
+
+#. French: secondes
+#, fuzzy
+msgctxt "ui/common/seconds"
+msgid "seconds"
+msgstr "segundos"
+
+#, fuzzy
+msgctxt "ui/common/minutes"
+msgid "minutes"
+msgstr "minutos"
+
+#. French: rép.
+#, fuzzy
+msgctxt "ui/common/reps"
+msgid "reps"
+msgstr "repeticiones"
+
+#. French: fois
+#, fuzzy
+msgctxt "ui/common/times"
+msgid "times"
+msgstr "veces"

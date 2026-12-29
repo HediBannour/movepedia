@@ -1,0 +1,63 @@
+id: mv-0669
+slug: ski-ergometer
+name: {en: Ski Ergometer, fr: Ergomètre de ski}
+aliases:
+  en: [Ski Erg, SkiErg, Nordic Ski Machine]
+  fr: []
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: []
+equipment: [ski_erg]
+muscles:
+  - {id: lats, role: primary}
+  - {id: triceps, role: primary}
+  - {id: core, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall and hold the handles above your head.
+    - "Pull down with your whole body: belly, hips, then arms."
+    - Finish with your hands by your thighs, knees soft.
+    - Rise up tall and repeat.
+  fr:
+    - Debout, tenez les poignées au-dessus de la tête.
+    - "Tirez vers le bas avec tout le corps : ventre, hanches, puis bras."
+    - Finissez mains près des cuisses, genoux souples.
+    - Redressez-vous et recommencez.
+breathing: rhythm
+cautions: [cardio, back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: ski-ergometer
+  seconds: 1.7
+  angles:
+    knee: [5, 50]
+    hip: [0, 85]
+    ankle: [0, 15]
+    shoulder: [40, 150]
+    elbow: [70, 110]
+    spine: [0, 15]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

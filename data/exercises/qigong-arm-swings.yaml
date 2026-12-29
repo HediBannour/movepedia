@@ -1,0 +1,56 @@
+id: mv-1349
+slug: qigong-arm-swings
+name: {en: Qigong Arm Swings, fr: Balancement des bras (qigong)}
+aliases:
+  en: [Ping Shuai Gong, Shuai Shou, Swinging Hands Qigong]
+  fr: [Ping shuai gong]
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [mobility, recovery, warmup]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet shoulder-width apart and lift both arms forward to shoulder height.
+    - Let them swing down and back, without effort.
+    - Let them come forward again by themselves and bend your knees a little with the rhythm.
+    - Keep your trunk still and your breathing free.
+  fr:
+    - Debout, pieds à largeur d'épaules, levez les deux bras devant vous à hauteur d'épaules.
+    - Laissez-les redescendre et partir en arrière, sans effort.
+    - Laissez-les revenir seuls vers l'avant et pliez un peu les genoux avec le rythme.
+    - Gardez le buste immobile et respirez librement.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: torso-turns-as-well, form: arch}
+  - {id: swing-is-forced, form: tempo}
+easier: []
+harder: []
+animation:
+  file: qigong-arm-swings
+  seconds: 2.2
+  angles:
+    knee: [15, 35]
+    shoulder: [10, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

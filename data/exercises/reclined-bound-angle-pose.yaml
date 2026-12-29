@@ -1,0 +1,53 @@
+id: mv-0728
+slug: reclined-bound-angle-pose
+name: {en: Reclined Bound Angle Pose, fr: Papillon allongé}
+aliases:
+  en: [Supta Baddha Konasana, Reclining Butterfly]
+  fr: [Supta Baddha Konasana]
+pattern: stretch
+position: supine
+level: beginner
+goals: [recovery, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back and bring the soles of your feet together.
+    - Let your knees open to the sides; put cushions under them if you like.
+    - Rest your arms beside you.
+    - Breathe slowly and let your hips relax.
+  fr:
+    - Allongez-vous sur le dos, plantes des pieds jointes.
+    - Laissez les genoux s'ouvrir sur les côtés ; glissez des coussins dessous si vous voulez.
+    - Posez les bras à côté de vous.
+    - Respirez lentement et relâchez les hanches.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: not-far-enough-hips, form: half}
+easier: []
+harder: [bound-angle-pose]
+animation:
+  file: reclined-bound-angle-pose
+  seconds: 6.4
+  angles:
+    hip: [15, 70]
+    hip_side: [10, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,62 @@
+id: mv-1530
+slug: dumbbell-hang-snatch
+name: {en: Dumbbell Hang Snatch, fr: Arraché départ haut avec haltère}
+aliases:
+  en: [DB Hang Snatch, One-Arm Dumbbell Hang Snatch]
+  fr: [Hang snatch avec haltère]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with one dumbbell in front of your thighs, then lower it to your knees with a flat back.
+    - Stand up fast and keep the weight close to your body.
+    - Pull your elbow high and punch your hand up.
+    - Catch the weight overhead with a straight arm, then lower it. Change arms after your set.
+  fr:
+    - Debout, un haltère devant les cuisses, descendez-le jusqu'aux genoux, dos plat.
+    - Redressez-vous vite en gardant la charge près du corps.
+    - Montez le coude et poussez la main vers le haut.
+    - Réceptionnez la charge au-dessus de la tête, bras tendu, puis redescendez-la. Changez de bras après la série.
+breathing: brace
+cautions: [technique, overhead]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: []
+harder: []
+animation:
+  file: dumbbell-hang-snatch
+  seconds: 3.3
+  angles:
+    knee: [5, 55]
+    hip: [-5, 75]
+    ankle: [-20, 25]
+    shoulder: [20, 170]
+    elbow: [20, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

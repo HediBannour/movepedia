@@ -1,0 +1,53 @@
+id: mv-0845
+slug: dead-bug-heel-taps
+name: {en: Dead Bug Heel Taps, fr: "Insecte mort, talon au sol"}
+aliases:
+  en: [Heel Taps, Toe Taps, Tabletop Taps]
+  fr: [Dead bug talon au sol]
+pattern: trunk_stability
+position: supine
+level: beginner
+goals: [posture, strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees above your hips and your arms towards the ceiling.
+    - Press your lower back gently into the mat.
+    - Lower one heel to the floor, knee still bent.
+    - Bring it back and change legs.
+  fr:
+    - Sur le dos, genoux au-dessus des hanches, bras vers le plafond.
+    - Appuyez doucement le bas du dos dans le tapis.
+    - Descendez un talon jusqu'au sol, genou toujours plié.
+    - Ramenez-le et changez de jambe.
+breathing: lift
+cautions: [lowback]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [dead-bug]
+animation:
+  file: dead-bug-heel-taps
+  seconds: 4.4
+  angles:
+    hip: [50, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

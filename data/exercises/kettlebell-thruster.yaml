@@ -1,0 +1,63 @@
+id: mv-0022
+slug: kettlebell-thruster
+name: {en: Kettlebell Thruster, fr: Thruster avec kettlebells}
+aliases:
+  en: [KB Thruster, Double Kettlebell Thruster, Kettlebell Squat to Press]
+  fr: [Squat et développé]
+pattern: squat
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet shoulder-width apart. Hold a kettlebell in each hand at shoulder height, resting on your forearms.
+    - Squat down with your chest up.
+    - Stand up fast and use that speed to push the weight overhead.
+    - Lock your arms above your head, then bring the weight back to your shoulders as you go down.
+  fr:
+    - Debout, pieds à largeur d'épaules. Tenez un kettlebell dans chaque main à hauteur d'épaules, posé sur l'avant-bras.
+    - Descendez en squat, buste droit.
+    - Relevez-vous vite et servez-vous de cet élan pour pousser la charge au-dessus de la tête.
+    - Tendez les bras en haut, puis ramenez la charge aux épaules en redescendant.
+breathing: lower
+cautions: [overhead, squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: squat-is-too-shallow, form: half}
+easier: []
+harder: [dumbbell-thruster]
+animation:
+  file: kettlebell-thruster
+  seconds: 4
+  angles:
+    knee: [5, 120]
+    hip: [-5, 95]
+    hip_side: [5, 20]
+    ankle: [0, 40]
+    shoulder: [30, 175]
+    elbow: [5, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

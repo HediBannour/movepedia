@@ -1,0 +1,66 @@
+id: mv-1404
+slug: overhand-ball-throw
+name: {en: Overhand Ball Throw, fr: Lancer de balle par-dessus l'épaule}
+aliases:
+  en: [Overhand Throw, Baseball Throw, Baseball Pitch]
+  fr: [Lancer de baseball, Lancer à bras cassé]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: lats, role: primary}
+  - {id: core, role: primary}
+  - {id: obliques, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand side-on to the target with the ball in your back hand.
+    - Take a long step forward with the front foot while your throwing arm goes back, elbow at shoulder height.
+    - Turn your hips, then your chest, and let your arm follow like a whip.
+    - Let go of the ball in front of you and let your arm come down across your body.
+  fr:
+    - De profil par rapport à la cible, balle dans la main arrière.
+    - Faites un grand pas du pied avant pendant que le bras qui lance part en arrière, coude à hauteur d'épaule.
+    - Tournez les hanches, puis le buste, et laissez le bras suivre comme un fouet.
+    - Lâchez la balle devant vous et laissez le bras redescendre en travers du corps.
+breathing: sharp
+cautions: [gesture, space]
+mistakes:
+  - {id: elbow-drops-below-the-shoulder, form: elbow}
+  - {id: step-is-too-short, form: short}
+  - {id: only-the-arm-works, form: arm}
+easier: []
+harder: []
+animation:
+  file: overhand-ball-throw
+  seconds: 3.6
+  angles:
+    knee: [25, 105]
+    hip: [-5, 85]
+    hip_side: [0, 85]
+    ankle: [-35, 35]
+    shoulder: [20, 115]
+    elbow: [5, 110]
+    spine: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

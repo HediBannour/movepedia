@@ -1,0 +1,60 @@
+id: mv-0575
+slug: suspension-assisted-single-leg-hinge
+name: {en: Suspension-Assisted Single-Leg Hinge, fr: Flexion de hanche sur une jambe aux sangles}
+aliases:
+  en: [Suspension Strap Single-Leg RDL, Suspension Assisted Single-Leg Deadlift, Suspended Assisted Single-Leg Hinge]
+  fr: []
+pattern: hinge
+position: standing
+level: beginner
+goals: [strength, mobility]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold the handles in front of you with straight arms. Stand on one leg and let the other one rise behind you.
+    - Push your hips back and lean forward with a flat back.
+    - Stop when the back of your thighs stretches.
+    - Push your hips forward to stand up.
+  fr:
+    - Tenez les poignées devant vous, bras tendus. Sur une jambe, laissez l'autre monter derrière vous.
+    - Reculez les hanches et penchez-vous, dos plat.
+    - Arrêtez-vous quand l'arrière des cuisses s'étire.
+    - Poussez les hanches vers l'avant pour vous redresser.
+breathing: lower
+cautions: [strap]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+easier: []
+harder: [single-legged-romanian-deadlifts]
+animation:
+  file: suspension-assisted-single-leg-hinge
+  seconds: 3.4
+  angles:
+    knee: [10, 85]
+    hip: [-10, 100]
+    ankle: [-15, 5]
+    shoulder: [40, 145]
+    elbow: [15, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

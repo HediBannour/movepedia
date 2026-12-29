@@ -1,0 +1,71 @@
+id: mv-0002
+slug: barbell-squat
+name: {en: Barbell Squat, fr: Squat à la barre}
+aliases:
+  en: [Back Squat, BB Squat, Barbell Back Squat]
+  fr: [Squat barre, Back squat, Squat arrière]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, muscle, daily]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet about shoulder-width apart, toes turned out a little. Rest the barbell on your upper back, hands just outside your shoulders.
+    - Bend your hips and knees together and sit down between your heels, chest up.
+    - Go as low as you can with a flat back and your heels down.
+    - Push the floor away and stand up tall.
+  fr:
+    - Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules.
+    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+    - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
+    - Poussez dans le sol et redressez-vous complètement.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: squat-is-too-shallow, form: half}
+easier: [kettlebell-goblet-squat, barbell-box-squats, dumbbell-squat, smith-machine-squat]
+harder: [pause-squat, barbell-banded-back-squat, zercher-squat, safety-bar-squat, one-and-a-quarter-squat]
+animation:
+  file: barbell-squat
+  seconds: 4
+  angles:
+    knee: [5, 115]
+    hip: [-5, 115]
+    hip_side: [5, 20]
+    ankle: [10, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1007/s00421-019-04181-y
+    authors: Kubo et al.
+    title: Effects of squat training with different depths on lower limb muscle volumes
+    year: 2019
+    read: abstract
+    claim:
+      en: In 17 men who trained for ten weeks, going all the way down made the glutes and the inner thighs grow more than stopping halfway.
+      fr: Chez 17 hommes entraînés dix semaines, descendre jusqu'en bas a fait grossir les fessiers et l'intérieur des cuisses plus que s'arrêter à mi-chemin.
+    passage: relative increases in adductor (p = 0.026) and gluteus maximus (p = 0.008) muscle volumes were significantly greater in FST than in HST
+    level: trial
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

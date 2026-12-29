@@ -1,0 +1,58 @@
+id: mv-1966
+slug: kneeling-single-arm-high-pulley-row
+name: {en: Kneeling Single-Arm High Pulley Row, fr: "Tirage haut à la poulie à genoux, un bras"}
+aliases:
+  en: [Single-Arm Kneeling High Cable Row, One-Arm High-Pulley Row]
+  fr: []
+pattern: horizontal_pull
+position: kneeling
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [cable, mat]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel facing a high pulley and hold the handle in one hand.
+    - Start with a straight arm, your trunk tight.
+    - Pull your elbow down and back to your side without turning your trunk.
+    - Return slowly without letting your shoulder rise. Change arms after your set.
+  fr:
+    - À genoux face à une poulie haute, tenez la poignée dans une main.
+    - Partez bras tendu, ventre serré.
+    - Tirez le coude vers le bas et l'arrière, contre le côté, sans tourner le buste.
+    - Revenez lentement sans laisser monter l'épaule. Changez de bras après la série.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: torso-turns-as-well, form: twist}
+  - {id: elbow-stops-too-early, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: kneeling-single-arm-high-pulley-row
+  seconds: 3.2
+  angles:
+    shoulder: [20, 130]
+    elbow: [20, 150]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

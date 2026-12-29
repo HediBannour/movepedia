@@ -1,0 +1,56 @@
+id: mv-1317
+slug: elbow-circles
+name: {en: Elbow Circles, fr: Cercles des coudes}
+aliases:
+  en: [Hands-on-Shoulders Circles, Fingertip Shoulder Circles]
+  fr: [Cercles d'épaules mains aux épaules]
+pattern: mobility
+position: standing
+level: beginner
+goals: [warmup, mobility, posture]
+practices: []
+equipment: [none]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Put your fingertips on your shoulders and open your elbows to the sides.
+    - Draw large circles with your elbows.
+    - Let your shoulder blades move, but keep your shoulders away from your ears.
+    - Change direction after a few circles.
+  fr:
+    - Posez le bout des doigts sur les épaules et ouvrez les coudes sur les côtés.
+    - Tracez de grands cercles avec les coudes.
+    - Laissez bouger les omoplates, mais gardez les épaules loin des oreilles.
+    - Changez de sens après quelques cercles.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: circles-are-too-small, form: small}
+  - {id: lower-back-arches, form: arch}
+easier: []
+harder: []
+animation:
+  file: elbow-circles
+  seconds: 2.4
+  angles:
+    shoulder: [65, 120]
+    elbow: [130, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

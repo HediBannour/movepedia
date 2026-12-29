@@ -1,0 +1,58 @@
+id: mv-0337
+slug: band-shoulder-dislocates
+name: {en: Band Shoulder Dislocates, fr: Passage de l'élastique au-dessus de la tête}
+aliases:
+  en: [Band Shoulder Dislocations, Band Pass-Throughs, Resistance Band Dislocate]
+  fr: [Mobilité d'épaules]
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, warmup]
+practices: []
+equipment: [band]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall and hold the band with a very wide grip in front of you.
+    - Keep your arms straight and lift them over your head.
+    - Continue behind you as far as is comfortable.
+    - Return the same way. Widen your grip if it pinches.
+  fr:
+    - Debout, tenez l'élastique devant vous avec une prise très large.
+    - Bras tendus, passez-les au-dessus de la tête.
+    - Continuez derrière vous autant que c'est confortable.
+    - Revenez par le même chemin. Écartez les mains si ça coince.
+breathing: calm
+cautions: [shoulder, band]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: head-drops-forward, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [broomstick-pass-throughs]
+harder: []
+animation:
+  file: band-shoulder-dislocates
+  seconds: 5
+  angles:
+    shoulder: [25, 150]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,53 @@
+id: mv-1845
+slug: incline-cable-fly
+name: {en: Incline Cable Fly, fr: Écarté incliné aux poulies}
+aliases:
+  en: [Incline Bench Cable Fly, Incline Cable Chest Fly]
+  fr: []
+pattern: chest_fly
+position: supine
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [cable, incline_bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set a bench at about 30 degrees between two low pulleys. Lie back with your feet flat and hold one handle in each hand.
+    - Bend your elbows a little and keep that bend.
+    - Open your arms in a wide arc until you feel your chest stretch.
+    - Bring your hands together above your upper chest in the same arc.
+  fr:
+    - Placez un banc à environ 30 degrés entre deux poulies basses. Allongez-vous, pieds à plat, une poignée dans chaque main.
+    - Pliez légèrement les coudes et gardez cet angle.
+    - Ouvrez les bras en un grand arc jusqu'à sentir la poitrine s'étirer.
+    - Ramenez les mains au-dessus du haut de la poitrine par le même arc.
+breathing: lower
+cautions: [shoulder]
+mistakes:
+  - {id: elbows-bend-into-a-press, form: bent}
+  - {id: arms-go-too-low, form: far}
+easier: []
+harder: []
+animation:
+  file: incline-cable-fly
+  seconds: 3.8
+  angles:
+    elbow: [15, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

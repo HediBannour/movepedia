@@ -1,0 +1,61 @@
+id: mv-0117
+slug: kettlebell-spinal-jefferson-curl
+name: {en: Kettlebell Spinal Jefferson Curl, fr: Enroulement du dos avec kettlebell}
+aliases:
+  en: [Kettlebell Jefferson Curl, KB Jefferson Curl, Jefferson Curl with Kettlebell]
+  fr: [Jefferson curl]
+pattern: stretch
+position: standing
+level: intermediate
+goals: [mobility]
+practices: []
+equipment: [kettlebell, box]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall, legs straight. Hold a kettlebell with both hands in front of your thighs.
+    - Tuck your chin and roll down very slowly, one part of your spine after the other.
+    - Let your arms hang and stop where the stretch is comfortable.
+    - Roll back up in the reverse order. Use little or no weight.
+  fr:
+    - Debout, jambes tendues. Tenez un kettlebell à deux mains devant les cuisses.
+    - Rentrez le menton et enroulez-vous très lentement, une partie du dos après l'autre.
+    - Laissez pendre les bras et arrêtez-vous là où l'étirement reste confortable.
+    - Déroulez dans l'ordre inverse. Peu ou pas de charge.
+breathing: calm
+cautions: [spine, hard]
+mistakes:
+  - {id: back-stays-straight, form: straight}
+  - {id: knees-bend, form: soft}
+  - {id: rolling-down-too-fast, form: tempo}
+easier: []
+harder: []
+animation:
+  file: kettlebell-spinal-jefferson-curl
+  seconds: 6.4
+  angles:
+    hip: [0, 90]
+    ankle: [-15, 5]
+    shoulder: [20, 120]
+    elbow: [20, 35]
+    spine: [0, 45]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

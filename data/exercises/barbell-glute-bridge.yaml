@@ -1,0 +1,58 @@
+id: mv-0136
+slug: barbell-glute-bridge
+name: {en: Barbell Glute Bridge, fr: Pont fessier à la barre}
+aliases:
+  en: [Barbell Hip Bridge, BB Glute Bridge, Barbell Floor Glute Bridge]
+  fr: []
+pattern: hinge
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet flat, close to your hips. Place the barbell, with a pad, across the fold of your hips.
+    - Tuck your pelvis and tighten your belly.
+    - Push through your heels and lift your hips until your body is straight from knees to shoulders.
+    - Lower slowly.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds à plat près des hanches. Placez la barre, avec une protection, dans le pli des hanches.
+    - Rentrez légèrement le bassin et serrez le ventre.
+    - Poussez dans les talons et montez les hanches jusqu'à aligner genoux, hanches et épaules.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [dumbbell-feet-elevated-glute-bridge]
+harder: [barbell-hip-thrust]
+animation:
+  file: barbell-glute-bridge
+  seconds: 3.2
+  angles:
+    knee: [85, 110]
+    hip: [-5, 60]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

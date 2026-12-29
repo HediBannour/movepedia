@@ -1,0 +1,55 @@
+id: mv-1868
+slug: weighted-dips
+name: {en: Weighted Dips, fr: Dips lestés}
+aliases:
+  en: [Weighted Parallel Bar Dips, Belt Dips, Loaded Dips]
+  fr: []
+pattern: vertical_push
+position: support
+level: advanced
+goals: [strength, muscle]
+practices: []
+equipment: [dip_bars, plate]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang a plate from a dip belt. Hold yourself up on the bars with straight arms, shoulders down.
+    - Lean forward a little and bend your elbows.
+    - Lower yourself slowly until your upper arms are about level.
+    - Push up until your arms are straight.
+  fr:
+    - Accrochez un disque à une ceinture de lest. En appui sur les barres, bras tendus, épaules basses.
+    - Penchez-vous légèrement et pliez les coudes.
+    - Descendez lentement jusqu'à ce que les bras soient à peu près à l'horizontale.
+    - Poussez jusqu'à tendre les bras.
+breathing: lower
+cautions: [shoulder]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-flare-out, form: flare}
+easier: [parallel-bar-dips]
+harder: []
+animation:
+  file: weighted-dips
+  seconds: 3.2
+  angles:
+    shoulder: [15, 65]
+    elbow: [25, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

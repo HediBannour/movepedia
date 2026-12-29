@@ -1,0 +1,62 @@
+id: mv-1512
+slug: muscle-clean
+name: {en: Muscle Clean, fr: Épaulé sans flexion}
+aliases:
+  en: [Strict Clean, Barbell Muscle Clean]
+  fr: [Muscle clean]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: traps, role: primary}
+  - {id: glutes, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start with the bar close to your legs, back flat, arms straight.
+    - Stand up fast by straightening your hips, knees and ankles.
+    - Keep pulling your elbows high and turn them forward without bending your knees again.
+    - Rest the bar on the front of your shoulders with straight legs, then lower it under control.
+  fr:
+    - Partez barre près des jambes, dos plat, bras tendus.
+    - Redressez-vous vite en tendant hanches, genoux et chevilles.
+    - Continuez à monter les coudes et passez-les vers l'avant sans replier les genoux.
+    - Posez la barre sur l'avant des épaules, jambes tendues, puis redescendez-la en contrôlant.
+breathing: brace
+cautions: [heavy, technique]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: arms-pull-too-early}
+easier: []
+harder: [power-clean]
+animation:
+  file: muscle-clean
+  seconds: 5.5
+  angles:
+    knee: [5, 105]
+    hip: [-5, 145]
+    ankle: [-15, 20]
+    shoulder: [30, 100]
+    elbow: [20, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

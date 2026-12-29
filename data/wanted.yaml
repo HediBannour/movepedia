@@ -1,0 +1,43 @@
+# Movements that Movepedia does not have yet. Anyone may write one: see CONTRIBUTING.md.
+# Common names of movements, chosen by the maintainers. `family` is a pattern of data/vocabulary.
+- { family: jump, en: High jump, fr: Saut en hauteur }
+- { family: jump, en: Triple jump with a run-up, fr: Triple saut avec élan }
+- { family: jump, en: Standing back tuck, fr: Salto arrière groupé }
+- { family: jump, en: Standing front tuck, fr: Salto avant groupé }
+- { family: jump, en: Aerial cartwheel, fr: Roue sans les mains }
+- { family: balance, en: One-arm handstand, fr: Équilibre sur un bras }
+- { family: trunk_stability, en: Full planche, fr: Planche complète }
+- { family: trunk_flexion, en: Curl-up with one knee bent, fr: "Enroulement du buste, un genou plié" }
+- { family: vertical_pull, en: Butterfly pull-up, fr: Traction papillon }
+- { family: rotation, en: Hammer throw, fr: Lancer du marteau }
+- { family: rotation, en: Golf putt, fr: Putt au golf }
+- { family: rotation, en: Tennis backhand, fr: Revers au tennis }
+- { family: rotation, en: Table tennis forehand, fr: Coup droit au tennis de table }
+- { family: rotation, en: Padel volley, fr: Volée au padel }
+- { family: rotation, en: Cricket bowling, fr: Lancer au cricket }
+- { family: rotation, en: Cricket bat drive, fr: Frappe de batte au cricket }
+- { family: rotation, en: Ice hockey slap shot, fr: Lancer frappé au hockey sur glace }
+- { family: rotation, en: Field hockey push pass, fr: Passe poussée au hockey sur gazon }
+- { family: horizontal_push, en: Basketball chest pass, fr: Passe à deux mains au basket }
+- { family: jump, en: Basketball lay-up, fr: Double pas au basket }
+- { family: jump, en: Volleyball block, fr: Contre au volley }
+- { family: balance, en: Football inside-foot pass, fr: Passe de l'intérieur du pied au football }
+- { family: rotation, en: Football throw-in, fr: Rentrée en touche au football }
+- { family: hinge, en: Judo hip throw, fr: Projection de hanche au judo }
+- { family: rotation, en: Judo shoulder throw, fr: Projection d'épaule au judo }
+- { family: locomotion, en: Break dance six-step, fr: Six pas de break dance }
+- { family: locomotion, en: Waltz box step, fr: Pas de valse en carré }
+- { family: locomotion, en: Tango walk, fr: Marche du tango }
+- { family: locomotion, en: Lindy hop swing out, fr: Swing out du lindy hop }
+- { family: balance, en: Bird of paradise pose, fr: Posture de l'oiseau de paradis }
+- { family: balance, en: Eight-angle pose, fr: Posture des huit angles }
+- { family: stretch, en: Compass pose, fr: Posture de la boussole }
+- { family: stretch, en: Hanuman pose with raised arms, fr: Posture de Hanuman bras levés }
+- { family: squat, en: Steinborn squat, fr: Squat Steinborn }
+- { family: swim, en: Flip turn, fr: Virage culbute }
+- { family: swim, en: Racing dive, fr: Plongeon de départ }
+- { family: locomotion, en: Canoe stroke, fr: Coup de pagaie en canoë }
+- { family: locomotion, en: Horse riding rising trot, fr: Trot enlevé à cheval }
+- { family: locomotion, en: Parkour safety vault, fr: Passe-barrière de parkour }
+- { family: jump, en: Parkour precision jump, fr: Saut de précision de parkour }
+- { family: horizontal_pull, en: Sculling stroke on the water, fr: Coup d'aviron sur l'eau }

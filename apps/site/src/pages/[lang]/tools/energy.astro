@@ -1,0 +1,14 @@
+---
+import type { Language } from '@movepedia/data'
+import ToolPage from '@/components/ToolPage.astro'
+import { tools } from '@/i18n/tools'
+import Energy from '@/islands/Energy'
+import { languages } from '@/lib/library'
+
+export const getStaticPaths = () => languages.map((lang) => ({ params: { lang } }))
+const language = Astro.params.lang as Language
+---
+
+<ToolPage language={language} id="energy" how={tools[language].energy.how} links={[{ title: "Mifflin, American Journal of Clinical Nutrition, 1990", href: "https://doi.org/10.1093/ajcn/51.2.241" }, { title: "Frankenfield, Journal of the American Dietetic Association, 2005", href: "https://doi.org/10.1016/j.jada.2005.02.005" }, { title: "FAO, WHO, UNU, Human energy requirements, 2001", href: "https://www.fao.org/4/y5686e/y5686e00.htm" }]}>
+  <Energy client:load language={language} />
+</ToolPage>

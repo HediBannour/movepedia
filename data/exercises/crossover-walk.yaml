@@ -1,0 +1,58 @@
+id: mv-1652
+slug: crossover-walk
+name: {en: Crossover Walk, fr: Marche croisée}
+aliases:
+  en: [Cross-Over Walking, Criss-Cross Walk]
+  fr: [Marche en croisant les pieds]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, coordination, daily]
+practices: []
+equipment: [support]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: adductors, role: primary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand close to a wall and open your arms for balance.
+    - Walk forward and put each foot down across the other one.
+    - Take small steps and keep your hips facing forward.
+    - Look ahead rather than at your feet. Turn around slowly.
+  fr:
+    - Debout près d'un mur, ouvrez les bras pour l'équilibre.
+    - Avancez en croisant chaque pied devant l'autre.
+    - Faites de petits pas et gardez le bassin face à l'avant.
+    - Regardez devant vous plutôt que vos pieds. Faites demi-tour lentement.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: hips-turn-with-the-leg, form: turn}
+  - {id: looking-at-the-feet, form: neck}
+  - {id: torso-leans-forward, form: forward}
+easier: []
+harder: []
+animation:
+  file: crossover-walk
+  seconds: 1.4
+  angles:
+    knee: [25, 75]
+    hip: [0, 40]
+    ankle: [5, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

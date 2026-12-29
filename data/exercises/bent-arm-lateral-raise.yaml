@@ -1,0 +1,54 @@
+id: mv-1897
+slug: bent-arm-lateral-raise
+name: {en: Bent-Arm Lateral Raise, fr: "Élévation latérale, coudes pliés"}
+aliases:
+  en: [90-Degree Lateral Raise, Bent-Elbow Lateral Raise]
+  fr: []
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with a dumbbell in each hand, elbows at your sides and bent to a right angle.
+    - Keep that angle all the way.
+    - Lift your elbows out to the sides to shoulder height.
+    - Lower slowly without swinging.
+  fr:
+    - Debout, un haltère dans chaque main, coudes près du corps et pliés à angle droit.
+    - Gardez cet angle pendant tout le mouvement.
+    - Montez les coudes sur les côtés à hauteur d'épaules.
+    - Redescendez lentement, sans élan.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arms-go-too-high, form: high}
+  - {id: elbows-fold-too-much, form: bent}
+easier: []
+harder: []
+animation:
+  file: bent-arm-lateral-raise
+  seconds: 3.2
+  angles:
+    shoulder: [10, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

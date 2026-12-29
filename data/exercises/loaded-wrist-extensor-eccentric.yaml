@@ -1,0 +1,53 @@
+id: mv-0391
+slug: loaded-wrist-extensor-eccentric
+name: {en: Loaded Wrist Extensor Eccentric, fr: "Extension des poignets, descente lente"}
+aliases:
+  en: [Eccentric Wrist Extension, Dumbbell Eccentric Wrist Extension, Wrist Extensor Eccentric]
+  fr: []
+pattern: wrist
+position: seated
+level: beginner
+goals: [strength]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: forearms, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit and rest your forearms on your thighs, palms down, wrists past your knees. Take about four seconds to lower.
+    - Let your hands drop slowly.
+    - Lift the backs of your hands as far as you can.
+    - Keep your forearms on your legs.
+  fr:
+    - Asseyez-vous, avant-bras posés sur les cuisses, paumes vers le bas, poignets au-delà des genoux. Descendez en quatre secondes environ.
+    - Laissez descendre lentement les mains.
+    - Relevez le dos des mains le plus loin possible.
+    - Gardez les avant-bras sur les jambes.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: only-half-of-the-way-wrists, form: half}
+  - {id: forearms-lift-off-the-legs, form: lift}
+  - {id: lowering-too-fast, form: tempo}
+easier: []
+harder: []
+animation:
+  file: loaded-wrist-extensor-eccentric
+  seconds: 5
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

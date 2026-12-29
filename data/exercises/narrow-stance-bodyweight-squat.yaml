@@ -1,0 +1,58 @@
+id: mv-1492
+slug: narrow-stance-bodyweight-squat
+name: {en: Narrow-Stance Bodyweight Squat, fr: "Squat pieds serrés, sans charge"}
+aliases:
+  en: [Close-Stance Bodyweight Squat]
+  fr: []
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, muscle, daily]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet close together, toes almost straight ahead. Stretch your arms forward for balance.
+    - Bend your hips and knees together and sit down between your heels, chest up.
+    - Go as low as you can with a flat back and your heels down.
+    - Push the floor away and stand up tall.
+  fr:
+    - Debout, pieds rapprochés, pointes presque droit devant. Tendez les bras devant vous pour l'équilibre.
+    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+    - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
+    - Poussez dans le sol et redressez-vous complètement.
+breathing: lower
+cautions: [squat, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+easier: []
+harder: []
+animation:
+  file: narrow-stance-bodyweight-squat
+  seconds: 4
+  angles:
+    knee: [10, 110]
+    hip: [0, 125]
+    ankle: [10, 35]
+    shoulder: [15, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

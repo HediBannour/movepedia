@@ -1,0 +1,28 @@
+slug: posture
+title: { en: Posture, fr: La posture }
+short:
+  en: 'There is no single good posture that protects everyone. Changing position often, and having strong muscles, matters more than sitting perfectly straight.'
+  fr: 'Il n''existe pas une seule bonne posture qui protège tout le monde. Changer souvent de position et avoir des muscles solides compte plus que se tenir parfaitement droit.'
+parts:
+  - title: { en: Posture and back pain, fr: Posture et mal de dos }
+    text:
+      - en: 'A review of 41 reviews found no agreement that sitting, standing, bending or a given shape of the spine causes back pain. Some of these go together with it, which does not prove a cause.'
+        fr: 'Une synthèse de 41 revues n''a trouvé aucun accord sur le fait que rester assis, debout, se pencher ou avoir telle forme de dos cause le mal de dos. Certains vont avec lui, ce qui ne prouve pas une cause.'
+        by: [{ ref: swain-2020, passage: 'Despite the availability of many reviews, there is no consensus regarding causality of physical exposure to LBP. Association has been documented but does not provide a causal explanation for LBP.' }]
+  - title: { en: Lifting with a round back, fr: Soulever avec le dos rond }
+    text:
+      - en: 'The few studies on this, of low quality, did not find that a rounder lower back during lifting leads to back pain.'
+        fr: 'Les rares études sur ce point, de faible qualité, n''ont pas trouvé qu''un bas du dos plus rond en soulevant mène au mal de dos.'
+        by: [{ ref: saraceni-2020, passage: 'There was low-quality evidence that greater lumbar spine flexion during lifting was not a risk factor for LBP onset/persistence or a differentiator of people with and without LBP.' }]
+      - { en: 'They looked at everyday lifting, not at very heavy bars. For heavy loads, Movepedia still advises a back that keeps its shape: it makes the movement steadier.', fr: 'Elles portaient sur des tâches de levage, pas sur des barres très lourdes. Avec du lourd, Movepedia conseille toujours un dos qui garde sa forme : le geste est plus stable.' }
+  - title: { en: Sitting less, fr: Rester moins assis }
+    text:
+      - en: 'Sitting less is recommended for everyone. Nobody knows exactly how many hours are too many.'
+        fr: 'Rester moins longtemps assis est conseillé à tout le monde. Personne ne sait dire exactement combien d''heures sont de trop.'
+        by: [{ ref: who-2020, passage: 'reducing sedentary behaviours is recommended across all age groups and abilities, although evidence was insufficient to quantify a sedentary behaviour threshold' }]
+practice:
+  - { en: 'The next position is the best one. Move before you feel stiff.', fr: 'La meilleure position est la suivante. Bougez avant de vous sentir raide.' }
+  - { en: 'Put the screen at eye level and rest your forearms: it is more comfortable, and that is reason enough.', fr: 'Mettez l''écran à hauteur des yeux et posez les avant-bras : c''est plus confortable, et cela suffit comme raison.' }
+  - { en: 'Back pain with fever, weakness in a leg, or trouble passing urine: call a doctor the same day.', fr: 'Un mal de dos avec de la fièvre, une jambe qui faiblit ou des difficultés à uriner : appelez un médecin le jour même.' }
+exercises: [cat-camel, seated-chin-tuck-neck-retraction, band-row, hip-hinge-drill, standing-wall-shoulder-opening-stretch]
+reviews: []

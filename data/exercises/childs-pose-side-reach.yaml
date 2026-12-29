@@ -1,0 +1,53 @@
+id: mv-1257
+slug: childs-pose-side-reach
+name: {en: Child's Pose Side Reach, fr: Posture de l'enfant bras de côté}
+aliases:
+  en: [Side Child's Pose, Lateral Child's Pose]
+  fr: [Enfant latéral]
+pattern: stretch
+position: kneeling
+level: beginner
+goals: [mobility, recovery]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: lats, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit back on your heels and stretch your arms on the floor.
+    - Walk both hands to one side.
+    - Press the opposite hip down.
+    - Breathe into the long side, then change.
+  fr:
+    - Asseyez-vous sur les talons et allongez les bras au sol.
+    - Déplacez les deux mains d'un côté.
+    - Gardez la hanche opposée vers le bas.
+    - Respirez dans le côté allongé, puis changez.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: hips-stay-off-the-heels, form: half}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: childs-pose-side-reach
+  seconds: 6.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

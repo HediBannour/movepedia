@@ -1,0 +1,59 @@
+id: mv-0442
+slug: cable-seated-rope-face-pull
+name: {en: Cable Seated Rope Face Pull, fr: Tirage vers le visage assis}
+aliases:
+  en: [Seated Face Pull, Seated Cable Face Pull, Seated Rope Face Pull, Floor-Seated Face Pull]
+  fr: [Face pull]
+pattern: rear_delt
+position: seated
+level: beginner
+goals: [posture, muscle, warmup]
+practices: []
+equipment: [cable, bench]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: traps, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall on a bench and hold the rope at about face height, arms straight.
+    - Pull towards your face with your elbows high.
+    - Turn your hands back at the end and squeeze your shoulder blades.
+    - Return slowly.
+  fr:
+    - Asseyez-vous bien droit sur un banc et tenez la corde à peu près à hauteur du visage, bras tendus.
+    - Tirez vers le visage, coudes hauts.
+    - Tournez les mains vers l'arrière à la fin et serrez les omoplates.
+    - Revenez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: elbows-drop, form: low}
+  - {id: leaning-back-to-pull, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: cable-seated-rope-face-pull
+  seconds: 3.2
+  angles:
+    shoulder: [80, 95]
+    elbow: [20, 135]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

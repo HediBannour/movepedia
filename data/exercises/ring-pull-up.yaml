@@ -1,0 +1,57 @@
+id: mv-1993
+slug: ring-pull-up
+name: {en: Ring Pull-Up, fr: Traction aux anneaux}
+aliases:
+  en: [Ring Pull-Ups, Gymnastic Ring Pull-Up]
+  fr: []
+pattern: vertical_pull
+position: hanging
+level: intermediate
+goals: [strength, muscle]
+practices: [calisthenics]
+equipment: [rings]
+muscles:
+  - {id: lats, role: primary}
+  - {id: biceps, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the rings with straight arms, palms facing away or towards each other.
+    - Pull your shoulders down, away from your ears.
+    - Pull your chest up towards the rings and let your hands turn freely, until your chin is above them.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Suspendez-vous aux anneaux, bras tendus, paumes vers l'avant ou face à face.
+    - Abaissez les épaules, loin des oreilles.
+    - Tirez la poitrine vers les anneaux en laissant tourner les mains librement, jusqu'à passer le menton au-dessus.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: chin-stays-below-the-rings, form: half}
+  - {id: legs-kick-to-help, form: kick}
+  - {id: chin-reaches-for-the-rings, form: neck}
+easier: [pull-ups]
+harder: []
+animation:
+  file: ring-pull-up
+  seconds: 3.4
+  angles:
+    shoulder: [20, 165]
+    elbow: [20, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

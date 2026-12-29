@@ -1,0 +1,54 @@
+id: mv-1138
+slug: machine-shrug
+name: {en: Machine Shrug, fr: Haussement d'épaules à la machine}
+aliases:
+  en: [Plate-Loaded Shrug]
+  fr: [Shrug machine]
+pattern: shrug
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: traps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand in the machine and hold the handles, arms straight.
+    - Lift your shoulders straight up.
+    - Hold for a moment.
+    - Lower slowly.
+  fr:
+    - Debout dans la machine, tenez les poignées, bras tendus.
+    - Montez les épaules à la verticale.
+    - Tenez un instant.
+    - Redescendez lentement.
+breathing: lift
+cautions: [machine, comfort]
+mistakes:
+  - {id: shoulders-roll-forward, form: roll}
+  - {id: shoulders-rise-only-a-little, form: half}
+  - {id: head-pushes-forward, form: neck}
+  - {id: elbows-bend}
+easier: []
+harder: []
+animation:
+  file: machine-shrug
+  seconds: 2.6
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

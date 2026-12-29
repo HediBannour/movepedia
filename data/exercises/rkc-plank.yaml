@@ -1,0 +1,57 @@
+id: mv-0490
+slug: rkc-plank
+name: {en: RKC Plank, fr: Planche à tension maximale}
+aliases:
+  en: [Hardstyle Plank, Max Tension Plank, High-Tension Plank]
+  fr: [Planche RKC]
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength, endurance, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Rest on your forearms and toes, elbows under your shoulders. Pull your elbows towards your toes and squeeze as hard as you can for 10 seconds.
+    - Make one straight line from your head to your heels.
+    - Tighten your belly and buttocks.
+    - Hold and keep breathing. Stop when your hips sink.
+  fr:
+    - En appui sur les avant-bras et les orteils, coudes sous les épaules. Tirez les coudes vers les orteils et contractez au maximum pendant 10 secondes.
+    - Formez une ligne droite de la tête aux talons.
+    - Serrez le ventre et les fessiers.
+    - Tenez en respirant. Arrêtez quand le bassin s'affaisse.
+breathing: hold
+cautions: [hold]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: head-drops-forward, form: neck}
+easier: [front-plank-on-elbows]
+harder: [body-saw]
+animation:
+  file: rkc-plank
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

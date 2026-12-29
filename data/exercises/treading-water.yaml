@@ -1,0 +1,63 @@
+id: mv-1296
+slug: treading-water
+name: {en: Treading Water, fr: Nage sur place}
+aliases:
+  en: [Water Treading, Eggbeater Kick]
+  fr: [Surplace dans l'eau]
+pattern: swim
+position: standing
+level: beginner
+goals: [conditioning, coordination, daily]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: quads, role: primary}
+  - {id: adductors, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Learn this near the edge, with someone watching.
+    - Stay upright with your chin above the water.
+    - Sweep your arms from side to side, palms slightly tilted.
+    - Pedal or do a breaststroke kick slowly.
+  fr:
+    - Apprenez-le près du bord, avec quelqu'un qui surveille.
+    - Gardez le corps vertical, menton hors de l'eau.
+    - Balayez l'eau avec les bras, paumes légèrement inclinées.
+    - Pédalez ou faites lentement des ciseaux de brasse.
+breathing: rhythm
+cautions: [water]
+mistakes:
+  - {id: neck-folds-back, form: head}
+  - {id: arms-press-instead-of-sweeping, form: climb}
+  - {id: torso-leans-forward, form: lean}
+  - {id: chin-sinks-into-the-water}
+  - {id: holding-the-breath}
+easier: []
+harder: [sidestroke, vertical-kicking]
+animation:
+  file: treading-water
+  seconds: 1.5
+  angles:
+    knee: [45, 110]
+    hip: [50, 90]
+    hip_side: [20, 35]
+    ankle: [-20, 10]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

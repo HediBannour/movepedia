@@ -1,0 +1,13 @@
+---
+/** In a language that translators add, for the pages that need more than a translation: the assistant reads messages with rules written in English and in French, and a proposal is written in one of the two. */
+import type { Language } from '@movepedia/data'
+import { ui } from '@/i18n/ui'
+import { nameOf } from '@/lib/library'
+
+interface Props { language: Language; path: string }
+const { language, path } = Astro.props
+const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+---
+
+<p class="read">{ui[language].nav.inTwo}</p>
+<p class="row" style="margin-top: var(--s4)">{(['en', 'fr'] as const).map((l) => <a class="button" href={`${base}/${l}${path}`} hreflang={l} lang={l}>{nameOf(l)}</a>)}</p>

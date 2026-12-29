@@ -1,0 +1,62 @@
+id: mv-1755
+slug: lateral-broad-jump
+name: {en: Lateral Broad Jump, fr: Saut latéral sans élan}
+aliases:
+  en: [Side Broad Jump, Lateral Standing Jump, Two-Foot Lateral Jump]
+  fr: [Broad jump de côté]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, balance, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart and clear space beside you.
+    - Bend your knees, push your hips back and swing your arms.
+    - Push with both feet and jump to the side as far as you can land safely.
+    - Land softly on both feet with bent knees. Stand up, then jump back the other way.
+  fr:
+    - Debout, pieds à largeur de hanches, espace dégagé sur le côté.
+    - Pliez les genoux, reculez les hanches et prenez de l'élan avec les bras.
+    - Poussez avec les deux pieds et sautez de côté, aussi loin que vous pouvez retomber en sécurité.
+    - Retombez en souplesse sur les deux pieds, genoux pliés. Redressez-vous, puis sautez dans l'autre sens.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: lateral-broad-jump
+  seconds: 4.4
+  angles:
+    knee: [5, 95]
+    hip: [0, 80]
+    hip_side: [0, 20]
+    ankle: [-30, 50]
+    shoulder: [10, 115]
+    elbow: [20, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

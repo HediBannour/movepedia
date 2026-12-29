@@ -1,0 +1,55 @@
+id: mv-1810
+slug: low-foot-leg-press
+name: {en: Low-Foot Leg Press, fr: "Presse à cuisses, pieds bas"}
+aliases:
+  en: [Low-Stance Leg Press, Quad-Focused Leg Press]
+  fr: [Leg press pieds bas]
+pattern: squat
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your back and hips flat against the pads, feet hip-width apart, low on the platform.
+    - Release the safety and bend your knees slowly towards your chest.
+    - Stop before your heels or your lower back lift off.
+    - Push the platform away without locking your knees hard.
+  fr:
+    - Asseyez-vous, dos et bassin plaqués contre les coussins, pieds à largeur de hanches, en bas du plateau.
+    - Libérez la sécurité et fléchissez lentement les genoux vers la poitrine.
+    - Arrêtez-vous avant que les talons ou le bas du dos ne décollent.
+    - Poussez la plateforme sans verrouiller brutalement les genoux.
+breathing: lower
+cautions: [machine, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: only-half-of-the-way-down-knees, form: half}
+easier: []
+harder: []
+animation:
+  file: low-foot-leg-press
+  seconds: 3.8
+  angles:
+    knee: [35, 120]
+    hip: [95, 135]
+    ankle: [20, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

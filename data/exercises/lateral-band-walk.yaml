@@ -1,0 +1,54 @@
+id: mv-0877
+slug: lateral-band-walk
+name: {en: Lateral Band Walk, fr: Pas de côté avec élastique}
+aliases:
+  en: [Banded Side Steps, Monster Walk Sideways, Lateral Band Steps]
+  fr: [Marche latérale avec élastique]
+pattern: hip_abduction
+position: standing
+level: beginner
+goals: [strength, warmup]
+practices: []
+equipment: [band]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place a loop band around your legs, above your ankles.
+    - Bend your knees a little and keep tension in the band.
+    - Take small steps to one side, feet never touching.
+    - Come back to the other side and keep your trunk still.
+  fr:
+    - Placez une boucle élastique autour des jambes, au-dessus des chevilles.
+    - Pliez un peu les genoux et gardez l'élastique tendu.
+    - Faites de petits pas d'un côté, sans que les pieds se touchent.
+    - Revenez de l'autre côté, buste immobile.
+breathing: rhythm
+cautions: [band]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: body-tips-to-one-side, form: lean}
+easier: [bodyweight-hip-abduction]
+harder: [banded-monster-walk]
+animation:
+  file: lateral-band-walk
+  seconds: 5.2
+  angles:
+    knee: [70, 85]
+    hip_side: [10, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

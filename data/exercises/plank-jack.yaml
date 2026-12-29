@@ -1,0 +1,55 @@
+id: mv-0837
+slug: plank-jack
+name: {en: Plank Jack, fr: Planche avec écart des pieds}
+aliases:
+  en: [Plank Jacks, Plank Jumping Jack]
+  fr: [Jumping jack en planche]
+pattern: trunk_stability
+position: plank
+level: beginner
+goals: [conditioning, endurance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Start in a plank on your hands with your feet together.
+    - Jump both feet out to the sides.
+    - Jump them back together.
+    - Keep your hips at the same height throughout.
+  fr:
+    - Partez en planche sur les mains, pieds joints.
+    - Sautez pour écarter les deux pieds.
+    - Sautez pour les rejoindre.
+    - Gardez les hanches à la même hauteur tout du long.
+breathing: rhythm
+cautions: [wrist, impact]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: hips-are-too-high, form: pike}
+easier: [hand-plank]
+harder: []
+animation:
+  file: plank-jack
+  seconds: 1.1
+  angles:
+    hip_side: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-0477
+slug: bicycle-crunches
+name: {en: Bicycle Crunches, fr: Abdominaux en pédalage}
+aliases:
+  en: [Bicycle Crunch, Bicycle Twisting Crunch]
+  fr: [Crunch vélo]
+pattern: rotation
+position: supine
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back, hands lightly at your head, shoulders off the floor.
+    - Bring one knee in and turn the opposite shoulder towards it.
+    - Stretch the other leg.
+    - Change sides slowly, without pulling on your neck.
+  fr:
+    - Allongez-vous sur le dos, mains légèrement posées à la tête, épaules décollées.
+    - Ramenez un genou et tournez l'épaule opposée vers lui.
+    - Tendez l'autre jambe.
+    - Changez de côté lentement, sans tirer sur la nuque.
+breathing: rhythm
+cautions: [neck]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [crunches, oblique-crunch, standing-knee-to-elbow]
+harder: [sit-up, pilates-criss-cross]
+animation:
+  file: bicycle-crunches
+  seconds: 2.6
+  angles:
+    knee: [10, 110]
+    hip: [25, 90]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

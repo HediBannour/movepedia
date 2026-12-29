@@ -1,0 +1,64 @@
+id: mv-1556
+slug: straddle-jump
+name: {en: Straddle Jump, fr: Saut écart}
+aliases:
+  en: [Toe Touch Jump, Straddle Leap, Wide Toe Touch Jump]
+  fr: [Saut carpé écart]
+pattern: jump
+position: standing
+level: advanced
+goals: [power, mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart.
+    - Bend your knees and swing your arms back.
+    - Jump, lift both straight legs out to the sides and reach for your feet.
+    - Bring your legs back together and land softly with bent knees.
+  fr:
+    - Debout, pieds à largeur de hanches.
+    - Pliez les genoux et lancez les bras en arrière.
+    - Sautez, levez les deux jambes tendues sur les côtés et tendez les mains vers les pieds.
+    - Rassemblez les jambes et réceptionnez-vous en souplesse, genoux pliés.
+breathing: sharp
+cautions: [impact, hard]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [tuck-jump]
+harder: []
+animation:
+  file: straddle-jump
+  seconds: 2.5
+  angles:
+    knee: [5, 100]
+    hip: [-5, 115]
+    hip_side: [5, 45]
+    ankle: [-45, 35]
+    shoulder: [10, 125]
+    elbow: [5, 25]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1973
+slug: feet-elevated-inverted-row
+name: {en: Feet-Elevated Inverted Row, fr: "Tirage horizontal sous la barre, pieds surélevés"}
+aliases:
+  en: [Elevated Inverted Row, Decline Inverted Row]
+  fr: [Traction australienne pieds surélevés]
+pattern: horizontal_pull
+position: hanging
+level: intermediate
+goals: [strength, muscle, posture]
+practices: []
+equipment: [barbell, rack, box]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang under a fixed bar with straight arms, heels on a box, body almost level.
+    - Make one straight line from your heels to your head.
+    - Pull your chest to the bar and squeeze your shoulder blades.
+    - Lower slowly.
+  fr:
+    - Suspendez-vous sous une barre fixe, bras tendus, talons sur une caisse, corps presque à l'horizontale.
+    - Formez une ligne droite des talons à la tête.
+    - Tirez la poitrine vers la barre et serrez les omoplates.
+    - Redescendez lentement.
+breathing: lift
+cautions: [anchor]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: chest-stays-far-from-the-bar, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: [inverted-row]
+harder: []
+animation:
+  file: feet-elevated-inverted-row
+  seconds: 3.2
+  angles:
+    elbow: [15, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

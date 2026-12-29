@@ -1,0 +1,54 @@
+id: mv-1553
+slug: single-leg-pogo-hop
+name: {en: Single-Leg Pogo Hop, fr: Petits sauts sur une jambe}
+aliases:
+  en: [Single-Leg Pogo Jumps, One-Leg Ankle Hop, Single-Leg Pogos]
+  fr: [Pogo jumps une jambe]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, balance, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall on one foot, the other knee lifted a little.
+    - Bounce on the ball of your foot with an almost straight knee.
+    - Spend as little time as possible on the floor.
+    - Keep your hips level. Change feet after your set.
+  fr:
+    - Debout sur un pied, l'autre genou un peu levé.
+    - Rebondissez sur l'avant du pied, genou presque tendu.
+    - Restez le moins longtemps possible au sol.
+    - Gardez les hanches de niveau. Changez de pied après la série.
+breathing: rhythm
+cautions: [impact, balance]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: knees-bend-on-each-bounce, form: knees}
+  - {id: torso-leans-forward, form: lean}
+easier: [pogo-hops]
+harder: []
+animation:
+  file: single-leg-pogo-hop
+  seconds: 0.6
+  angles:
+    ankle: [-20, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

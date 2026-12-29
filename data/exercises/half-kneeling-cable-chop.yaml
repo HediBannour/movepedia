@@ -1,0 +1,57 @@
+id: mv-1122
+slug: half-kneeling-cable-chop
+name: {en: Half-Kneeling Cable Chop, fr: Bûcheron un genou au sol}
+aliases:
+  en: [Half-Kneeling Chop]
+  fr: [Chop à genou à la poulie]
+pattern: rotation
+position: kneeling
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [cable, mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: lats, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel on one knee sideways to a high pulley, the inside knee down.
+    - Hold the rope with both hands.
+    - Pull it down across your body to the outside hip.
+    - Return slowly without moving your hips. Change sides after your set.
+  fr:
+    - Un genou au sol, de profil à une poulie haute, le genou intérieur posé.
+    - Tenez la corde à deux mains.
+    - Tirez-la en diagonale vers la hanche extérieure.
+    - Revenez lentement sans bouger le bassin. Changez de côté après la série.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: hips-turn-as-well, form: hips}
+  - {id: only-the-arms-move, form: arms}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: lower-back-arches}
+easier: []
+harder: []
+animation:
+  file: half-kneeling-cable-chop
+  seconds: 3.2
+  angles:
+    shoulder: [55, 125]
+    elbow: [35, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

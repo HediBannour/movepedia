@@ -1,0 +1,52 @@
+id: mv-1801
+slug: band-leg-extension
+name: {en: Band Leg Extension, fr: Extension des jambes avec élastique}
+aliases:
+  en: [Banded Leg Extension, Resistance Band Leg Extension]
+  fr: [Leg extension avec élastique]
+pattern: knee_extension
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [band, bench]
+muscles:
+  - {id: quads, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall on a bench with a band fixed behind you and looped around both ankles.
+    - Straighten both knees until your legs are level.
+    - Tighten your thighs for a moment.
+    - Lower slowly against the pull of the band.
+  fr:
+    - Asseyez-vous bien droit sur un banc, un élastique fixé derrière vous et passé autour des deux chevilles.
+    - Tendez les deux genoux jusqu'à l'horizontale.
+    - Contractez les cuisses un instant.
+    - Redescendez lentement en retenant l'élastique.
+breathing: lift
+cautions: [knee, band]
+mistakes:
+  - {id: knees-do-not-straighten, form: half}
+  - {id: hips-lift-off-the-seat, form: lift}
+  - {id: rushing-the-reps, form: tempo}
+easier: [seated-leg-extension-on-a-chair]
+harder: []
+animation:
+  file: band-leg-extension
+  seconds: 3.4
+  angles:
+    knee: [10, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

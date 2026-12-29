@@ -1,0 +1,34 @@
+# breath | code | EN | FR
+breath | lower | Breathe in as you go down, breathe out as you come up. | Inspirez en descendant, expirez en remontant.
+breath | lift | Breathe out during the effort, breathe in as you return. | Expirez pendant l'effort, inspirez au retour.
+breath | brace | Breathe in and tighten your belly before you lift, then breathe out near the top. | Inspirez et contractez le ventre avant de soulever, puis expirez vers le haut.
+breath | hold | Keep breathing calmly; never hold your breath. | Continuez à respirer calmement, sans jamais bloquer.
+breath | calm | Breathe slowly and relax a little more each time you breathe out. | Respirez lentement et relâchez un peu plus à chaque expiration.
+breath | sharp | Breathe out sharply during the fast part. | Expirez vivement pendant la phase rapide.
+breath | rhythm | Breathe freely, with a steady rhythm. | Respirez librement, à un rythme régulier.
+breath | swim | Breathe out in the water and breathe in when your mouth is out. | Expirez dans l'eau et inspirez quand la bouche est dehors.
+caution | squat | Go only as low as you can with your heels down and a straight back. | Descendez seulement tant que les talons restent au sol et le dos droit.
+caution | heavy | Learn the movement without weight first; use safety bars or a spotter when it gets heavy. | Apprenez d'abord le geste sans charge ; utilisez des barres de sécurité ou un pareur quand c'est lourd.
+caution | back | Stop if your back rounds or if you feel pain. | Arrêtez si le dos s'arrondit ou si vous ressentez une douleur.
+caution | overhead | Check that there is free space above you, and stay within a comfortable shoulder range. | Vérifiez l'espace libre au-dessus de vous et restez dans une amplitude d'épaule confortable.
+caution | balance | Keep a wall or a stable support within reach. | Gardez un mur ou un appui stable à portée de main.
+caution | hold | Stop as soon as you can no longer keep the position. | Arrêtez dès que vous ne tenez plus la position.
+caution | machine | Adjust the seat and the safety stops before you start. | Réglez le siège et les butées de sécurité avant de commencer.
+caution | knee | Reduce the range if your knees hurt. | Réduisez l'amplitude si les genoux font mal.
+caution | hard | This is a demanding exercise: master the easier versions first. | Exercice exigeant : maîtrisez d'abord les versions plus faciles.
+caution | band | Check the band for cracks and fix it firmly; keep it away from your eyes. | Vérifiez l'état de l'élastique et sa fixation ; gardez-le loin des yeux.
+caution | bench | Use a stable bench, and a spotter or safety bars for heavy sets. | Utilisez un banc stable, et un pareur ou des barres de sécurité quand c'est lourd.
+caution | elbow | Use a light weight if your elbows are sensitive. | Prenez léger si vos coudes sont sensibles.
+caution | shoulder | Stay within a range that does not pinch your shoulder. | Restez dans une amplitude qui ne pince pas l'épaule.
+caution | wrist | Keep your wrists straight; rest on your fists or on handles if they hurt. | Gardez les poignets droits ; appuyez-vous sur les poings ou des poignées s'ils font mal.
+caution | head | Keep the path of the weight away from your head. | Gardez la charge à distance de la tête.
+caution | anchor | Check that the attachment is firm before you put your weight on it. | Vérifiez la solidité du point d'attache avant d'y mettre votre poids.
+caution | hang | Check that the bar is firm, and step down instead of dropping. | Vérifiez que la barre est solide et descendez sans vous laisser tomber.
+caution | neck | Do not pull on your neck. | Ne tirez pas sur la nuque.
+caution | neckcare | Move slowly, without weight at first; stop if you feel dizzy, numb or in pain. | Bougez lentement, sans charge au début ; arrêtez en cas de vertige, d'engourdissement ou de douleur.
+caution | technique | This is a technical lift: learn it with an empty bar and, if possible, a coach. | Geste technique : apprenez-le barre vide et, si possible, avec un entraîneur.
+caution | impact | Land softly on a surface that does not slip; build up the number of jumps slowly. | Atterrissez en douceur sur un sol qui ne glisse pas ; augmentez peu à peu le nombre de sauts.
+caution | strap | Check the anchor and the straps before each session. | Vérifiez le point d'attache et les sangles avant chaque séance.
+caution | water | Never swim alone; stay where you can stand if you are learning. | Ne nagez jamais seul ; restez où vous avez pied si vous débutez.
+caution | cardio | Start easily and increase little by little; stop if you feel chest pain, dizziness or unusual breathlessness. | Commencez doucement et augmentez peu à peu ; arrêtez en cas de douleur à la poitrine, de vertige ou d'essoufflement inhabituel.
+caution | comfort | Stop if you feel a sharp or unusual pain. | Arrêtez en cas de douleur vive ou inhabituelle.

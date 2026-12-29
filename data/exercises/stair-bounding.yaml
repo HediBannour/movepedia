@@ -1,0 +1,60 @@
+id: mv-1670
+slug: stair-bounding
+name: {en: Stair Bounding, fr: Foulées bondissantes dans l'escalier}
+aliases:
+  en: [Stair Bounds, Stair Leaps, Bounding Up Stairs]
+  fr: [Bonds dans l'escalier]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: [running]
+equipment: [step]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Warm up well and choose dry, even stairs with a handrail nearby.
+    - Climb two or three steps at a time, one leg after the other.
+    - Push the step away until the leg is straight and drive the other knee up.
+    - Walk down to recover. Stop when your feet lose precision.
+  fr:
+    - Échauffez-vous bien et choisissez un escalier sec et régulier, avec une rampe à portée.
+    - Montez deux ou trois marches à la fois, une jambe après l'autre.
+    - Repoussez la marche jusqu'à tendre la jambe et lancez l'autre genou vers le haut.
+    - Redescendez en marchant pour récupérer. Arrêtez quand les pieds perdent en précision.
+breathing: sharp
+cautions: [impact, cardio, space]
+mistakes:
+  - {id: torso-leans-too-far-forward, form: forward}
+  - {id: knees-cave-in, form: knees}
+  - {id: arms-hang-still, form: arms}
+easier: [stair-run]
+harder: []
+animation:
+  file: stair-bounding
+  seconds: 1
+  angles:
+    knee: [30, 130]
+    hip: [10, 100]
+    ankle: [5, 45]
+    shoulder: [15, 80]
+    elbow: [70, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

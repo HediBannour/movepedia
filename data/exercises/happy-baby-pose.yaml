@@ -1,0 +1,56 @@
+id: mv-0726
+slug: happy-baby-pose
+name: {en: Happy Baby Pose, fr: Posture du bébé heureux}
+aliases:
+  en: [Ananda Balasana]
+  fr: [Ananda Balasana]
+pattern: stretch
+position: supine
+level: beginner
+goals: [mobility, recovery]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back and bring your knees towards your chest.
+    - Hold the outer edges of your feet or your shins.
+    - Open your knees beside your ribs, soles facing the ceiling.
+    - Keep your head and lower back on the mat and breathe.
+  fr:
+    - Sur le dos, ramenez les genoux vers la poitrine.
+    - Tenez le bord extérieur des pieds ou les tibias.
+    - Ouvrez les genoux de chaque côté des côtes, plantes vers le plafond.
+    - Gardez la tête et le bas du dos au sol et respirez.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: head-lifts-off-the-mat, form: neck}
+  - {id: hips-come-off-the-seat, form: sag}
+easier: []
+harder: []
+animation:
+  file: happy-baby-pose
+  seconds: 6.4
+  angles:
+    knee: [60, 90]
+    hip: [110, 135]
+    hip_side: [15, 35]
+    shoulder: [80, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

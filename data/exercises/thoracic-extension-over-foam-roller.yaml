@@ -1,0 +1,56 @@
+id: mv-0610
+slug: thoracic-extension-over-foam-roller
+name: {en: Thoracic Extension over Foam Roller, fr: Extension du haut du dos sur rouleau}
+aliases:
+  en: [Foam Roller Thoracic Extension, T-Spine Extension on Foam Roller, Foam Roller Thoracic Mobilization, Upper Back Extension over Roller]
+  fr: [Foam roller dos]
+pattern: mobility
+position: supine
+level: beginner
+goals: [mobility, posture]
+practices: []
+equipment: [roller, mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on a foam roller placed across your upper back, knees bent, hands behind your head.
+    - Let your upper back bend slowly over the roller.
+    - Come back up a little.
+    - Move the roller a few centimetres and repeat. Stay away from the lower back.
+  fr:
+    - Allongez-vous sur un rouleau placé en travers du haut du dos, genoux pliés, mains derrière la tête.
+    - Laissez le haut du dos s'étendre lentement sur le rouleau.
+    - Remontez un peu.
+    - Déplacez le rouleau de quelques centimètres et recommencez. Évitez le bas du dos.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: head-hangs-back, form: neck}
+  - {id: not-far-enough-torso, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: thoracic-extension-over-foam-roller
+  seconds: 6
+  angles:
+    spine: [0, 20]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

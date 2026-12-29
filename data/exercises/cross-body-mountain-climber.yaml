@@ -1,0 +1,58 @@
+id: mv-2033
+slug: cross-body-mountain-climber
+name: {en: Cross-Body Mountain Climber, fr: Grimpeur croisé}
+aliases:
+  en: [Cross-Body Mountain Climbers, Mountain Climber Twist, Diagonal Mountain Climber]
+  fr: [Mountain climber croisé]
+pattern: rotation
+position: plank
+level: beginner
+goals: [conditioning, endurance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Take a push-up position with straight arms.
+    - Pull one knee under your body towards the opposite elbow.
+    - Change legs quickly, like running.
+    - Keep your shoulders above your hands and your hips low.
+  fr:
+    - Position de pompe, bras tendus.
+    - Ramenez un genou sous le corps vers le coude opposé.
+    - Changez de jambe rapidement, comme en courant.
+    - Gardez les épaules au-dessus des mains et le bassin bas.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: hips-are-too-high, form: pike}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: cross-body-mountain-climber
+  seconds: 1.8
+  angles:
+    knee: [30, 145]
+    hip: [35, 125]
+    hip_side: [0, 30]
+    ankle: [-25, 35]
+    elbow: [10, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

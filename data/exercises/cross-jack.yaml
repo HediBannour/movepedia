@@ -1,0 +1,60 @@
+id: mv-1561
+slug: cross-jack
+name: {en: Cross Jack, fr: Saut avec croisement des bras et des jambes}
+aliases:
+  en: [Criss-Cross Jack, Crossover Jack, Cross Jacks]
+  fr: [Jumping jack croisé]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, warmup, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet apart and your arms out to the sides.
+    - Jump, crossing your feet and your arms in front of you.
+    - Jump back out, then cross the other way.
+    - Land softly and keep a steady rhythm.
+  fr:
+    - Debout, pieds écartés, bras ouverts sur les côtés.
+    - Sautez en croisant les pieds et les bras devant vous.
+    - Écartez de nouveau en sautant, puis croisez dans l'autre sens.
+    - Atterrissez en souplesse, à un rythme régulier.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: arms-stop-too-early, form: half}
+  - {id: torso-leans-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: cross-jack
+  seconds: 2.2
+  angles:
+    knee: [15, 30]
+    hip: [0, 15]
+    hip_side: [0, 15]
+    ankle: [-10, 10]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

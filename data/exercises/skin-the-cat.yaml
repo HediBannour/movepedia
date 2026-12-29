@@ -1,0 +1,61 @@
+id: mv-0982
+slug: skin-the-cat
+name: {en: Skin the Cat, fr: Passage arrière en suspension}
+aliases:
+  en: [German Hang Rotation]
+  fr: [Tour arrière suspendu]
+pattern: mobility
+position: hanging
+level: advanced
+goals: [mobility, strength]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from a low bar or rings with straight arms.
+    - Tuck your knees and pass your feet between your hands.
+    - Let your body turn over slowly until your shoulders stretch.
+    - Come back the same way, without letting go.
+  fr:
+    - Suspendez-vous à une barre basse ou à des anneaux, bras tendus.
+    - Ramenez les genoux et passez les pieds entre les mains.
+    - Laissez le corps basculer lentement jusqu'à étirer les épaules.
+    - Revenez par le même chemin, sans lâcher.
+breathing: hold
+cautions: [hang, shoulder]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: stages-run-together, form: tempo}
+easier: [hanging-leg-raise]
+harder: [back-lever]
+animation:
+  file: skin-the-cat
+  seconds: 7
+  angles:
+    knee: [5, 160]
+    hip: [0, 150]
+    ankle: [-45, -30]
+    shoulder: [30, 155]
+    elbow: [20, 70]
+    spine: [0, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

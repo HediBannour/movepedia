@@ -1,0 +1,54 @@
+id: mv-1952
+slug: single-arm-dumbbell-kickback
+name: {en: Single-Arm Dumbbell Kickback, fr: "Extension d'un bras vers l'arrière, haltère"}
+aliases:
+  en: [One-Arm Dumbbell Kickback, Single-Arm Tricep Kickback]
+  fr: [Kickback triceps à un bras]
+pattern: elbow_extension
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with one foot in front of the other, lean forward with a flat back and rest one hand on your front thigh. Hold a dumbbell in the other hand.
+    - Lift that upper arm level with your trunk and keep it there.
+    - Straighten the elbow backwards.
+    - Bend it again slowly. Change arms after your set.
+  fr:
+    - Debout, un pied devant l'autre, penchez-vous dos plat et posez une main sur la cuisse avant. Tenez un haltère dans l'autre main.
+    - Montez ce bras dans l'axe du buste et gardez-le là.
+    - Tendez le coude vers l'arrière.
+    - Repliez-le lentement. Changez de bras après la série.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: elbow-drops, form: drop}
+  - {id: body-jerks-up, form: swing}
+  - {id: arm-does-not-straighten, form: half}
+easier: []
+harder: []
+animation:
+  file: single-arm-dumbbell-kickback
+  seconds: 3
+  angles:
+    shoulder: [10, 25]
+    elbow: [5, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

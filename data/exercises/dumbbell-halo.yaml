@@ -1,0 +1,59 @@
+id: mv-0330
+slug: dumbbell-halo
+name: {en: Dumbbell Halo, fr: Cercle autour de la tête avec haltère}
+aliases:
+  en: [DB Halo, Dumbbell Head Halo, Dumbbell Shoulder Halo]
+  fr: [Halo]
+pattern: mobility
+position: standing
+level: intermediate
+goals: [mobility, warmup]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall, belly tight. Hold one dumbbell with both hands.
+    - Move the weight slowly around your head, close to it.
+    - Keep your head and trunk still.
+    - Come back to the front and change direction.
+  fr:
+    - Debout, ventre serré. Tenez un haltère à deux mains.
+    - Faites passer lentement la charge autour de la tête, tout près.
+    - Gardez la tête et le buste immobiles.
+    - Revenez devant et changez de sens.
+breathing: rhythm
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: head-drops-forward, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: dumbbell-halo
+  seconds: 3.8
+  angles:
+    shoulder: [55, 170]
+    elbow: [15, 140]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

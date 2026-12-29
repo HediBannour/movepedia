@@ -1,0 +1,76 @@
+id: mv-0517
+slug: hang-clean
+name: {en: Hang Clean, fr: Épaulé départ haut}
+aliases:
+  en: [Hang Squat Clean, Full Hang Clean, Barbell Hang Clean]
+  fr: [Hang clean]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the bar just above your knees, close to your legs, back flat, arms straight.
+    - Stand up fast by straightening your hips, knees and ankles.
+    - Pull yourself under the bar and turn your elbows forward.
+    - Catch it on the front of your shoulders in a full front squat, then stand tall.
+  fr:
+    - Tenez la barre juste au-dessus des genoux, près des jambes, dos plat, bras tendus.
+    - Redressez-vous vite en tendant hanches, genoux et chevilles.
+    - Glissez sous la barre et passez les coudes vers l'avant.
+    - Réceptionnez-la sur l'avant des épaules, en squat avant complet, puis redressez-vous.
+breathing: brace
+cautions: [heavy, technique]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: [power-clean]
+harder: [barbell-clean-and-press]
+animation:
+  file: hang-clean
+  seconds: 5
+  angles:
+    knee: [5, 135]
+    hip: [-5, 105]
+    hip_side: [5, 20]
+    ankle: [-15, 45]
+    shoulder: [25, 90]
+    elbow: [20, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1136/bjsports-2015-094951
+    authors: Hackett et al.
+    title: "Olympic weightlifting training improves vertical jump height in sportspeople: a systematic review with meta-analysis"
+    year: 2016
+    read: abstract
+    claim:
+      en: In athletes and sports students, training with weightlifting movements improved the height of the jump.
+      fr: Chez des sportifs et des étudiants en sport, s'entraîner avec des mouvements d'haltérophilie a amélioré la hauteur de saut.
+    passage: OW is an effective training method to improve VJ height.
+    level: meta-analysis
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

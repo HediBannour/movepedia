@@ -1,0 +1,56 @@
+id: mv-0941
+slug: dumbbell-around-the-world
+name: {en: Dumbbell Around the World, fr: Tour du monde aux haltères}
+aliases:
+  en: [Chest Around the World, Lying Around the World]
+  fr: [Arcs de cercle couché aux haltères]
+pattern: chest_fly
+position: supine
+level: intermediate
+goals: [muscle]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on a bench with a light dumbbell in each hand beside your thighs, palms up.
+    - Move your arms out and around in a wide arc until they meet above your head.
+    - Keep your elbows slightly bent.
+    - Come back along the same path.
+  fr:
+    - Allongez-vous sur un banc, un haltère léger dans chaque main près des cuisses, paumes vers le haut.
+    - Faites décrire aux bras un large arc jusqu'à les réunir au-dessus de la tête.
+    - Gardez les coudes légèrement pliés.
+    - Revenez par le même chemin.
+breathing: lift
+cautions: [shoulder, bench]
+mistakes:
+  - {id: elbows-bend-too-much, form: bent}
+  - {id: arms-go-too-low, form: far}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: lower-back-arches}
+easier: []
+harder: []
+animation:
+  file: dumbbell-around-the-world
+  seconds: 5
+  angles:
+    shoulder: [20, 170]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

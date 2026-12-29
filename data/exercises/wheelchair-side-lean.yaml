@@ -1,0 +1,55 @@
+id: mv-0816
+slug: wheelchair-side-lean
+name: {en: Wheelchair Side Lean, fr: Inclinaison sur le côté en fauteuil}
+aliases:
+  en: [Side Lean Weight Shift]
+  fr: [Report d'appui sur le côté]
+pattern: lateral_trunk
+position: seated
+level: beginner
+goals: [mobility, daily]
+practices: []
+equipment: [wheelchair]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock the brakes and hold one wheel or armrest.
+    - Lean to that side until the opposite hip becomes light.
+    - Stay for a few breaths.
+    - Push back to the centre and change sides.
+  fr:
+    - Bloquez les freins et tenez une roue ou un accoudoir.
+    - Penchez-vous de ce côté jusqu'à alléger la fesse opposée.
+    - Restez quelques respirations.
+    - Revenez au centre en poussant et changez de côté.
+breathing: calm
+cautions: [balance]
+mistakes:
+  - {id: bending-forward-as-well, form: lean}
+  - {id: not-far-enough-torso, form: half}
+easier: []
+harder: [wheelchair-side-bend]
+animation:
+  file: wheelchair-side-lean
+  seconds: 7
+  angles:
+    shoulder: [25, 90]
+    elbow: [15, 40]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: [sensitive]
+audience: [wheelchair]
+reviews: []
+translations: {fr: machine}

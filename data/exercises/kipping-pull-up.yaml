@@ -1,0 +1,61 @@
+id: mv-1995
+slug: kipping-pull-up
+name: {en: Kipping Pull-Up, fr: Traction avec élan}
+aliases:
+  en: [Kip Pull-Up, Gymnastic Kipping Pull-Up]
+  fr: [Kipping pull-up]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [power, conditioning]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: core, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms. Palms face away from you, hands a little wider than your shoulders.
+    - Swing between an arch and a hollow shape, arms straight, legs together.
+    - From the hollow, drive your hips up and pull at the same moment until your chin is above the bar.
+    - Push yourself away from the bar and go back into the arch. Learn strict pull-ups first.
+  fr:
+    - Suspendez-vous à la barre, bras tendus. Paumes vers l'avant, mains un peu plus larges que les épaules.
+    - Balancez-vous entre une forme cambrée et une forme creuse, bras tendus, jambes serrées.
+    - Depuis la forme creuse, montez les hanches et tirez au même moment jusqu'à passer le menton au-dessus de la barre.
+    - Repoussez-vous de la barre et revenez en forme cambrée. Maîtrisez d'abord les tractions strictes.
+breathing: rhythm
+cautions: [hard, hang, shoulder]
+mistakes:
+  - {id: knees-bend-in-the-swing, form: knees}
+  - {id: arms-pull-too-early, form: bent}
+easier: []
+harder: []
+animation:
+  file: kipping-pull-up
+  seconds: 2.3
+  angles:
+    knee: [10, 30]
+    hip: [-20, 30]
+    shoulder: [55, 155]
+    elbow: [20, 145]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,54 @@
+id: mv-1594
+slug: half-locust-pose
+name: {en: Half Locust Pose, fr: Posture de la demi-sauterelle}
+aliases:
+  en: [Ardha Salabhasana, Single-Leg Locust, One-Leg Locust Pose]
+  fr: [Ardha Salabhasana]
+pattern: trunk_extension
+position: prone
+level: beginner
+goals: [strength, posture]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your stomach with your arms along your body and your forehead or chin on the mat.
+    - Lengthen one leg and lift it off the floor without bending the knee.
+    - Keep both hip bones down.
+    - Hold and breathe, lower gently and change legs.
+  fr:
+    - À plat ventre, bras le long du corps, front ou menton sur le tapis.
+    - Allongez une jambe et décollez-la du sol sans plier le genou.
+    - Gardez les deux os du bassin au sol.
+    - Tenez en respirant, redescendez doucement et changez de jambe.
+breathing: hold
+cautions: [spine]
+mistakes:
+  - {id: hips-roll-open, form: open}
+  - {id: lifted-leg-bends, form: knees}
+easier: []
+harder: [locust-pose]
+animation:
+  file: half-locust-pose
+  seconds: 6.4
+  angles:
+    knee: [5, 20]
+    hip: [-25, 10]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

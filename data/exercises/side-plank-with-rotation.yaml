@@ -1,0 +1,53 @@
+id: mv-0846
+slug: side-plank-with-rotation
+name: {en: Side Plank with Rotation, fr: Planche latérale avec rotation}
+aliases:
+  en: [Side Plank Reach-Through, Thread the Needle Side Plank]
+  fr: [Planche latérale bras sous le corps]
+pattern: lateral_trunk
+position: side
+level: intermediate
+goals: [strength, mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Start in a side plank on your forearm with the upper arm raised.
+    - Turn your chest down and slide the arm under your body.
+    - Keep your hips high.
+    - Turn back and raise the arm again. Change sides.
+  fr:
+    - Partez en planche latérale sur l'avant-bras, bras du dessus levé.
+    - Tournez la poitrine vers le sol et passez le bras sous le corps.
+    - Gardez les hanches hautes.
+    - Revenez et relevez le bras. Changez de côté.
+breathing: lift
+cautions: [hold]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: rushing-the-reps, form: tempo}
+easier: [elbow-side-plank]
+harder: [side-plank-knee-to-elbow]
+animation:
+  file: side-plank-with-rotation
+  seconds: 4.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,52 @@
+id: mv-1940
+slug: seated-ez-bar-overhead-triceps-extension
+name: {en: Seated EZ Bar Overhead Triceps Extension, fr: Extension des triceps assis à la barre EZ}
+aliases:
+  en: [Seated EZ-Bar French Press, Seated EZ Bar Tricep Extension]
+  fr: [French press assis à la barre EZ]
+pattern: elbow_extension
+position: seated
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [ez_bar, bench]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your back on the pad and hold the EZ bar above your head by its angled parts, elbows pointing up.
+    - Keep your upper arms still.
+    - Lower the weight slowly behind your head.
+    - Straighten your arms again without arching your back.
+  fr:
+    - Asseyez-vous droit, dos au dossier, et tenez la barre EZ au-dessus de la tête par ses parties coudées, coudes vers le haut.
+    - Gardez le haut des bras immobile.
+    - Descendez lentement la charge derrière la tête.
+    - Tendez de nouveau les bras sans creuser le dos.
+breathing: lift
+cautions: [elbow, overhead]
+mistakes:
+  - {id: elbows-spread-apart, form: flare}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: seated-ez-bar-overhead-triceps-extension
+  seconds: 3.2
+  angles:
+    elbow: [10, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

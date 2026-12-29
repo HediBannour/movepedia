@@ -1,0 +1,55 @@
+id: mv-0796
+slug: front-split
+name: {en: Front Split, fr: Grand écart avant}
+aliases:
+  en: [Splits, Hanumanasana]
+  fr: [Hanumanasana, Grand écart facial avant]
+pattern: stretch
+position: seated
+level: advanced
+goals: [mobility]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Warm up well, then kneel with one leg forward.
+    - Slide the front heel forward and the back knee backward.
+    - Keep both hips facing forward and hold yourself up with your hands.
+    - Stop as soon as it pulls strongly and breathe. Change sides.
+  fr:
+    - Échauffez-vous bien, puis à genoux, avancez une jambe.
+    - Glissez le talon avant vers l'avant et le genou arrière vers l'arrière.
+    - Gardez les deux hanches vers l'avant et soutenez-vous avec les mains.
+    - Arrêtez-vous dès que cela tire fort et respirez. Changez de côté.
+breathing: calm
+cautions: [hard, comfort]
+mistakes:
+  - {id: hips-roll-open, form: open}
+  - {id: back-loses-its-length, form: back}
+easier: [low-lunge, half-splits-pose]
+harder: []
+animation:
+  file: front-split
+  seconds: 7
+  angles:
+    knee: [5, 25]
+    hip: [-75, -15]
+    shoulder: [10, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-0218
+slug: cable-incline-bench-press
+name: {en: Cable Incline Bench Press, fr: Développé incliné aux poulies}
+aliases:
+  en: [Incline Cable Press, Cable Incline Press, Upper Chest Cable Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable, incline_bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the bench at about 30 degrees and lie back with your feet flat and your shoulder blades pulled together. Hold the low handles of both pulleys.
+    - Bend your elbows and lower the weights slowly beside your chest.
+    - Keep your wrists straight above your elbows.
+    - Push the weights up until your arms are straight.
+  fr:
+    - Réglez le banc à 30 degrés environ et installez-vous, pieds à plat, omoplates serrées. Tenez les poignées basses des deux poulies.
+    - Pliez les coudes et descendez lentement les charges de chaque côté de la poitrine.
+    - Gardez les poignets droits, au-dessus des coudes.
+    - Poussez les charges jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: []
+harder: []
+animation:
+  file: cable-incline-bench-press
+  seconds: 3.4
+  angles:
+    shoulder: [55, 85]
+    elbow: [25, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

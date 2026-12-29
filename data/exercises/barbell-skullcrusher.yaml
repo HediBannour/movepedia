@@ -1,0 +1,59 @@
+id: mv-0224
+slug: barbell-skullcrusher
+name: {en: Barbell Skullcrusher, fr: Extension des bras allongé à la barre}
+aliases:
+  en:
+    - Barbell Skullcrusher on a Flat Bench
+    - Barbell Skull Crusher
+    - Flat Bench Barbell Skullcrusher
+    - Barbell Lying Triceps Extension
+    - Barbell Lying Triceps Press
+  fr: [Barre au front, Skullcrusher]
+pattern: elbow_extension
+position: supine
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [barbell, bench]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench and hold the barbell above your shoulders, hands closer than shoulder width, arms straight.
+    - Keep your upper arms still and bend only your elbows.
+    - Lower the weight slowly towards the top of your head.
+    - Straighten your arms again.
+  fr:
+    - Allongez-vous sur le banc, la barre au-dessus des épaules, mains plus serrées que les épaules, bras tendus.
+    - Gardez le haut des bras immobile et pliez seulement les coudes.
+    - Descendez lentement la charge vers le haut de la tête.
+    - Tendez de nouveau les bras.
+breathing: lower
+cautions: [elbow]
+mistakes:
+  - {id: elbows-spread-apart, form: wide}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: hips-come-off-the-bench, form: hips}
+easier: [dumbbell-skullcrusher]
+harder: [standing-barbell-overhead-triceps-extension]
+animation:
+  file: barbell-skullcrusher
+  seconds: 3.4
+  angles:
+    elbow: [10, 100]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

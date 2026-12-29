@@ -1,0 +1,54 @@
+id: mv-1210
+slug: ball-glute-massage
+name: {en: Glute Massage on a Ball, fr: Massage du fessier sur une balle}
+aliases:
+  en: [Lacrosse Ball Glute Release]
+  fr: [Balle sous la fesse]
+pattern: mobility
+position: seated
+level: beginner
+goals: [recovery, mobility]
+practices: [massage]
+equipment: [massage_ball, mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit on the floor with a small ball under one buttock, hands behind you.
+    - Move slowly until you find a tight spot in the muscle.
+    - Stay on it for a few breaths.
+    - Avoid the middle of the buttock if your leg tingles. Change sides.
+  fr:
+    - Asseyez-vous au sol, une petite balle sous une fesse, mains derrière vous.
+    - Déplacez-vous lentement jusqu'à trouver un point tendu dans le muscle.
+    - Restez-y quelques respirations.
+    - Évitez le milieu de la fesse si la jambe fourmille. Changez de côté.
+breathing: calm
+cautions: [massage]
+mistakes:
+  - {id: upper-back-slouches, form: back}
+  - {id: shoulders-creep-up-to-the-ears}
+  - {id: rolling-too-fast, form: tempo}
+  - {id: pressing-too-hard}
+  - {id: holding-the-breath}
+easier: []
+harder: []
+animation:
+  file: ball-glute-massage
+  seconds: 5
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

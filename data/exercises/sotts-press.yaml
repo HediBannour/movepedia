@@ -1,0 +1,58 @@
+id: mv-0918
+slug: sotts-press
+name: {en: Sotts Press, fr: Développé Sotts}
+aliases:
+  en: [Press in the Squat, Squat Press]
+  fr: [Développé en position de squat]
+pattern: vertical_push
+position: standing
+level: advanced
+goals: [strength, mobility]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Take a bar, empty at first, on your shoulders and sit into a deep squat.
+    - Keep your heels down and your chest up.
+    - Press the bar overhead without leaving the squat.
+    - Bring it back to your shoulders, then stand up after the last rep.
+  fr:
+    - Prenez une barre, vide au début, sur les épaules et descendez en squat profond.
+    - Gardez les talons au sol et la poitrine haute.
+    - Poussez la barre au-dessus de la tête sans quitter le squat.
+    - Ramenez-la aux épaules, puis relevez-vous après la dernière répétition.
+breathing: brace
+cautions: [hard, overhead]
+mistakes:
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: torso-leans-forward, form: lean}
+  - {id: arms-stop-short, form: half}
+easier: [barbell-overhead-squat]
+harder: []
+animation:
+  file: sotts-press
+  seconds: 4
+  angles:
+    shoulder: [30, 155]
+    elbow: [20, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

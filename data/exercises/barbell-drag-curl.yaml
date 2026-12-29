@@ -1,0 +1,56 @@
+id: mv-0344
+slug: barbell-drag-curl
+name: {en: Barbell Drag Curl, fr: "Flexion des bras, barre contre le corps"}
+aliases:
+  en: [Drag Curl, Barbell Bicep Drag Curl, BB Drag Curl]
+  fr: [Drag curl]
+pattern: elbow_flexion
+position: standing
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall and hold the barbell in front of your thighs, palms facing forward, hands shoulder-width apart.
+    - Pull your elbows back and let the bar slide up along your body.
+    - Stop at the bottom of your chest, without lifting your shoulders.
+    - Lower slowly by the same path until your arms are straight.
+  fr:
+    - Debout, bien droit, tenez la barre devant les cuisses, paumes vers l'avant, mains à largeur d'épaules.
+    - Tirez les coudes vers l'arrière et laissez la barre glisser le long du corps.
+    - Arrêtez-vous sous la poitrine, sans monter les épaules.
+    - Redescendez lentement par le même chemin jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: elbows-drift-forward, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+easier: [barbell-curl]
+harder: []
+animation:
+  file: barbell-drag-curl
+  seconds: 3.2
+  angles:
+    shoulder: [5, 25]
+    elbow: [15, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

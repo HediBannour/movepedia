@@ -1,0 +1,58 @@
+id: mv-0995
+slug: explosive-pull-up
+name: {en: Explosive Pull-Up, fr: Traction explosive}
+aliases:
+  en: [High Pull-Up]
+  fr: [Traction haute]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [power, strength]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with your shoulders pulled down.
+    - Pull as fast as you can and bring your chest to the bar.
+    - Do not swing your legs.
+    - Lower yourself slowly before the next rep.
+  fr:
+    - Suspendez-vous à la barre, épaules basses.
+    - Tirez le plus vite possible et amenez la poitrine à la barre.
+    - Ne balancez pas les jambes.
+    - Redescendez lentement avant la suivante.
+breathing: sharp
+cautions: [hard, hang]
+mistakes:
+  - {id: legs-kick-to-help, form: swing}
+  - {id: chest-stays-far-from-the-bar, form: half}
+  - {id: speed-without-control, form: tempo}
+  - {id: shoulders-creep-up-to-the-ears}
+easier: [pull-ups]
+harder: [muscle-up]
+animation:
+  file: explosive-pull-up
+  seconds: 2.5
+  angles:
+    shoulder: [60, 155]
+    elbow: [20, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

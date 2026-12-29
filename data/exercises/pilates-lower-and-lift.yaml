@@ -1,0 +1,53 @@
+id: mv-0743
+slug: pilates-lower-and-lift
+name: {en: Pilates Lower and Lift, fr: Descente et montée des jambes (Pilates)}
+aliases:
+  en: [Double Straight Leg Stretch, Lower Lift]
+  fr: [Lower lift]
+pattern: trunk_stability
+position: supine
+level: intermediate
+goals: [strength]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your hands behind your head and your legs towards the ceiling.
+    - Lower both legs slowly while your lower back stays down.
+    - Stop before your back arches.
+    - Lift your legs again as you breathe out.
+  fr:
+    - Sur le dos, mains derrière la tête, jambes vers le plafond.
+    - Descendez lentement les deux jambes, bas du dos au sol.
+    - Arrêtez-vous avant que le dos ne se creuse.
+    - Remontez les jambes en soufflant.
+breathing: lift
+cautions: [lowback]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: knees-bend, form: knees}
+  - {id: pulling-on-the-neck, form: neck}
+easier: [pilates-double-leg-stretch]
+harder: []
+animation:
+  file: pilates-lower-and-lift
+  seconds: 3.6
+  angles:
+    hip: [40, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-0847
+slug: side-plank-knee-to-elbow
+name: {en: Side Plank Knee to Elbow, fr: "Planche latérale, genou au coude"}
+aliases:
+  en: [Side Plank Crunch]
+  fr: [Crunch en planche latérale]
+pattern: lateral_trunk
+position: side
+level: advanced
+goals: [strength, balance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Start in a side plank on your forearm, with the upper arm and leg stretched.
+    - Bring your upper elbow and knee together.
+    - Stretch them out again.
+    - Keep your hips high. Change sides.
+  fr:
+    - Partez en planche latérale sur l'avant-bras, bras et jambe du dessus tendus.
+    - Rapprochez le coude et le genou du dessus.
+    - Tendez-les de nouveau.
+    - Gardez les hanches hautes. Changez de côté.
+breathing: lift
+cautions: [hold]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: chest-rolls-forward, form: roll}
+  - {id: rushing-the-reps, form: tempo}
+easier: [side-plank-with-rotation]
+harder: []
+animation:
+  file: side-plank-knee-to-elbow
+  seconds: 3.2
+  angles:
+    knee: [5, 115]
+    hip: [0, 115]
+    shoulder: [90, 175]
+    elbow: [10, 105]
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

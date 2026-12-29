@@ -1,0 +1,63 @@
+id: mv-1408
+slug: bowling-delivery
+name: {en: Bowling Delivery, fr: Lancer de bowling}
+aliases:
+  en: [Bowling Throw, Bowling Release, Ten-Pin Bowling]
+  fr: [Lancer de boule au bowling]
+pattern: lunge
+position: standing
+level: beginner
+goals: [coordination, balance]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with the ball in both hands in front of you.
+    - Step forward and let the ball swing down and back, arm straight.
+    - Step low onto the opposite foot, knee bent, back long.
+    - Swing your arm forward and let the ball roll off your hand close to the floor.
+  fr:
+    - Debout, bien droit, boule tenue à deux mains devant vous.
+    - Avancez et laissez la boule descendre puis partir en arrière, bras tendu.
+    - Descendez sur le pied opposé, genou plié, dos long.
+    - Ramenez le bras vers l'avant et laissez la boule rouler hors de la main, tout près du sol.
+breathing: rhythm
+cautions: [gesture, knee]
+mistakes:
+  - {id: legs-stay-too-straight, form: stiff}
+  - {id: arm-bends-in-the-swing, form: bent}
+  - {id: back-rounds, form: back}
+easier: []
+harder: []
+animation:
+  file: bowling-delivery
+  seconds: 4.2
+  angles:
+    knee: [40, 95]
+    hip: [25, 95]
+    hip_side: [0, 30]
+    ankle: [10, 40]
+    shoulder: [15, 115]
+    elbow: [5, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

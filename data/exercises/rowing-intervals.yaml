@@ -1,0 +1,64 @@
+id: mv-0667
+slug: rowing-intervals
+name: {en: Rowing Intervals, fr: Rameur fractionné}
+aliases:
+  en: [Erg Intervals, Row Intervals, Interval Rowing, Rowing HIIT]
+  fr: []
+pattern: locomotion
+position: seated
+level: intermediate
+goals: [conditioning, endurance]
+practices: []
+equipment: [rower]
+muscles:
+  - {id: quads, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Strap in your feet and hold the handle, arms straight, back flat. Alternate hard and easy periods.
+    - Push with your legs first.
+    - Then lean back slightly and pull the handle to your lower ribs.
+    - "Return in the reverse order: arms, trunk, legs."
+  fr:
+    - Attachez les pieds et tenez la poignée, bras tendus, dos plat. Alternez périodes dures et faciles.
+    - Poussez d'abord avec les jambes.
+    - Inclinez-vous ensuite légèrement et tirez la poignée vers le bas des côtes.
+    - "Revenez dans l'ordre inverse : bras, buste, jambes."
+breathing: rhythm
+cautions: [cardio, back]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: leaning-too-far-back, form: over}
+easier: [steady-state-rowing-machine]
+harder: [rowing-sprint]
+animation:
+  file: rowing-intervals
+  seconds: 2.1
+  angles:
+    knee: [35, 130]
+    hip: [70, 155]
+    ankle: [-10, 55]
+    shoulder: [25, 120]
+    elbow: [5, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

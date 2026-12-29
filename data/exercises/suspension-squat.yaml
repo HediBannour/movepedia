@@ -1,0 +1,60 @@
+id: mv-0568
+slug: suspension-squat
+name: {en: Suspension Squat, fr: Squat aux sangles}
+aliases:
+  en: [Suspension Strap Squat, Suspension Assisted Squat, Suspended Squat]
+  fr: [TRX squat]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, balance, daily]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the handles in front of you with slightly bent arms.
+    - Sit back and down; use the straps only for balance.
+    - Keep your heels on the floor.
+    - Push through your feet to stand up.
+  fr:
+    - Tenez les poignées devant vous, bras légèrement pliés.
+    - Asseyez-vous vers l'arrière ; les sangles ne servent qu'à l'équilibre.
+    - Gardez les talons au sol.
+    - Poussez dans les pieds pour vous relever.
+breathing: lower
+cautions: [strap]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: hanging-on-the-straps, form: lean}
+  - {id: back-rounds, form: back}
+easier: []
+harder: [bodyweight-squat]
+animation:
+  file: suspension-squat
+  seconds: 3.4
+  angles:
+    knee: [5, 125]
+    hip: [-10, 105]
+    ankle: [15, 50]
+    shoulder: [15, 105]
+    elbow: [45, 90]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-1969
+slug: band-seated-row
+name: {en: Band Seated Row, fr: Tirage assis au sol avec élastique}
+aliases:
+  en: [Seated Band Row, Seated Resistance Band Row, Long-Sitting Band Row]
+  fr: [Rowing assis avec élastique]
+pattern: horizontal_pull
+position: seated
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [band, mat]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall on the floor with your legs almost straight. Loop a band around your feet and hold one end in each hand.
+    - Start with straight arms.
+    - Pull your hands towards your belly and squeeze your shoulder blades together.
+    - Return slowly without rounding your back.
+  fr:
+    - Asseyez-vous au sol, buste droit, jambes presque tendues. Passez un élastique autour des pieds et tenez une extrémité dans chaque main.
+    - Partez bras tendus.
+    - Tirez les mains vers le ventre en serrant les omoplates.
+    - Revenez lentement sans arrondir le dos.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: elbows-stop-too-early, form: half}
+  - {id: body-swings-to-help, form: swing}
+easier: []
+harder: []
+animation:
+  file: band-seated-row
+  seconds: 3
+  angles:
+    shoulder: [10, 60]
+    elbow: [25, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

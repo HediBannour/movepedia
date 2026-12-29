@@ -1,0 +1,60 @@
+id: mv-1704
+slug: suitcase-split-squat
+name: {en: Suitcase Split Squat, fr: "Squat en fente, un seul haltère"}
+aliases:
+  en: [Single-Dumbbell Split Squat, Offset Split Squat, Contralateral Split Squat]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in a long stride, one foot in front, the back heel lifted. Hold one dumbbell at your side, on the side of the back leg, and rest the other hand on your hip.
+    - Lower straight down until the back knee is just above the floor.
+    - Keep your front heel down and your knee in line with your toes. Do not lean towards the weight.
+    - Push through the front foot to rise. Your feet stay in place. Change sides after your set.
+  fr:
+    - En grande fente, un pied devant, talon arrière décollé. Tenez un seul haltère le long du corps, du côté de la jambe arrière, l'autre main sur la hanche.
+    - Descendez à la verticale jusqu'à ce que le genou arrière soit juste au-dessus du sol.
+    - Gardez le talon avant au sol et le genou dans l'axe des orteils. Ne penchez pas du côté de la charge.
+    - Poussez sur le pied avant pour remonter. Les pieds ne bougent pas. Changez de côté après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [bodyweight-split-squat]
+harder: []
+animation:
+  file: suitcase-split-squat
+  seconds: 3.8
+  angles:
+    knee: [25, 105]
+    hip: [35, 85]
+    ankle: [0, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

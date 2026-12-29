@@ -1,0 +1,55 @@
+id: mv-0999
+slug: one-arm-dead-hang
+name: {en: One-Arm Dead Hang, fr: Suspension à un bras}
+aliases:
+  en: [Single-Arm Hang]
+  fr: [Suspension une main]
+pattern: wrist
+position: hanging
+level: intermediate
+goals: [strength, endurance]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: lats, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Hang from a bar with both hands.
+    - Move your weight to one side and let go with the other hand.
+    - Keep your shoulder active and your body still.
+    - Change hands before your grip opens.
+  fr:
+    - Suspendez-vous à une barre des deux mains.
+    - Déplacez votre poids d'un côté et lâchez l'autre main.
+    - Gardez l'épaule active et le corps immobile.
+    - Changez de main avant que la prise ne lâche.
+breathing: hold
+cautions: [hang, shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: loose}
+  - {id: body-turns, form: turn}
+  - {id: body-does-not-stay-still}
+  - {id: grip-gives-up-first}
+easier: [active-hang]
+harder: []
+animation:
+  file: one-arm-dead-hang
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

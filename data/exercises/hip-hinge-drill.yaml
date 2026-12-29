@@ -1,0 +1,59 @@
+id: mv-0122
+slug: hip-hinge-drill
+name: {en: Hip Hinge Drill, fr: Apprentissage de la flexion de hanches}
+aliases:
+  en: [Standing Hip Hinge Drill, Hinge Pattern Drill]
+  fr: [Hip hinge]
+pattern: hinge
+position: standing
+level: beginner
+goals: [coordination, warmup]
+practices: []
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart, knees slightly bent, your fingers in the fold of your hips.
+    - Push your hips back, as if your fingers were pressing them, and lean your trunk forward with a flat back.
+    - Stop before your back rounds.
+    - Push your hips forward to stand up.
+  fr:
+    - Debout, pieds à largeur de hanches, genoux légèrement pliés, les doigts dans le pli des hanches.
+    - Reculez les hanches, comme si vos doigts les poussaient, et penchez le buste vers l'avant, dos plat.
+    - Arrêtez-vous avant que le dos ne s'arrondisse.
+    - Poussez les hanches vers l'avant pour vous redresser.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: [bodyweight-deadlift, band-good-morning]
+animation:
+  file: hip-hinge-drill
+  seconds: 4
+  angles:
+    knee: [5, 40]
+    hip: [-5, 95]
+    shoulder: [35, 50]
+    elbow: [55, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

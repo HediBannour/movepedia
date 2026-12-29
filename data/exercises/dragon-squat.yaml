@@ -1,0 +1,63 @@
+id: mv-1009
+slug: dragon-squat
+name: {en: Dragon Squat, fr: Squat dragon}
+aliases:
+  en: [Dragon Pistol Squat]
+  fr: [Squat jambe croisée derrière]
+pattern: squat
+position: standing
+level: advanced
+goals: [strength, balance, mobility]
+practices: [calisthenics]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg.
+    - As you squat, pass the other leg behind you and out to the opposite side.
+    - Keep it straight and just above the floor.
+    - Stand up and bring the leg back. Change legs after your set.
+  fr:
+    - Debout sur une jambe.
+    - En descendant, passez l'autre jambe derrière vous, vers le côté opposé.
+    - Gardez-la tendue, juste au-dessus du sol.
+    - Remontez en ramenant la jambe. Changez de jambe après la série.
+breathing: lower
+cautions: [hard, knee]
+mistakes:
+  - {id: knee-caves-in, form: knee}
+  - {id: heels-come-off-the-floor, form: heel}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: torso-tips-over-the-front-leg}
+easier: [shrimp-squat]
+harder: []
+animation:
+  file: dragon-squat
+  seconds: 5.6
+  angles:
+    knee: [10, 150]
+    hip: [5, 170]
+    hip_side: [0, 85]
+    ankle: [5, 45]
+    shoulder: [90, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,60 @@
+id: mv-1232
+slug: golfers-lift
+name: {en: One-Leg Pick-Up, fr: Ramasser un petit objet}
+aliases:
+  en: [Golfer's Lift]
+  fr: [Ramassage du golfeur]
+pattern: hinge
+position: standing
+level: beginner
+goals: [daily, balance]
+practices: []
+equipment: [support]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand beside a stool or a low table and put one hand on it as you lean.
+    - Lean forward from your hips and let the opposite leg go up behind you.
+    - Pick up the light object.
+    - Bring the leg down to stand up straight. Change sides after your set.
+  fr:
+    - Tenez-vous près d'un tabouret ou d'une table basse et posez-y une main en vous penchant.
+    - Penchez-vous à partir des hanches et laissez la jambe opposée monter derrière vous.
+    - Ramassez l'objet léger.
+    - Redescendez la jambe pour vous redresser. Changez de côté après la série.
+breathing: lift
+cautions: [balance, back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-roll-open, form: open}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: golfers-lift
+  seconds: 10
+  angles:
+    knee: [5, 40]
+    hip: [0, 125]
+    ankle: [-10, 5]
+    shoulder: [10, 100]
+    elbow: [5, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

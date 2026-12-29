@@ -1,0 +1,59 @@
+id: mv-1211
+slug: ball-shoulder-blade-massage
+name: {en: Shoulder Blade Massage on a Ball, fr: Massage près de l'omoplate avec une balle}
+aliases:
+  en: [Wall Ball Upper Back Release]
+  fr: [Balle dans le dos contre un mur]
+pattern: mobility
+position: standing
+level: beginner
+goals: [recovery, daily]
+practices: [massage]
+equipment: [massage_ball, wall]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: traps, role: primary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand with your back to a wall and a small ball between the wall and the muscle beside your shoulder blade.
+    - Lean gently on it.
+    - Bend your knees a little to make it roll.
+    - Never put the ball on your spine. Change sides.
+  fr:
+    - Dos à un mur, une petite balle entre le mur et le muscle à côté de l'omoplate.
+    - Appuyez-vous doucement.
+    - Pliez un peu les genoux pour la faire rouler.
+    - Ne placez jamais la balle sur la colonne. Changez de côté.
+breathing: calm
+cautions: [massage]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: upper-back-slouches, form: back}
+  - {id: rolling-too-fast, form: tempo}
+  - {id: forcing-until-it-hurts}
+  - {id: rolling-over-a-joint}
+  - {id: holding-the-breath}
+easier: []
+harder: []
+animation:
+  file: ball-shoulder-blade-massage
+  seconds: 4.6
+  angles:
+    knee: [5, 55]
+    hip: [10, 40]
+    ankle: [-10, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

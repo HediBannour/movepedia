@@ -1,0 +1,57 @@
+id: mv-0066
+slug: single-leg-barbell-squat-low-box
+name: {en: Single-Leg Barbell Squat (Low Box), fr: "Squat sur une jambe à la barre, caisse basse"}
+aliases:
+  en: []
+  fr: []
+pattern: squat
+position: standing
+level: advanced
+goals: [strength, balance, mobility]
+practices: []
+equipment: [barbell, box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg in front of a low box, the barbell on your upper back, the other leg stretched out in front of you.
+    - Sit back slowly, heel on the floor, until you touch the box.
+    - Push through the whole foot to stand up, without dropping onto the box.
+    - Change legs after the set.
+  fr:
+    - Debout sur une jambe devant une caisse basse, la barre sur le haut du dos, l'autre jambe tendue devant vous.
+    - Asseyez-vous lentement vers l'arrière, talon au sol, jusqu'à toucher la caisse.
+    - Poussez avec tout le pied pour remonter, sans vous laisser tomber sur la caisse.
+    - Changez de jambe après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: stopping-above-the-box, form: half}
+easier: []
+harder: []
+animation:
+  file: single-leg-barbell-squat-low-box
+  seconds: 4.2
+  angles:
+    knee: [5, 100]
+    hip: [20, 125]
+    ankle: [10, 30]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

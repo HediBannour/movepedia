@@ -1,0 +1,58 @@
+id: mv-1182
+slug: shoulder-cars
+name: {en: "Shoulder Circles, Controlled", fr: Grand cercle contrôlé de l'épaule}
+aliases:
+  en: [Shoulder CARs, Controlled Shoulder Rotation]
+  fr: [Rotation articulaire contrôlée de l'épaule]
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, warmup]
+practices: []
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: rotator_cuff, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall and tighten your whole body lightly.
+    - Raise one straight arm in front of you, close to your ear.
+    - Turn your palm out and let the arm go back and down in the largest circle you control.
+    - Come back the other way.
+  fr:
+    - Debout, bien droit, contractez légèrement tout le corps.
+    - Montez un bras tendu devant vous, près de l'oreille.
+    - Tournez la paume et laissez le bras passer derrière puis descendre, en dessinant le plus grand cercle que vous contrôlez.
+    - Revenez dans l'autre sens.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: torso-turns-as-well, form: turn}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: lower-back-arches, form: arch}
+  - {id: elbow-bends}
+  - {id: rushing-the-reps}
+easier: []
+harder: []
+animation:
+  file: shoulder-cars
+  seconds: 6.6
+  angles:
+    shoulder: [15, 175]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

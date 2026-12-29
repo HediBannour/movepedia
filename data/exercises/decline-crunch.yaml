@@ -1,0 +1,55 @@
+id: mv-0482
+slug: decline-crunch
+name: {en: Decline Crunch, fr: Enroulement du buste sur banc décliné}
+aliases:
+  en: [Decline Crunches, Decline Bench Crunch, Decline Ab Crunch]
+  fr: []
+pattern: trunk_flexion
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [decline_bench]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock your feet and lie on the declined bench.
+    - Keep a fist of space between your chin and chest.
+    - Curl your trunk up.
+    - Lower slowly.
+  fr:
+    - Calez les pieds et allongez-vous sur le banc décliné.
+    - Gardez l'espace d'un poing entre le menton et la poitrine.
+    - Enroulez le buste vers le haut.
+    - Redescendez lentement.
+breathing: lift
+cautions: [neck]
+mistakes:
+  - {id: pulling-on-the-neck, form: neck}
+  - {id: only-half-of-the-way-torso, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: decline-crunch
+  seconds: 2.8
+  angles:
+    spine: [0, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

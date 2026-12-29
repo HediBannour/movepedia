@@ -1,0 +1,54 @@
+id: mv-1805
+slug: standing-cable-leg-curl
+name: {en: Standing Cable Leg Curl, fr: "Flexion d'une jambe à la poulie, debout"}
+aliases:
+  en: [Cable Standing Leg Curl, Standing Cable Hamstring Curl]
+  fr: [Leg curl debout à la poulie]
+pattern: knee_flexion
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Face a low pulley with the cuff on one ankle and hold on to the frame.
+    - Bring that heel towards your buttock.
+    - Keep your knees side by side.
+    - Lower slowly against the pull. Change legs.
+  fr:
+    - Face à une poulie basse, la sangle à une cheville, tenez le montant.
+    - Amenez ce talon vers la fesse.
+    - Gardez les genoux côte à côte.
+    - Redescendez lentement en retenant la charge. Changez de jambe.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: knee-swings-forward, form: knee}
+  - {id: only-half-of-the-way-knees, form: half}
+  - {id: torso-leans-forward, form: swing}
+easier: [standing-leg-curl]
+harder: []
+animation:
+  file: standing-cable-leg-curl
+  seconds: 3.2
+  angles:
+    knee: [20, 105]
+    ankle: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

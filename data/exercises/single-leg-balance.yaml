@@ -1,0 +1,55 @@
+id: mv-0624
+slug: single-leg-balance
+name: {en: Single-Leg Balance, fr: Équilibre sur une jambe}
+aliases:
+  en: [Single-Leg Stance, One-Leg Balance Hold]
+  fr: [Se tenir sur un pied]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, coordination, daily]
+practices: []
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand next to a support you can grab.
+    - Lift one foot off the floor and find your balance. Close your eyes only if you feel very steady.
+    - Keep your hips level and look at a fixed point.
+    - Hold, then change legs.
+  fr:
+    - Debout, à côté d'un appui que vous pouvez saisir.
+    - Levez un pied et trouvez votre équilibre. Fermez les yeux seulement si vous êtes très stable.
+    - Gardez le bassin horizontal et regardez un point fixe.
+    - Tenez, puis changez de jambe.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: hip-drops-to-the-side, form: side}
+  - {id: knee-caves-in, form: knees}
+easier: [tandem-walk, short-foot]
+harder: [single-leg-balance-reach, single-leg-stand-on-cushion, clock-reach]
+animation:
+  file: single-leg-balance
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

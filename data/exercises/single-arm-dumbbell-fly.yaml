@@ -1,0 +1,55 @@
+id: mv-1844
+slug: single-arm-dumbbell-fly
+name: {en: Single-Arm Dumbbell Fly, fr: Écarté couché à un bras avec haltère}
+aliases:
+  en: [One-Arm Dumbbell Fly, Single-Arm DB Chest Fly]
+  fr: []
+pattern: chest_fly
+position: supine
+level: beginner
+goals: [muscle, balance]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on the bench with your feet flat and wide. Hold one dumbbell above your shoulder, palm facing in.
+    - Bend your elbow a little and keep that bend; tighten your trunk so that you do not roll.
+    - Open your arm in a wide arc until you feel your chest stretch.
+    - Bring the weight back above you in the same arc. Change arms after your set.
+  fr:
+    - Allongez-vous sur le banc, pieds à plat et écartés. Tenez un haltère au-dessus de l'épaule, paume vers l'intérieur.
+    - Pliez légèrement le coude et gardez cet angle ; serrez le ventre pour ne pas rouler.
+    - Ouvrez le bras en grand arc jusqu'à sentir la poitrine s'étirer.
+    - Ramenez la charge au-dessus de vous par le même arc. Changez de bras après la série.
+breathing: lower
+cautions: [shoulder]
+mistakes:
+  - {id: elbow-bends-into-a-press, form: bent}
+  - {id: arm-goes-too-low, form: far}
+easier: []
+harder: []
+animation:
+  file: single-arm-dumbbell-fly
+  seconds: 3.8
+  angles:
+    shoulder: [80, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

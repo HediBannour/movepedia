@@ -1,0 +1,64 @@
+id: mv-1041
+slug: parallette-l-sit-to-tuck
+name: {en: Parallette Shoot-Through, fr: Passage de jambes sur barres basses}
+aliases:
+  en: [Shoot-Through]
+  fr: [Passage avant-arrière sur parallettes]
+pattern: trunk_stability
+position: support
+level: intermediate
+goals: [strength, coordination]
+practices: [calisthenics]
+equipment: [parallettes]
+muscles:
+  - {id: core, role: primary}
+  - {id: triceps, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Take a push-up position on two low bars.
+    - Pull your knees through your arms and stretch your legs in front of you.
+    - Lift your hips and swing the legs back.
+    - Finish in the push-up position.
+  fr:
+    - En position de pompe sur deux barres basses.
+    - Passez les genoux entre les bras et tendez les jambes devant vous.
+    - Montez les hanches et repassez les jambes vers l'arrière.
+    - Terminez en position de pompe.
+breathing: hold
+cautions: [wrist]
+mistakes:
+  - {id: legs-drop, form: drop}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: stages-run-together, form: tempo}
+  - {id: elbows-bend}
+easier: []
+harder: []
+animation:
+  file: parallette-l-sit-to-tuck
+  seconds: 6.4
+  angles:
+    knee: [5, 135]
+    hip: [30, 145]
+    ankle: [-25, 45]
+    shoulder: [10, 45]
+    elbow: [5, 55]
+    spine: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-0086
+slug: hamstring-curl
+name: {en: Hamstring Curl, fr: Flexion des jambes debout à la machine}
+aliases:
+  en: []
+  fr: [Leg curl debout]
+pattern: knee_flexion
+position: standing
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand facing the pad with your thighs against it and the roller behind one ankle.
+    - Keep your hips on the pad and your trunk still.
+    - Bend the knee and bring your heel towards your buttock.
+    - Lower slowly. Change legs.
+  fr:
+    - Debout face au coussin, cuisses en appui, boudin derrière une cheville.
+    - Gardez les hanches contre le coussin et le buste immobile.
+    - Pliez le genou et ramenez le talon vers la fesse.
+    - Redescendez lentement. Changez de jambe.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: only-half-of-the-way-knees, form: half}
+  - {id: body-tips-forward-to-help, form: lean}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: hamstring-curl
+  seconds: 3.2
+  angles:
+    knee: [35, 110]
+    hip: [10, 25]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

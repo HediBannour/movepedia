@@ -1,0 +1,60 @@
+id: mv-1249
+slug: hand-to-big-toe-pose
+name: {en: Standing Hand-to-Toe Pose, fr: "Posture debout, main au gros orteil"}
+aliases:
+  en: [Utthita Hasta Padangusthasana, Extended Hand-to-Big-Toe]
+  fr: [Utthita Hasta Padangusthasana]
+pattern: balance
+position: standing
+level: intermediate
+goals: [balance, mobility]
+practices: [yoga]
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand on one leg and lift the other knee.
+    - Hold the big toe or loop a strap around the foot.
+    - Straighten the raised leg in front of you.
+    - Keep your back tall, even if the knee stays bent. Change legs.
+  fr:
+    - Debout sur une jambe, montez l'autre genou.
+    - Attrapez le gros orteil ou passez une sangle autour du pied.
+    - Tendez la jambe levée devant vous.
+    - Gardez le dos droit, même si le genou reste plié. Changez de jambe.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: stretched-leg-stays-bent, form: knees}
+  - {id: hips-turn-with-the-leg}
+easier: []
+harder: []
+animation:
+  file: hand-to-big-toe-pose
+  seconds: 6.4
+  angles:
+    knee: [5, 95]
+    hip: [95, 140]
+    ankle: [-20, 5]
+    shoulder: [45, 120]
+    elbow: [5, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

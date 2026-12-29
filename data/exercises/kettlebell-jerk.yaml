@@ -1,0 +1,63 @@
+id: mv-0972
+slug: kettlebell-jerk
+name: {en: Kettlebell Jerk, fr: Jeté au kettlebell}
+aliases:
+  en: [Double Kettlebell Jerk]
+  fr: [Jerk kettlebell]
+pattern: vertical_push
+position: standing
+level: advanced
+goals: [power, conditioning]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: quads, role: primary}
+  - {id: triceps, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with one or two kettlebells at your shoulders, elbows on your sides.
+    - Dip your knees quickly, heels down.
+    - Drive up with your legs, then dip again under the bells as your arms lock.
+    - Stand up straight, then lower the bells to your shoulders.
+  fr:
+    - Debout, un ou deux kettlebells aux épaules, coudes contre le corps.
+    - Fléchissez vite les genoux, talons au sol.
+    - Poussez avec les jambes, puis refléchissez sous les charges en verrouillant les bras.
+    - Redressez-vous, puis ramenez les kettlebells aux épaules.
+breathing: sharp
+cautions: [technique, overhead]
+mistakes:
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: catching-with-stiff-legs}
+easier: [kettlebell-clean]
+harder: [kettlebell-long-cycle]
+animation:
+  file: kettlebell-jerk
+  seconds: 3.8
+  angles:
+    knee: [5, 65]
+    hip: [-5, 35]
+    ankle: [-10, 35]
+    shoulder: [0, 170]
+    elbow: [20, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

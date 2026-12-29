@@ -1,0 +1,58 @@
+id: mv-0557
+slug: suspension-face-pull
+name: {en: Suspension Face Pull, fr: Tirage vers le visage aux sangles}
+aliases:
+  en: [Suspension Strap Face Pull, Suspension High Face Pull, Suspended Face Pull]
+  fr: []
+pattern: rear_delt
+position: standing
+level: intermediate
+goals: [posture, muscle]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: traps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the handles and lean back with straight arms and a straight body.
+    - Pull your shoulder blades together.
+    - Bend your elbows and pull your hands to each side of your face, elbows high, as your body comes up.
+    - Return slowly.
+  fr:
+    - Tenez les poignées et penchez-vous en arrière, bras tendus et corps droit.
+    - Serrez les omoplates.
+    - Pliez les coudes et amenez les mains de chaque côté du visage, coudes hauts, pendant que le corps remonte.
+    - Revenez lentement.
+breathing: lift
+cautions: [strap]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: elbows-stop-too-early, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: suspension-face-pull
+  seconds: 3.2
+  angles:
+    elbow: [20, 135]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

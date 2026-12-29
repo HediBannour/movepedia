@@ -1,0 +1,54 @@
+id: mv-1204
+slug: roller-upper-back
+name: {en: Upper Back Foam Rolling, fr: Automassage du haut du dos au rouleau}
+aliases:
+  en: [Foam Rolling the Upper Back]
+  fr: [Rouleau sur le haut du dos]
+pattern: mobility
+position: supine
+level: beginner
+goals: [recovery, mobility, posture]
+practices: [massage]
+equipment: [roller]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back with a roller across your shoulder blades.
+    - Support your head with your hands and lift your hips a little.
+    - Roll slowly between the bottom of the neck and the bottom of the ribs.
+    - Do not roll onto your lower back.
+  fr:
+    - Allongez-vous sur le dos, un rouleau en travers des omoplates.
+    - Soutenez la tête avec les mains et décollez un peu les hanches.
+    - Roulez lentement entre la base du cou et le bas des côtes.
+    - Ne roulez pas sur le bas du dos.
+breathing: calm
+cautions: [neck, spine]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: head-hangs-back, form: neck}
+  - {id: rolling-too-fast, form: tempo}
+easier: []
+harder: []
+animation:
+  file: roller-upper-back
+  seconds: 5.6
+  angles:
+    knee: [100, 130]
+    hip: [55, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

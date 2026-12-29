@@ -1,0 +1,25 @@
+{
+  "name": "@movepedia/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The one server of Movepedia: feedback, accounts, synchronisation, assistant and MCP. Everything else is files.",
+  "license": "MIT",
+  "scripts": {
+    "types": "wrangler types --strict-vars=false && tsc --noEmit",
+    "migrate": "wrangler d1 migrations apply movepedia --local",
+    "dev": "wrangler dev --port 4392",
+    "check": "wrangler deploy --dry-run --outdir ../../build/worker"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@movepedia/coach": "workspace:*",
+    "@movepedia/data": "workspace:*",
+    "@simplewebauthn/server": "^14.2.1",
+    "hono": "^5.0.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}

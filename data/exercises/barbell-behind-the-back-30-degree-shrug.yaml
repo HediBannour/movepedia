@@ -1,0 +1,55 @@
+id: mv-0325
+slug: barbell-behind-the-back-30-degree-shrug
+name: {en: Barbell Behind-the-Back 30-Degree Shrug, fr: "Haussement d'épaules, barre derrière"}
+aliases:
+  en: [Behind-the-Back Barbell Shrug, 30-Degree Behind-the-Back Shrug, Barbell Behind-Back Shrug]
+  fr: []
+pattern: shrug
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: traps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand in front of the barbell and hold it behind your legs with straight arms. Lean your trunk slightly forward.
+    - Lift your shoulders straight up towards your ears.
+    - Hold for a moment. Do not roll them.
+    - Lower slowly.
+  fr:
+    - Placez-vous devant la barre et tenez-la derrière les jambes, bras tendus. Inclinez légèrement le buste vers l'avant.
+    - Montez les épaules à la verticale vers les oreilles.
+    - Marquez un temps. Ne les roulez pas.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-roll-forward, form: roll}
+  - {id: shoulders-rise-only-a-little, form: half}
+  - {id: head-pushes-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: barbell-behind-the-back-30-degree-shrug
+  seconds: 2.6
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

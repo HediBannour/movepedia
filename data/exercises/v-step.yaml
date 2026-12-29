@@ -1,0 +1,58 @@
+id: mv-1367
+slug: v-step
+name: {en: V-Step, fr: Pas en V}
+aliases:
+  en: [Aerobics V Step, Out-Out-In-In]
+  fr: [V step]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, warmup, conditioning]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Step forward and out with one foot, heel first.
+    - "Do the same with the other foot: your feet are now wide apart."
+    - Bring the first foot back to the centre, then the second.
+    - Keep your knees soft and change the leading foot regularly.
+  fr:
+    - Avancez un pied vers l'extérieur, talon en premier.
+    - "Faites la même chose avec l'autre pied : les pieds sont maintenant écartés."
+    - Ramenez le premier pied au centre, puis le second.
+    - Gardez les genoux souples et changez régulièrement de pied de départ.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: looking-at-the-feet, form: neck}
+  - {id: knees-stay-locked, form: stiff}
+  - {id: steps-are-too-big, form: long}
+easier: []
+harder: []
+animation:
+  file: v-step
+  seconds: 2.4
+  angles:
+    knee: [5, 50]
+    hip: [-25, 40]
+    hip_side: [0, 40]
+    ankle: [-55, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

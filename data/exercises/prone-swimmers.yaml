@@ -1,0 +1,57 @@
+id: mv-0862
+slug: prone-swimmers
+name: {en: Prone Swimmers, fr: Nageur sur le ventre}
+aliases:
+  en: [Swimmers, Prone Swimmer, Reverse Snow Angel]
+  fr: [Le nageur]
+pattern: trunk_extension
+position: prone
+level: beginner
+goals: [posture, strength, mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: side_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your stomach with your arms stretched forward and your chest slightly raised.
+    - Sweep both arms out and back, off the floor.
+    - Bring your hands behind your lower back.
+    - Return the same way, looking at the floor.
+  fr:
+    - Sur le ventre, bras tendus devant, poitrine à peine décollée.
+    - Ramenez les deux bras par les côtés, sans toucher le sol.
+    - Amenez les mains derrière le bas du dos.
+    - Revenez par le même chemin, regard vers le sol.
+breathing: rhythm
+cautions: [shoulder]
+mistakes:
+  - {id: head-is-thrown-back, form: neck}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [supermans]
+harder: []
+animation:
+  file: prone-swimmers
+  seconds: 5
+  angles:
+    shoulder: [35, 175]
+    elbow: [5, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,55 @@
+id: mv-0879
+slug: standing-leg-curl
+name: {en: Standing Leg Curl, fr: Flexion du genou debout}
+aliases:
+  en: [Standing Hamstring Curl, Bodyweight Leg Curl]
+  fr: [Leg curl debout sans charge]
+pattern: knee_flexion
+position: standing
+level: beginner
+goals: [strength, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall on one leg, hands on your hips or on a support.
+    - Bring the other heel towards your buttock.
+    - Keep your knees side by side.
+    - Lower slowly. Change legs.
+  fr:
+    - Debout sur une jambe, mains sur les hanches ou sur un appui.
+    - Ramenez l'autre talon vers la fesse.
+    - Gardez les genoux côte à côte.
+    - Redescendez lentement. Changez de jambe.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: knee-swings-forward, form: swing}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [band-leg-curl, standing-cable-leg-curl, band-standing-leg-curl]
+animation:
+  file: standing-leg-curl
+  seconds: 2.8
+  angles:
+    knee: [20, 105]
+    ankle: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

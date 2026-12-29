@@ -1,0 +1,60 @@
+id: mv-1084
+slug: run-walk-intervals
+name: {en: Run-Walk Intervals, fr: Course et marche alternées}
+aliases:
+  en: [Walk-Run Method]
+  fr: [Marche-course]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, endurance]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Walk briskly for a few minutes.
+    - Run slowly for a short time; you should be able to talk.
+    - Walk until you feel ready again.
+    - Lengthen the running parts from week to week.
+  fr:
+    - Marchez d'un bon pas quelques minutes.
+    - Courez lentement un court moment ; vous devez pouvoir parler.
+    - Marchez jusqu'à vous sentir prêt.
+    - Allongez les parties courues de semaine en semaine.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: running-parts-are-too-fast, form: fast}
+  - {id: steps-are-too-long, form: long}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [brisk-walking]
+harder: [long-run]
+animation:
+  file: run-walk-intervals
+  seconds: 5.9
+  angles:
+    knee: [5, 110]
+    hip: [-30, 70]
+    ankle: [-15, 45]
+    shoulder: [10, 55]
+    elbow: [30, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

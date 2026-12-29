@@ -1,0 +1,60 @@
+id: mv-1480
+slug: frankenstein-squat
+name: {en: Frankenstein Squat, fr: Squat avant bras tendus}
+aliases:
+  en: [Zombie Squat, Frankenstein Front Squat, No-Hands Front Squat]
+  fr: [Squat zombie]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, posture]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet about shoulder-width apart, toes turned out a little. Rest a light barbell on the front of your shoulders and stretch your arms straight out in front of you, without holding the bar.
+    - Bend your hips and knees together and sit down, keeping your arms level so that the bar cannot roll.
+    - Go as low as you can with a flat back and your heels down.
+    - Push the floor away and stand up tall.
+  fr:
+    - Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. Posez une barre légère sur l'avant des épaules et tendez les bras droit devant vous, sans tenir la barre.
+    - Fléchissez hanches et genoux ensemble et descendez, bras à l'horizontale pour que la barre ne roule pas.
+    - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
+    - Poussez dans le sol et redressez-vous complètement.
+breathing: lower
+cautions: [technique, squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: squat-is-too-shallow, form: half}
+easier: []
+harder: []
+animation:
+  file: frankenstein-squat
+  seconds: 4
+  angles:
+    knee: [5, 105]
+    hip: [15, 110]
+    hip_side: [5, 20]
+    ankle: [-10, 15]
+    shoulder: [95, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

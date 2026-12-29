@@ -1,0 +1,64 @@
+id: mv-1422
+slug: back-handspring
+name: {en: Back Handspring, fr: Flip arrière}
+aliases:
+  en: [Flic-Flac, Backward Handspring, Flip-Flop]
+  fr: [Flic-flac]
+pattern: jump
+position: standing
+level: advanced
+goals: [power, coordination]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: calves, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet together, arms up beside your ears.
+    - Sit back as if on a chair and swing your arms down.
+    - Push with both legs and jump backwards, arms up, body in a long arch, until your hands reach the floor.
+    - Push through straight arms, bring both legs down together and finish standing.
+  fr:
+    - Debout, pieds joints, bras levés près des oreilles.
+    - Asseyez-vous en arrière comme sur une chaise et envoyez les bras vers le bas.
+    - Poussez avec les deux jambes et sautez en arrière, bras levés, corps en long arc, jusqu'à poser les mains au sol.
+    - Repoussez le sol bras tendus, ramenez les deux jambes ensemble et finissez debout.
+breathing: sharp
+cautions: [acrobatic]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: elbows-bend, form: bent}
+  - {id: jumping-up-instead-of-back, form: high}
+easier: []
+harder: []
+animation:
+  file: back-handspring
+  seconds: 2.8
+  angles:
+    knee: [5, 80]
+    hip: [-60, 65]
+    ankle: [-80, 40]
+    shoulder: [90, 175]
+    elbow: [5, 145]
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

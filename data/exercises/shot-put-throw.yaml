@@ -1,0 +1,64 @@
+id: mv-1406
+slug: shot-put-throw
+name: {en: Shot Put Throw, fr: Lancer du poids}
+aliases:
+  en: [Shot Put, Standing Shot Put, Power Position Shot Put]
+  fr: [Lancer de poids sans élan]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [power, strength]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: quads, role: primary}
+  - {id: chest, role: primary}
+  - {id: glutes, role: primary}
+  - {id: obliques, role: primary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rest the shot against your neck, under the jaw, elbow out to the side.
+    - Bend the back leg and turn your chest away from the throwing area.
+    - Push with the back leg and turn your hips, then your chest, to the front.
+    - Push the shot up and away from your neck, elbow high, until your arm is straight.
+  fr:
+    - Placez le poids contre le cou, sous la mâchoire, coude écarté.
+    - Pliez la jambe arrière et tournez le buste à l'opposé de la zone de lancer.
+    - Poussez avec la jambe arrière et tournez les hanches, puis le buste, vers l'avant.
+    - Repoussez le poids vers le haut et loin du cou, coude haut, jusqu'à tendre le bras.
+breathing: sharp
+cautions: [gesture, space]
+mistakes:
+  - {id: only-the-arm-works, form: arm}
+  - {id: legs-stay-too-straight, form: stiff}
+  - {id: elbow-drops-and-throws, form: elbow}
+easier: []
+harder: []
+animation:
+  file: shot-put-throw
+  seconds: 3.8
+  angles:
+    knee: [5, 75]
+    hip: [-95, 100]
+    hip_side: [0, 75]
+    ankle: [-25, 35]
+    shoulder: [40, 135]
+    elbow: [5, 155]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

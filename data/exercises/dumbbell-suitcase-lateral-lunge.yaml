@@ -1,0 +1,60 @@
+id: mv-1728
+slug: dumbbell-suitcase-lateral-lunge
+name: {en: Dumbbell Suitcase Lateral Lunge, fr: "Fente latérale, haltères le long du corps"}
+aliases:
+  en: [DB Suitcase Side Lunge, Two-Dumbbell Lateral Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, mobility, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet together. Hold a dumbbell in each hand at your sides.
+    - Take a wide step to the side and sit back over that leg. The dumbbells pass on either side of the bent knee.
+    - Keep the other leg straight and both feet flat.
+    - Push off and return to the start. Change sides at each repetition.
+  fr:
+    - Debout, pieds joints. Tenez un haltère dans chaque main, le long du corps.
+    - Faites un grand pas de côté et asseyez-vous sur cette jambe. Les haltères passent de chaque côté du genou plié.
+    - Gardez l'autre jambe tendue et les deux pieds à plat.
+    - Poussez et revenez au départ. Changez de côté à chaque répétition.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: not-deep-enough, form: half}
+easier: []
+harder: []
+animation:
+  file: dumbbell-suitcase-lateral-lunge
+  seconds: 5.6
+  angles:
+    knee: [5, 95]
+    hip: [0, 100]
+    hip_side: [0, 45]
+    ankle: [0, 35]
+    shoulder: [10, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

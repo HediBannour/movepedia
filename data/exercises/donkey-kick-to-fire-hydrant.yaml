@@ -1,0 +1,58 @@
+id: mv-1013
+slug: donkey-kick-to-fire-hydrant
+name: {en: Donkey Kick to Fire Hydrant, fr: Ruade et ouverture de hanche}
+aliases:
+  en: [Glute Combo on All Fours]
+  fr: [Enchaînement fessiers à quatre pattes]
+pattern: hip_abduction
+position: quadruped
+level: beginner
+goals: [strength, warmup]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - On all fours, hands under your shoulders.
+    - Push one bent leg up behind you.
+    - Bring it back, then open the knee out to the side.
+    - Keep your back flat all the time. Change legs after your set.
+  fr:
+    - À quatre pattes, mains sous les épaules.
+    - Poussez une jambe pliée vers le haut derrière vous.
+    - Ramenez-la, puis ouvrez le genou sur le côté.
+    - Gardez le dos plat tout du long. Changez de jambe après la série.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: hips-roll-open, form: turn}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: donkey-kick-to-fire-hydrant
+  seconds: 4.8
+  angles:
+    knee: [85, 100]
+    hip: [0, 95]
+    hip_side: [0, 65]
+    ankle: [-65, 5]
+    elbow: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

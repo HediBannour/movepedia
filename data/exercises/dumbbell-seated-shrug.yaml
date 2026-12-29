@@ -1,0 +1,55 @@
+id: mv-0323
+slug: dumbbell-seated-shrug
+name: {en: Dumbbell Seated Shrug, fr: Haussement d'épaules assis avec haltères}
+aliases:
+  en: [Seated Dumbbell Shrug, Seated DB Shrug, Seated Trap Shrug, Dumbbell Shrug Seated]
+  fr: []
+pattern: shrug
+position: seated
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: traps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall on a bench with a dumbbell in each hand at your sides, arms straight, palms facing in.
+    - Lift your shoulders straight up towards your ears.
+    - Hold for a moment. Do not roll them.
+    - Lower slowly.
+  fr:
+    - Asseyez-vous bien droit sur un banc et tenez un haltère dans chaque main le long du corps, bras tendus, paumes vers vous.
+    - Montez les épaules à la verticale vers les oreilles.
+    - Marquez un temps. Ne les roulez pas.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-roll-forward, form: roll}
+  - {id: shoulders-rise-only-a-little, form: half}
+  - {id: head-pushes-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: dumbbell-seated-shrug
+  seconds: 2.6
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-0605
+slug: pilates-mermaid
+name: {en: Pilates Mermaid, fr: Sirène}
+aliases:
+  en: [Pilates Side Bend Mermaid, Seated Mermaid Stretch]
+  fr: [Mermaid]
+pattern: stretch
+position: seated
+level: beginner
+goals: [mobility, posture]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: lats, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit with both legs folded to one side.
+    - Put one hand on the floor and raise the other arm.
+    - Lean over to the side and lengthen from hip to fingertips.
+    - Return slowly. Change sides.
+  fr:
+    - Asseyez-vous, les deux jambes repliées d'un même côté.
+    - Posez une main au sol et levez l'autre bras.
+    - Penchez-vous sur le côté en vous allongeant de la hanche au bout des doigts.
+    - Revenez lentement. Changez de côté.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: not-far-enough-torso, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: pilates-mermaid
+  seconds: 5.4
+  angles:
+    shoulder: [90, 160]
+    elbow: [35, 85]
+    spine: [0, 25]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

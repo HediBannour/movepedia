@@ -1,0 +1,60 @@
+id: mv-1685
+slug: breaststroke-kick
+name: {en: Breaststroke Kick, fr: Jambes de brasse avec planche}
+aliases:
+  en: [Breaststroke Kick Drill, Frog Kick, Whip Kick]
+  fr: [Mouvement de grenouille]
+pattern: swim
+position: prone
+level: intermediate
+goals: [conditioning, endurance]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hold a board in front of you with straight arms, body long.
+    - Bring your heels towards your buttocks, knees about hip-width apart.
+    - Turn your feet out and push the water back in a round movement until your legs touch.
+    - Glide with your legs together before the next kick.
+  fr:
+    - Tenez une planche devant vous, bras tendus, corps allongé.
+    - Ramenez les talons vers les fesses, genoux écartés d'environ une largeur de hanches.
+    - Tournez les pieds vers l'extérieur et repoussez l'eau en arrondi jusqu'à joindre les jambes.
+    - Glissez jambes serrées avant le mouvement suivant.
+breathing: rhythm
+cautions: [water]
+mistakes:
+  - {id: knees-open-too-wide, form: sciss}
+  - {id: feet-stay-pointed, form: point}
+  - {id: head-lifts-too-high-to-breathe, form: head}
+easier: []
+harder: []
+animation:
+  file: breaststroke-kick
+  seconds: 2
+  angles:
+    knee: [5, 120]
+    hip: [5, 60]
+    hip_side: [0, 35]
+    ankle: [-35, 10]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

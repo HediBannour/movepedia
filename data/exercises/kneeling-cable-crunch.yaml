@@ -1,0 +1,55 @@
+id: mv-0486
+slug: kneeling-cable-crunch
+name: {en: Kneeling Cable Crunch, fr: Enroulement à genoux à la poulie}
+aliases:
+  en: [Cable Crunch, Cable Rope Kneeling Crunch, Kneeling Rope Crunch, High Cable Crunch, Rope Crunch]
+  fr: [Crunch poulie]
+pattern: trunk_flexion
+position: kneeling
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel facing the high pulley and hold the rope beside your head.
+    - Keep your hips still.
+    - Curl your trunk and bring your elbows towards your knees.
+    - Rise slowly.
+  fr:
+    - À genoux face à la poulie haute, tenez la corde de chaque côté de la tête.
+    - Gardez les hanches immobiles.
+    - Enroulez le buste et rapprochez les coudes des genoux.
+    - Remontez lentement.
+breathing: lift
+cautions: [neck]
+mistakes:
+  - {id: hips-sit-back-to-pull, form: hips}
+  - {id: back-stays-flat, form: flat}
+easier: []
+harder: []
+animation:
+  file: kneeling-cable-crunch
+  seconds: 3
+  angles:
+    hip: [10, 25]
+    spine: [5, 60]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

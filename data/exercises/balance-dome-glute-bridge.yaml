@@ -1,0 +1,58 @@
+id: mv-1737
+slug: balance-dome-glute-bridge
+name: {en: Balance Dome Glute Bridge, fr: "Pont fessier, pieds sur demi-ballon"}
+aliases:
+  en: [BOSU Glute Bridge, BOSU Hip Bridge, Feet-on-Dome Bridge]
+  fr: [Pont fessier sur BOSU]
+pattern: hinge
+position: supine
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [balance_pad, mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and both feet flat on top of the dome.
+    - Tuck your pelvis and tighten your belly.
+    - Push through your feet and lift your hips until your body is straight from knees to shoulders.
+    - Keep the dome still, then lower slowly.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, les deux pieds à plat sur le demi-ballon.
+    - Basculez le bassin et contractez le ventre.
+    - Poussez dans les pieds et montez les hanches jusqu'à aligner genoux, hanches et épaules.
+    - Gardez le dôme immobile, puis redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: knees-spread-apart, form: knees}
+easier: [glute-bridge]
+harder: []
+animation:
+  file: balance-dome-glute-bridge
+  seconds: 3.2
+  angles:
+    hip: [30, 85]
+    ankle: [-60, -35]
+    shoulder: [20, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-1180
+slug: walking-toe-kicks
+name: {en: Straight-Leg March, fr: Marche jambes tendues}
+aliases:
+  en: [Frankenstein Walk, Toy Soldiers, Walking High Kicks]
+  fr: [Marche du soldat]
+pattern: mobility
+position: standing
+level: beginner
+goals: [warmup, mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Walk forward slowly.
+    - Swing one straight leg up in front of you.
+    - Reach towards your toes with the opposite hand, back tall.
+    - Put the foot down with control and change legs.
+  fr:
+    - Avancez lentement.
+    - Lancez une jambe tendue devant vous.
+    - Dirigez la main opposée vers les orteils, dos droit.
+    - Reposez le pied en contrôlant et changez de jambe.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: lifted-leg-bends, form: bent}
+  - {id: back-rounds, form: back}
+  - {id: standing-heel-lifts, form: heel}
+easier: []
+harder: []
+animation:
+  file: walking-toe-kicks
+  seconds: 2.5
+  angles:
+    knee: [5, 45]
+    hip: [0, 85]
+    ankle: [-5, 25]
+    shoulder: [10, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

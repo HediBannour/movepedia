@@ -1,0 +1,58 @@
+id: mv-0208
+slug: dumbbell-single-arm-chest-press
+name: {en: Dumbbell Single-Arm Chest Press, fr: Développé couché à un bras avec haltère}
+aliases:
+  en: [One-Arm Dumbbell Chest Press, Single-Arm DB Chest Press, DB Single-Arm Chest Press, Unilateral Dumbbell Chest Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: beginner
+goals: [strength, balance]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on the bench with your feet flat and wide. Hold one dumbbell above your shoulder.
+    - Tighten your trunk so that you do not roll.
+    - Lower the weight slowly beside your chest.
+    - Push it up again. Change arms.
+  fr:
+    - Allongez-vous sur le banc, pieds à plat et écartés. Tenez un haltère au-dessus de l'épaule.
+    - Gainez-vous pour ne pas rouler.
+    - Descendez lentement la charge à côté de la poitrine.
+    - Repoussez-la. Changez de bras.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbow-flares-out, form: flare}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: hips-come-off-the-bench, form: hips}
+easier: [dumbbell-bench-press]
+harder: []
+animation:
+  file: dumbbell-single-arm-chest-press
+  seconds: 3.4
+  angles:
+    shoulder: [55, 90]
+    elbow: [25, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,52 @@
+id: mv-1206
+slug: roller-inner-thighs
+name: {en: Inner Thigh Foam Rolling, fr: Automassage de l'intérieur des cuisses au rouleau}
+aliases:
+  en: [Foam Rolling the Adductors]
+  fr: [Rouleau sur les adducteurs]
+pattern: mobility
+position: prone
+level: beginner
+goals: [recovery, mobility]
+practices: [massage]
+equipment: [roller]
+muscles:
+  - {id: adductors, role: primary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your forearms with one knee bent out to the side, the roller under that thigh.
+    - Move your body slowly from side to side.
+    - Stay between the groin and just above the knee.
+    - Change legs.
+  fr:
+    - En appui sur les avant-bras, un genou plié sur le côté, le rouleau sous cette cuisse.
+    - Déplacez lentement le corps de côté.
+    - Restez entre l'aine et le dessus du genou.
+    - Changez de jambe.
+breathing: calm
+cautions: [massage]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: head-drops-forward, form: neck}
+  - {id: rolling-too-fast, form: tempo}
+  - {id: rolling-over-a-joint}
+easier: []
+harder: []
+animation:
+  file: roller-inner-thighs
+  seconds: 5.6
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

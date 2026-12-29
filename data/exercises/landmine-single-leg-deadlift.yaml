@@ -1,0 +1,62 @@
+id: mv-0934
+slug: landmine-single-leg-deadlift
+name: {en: Landmine Single-Leg Deadlift, fr: Soulevé de terre une jambe à la barre fixée au sol}
+aliases:
+  en: [Landmine Single-Leg RDL]
+  fr: [Soulevé une jambe landmine]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [landmine]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg and hold the end of the bar in the opposite hand.
+    - Lean forward while your free leg goes back in line with your body.
+    - Stop when your back is about to round.
+    - Come back up by pushing your hips forward. Change legs after your set.
+  fr:
+    - Debout sur une jambe, tenez l'extrémité de la barre dans la main opposée.
+    - Penchez-vous pendant que la jambe libre part en arrière, dans l'axe du corps.
+    - Arrêtez-vous quand le dos va s'arrondir.
+    - Remontez en ramenant les hanches vers l'avant. Changez de jambe après la série.
+breathing: lower
+cautions: [back, balance]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: hips-roll-open}
+  - {id: knee-caves-in}
+easier: []
+harder: []
+animation:
+  file: landmine-single-leg-deadlift
+  seconds: 4.4
+  angles:
+    knee: [5, 50]
+    hip: [0, 95]
+    shoulder: [30, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

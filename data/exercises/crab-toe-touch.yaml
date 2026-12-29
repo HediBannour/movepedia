@@ -1,0 +1,62 @@
+id: mv-1030
+slug: crab-toe-touch
+name: {en: Crab Toe Touch, fr: "Crabe, main au pied opposé"}
+aliases:
+  en: [Crab Reach]
+  fr: [Toucher de pied en crabe]
+pattern: trunk_stability
+position: support
+level: beginner
+goals: [coordination, strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: glutes, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your hands behind you and lift your hips.
+    - Kick one foot up and touch it with the opposite hand.
+    - Put both back down.
+    - Change sides, hips always high.
+  fr:
+    - Asseyez-vous, mains derrière vous, et décollez les hanches.
+    - Levez un pied et touchez-le avec la main opposée.
+    - Reposez les deux.
+    - Changez de côté, hanches toujours hautes.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: shoulders-sink-to-the-ears, form: shrug}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: crab-toe-touch
+  seconds: 3.4
+  angles:
+    knee: [40, 95]
+    hip: [55, 130]
+    ankle: [-20, -5]
+    shoulder: [30, 85]
+    elbow: [5, 115]
+    spine: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

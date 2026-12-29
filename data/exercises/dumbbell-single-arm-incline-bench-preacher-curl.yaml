@@ -1,0 +1,55 @@
+id: mv-0369
+slug: dumbbell-single-arm-incline-bench-preacher-curl
+name: {en: Dumbbell Single-Arm Incline Bench Preacher Curl, fr: Flexion d'un bras sur le dossier d'un banc}
+aliases:
+  en: [Standing One-Arm Preacher Curl, Incline-Bench Dumbbell Preacher Curl, Incline Backrest Preacher Curl]
+  fr: []
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell, incline_bench]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand behind an inclined bench and rest the back of one upper arm on its backrest.
+    - Bend your elbow and lift the weight.
+    - Keep your upper arm on the pad.
+    - Lower slowly and stop just before your arm is fully straight. Change arms after your set.
+  fr:
+    - Debout derrière un banc incliné, posez l'arrière d'un bras sur le dossier.
+    - Pliez le coude et montez la charge.
+    - Gardez le bras posé sur le dossier.
+    - Redescendez lentement et arrêtez-vous juste avant l'extension complète. Changez de bras après la série.
+breathing: lift
+cautions: [elbow]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: wrist-bends-back, form: wrists}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: dumbbell-single-arm-incline-bench-preacher-curl
+  seconds: 3.2
+  angles:
+    elbow: [10, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

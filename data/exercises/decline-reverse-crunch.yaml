@@ -1,0 +1,55 @@
+id: mv-2016
+slug: decline-reverse-crunch
+name: {en: Decline Reverse Crunch, fr: Enroulement du bassin sur banc décliné}
+aliases:
+  en: [Decline Bench Reverse Crunch, Incline Reverse Crunch]
+  fr: [Crunch inversé décliné]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [decline_bench]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on a declined bench with your head at the high end, hold on behind your head and bring your knees above your hips.
+    - Curl your pelvis off the bench and bring your knees towards your chest.
+    - Do not use a swing.
+    - Lower your pelvis slowly.
+  fr:
+    - Allongez-vous sur un banc décliné, tête en haut, tenez-vous derrière la tête et amenez les genoux au-dessus des hanches.
+    - Décollez le bassin du banc en ramenant les genoux vers la poitrine.
+    - Ne prenez pas d'élan.
+    - Reposez lentement le bassin.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: legs-swing-to-help, form: swing}
+  - {id: legs-lift-only-a-little, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [reverse-crunch]
+harder: []
+animation:
+  file: decline-reverse-crunch
+  seconds: 3.2
+  angles:
+    knee: [95, 110]
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

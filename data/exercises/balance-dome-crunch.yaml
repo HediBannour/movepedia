@@ -1,0 +1,54 @@
+id: mv-1439
+slug: balance-dome-crunch
+name: {en: Balance Dome Crunch, fr: Crunch sur demi-ballon}
+aliases:
+  en: [BOSU Crunch, BOSU Ball Crunch, Crunch on a Balance Dome]
+  fr: [Crunch sur BOSU]
+pattern: trunk_flexion
+position: supine
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [balance_pad, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on the dome, then lie back until it supports your lower back, feet flat on the floor.
+    - Put your fingertips behind your ears, elbows wide.
+    - Curl your chest up towards your knees while your lower back stays on the dome.
+    - Go back slowly until you feel a gentle stretch in your belly.
+  fr:
+    - Asseyez-vous sur le demi-ballon, puis allongez-vous jusqu'à ce qu'il soutienne le bas du dos, pieds à plat au sol.
+    - Placez le bout des doigts derrière les oreilles, coudes ouverts.
+    - Enroulez le buste vers les genoux, le bas du dos toujours posé sur le dôme.
+    - Redescendez lentement jusqu'à sentir un léger étirement du ventre.
+breathing: lift
+cautions: [neck]
+mistakes:
+  - {id: pulling-on-the-neck, form: pull}
+  - {id: only-half-of-the-way-torso, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: balance-dome-crunch
+  seconds: 3.2
+  angles:
+    spine: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

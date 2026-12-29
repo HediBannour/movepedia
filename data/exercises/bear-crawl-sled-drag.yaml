@@ -1,0 +1,61 @@
+id: mv-1756
+slug: bear-crawl-sled-drag
+name: {en: Bear Crawl Sled Drag, fr: Marche de l'ours avec traîneau}
+aliases:
+  en: [Bear Crawl Sled Pull, Sled Bear Crawl, Loaded Bear Crawl]
+  fr: [Bear crawl avec traîneau]
+pattern: locomotion
+position: quadruped
+level: intermediate
+goals: [conditioning, strength, endurance]
+practices: []
+equipment: [sled]
+muscles:
+  - {id: core, role: primary}
+  - {id: quads, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Fix the sled strap to a belt around your hips and start on your hands and toes, knees just above the floor.
+    - Move one hand and the opposite foot forward at the same time.
+    - Take small steps and pull smoothly, back flat.
+    - Keep your knees low and stop when your hips start to swing.
+  fr:
+    - Fixez la sangle du traîneau à une ceinture autour des hanches et placez-vous sur les mains et les orteils, genoux juste au-dessus du sol.
+    - Avancez une main et le pied opposé en même temps.
+    - Faites de petits pas et tirez sans à-coups, dos plat.
+    - Gardez les genoux bas et arrêtez quand le bassin commence à se balancer.
+breathing: rhythm
+cautions: [wrist, hard]
+mistakes:
+  - {id: hips-rise-above-the-shoulders, form: hips}
+  - {id: hips-rock-from-side-to-side, form: sway}
+  - {id: steps-too-quick, form: tempo}
+easier: [bear-crawl]
+harder: []
+animation:
+  file: bear-crawl-sled-drag
+  seconds: 1.7
+  angles:
+    knee: [80, 130]
+    hip: [60, 115]
+    ankle: [40, 55]
+    shoulder: [55, 100]
+    elbow: [5, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

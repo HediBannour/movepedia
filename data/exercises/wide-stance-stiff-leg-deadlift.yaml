@@ -1,0 +1,58 @@
+id: mv-1743
+slug: wide-stance-stiff-leg-deadlift
+name: {en: Wide-Stance Stiff-Leg Deadlift, fr: "Soulevé de terre jambes tendues, pieds écartés"}
+aliases:
+  en: [Wide-Stance Stiff-Legged Deadlift, Straddle Stiff-Leg Deadlift, Wide-Stance Straight-Leg Deadlift]
+  fr: [Soulevé jambes tendues en écart]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: adductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet much wider than your shoulders and your legs almost straight. Hold the barbell in front of your thighs with a narrow grip, palms facing you.
+    - Bend at the hips and lower the weight in front of your legs, back flat.
+    - Go as far as the back and the inside of your thighs allow.
+    - Lift your trunk by pushing your hips forward.
+  fr:
+    - Debout, bien droit, pieds nettement plus larges que les épaules et jambes presque tendues. Tenez la barre devant les cuisses en prise étroite, paumes vers vous.
+    - Penchez-vous à partir des hanches et descendez la charge devant les jambes, dos plat.
+    - Descendez tant que l'arrière et l'intérieur des cuisses le permettent.
+    - Redressez le buste en poussant les hanches vers l'avant.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [barbell-stiff-leg-deadlifts]
+harder: []
+animation:
+  file: wide-stance-stiff-leg-deadlift
+  seconds: 4
+  angles:
+    hip: [0, 100]
+    ankle: [-20, -5]
+    shoulder: [15, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,62 @@
+id: mv-0020
+slug: prying-goblet-squat
+name: {en: Prying Goblet Squat, fr: Squat gobelet avec bascule des hanches}
+aliases:
+  en: [Prying Goblet Squat Pulses, Paused Prying Goblet Squat]
+  fr: []
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, warmup]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hold a kettlebell by its sides against your chest, feet a little wider than your shoulders.
+    - Squat down slowly, as deep as you can with your heels on the floor.
+    - Press your elbows against the inside of your knees and rock gently from side to side, chest up.
+    - Stand up tall, then start again.
+  fr:
+    - Tenez un kettlebell par les côtés, contre la poitrine, pieds un peu plus écartés que les épaules.
+    - Descendez lentement en squat, aussi bas que possible en gardant les talons au sol.
+    - Appuyez les coudes contre l'intérieur des genoux et balancez-vous doucement d'un côté à l'autre, poitrine relevée.
+    - Redressez-vous complètement, puis recommencez.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+easier: []
+harder: []
+animation:
+  file: prying-goblet-squat
+  seconds: 6.4
+  angles:
+    knee: [5, 135]
+    hip: [5, 135]
+    hip_side: [10, 45]
+    ankle: [-5, 30]
+    shoulder: [50, 95]
+    elbow: [110, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

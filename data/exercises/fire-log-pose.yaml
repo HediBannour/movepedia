@@ -1,0 +1,56 @@
+id: mv-1243
+slug: fire-log-pose
+name: {en: Fire Log Pose, fr: Posture de la bûche}
+aliases:
+  en: [Agnistambhasana, Double Pigeon]
+  fr: [Double pigeon, Agnistambhasana]
+pattern: stretch
+position: seated
+level: intermediate
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit and place one shin on the floor in front of you.
+    - Stack the other shin on top, ankle over knee.
+    - Keep your feet pulled up.
+    - Lean forward a little if your hips allow it, then change legs.
+  fr:
+    - Asseyez-vous et posez un tibia au sol devant vous.
+    - Empilez l'autre tibia dessus, cheville sur genou.
+    - Gardez les pieds fléchis.
+    - Penchez-vous un peu si les hanches le permettent, puis changez de jambe.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: not-far-enough-hips, form: half}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: fire-log-pose
+  seconds: 6.4
+  angles:
+    hip: [90, 120]
+    shoulder: [50, 95]
+    elbow: [15, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

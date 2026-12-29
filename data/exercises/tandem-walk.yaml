@@ -1,0 +1,58 @@
+id: mv-1220
+slug: tandem-walk
+name: {en: Heel-to-Toe Walk, fr: Marche talon contre orteils}
+aliases:
+  en: [Tandem Walk, Tightrope Walk]
+  fr: [Marche du funambule]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, coordination, daily]
+practices: []
+equipment: [support]
+muscles:
+  - {id: calves, role: primary}
+  - {id: abductors, role: primary}
+  - {id: tibialis, role: secondary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Walk along a wall, on a real or imagined line.
+    - Put your heel down right in front of your toes.
+    - Look ahead rather than at your feet.
+    - Turn around slowly and come back.
+  fr:
+    - Marchez le long d'un mur, sur une ligne réelle ou imaginaire.
+    - Posez le talon juste devant les orteils.
+    - Regardez devant vous plutôt que vos pieds.
+    - Faites demi-tour lentement et revenez.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: looking-at-the-feet, form: neck}
+  - {id: feet-land-side-by-side, form: wide}
+  - {id: body-tips-to-one-side, form: tilt}
+easier: [tandem-stand]
+harder: [single-leg-balance, backward-tandem-walk]
+animation:
+  file: tandem-walk
+  seconds: 3.2
+  angles:
+    knee: [20, 55]
+    hip: [0, 25]
+    ankle: [10, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

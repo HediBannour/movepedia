@@ -1,0 +1,62 @@
+id: mv-1532
+slug: double-kettlebell-snatch
+name: {en: Double Kettlebell Snatch, fr: Arraché avec deux kettlebells}
+aliases:
+  en: [Double KB Snatch, Two-Kettlebell Snatch]
+  fr: [Double snatch]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, strength, conditioning]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Swing two kettlebells between your legs, one in each hand, feet a little wider.
+    - Drive your hips forward and guide them up close to your body.
+    - Push your hands through the handles near the top, so that the bells do not flip over.
+    - Hold them overhead, then let them drop back into the swing.
+  fr:
+    - Balancez deux kettlebells entre les jambes, un dans chaque main, pieds un peu plus écartés.
+    - Avancez vivement les hanches et guidez-les vers le haut, près du corps.
+    - Près du haut, glissez les mains dans les poignées pour que les charges ne basculent pas d'un coup.
+    - Tenez-les au-dessus de la tête, puis laissez-les repartir dans le balancé.
+breathing: sharp
+cautions: [technique, overhead]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: load-drifts-away, form: far}
+  - {id: speed-without-control, form: tempo}
+easier: [kettlebell-snatch]
+harder: []
+animation:
+  file: double-kettlebell-snatch
+  seconds: 2.8
+  angles:
+    knee: [5, 35]
+    hip: [0, 90]
+    ankle: [-15, 5]
+    shoulder: [25, 170]
+    elbow: [5, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

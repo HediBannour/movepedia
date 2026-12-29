@@ -1,0 +1,63 @@
+id: mv-0553
+slug: 2-to-1-landing
+name: {en: 2-to-1 Landing, fr: Réception de deux pieds sur un pied}
+aliases:
+  en: [Two-to-One Landing, Double-to-Single-Leg Landing, 2-to-1 Jump Landing]
+  fr: []
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, balance, warmup]
+practices: []
+equipment: [box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on a low box, arms ready to help you balance.
+    - Step off with both feet at once.
+    - Land on one foot, with your whole foot on the floor and your knee in line with your toes.
+    - Freeze for two seconds, then change legs.
+  fr:
+    - Debout sur une caisse basse, bras prêts à vous équilibrer.
+    - Descendez des deux pieds en même temps.
+    - Réceptionnez-vous sur un seul pied, posé à plat, genou dans l'axe des orteils.
+    - Restez immobile deux secondes, puis changez de jambe.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [snap-down-landing]
+harder: [skater-bound]
+animation:
+  file: 2-to-1-landing
+  seconds: 4.6
+  angles:
+    knee: [15, 130]
+    hip: [5, 75]
+    hip_side: [5, 30]
+    ankle: [-35, 45]
+    shoulder: [10, 75]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

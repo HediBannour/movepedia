@@ -1,0 +1,53 @@
+id: mv-1931
+slug: band-hammer-curl
+name: {en: Band Hammer Curl, fr: Flexion en prise marteau avec élastique}
+aliases:
+  en: [Banded Hammer Curl, Neutral-Grip Band Curl]
+  fr: [Curl marteau élastique]
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [band]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your elbows close to your sides. Stand on the band and hold its ends, palms facing each other all the way.
+    - Bend your elbows and pull your hands towards your shoulders.
+    - Keep your upper arms and trunk still.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Debout, coudes près du corps. Placez-vous debout sur l'élastique et tenez ses extrémités, paumes face à face du début à la fin.
+    - Pliez les coudes et amenez les mains vers les épaules.
+    - Gardez le haut des bras et le buste immobiles.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: elbows-drift-forward, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+easier: []
+harder: []
+animation:
+  file: band-hammer-curl
+  seconds: 3.2
+  angles:
+    elbow: [10, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

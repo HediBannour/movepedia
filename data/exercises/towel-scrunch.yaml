@@ -1,0 +1,46 @@
+id: mv-1229
+slug: towel-scrunch
+name: {en: Towel Scrunch, fr: Ramasser une serviette avec les orteils}
+aliases:
+  en: [Toe Curls with Towel]
+  fr: [Orteils et serviette]
+pattern: ankle
+position: seated
+level: beginner
+goals: [strength, daily]
+practices: []
+equipment: [towel, chair]
+muscles:
+  - {id: calves, role: primary}
+  - {id: tibialis, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Sit with a towel flat under one bare foot.
+    - Curl your toes to pull it towards you.
+    - Relax your toes and reach forward again.
+    - Keep your heel on the floor. Change feet.
+  fr:
+    - Asseyez-vous, une serviette à plat sous un pied nu.
+    - Pliez les orteils pour la tirer vers vous.
+    - Relâchez et avancez de nouveau les orteils.
+    - Gardez le talon au sol. Changez de pied.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: rushing-the-reps}
+  - {id: heel-comes-off-the-floor}
+  - {id: toes-do-not-open}
+easier: []
+harder: []
+animation: null
+sources:
+  - id: movepedia
+    for: [text, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

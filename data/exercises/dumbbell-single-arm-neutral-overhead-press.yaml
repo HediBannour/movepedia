@@ -1,0 +1,64 @@
+id: mv-0274
+slug: dumbbell-single-arm-neutral-overhead-press
+name: {en: Dumbbell Single-Arm Neutral Overhead Press, fr: "Développé debout, un bras, prise neutre"}
+aliases:
+  en:
+    - Standing Palm-In One-Arm Dumbbell Press
+    - Neutral-Grip One-Arm Dumbbell Press
+    - Single-Arm Neutral-Grip Dumbbell Press
+    - One-Arm Hammer-Grip Overhead Press
+    - DB Single-Arm Neutral Press
+  fr: []
+pattern: vertical_push
+position: standing
+level: beginner
+goals: [strength, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart, one weight at shoulder height. Your palm faces your head.
+    - Tighten your trunk so that you do not lean.
+    - Push the weight up until your arm is straight.
+    - Lower it slowly. Change arms.
+  fr:
+    - Debout, pieds à largeur de hanches, une charge à hauteur d'épaule. La paume regarde la tête.
+    - Gainez-vous pour ne pas vous pencher.
+    - Poussez la charge jusqu'à tendre le bras.
+    - Redescendez-la lentement. Changez de bras.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arm-stops-short, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: dumbbell-single-arm-neutral-overhead-press
+  seconds: 3.2
+  angles:
+    shoulder: [20, 170]
+    elbow: [20, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

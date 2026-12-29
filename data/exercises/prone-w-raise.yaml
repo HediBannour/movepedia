@@ -1,0 +1,55 @@
+id: mv-1910
+slug: prone-w-raise
+name: {en: Prone W Raise, fr: Élévation en W au sol}
+aliases:
+  en: [W Raise, Floor W Raise, Prone W]
+  fr: []
+pattern: rear_delt
+position: prone
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie face down on a mat with your elbows bent beside your ribs and your hands near your shoulders, like a W.
+    - Lift your hands and elbows a little off the floor, squeezing your shoulder blades together.
+    - Hold for a moment, shoulders away from your ears.
+    - Lower slowly and keep your neck long.
+  fr:
+    - À plat ventre sur un tapis, coudes pliés près des côtes, mains près des épaules, en W.
+    - Décollez un peu les mains et les coudes du sol en serrant les omoplates.
+    - Marquez un temps, épaules loin des oreilles.
+    - Redescendez lentement, nuque longue.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: head-is-thrown-back, form: neck}
+  - {id: lower-back-arches, form: arch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: prone-w-raise
+  seconds: 3.6
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

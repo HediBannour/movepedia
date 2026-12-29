@@ -1,0 +1,58 @@
+id: mv-1015
+slug: reverse-plank-leg-lift
+name: {en: Reverse Plank Leg Lift, fr: "Planche inversée, jambe levée"}
+aliases:
+  en: [Reverse Plank with Leg Raise]
+  fr: [Planche dorsale jambe levée]
+pattern: trunk_stability
+position: support
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Get into a reverse plank with straight legs.
+    - Lift one leg without letting your hips drop.
+    - Lower it slowly.
+    - Change legs.
+  fr:
+    - Placez-vous en planche inversée, jambes tendues.
+    - Levez une jambe sans laisser descendre les hanches.
+    - Reposez-la lentement.
+    - Changez de jambe.
+breathing: hold
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: knees-bend, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: hips-turn-with-the-leg}
+easier: [reverse-plank]
+harder: []
+animation:
+  file: reverse-plank-leg-lift
+  seconds: 5
+  angles:
+    hip: [15, 60]
+    ankle: [-30, -15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

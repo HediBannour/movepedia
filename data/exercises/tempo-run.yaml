@@ -1,0 +1,62 @@
+id: mv-0645
+slug: tempo-run
+name: {en: Tempo Run, fr: Course au seuil}
+aliases:
+  en: [Threshold Run, Lactate Threshold Run, Tempo Pace Run]
+  fr: [Tempo run, Allure soutenue]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - "Stand tall, eyes forward, shoulders relaxed. Run at a steady, fairly hard pace: only short sentences are possible."
+    - Take short, light steps and land under your body.
+    - Swing your bent arms from the shoulders.
+    - Keep a pace at which you control your breathing.
+  fr:
+    - "Tenez-vous droit, regard devant, épaules relâchées. Courez à une allure régulière et soutenue : phrases courtes seulement."
+    - Faites des pas courts et légers, le pied sous le corps.
+    - Balancez les bras pliés à partir des épaules.
+    - Gardez une allure où vous contrôlez votre respiration.
+breathing: rhythm
+cautions: [cardio, impact]
+mistakes:
+  - {id: foot-lands-too-far-in-front, form: stride}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: too-much-up-and-down, form: bounce}
+easier: [long-run]
+harder: [running-intervals]
+animation:
+  file: tempo-run
+  seconds: 0.7
+  angles:
+    knee: [5, 130]
+    hip: [5, 65]
+    ankle: [-5, 40]
+    shoulder: [10, 55]
+    elbow: [80, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

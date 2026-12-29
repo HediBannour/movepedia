@@ -1,0 +1,62 @@
+id: mv-0111
+slug: single-legged-romanian-deadlifts
+name: {en: Single-Leg Romanian Deadlift, fr: Soulevé de terre sur une jambe}
+aliases:
+  en: [Bodyweight Single-Leg Romanian Deadlift, Bodyweight Single-Leg RDL, Unloaded Single-Leg RDL]
+  fr: [Balance avant, RDL une jambe]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg with the knee slightly bent.
+    - Tip forward from the hip and let the free leg rise behind you.
+    - Keep your hips level and your back flat until you feel the thigh stretch.
+    - Push the hip forward and return to standing. Change sides.
+  fr:
+    - Debout sur une jambe, genou légèrement plié.
+    - Basculez vers l'avant à partir de la hanche et laissez la jambe libre monter derrière vous.
+    - Gardez le bassin horizontal et le dos plat jusqu'à l'étirement de la cuisse.
+    - Poussez la hanche vers l'avant et redressez-vous. Changez de côté.
+breathing: brace
+cautions: [back, balance]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [suspension-assisted-single-leg-hinge, single-leg-balance-reach]
+harder: [single-leg-dumbbell-romanian-deadlift]
+animation:
+  file: single-legged-romanian-deadlifts
+  seconds: 4.4
+  angles:
+    knee: [5, 45]
+    hip: [0, 105]
+    shoulder: [10, 75]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-1240
+slug: lotus-pose
+name: {en: Lotus Pose, fr: Posture du lotus}
+aliases:
+  en: [Padmasana]
+  fr: [Padmasana]
+pattern: stretch
+position: seated
+level: advanced
+goals: [mobility, recovery]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit cross-legged first, with your hips already warm.
+    - Place one foot high on the opposite thigh, turning from the hip.
+    - Bring the other foot over in the same way.
+    - Come out at once if a knee hurts. Next time, put the other leg on top.
+  fr:
+    - Asseyez-vous d'abord en tailleur, hanches déjà échauffées.
+    - Posez un pied haut sur la cuisse opposée, en tournant depuis la hanche.
+    - Amenez l'autre pied de la même façon.
+    - Sortez tout de suite si un genou fait mal. La fois suivante, passez l'autre jambe dessus.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: head-pushes-forward, form: neck}
+  - {id: forcing-until-it-hurts}
+  - {id: holding-the-breath}
+easier: [easy-pose, half-lotus-pose]
+harder: []
+animation:
+  file: lotus-pose
+  seconds: 6.4
+  angles:
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

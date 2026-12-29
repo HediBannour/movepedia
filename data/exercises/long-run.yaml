@@ -1,0 +1,62 @@
+id: mv-0644
+slug: long-run
+name: {en: Long Run, fr: Course longue}
+aliases:
+  en: [Jogging, Running, Long Slow Run, LSD Run, Endurance Run, Base Run]
+  fr: [Footing, Course à pied, Footing long, Jogging]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - "Stand tall, eyes forward, shoulders relaxed. Keep an easy pace for a long time: you can talk in full sentences."
+    - Take short, light steps and land under your body.
+    - Swing your bent arms from the shoulders.
+    - Keep a pace at which you control your breathing.
+  fr:
+    - "Tenez-vous droit, regard devant, épaules relâchées. Gardez longtemps une allure facile : vous pouvez faire des phrases entières."
+    - Faites des pas courts et légers, le pied sous le corps.
+    - Balancez les bras pliés à partir des épaules.
+    - Gardez une allure où vous contrôlez votre respiration.
+breathing: rhythm
+cautions: [cardio, impact]
+mistakes:
+  - {id: foot-lands-too-far-in-front, form: stride}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: too-much-up-and-down, form: bounce}
+easier: [running-cooldown, run-walk-intervals]
+harder: [tempo-run]
+animation:
+  file: long-run
+  seconds: 0.7
+  angles:
+    knee: [10, 115]
+    hip: [10, 60]
+    ankle: [-5, 30]
+    shoulder: [10, 45]
+    elbow: [80, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

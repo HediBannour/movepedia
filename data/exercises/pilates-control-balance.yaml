@@ -1,0 +1,56 @@
+id: mv-1265
+slug: pilates-control-balance
+name: {en: Pilates Control Balance, fr: "Pilates : équilibre contrôlé"}
+aliases:
+  en: [Control Balance]
+  fr: [Control balance]
+pattern: trunk_flexion
+position: supine
+level: advanced
+goals: [strength, balance, mobility]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back and roll your legs over your head.
+    - Rest on your shoulders, never on your neck.
+    - Hold one leg and stretch the other to the ceiling.
+    - Change legs slowly, then roll down.
+  fr:
+    - Sur le dos, passez les jambes au-dessus de la tête.
+    - Restez en appui sur les épaules, jamais sur la nuque.
+    - Tenez une jambe et tendez l'autre vers le plafond.
+    - Changez lentement de jambe, puis déroulez.
+breathing: rhythm
+cautions: [hard, neckload]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: raised-leg-drops, form: half}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: head-falls-back}
+easier: [pilates-roll-over]
+harder: [pilates-boomerang]
+animation:
+  file: pilates-control-balance
+  seconds: 5
+  angles:
+    hip: [25, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

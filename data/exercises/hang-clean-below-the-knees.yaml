@@ -1,0 +1,64 @@
+id: mv-1511
+slug: hang-clean-below-the-knees
+name: {en: Hang Clean below the Knees, fr: Épaulé départ sous les genoux}
+aliases:
+  en: [Below-Knee Hang Clean, Low Hang Clean, Hang Clean from Below the Knee]
+  fr: [Hang clean sous les genoux]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with the bar, then lower it along your legs to just below your knees, back flat, arms straight.
+    - Stand up fast by straightening your hips, knees and ankles.
+    - Pull yourself under the bar and drop into a front squat, elbows forward.
+    - Catch it on the front of your shoulders, then stand tall.
+  fr:
+    - Debout avec la barre, descendez-la le long des jambes jusque sous les genoux, dos plat, bras tendus.
+    - Redressez-vous vite en tendant hanches, genoux et chevilles.
+    - Tirez-vous sous la barre et descendez en squat avant, coudes vers l'avant.
+    - Recevez-la sur l'avant des épaules, puis redressez-vous.
+breathing: brace
+cautions: [heavy, technique]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: []
+harder: []
+animation:
+  file: hang-clean-below-the-knees
+  seconds: 5.5
+  angles:
+    knee: [5, 135]
+    hip: [-5, 110]
+    hip_side: [5, 20]
+    ankle: [-20, 45]
+    shoulder: [30, 100]
+    elbow: [20, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

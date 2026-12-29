@@ -1,0 +1,57 @@
+id: mv-0512
+slug: cable-pallof-press
+name: {en: Cable Pallof Press, fr: Poussée Pallof à la poulie}
+aliases:
+  en: [Standing Cable Anti-Rotation Press, Single-Handle Cable Pallof Press]
+  fr: [Pallof press, Gainage anti-rotation]
+pattern: trunk_stability
+position: standing
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand sideways to the anchor and hold the handle at your chest with both hands. Set the pulley at chest height.
+    - Tighten your trunk.
+    - Push your hands straight forward and do not let the pull turn you.
+    - Bring them back slowly. Change sides.
+  fr:
+    - De côté par rapport à l'attache, tenez la poignée à deux mains contre la poitrine. Réglez la poulie à hauteur de poitrine.
+    - Gainez-vous.
+    - Tendez les bras droit devant sans vous laisser tourner.
+    - Ramenez-les lentement. Changez de côté.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: trunk-gives-way-to-the-pull, form: twist}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: arms-do-not-straighten, form: half}
+easier: [pallof-press]
+harder: []
+animation:
+  file: cable-pallof-press
+  seconds: 3.6
+  angles:
+    shoulder: [20, 75]
+    elbow: [15, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

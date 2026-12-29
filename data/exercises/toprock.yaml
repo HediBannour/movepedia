@@ -1,0 +1,61 @@
+id: mv-1384
+slug: toprock
+name: {en: Toprock, fr: Toprock (breakdance)}
+aliases:
+  en: [Top Rock, Breaking Toprock, Breakdance Toprock]
+  fr: [Top rock]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [coordination, conditioning]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your knees soft and your arms open.
+    - Step across in front with one foot and cross your arms.
+    - Step back to the wide stance and open your arms.
+    - Step across with the other foot. Stay light and on the beat.
+  fr:
+    - Debout, genoux souples, bras ouverts.
+    - Croisez un pied devant l'autre et croisez les bras.
+    - Revenez pieds écartés et ouvrez les bras.
+    - Croisez l'autre pied. Gardez des appuis légers et le rythme.
+breathing: rhythm
+cautions: [space]
+mistakes:
+  - {id: knees-stay-locked, form: stiff}
+  - {id: looking-at-the-feet, form: neck}
+  - {id: leaning-back, form: back}
+easier: []
+harder: []
+animation:
+  file: toprock
+  seconds: 2.2
+  angles:
+    knee: [15, 60]
+    hip: [5, 45]
+    hip_side: [0, 15]
+    ankle: [10, 35]
+    shoulder: [50, 85]
+    elbow: [15, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

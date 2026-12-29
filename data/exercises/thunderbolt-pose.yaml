@@ -1,0 +1,57 @@
+id: mv-1242
+slug: thunderbolt-pose
+name: {en: Thunderbolt Pose, fr: Posture du diamant}
+aliases:
+  en: [Vajrasana, Kneeling Rest Pose]
+  fr: [Vajrasana]
+pattern: stretch
+position: kneeling
+level: beginner
+goals: [mobility, recovery]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: tibialis, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel with your feet stretched behind you.
+    - Sit back on your heels.
+    - Rest your hands on your thighs and grow tall.
+    - Put a cushion under your hips or ankles if you need one.
+  fr:
+    - À genoux, pieds allongés derrière vous.
+    - Asseyez-vous sur les talons.
+    - Posez les mains sur les cuisses et grandissez-vous.
+    - Glissez un coussin sous les fesses ou les chevilles si besoin.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: head-pushes-forward, form: neck}
+  - {id: forcing-until-it-hurts}
+  - {id: holding-the-breath}
+easier: []
+harder: [hero-pose]
+animation:
+  file: thunderbolt-pose
+  seconds: 6.4
+  angles:
+    knee: [140, 160]
+    hip: [55, 70]
+    elbow: [60, 75]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

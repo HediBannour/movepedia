@@ -1,0 +1,56 @@
+id: mv-1593
+slug: seal-pose
+name: {en: Seal Pose, fr: Posture du phoque}
+aliases:
+  en: [Yin Seal Pose, Straight-Arm Cobra, Bhujangasana II]
+  fr: [Phoque (yin)]
+pattern: trunk_extension
+position: prone
+level: intermediate
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your stomach with your hands on the floor a little in front of your shoulders, fingers turned slightly out.
+    - Press the tops of your feet into the floor.
+    - Straighten your arms and let your chest rise while your hips stay on the floor.
+    - Move your hands further forward if your lower back pinches. Keep your shoulders low and breathe.
+  fr:
+    - À plat ventre, mains au sol un peu devant les épaules, doigts légèrement vers l'extérieur.
+    - Appuyez le dessus des pieds dans le sol.
+    - Tendez les bras et laissez monter la poitrine pendant que les hanches restent au sol.
+    - Avancez les mains si le bas du dos pince. Gardez les épaules basses et respirez.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: neck-folds-back, form: neck}
+easier: [cobra-pose]
+harder: []
+animation:
+  file: seal-pose
+  seconds: 6.4
+  angles:
+    hip: [-15, 0]
+    elbow: [35, 100]
+    spine: [25, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

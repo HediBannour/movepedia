@@ -1,0 +1,58 @@
+id: mv-0882
+slug: push-up-with-rotation
+name: {en: Push-Up with Rotation, fr: Pompe avec rotation}
+aliases:
+  en: [T Push-Up, Rotational Push-Up]
+  fr: [Pompe en T]
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Do a push-up with your body in one line.
+    - At the top, turn your chest to one side and raise that arm.
+    - Look at your hand and keep your hips high.
+    - Come back and change sides after the next push-up.
+  fr:
+    - Faites une pompe, corps bien aligné.
+    - En haut, tournez la poitrine d'un côté et levez ce bras.
+    - Regardez la main et gardez les hanches hautes.
+    - Revenez et changez de côté à la pompe suivante.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: only-the-arms-move, form: half}
+easier: [push-up]
+harder: []
+animation:
+  file: push-up-with-rotation
+  seconds: 7.6
+  angles:
+    knee: [5, 40]
+    ankle: [-5, 25]
+    shoulder: [55, 110]
+    elbow: [5, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

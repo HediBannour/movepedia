@@ -1,0 +1,57 @@
+id: mv-0731
+slug: supported-shoulder-stand
+name: {en: Supported Shoulder Stand, fr: Chandelle}
+aliases:
+  en: [Salamba Sarvangasana, Shoulder Stand]
+  fr: [Salamba Sarvangasana, Posture de la chandelle]
+pattern: balance
+position: support
+level: advanced
+goals: [balance, strength]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back and roll your hips up, hands on your back.
+    - Bring your elbows close and move your hands towards your shoulder blades.
+    - Straighten your legs towards the ceiling.
+    - Keep the weight on your shoulders, never on your neck, and do not turn your head.
+  fr:
+    - Sur le dos, montez le bassin, mains dans le dos.
+    - Rapprochez les coudes et glissez les mains vers les omoplates.
+    - Tendez les jambes vers le plafond.
+    - Gardez le poids sur les épaules, jamais sur la nuque, et ne tournez pas la tête.
+breathing: hold
+cautions: [neckload, hard]
+mistakes:
+  - {id: body-bends-at-the-hips, form: half}
+  - {id: elbows-spread-apart, form: wide}
+easier: [legs-up-the-wall, half-shoulder-stand]
+harder: [plough-pose]
+animation:
+  file: supported-shoulder-stand
+  seconds: 6.4
+  angles:
+    knee: [5, 70]
+    hip: [10, 80]
+    shoulder: [25, 55]
+    elbow: [45, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

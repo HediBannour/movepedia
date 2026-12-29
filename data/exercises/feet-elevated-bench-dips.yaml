@@ -1,0 +1,58 @@
+id: mv-1872
+slug: feet-elevated-bench-dips
+name: {en: Feet-Elevated Bench Dips, fr: Dips entre deux bancs}
+aliases:
+  en: [Elevated Bench Dips, Bench Dips with Feet Up, Two-Bench Dips]
+  fr: []
+pattern: vertical_push
+position: support
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [bench]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands on the edge of a bench beside your hips and your heels on a second bench in front of you, then slide your hips off.
+    - Bend your elbows, pointing back, and lower your hips close to the bench.
+    - Stop when your upper arms are about level.
+    - Push up until your arms are straight.
+  fr:
+    - Placez les mains au bord d'un banc, à côté des hanches, et les talons sur un second banc devant vous, puis avancez les hanches dans le vide.
+    - Pliez les coudes vers l'arrière et descendez le bassin près du banc.
+    - Arrêtez-vous quand les bras sont à peu près horizontaux.
+    - Poussez jusqu'à tendre les bras.
+breathing: lower
+cautions: [shoulder]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-flare-out, form: flare}
+easier: [bench-dips]
+harder: [weighted-bench-dips]
+animation:
+  file: feet-elevated-bench-dips
+  seconds: 3.2
+  angles:
+    hip: [115, 135]
+    ankle: [-60, -45]
+    shoulder: [35, 80]
+    elbow: [20, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

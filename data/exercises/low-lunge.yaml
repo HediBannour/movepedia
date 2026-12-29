@@ -1,0 +1,57 @@
+id: mv-0696
+slug: low-lunge
+name: {en: Low Lunge, fr: Fente basse}
+aliases:
+  en: [Anjaneyasana, Kneeling Lunge Stretch]
+  fr: [Anjaneyasana, Fente basse de yoga]
+pattern: stretch
+position: kneeling
+level: beginner
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Step one foot forward and put the back knee on the mat.
+    - Let your hips sink forward and down.
+    - Keep your belly firm and raise your arms if you like.
+    - Breathe slowly and let the front of the back hip ease. Change sides.
+  fr:
+    - Avancez un pied et posez le genou arrière sur le tapis.
+    - Laissez descendre le bassin vers l'avant et le bas.
+    - Gardez le ventre serré et levez les bras si vous le souhaitez.
+    - Respirez lentement et laissez l'avant de la hanche arrière se relâcher. Changez de côté.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: not-far-enough-hips, form: half}
+easier: []
+harder: [high-lunge, front-split, lizard-pose]
+animation:
+  file: low-lunge
+  seconds: 6.4
+  angles:
+    knee: [95, 125]
+    hip: [-25, 5]
+    ankle: [0, 20]
+    shoulder: [15, 170]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

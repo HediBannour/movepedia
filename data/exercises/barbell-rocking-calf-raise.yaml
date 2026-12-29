@@ -1,0 +1,53 @@
+id: mv-1813
+slug: barbell-rocking-calf-raise
+name: {en: Barbell Rocking Calf Raise, fr: Bascule talons-pointes à la barre}
+aliases:
+  en: [Rocking Standing Calf Raise, Barbell Heel-to-Toe Rock]
+  fr: []
+pattern: ankle
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: calves, role: primary}
+  - {id: tibialis, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rest the barbell on your upper back and stand with your feet hip-width apart.
+    - Rock back a little onto your heels and lift your toes.
+    - Rock forward and rise onto the balls of your feet.
+    - "Keep your body straight: only your ankles move."
+  fr:
+    - Posez la barre sur le haut du dos, pieds à largeur de hanches.
+    - Basculez légèrement sur les talons en levant les orteils.
+    - Basculez vers l'avant et montez sur la pointe des pieds.
+    - "Gardez le corps droit : seules les chevilles bougent."
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: heels-rise-only-half-of-the-way, form: half}
+  - {id: knees-bend, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: barbell-rocking-calf-raise
+  seconds: 3.2
+  angles:
+    ankle: [-25, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,64 @@
+id: mv-1423
+slug: kip-up
+name: {en: Kip-Up, fr: Saut de carpe}
+aliases:
+  en: [Kick-Up from the Back, Nip-Up, Kip at the Floor]
+  fr: [Kip-up, Kip au sol]
+pattern: trunk_flexion
+position: supine
+level: advanced
+goals: [power, coordination]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back, roll up onto your shoulders and bring your straight legs over your face. Put your hands on the floor beside your ears.
+    - Kick your legs up and away from you, not forward.
+    - Push with your hands and shoulders and arch your back.
+    - Pull your feet under you and land in a squat, chest up.
+  fr:
+    - Allongez-vous sur le dos, basculez sur les épaules et amenez les jambes tendues au-dessus du visage. Posez les mains au sol près des oreilles.
+    - Lancez les jambes vers le haut et loin de vous, pas vers l'avant.
+    - Poussez avec les mains et les épaules et cambrez le dos.
+    - Ramenez les pieds sous vous et retombez en squat, buste droit.
+breathing: sharp
+cautions: [acrobatic, neckload]
+mistakes:
+  - {id: kick-goes-forwards, form: late}
+  - {id: weight-goes-onto-the-neck, form: neck}
+  - {id: landing-on-stiff-legs, form: stiff}
+easier: []
+harder: []
+animation:
+  file: kip-up
+  seconds: 5.4
+  angles:
+    knee: [5, 140]
+    hip: [-50, 145]
+    hip_side: [0, 15]
+    ankle: [-35, 55]
+    shoulder: [30, 135]
+    elbow: [30, 140]
+    spine: [0, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

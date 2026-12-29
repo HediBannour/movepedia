@@ -1,0 +1,60 @@
+id: mv-1502
+slug: stick-overhead-squat
+name: {en: Stick Overhead Squat, fr: Squat avec bâton au-dessus de la tête}
+aliases:
+  en: [Dowel Overhead Squat, PVC Overhead Squat, Overhead Squat with Stick]
+  fr: [Overhead squat au bâton]
+pattern: squat
+position: standing
+level: beginner
+goals: [mobility, warmup]
+practices: [weightlifting]
+equipment: [dowel]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a stick above your head with a wide grip and straight arms.
+    - Pull the stick gently apart and turn your toes out a little.
+    - Squat down with the stick above the middle of your feet, only as low as your arms stay straight.
+    - Stand up without letting your arms bend.
+  fr:
+    - Tenez un bâton au-dessus de la tête, prise large, bras tendus.
+    - Tirez légèrement comme pour étirer le bâton, pointes des pieds un peu ouvertes.
+    - Descendez en gardant le bâton au-dessus du milieu des pieds, tant que les bras restent tendus.
+    - Remontez sans plier les bras.
+breathing: lower
+cautions: [overhead, squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: fall}
+  - {id: heels-come-off-the-floor, form: heels}
+easier: []
+harder: [barbell-overhead-squat]
+animation:
+  file: stick-overhead-squat
+  seconds: 5.5
+  angles:
+    knee: [5, 125]
+    hip: [-5, 95]
+    hip_side: [5, 20]
+    ankle: [10, 55]
+    shoulder: [130, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

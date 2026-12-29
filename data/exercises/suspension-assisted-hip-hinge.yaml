@@ -1,0 +1,58 @@
+id: mv-0570
+slug: suspension-assisted-hip-hinge
+name: {en: Suspension-Assisted Hip Hinge, fr: Flexion de hanches aux sangles}
+aliases:
+  en: [Suspension Strap Assisted Hip Hinge, Suspension Supported Hip Hinge, Suspended Assisted Hip Hinge]
+  fr: []
+pattern: hinge
+position: standing
+level: beginner
+goals: [strength, mobility]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the handles in front of you with straight arms.
+    - Push your hips back and lean forward with a flat back.
+    - Stop when the back of your thighs stretches.
+    - Push your hips forward to stand up.
+  fr:
+    - Tenez les poignées devant vous, bras tendus.
+    - Reculez les hanches et penchez-vous, dos plat.
+    - Arrêtez-vous quand l'arrière des cuisses s'étire.
+    - Poussez les hanches vers l'avant pour vous redresser.
+breathing: lower
+cautions: [strap]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+easier: []
+harder: []
+animation:
+  file: suspension-assisted-hip-hinge
+  seconds: 3.4
+  angles:
+    knee: [5, 45]
+    hip: [-10, 95]
+    shoulder: [40, 140]
+    elbow: [15, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

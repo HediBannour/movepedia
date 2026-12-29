@@ -1,0 +1,61 @@
+id: mv-0592
+slug: suspension-atomic-push-up
+name: {en: Suspension Atomic Push-Up, fr: Pompe et genoux à la poitrine aux sangles}
+aliases:
+  en: [Suspension Strap Atomic Push-Up, Suspension Push-Up to Knee Tuck, Suspended Atomic Push-Up]
+  fr: []
+pattern: trunk_stability
+position: plank
+level: advanced
+goals: [strength]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: core, role: primary}
+  - {id: chest, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Put your feet in the straps and take a push-up position.
+    - Make one straight line from your head to your heels.
+    - Tighten your belly and buttocks. Do one push-up, then pull your knees to your chest.
+    - Your hips never sink.
+  fr:
+    - Pieds dans les sangles, prenez la position de pompe.
+    - Formez une ligne droite de la tête aux talons.
+    - Serrez le ventre et les fessiers. Faites une pompe, puis ramenez les genoux vers la poitrine.
+    - Le bassin ne s'affaisse jamais.
+breathing: hold
+cautions: [strap, wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-hips, form: half}
+  - {id: hips-are-too-high, form: pike}
+easier: [suspension-feet-elevated-push-up]
+harder: []
+animation:
+  file: suspension-atomic-push-up
+  seconds: 4.6
+  angles:
+    knee: [5, 140]
+    hip: [-5, 110]
+    shoulder: [35, 95]
+    elbow: [5, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

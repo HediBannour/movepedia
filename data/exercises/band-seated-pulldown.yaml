@@ -1,0 +1,60 @@
+id: mv-0462
+slug: band-seated-pulldown
+name: {en: Band Seated Pulldown, fr: Tirage vertical assis avec élastique}
+aliases:
+  en: [Seated Band Pulldown, Band Seated Lat Pulldown, Resistance Band Seated Pulldown]
+  fr: []
+pattern: vertical_pull
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [band, bench]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on a bench with an upright trunk and hold the band above you with straight arms.
+    - Pull your shoulders down.
+    - Pull your elbows down to your sides.
+    - Let your arms rise slowly.
+  fr:
+    - Asseyez-vous sur un banc, buste droit, et tenez l'élastique au-dessus de vous, bras tendus.
+    - Abaissez les épaules.
+    - Tirez les coudes vers les côtes.
+    - Laissez remonter lentement les bras.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: leaning-far-back, form: swing}
+  - {id: hands-stop-too-high, form: half}
+  - {id: chest-caves-in, form: hunch}
+easier: []
+harder: []
+animation:
+  file: band-seated-pulldown
+  seconds: 3.2
+  angles:
+    shoulder: [35, 160]
+    elbow: [20, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

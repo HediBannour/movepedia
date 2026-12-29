@@ -1,0 +1,56 @@
+id: mv-1263
+slug: pilates-criss-cross
+name: {en: Pilates Criss-Cross, fr: "Pilates : ciseaux croisés"}
+aliases:
+  en: [Pilates Bicycle]
+  fr: [Criss-cross]
+pattern: rotation
+position: supine
+level: intermediate
+goals: [strength, coordination]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your hands behind your head and your knees above your hips.
+    - Lift your shoulders.
+    - Stretch one leg and turn your chest towards the other knee.
+    - Change sides slowly, back flat.
+  fr:
+    - Sur le dos, mains derrière la tête, genoux au-dessus des hanches.
+    - Décollez les épaules.
+    - Tendez une jambe et tournez la poitrine vers l'autre genou.
+    - Changez de côté lentement, dos plaqué.
+breathing: rhythm
+cautions: [neck]
+mistakes:
+  - {id: pulling-on-the-neck, form: neck}
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: only-the-arms-move, form: arms}
+  - {id: rushing-the-reps, form: tempo}
+easier: [bicycle-crunches]
+harder: []
+animation:
+  file: pilates-criss-cross
+  seconds: 4.4
+  angles:
+    knee: [5, 120]
+    hip: [40, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

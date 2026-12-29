@@ -1,0 +1,56 @@
+id: mv-1143
+slug: smith-machine-upright-row
+name: {en: Smith Machine Upright Row, fr: Tirage menton à la barre guidée}
+aliases:
+  en: [Guided Bar Upright Row]
+  fr: [Tirage vertical à la barre guidée]
+pattern: shoulder_raise
+position: standing
+level: intermediate
+goals: [muscle]
+practices: []
+equipment: [smith_machine]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: traps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand close to the bar, hands a little wider than your shoulders.
+    - Lead with your elbows and lift the bar to your lower chest.
+    - Stop with your elbows at shoulder height.
+    - Lower slowly.
+  fr:
+    - Debout près de la barre, mains un peu plus larges que les épaules.
+    - Menez avec les coudes et montez la barre vers le bas de la poitrine.
+    - Arrêtez-vous quand les coudes sont à hauteur d'épaules.
+    - Redescendez lentement.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: elbows-go-too-high, form: high}
+  - {id: body-swings-to-help, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: smith-machine-upright-row
+  seconds: 3.2
+  angles:
+    shoulder: [30, 85]
+    elbow: [25, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

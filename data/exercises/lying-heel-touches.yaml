@@ -1,0 +1,51 @@
+id: mv-0848
+slug: lying-heel-touches
+name: {en: Lying Heel Touches, fr: "Mains aux talons, sur le dos"}
+aliases:
+  en: [Heel Touches, Alternate Heel Touchers, Penguin Crunch]
+  fr: [Touches de talons]
+pattern: lateral_trunk
+position: supine
+level: beginner
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet flat.
+    - Lift your head and shoulders a little.
+    - Slide one hand towards the heel on the same side.
+    - Change sides and keep your shoulders off the mat.
+  fr:
+    - Sur le dos, genoux pliés, pieds à plat.
+    - Décollez un peu la tête et les épaules.
+    - Glissez une main vers le talon du même côté.
+    - Changez de côté en gardant les épaules décollées.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: shoulders-rest-on-the-floor, form: flat}
+easier: [crunches]
+harder: [oblique-crunch]
+animation:
+  file: lying-heel-touches
+  seconds: 2
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

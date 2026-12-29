@@ -1,0 +1,57 @@
+id: mv-1169
+slug: prone-chest-stretch
+name: {en: Lying Side Chest Stretch, fr: Étirement des pectoraux au sol}
+aliases:
+  en: [Prone Pec Stretch, Rolling Chest Stretch]
+  fr: [Étirement de la poitrine sur le ventre]
+pattern: stretch
+position: prone
+level: intermediate
+goals: [mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your stomach with one arm out to the side at shoulder height.
+    - Push the floor with the other hand.
+    - Roll slowly onto the side of the stretched arm.
+    - Stop at the first clear stretch and breathe.
+  fr:
+    - À plat ventre, un bras écarté à hauteur d'épaule.
+    - Poussez le sol avec l'autre main.
+    - Roulez lentement vers le côté du bras tendu.
+    - Arrêtez-vous au premier étirement net et respirez.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: not-far-enough-torso, form: half}
+  - {id: going-in-too-fast, form: tempo}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: prone-chest-stretch
+  seconds: 6.4
+  angles:
+    knee: [5, 85]
+    hip: [5, 40]
+    elbow: [60, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

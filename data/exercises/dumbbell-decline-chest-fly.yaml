@@ -1,0 +1,55 @@
+id: mv-0214
+slug: dumbbell-decline-chest-fly
+name: {en: Dumbbell Decline Chest Fly, fr: Écarté décliné avec haltères}
+aliases:
+  en: [Decline Dumbbell Fly, DB Decline Fly, Decline Dumbbell Pec Fly]
+  fr: []
+pattern: chest_fly
+position: supine
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell, decline_bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock your legs and lie on the declined bench. Hold a dumbbell in each hand above your shoulders, palms facing each other.
+    - Bend your elbows a little and keep that bend.
+    - Open your arms in a wide arc until you feel your chest stretch.
+    - Bring the weights together above you in the same arc.
+  fr:
+    - Calez les jambes et allongez-vous sur le banc décliné. Tenez un haltère dans chaque main au-dessus des épaules, paumes face à face.
+    - Pliez légèrement les coudes et gardez cet angle.
+    - Ouvrez les bras en un grand arc jusqu'à sentir la poitrine s'étirer.
+    - Ramenez les charges au-dessus de vous par le même arc.
+breathing: lower
+cautions: [shoulder]
+mistakes:
+  - {id: elbows-bend-into-a-press, form: bent}
+  - {id: arms-go-too-low, form: far}
+easier: []
+harder: []
+animation:
+  file: dumbbell-decline-chest-fly
+  seconds: 3.8
+  angles:
+    elbow: [15, 30]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

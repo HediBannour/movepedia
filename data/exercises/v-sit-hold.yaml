@@ -1,0 +1,57 @@
+id: mv-1425
+slug: v-sit-hold
+name: {en: V-Sit Hold, fr: Équerre haute en V}
+aliases:
+  en: [V-Sit on the Floor, High L-Sit, Gymnastics V-Sit]
+  fr: [V-sit, Équerre jambes hautes]
+pattern: trunk_stability
+position: support
+level: advanced
+goals: [strength, mobility]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: triceps, role: primary}
+  - {id: quads, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit with your legs straight and put your hands on the floor beside your hips or just behind them.
+    - Push the floor away, shoulders down, and lift your hips.
+    - Lean back slightly and lift your straight legs above hip height, towards your face.
+    - Point your feet and hold for a few seconds.
+  fr:
+    - Asseyez-vous jambes tendues et posez les mains au sol à côté des hanches ou juste derrière.
+    - Repoussez le sol, épaules basses, et décollez les hanches.
+    - Penchez-vous légèrement en arrière et montez les jambes tendues plus haut que les hanches, vers le visage.
+    - Pointez les pieds et tenez quelques secondes.
+breathing: hold
+cautions: [hard, wrist]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: legs-drop, form: drop}
+easier: []
+harder: []
+animation:
+  file: v-sit-hold
+  seconds: 4.6
+  angles:
+    hip: [95, 125]
+    elbow: [5, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

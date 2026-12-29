@@ -1,0 +1,54 @@
+id: mv-1314
+slug: banana-pose
+name: {en: Banana Pose, fr: Posture de la banane}
+aliases:
+  en: [Bananasana, Supine Side Bend, Crescent Moon Pose Lying Down]
+  fr: [Bananasana, Inclinaison latérale allongée]
+pattern: stretch
+position: supine
+level: beginner
+goals: [mobility, recovery]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: lats, role: primary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your back with your legs together and your arms above your head.
+    - Move both feet to one side without lifting your hips.
+    - Move your head and arms to the same side, so that your body makes a curve.
+    - Relax, breathe into the long side, then change sides.
+  fr:
+    - Allongez-vous sur le dos, jambes serrées, bras au-dessus de la tête.
+    - Déplacez les deux pieds d'un côté sans décoller les hanches.
+    - "Déplacez la tête et les bras du même côté : le corps dessine un arc."
+    - Relâchez-vous, respirez dans le côté étiré, puis changez de côté.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: hips-roll-to-the-side, form: hips}
+  - {id: lower-back-arches, form: arch}
+easier: []
+harder: []
+animation:
+  file: banana-pose
+  seconds: 6.4
+  angles:
+    hip_side: [0, 20]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,43 @@
+id: mv-1217
+slug: pursed-lip-breathing
+name: {en: Pursed-Lip Breathing, fr: Respiration lèvres pincées}
+aliases:
+  en: [Straw Breathing]
+  fr: [Expiration lèvres pincées]
+pattern: mobility
+position: seated
+level: beginner
+goals: [recovery, daily]
+practices: [breathing]
+equipment: [chair]
+muscles: []
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit with your shoulders relaxed.
+    - Breathe in through your nose.
+    - Round your lips as if you blew on a hot drink.
+    - Breathe out slowly and gently through them.
+  fr:
+    - Asseyez-vous, épaules relâchées.
+    - Inspirez par le nez.
+    - Arrondissez les lèvres comme pour souffler sur une boisson chaude.
+    - Expirez lentement et doucement.
+breathing: calm
+cautions: [breath]
+mistakes:
+  - {id: forcing-the-breath}
+  - {id: shoulders-creep-up-to-the-ears}
+easier: []
+harder: []
+animation: null
+sources:
+  - id: movepedia
+    for: [text, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

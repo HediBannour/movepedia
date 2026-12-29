@@ -1,0 +1,54 @@
+id: mv-1926
+slug: barbell-curl-21s
+name: {en: Barbell Curl 21s, fr: Flexion des bras à la barre en 21}
+aliases:
+  en: [21s, Bicep 21s, 21 Curls, Twenty-Ones]
+  fr: [Curl 21]
+pattern: elbow_flexion
+position: standing
+level: intermediate
+goals: [muscle, endurance]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your elbows close to your sides. Hold the barbell in front of your thighs, palms facing forward, hands shoulder-width apart.
+    - Do seven half curls from the bottom to a right angle.
+    - Then do seven half curls from the right angle up to your shoulders.
+    - Finish with seven full curls, elbows and trunk still.
+  fr:
+    - Debout, coudes près du corps. Tenez la barre devant les cuisses, paumes vers l'avant, mains à largeur d'épaules.
+    - Faites sept demi-flexions, du bas jusqu'à l'angle droit.
+    - Puis sept demi-flexions, de l'angle droit jusqu'aux épaules.
+    - Finissez par sept flexions complètes, coudes et buste immobiles.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: elbows-drift-forward, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+easier: [barbell-curl]
+harder: []
+animation:
+  file: barbell-curl-21s
+  seconds: 12
+  angles:
+    shoulder: [10, 30]
+    elbow: [10, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,64 @@
+id: mv-0531
+slug: burpee
+name: {en: Burpee, fr: Burpee}
+aliases:
+  en: [Burpees, No-Jump Burpee, Squat Thrust Burpee]
+  fr: []
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: calves, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall, then squat down and put your hands on the floor.
+    - Jump or step your feet back into a push-up position. Add a push-up if you wish.
+    - Bring your feet back under you.
+    - Stand up, or jump if you want more.
+  fr:
+    - Debout, descendez en squat et posez les mains au sol.
+    - Sautez ou reculez les pieds en position de pompe. Ajoutez une pompe si vous le souhaitez.
+    - Ramenez les pieds sous vous.
+    - Relevez-vous, ou sautez pour aller plus loin.
+breathing: rhythm
+cautions: [impact, wrist]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: head-drops-forward, form: neck}
+  - {id: speed-without-control, form: tempo}
+easier: [squat-thrusts, step-back-burpee]
+harder: [devil-press, dumbbell-burpee, burpee-broad-jump, box-jump-burpee, burpee-tuck-jump]
+animation:
+  file: burpee
+  seconds: 4.4
+  angles:
+    knee: [5, 155]
+    hip: [0, 175]
+    ankle: [-20, 60]
+    shoulder: [15, 155]
+    elbow: [5, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

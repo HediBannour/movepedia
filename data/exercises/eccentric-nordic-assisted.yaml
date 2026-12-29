@@ -1,0 +1,58 @@
+id: mv-0091
+slug: eccentric-nordic-assisted
+name: {en: Eccentric Nordic Assisted, fr: Flexion nordique assistée par élastique}
+aliases:
+  en: [Assisted Eccentric Nordic Curl, Assisted Nordic Hamstring Lowering]
+  fr: []
+pattern: knee_flexion
+position: kneeling
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [band, mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel on a soft mat with your ankles held firmly. A band fixed above you takes part of your weight.
+    - Keep a straight line from your knees to your head.
+    - Lean forward very slowly and slow yourself down with the back of your thighs.
+    - Catch yourself with your hands, then push back up.
+  fr:
+    - À genoux sur un tapis souple, chevilles solidement maintenues. Un élastique fixé en hauteur soulage une partie du poids.
+    - Gardez une ligne droite des genoux à la tête.
+    - Penchez-vous très lentement vers l'avant en freinant avec l'arrière des cuisses.
+    - Rattrapez-vous avec les mains, puis remontez.
+breathing: lower
+cautions: [hard, band]
+mistakes:
+  - {id: hips-bend, form: hips}
+  - {id: stopping-too-early, form: half}
+easier: []
+harder: [nordic-hamstring-curl]
+animation:
+  file: eccentric-nordic-assisted
+  seconds: 5.6
+  angles:
+    knee: [35, 95]
+    shoulder: [25, 70]
+    elbow: [80, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

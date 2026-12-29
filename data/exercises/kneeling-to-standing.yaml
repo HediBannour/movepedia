@@ -1,0 +1,58 @@
+id: mv-0873
+slug: kneeling-to-standing
+name: {en: Kneeling to Standing, fr: De la position à genoux à la position debout}
+aliases:
+  en: [Kneel to Stand, Kneeling Get-Up, Squat Get-Up]
+  fr: []
+pattern: squat
+position: kneeling
+level: beginner
+goals: [daily, strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel on a mat with your trunk upright.
+    - Place one foot flat in front of you.
+    - Lean forward a little and push through that foot to stand up.
+    - Go back down one knee at a time. Change the leading leg.
+  fr:
+    - À genoux sur un tapis, buste droit.
+    - Posez un pied à plat devant vous.
+    - Penchez-vous un peu et poussez dans ce pied pour vous lever.
+    - Redescendez un genou après l'autre. Changez la jambe qui commence.
+breathing: lift
+cautions: [knee]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: back-rounds, form: back}
+easier: []
+harder: [bodyweight-step-up]
+animation:
+  file: kneeling-to-standing
+  seconds: 6.4
+  angles:
+    knee: [20, 155]
+    hip: [0, 120]
+    hip_side: [0, 45]
+    ankle: [10, 55]
+    shoulder: [10, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

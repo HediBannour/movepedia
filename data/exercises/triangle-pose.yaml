@@ -1,0 +1,55 @@
+id: mv-0700
+slug: triangle-pose
+name: {en: Triangle Pose, fr: Posture du triangle}
+aliases:
+  en: [Trikonasana, Extended Triangle]
+  fr: [Trikonasana, Triangle étiré]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility, balance]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: adductors, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand with your legs wide and straight, the front foot forward.
+    - Reach far forward over the front leg, then lower your hand to your shin or the floor.
+    - Raise the other arm straight up.
+    - Keep both sides of your trunk long and breathe. Change sides.
+  fr:
+    - Debout, jambes écartées et tendues, pied avant vers l'avant.
+    - Allez loin au-dessus de la jambe avant, puis descendez la main sur le tibia ou au sol.
+    - Levez l'autre bras à la verticale.
+    - Gardez les deux côtés du buste longs et respirez. Changez de côté.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: chest-rolls-forward, form: roll}
+  - {id: knees-bend, form: knees}
+easier: [gate-pose]
+harder: [half-moon-pose, revolved-triangle-pose]
+animation:
+  file: triangle-pose
+  seconds: 6.4
+  angles:
+    hip_side: [40, 90]
+    shoulder: [90, 105]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

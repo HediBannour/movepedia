@@ -1,0 +1,54 @@
+id: mv-1213
+slug: ball-forearm-massage
+name: {en: Forearm Massage on a Ball, fr: Massage de l'avant-bras avec une balle}
+aliases:
+  en: [Forearm Ball Roll]
+  fr: [Balle sous l'avant-bras]
+pattern: mobility
+position: seated
+level: beginner
+goals: [recovery, daily]
+practices: [massage]
+equipment: [massage_ball, desk]
+muscles:
+  - {id: forearms, role: primary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit at a table and place a small ball under your forearm.
+    - Press gently with the other hand.
+    - Roll slowly between the elbow and the wrist.
+    - Turn your forearm over and repeat.
+  fr:
+    - Asseyez-vous à une table et placez une petite balle sous l'avant-bras.
+    - Appuyez doucement avec l'autre main.
+    - Roulez lentement entre le coude et le poignet.
+    - Retournez l'avant-bras et recommencez.
+breathing: calm
+cautions: [massage]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: upper-back-slouches, form: back}
+  - {id: rolling-too-fast, form: tempo}
+  - {id: forcing-until-it-hurts}
+  - {id: rolling-over-a-joint}
+easier: []
+harder: []
+animation:
+  file: ball-forearm-massage
+  seconds: 4.6
+  angles:
+    elbow: [45, 75]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

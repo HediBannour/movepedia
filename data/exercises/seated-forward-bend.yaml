@@ -1,0 +1,55 @@
+id: mv-0717
+slug: seated-forward-bend
+name: {en: Seated Forward Bend, fr: Flexion avant assise}
+aliases:
+  en: [Paschimottanasana, Seated Forward Fold]
+  fr: [Paschimottanasana, Pince assise]
+pattern: stretch
+position: seated
+level: beginner
+goals: [mobility, recovery]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: calves, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit with your legs straight in front of you.
+    - Grow tall, then bend forward from your hips.
+    - Hold your shins, ankles or feet without pulling hard.
+    - Let your belly come first, not your head, and breathe.
+  fr:
+    - Asseyez-vous, jambes tendues devant.
+    - Grandissez-vous, puis penchez-vous à partir des hanches.
+    - Tenez les tibias, les chevilles ou les pieds sans tirer fort.
+    - Avancez le ventre d'abord, pas la tête, et respirez.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: knees-bend, form: knees}
+easier: [head-to-knee-pose]
+harder: []
+animation:
+  file: seated-forward-bend
+  seconds: 6.4
+  angles:
+    hip: [85, 125]
+    shoulder: [95, 160]
+    spine: [0, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

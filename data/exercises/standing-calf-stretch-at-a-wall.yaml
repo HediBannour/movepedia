@@ -1,0 +1,55 @@
+id: mv-0783
+slug: standing-calf-stretch-at-a-wall
+name: {en: Standing Calf Stretch at a Wall, fr: Étirement du mollet contre un mur}
+aliases:
+  en: [Calf Stretch, Wall Calf Stretch, Gastrocnemius Stretch]
+  fr: [Étirement du mollet, Étirement des mollets debout]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility, recovery]
+practices: [office]
+equipment: [wall]
+muscles:
+  - {id: calves, role: primary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Put your hands on a wall and step one foot back.
+    - Keep the back leg straight and the heel down, toes pointing at the wall.
+    - Bend the front knee and lean forward.
+    - Hold and breathe. Change sides.
+  fr:
+    - Posez les mains contre un mur et reculez un pied.
+    - Gardez la jambe arrière tendue, talon au sol, orteils vers le mur.
+    - Pliez le genou avant et penchez-vous.
+    - Tenez en respirant. Changez de côté.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: heel-comes-off-the-floor, form: heels}
+  - {id: back-foot-turns-out, form: foot}
+  - {id: lower-back-arches, form: arch}
+easier: []
+harder: [step-calf-stretch, plank-calf-stretch]
+animation:
+  file: standing-calf-stretch-at-a-wall
+  seconds: 6
+  angles:
+    knee: [65, 80]
+    ankle: [15, 30]
+    shoulder: [80, 95]
+    elbow: [5, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

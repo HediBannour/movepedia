@@ -1,0 +1,57 @@
+id: mv-0691
+slug: warrior-iii
+name: {en: Warrior III, fr: Guerrier III}
+aliases:
+  en: [Virabhadrasana III]
+  fr: [Virabhadrasana III]
+pattern: balance
+position: standing
+level: intermediate
+goals: [balance, strength]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand on one leg with your arms stretched forward.
+    - Tip forward from the hip while the other leg rises behind you.
+    - Stop when your trunk and leg form one line.
+    - Keep both hips facing the floor. Return and change legs.
+  fr:
+    - Debout sur une jambe, bras tendus devant.
+    - Basculez à partir de la hanche pendant que l'autre jambe monte derrière.
+    - Arrêtez-vous quand le buste et la jambe forment une ligne.
+    - Gardez les deux hanches face au sol. Revenez et changez de jambe.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: hips-roll-open, form: open}
+  - {id: back-loses-its-length, form: back}
+  - {id: head-drops-forward, form: neck}
+easier: [eagle-pose, warrior-i, airplane-pose]
+harder: [half-moon-pose]
+animation:
+  file: warrior-iii
+  seconds: 6.4
+  angles:
+    knee: [5, 20]
+    hip: [20, 105]
+    ankle: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

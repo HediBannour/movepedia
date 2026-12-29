@@ -1,0 +1,124 @@
+# Overhead presses, raises, shrugs and rotations that differ from a page by the load, the support or the range.
+@barbell-push-press|dumbbell-push-press|eq=barbell,rack weightlifting +common|Développé avec élan des jambes, barre|Push Press, BB Push Press|Push press à la barre
+1=Stand with your feet hip-width apart, the barbell on the front of your shoulders, hands just outside them. | 4=Lower the bar to your shoulders and soften your knees.
+1=Debout, pieds à largeur de hanches, la barre sur l'avant des épaules, mains juste à l'extérieur. | 4=Ramenez la barre aux épaules en pliant légèrement les genoux.
+@seated-behind-the-neck-press|behind-the-neck-press|pos=seated eq=barbell,bench,rack|Développé assis derrière la nuque|Seated BTN Press, Seated Behind-Neck Shoulder Press|Développé nuque assis
+1=Sit tall with your feet flat and the bar across your upper back. Skip this variation if your shoulders do not move freely. | 2=Tighten your belly and keep your back in place. | 4=Lower it slowly, only as far as is comfortable for your shoulders.
+1=Asseyez-vous droit, pieds à plat, la barre sur le haut du dos. Évitez cette variante si vos épaules manquent de mobilité. | 2=Serrez le ventre et gardez le dos en place. | 4=Redescendez-la lentement, seulement jusqu'où vos épaules l'acceptent sans gêne.
+@smith-machine-overhead-shoulder-press|barbell-overhead-press|L=b eq=smith_machine ca=overhead,machine <|Développé debout à la barre guidée|Standing Smith Machine Press, Smith Machine Military Press, Standing Smith OHP|
+1=Stand with your feet hip-width apart under the guided bar. Hold it at shoulder height and unlock it.
+1=Debout sous la barre guidée, pieds à largeur de hanches. Tenez-la à hauteur d'épaules et déverrouillez-la.
+@smith-machine-behind-the-neck-press|behind-the-neck-press|L=i pos=seated eq=smith_machine,bench ca=overhead,machine|Développé derrière la nuque à la barre guidée|Smith Machine BTN Press, Smith Behind-Neck Shoulder Press|
+1=Sit tall with your feet flat and the guided bar just behind your head. Skip this variation if your shoulders do not move freely. | 2=Tighten your belly and unlock the bar. | 4=Lower it slowly, only as far as is comfortable for your shoulders.
+1=Asseyez-vous droit, pieds à plat, la barre guidée juste derrière la tête. Évitez cette variante si vos épaules manquent de mobilité. | 2=Serrez le ventre et déverrouillez la barre. | 4=Redescendez-la lentement, seulement jusqu'où vos épaules l'acceptent sans gêne.
+@overhead-pin-press|barbell-overhead-press|L=a goals=strength >|Développé militaire depuis des supports|Overhead Press from Pins, Dead-Stop Overhead Press, Rack Overhead Press|
+1=Set the pins of a rack so that the bar rests at about eye level. Stand under it, feet hip-width apart, hands just outside your shoulders. | 3=Push the bar off the pins, straight up, until your arms are straight above your head. | 4=Lower it back onto the pins and let it rest before you start again.
+1=Réglez les supports du rack pour que la barre repose à peu près à hauteur des yeux. Placez-vous dessous, pieds à largeur de hanches, mains juste à l'extérieur des épaules. | 3=Décollez la barre des supports et poussez-la à la verticale jusqu'à tendre les bras. | 4=Reposez-la sur les supports et marquez un arrêt complet avant de recommencer.
+@viking-press|landmine-press|L=i eq=strongman ca=overhead strongman >|Développé viking|Strongman Viking Press, Lever Overhead Press|Viking press
+1=Stand facing the lever, feet hip-width apart, and hold both handles at shoulder height, palms facing each other. | 2=Tighten your belly and buttocks. | 3=Push the handles up until your arms are straight. | 4=Lower them slowly to your shoulders.
+1=Debout face au levier, pieds à largeur de hanches, tenez les deux poignées à hauteur d'épaules, paumes face à face. | 2=Serrez le ventre et les fessiers. | 3=Poussez les poignées vers le haut jusqu'à tendre les bras. | 4=Redescendez-les lentement aux épaules.
+@seated-arnold-press|dumbbell-seated-overhead-press|L=i|Développé Arnold assis|Seated Dumbbell Arnold Press, Seated DB Arnold Press|Arnold press assis
+1=Sit tall with your back on the pad and your feet flat, a dumbbell in each hand at shoulder height, palms facing you. | 3=Push the weights up while turning your palms forward, until your arms are straight. | 4=Lower them slowly, turning your palms back towards you.
+1=Asseyez-vous droit, dos au dossier, pieds à plat, un haltère dans chaque main à hauteur d'épaules, paumes vers vous. | 3=Poussez les charges vers le haut en tournant les paumes vers l'avant, jusqu'à tendre les bras. | 4=Redescendez lentement en ramenant les paumes vers vous.
+@kettlebell-arnold-press|two-arm-kettlebell-military-press||Développé Arnold avec kettlebells|KB Arnold Press, Double Kettlebell Arnold Press|
+1=Stand with your feet hip-width apart, a kettlebell in each hand at shoulder height, palms facing you. | 3=Push the weights up while turning your palms forward, until your arms are straight. | 4=Lower them slowly, turning your palms back towards you.
+1=Debout, pieds à largeur de hanches, un kettlebell dans chaque main à hauteur d'épaules, paumes vers vous. | 3=Poussez les charges vers le haut en tournant les paumes vers l'avant, jusqu'à tendre les bras. | 4=Redescendez lentement en ramenant les paumes vers vous.
+@seated-alternating-dumbbell-press|dumbbell-seated-overhead-press|goals=strength,muscle,balance|Développé assis alterné avec haltères|Seated Alternating Dumbbell Shoulder Press, Seated Alternating DB Press|
+3=Push one weight straight up until the arm is straight; the other one stays at your shoulder. | 4=Lower it slowly, then change arms.
+3=Poussez une charge à la verticale jusqu'à tendre le bras ; l'autre reste à l'épaule. | 4=Redescendez-la lentement, puis changez de bras.
+@kettlebell-seesaw-press|two-arm-kettlebell-military-press|goals=strength,balance,coordination >|Développé en bascule avec kettlebells|Seesaw Press, Alternating Kettlebell Press|Seesaw press
+3=Push one weight up until the arm is straight, the other one at your shoulder. | 4=As it comes down, push the other one up, like a seesaw. Do not lean from side to side.
+3=Poussez une charge jusqu'à tendre le bras, l'autre à l'épaule. | 4=Pendant qu'elle redescend, poussez l'autre, comme une balançoire à bascule. Ne penchez pas d'un côté à l'autre.
+@dumbbell-z-press|z-press|eq=dumbbell,mat|Développé assis au sol avec haltères|DB Z Press, Dumbbell Floor-Seated Press|Z press avec haltères
+1=Sit on the floor with your legs straight and no back support, a dumbbell in each hand at shoulder height.
+1=Assis au sol, jambes tendues, sans dossier, un haltère dans chaque main à hauteur d'épaules.
+@kettlebell-z-press|z-press|eq=kettlebell,mat|Développé assis au sol avec kettlebells|KB Z Press, Kettlebell Floor-Seated Press|Z press avec kettlebells
+1=Sit on the floor with your legs straight and no back support, a kettlebell in each hand at shoulder height, resting against your forearms.
+1=Assis au sol, jambes tendues, sans dossier, un kettlebell dans chaque main à hauteur d'épaules, posé contre l'avant-bras.
+@tall-kneeling-dumbbell-press|standing-dumbbell-overhead-press|pos=kneeling goals=strength,posture,balance eq=dumbbell,mat|Développé à genoux avec haltères|Kneeling Dumbbell Shoulder Press, Tall-Kneeling DB Overhead Press|
+1=Kneel upright on a mat, hips straight, a dumbbell in each hand at shoulder height. | 2+Do not lean back.
+1=À genoux sur un tapis, hanches tendues, un haltère dans chaque main à hauteur d'épaules. | 2+Ne vous penchez pas en arrière.
+@tall-kneeling-kettlebell-press|two-arm-kettlebell-military-press|pos=kneeling goals=strength,posture,balance eq=kettlebell,mat|Développé à genoux avec kettlebells|Kneeling Kettlebell Shoulder Press, Tall-Kneeling KB Overhead Press|
+1=Kneel upright on a mat, hips straight, a kettlebell in each hand at shoulder height, resting against your forearms. | 2+Do not lean back.
+1=À genoux sur un tapis, hanches tendues, un kettlebell dans chaque main à hauteur d'épaules, posé contre l'avant-bras. | 2+Ne vous penchez pas en arrière.
+@circus-dumbbell-press|dumbbell-push-press|L=a eq=strongman strongman +uni >|Développé à un bras, haltère de cirque|Circus Dumbbell, Strongman Dumbbell Press, Monster Dumbbell Press|Haltère de cirque
+1=Bring the big dumbbell to one shoulder with both hands, then let go with the other hand. Feet hip-width apart. | 3=Straighten your legs fast and push the weight overhead with that speed, until the arm is locked. | 4=Stay still for a moment, then lower it to your shoulder. Change arms after your set.
+1=Amenez le gros haltère à une épaule avec les deux mains, puis lâchez de l'autre main. Pieds à largeur de hanches. | 3=Tendez vite les jambes et profitez de l'élan pour pousser la charge au-dessus de la tête, bras verrouillé. | 4=Restez immobile un instant, puis ramenez-la à l'épaule. Changez de bras après la série.
+@javelin-press|single-arm-dumbbell-overhead-press|L=a eq=barbell >|Développé javelot|One-Arm Barbell Press, Single-Arm Barbell Overhead Press|
+1=Stand with your feet hip-width apart and hold an empty bar by its exact middle at one shoulder, its ends pointing forward and back. | 3=Push the bar up until your arm is straight, without letting either end tip.
+1=Debout, pieds à largeur de hanches, tenez une barre vide par son milieu exact à une épaule, une extrémité devant, l'autre derrière. | 3=Poussez la barre jusqu'à tendre le bras, sans laisser une extrémité basculer.
+@single-arm-kettlebell-push-press|kettlebell-push-press|goals=power,strength,balance +uni|Développé avec élan des jambes, un kettlebell|One-Arm Kettlebell Push Press, KB Single-Arm Push Press|
+1=Stand with your feet hip-width apart, one kettlebell at shoulder height, resting against your forearm. | 3=Straighten your legs fast and push the weight overhead with that speed, without leaning. | 4=Lower it to your shoulder and soften your knees. Change arms after your set.
+1=Debout, pieds à largeur de hanches, un kettlebell à hauteur d'épaule, posé contre l'avant-bras. | 3=Tendez vite les jambes et profitez de l'élan pour pousser la charge au-dessus de la tête, sans vous pencher. | 4=Ramenez-la à l'épaule en pliant légèrement les genoux. Changez de bras après la série.
+@seated-cable-shoulder-press|cable-overhead-press|pos=seated eq=cable,bench|Développé assis aux poulies|Cable Seated Overhead Press, Seated Dual Cable Shoulder Press|
+1=Sit tall between two low pulleys, feet flat, one handle in each hand at shoulder height. | 2=Tighten your belly and keep your back in place.
+1=Asseyez-vous droit entre deux poulies basses, pieds à plat, une poignée dans chaque main à hauteur d'épaules. | 2=Serrez le ventre et gardez le dos en place.
+@band-single-arm-overhead-press|band-overhead-press|goals=strength,balance +uni|Développé debout avec élastique, un bras|Single-Arm Band Shoulder Press, One-Arm Band Overhead Press|
+1=Stand on one end of a band and hold the other end in one hand at shoulder height, feet hip-width apart. | 2=Tighten your trunk so that you do not lean. | 3=Push your hand straight up until the arm is straight. | 4=Lower it slowly to your shoulder. Change arms after your set.
+1=Debout sur une extrémité de l'élastique, tenez l'autre dans une main à hauteur d'épaule, pieds à largeur de hanches. | 2=Serrez le ventre pour ne pas pencher. | 3=Poussez la main à la verticale jusqu'à tendre le bras. | 4=Redescendez lentement à l'épaule. Changez de bras après la série.
+@kettlebell-lateral-raise|dumbbell-lateral-raise|eq=kettlebell >|Élévation latérale avec kettlebells|KB Lateral Raise, Kettlebell Side Raise|
+1>$KBS
+1>$KBS
+@cable-lateral-raise|cable-low-single-arm-lateral-raise|-uni|Élévation latérale aux poulies|Two-Arm Cable Lateral Raise, Dual Cable Lateral Raise, Cable Side Raise|
+1=Stand between two low pulleys. Hold the left handle in your right hand and the right one in your left, arms down. | 2=Bend your elbows slightly. | 3=Lift both arms out to the sides to shoulder height. | 4=Lower slowly without letting the weights touch down.
+1=Debout entre deux poulies basses. Tenez la poignée gauche dans la main droite et la droite dans la main gauche, bras en bas. | 2=Pliez légèrement les coudes. | 3=Levez les deux bras sur les côtés à hauteur d'épaules. | 4=Redescendez lentement sans laisser les poids se reposer.
+@behind-the-back-cable-lateral-raise|cable-low-single-arm-lateral-raise||Élévation latérale à la poulie, câble derrière le dos|Behind-the-Back Cable Side Raise, Rear Cable Lateral Raise|
+1=Stand sideways to a low pulley and hold the handle behind your back with the far hand, the other hand on your hip.
+1=Debout, de profil par rapport à une poulie basse, tenez la poignée derrière le dos avec la main la plus éloignée, l'autre main sur la hanche.
+@bent-arm-lateral-raise|dumbbell-lateral-raise||Élévation latérale, coudes pliés|90-Degree Lateral Raise, Bent-Elbow Lateral Raise|
+1=Stand tall with a dumbbell in each hand, elbows at your sides and bent to a right angle. | 2=Keep that angle all the way. | 3=Lift your elbows out to the sides to shoulder height.
+1=Debout, un haltère dans chaque main, coudes près du corps et pliés à angle droit. | 2=Gardez cet angle pendant tout le mouvement. | 3=Montez les coudes sur les côtés à hauteur d'épaules.
+@partial-lateral-raise|dumbbell-lateral-raise||Élévation latérale partielle|Partial Side Raise, Lateral Raise Partials, Bottom-Half Lateral Raise|
+3=Lift your arms out to the sides only about halfway to shoulder height.
+3=Levez les bras sur les côtés jusqu'à mi-hauteur seulement.
+@lu-raise|dumbbell-lateral-raise|L=i goals=muscle,mobility ca=shoulder,overhead >|Élévation latérale jusqu'au-dessus de la tête|Full-Range Lateral Raise, Overhead Lateral Raise, Lateral Raise to Overhead|Lu raise
+3=Lift your arms out to the sides and keep going, turning your palms up, until they are straight above your head. | 4=Lower slowly the same way.
+3=Levez les bras sur les côtés et continuez, paumes tournées vers le haut, jusqu'à les tendre au-dessus de la tête. | 4=Redescendez lentement par le même chemin.
+@alternating-dumbbell-front-raise|dumbbell-front-raise||Élévation avant alternée avec haltères|Alternating DB Front Raise, Alternate Dumbbell Front Raise|
+3=Lift one weight in front of you to shoulder height; the other arm stays down. | 4=Lower slowly, then change arms. Do not lean back.
+3=Levez une charge devant vous à hauteur d'épaule ; l'autre bras reste en bas. | 4=Redescendez lentement, puis changez de bras. Ne vous penchez pas en arrière.
+@seated-dumbbell-front-raise|dumbbell-front-raise|pos=seated eq=dumbbell,bench|Élévation avant assis avec haltères|Seated DB Front Raise, Seated Front Delt Raise|
+1=Sit tall on the end of a bench, feet flat, a dumbbell in each hand beside your thighs.
+1=Asseyez-vous droit au bout d'un banc, pieds à plat, un haltère dans chaque main à côté des cuisses.
+@single-arm-cable-front-raise|cable-front-raise|+uni|Élévation avant à la poulie, un bras|One-Arm Cable Front Raise, Single-Arm Low-Pulley Front Raise|
+1=Set the pulley at its lowest point. Stand tall with your back to it, the handle in one hand, the other hand on your hip. | 3=Lift your arm in front of you to shoulder height. | 4=Lower slowly without leaning back. Change arms after your set.
+1=Réglez la poulie au plus bas. Debout, dos à elle, la poignée dans une main, l'autre main sur la hanche. | 3=Levez le bras devant vous à hauteur d'épaule. | 4=Redescendez lentement sans vous pencher en arrière. Changez de bras après la série.
+@bus-driver|plate-front-raise|goals=muscle,endurance|Le volant, avec un disque|Plate Steering Wheel, Bus Drivers, Plate Bus Driver|Conducteur de bus
+1=Stand tall, belly tight. Hold a weight plate by its sides in front of you at shoulder height. | 3=Turn the plate to one side like a steering wheel, then to the other. | 4=Keep it at shoulder height all the time and do not lean back.
+1=Debout, ventre serré. Tenez un disque par les côtés devant vous, à hauteur d'épaules. | 3=Tournez le disque d'un côté comme un volant, puis de l'autre. | 4=Gardez-le à hauteur d'épaules tout du long, sans vous pencher en arrière.
+@bent-over-cable-rear-delt-fly|cable-crossover-rear-delt-fly|pat=rear_delt goals=muscle,posture ca=shoulder,back|Oiseau aux poulies, buste penché|Bent-Over Cable Reverse Fly, Bent-Over Cable Lateral Raise|
+1=Stand between two low pulleys, the left handle in your right hand and the right one in your left. Lean forward from the hips with a flat back. | 3=Open your arms out to the sides to shoulder height.
+1=Debout entre deux poulies basses, la poignée gauche dans la main droite et la droite dans la main gauche. Penchez-vous à partir des hanches, dos plat. | 3=Ouvrez les bras sur les côtés à hauteur d'épaules.
+@incline-dumbbell-y-raise|prone-y-t-raises|goals=strength,posture eq=dumbbell,incline_bench|Élévation en Y sur banc incliné, haltères|Chest-Supported Y Raise, Incline Y Raise, Prone Incline Y Raise|
+1=Lie face down on an inclined bench, a light dumbbell in each hand, arms hanging. | 2=Lift your straight arms forward and out, like a Y, thumbs up. | 3=Hold for a moment, shoulders away from your ears. | 4=Lower slowly and keep your neck long.
+1=À plat ventre sur un banc incliné, un haltère léger dans chaque main, bras pendants. | 2=Levez les bras tendus vers l'avant et l'extérieur, en Y, pouces vers le haut. | 3=Marquez un temps, épaules loin des oreilles. | 4=Redescendez lentement, nuque longue.
+@incline-dumbbell-t-raise|incline-dumbbell-y-raise||Élévation en T sur banc incliné, haltères|Chest-Supported T Raise, Incline T Raise, Prone Incline T Raise|
+2=Lift your straight arms out to the sides, like a T, and squeeze your shoulder blades together.
+2=Levez les bras tendus sur les côtés, en T, en serrant les omoplates.
+@prone-y-raise|incline-dumbbell-y-raise|L=b eq=mat|Élévation en Y au sol|Y Raise, Floor Y Raise, Prone Y|
+1=Lie face down on a mat with your arms stretched out in front of you, like a Y. | 2=Lift both arms a little off the floor, thumbs up, head in line with your back.
+1=À plat ventre sur un tapis, bras tendus devant vous, en Y. | 2=Décollez un peu les deux bras du sol, pouces vers le haut, tête dans l'axe du dos.
+@prone-t-raise|prone-y-raise||Élévation en T au sol|T Raise, Floor T Raise, Prone T|
+1=Lie face down on a mat with your arms stretched out to the sides, like a T. | 2=Lift both arms a little off the floor, squeezing your shoulder blades together, head in line with your back.
+1=À plat ventre sur un tapis, bras tendus sur les côtés, en T. | 2=Décollez un peu les deux bras du sol en serrant les omoplates, tête dans l'axe du dos.
+@prone-i-raise|prone-y-raise||Élévation en I au sol|I Raise, Floor I Raise, Prone I|
+1=Lie face down on a mat with your arms stretched out in front of you, close to your ears, like an I.
+1=À plat ventre sur un tapis, bras tendus devant vous, près des oreilles, en I.
+@prone-w-raise|prone-y-raise||Élévation en W au sol|W Raise, Floor W Raise, Prone W|
+1=Lie face down on a mat with your elbows bent beside your ribs and your hands near your shoulders, like a W. | 2=Lift your hands and elbows a little off the floor, squeezing your shoulder blades together.
+1=À plat ventre sur un tapis, coudes pliés près des côtes, mains près des épaules, en W. | 2=Décollez un peu les mains et les coudes du sol en serrant les omoplates.
+@single-arm-dumbbell-shrug|dumbbell-shrug|goals=muscle,strength,balance +uni|Haussement d'épaule avec haltère, un bras|One-Arm Dumbbell Shrug, Single-Arm DB Shrug|
+1>Hold one dumbbell at your side, palm facing in. | 2=Lift that shoulder straight up towards your ear, without leaning. | 4=Lower slowly. Change arms after your set.
+1>Tenez un seul haltère le long du corps, paume vers l'intérieur. | 2=Montez cette épaule à la verticale vers l'oreille, sans vous pencher. | 4=Redescendez lentement. Changez de bras après la série.
+@cable-shrug|barbell-shrug|eq=cable|Haussement d'épaules à la poulie|Straight-Bar Cable Shrug, Standing Cable Shrug|Shrug à la poulie
+1>Face a low pulley and hold a straight bar in front of your thighs, palms facing you.
+1>Face à une poulie basse, tenez une barre droite devant les cuisses, paumes vers vous.
+@snatch-grip-shrug|barbell-shrug|L=i|Haussement d'épaules à la barre, prise large|Wide-Grip Shrug, Snatch-Grip Barbell Shrug|Shrug prise large
+1>Hold the barbell with a very wide grip, palms facing you.
+1>Tenez la barre en prise très large, paumes vers vous.
+@overhead-shrug|barbell-shrug|L=i goals=strength,posture eq=barbell,rack ca=overhead|Haussement d'épaules, barre au-dessus de la tête|Overhead Barbell Shrug, Lockout Shrug|Shrug bras levés
+1=Stand tall and hold a light barbell above your head, arms locked. | 2=Push the bar higher by lifting your shoulders towards your ears, elbows straight. | 4=Lower your shoulders slowly, arms still locked.
+1=Debout, tenez une barre légère au-dessus de la tête, bras verrouillés. | 2=Poussez la barre plus haut en montant les épaules vers les oreilles, coudes tendus. | 4=Redescendez lentement les épaules, bras toujours verrouillés.
+@side-lying-internal-rotation|side-lying-external-rotation||Rotation interne couché sur le côté|Lying Dumbbell Internal Rotation, Side-Lying Shoulder Internal Rotation|Rotation interne à l'haltère
+1=Lie on your side with a light dumbbell in the lower hand, elbow bent to a right angle in front of your ribs. | 2=Let your forearm come down slowly towards the floor in front of you. | 3=Turn your forearm up towards your belly without moving the elbow. | 4=Lower it slowly. Change sides after your set.
+1=Allongez-vous sur le côté, un haltère léger dans la main du dessous, coude plié à angle droit devant les côtes. | 2=Laissez descendre lentement l'avant-bras vers le sol devant vous. | 3=Ramenez l'avant-bras vers le ventre sans bouger le coude. | 4=Redescendez lentement. Changez de côté après la série.

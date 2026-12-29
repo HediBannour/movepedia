@@ -1,0 +1,61 @@
+id: mv-1763
+slug: smith-machine-deadlift
+name: {en: Smith Machine Deadlift, fr: Soulevé de terre à la barre guidée}
+aliases:
+  en: [Smith Deadlift, Smith Machine Conventional Deadlift]
+  fr: [Deadlift à la Smith machine]
+pattern: hinge
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [smith_machine]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with the middle of your feet under the bar, feet hip-width apart. The bar only goes straight up and down, so set your feet with care before you pull.
+    - Bend your hips and knees and grip the bar with straight arms, back flat.
+    - Tighten your trunk and push the floor away; the bar stays close to your legs.
+    - Stand tall, lower the bar the same way and turn it to lock it.
+  fr:
+    - "Placez le milieu des pieds sous la barre, pieds à largeur de hanches. La barre ne se déplace qu'à la verticale : placez bien vos pieds avant de tirer."
+    - Fléchissez hanches et genoux et saisissez la barre bras tendus, dos plat.
+    - Gainez-vous et poussez dans le sol ; la barre reste près des jambes.
+    - Tenez-vous droit, redescendez la barre de la même façon et tournez-la pour la verrouiller.
+breathing: brace
+cautions: [back, machine]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-rise-first, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [barbell-deadlift]
+animation:
+  file: smith-machine-deadlift
+  seconds: 4.2
+  angles:
+    knee: [5, 85]
+    hip: [10, 130]
+    ankle: [-5, 20]
+    shoulder: [20, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

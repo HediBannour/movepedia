@@ -1,0 +1,62 @@
+id: mv-1096
+slug: ladder-icky-shuffle
+name: {en: Icky Shuffle, fr: Pas Icky à l'échelle}
+aliases:
+  en: [Agility Ladder Icky Shuffle]
+  fr: [Icky shuffle]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [coordination]
+practices: [running]
+equipment: [ladder]
+muscles:
+  - {id: calves, role: primary}
+  - {id: abductors, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand to the left of the first square.
+    - Step in with the right foot, then the left.
+    - Step out to the right with the right foot.
+    - Go into the next square with the left foot and mirror the pattern.
+  fr:
+    - Placez-vous à gauche de la première case.
+    - Entrez le pied droit, puis le gauche.
+    - Sortez à droite avec le pied droit.
+    - Entrez dans la case suivante avec le pied gauche et inversez.
+breathing: rhythm
+cautions: [space]
+mistakes:
+  - {id: looking-at-the-feet, form: neck}
+  - {id: landing-on-the-whole-foot, form: heavy}
+  - {id: torso-leans-back, form: back}
+  - {id: rushing-the-steps}
+easier: [ladder-two-in]
+harder: []
+animation:
+  file: ladder-icky-shuffle
+  seconds: 1.9
+  angles:
+    knee: [40, 95]
+    hip: [30, 65]
+    hip_side: [0, 20]
+    ankle: [-10, 25]
+    shoulder: [20, 35]
+    elbow: [85, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

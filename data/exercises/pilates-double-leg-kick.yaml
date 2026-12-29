@@ -1,0 +1,57 @@
+id: mv-0754
+slug: pilates-double-leg-kick
+name: {en: Pilates Double-Leg Kick, fr: "Battement des deux jambes, sur le ventre (Pilates)"}
+aliases:
+  en: [Double Leg Kick]
+  fr: [Double leg kick]
+pattern: trunk_extension
+position: prone
+level: intermediate
+goals: [strength, mobility]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your stomach with your hands clasped behind your back and your head turned.
+    - Kick both heels towards your buttocks three times.
+    - Straighten your legs and lift your chest as your arms stretch back.
+    - Lower and turn your head to the other side.
+  fr:
+    - Sur le ventre, mains jointes dans le dos, tête tournée.
+    - Ramenez les deux talons vers les fesses trois fois.
+    - Tendez les jambes et montez la poitrine en étirant les bras vers l'arrière.
+    - Reposez et tournez la tête de l'autre côté.
+breathing: rhythm
+cautions: [spine]
+mistakes:
+  - {id: head-is-thrown-back, form: neck}
+  - {id: lower-back-arches, form: arch}
+  - {id: speed-without-control, form: tempo}
+easier: [pilates-single-leg-kick]
+harder: []
+animation:
+  file: pilates-double-leg-kick
+  seconds: 3.4
+  angles:
+    knee: [15, 110]
+    elbow: [10, 90]
+    spine: [5, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

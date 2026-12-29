@@ -1,0 +1,57 @@
+id: mv-1873
+slug: weighted-bench-dips
+name: {en: Weighted Bench Dips, fr: "Dips entre deux bancs, lestés"}
+aliases:
+  en: [Plate-Loaded Bench Dips, Loaded Bench Dips]
+  fr: []
+pattern: vertical_push
+position: support
+level: advanced
+goals: [strength, muscle]
+practices: []
+equipment: [bench, plate]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands on the edge of a bench beside your hips and your heels on a second bench in front of you, then slide your hips off. Ask someone to lay a plate flat on your thighs.
+    - Bend your elbows, pointing back, and lower your hips close to the bench.
+    - Stop when your upper arms are about level.
+    - Push up until your arms are straight.
+  fr:
+    - Placez les mains au bord d'un banc, à côté des hanches, et les talons sur un second banc devant vous, puis avancez les hanches dans le vide. Demandez à quelqu'un de poser un disque à plat sur vos cuisses.
+    - Pliez les coudes vers l'arrière et descendez le bassin près du banc.
+    - Arrêtez-vous quand les bras sont à peu près horizontaux.
+    - Poussez jusqu'à tendre les bras.
+breathing: lower
+cautions: [shoulder]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-flare-out, form: flare}
+easier: [feet-elevated-bench-dips]
+harder: []
+animation:
+  file: weighted-bench-dips
+  seconds: 3.2
+  angles:
+    ankle: [-65, -45]
+    shoulder: [25, 85]
+    elbow: [5, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

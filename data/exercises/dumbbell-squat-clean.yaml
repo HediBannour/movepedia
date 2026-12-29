@@ -1,0 +1,66 @@
+id: mv-0953
+slug: dumbbell-squat-clean
+name: {en: Dumbbell Squat Clean, fr: Épaulé en squat aux haltères}
+aliases:
+  en: [DB Squat Clean]
+  fr: [Épaulé complet aux haltères]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, conditioning]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start with two dumbbells on the floor beside your feet.
+    - Stand up fast with straight arms.
+    - Pull yourself under the weights and catch them on your shoulders in a squat.
+    - Stand up, then lower them to the floor.
+  fr:
+    - Départ, deux haltères au sol à côté des pieds.
+    - Redressez-vous vite, bras tendus.
+    - Tirez-vous sous les charges et recevez-les aux épaules en squat.
+    - Relevez-vous, puis reposez-les au sol.
+breathing: sharp
+cautions: [technique]
+mistakes:
+  - {id: arms-pull-too-early, form: arms}
+  - {id: back-rounds, form: back}
+  - {id: catching-with-stiff-legs, form: stiff}
+  - {id: heels-come-off-the-floor}
+easier: [dumbbell-hang-clean]
+harder: []
+animation:
+  file: dumbbell-squat-clean
+  seconds: 4.3
+  angles:
+    knee: [5, 125]
+    hip: [-5, 155]
+    hip_side: [5, 20]
+    ankle: [-10, 45]
+    shoulder: [20, 75]
+    elbow: [15, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

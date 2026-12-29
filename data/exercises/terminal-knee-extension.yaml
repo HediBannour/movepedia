@@ -1,0 +1,54 @@
+id: mv-1457
+slug: terminal-knee-extension
+name: {en: Terminal Knee Extension, fr: Verrouillage du genou avec élastique}
+aliases:
+  en: [TKE, Banded Terminal Knee Extension, Standing Band Knee Extension]
+  fr: [Extension terminale du genou]
+pattern: knee_extension
+position: standing
+level: beginner
+goals: [strength, warmup]
+practices: []
+equipment: [band]
+muscles:
+  - {id: quads, role: primary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Fix a band at knee height in front of you, loop it behind one knee and step back until it pulls.
+    - Let that knee bend a little, the heel just off the floor.
+    - Press the back of the knee into the band until the leg is straight and the heel is down.
+    - Hold for a moment and release slowly. Change legs after your set.
+  fr:
+    - Fixez un élastique à hauteur de genou devant vous, passez-le derrière un genou et reculez jusqu'à ce qu'il tire.
+    - Laissez ce genou plier un peu, talon à peine décollé.
+    - Poussez l'arrière du genou dans l'élastique jusqu'à tendre la jambe et reposer le talon.
+    - Marquez un temps et relâchez lentement. Changez de jambe après la série.
+breathing: lift
+cautions: [knee, band]
+mistakes:
+  - {id: leg-does-not-straighten, form: half}
+  - {id: hips-move-back, form: hips}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: terminal-knee-extension
+  seconds: 2.8
+  angles:
+    knee: [15, 55]
+    ankle: [10, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1025
+slug: slider-mountain-climber
+name: {en: Slider Mountain Climber, fr: Grimpeur sur patins}
+aliases:
+  en: [Gliding Mountain Climber]
+  fr: [Mountain climber glissé]
+pattern: trunk_stability
+position: plank
+level: beginner
+goals: [conditioning, strength]
+practices: []
+equipment: [slider]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Take a push-up position with a slider under each foot.
+    - Slide one knee towards your chest.
+    - As it goes back, slide the other one in.
+    - Keep your hips low and still.
+  fr:
+    - En position de pompe, un patin sous chaque pied.
+    - Glissez un genou vers la poitrine.
+    - Pendant qu'il repart, glissez l'autre.
+    - Gardez les hanches basses et immobiles.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: hips-are-too-high, form: pike}
+  - {id: hips-drop, form: sag}
+  - {id: speed-without-control, form: tempo}
+  - {id: shoulders-sink-to-the-ears}
+easier: []
+harder: [mountain-climber]
+animation:
+  file: slider-mountain-climber
+  seconds: 2.4
+  angles:
+    knee: [60, 135]
+    hip: [40, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

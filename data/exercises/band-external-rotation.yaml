@@ -1,0 +1,55 @@
+id: mv-0327
+slug: band-external-rotation
+name: {en: Band External Rotation, fr: Rotation externe avec élastique}
+aliases:
+  en: [Band External Rotations, Banded External Rotation, Shoulder External Rotation with Band, Band Cuff External Rotation]
+  fr: [Coiffe des rotateurs]
+pattern: shoulder_rotation
+position: standing
+level: beginner
+goals: [strength, warmup]
+practices: []
+equipment: [band]
+muscles:
+  - {id: rotator_cuff, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your elbows bent at a right angle, close to your sides, and hold the band in both hands.
+    - Keep your elbows in place.
+    - Turn both forearms slowly outwards and pull the band apart.
+    - Return slowly.
+  fr:
+    - Debout, coudes pliés à angle droit, près du corps, tenez l'élastique à deux mains.
+    - Gardez les coudes en place.
+    - Tournez lentement les deux avant-bras vers l'extérieur en étirant l'élastique.
+    - Revenez lentement.
+breathing: lift
+cautions: [shoulder, band]
+mistakes:
+  - {id: elbows-flare-out, form: away}
+  - {id: only-half-of-the-way-arms, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [cable-external-rotation]
+animation:
+  file: band-external-rotation
+  seconds: 3
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

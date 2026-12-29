@@ -1,0 +1,58 @@
+id: mv-1653
+slug: backward-tandem-walk
+name: {en: Backward Tandem Walk, fr: "Marche talon contre orteils, à reculons"}
+aliases:
+  en: [Backward Heel-to-Toe Walk, Reverse Tandem Walk]
+  fr: [Marche du funambule à reculons]
+pattern: balance
+position: standing
+level: intermediate
+goals: [balance, coordination, daily]
+practices: []
+equipment: [support]
+muscles:
+  - {id: calves, role: primary}
+  - {id: abductors, role: primary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand along a wall, on a real or imagined line.
+    - Reach back and put your toes down right behind the other heel.
+    - Lower the heel, then move your weight onto that foot.
+    - Look ahead and check that the way behind you is clear.
+  fr:
+    - Debout le long d'un mur, sur une ligne réelle ou imaginaire.
+    - Reculez un pied et posez les orteils juste derrière l'autre talon.
+    - Posez le talon, puis passez votre poids sur ce pied.
+    - Regardez devant vous et vérifiez que le passage est libre derrière.
+breathing: hold
+cautions: [balance, space]
+mistakes:
+  - {id: looking-at-the-feet, form: neck}
+  - {id: feet-land-side-by-side, form: wide}
+  - {id: body-tips-to-one-side, form: tilt}
+easier: [tandem-walk]
+harder: []
+animation:
+  file: backward-tandem-walk
+  seconds: 3.6
+  angles:
+    knee: [20, 60]
+    hip: [-5, 30]
+    ankle: [10, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

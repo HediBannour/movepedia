@@ -1,0 +1,39 @@
+slug: load
+title: { en: Choosing the load, fr: Choisir la charge }
+short:
+  en: 'For bigger muscles, light and heavy loads both work if the set is hard. For more strength, go heavier. You do not need to reach failure.'
+  fr: 'Pour prendre du muscle, les charges légères et lourdes marchent toutes si la série est difficile. Pour gagner en force, allez vers le lourd. Il n''est pas nécessaire d''aller à l''échec.'
+parts:
+  - title: { en: Heavy or light?, fr: Lourd ou léger ? }
+    text:
+      - en: 'In 21 studies where every set went to failure, muscles grew as much with light loads as with heavy ones. Strength on one repetition grew more with heavy loads.'
+        fr: 'Dans 21 études où chaque série allait à l''échec, les muscles grossissaient autant avec des charges légères qu''avec des charges lourdes. La force sur une répétition augmentait davantage avec du lourd.'
+        by: [{ ref: schoenfeld-2017-load, passage: 'maximal strength benefits are obtained from the use of heavy loads while muscle hypertrophy can be equally achieved across a spectrum of loading ranges' }]
+      - en: 'A summary of 137 reviews, published in 2026 by the American College of Sports Medicine, says what helps strength most: at least 80% of the heaviest weight you can lift once, the whole range of motion, two or three sets, early in the session, at least twice a week.'
+        fr: 'Un bilan de 137 synthèses, publié en 2026 par l''American College of Sports Medicine, dit ce qui aide le plus la force : au moins 80 % du poids que vous pouvez soulever une seule fois, toute l''amplitude du geste, deux ou trois séries, en début de séance, au moins deux fois par semaine.'
+        by: [{ ref: currier-2026, passage: 'voluntary strength was enhanced by lifting heavier loads (≥80% one-repetition maximum), through a complete range of motion, for 2-3 sets, at the beginning of training sessions, and ≥2 sessions/wk.' }]
+  - title: { en: Until failure?, fr: Jusqu'à l'échec ? }
+    text:
+      - en: 'Across 15 studies in young adults, stopping before failure gave the same strength and size.'
+        fr: 'Sur 15 études chez de jeunes adultes, s''arrêter avant l''échec donnait la même force et la même taille de muscle.'
+        by: [{ ref: grgic-2022, passage: 'Training to muscle failure does not seem to be required for gains in strength and muscle size.' }]
+      - en: 'The 2026 summary finds the same thing. It adds that the type of equipment and very elaborate programmes change little: choose what you will keep doing.'
+        fr: 'Le bilan de 2026 constate la même chose. Il ajoute que le type de matériel et les programmes très élaborés changent peu de chose : choisissez ce que vous continuerez à faire.'
+        by: [{ ref: currier-2026, passage: 'Training to momentary muscle fatigue, equipment type, exercise complexity, set structure, time under tension, blood flow restriction, and periodization did not consistently impact training outcomes.' }]
+  - title: { en: How many sets?, fr: Combien de séries ? }
+    text:
+      - en: 'More sets per week build more muscle, up to the amounts studied. The gain of each added set is small: about 0.4% in 15 studies.'
+        fr: 'Davantage de séries par semaine développent davantage le muscle, dans la limite de ce qui a été étudié. Le gain de chaque série ajoutée est petit : environ 0,4 % sur 15 études.'
+        by: [{ ref: schoenfeld-2017-volume, passage: 'Each additional set was associated with an increase in effect size (ES) of 0.023 corresponding to an increase in the percentage gain by 0.37%.' }]
+      - en: 'To build muscle, the 2026 summary gives a mark: ten sets a week or more for each muscle group. Fewer sets still help.'
+        fr: 'Pour prendre du muscle, le bilan de 2026 donne un repère : dix séries par semaine ou plus pour chaque groupe musculaire. Moins de séries aident déjà.'
+        by: [{ ref: currier-2026, passage: 'Muscle hypertrophy was enhanced by higher volumes (≥10 sets/wk) and eccentric overload.' }]
+      - en: 'Once the number of sets is the same, training a muscle once or several times a week makes no clear difference for strength. Spread them as it suits you.'
+        fr: 'À nombre de séries égal, travailler un muscle une ou plusieurs fois par semaine ne change pas nettement la force. Répartissez-les comme cela vous arrange.'
+        by: [{ ref: grgic-2018, passage: 'A subgroup analysis of volume-equated studies showed no significant effect (p = 0.421) of RT frequency on muscular strength gains.' }]
+practice:
+  - { en: 'Stop when you think that you could still do two or three good repetitions.', fr: 'Arrêtez-vous quand vous pensez pouvoir faire encore deux ou trois bonnes répétitions.' }
+  - { en: 'When every set becomes easy, first add a repetition, then a little weight.', fr: 'Quand toutes les séries deviennent faciles, ajoutez d''abord une répétition, puis un peu de poids.' }
+  - { en: 'Change one thing at a time: load, sets or exercise.', fr: 'Changez une seule chose à la fois : la charge, le nombre de séries ou l''exercice.' }
+exercises: [dumbbell-goblet-squat, dumbbell-bench-press, dumbbell-single-arm-row, barbell-romanian-deadlift]
+reviews: []

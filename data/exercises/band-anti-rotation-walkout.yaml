@@ -1,0 +1,57 @@
+id: mv-1130
+slug: band-anti-rotation-walkout
+name: {en: Band Anti-Rotation Walkout, fr: Pas de côté contre l'élastique}
+aliases:
+  en: [Anti-Rotation Side Step]
+  fr: [Marche latérale anti-rotation]
+pattern: trunk_stability
+position: standing
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [band]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Fix a band at chest height and stand sideways to it.
+    - Hold it with both hands in front of your chest, arms straight.
+    - Take a few steps away without letting your body turn.
+    - Come back slowly. Change sides after your set.
+  fr:
+    - Fixez un élastique à hauteur de poitrine et placez-vous de profil.
+    - Tenez-le à deux mains devant la poitrine, bras tendus.
+    - Éloignez-vous de quelques pas sans laisser le corps tourner.
+    - Revenez lentement. Changez de côté après la série.
+breathing: hold
+cautions: [band]
+mistakes:
+  - {id: trunk-gives-way-to-the-pull, form: rotate}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: elbows-bend}
+easier: []
+harder: []
+animation:
+  file: band-anti-rotation-walkout
+  seconds: 6.4
+  angles:
+    knee: [35, 50]
+    hip_side: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

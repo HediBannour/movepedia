@@ -1,0 +1,54 @@
+id: mv-1835
+slug: close-grip-floor-press
+name: {en: Close-Grip Floor Press, fr: "Développé au sol à la barre, prise serrée"}
+aliases:
+  en: [Close-Grip Barbell Floor Press, Narrow-Grip Floor Press]
+  fr: [Floor press prise serrée]
+pattern: horizontal_push
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, mat]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the floor with your knees bent. Hold the barbell with your hands about shoulder width apart.
+    - Lower the weight slowly until your upper arms rest on the floor. Keep your elbows close to your sides.
+    - Stay still for a moment.
+    - Push the weight up until your arms are straight.
+  fr:
+    - Allongez-vous au sol, genoux pliés. Tenez la barre, mains à peu près à largeur d'épaules.
+    - Descendez lentement la charge jusqu'à ce que les bras touchent le sol. Gardez les coudes près du corps.
+    - Restez un instant immobile.
+    - Poussez la charge jusqu'à tendre les bras.
+breathing: lower
+cautions: [heavy]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: arms-stop-above-the-floor, form: half}
+easier: []
+harder: []
+animation:
+  file: close-grip-floor-press
+  seconds: 3.6
+  angles:
+    shoulder: [20, 85]
+    elbow: [25, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

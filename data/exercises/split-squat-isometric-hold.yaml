@@ -1,0 +1,55 @@
+id: mv-0050
+slug: split-squat-isometric-hold
+name: {en: Split Squat Isometric Hold, fr: Fente tenue sans bouger}
+aliases:
+  en: [Isometric Split Squat, Split Squat Hold, Static Lunge Hold]
+  fr: [Fente isométrique]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand in a long stride, one foot in front, the back heel lifted.
+    - Lower until both knees make about a right angle.
+    - Hold still with your trunk upright and your front heel down. Change sides.
+  fr:
+    - En grande fente, un pied devant, talon arrière décollé.
+    - Descendez jusqu'à ce que les deux genoux forment à peu près un angle droit.
+    - Tenez sans bouger, buste droit et talon avant au sol. Changez de côté.
+breathing: hold
+cautions: [hold]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: []
+harder: [bodyweight-reverse-lunge, dumbbell-goblet-split-squat, lunge-pulses]
+animation:
+  file: split-squat-isometric-hold
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

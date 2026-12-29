@@ -1,0 +1,64 @@
+id: mv-1109
+slug: indoor-climbing
+name: {en: Climbing Traverse, fr: Traversée d'escalade}
+aliases:
+  en: [Bouldering Traverse, Low Wall Climbing]
+  fr: [Escalade horizontale]
+pattern: vertical_pull
+position: hanging
+level: beginner
+goals: [strength, coordination, balance]
+practices: [sports]
+equipment: [wall]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: core, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - On a climbing wall, stay low enough to step down at any time.
+    - Keep your arms long and push with your legs.
+    - Move one hand or one foot at a time to the side.
+    - Keep your hips close to the wall.
+  fr:
+    - Sur un mur d'escalade, restez assez bas pour redescendre à tout moment.
+    - Gardez les bras longs et poussez avec les jambes.
+    - Déplacez une main ou un pied à la fois, sur le côté.
+    - Gardez les hanches près du mur.
+breathing: rhythm
+cautions: [space, comfort]
+mistakes:
+  - {id: hanging-on-bent-arms, form: arms}
+  - {id: hips-far-from-the-wall, form: hips}
+  - {id: steps-too-quick, form: tempo}
+easier: []
+harder: []
+animation:
+  file: indoor-climbing
+  seconds: 7.5
+  angles:
+    knee: [100, 125]
+    hip: [35, 90]
+    hip_side: [25, 65]
+    ankle: [25, 55]
+    shoulder: [120, 145]
+    elbow: [5, 75]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,63 @@
+id: mv-0107
+slug: dumbbell-deadlift
+name: {en: Dumbbell Deadlift, fr: Soulevé de terre avec haltères}
+aliases:
+  en: [DB Deadlift, Standing Dumbbell Deadlift]
+  fr: []
+pattern: hinge
+position: standing
+level: beginner
+goals: [strength, muscle, daily]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart. Hold a dumbbell in each hand at your sides, palms facing in.
+    - Push your hips back, bend your knees a little and lower the weight close to your legs, back flat.
+    - Stop when the weight is near the floor or your back wants to round.
+    - Push the floor away and stand up tall.
+  fr:
+    - Debout, pieds à largeur de hanches. Tenez un haltère dans chaque main, le long du corps, paumes vers l'intérieur.
+    - Reculez les hanches, pliez un peu les genoux et descendez la charge près des jambes, dos plat.
+    - Arrêtez-vous quand la charge approche du sol ou que le dos veut s'arrondir.
+    - Poussez dans le sol et redressez-vous.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [bodyweight-deadlift, band-deadlift]
+harder: [trap-bar-deadlift]
+animation:
+  file: dumbbell-deadlift
+  seconds: 4
+  angles:
+    knee: [10, 100]
+    hip: [0, 125]
+    ankle: [10, 25]
+    shoulder: [15, 55]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

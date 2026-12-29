@@ -1,0 +1,55 @@
+id: mv-1127
+slug: band-front-raise
+name: {en: Band Front Raise, fr: Élévation frontale à l'élastique}
+aliases:
+  en: [Resistance Band Front Raise]
+  fr: [Élévation avant élastique]
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [band]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand on the band with a handle in each hand.
+    - Raise your straight arms in front of you.
+    - Stop at shoulder height.
+    - Lower them slowly.
+  fr:
+    - Debout sur l'élastique, une poignée dans chaque main.
+    - Montez les bras tendus devant vous.
+    - Arrêtez-vous à hauteur d'épaules.
+    - Redescendez lentement.
+breathing: lift
+cautions: [band, shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arms-go-too-high, form: high}
+  - {id: elbows-bend-too-much, form: bent}
+  - {id: shoulders-creep-up-to-the-ears}
+easier: []
+harder: []
+animation:
+  file: band-front-raise
+  seconds: 3.2
+  angles:
+    shoulder: [20, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

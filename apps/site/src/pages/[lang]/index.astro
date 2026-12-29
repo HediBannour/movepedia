@@ -1,0 +1,126 @@
+---
+import type { Language } from '@movepedia/data'
+import { Icon } from '@/components/Icon'
+import { Plate } from '@/components/Plate'
+import Movement from '@/islands/Movement'
+import { fill, ui } from '@/i18n/ui'
+import Page from '@/layouts/Page.astro'
+import { bySlug, counts, entries, languages, library, media, muscles, picture, plate, ready, say, structures } from '@/lib/library'
+import '@/styles/movement.css'
+
+export const getStaticPaths = () => languages.map((lang) => ({ params: { lang } }))
+const language = Astro.params.lang as Language
+const t = ui[language]
+const h = t.home
+const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+const at = (p: string) => `${base}/${language}${p}`
+const all = entries(language)
+const lead = fill(h.lead, counts(language))
+const practices = Object.entries(library.terms.practices).map(([id, name]) => ({ id, name: name[language], count: all.filter((e) => e.practices.includes(id)).length })).filter((d) => d.count > 0)
+const hero = bySlug.get('barbell-squat')!
+const primary = hero.muscles.filter((m) => m.role === 'primary').map((m) => m.id)
+const secondary = hero.muscles.filter((m) => m.role === 'secondary').map((m) => m.id)
+const pick = (slugs: string[]) => slugs.map((s) => all.find((e) => e.slug === s)!).filter(Boolean)
+const start = pick(['bodyweight-squat', 'push-up', 'forward-lunge', 'pull-ups', 'barbell-deadlift', 'front-plank-on-elbows', 'glute-bridge', 'dumbbell-single-arm-row', 'barbell-bench-press', 'dumbbell-lateral-raise', 'jump-rope', 'freestyle-swim'])
+const home = pick(['bodyweight-reverse-lunge', 'bodyweight-knee-push-ups', 'bird-dog', 'dead-bug', 'wall-sit', 'supermans', 'cat-camel', 'elbow-side-plank', 'mountain-climber', 'jumping-jack', 'half-kneeling-hip-flexor-rock', 'single-leg-balance'])
+const groups = ['chest', 'upper_back', 'lats', 'side_delts', 'biceps', 'triceps', 'core', 'lower_back', 'glutes', 'quads', 'hamstrings', 'calves'].map((id) => muscles.get(id)!)
+const strip = picture(hero.slug, 'strip')!
+const data = {
+  '@context': 'https://schema.org', '@type': 'WebSite', name: 'Movepedia', url: Astro.site?.href, description: t.site.tagline, inLanguage: ready,
+  potentialAction: { '@type': 'SearchAction', target: `${new URL(at('/exercises/'), Astro.site)}?q={q}`, 'query-input': 'required name=q' },
+}
+---
+
+<Page language={language} title={t.site.name} description={lead} path="/" data={data}>
+  <section class="hero">
+    <div class="wrap words">
+      <h1>{h.title}</h1>
+      <p>{lead}</p>
+      <form action={at('/exercises/')} role="search">
+        <label for="q">{h.search}</label>
+        <div>
+          <input class="input" id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder={h.placeholder} />
+          <button class="button"><Icon name="search" />{h.go}</button>
+        </div>
+      </form>
+    </div>
+    <Movement client:load small language={language} slug={hero.animation!.file} name={say(hero.name, language)} media={media.base} poster={strip} primary={structures(primary)} secondary={structures(secondary)} mistakes={[]} />
+  </section>
+
+  <section class="wrap section">
+    <h2>{h.muscle}</h2>
+    <ul class="figures">
+      {groups.map((m) => (
+        <li><a href={at(`/muscles/${m.id}/`)}><img src={`${base}${media.base}/pictures/body/${m.id}-small.webp`} alt="" width="260" height="520" loading="lazy" decoding="async" /><span>{m.name[language]}</span></a></li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="wrap section">
+    <h2>{h.start}</h2>
+    <p class="soft">{h.startText}</p>
+    <Plate {...plate(language)} items={start} />
+    <p class="after"><a class="button" href={at('/exercises/')}>{fill(h.all, { n: all.length.toLocaleString(language) })}</a></p>
+  </section>
+
+  <section class="wrap section">
+    <h2>{h.home}</h2>
+    <p class="soft">{h.homeText}</p>
+    <Plate {...plate(language)} items={home} />
+    <p class="after"><a class="button quiet" href={at('/exercises/?equipment=none')}>{t.list.any}</a></p>
+  </section>
+
+  <section class="wrap section">
+    <h2>{h.practices}</h2>
+    <ul class="practices">
+      {practices.map((d) => <li><a href={at(`/exercises/?practice=${d.id}`)}>{d.name}</a> <span class="soft">{d.count < 10 ? fill(h.few, { n: d.count }) : d.count}</span></li>)}
+    </ul>
+  </section>
+
+  <section class="wrap section">
+    <dl class="ways">
+      {([['/program/', h.program, h.programText], ['/log/', h.log, h.logText], ['/tools/', h.tools, h.toolsText], ['/guides/', h.guides, h.guidesText]] as const).map(([to, title, text]) => (
+        <div><dt><a href={at(to)}>{title}</a></dt><dd>{text}</dd></div>
+      ))}
+    </dl>
+  </section>
+</Page>
+
+<style>
+  .hero { background: var(--stage); position: relative; }
+  .hero .words { position: absolute; z-index: 2; inset-inline: 0; top: 0; padding-top: clamp(2rem, 9vh, 5.5rem); pointer-events: none; }
+  .hero .words > * { pointer-events: auto; max-width: 27rem; }
+  .hero h1 { font-size: clamp(2.6rem, 1.4rem + 4.6vw, 5rem); line-height: 1; letter-spacing: -0.03em; max-width: 8ch; }
+  .hero p { margin-top: var(--s4); font-size: 1.2rem; }
+  .hero form { margin-top: var(--s5); }
+  .hero label { font-weight: 650; }
+  .hero form div { display: flex; gap: var(--s2); margin-top: var(--s1); }
+  .hero .input { border-color: var(--ink); }
+  .hero :global(.movement .picture) { height: clamp(30rem, 74vh, 46rem); }
+  .hero :global(.movement .canvas), .hero :global(.movement .poster), .hero :global(.movement .status), .hero :global(.movement .start) { left: 34%; }
+  .hero :global(.movement .canvas), .hero :global(.movement .poster:not(.one)) { width: 66%; }
+  .hero :global(.movement .controls) { background: var(--paper); padding: var(--s3) max(var(--edge), calc((100vw - 84rem) / 2 + var(--edge))); }
+  @media (max-width: 56rem) {
+    .hero .words { position: static; padding-top: var(--s5); }
+    .hero .words > * { max-width: none; }
+    .hero h1 { max-width: 12ch; }
+    .hero :global(.movement .picture) { height: 52vh; }
+    .hero :global(.movement .canvas), .hero :global(.movement .poster), .hero :global(.movement .status), .hero :global(.movement .start) { left: 0; }
+    .hero :global(.movement .canvas), .hero :global(.movement .poster:not(.one)) { width: 100%; }
+  }
+  .section h2 { margin-bottom: var(--s2); }
+  .section > .soft { margin-bottom: var(--s4); }
+  .after { margin-top: var(--s5); }
+  .figures { margin-top: var(--s4); display: grid; grid-template-columns: repeat(12, 1fr); background: var(--stage); border-bottom: 3px solid var(--ink); }
+  .figures a { display: grid; color: var(--ink); text-decoration: none; font-weight: 650; text-align: center; }
+  .figures span { order: -1; padding: var(--s3) var(--s1) 0; font-size: 0.95rem; line-height: 1.15; min-height: 3.1rem; }
+  .figures img { width: 100%; }
+  .figures a:hover { background: var(--tape); color: #12352f; }
+  @media (max-width: 62rem) { .figures { grid-template-columns: repeat(6, 1fr); } }
+  @media (max-width: 34rem) { .figures { grid-template-columns: repeat(auto-fill, minmax(min(100%, max(6.2rem, 22%)), 1fr)); } }
+  .practices { margin-top: var(--s4); columns: 18rem; column-gap: var(--s6); border-top: 3px solid var(--ink); }
+  .practices li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--s3); min-height: var(--tap); border-bottom: 1px solid var(--rule); break-inside: avoid; font-variant-numeric: tabular-nums; }
+  .practices a { font-weight: 650; }
+  .ways { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: var(--s5) var(--s6); }
+  .ways dt { font-size: 1.35rem; font-weight: 740; margin-bottom: var(--s1); }
+</style>

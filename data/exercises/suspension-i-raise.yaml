@@ -1,0 +1,59 @@
+id: mv-0560
+slug: suspension-i-raise
+name: {en: Suspension I Raise, fr: Élévation en I aux sangles}
+aliases:
+  en: [Suspension Strap I Raise, Suspension Overhead I-Deltoid Fly, Suspended I Raise]
+  fr: []
+pattern: rear_delt
+position: standing
+level: beginner
+goals: [posture, muscle]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: traps, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: core, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the handles and lean back with straight arms and a straight body.
+    - Pull your shoulder blades together.
+    - Lift your straight arms beside your ears, like an I, as your body comes up.
+    - Return slowly.
+  fr:
+    - Tenez les poignées et penchez-vous en arrière, bras tendus et corps droit.
+    - Serrez les omoplates.
+    - Montez les bras tendus de chaque côté des oreilles, comme un I, pendant que le corps remonte.
+    - Revenez lentement.
+breathing: lift
+cautions: [strap]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-shoulders, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: suspension-i-raise
+  seconds: 3.2
+  angles:
+    shoulder: [90, 165]
+    elbow: [25, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

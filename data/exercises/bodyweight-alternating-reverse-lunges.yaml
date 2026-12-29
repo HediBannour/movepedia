@@ -1,0 +1,60 @@
+id: mv-0037
+slug: bodyweight-alternating-reverse-lunges
+name: {en: Bodyweight Alternating Reverse Lunges, fr: Fentes arrière alternées}
+aliases:
+  en: [Alternating Reverse Lunges, Backward Alternating Lunge, Alternating Step-Back Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart. Change legs at each repetition.
+    - Take a long step back and lower that knee towards the floor.
+    - Keep your weight on the front foot and your trunk upright.
+    - Push through the front heel and bring the back foot forward again.
+  fr:
+    - Debout, pieds à largeur de hanches. Changez de jambe à chaque répétition.
+    - Faites un grand pas en arrière et descendez ce genou vers le sol.
+    - Gardez le poids sur le pied avant et le buste droit.
+    - Poussez dans le talon avant et ramenez le pied arrière.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: []
+harder: []
+animation:
+  file: bodyweight-alternating-reverse-lunges
+  seconds: 5.6
+  angles:
+    knee: [10, 110]
+    hip: [-5, 90]
+    ankle: [10, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

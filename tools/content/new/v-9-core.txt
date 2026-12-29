@@ -1,0 +1,133 @@
+# Trunk movements that differ from a page by the arms, the load, the support or the direction.
+@long-arm-crunch|crunches|L=i >|Enroulement du buste, bras tendus|Long Arm Crunches, Straight-Arm Crunch, Overhead Reach Crunch|Crunch bras tendus
+1=Lie on your back with your knees bent and your feet flat, arms stretched beyond your head. | 2=Keep your arms beside your ears during the whole movement.
+1=Allongé sur le dos, genoux pliés, pieds à plat, bras tendus au-delà de la tête. | 2=Gardez les bras près des oreilles pendant tout le mouvement.
+@weighted-crunch|crunches|L=i eq=dumbbell,mat >|Enroulement du buste avec charge|Dumbbell Crunch, Loaded Crunch, Crunch with Weight|Crunch lesté
+1+Hold a dumbbell or a plate on your chest.
+1+Tenez un haltère ou un disque contre la poitrine.
+@cross-body-crunch|crunches|pat=rotation|Enroulement croisé, coude vers le genou opposé|Cross-Body Crunches, Elbow-to-Knee Crunch, Alternating Oblique Crunch|Crunch croisé
+1+Rest your hands lightly beside your head. | 3=Curl up, turn your chest and bring one shoulder towards the opposite knee while that knee rises. | 4=Lower slowly, then change sides. Do not pull on your head.
+1+Posez légèrement les mains de chaque côté de la tête. | 3=Enroulez-vous, tournez la poitrine et amenez une épaule vers le genou opposé, qui monte en même temps. | 4=Redescendez lentement, puis changez de côté. Ne tirez pas sur la tête.
+@butterfly-sit-up|sit-up||Redressement assis, jambes en papillon|Butterfly Sit-Ups, CrossFit Sit-Up, Reclined Butterfly Sit-Up|Sit-up papillon
+1=Lie on your back with the soles of your feet together, knees out to the sides and arms beyond your head. | 2=Swing your arms forward gently and curl up, first your head, then your back. | 3=Sit up tall and touch the floor in front of your feet.
+1=Allongé sur le dos, plantes de pieds jointes, genoux ouverts, bras au-delà de la tête. | 2=Ramenez doucement les bras vers l'avant et enroulez-vous, d'abord la tête, puis le dos. | 3=Redressez-vous et touchez le sol devant les pieds.
+@single-leg-v-up|v-up|+uni <|Fermeture en V, une jambe|Single-Leg V-Ups, Alternating V-Up, Half V-Up|V-up une jambe
+2=Lift one straight leg and your trunk at the same time; the other leg stays down. | 3=Reach for the lifted foot. | 4=Lower everything slowly, then change legs.
+2=Montez en même temps une jambe tendue et le buste ; l'autre jambe reste au sol. | 3=Tendez les mains vers le pied levé. | 4=Redescendez lentement, puis changez de jambe.
+@tuck-up|v-up|<|Fermeture groupée|Tuck Ups, Tuck Crunch, Tuck V-Up|Tuck-up
+1=Lie on your back, arms and straight legs just above the floor. | 2=Lift your trunk and pull your knees towards your chest at the same time. | 3=Stretch your hands forward beside your shins.
+1=Allongé sur le dos, bras et jambes tendus juste au-dessus du sol. | 2=Montez le buste et ramenez en même temps les genoux vers la poitrine. | 3=Tendez les mains vers l'avant, le long des tibias.
+@side-v-up|side-lying-leg-raise|L=i pat=lateral_trunk ca=back +uni|Fermeture en V sur le côté|Side V-Ups, Side Jackknife, Oblique V-Up|V-up latéral
+1=Lie on your side with your legs straight and stacked, the lower forearm on the floor and the upper hand beside your head. | 2=Lift both legs and your trunk sideways at the same time. | 3=Bring your ribs towards your hip without rolling forward. | 4=Lower slowly. Change sides after your set.
+1=Allongé sur le côté, jambes tendues l'une sur l'autre, avant-bras du dessous au sol, main du dessus près de la tête. | 2=Montez en même temps les deux jambes et le buste sur le côté. | 3=Rapprochez les côtes de la hanche sans basculer vers l'avant. | 4=Redescendez lentement. Changez de côté après la série.
+@crunch-with-feet-on-a-bench|crunches|eq=bench,mat|Enroulement du buste, pieds sur un banc|Bench Crunch, Legs-on-Bench Crunch, 90-90 Crunch|Crunch pieds sur banc
+1=Lie on your back with your calves on a bench, hips and knees at right angles.
+1=Allongé sur le dos, mollets posés sur un banc, hanches et genoux à angle droit.
+@single-arm-overhead-sit-up|sit-up|L=i goals=strength eq=dumbbell,mat ca=back,shoulder +uni >|Redressement assis, haltère au-dessus de la tête|Overhead Sit-Up, Single-Arm Dumbbell Sit-Up|
+1=Lie on your back with your knees bent and your feet flat. Hold a dumbbell above your shoulder with a straight arm. | 2=Look at the weight and curl up, pressing it towards the ceiling. | 3=Sit up tall with the weight above your head. | 4=Roll back down slowly, arm straight. Change arms after your set.
+1=Allongé sur le dos, genoux pliés, pieds à plat. Tenez un haltère au-dessus de l'épaule, bras tendu. | 2=Regardez la charge et enroulez-vous en la poussant vers le plafond. | 3=Redressez-vous, la charge au-dessus de la tête. | 4=Redescendez lentement en déroulant le dos, bras tendu. Changez de bras après la série.
+@decline-oblique-crunch|decline-crunch|L=i pat=rotation|Enroulement en rotation sur banc décliné|Decline Twisting Crunch, Decline Bench Oblique Crunch|Crunch oblique décliné
+2=Rest your hands lightly beside your head and keep your chin off your chest. | 3=Curl your trunk up and turn one shoulder towards the opposite knee. | 4=Lower slowly, then change sides.
+2=Posez légèrement les mains de chaque côté de la tête, menton décollé de la poitrine. | 3=Enroulez le buste et tournez une épaule vers le genou opposé. | 4=Redescendez lentement, puis changez de côté.
+@decline-russian-twist|bodyweight-russian-twist|L=i eq=dumbbell,decline_bench >|Rotation russe sur banc décliné|Decline Bench Russian Twist, Weighted Decline Twist|Russian twist décliné
+1=Lock your feet on a declined bench, lean back with a straight back and hold a dumbbell in both hands. | 2=Tighten your belly and keep the weight in front of your chest. | 4=Turn your trunk, not only your arms. Sit up before your back gives way.
+1=Calez les pieds sur un banc décliné, penchez-vous en arrière, dos droit, un haltère tenu à deux mains. | 2=Serrez le ventre et gardez la charge devant la poitrine. | 4=Tournez le buste, pas seulement les bras. Redressez-vous avant que le dos ne lâche.
+@decline-reverse-crunch|reverse-crunch|eq=decline_bench >|Enroulement du bassin sur banc décliné|Decline Bench Reverse Crunch, Incline Reverse Crunch|Crunch inversé décliné
+1=Lie on a declined bench with your head at the high end, hold on behind your head and bring your knees above your hips. | 2=Curl your pelvis off the bench and bring your knees towards your chest.
+1=Allongé sur un banc décliné, tête en haut, tenez-vous derrière la tête et amenez les genoux au-dessus des hanches. | 2=Décollez le bassin du banc en ramenant les genoux vers la poitrine.
+@flat-bench-leg-raise|lying-straight-leg-raise|eq=bench|Levée de jambes sur banc plat|Bench Leg Raise, Lying Bench Leg Raise|
+1=Lie on a bench with your buttocks at its end, legs straight, and hold the bench beside or behind your head. | 2=Press your lower back into the bench.
+1=Allongé sur un banc, fesses au bord, jambes tendues, tenez le banc de chaque côté de la tête ou derrière elle. | 2=Plaquez le bas du dos contre le banc.
+@flat-bench-knee-tuck|flat-bench-leg-raise|L=b <|Genoux vers la poitrine sur banc plat|Bench Knee Tuck, Lying Bench Knee Raise, Flat Bench Leg Pull-In|
+3=Bend your knees and pull them towards your chest, letting your pelvis curl up a little. | 4=Stretch your legs again slowly and stop before your back arches.
+3=Pliez les genoux et ramenez-les vers la poitrine en laissant le bassin s'enrouler un peu. | 4=Tendez de nouveau les jambes lentement et arrêtez avant que le dos ne se cambre.
+@kettlebell-russian-twist|bodyweight-russian-twist|L=i eq=kettlebell,mat >|Rotation russe avec kettlebell|KB Russian Twist, Kettlebell Seated Twist|Russian twist avec kettlebell
+1+Hold a kettlebell in front of you with both hands.
+1+Tenez un kettlebell devant vous à deux mains.
+@medicine-ball-russian-twist|bodyweight-russian-twist|L=i eq=medicine_ball,mat >|Rotation russe avec ballon lesté|Med Ball Russian Twist, Medicine Ball Seated Twist|Russian twist avec médecine-ball
+1+Hold a medicine ball in front of you with both hands.
+1+Tenez un ballon lesté devant vous à deux mains.
+@cable-russian-twist|bodyweight-russian-twist|L=i eq=cable,mat|Rotation russe à la poulie|Seated Cable Twist, Cable Seated Russian Twist|Russian twist à la poulie
+1=Sit on the floor beside a pulley, knees bent, lean back a little with a straight back and hold the handle in both hands. | 3=Turn your shoulders away from the pulley, arms almost straight. | 4=Turn back slowly against the pull. Change sides after your set.
+1=Assis au sol à côté d'une poulie, genoux pliés, légèrement penché en arrière, dos droit, tenez la poignée à deux mains. | 3=Tournez les épaules à l'opposé de la poulie, bras presque tendus. | 4=Revenez lentement en résistant. Changez de côté après la série.
+@standing-cable-crunch|kneeling-cable-crunch|pos=standing eq=cable|Enroulement debout à la poulie|Cable Standing Crunch, Standing Rope Crunch|Crunch debout à la poulie
+1=Stand facing the high pulley with slightly bent knees and hold the rope beside your head. | 3=Curl your trunk and bring your elbows towards your thighs.
+1=Debout face à la poulie haute, genoux légèrement pliés, tenez la corde de chaque côté de la tête. | 3=Enroulez le buste et amenez les coudes vers les cuisses.
+@seated-cable-crunch|kneeling-cable-crunch|pos=seated eq=cable,bench|Enroulement assis à la poulie|Cable Seated Crunch, Seated Rope Crunch|Crunch assis à la poulie
+1=Sit on a bench with your back to the high pulley, feet flat, and hold the rope beside your head. | 3=Curl your trunk and bring your elbows towards your knees.
+1=Assis sur un banc, dos à la poulie haute, pieds à plat, tenez la corde de chaque côté de la tête. | 3=Enroulez le buste et amenez les coudes vers les genoux.
+@stability-ball-dead-bug|dead-bug|L=i eq=ball,mat >|Gainage sur le dos avec ballon|Swiss Ball Dead Bug, Dead Bug with Ball|Dead bug avec ballon
+1+Hold a ball between your hands and your knees. | 3=Press into the ball with one hand and the opposite knee, and lower the other arm and leg slowly towards the floor.
+1+Tenez un ballon entre les mains et les genoux. | 3=Appuyez sur le ballon avec une main et le genou opposé, et descendez lentement l'autre bras et l'autre jambe vers le sol.
+@stability-ball-plank|front-plank-on-elbows|L=i eq=ball,mat ca=hold,balance >|Planche, avant-bras sur un ballon|Swiss Ball Plank, Exercise Ball Plank, Forearm Plank on Ball|Planche sur ballon
+1=Rest your forearms on a ball, elbows under your shoulders, and put your toes on the floor, feet apart.
+1=Posez les avant-bras sur un ballon, coudes sous les épaules, et les orteils au sol, pieds écartés.
+@stability-ball-rollout|ab-wheel-rollout-on-the-knees|L=b eq=ball,mat <|Déroulé à genoux avec ballon|Swiss Ball Rollout, Exercise Ball Rollout, Stability Ball Roll-Out|Rollout sur ballon
+1=Kneel in front of a ball and rest your fists or forearms on it. | 3=Roll the ball forward and let your hips follow, without arching your back. | 4=Stop before your back gives way, then pull the ball back.
+1=À genoux devant un ballon, posez-y les poings ou les avant-bras. | 3=Faites rouler le ballon vers l'avant et laissez suivre les hanches, sans creuser le dos. | 4=Arrêtez avant que le dos ne lâche, puis ramenez le ballon.
+@bird-dog-crunch|bird-dog|goals=strength,balance|Quatre pattes, coude et genou opposés|Bird Dog Elbow to Knee, Quadruped Crunch, Bird Dog Knee-to-Elbow|Bird dog coude au genou
+3=Stretch one arm forward and the opposite leg back. | 4=Round your back and bring that elbow and knee together under your belly. | +4=Stretch out again. Change sides after your set.
+3=Tendez un bras vers l'avant et la jambe opposée vers l'arrière. | 4=Arrondissez le dos et rapprochez ce coude et ce genou sous le ventre. | +4=Tendez de nouveau. Changez de côté après la série.
+@bird-dog-row|bird-dog|L=a pat=horizontal_pull goals=strength,balance eq=dumbbell,bench br=lift ca=balance -common >|Tirage à quatre pattes sur un banc|Bird-Dog Dumbbell Row, Bench Bird Dog Row|Bird dog row
+1=Kneel on a bench with one hand and one knee, and stretch the other leg back. Hold a dumbbell in the free hand. | 2=Tighten your belly and keep your hips level. | 3=Pull the weight to your side without turning your trunk. | 4=Lower it slowly until your arm is straight. Change sides after your set.
+1=À quatre pattes sur un banc, en appui sur une main et un genou, tendez l'autre jambe en arrière. Tenez un haltère dans la main libre. | 2=Serrez le ventre et gardez les hanches de niveau. | 3=Tirez la charge vers le côté sans tourner le buste. | 4=Redescendez lentement jusqu'à tendre le bras. Changez de côté après la série.
+@plank-hip-dips|front-plank-on-elbows|pat=rotation goals=strength,endurance br=calm -common|Planche avec bascule des hanches|Plank Hip Twist, Hip Dips, Plank Twist|Hip dips
+3=Turn your hips to one side and let that hip go down towards the floor. | 4=Come back through the middle and go to the other side. Your shoulders stay still.
+3=Tournez les hanches d'un côté et laissez descendre cette hanche vers le sol. | 4=Repassez par le milieu et allez de l'autre côté. Les épaules ne bougent pas.
+@plank-with-arm-reach|front-plank-on-elbows|L=i goals=strength,balance br=calm +uni -time -common >|Planche, un bras tendu devant|Plank Arm Reach, Plank with Arm Lift, Alternating Plank Reach|Planche avec bras levé
+3=Stretch one arm forward beside your ear. Your hips do not turn. | 4=Put it down gently, then change arms. Feet apart make it easier.
+3=Tendez un bras devant vous, près de l'oreille. Les hanches ne tournent pas. | 4=Reposez-le doucement, puis changez de bras. Écarter les pieds facilite l'exercice.
+@knee-plank|front-plank-on-elbows|<|Planche sur les genoux|Kneeling Plank, Modified Plank, Forearm Plank on Knees|Gainage sur les genoux
+1=Rest on your forearms and knees, elbows under your shoulders. | 2=Make one straight line from your head to your knees.
+1=En appui sur les avant-bras et les genoux, coudes sous les épaules. | 2=Alignez la tête, les hanches et les genoux.
+@weighted-plank|front-plank-on-elbows|L=i goals=strength,endurance eq=plate,mat ca=hold,back -common >|Planche lestée|Loaded Plank, Plate Plank, Plank with Weight|Gainage lesté
+1+Ask someone to lay a plate on your upper buttocks and lower back.
+1+Demandez à quelqu'un de poser un disque entre le haut des fessiers et le bas du dos.
+@cross-body-mountain-climber|mountain-climber|pat=rotation -common|Grimpeur croisé|Cross-Body Mountain Climbers, Mountain Climber Twist, Diagonal Mountain Climber|Mountain climber croisé
+2=Pull one knee under your body towards the opposite elbow.
+2=Ramenez un genou sous le corps vers le coude opposé.
+@lateral-plank-walk|hand-plank|L=i goals=strength,conditioning,coordination br=calm ca=wrist -common|Planche avec déplacement latéral|Plank Walk Sideways, Side-to-Side Plank Walk, Lateral Walking Plank|Marche latérale en planche
+4=Move one hand and the foot on the same side outwards, then bring the other hand and foot after them. | +4=Take a few steps to one side, then the same number back.
+4=Déplacez vers l'extérieur une main et le pied du même côté, puis rapprochez l'autre main et l'autre pied. | +4=Faites quelques pas d'un côté, puis autant de l'autre.
+@side-plank-hip-dips|elbow-side-plank|goals=strength,endurance br=lift ca=comfort -time -common|Planche latérale avec bascule du bassin|Side Plank Dips, Side Plank Hip Lift, Side Plank Raise|Planche latérale dynamique
+3=Lower your hips slowly until they almost touch the floor. | 4=Push them back up a little higher than the straight line. Change sides after your set.
+3=Descendez lentement les hanches jusqu'à frôler le sol. | 4=Remontez-les un peu plus haut que la ligne droite. Changez de côté après la série.
+@side-plank-with-leg-raise|elbow-side-plank|L=i goals=strength,balance br=lift -time -common >|Planche latérale, jambe levée|Side Plank Leg Lift, Star Side Plank, Side Plank Abduction|Planche latérale étoile
+3=Keep your hips high and lift the upper leg, straight, without rolling back. | 4=Lower it slowly. Change sides after your set.
+3=Gardez les hanches hautes et montez la jambe du dessus, tendue, sans basculer en arrière. | 4=Redescendez-la lentement. Changez de côté après la série.
+@kneeling-side-plank|elbow-side-plank|-common <|Planche latérale sur les genoux|Side Plank on Knees, Modified Side Plank, Half Side Plank|Gainage latéral sur les genoux
+1=Lie on your side with your knees bent and support yourself on one forearm, the elbow under your shoulder. | 2=Lift your hips until your body is straight from your knees to your head.
+1=Allongé sur le côté, genoux pliés, en appui sur un avant-bras, coude sous l'épaule. | 2=Montez les hanches jusqu'à aligner les genoux, le bassin et la tête.
+@tall-kneeling-pallof-press|pallof-press|pos=kneeling eq=band,mat|Poussée Pallof à genoux|Kneeling Pallof Press, Tall Kneeling Anti-Rotation Press|Pallof press à genoux
+1=Kneel upright with your side to the anchor and hold the band at your chest with both hands. Fix it at chest height. | 2=Tighten your belly and buttocks.
+1=À genoux, buste droit, de côté par rapport au point d'attache, tenez l'élastique à la poitrine, à deux mains. Fixez-le à hauteur de poitrine. | 2=Serrez le ventre et les fessiers.
+@half-kneeling-pallof-press|pallof-press|pos=kneeling goals=strength,posture,balance eq=band,mat|Poussée Pallof en chevalier servant|Half-Kneeling Anti-Rotation Press, Split-Kneeling Pallof Press|Pallof press en chevalier servant
+1=Kneel on one knee with your side to the anchor, the other foot flat in front. Hold the band at your chest with both hands. Fix it at chest height.
+1=Posez un genou au sol, de côté par rapport au point d'attache, l'autre pied à plat devant. Tenez l'élastique à la poitrine, à deux mains. Fixez-le à hauteur de poitrine.
+@overhead-pallof-press|pallof-press|L=i goals=strength,posture ca=band,overhead >|Poussée Pallof au-dessus de la tête|Pallof Overhead Press, Anti-Lateral-Flexion Press|Pallof press vertical
+3=Push your hands up above your head and do not let the pull bend you to the side.
+3=Poussez les mains au-dessus de la tête sans laisser la traction vous pencher sur le côté.
+@pallof-press-with-rotation|pallof-press|L=i pat=rotation goals=strength,coordination|Poussée Pallof avec rotation|Pallof Press Rotation, Pallof Press and Twist|Pallof press avec rotation
+3=Push your hands straight forward and keep your arms long. | 4=Turn your chest slowly away from the anchor, then come back to the middle. | +4=Bring your hands back to your chest. Change sides after your set.
+3=Poussez les mains droit devant vous et gardez les bras tendus. | 4=Tournez lentement la poitrine à l'opposé du point d'attache, puis revenez au milieu. | +4=Ramenez les mains à la poitrine. Changez de côté après la série.
+@half-kneeling-cable-lift|cable-standing-low-to-high-wood-chopper|pos=kneeling goals=strength,coordination,balance eq=cable,mat|Tirage diagonal vers le haut en chevalier servant|Half-Kneeling Low-to-High Chop, Kneeling Cable Lift, Half-Kneeling Lift|Bûcheron inversé en chevalier servant
+1=Kneel on one knee with your side to a low pulley, the other foot flat in front. Hold the handle beside your hip with both hands. | 2=Pull your hands up and across your body, above the opposite shoulder. | 3=Turn your chest with your hands and keep your hips still. | 4=Return slowly. Change sides after your set.
+1=Posez un genou au sol, de côté par rapport à une poulie basse, l'autre pied à plat devant. Tenez la poignée près de la hanche, à deux mains. | 2=Tirez les mains en diagonale vers le haut, jusqu'au-dessus de l'épaule opposée. | 3=Tournez la poitrine avec les mains et gardez les hanches immobiles. | 4=Revenez lentement. Changez de côté après la série.
+@alternating-hanging-knee-raise|hanging-knee-raises|L=b goals=strength,coordination +uni <|Levée de genoux alternée, suspendu|Alternating Hanging Knee Raises, Single-Leg Hanging Knee Raise, Hanging March|Marche suspendue
+3=Lift one knee to hip height or higher; the other leg stays down. | 4=Lower it slowly, then change legs.
+3=Montez un genou à hauteur de hanche ou plus haut ; l'autre jambe reste en bas. | 4=Redescendez lentement, puis changez de jambe.
+@weighted-hanging-knee-raise|hanging-knee-raises|L=a eq=pullup_bar,dumbbell >|Levée de genoux suspendu, lestée|Loaded Hanging Knee Raise, Dumbbell Hanging Knee Raise|
+1+Hold a light dumbbell between your feet.
+1+Tenez un haltère léger entre les pieds.
+@hanging-l-sit|hanging-leg-raise|goals=strength,endurance br=hold ca=hang,hold +time|Équerre suspendue|L-Hang, Hanging L Hold, L-Sit Hang|L-sit suspendu
+3=Lift them until they are level with the floor. | 4=Hold and keep breathing, then lower them slowly.
+3=Montez-les jusqu'à l'horizontale. | 4=Tenez sans bloquer la respiration, puis redescendez lentement.
+@hanging-windshield-wipers|lying-windshield-wipers|pos=hanging eq=pullup_bar ca=hard,hang >|Essuie-glaces suspendu|Windshield Wipers, Hanging Wipers, Bar Windshield Wipers|Essuie-glaces à la barre
+1=Hang from a bar, lean back and lift your legs until your feet are close to the bar. | 2=Lower both legs to one side with control. | 3=Keep your arms straight and your shoulders as still as you can. | 4=Bring your legs back to the middle and go to the other side.
+1=Suspendez-vous à une barre, penchez-vous en arrière et montez les jambes jusqu'à amener les pieds près de la barre. | 2=Descendez les deux jambes d'un côté, avec contrôle. | 3=Gardez les bras tendus et les épaules aussi immobiles que possible. | 4=Ramenez les jambes au milieu et allez de l'autre côté.
+@captains-chair-leg-raise|captains-chair-knee-raise|L=i >|Levée de jambes à la chaise romaine|Vertical Leg Raise, Parallel Bar Leg Raise, Captain's Chair Straight-Leg Raise|
+2=Keep your legs together and almost straight. Do not swing. | 3=Lift your legs to hip height or a little higher.
+2=Gardez les jambes serrées et presque tendues. Ne vous balancez pas. | 3=Montez les jambes à hauteur de hanches ou un peu plus haut.
+@captains-chair-oblique-raise|captains-chair-knee-raise|L=i goals=strength,muscle pat=rotation|Levée de genoux oblique à la chaise romaine|Captain's Chair Oblique Knee Raise, Vertical Oblique Knee Raise|
+3=Lift your knees and turn them to one side, curling your pelvis up. | 4=Lower your legs slowly, then go to the other side.
+3=Montez les genoux en les tournant d'un côté et en enroulant le bassin. | 4=Redescendez lentement les jambes, puis allez de l'autre côté.

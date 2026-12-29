@@ -1,0 +1,60 @@
+id: mv-0660
+slug: cycling-sprint
+name: {en: Cycling Sprint, fr: Sprint à vélo}
+aliases:
+  en: [Bike Sprint, Cycling Sprints, Sprint Ride]
+  fr: []
+pattern: locomotion
+position: seated
+level: intermediate
+goals: [conditioning, endurance]
+practices: []
+equipment: [bike]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - "Set the saddle at hip height: your knee stays slightly bent at the bottom. Give all you have for 10 to 20 seconds, then recover fully."
+    - Keep your knees in line with your feet.
+    - Push down and pull through evenly.
+    - Keep your trunk still and your shoulders relaxed.
+  fr:
+    - "Réglez la selle à hauteur de hanche : le genou reste légèrement plié en bas. Donnez tout pendant 10 à 20 secondes, puis récupérez complètement."
+    - Gardez les genoux dans l'axe des pieds.
+    - Poussez et tirez de façon régulière.
+    - Gardez le buste stable et les épaules relâchées.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: knees-point-outwards, form: knees}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [cycling-intervals]
+harder: []
+animation:
+  file: cycling-sprint
+  seconds: 0.5
+  angles:
+    knee: [35, 120]
+    hip: [70, 120]
+    ankle: [10, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

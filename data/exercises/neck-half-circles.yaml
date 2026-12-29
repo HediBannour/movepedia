@@ -1,0 +1,53 @@
+id: mv-1195
+slug: neck-half-circles
+name: {en: Neck Half Circles, fr: Demi-cercles de la tête}
+aliases:
+  en: [Half Neck Rolls]
+  fr: [Demi-rotations du cou]
+pattern: neck
+position: seated
+level: beginner
+goals: [mobility, daily]
+practices: []
+equipment: [chair]
+muscles:
+  - {id: neck, role: primary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall and drop your chin towards your chest.
+    - Roll your head slowly until your ear is above your shoulder.
+    - Come back through the middle to the other side.
+    - Do not roll your head backwards.
+  fr:
+    - Asseyez-vous bien droit et baissez le menton vers la poitrine.
+    - Roulez lentement la tête jusqu'à avoir l'oreille au-dessus de l'épaule.
+    - Repassez par le milieu vers l'autre côté.
+    - Ne roulez pas la tête vers l'arrière.
+breathing: calm
+cautions: [neckcare]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: head-rolls-backwards, form: back}
+  - {id: rushing-the-reps}
+easier: []
+harder: []
+animation:
+  file: neck-half-circles
+  seconds: 6
+  angles:
+    elbow: [50, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

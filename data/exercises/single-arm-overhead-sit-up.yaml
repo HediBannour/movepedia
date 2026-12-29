@@ -1,0 +1,58 @@
+id: mv-2013
+slug: single-arm-overhead-sit-up
+name: {en: Single-Arm Overhead Sit-Up, fr: "Redressement assis, haltère au-dessus de la tête"}
+aliases:
+  en: [Overhead Sit-Up, Single-Arm Dumbbell Sit-Up]
+  fr: []
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [dumbbell, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet flat. Hold a dumbbell above your shoulder with a straight arm.
+    - Look at the weight and curl up, pressing it towards the ceiling.
+    - Sit up tall with the weight above your head.
+    - Roll back down slowly, arm straight. Change arms after your set.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds à plat. Tenez un haltère au-dessus de l'épaule, bras tendu.
+    - Regardez la charge et enroulez-vous en la poussant vers le plafond.
+    - Redressez-vous, la charge au-dessus de la tête.
+    - Redescendez lentement en déroulant le dos, bras tendu. Changez de bras après la série.
+breathing: lift
+cautions: [spine, shoulder]
+mistakes:
+  - {id: arm-falls-forward, form: drop}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [sit-up]
+harder: []
+animation:
+  file: single-arm-overhead-sit-up
+  seconds: 3.6
+  angles:
+    hip: [45, 130]
+    shoulder: [90, 170]
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

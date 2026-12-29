@@ -1,0 +1,57 @@
+id: mv-0305
+slug: dumbbell-laying-reverse-fly
+name: {en: Dumbbell Laying Reverse Fly, fr: "Oiseau, poitrine sur banc incliné"}
+aliases:
+  en: [Chest-Supported DB Rear-Delt Row, Incline Dumbbell Rear-Delt Row, Prone Dumbbell Rear-Delt Row]
+  fr: [Écarté inversé]
+pattern: rear_delt
+position: prone
+level: beginner
+goals: [muscle, posture]
+practices: []
+equipment: [dumbbell, incline_bench]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: side_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie face down on an inclined bench, feet on the floor. Hold a light dumbbell in each hand.
+    - Let your arms hang with a slight bend in the elbows.
+    - Open your arms out to the sides to shoulder height.
+    - Lower slowly.
+  fr:
+    - Allongez-vous sur le ventre sur un banc incliné, pieds au sol. Tenez un haltère léger dans chaque main.
+    - Laissez pendre les bras, coudes légèrement pliés.
+    - Ouvrez les bras sur les côtés jusqu'à hauteur d'épaules.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: elbows-bend-into-a-row, form: bent}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: dumbbell-laying-reverse-fly
+  seconds: 3.2
+  angles:
+    shoulder: [60, 90]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

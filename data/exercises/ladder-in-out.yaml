@@ -1,0 +1,60 @@
+id: mv-1097
+slug: ladder-in-out
+name: {en: Ladder In-Out Hops, fr: "Échelle, sauts dedans-dehors"}
+aliases:
+  en: [In-In-Out-Out, Ladder Jacks]
+  fr: [Échelle dedans-dehors]
+pattern: jump
+position: standing
+level: beginner
+goals: [coordination, conditioning]
+practices: [running]
+equipment: [ladder]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start with one foot on each side of the ladder.
+    - Hop in with both feet.
+    - Hop out as you move to the next square.
+    - Keep your jumps low and light.
+  fr:
+    - Départ, un pied de chaque côté de l'échelle.
+    - Sautez à l'intérieur, pieds joints.
+    - Sautez à l'extérieur en passant à la case suivante.
+    - Gardez des sauts bas et légers.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: looking-at-the-feet, form: neck}
+  - {id: landing-on-the-whole-foot, form: heavy}
+  - {id: torso-leans-back, form: back}
+  - {id: landing-on-stiff-legs}
+  - {id: rushing-the-steps}
+easier: []
+harder: [dot-drill]
+animation:
+  file: ladder-in-out
+  seconds: 0.9
+  angles:
+    knee: [35, 75]
+    hip: [25, 45]
+    hip_side: [0, 20]
+    ankle: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

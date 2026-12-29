@@ -1,0 +1,57 @@
+id: mv-0543
+slug: pogo-hops
+name: {en: Pogo Hops, fr: Petits sauts sur place}
+aliases:
+  en: [Pogo Jumps, Ankle Hops, Pogos]
+  fr: [Pogo jumps]
+pattern: jump
+position: standing
+level: beginner
+goals: [power, warmup, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart.
+    - Bounce on the balls of your feet with almost straight knees.
+    - Spend as little time as possible on the floor.
+    - Keep your trunk tall and relaxed.
+  fr:
+    - Debout, pieds à largeur de hanches.
+    - Rebondissez sur l'avant des pieds, genoux presque tendus.
+    - Restez le moins longtemps possible au sol.
+    - Gardez le buste droit et relâché.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: knees-bend-on-each-bounce, form: knees}
+  - {id: torso-leans-forward, form: lean}
+easier: []
+harder: [jump-rope, single-leg-pogo-hop]
+animation:
+  file: pogo-hops
+  seconds: 0.6
+  angles:
+    knee: [20, 40]
+    hip: [5, 20]
+    ankle: [-25, 15]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

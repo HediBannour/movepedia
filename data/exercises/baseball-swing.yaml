@@ -1,0 +1,63 @@
+id: mv-1400
+slug: baseball-swing
+name: {en: Baseball Swing, fr: Frappe à la batte de baseball}
+aliases:
+  en: [Baseball Bat Swing, Batting Swing, Softball Swing]
+  fr: [Swing de baseball, Frappe à la batte]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand side-on to the pitcher, feet wider than your shoulders, knees bent, the bat behind your back shoulder.
+    - Take a short step towards the pitcher and keep your hands back.
+    - Turn your hips, then your chest, and bring the bat through level, arms long when it meets the ball.
+    - Let the bat go round to the front shoulder and finish on a firm front leg.
+  fr:
+    - De profil face au lanceur, pieds plus larges que les épaules, genoux pliés, batte derrière l'épaule arrière.
+    - Faites un petit pas vers le lanceur en gardant les mains en arrière.
+    - Tournez les hanches, puis le buste, et passez la batte à l'horizontale, bras allongés au moment de l'impact.
+    - Laissez la batte tourner jusqu'à l'épaule avant et finissez sur une jambe avant solide.
+breathing: sharp
+cautions: [gesture, space]
+mistakes:
+  - {id: only-the-arm-works, form: arm}
+  - {id: back-shoulder-drops, form: drop}
+  - {id: weight-stays-on-the-back-foot, form: back}
+easier: []
+harder: []
+animation:
+  file: baseball-swing
+  seconds: 3.4
+  angles:
+    knee: [5, 65]
+    hip: [-35, 50]
+    hip_side: [0, 55]
+    ankle: [-15, 30]
+    shoulder: [40, 125]
+    elbow: [5, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

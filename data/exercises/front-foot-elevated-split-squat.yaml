@@ -1,0 +1,60 @@
+id: mv-0051
+slug: front-foot-elevated-split-squat
+name: {en: Front-Foot-Elevated Split Squat, fr: "Squat en fente, pied avant surélevé"}
+aliases:
+  en: [FFE Split Squat, Dumbbell Front-Foot-Elevated Split Squat, Reverse Bulgarian Split Squat]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [dumbbell, step]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in a long stride, one foot in front, the back heel lifted. Hold a dumbbell in each hand at your sides, palms facing in. Place your front foot on a low step to go deeper.
+    - Lower straight down until the back knee is just above the floor.
+    - Keep your front heel down and your knee in line with your toes.
+    - Push through the front foot to rise. Your feet stay in place. Change legs after your set.
+  fr:
+    - En grande fente, un pied devant, talon arrière décollé. Tenez un haltère dans chaque main, le long du corps, paumes vers l'intérieur. Posez le pied avant sur une marche basse pour descendre plus bas.
+    - Descendez à la verticale jusqu'à ce que le genou arrière soit juste au-dessus du sol.
+    - Gardez le talon avant au sol et le genou dans l'axe des orteils.
+    - Poussez sur le pied avant pour remonter. Les pieds ne bougent pas. Changez de jambe après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [dumbbell-goblet-split-squat]
+harder: [barbell-split-squat]
+animation:
+  file: front-foot-elevated-split-squat
+  seconds: 3.8
+  angles:
+    knee: [25, 105]
+    hip: [50, 105]
+    ankle: [-10, 45]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

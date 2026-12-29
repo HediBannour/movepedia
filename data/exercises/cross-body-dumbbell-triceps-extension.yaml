@@ -1,0 +1,52 @@
+id: mv-1948
+slug: cross-body-dumbbell-triceps-extension
+name: {en: Cross-Body Dumbbell Triceps Extension, fr: "Extension d'un bras croisée avec haltère, allongé"}
+aliases:
+  en: [Cross-Body DB Triceps Extension, Lying Cross-Body DB Extension, Single-Arm Cross-Body Skullcrusher]
+  fr: []
+pattern: elbow_extension
+position: supine
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on the bench and hold one dumbbell above your shoulder, arm straight.
+    - Keep your upper arm still; the other hand can steady it.
+    - Lower the weight slowly across your chest, towards the opposite shoulder.
+    - Straighten your arm again. Change arms after your set.
+  fr:
+    - Allongez-vous sur le banc et tenez un haltère au-dessus de l'épaule, bras tendu.
+    - Gardez le haut du bras immobile ; l'autre main peut le stabiliser.
+    - Descendez lentement la charge en travers de la poitrine, vers l'épaule opposée.
+    - Tendez de nouveau le bras. Changez de bras après la série.
+breathing: lower
+cautions: [elbow]
+mistakes:
+  - {id: upper-arms-move, form: drift}
+  - {id: arm-does-not-straighten, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: cross-body-dumbbell-triceps-extension
+  seconds: 3.4
+  angles:
+    elbow: [10, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

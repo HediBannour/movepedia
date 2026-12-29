@@ -1,0 +1,55 @@
+id: mv-1869
+slug: triceps-dips
+name: {en: Triceps Dips, fr: Dips buste droit}
+aliases:
+  en: [Upright Dips, Tricep Parallel Bar Dips]
+  fr: [Dips triceps]
+pattern: vertical_push
+position: support
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [dip_bars]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold yourself up on the bars with straight arms, shoulders down.
+    - Keep your trunk upright and bend your elbows straight back, close to your sides.
+    - Lower yourself until your upper arms are about level.
+    - Push up until your arms are straight.
+  fr:
+    - Tenez-vous sur les barres, bras tendus, épaules basses.
+    - Gardez le buste droit et pliez les coudes vers l'arrière, près du corps.
+    - Descendez jusqu'à ce que les bras soient à peu près horizontaux.
+    - Poussez jusqu'à tendre les bras.
+breathing: lower
+cautions: [shoulder]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-flare-out, form: flare}
+easier: []
+harder: []
+animation:
+  file: triceps-dips
+  seconds: 3.2
+  angles:
+    shoulder: [15, 70]
+    elbow: [30, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

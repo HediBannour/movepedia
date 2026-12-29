@@ -1,0 +1,56 @@
+id: mv-1610
+slug: pilates-half-roll-back
+name: {en: Pilates Half Roll-Back, fr: "Pilates : demi-enroulement vers l'arrière"}
+aliases:
+  en: [Half Roll-Back, Half Roll-Down]
+  fr: [Half roll-back]
+pattern: trunk_flexion
+position: seated
+level: beginner
+goals: [strength, mobility]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your knees bent, feet flat and arms stretched forward.
+    - Breathe out, tilt your pelvis and round your lower back.
+    - Roll back halfway, only as far as your feet stay on the floor.
+    - Breathe in, come back with your back still round, then sit tall.
+  fr:
+    - Asseyez-vous, genoux pliés, pieds à plat, bras tendus vers l'avant.
+    - Expirez, basculez le bassin et arrondissez le bas du dos.
+    - Descendez à mi-chemin, seulement tant que les pieds restent au sol.
+    - Inspirez, revenez le dos encore rond, puis redressez-vous.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: back-stays-flat, form: flat}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: not-far-enough-torso, form: half}
+easier: []
+harder: [pilates-roll-up]
+animation:
+  file: pilates-half-roll-back
+  seconds: 4.6
+  angles:
+    hip: [85, 150]
+    shoulder: [60, 85]
+    spine: [5, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

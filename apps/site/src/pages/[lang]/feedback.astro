@@ -1,0 +1,18 @@
+---
+import type { Language } from '@movepedia/data'
+import ServicePage from '@/components/ServicePage.astro'
+import { feedback } from '@/i18n/feedback'
+import Feedback from '@/islands/Feedback'
+import { languages, library, say } from '@/lib/library'
+
+export const getStaticPaths = () => languages.map((lang) => ({ params: { lang } }))
+const language = Astro.params.lang as Language
+const t = feedback[language]
+const names = Object.fromEntries(library.guides.map((g) => [`guides/${g.slug}`, say(g.title, language)]))
+---
+
+<ServicePage language={language} title={t.title} lead={t.lead} path="/feedback/">
+  <Feedback client:load language={language} names={names} />
+  <p class="read soft delays">{t.delays}</p>
+</ServicePage>
+<style>.delays { margin-top: var(--s6); }</style>

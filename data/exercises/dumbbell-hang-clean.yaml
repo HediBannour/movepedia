@@ -1,0 +1,65 @@
+id: mv-0938
+slug: dumbbell-hang-clean
+name: {en: Dumbbell Hang Clean, fr: Épaulé suspendu aux haltères}
+aliases:
+  en: [DB Hang Clean, Dumbbell Hang Power Clean]
+  fr: [Épaulé aux haltères]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with a dumbbell in each hand beside your thighs.
+    - Push your hips back a little and slide the weights to your knees.
+    - Jump your hips forward and shrug.
+    - Turn your elbows forward and catch the weights on your shoulders, knees bent.
+  fr:
+    - Debout, un haltère dans chaque main le long des cuisses.
+    - Reculez un peu les hanches et descendez les haltères aux genoux.
+    - Avancez vivement les hanches et haussez les épaules.
+    - Passez les coudes devant et recevez les haltères sur les épaules, genoux fléchis.
+breathing: sharp
+cautions: [technique]
+mistakes:
+  - {id: arms-pull-too-early, form: arms}
+  - {id: back-rounds, form: back}
+  - {id: catching-with-stiff-legs, form: stiff}
+  - {id: load-drifts-away}
+easier: [dumbbell-swing]
+harder: [dumbbell-squat-clean, dumbbell-clean-and-jerk]
+animation:
+  file: dumbbell-hang-clean
+  seconds: 3.2
+  angles:
+    knee: [5, 65]
+    hip: [-5, 80]
+    ankle: [-10, 30]
+    shoulder: [20, 50]
+    elbow: [15, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

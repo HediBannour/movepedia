@@ -1,0 +1,56 @@
+id: mv-1785
+slug: feet-elevated-glute-bridge
+name: {en: Feet-Elevated Glute Bridge, fr: "Pont fessier, pieds surélevés"}
+aliases:
+  en: [Elevated Glute Bridge, Glute Bridge with Feet on a Box]
+  fr: []
+pattern: hinge
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [box, mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your heels on a low box, knees bent and arms on the floor.
+    - Tuck your pelvis and tighten your belly.
+    - Push through your heels and lift your hips as high as you can without arching your lower back.
+    - Lower slowly.
+  fr:
+    - Allongez-vous sur le dos, talons sur une caisse basse, genoux pliés, bras au sol.
+    - Rentrez légèrement le bassin et serrez le ventre.
+    - Poussez dans les talons et montez les hanches aussi haut que possible sans cambrer le bas du dos.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [glute-bridge]
+harder: []
+animation:
+  file: feet-elevated-glute-bridge
+  seconds: 3.2
+  angles:
+    hip: [30, 75]
+    ankle: [-45, -30]
+    shoulder: [25, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

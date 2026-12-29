@@ -1,0 +1,59 @@
+id: mv-1991
+slug: sternum-pull-up
+name: {en: Sternum Pull-Up, fr: Traction au sternum}
+aliases:
+  en: [Sternum Chin-Up, Gironda Pull-Up, Lean-Back Pull-Up]
+  fr: [Traction Gironda]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength, muscle]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms. Palms face away from you, hands a little wider than your shoulders.
+    - Pull your shoulders down, away from your ears.
+    - Lean back as you pull and bring the bottom of your chest to the bar, back arched.
+    - Lower slowly until your arms are straight and your body hangs straight again.
+  fr:
+    - Suspendez-vous à la barre, bras tendus. Paumes vers l'avant, mains un peu plus larges que les épaules.
+    - Abaissez les épaules, loin des oreilles.
+    - Penchez-vous en arrière en tirant et amenez le bas de la poitrine à la barre, dos cambré.
+    - Redescendez lentement jusqu'à tendre les bras, corps de nouveau à la verticale.
+breathing: lift
+cautions: [hard, hang]
+mistakes:
+  - {id: chest-stays-far-from-the-bar, form: half}
+  - {id: legs-kick-to-help, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [pull-ups]
+harder: []
+animation:
+  file: sternum-pull-up
+  seconds: 4
+  angles:
+    hip: [-5, 15]
+    shoulder: [35, 165]
+    elbow: [20, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

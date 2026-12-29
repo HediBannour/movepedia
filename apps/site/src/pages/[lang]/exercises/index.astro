@@ -1,0 +1,50 @@
+---
+import type { Language } from '@movepedia/data'
+import Browse from '@/islands/Browse'
+import { fill, ui } from '@/i18n/ui'
+import Page from '@/layouts/Page.astro'
+import { usual } from '@movepedia/data/catalogue'
+import { entries, languages, library, plate } from '@/lib/library'
+import '@/styles/browse.css'
+
+export const getStaticPaths = () => languages.map((lang) => ({ params: { lang } }))
+const language = Astro.params.lang as Language
+const t = ui[language].list
+const all = entries(language)
+/** A language that translators are adding has fewer pages than English. */
+const whole = entries('en').length
+const first = [...all].sort(usual(language)).slice(0, 48)
+  .map(({ slug, name, level, equipment, animated, primary }) => ({ slug, name, level, equipment, animated, primary }))
+const byName = (list: [string, string][]) => list.sort((a, b) => a[1].localeCompare(b[1], language))
+const terms = (of: Record<string, Record<Language, string>>, used: Set<string>, sorted = true) => {
+  const list = Object.entries(of).filter(([id]) => used.has(id)).map(([id, n]) => [id, n[language]] as [string, string])
+  return sorted ? byName(list) : list
+}
+const used = (get: (e: (typeof all)[number]) => string[]) => new Set(all.flatMap(get))
+const primary = used((e) => e.primary)
+const gear = used((e) => e.equipment)
+const options = {
+  muscle: byName(library.muscles.filter((m) => primary.has(m.id)).map((m) => [m.id, `${m.name[language]} (${m.plain[language]})`])),
+  equipment: library.equipment.filter((e) => gear.has(e.id)).map((e) => [e.id, e.name[language]] as [string, string]),
+  place: terms(library.terms.places, new Set(library.equipment.flatMap((e) => e.at)), false),
+  level: terms(library.terms.levels, used((e) => [e.level]), false),
+  goal: terms(library.terms.goals, used((e) => e.goals)),
+  practice: terms(library.terms.practices, used((e) => e.practices)),
+  pattern: terms(library.terms.patterns, used((e) => [e.pattern])),
+  position: terms(library.terms.positions, used((e) => [e.position])),
+}
+---
+
+<Page language={language} title={t.title} description={t.lead} path="/exercises/" section="exercises">
+  <div class="wrap page">
+    <h1>{t.title}</h1>
+    <p class="soft">{t.lead} <a href="all/">{t.everything}</a></p>
+    {all.length < whole && <p class="soft"><a href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/en/exercises/`} hreflang="en">{fill(t.inEnglish, { n: whole.toLocaleString(language) })}</a></p>}
+    <Browse client:load language={language} first={first} total={all.length} plate={plate(language)} options={options} />
+  </div>
+</Page>
+<style>
+  .page { padding-block: var(--s5) var(--s6); }
+  .page > h1 { margin-bottom: var(--s2); }
+  .page > p { margin-bottom: var(--s5); }
+</style>

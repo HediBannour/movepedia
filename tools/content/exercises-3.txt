@@ -1,0 +1,212 @@
+crunches ; Enroulement du buste ; crunch ; none ; mat ; a=Crunch, Abdominaux
+sit-up ; Redressement assis ; situp ; none ; mat ; a=Sit-up, Abdominaux
+dumbbell-situp ; Redressement assis avec haltère ; situp ; db-chest ; mat
+press-sit-up ; Redressement assis avec barre poussée ; situp ; none ; bb mat ; x=Hold a light bar above your chest and push it to the ceiling as you sit up. ~ Tenez une barre légère au-dessus de la poitrine et poussez-la vers le plafond en vous relevant.
+v-up ; Fermeture en V ; vup ; none ; mat ; a=V-up, Portefeuille
+hollow-body-hold ; Gainage en coque ; hollow ; none ; mat ; a=Hollow hold
+lying-straight-leg-raise ; Levée de jambes au sol ; legraise ; none ; mat ; L=i
+reverse-crunch ; Enroulement du bassin ; revcrunch ; none ; mat ; a=Crunch inversé
+bicycle-crunches ; Abdominaux en pédalage ; bicycle ; none ; mat ; a=Crunch vélo
+dead-bug ; Gainage sur le dos, bras et jambes opposés ; deadbug ; none ; mat ; a=Dead bug
+dead-bug-weighted ; Gainage sur le dos avec haltères ; deadbug ; none ; db mat ; x=Hold light dumbbells above your shoulders. ~ Tenez des haltères légers au-dessus des épaules. ; a=Dead bug lesté
+dumbbell-russian-twist ; Rotation russe avec haltère ; russian ; db-both ; mat ; a=Russian twist
+bodyweight-russian-twist ; Rotation russe ; russian ; none ; mat ; a=Russian twist
+decline-crunch ; Enroulement du buste sur banc décliné ; declinecrunch ; none ; decline
+decline-sit-up ; Redressement assis sur banc décliné ; situp ; none ; decline ; x=Lock your feet on the declined bench. ~ Calez les pieds sur le banc décliné.
+dumbbell-decline-crunch-behind-head ; Enroulement sur banc décliné, haltère derrière la tête ; declinecrunch ; none ; db decline ; x=Hold a light dumbbell behind your head without pulling on your neck. ~ Tenez un haltère léger derrière la tête sans tirer sur la nuque.
+bench-dragon-flag ; Drapeau sur banc ; dragonflag ; none ; bench ; a=Dragon flag
+kneeling-cable-crunch ; Enroulement à genoux à la poulie ; cablecrunch ; none ; cable mat ; a=Crunch poulie
+machine-crunch ; Enroulement du buste à la machine ; crunchmachine ; none ; machine
+selectorized-torso-rotation-machine ; Rotation du buste à la machine ; torsomachine ; none ; machine
+front-plank-on-elbows ; Planche sur les avant-bras ; plank ; none ; mat ; L=b ; a=Gainage, Planche
+rkc-plank ; Planche à tension maximale ; plank ; none ; mat ; L=i ; x=Pull your elbows towards your toes and squeeze as hard as you can for 10 seconds. ~ Tirez les coudes vers les orteils et contractez au maximum pendant 10 secondes. ; a=Planche RKC
+body-saw ; Planche glissée ; bodysaw ; none ; slider mat ; a=Body saw
+hand-plank ; Planche bras tendus ; handplank ; none ; mat ; a=Gainage bras tendus
+mountain-climber ; Grimpeur ; climber ; none ; ; a=Mountain climber
+bird-dog ; Bras et jambe opposés à quatre pattes ; birddog ; none ; mat ; a=Bird dog, Chien d'arrêt
+bear-crawl ; Marche de l'ours ; bearcrawl ; none ; ; a=Bear crawl
+elbow-side-plank ; Planche latérale ; sideplank ; none ; mat ; a=Gainage latéral
+dumbbell-side-plank ; Planche latérale avec haltère ; sideplank ; none ; db mat ; x=Hold a dumbbell above you with a straight arm. ~ Tenez un haltère au-dessus de vous, bras tendu.
+side-plank-lateral-raise ; Planche latérale avec élévation du bras ; sideplank ; none ; db mat ; x=Lift a light dumbbell from your hip to the ceiling while you hold. ~ Montez un haltère léger de la hanche vers le plafond pendant le gainage.
+copenhagen-plank ; Planche de Copenhague ; copenhagen ; none ; bench ; a=Gainage adducteurs
+hanging-knee-raises ; Levée de genoux suspendu ; hangknee ; none ; pullup ; L=i
+hanging-leg-raise ; Levée de jambes suspendu ; hangleg ; none ; pullup
+toes-to-bar ; Pieds à la barre ; hangleg ; none ; pullup ; x=Lift your legs until your toes touch the bar. ~ Montez les jambes jusqu'à toucher la barre avec les pieds. ; a=Toes to bar
+dip-bar-knee-raise ; Levée de genoux aux barres parallèles ; hangknee ; none ; dips
+weighted-parallel-bar-straight-leg-raise ; Levée de jambes lestée aux barres parallèles ; hangleg ; none ; dips db ; x=Hold a light dumbbell between your feet. ~ Serrez un haltère léger entre les pieds.
+l-sit-hold-parallel-bars ; Équerre aux barres parallèles ; lsit ; none ; dips ; a=L-sit
+captains-chair-knee-raise ; Levée de genoux à la chaise romaine ; hangknee ; none ; dips ; x=Rest your forearms on the pads and your back on the backrest. ~ Posez les avant-bras sur les coussins et le dos contre le dossier.
+cable-wood-chopper ; Rotation du bûcheron à la poulie ; chop ; none ; cable ; x=Set the pulley at chest height and move the handle level across. ~ Réglez la poulie à hauteur de poitrine et déplacez la poignée à l'horizontale. ; a=Wood chop
+standing-high-to-low-cable-chop ; Rotation du bûcheron, de haut en bas ; chop ; none ; cable ; L=b ; x=Start at a high pulley and finish beside the opposite knee. ~ Partez d'une poulie haute et finissez près du genou opposé. ; a=Wood chop
+cable-standing-low-to-high-wood-chopper ; Rotation du bûcheron, de bas en haut ; chop ; none ; cable ; x=Start at a low pulley and finish above the opposite shoulder. ~ Partez d'une poulie basse et finissez au-dessus de l'épaule opposée. ; a=Wood chop
+band-wood-chopper ; Rotation du bûcheron avec élastique ; chop ; none ; band ; L=b ; x=Fix the band high and finish beside the opposite knee. ~ Fixez l'élastique en hauteur et finissez près du genou opposé. ; a=Wood chop
+pallof-press ; Poussée Pallof avec élastique ; pallof ; none ; band ; x=Fix the band at chest height. ~ Fixez l'élastique à hauteur de poitrine. ; a=Pallof press, Gainage anti-rotation
+cable-pallof-press ; Poussée Pallof à la poulie ; pallof ; none ; cable ; x=Set the pulley at chest height. ~ Réglez la poulie à hauteur de poitrine. ; a=Pallof press, Gainage anti-rotation
+dumbbell-side-bend ; Flexion latérale avec haltère ; sidebend ; none ; db ; a=Obliques haltère
+cable-side-bend ; Flexion latérale à la poulie ; sidebend ; cable-low ; ; a=Obliques poulie
+power-clean ; Épaulé puissance ; clean ; none ; bb ; L=a ; a=Power clean
+hang-power-clean ; Épaulé puissance départ haut ; clean ; none ; bb ; x=Start with the bar just above your knees. ~ Partez avec la barre juste au-dessus des genoux. ; a=Hang power clean ; L=a
+hang-clean ; Épaulé départ haut ; clean ; none ; bb ; x=Start above your knees and catch the bar in a full front squat. ~ Partez au-dessus des genoux et réceptionnez en squat avant complet. ; a=Hang clean ; L=a
+barbell-clean-and-press ; Épaulé et développé à la barre ; cleanpress ; none ; bb ; a=Clean and press
+barbell-clean-and-jerk ; Épaulé-jeté ; cleanpress ; none ; bb ; L=a ; x=The bar goes overhead with a fast drive of your legs. ~ La barre passe au-dessus de la tête grâce à une poussée rapide des jambes. ; a=Clean and jerk
+push-jerk ; Jeté debout ; jerk ; none ; bb rack ; a=Push jerk
+split-jerk ; Jeté en fente ; jerk ; none ; bb rack ; x=Land with one foot in front and one behind. ~ Réceptionnez-vous un pied devant, un pied derrière. ; a=Split jerk
+barbell-snatch ; Arraché ; snatch ; none ; bb ; x=Catch the bar in a full squat. ~ Réceptionnez en squat complet. ; a=Snatch
+barbell-power-snatch ; Arraché puissance ; snatch ; none ; bb ; L=a ; x=Catch the bar with only slightly bent knees. ~ Réceptionnez genoux à peine fléchis. ; a=Power snatch
+hang-snatch ; Arraché départ haut ; snatch ; none ; bb ; x=Start with the bar above your knees. ~ Partez avec la barre au-dessus des genoux. ; a=Hang snatch
+barbell-muscle-snatch ; Arraché sans flexion ; snatch ; none ; bb ; x=Do not bend your knees again: press the bar up at the end. ~ Ne refléchissez pas les genoux : finissez en poussant la barre. ; a=Muscle snatch
+snatch-pull ; Tirage d'arraché ; highpull ; none ; bb ; x=Your arms stay straight. ~ Les bras restent tendus. ; a=Snatch pull
+snatch-grip-high-pull ; Tirage haut, prise d'arraché ; highpull ; none ; bb ; x=Finish by pulling your elbows high. ~ Finissez en montant les coudes. ; a=High pull
+single-arm-dumbbell-snatch ; Arraché à un bras avec haltère ; snatch1 ; none ; db
+dumbbell-single-arm-clean-and-press ; Épaulé et développé à un bras avec haltère ; cleanpress ; none ; db ; L=i ; x=Use one dumbbell and one arm. ~ Utilisez un seul haltère et un seul bras.
+double-kettlebell-clean-and-press ; Épaulé et développé avec deux kettlebells ; cleanpress ; none ; kb ; x=Swing both bells back between your legs first. ~ Lancez d'abord les deux charges entre les jambes.
+burpee ; Burpee ; burpee ; none ; ; x=Add a push-up at the bottom if you wish. ~ Ajoutez une pompe en bas si vous le souhaitez.
+squat-thrusts ; Squat et extension des jambes au sol ; burpee ; none ; ; x=Stand up without jumping. ~ Relevez-vous sans sauter. ; a=Squat thrust, Burpee sans saut
+devil-press ; Burpee et arraché avec haltères ; devilpress ; none ; db ; a=Devil press
+man-maker ; Enchaînement pompe, tirage et développé ; manmaker ; none ; db ; a=Man maker
+dumbbell-turkish-get-up ; Relevé turc avec haltère ; getup ; none ; db mat ; a=Turkish get-up
+kettlebell-turkish-get-up ; Relevé turc avec kettlebell ; getup ; none ; kb mat ; a=Turkish get-up ; L=a
+dumbbell-windmill ; Moulin avec haltère ; windmill ; none ; db ; a=Windmill
+kettlebell-windmill ; Moulin avec kettlebell ; windmill ; none ; kb ; a=Windmill
+wall-ball ; Lancer de ballon contre un mur ; wallball ; none ; medball wall ; a=Wall ball
+medicine-ball-throw ; Lancer de médecine-ball ; ballthrow ; none ; medball wall
+vertical-jump ; Saut vertical ; jump ; none ;
+jump-squats ; Squat sauté ; jump ; none ; ; x=Start each jump from a squat. ~ Partez chaque fois d'un squat. ; a=Jump squat ; L=i
+pogo-hops ; Petits sauts sur place ; pogo ; none ; ; a=Pogo jumps
+tuck-jump ; Saut genoux à la poitrine ; jump ; none ; ; x=Pull your knees up in the air. ~ Montez les genoux en l'air. ; a=Tuck jump
+snap-down-landing ; Apprentissage de la réception ; landing ; none ; ; a=Snap down
+jumping-jack ; Saut avec écart des bras et des jambes ; jack ; none ; ; a=Jumping jack, Pantin
+jump-rope ; Corde à sauter ; pogo ; none ; jumprope ; x=Turn the rope with your wrists, elbows close to your sides. ~ Faites tourner la corde avec les poignets, coudes près du corps.
+box-jump ; Saut sur caisse ; boxjump ; none ; box ; L=i ; a=Box jump
+broad-jump ; Saut en longueur sans élan ; jump ; none ; ; x=Jump forward as far as you can land safely. ~ Sautez vers l'avant, aussi loin que vous pouvez atterrir proprement. ; a=Broad jump
+single-leg-hop ; Saut sur une jambe ; hop ; none ;
+timed-side-hop-test ; Test de sauts latéraux chronométrés ; test ; none ;
+skater-bound ; Saut du patineur ; skater ; none ; ; a=Skater jump
+2-to-1-landing ; Réception de deux pieds sur un pied ; landing ; none ; box ; x=Step off a low box with both feet and land on one foot. ~ Descendez d'une caisse basse des deux pieds et réceptionnez-vous sur un seul.
+suspension-row ; Tirage aux sangles ; strap ; none ; strap ; a=TRX row ; L=b
+suspension-biceps-curl ; Flexion des bras aux sangles ; strapcurl ; none ; strap ; x=Palms face you. ~ Paumes vers vous. ; a=TRX curl
+suspension-reverse-biceps-curl ; Flexion des bras inversée aux sangles ; strapcurl ; none ; strap ; x=Palms face away from you. ~ Paumes vers l'avant.
+suspension-face-pull ; Tirage vers le visage aux sangles ; strapfly ; none ; strap ; k=Bend your elbows and bring your hands beside your face. ~ Pliez les coudes et amenez les mains de chaque côté du visage.
+suspension-y-raise ; Élévation en Y aux sangles ; strapfly ; none ; strap ; k=Your arms go up and out, like a Y. ~ Les bras montent en Y.
+suspension-t-fly ; Écarté inversé en T aux sangles ; strapfly ; none ; strap ; k=Your arms open to the sides, like a T. ~ Les bras s'ouvrent sur les côtés, en T.
+suspension-i-raise ; Élévation en I aux sangles ; strapfly ; none ; strap ; k=Your straight arms go up beside your ears, like an I. ~ Les bras tendus montent près des oreilles, en I.
+suspension-w-fly ; Écarté inversé en W aux sangles ; strapfly ; none ; strap ; k=Your elbows stay bent, so that your arms make a W. ~ Les coudes restent pliés : les bras forment un W.
+suspension-shoulder-scarecrow ; Rotation d'épaules aux sangles ; strapfly ; none ; strap ; k=Lift your elbows to shoulder height, then turn your hands up. ~ Montez les coudes à hauteur d'épaules, puis tournez les mains vers le haut.
+suspension-single-arm-row ; Tirage à un bras aux sangles ; strap ; none ; strap ; x=Work with one arm and do not turn your trunk. ~ Travaillez un bras sans tourner le buste.
+suspension-single-arm-biceps-curl ; Flexion d'un bras aux sangles ; strapcurl ; none ; strap ; x=Work with one arm. ~ Travaillez un bras.
+suspension-power-pull ; Tirage puissant avec rotation aux sangles ; strap ; none ; strap ; x=Use one arm, pull fast and reach up with the other hand. ~ Avec un bras, tirez vite et levez l'autre main vers le haut.
+suspension-inverted-row ; Tirage horizontal aux sangles ; invrow ; none ; strap
+suspension-inverted-biceps-curl ; Flexion des bras à l'horizontale aux sangles ; strapcurl ; none ; strap ; x=Hang low, with your body almost level. ~ Placez-vous bas, corps presque horizontal.
+suspension-squat ; Squat aux sangles ; strapsquat ; none ; strap ; a=TRX squat
+suspension-squat-row ; Squat et tirage aux sangles ; strapsquat ; none ; strap ; x=Pull your chest to your hands at the top. ~ Tirez la poitrine vers les mains en haut.
+suspension-assisted-hip-hinge ; Flexion de hanches aux sangles ; straphinge ; none ; strap
+suspension-assisted-jump-squat ; Squat sauté aux sangles ; strapsquat ; none ; strap ; x=Push hard enough to leave the floor and land softly. ~ Poussez assez fort pour décoller et réceptionnez-vous en douceur.
+suspension-assisted-lateral-lunge ; Fente latérale aux sangles ; straplunge ; none ; strap ; x=Step to the side. ~ Faites un pas sur le côté. ; L=b
+suspension-assisted-reverse-lunge ; Fente arrière aux sangles ; straplunge ; none ; strap ; x=Step back. ~ Faites un pas en arrière.
+suspension-assisted-single-leg-squat ; Squat sur une jambe aux sangles ; straplunge ; none ; strap ; x=Stand on one leg and stretch the other one forward. ~ Sur une jambe, tendez l'autre devant vous. ; a=Pistol squat assisté
+suspension-assisted-single-leg-hinge ; Flexion de hanche sur une jambe aux sangles ; straphinge ; none ; strap ; x=Stand on one leg and let the other one rise behind you. ~ Sur une jambe, laissez l'autre monter derrière vous. ; L=b
+suspension-crossing-balance-lunge ; Fente croisée en équilibre aux sangles ; straplunge ; none ; strap ; x=Move the free leg behind and across without putting it down. ~ Passez la jambe libre derrière en la croisant, sans la poser.
+suspension-resisted-rotation ; Rotation résistée aux sangles ; chop ; none ; strap ; x=Lean slightly away from the anchor, arms straight. ~ Penchez-vous légèrement à l'opposé de l'attache, bras tendus.
+suspension-chest-press ; Développé aux sangles ; strappress ; none ; strap ; a=TRX push-up
+suspension-chest-fly ; Écarté aux sangles ; strapchestfly ; none ; strap
+suspension-split-fly ; Développé et écarté alternés aux sangles ; strapchestfly ; none ; strap ; x=One arm bends into a press while the other opens to the side. ~ Un bras plie en développé pendant que l'autre s'ouvre sur le côté.
+suspension-single-leg-chest-press ; Développé aux sangles sur une jambe ; strappress ; none ; strap ; x=Keep one foot off the floor. ~ Gardez un pied décollé.
+suspension-clock-press ; Développé de l'horloge aux sangles ; strappress ; none ; strap ; x=One arm bends while the other opens like the hand of a clock. ~ Un bras plie pendant que l'autre s'ouvre comme l'aiguille d'une horloge.
+suspension-standing-triceps-extension ; Extension des bras debout aux sangles ; straptri ; none ; strap
+suspension-kneeling-triceps-extension ; Extension des bras à genoux aux sangles ; straptri ; none ; strap mat ; x=Kneel on a mat: it is easier. ~ Mettez-vous à genoux sur un tapis : c'est plus facile.
+suspension-kneeling-rollout ; Déroulé à genoux aux sangles ; straprollout ; none ; strap mat
+suspension-single-arm-chest-press ; Développé à un bras aux sangles ; strappress ; none ; strap ; x=Use one arm and spread your feet. ~ Avec un bras, écartez les pieds.
+suspension-chest-stretch ; Étirement de la poitrine aux sangles ; strapstretch ; none ; strap
+suspension-high-plank ; Planche, pieds dans les sangles ; strapplank ; none ; strap ; k=Hold and breathe. ~ Tenez en respirant.
+suspension-feet-elevated-push-up ; Pompe, pieds dans les sangles ; pushup ; none ; strap ; x=Put your feet in the straps. ~ Placez les pieds dans les sangles.
+suspension-knee-tuck ; Genoux à la poitrine, pieds dans les sangles ; strapplank ; none ; strap ; k=Pull your knees to your chest and return slowly. ~ Ramenez les genoux vers la poitrine et revenez lentement. ; L=i
+suspension-pike ; Montée des hanches, pieds dans les sangles ; strapplank ; none ; strap ; k=Lift your hips high with straight legs and return slowly. ~ Montez les hanches, jambes tendues, et revenez lentement.
+suspension-atomic-push-up ; Pompe et genoux à la poitrine aux sangles ; strapplank ; none ; strap ; k=Do one push-up, then pull your knees to your chest. ~ Faites une pompe, puis ramenez les genoux vers la poitrine.
+suspension-mountain-climber ; Grimpeur, pieds dans les sangles ; strapplank ; none ; strap ; k=Pull one knee in, then the other. ~ Ramenez un genou, puis l'autre.
+suspension-body-saw ; Planche glissée, pieds dans les sangles ; strapplank ; none ; strap ; x=Rest on your forearms. ~ Appuyez-vous sur les avant-bras. ; k=Push yourself back a little and pull forward again. ~ Reculez légèrement et revenez vers l'avant.
+suspension-inverted-shoulder-press ; Pompe en V, pieds dans les sangles ; strapplank ; none ; strap ; x=Lift your hips high above your shoulders. ~ Montez les hanches bien au-dessus des épaules. ; k=Bend your elbows and lower your head towards the floor, then push up. ~ Pliez les coudes et descendez la tête vers le sol, puis repoussez.
+suspension-hamstring-curl ; Flexion des jambes aux sangles ; straphipcurl ; none ; strap mat ; x=Pull your heels towards your buttocks. ~ Ramenez les talons vers les fesses.
+suspension-hip-press ; Pont fessier aux sangles ; straphipcurl ; none ; strap mat ; x=With your knees bent, lower and lift your hips. ~ Genoux pliés, descendez et montez les hanches.
+suspension-hamstring-stretch ; Étirement de l'arrière des cuisses à la sangle ; legstretchstrap ; none ; strap mat
+suspension-lunge ; Fente, pied arrière dans la sangle ; bulgarian ; none ; strap ; x=The back foot hangs in the strap instead of resting on a bench. ~ Le pied arrière est dans la sangle au lieu du banc. ; L=i
+suspension-sprinter-start ; Départ de sprinteur aux sangles ; straplunge ; none ; strap ; x=Lean forward with the straps under your arms and drive one knee up as you rise. ~ Penchez-vous vers l'avant, sangles sous les bras, et montez un genou en vous relevant.
+suspension-half-kneeling-hip-flexor-stretch ; Étirement de l'avant de la hanche, pied dans la sangle ; hipflexor ; none ; strap mat ; x=Place the back foot in the strap. ~ Placez le pied arrière dans la sangle.
+suspension-side-plank ; Planche latérale, pieds dans les sangles ; sideplank ; none ; strap ; x=Put your feet in the straps, one in front of the other. ~ Placez les pieds dans les sangles, l'un devant l'autre.
+suspension-burpee ; Burpee, un pied dans la sangle ; burpee ; none ; strap ; x=Keep one foot in the strap behind you all the time. ~ Gardez toujours un pied dans la sangle, derrière vous.
+90-90-hip-switches ; Bascule des genoux assis ; hipswitch ; none ; mat ; a=90/90, Essuie-glaces
+pilates-mermaid ; Sirène ; mermaid ; none ; mat ; a=Mermaid
+knee-flexion-extension-range-of-motion ; Test d'amplitude du genou ; test ; none ; mat
+supine-overhead-shoulder-flexion-test ; Test de flexion d'épaule allongé ; test ; none ; mat
+abdominals-stretch-variation-four ; Étirement de tout le corps sur le dos ; bodystretch ; none ; mat
+thomas-test-hip-extension ; Test de Thomas ; test ; none ; bench
+thoracic-extension-over-foam-roller ; Extension du haut du dos sur rouleau ; roller ; none ; roller mat ; a=Foam roller dos
+open-book-rotation ; Ouverture du buste sur le côté ; openbook ; none ; mat ; a=Livre ouvert, Open book
+cat-camel ; Dos rond, dos creux ; catcamel ; none ; mat ; a=Chat-vache, Chat-chameau
+quadruped-thoracic-rotation ; Rotation du dos à quatre pattes ; quadrot ; none ; mat
+frog-rock-backs ; Bascule en grenouille ; frog ; none ; mat ; a=Frog stretch
+prone-press-up-spinal-extension ; Extension du dos bras tendus ; proneext ; none ; mat ; x=Straighten your arms as far as your hips stay down. ~ Tendez les bras tant que le bassin reste au sol. ; a=Cobra
+abdominals-stretch-variation-one ; Étirement du ventre, bras tendus ; proneext ; none ; mat ; x=Straighten your arms fully if it is comfortable. ~ Tendez complètement les bras si c'est confortable. ; a=Cobra
+abdominals-stretch-variation-three ; Étirement du ventre sur les avant-bras ; proneext ; none ; mat ; x=Stay on your forearms, elbows under your shoulders. ~ Restez sur les avant-bras, coudes sous les épaules. ; a=Sphinx
+abdominals-stretch-variation-two ; Étirement du ventre à genoux ; kneelback ; none ; mat
+half-kneeling-hip-flexor-rock ; Étirement de l'avant de la hanche ; hipflexor ; none ; mat ; a=Étirement du psoas
+banded-ankle-dorsiflexion-mobilization ; Mobilité de cheville avec élastique ; anklemob ; none ; band mat ; x=Place a band, fixed behind you, across the front of the ankle. ~ Placez un élastique, fixé derrière vous, sur l'avant de la cheville.
+knee-to-wall-ankle-dorsiflexion-test ; Test de la cheville contre un mur ; test ; none ; wall
+adductor-groin-stretch ; Étirement de l'intérieur des cuisses ; groin ; none ; ; a=Étirement des adducteurs
+leg-swings-front-to-back ; Balancement de jambe d'avant en arrière ; legswing ; none ; pole
+single-leg-balance ; Équilibre sur une jambe ; balance ; none ; ; x=Close your eyes only if you feel very steady. ~ Fermez les yeux seulement si vous êtes très stable. ; a=Se tenir sur un pied
+single-leg-balance-reach ; Équilibre sur une jambe, l'autre tendue ; balance ; none ; ; x=Reach the free foot slowly forward, to the side and back. ~ Allongez lentement le pied libre devant, sur le côté et derrière.
+walking-knee-hugs ; Marche genou à la poitrine ; kneehug ; none ;
+standing-wall-shoulder-opening-stretch ; Étirement de la poitrine au mur ; wallshoulder ; none ; wall ; a=Étirement des pectoraux
+spiderman-stretch ; Étirement en grande fente au sol ; lungestretch ; none ; ; a=Spiderman
+worlds-greatest-stretch ; Grande fente avec ouverture du bras ; lungestretch ; none ; ; x=Turn your chest and reach one arm to the ceiling. ~ Tournez la poitrine et tendez un bras vers le plafond. ; a=World's greatest stretch
+seated-ankle-circles ; Cercles de chevilles assis ; seatmob ; none ; chair ; x=Lift one foot and draw slow circles with your toes, in both directions. ~ Levez un pied et tracez lentement des cercles avec les orteils, dans les deux sens.
+seated-chin-tuck-neck-retraction ; Rentrée du menton assis ; seatmob ; none ; chair ; x=Slide your head straight back, as if to make a double chin, then relax. ~ Reculez la tête bien droite, comme pour faire un double menton, puis relâchez. ; a=Chin tuck
+seated-lateral-neck-flexion-hold ; Étirement du côté du cou assis ; seatstretch ; none ; chair ; x=Tilt your head to one side, ear towards your shoulder. ~ Penchez la tête sur un côté, oreille vers l'épaule.
+seated-pelvic-tilt-anterior-posterior ; Bascule du bassin assis ; seatmob ; none ; chair ; x=Roll your pelvis slowly forward, then back. ~ Basculez lentement le bassin vers l'avant, puis vers l'arrière.
+seated-shoulder-rolls-scapular-retraction ; Roulements d'épaules assis ; seatmob ; none ; chair ; x=Lift your shoulders, roll them back and squeeze your shoulder blades together. ~ Montez les épaules, roulez-les vers l'arrière et serrez les omoplates.
+seated-thoracic-extension-chest-opener ; Ouverture de la poitrine assis ; seatmob ; none ; chair ; x=Put your hands behind your head and lift your chest towards the ceiling. ~ Placez les mains derrière la tête et levez la poitrine vers le plafond.
+seated-wrist-extensor-stretch ; Étirement du dessus de l'avant-bras ; seatstretch ; none ; chair ; x=Stretch one arm forward, palm down, and pull the hand gently towards you with the other. ~ Tendez un bras devant, paume vers le bas, et ramenez doucement la main vers vous avec l'autre.
+seated-wrist-flexor-stretch ; Étirement du dessous de l'avant-bras ; seatstretch ; none ; chair ; x=Stretch one arm forward, palm up, and pull the fingers gently back with the other hand. ~ Tendez un bras devant, paume vers le haut, et ramenez doucement les doigts avec l'autre main.
+seated-hip-rotation-range-test ; Test de rotation de hanche assis ; test ; none ; chair
+neck-curl ; Flexion du cou sur banc ; neck ; none ; bench ; x=Lie on your back. ~ Mettez-vous sur le dos. ; k=Bring your chin towards your chest and return. ~ Amenez le menton vers la poitrine et revenez.
+neck-extension ; Extension du cou sur banc ; neck ; none ; incline ; x=Lie on your stomach. ~ Mettez-vous sur le ventre. ; k=Lift your head until your neck is straight, no further. ~ Relevez la tête jusqu'à avoir la nuque droite, pas plus.
+heel-and-toe-walks ; Marche sur les talons et sur les pointes ; heeltoe ; none ;
+treadmill-run ; Course sur tapis roulant ; run ; none ; treadmill ; x=Use the safety clip and start slowly. ~ Attachez la clé de sécurité et commencez lentement.
+incline-treadmill-walk ; Marche en pente sur tapis roulant ; walk ; none ; treadmill ; x=Raise the slope and do not hang on the bars. ~ Augmentez la pente sans vous tenir aux barres.
+long-run ; Course longue ; run ; none ; ; x=Keep an easy pace for a long time: you can talk in full sentences. ~ Gardez longtemps une allure facile : vous pouvez faire des phrases entières. ; a=Footing long, Jogging
+tempo-run ; Course au seuil ; run ; none ; ; x=Run at a steady, fairly hard pace: only short sentences are possible. ~ Courez à une allure régulière et soutenue : phrases courtes seulement. ; a=Tempo run, Allure soutenue
+running-intervals ; Course fractionnée ; run ; none ; ; x=Alternate fast and very easy periods. ~ Alternez périodes rapides et périodes très faciles. ; a=Fractionné, Intervalles
+running-cooldown ; Retour au calme en trottinant ; run ; none ; ; x=Slow down little by little for 5 to 10 minutes. ~ Ralentissez peu à peu pendant 5 à 10 minutes.
+hill-climb-repeats ; Répétitions en côte ; run ; none ; ; x=Run up a slope, walk back down and repeat. ~ Montez une côte en courant, redescendez en marchant et recommencez. ; a=Côtes
+trail-run ; Course en nature ; run ; none ; ; x=Look a few metres ahead and shorten your steps on uneven ground. ~ Regardez quelques mètres devant et raccourcissez vos pas sur terrain irrégulier. ; a=Trail
+high-knees-running ; Montées de genoux ; run ; none ; ; x=Lift your knees to hip height, on the spot or moving slowly. ~ Montez les genoux à hauteur de hanche, sur place ou en avançant peu. ; a=Montée de genoux
+bounds ; Foulées bondissantes ; bound ; none ;
+hiking ; Randonnée ; walk ; none ; poles ; x=Plant each pole with the opposite foot. ~ Plantez chaque bâton avec le pied opposé. ; a=Marche nordique, Marche en montagne
+single-leg-bound ; Bonds sur une jambe ; bound ; none ; ; x=Take off and land on the same leg. ~ Partez et atterrissez sur la même jambe.
+lunge-sprint ; Départ de sprint en fente ; lunge ; none ; ; x=Swing your arms as in a sprint and change legs quickly. ~ Balancez les bras comme en sprint et changez vite de jambe.
+indoor-cycling-spin-bike ; Vélo d'intérieur ; bike ; none ; bike ; L=b ; a=Spinning, RPM
+steady-state-ride ; Vélo à allure régulière ; bike ; none ; bike ; x=Keep an even pace at which you can talk. ~ Gardez une allure régulière où vous pouvez parler.
+cycling-warmup ; Échauffement à vélo ; bike ; none ; bike ; x=Pedal easily for 5 to 10 minutes and add resistance little by little. ~ Pédalez facilement 5 à 10 minutes et augmentez peu à peu la résistance.
+cycling-cooldown ; Retour au calme à vélo ; bike ; none ; bike ; x=Pedal very easily for 5 to 10 minutes. ~ Pédalez très facilement pendant 5 à 10 minutes.
+cycling-intervals ; Vélo fractionné ; bike ; none ; bike ; x=Alternate hard and easy periods. ~ Alternez périodes dures et faciles. ; a=Fractionné vélo
+cycling-sprint ; Sprint à vélo ; bike ; none ; bike ; x=Give all you have for 10 to 20 seconds, then recover fully. ~ Donnez tout pendant 10 à 20 secondes, puis récupérez complètement.
+air-bike ; Vélo à air ; bike ; none ; bike ; x=Push and pull the handles with your arms. ~ Poussez et tirez les poignées avec les bras. ; a=Air bike
+elliptical ; Vélo elliptique ; gait ; none ; elliptical
+arc-trainer ; Arc trainer ; gait ; none ; elliptical
+stair-climber ; Escalier mécanique ; gait ; none ; stairs ; x=Place your whole foot on each step. ~ Posez tout le pied sur chaque marche. ; a=Stairmaster
+vertical-climber ; Grimpeur vertical ; gait ; none ; machine ; x=Move the opposite arm and leg together. ~ Bougez ensemble le bras et la jambe opposés.
+steady-state-rowing-machine ; Rameur à allure régulière ; rowerg ; none ; rower ; L=b ; a=Rameur, Ergomètre
+rowing-intervals ; Rameur fractionné ; rowerg ; none ; rower ; x=Alternate hard and easy periods. ~ Alternez périodes dures et faciles.
+rowing-sprint ; Sprint au rameur ; rowerg ; none ; rower ; x=Short, very hard pieces with full recovery; keep the same technique. ~ Efforts courts et très durs, récupération complète, même technique.
+ski-ergometer ; Ergomètre de ski ; skierg ; none ; skierg
+battle-ropes ; Cordes ondulatoires ; ropes ; none ; ropes ; a=Battle rope
+sled-push-pull ; Poussée de traîneau ; sled ; none ; sled ; L=i ; x=Place your hands on the posts, arms almost straight, and push. ~ Placez les mains sur les montants, bras presque tendus, et poussez.
+sled-pull ; Tirage de traîneau ; sled ; none ; sled ; L=i ; x=Hold the straps, lean back a little and walk backwards. ~ Tenez les sangles, penchez-vous légèrement en arrière et reculez.
+shadow-boxing ; Boxe dans le vide ; boxing ; none ; ; a=Shadow boxing
+freestyle-swim ; Crawl ; swim ; none ; pool ; k=Turn your body from side to side and breathe to the side. ~ Tournez le corps d'un côté à l'autre et respirez sur le côté. ; a=Nage libre, Front crawl
+swim-sprint-intervals ; Crawl en sprint fractionné ; swim ; none ; pool ; k=Swim short lengths fast, then rest until you breathe calmly. ~ Nagez vite sur de courtes distances, puis récupérez jusqu'à une respiration calme.
+swim-pull-drill ; Crawl, bras seuls ; swim ; none ; pool ; x=Hold a float between your thighs. ~ Serrez un flotteur entre les cuisses. ; k=Pull the water back with your hand and forearm. ~ Tirez l'eau vers l'arrière avec la main et l'avant-bras. ; a=Pull buoy
+swim-kick-drill ; Battements de jambes avec planche ; swim ; none ; pool ; x=Hold a board with straight arms. ~ Tenez une planche, bras tendus. ; k=Kick from the hips with loose ankles. ~ Battez des jambes à partir des hanches, chevilles souples.
+backstroke-swim ; Dos crawlé ; swim ; none ; pool ; pos=supine ; steps=backstroke
+breaststroke-swim ; Brasse ; swim ; none ; pool ; k=Pull, breathe, kick like a frog, then glide. ~ Tirez, respirez, poussez les jambes en grenouille, puis glissez.
+butterfly-swim ; Papillon ; swim ; none ; pool ; k=Move like a wave and bring both arms forward together. ~ Ondulez et ramenez les deux bras ensemble vers l'avant.

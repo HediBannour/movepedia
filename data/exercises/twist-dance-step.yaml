@@ -1,0 +1,57 @@
+id: mv-1386
+slug: twist-dance-step
+name: {en: Twist Dance Step, fr: Twist (danse)}
+aliases:
+  en: [The Twist, Twisting]
+  fr: [Twist]
+pattern: rotation
+position: standing
+level: beginner
+goals: [coordination, warmup, conditioning]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand on the balls of your feet with your knees bent.
+    - Turn your hips and heels to one side.
+    - Swing your arms the other way, as if you were drying your back with a towel.
+    - Twist from side to side, your knees and feet turning together.
+  fr:
+    - Debout sur l'avant des pieds, genoux pliés.
+    - Tournez le bassin et les talons d'un côté.
+    - Balancez les bras de l'autre, comme pour vous sécher le dos avec une serviette.
+    - Tournez d'un côté à l'autre, genoux et pieds ensemble.
+breathing: rhythm
+cautions: [knee]
+mistakes:
+  - {id: heel-stays-low, form: heels}
+  - {id: shoulders-move-with-the-hips, form: block}
+  - {id: knees-stay-locked, form: stiff}
+easier: []
+harder: []
+animation:
+  file: twist-dance-step
+  seconds: 1.3
+  angles:
+    hip: [30, 45]
+    hip_side: [0, 30]
+    shoulder: [15, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

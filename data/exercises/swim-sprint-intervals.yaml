@@ -1,0 +1,62 @@
+id: mv-0675
+slug: swim-sprint-intervals
+name: {en: Swim Sprint Intervals, fr: Crawl en sprint fractionné}
+aliases:
+  en: [Freestyle Sprint Intervals, Swim Sprints, Sprint Swim Intervals]
+  fr: []
+pattern: swim
+position: prone
+level: advanced
+goals: [conditioning, endurance]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: lats, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie flat in the water, body long, hips near the surface.
+    - Swim a short length fast, with quick, regular strokes.
+    - Breathe out in the water and turn your head just enough to breathe in.
+    - Rest until you breathe calmly, then swim the next one.
+  fr:
+    - Allongez-vous dans l'eau, corps long, bassin près de la surface.
+    - Nagez vite sur une courte distance, avec des mouvements rapides et réguliers.
+    - Soufflez dans l'eau et tournez la tête juste assez pour inspirer.
+    - Récupérez jusqu'à respirer calmement, puis repartez.
+breathing: swim
+cautions: [water]
+mistakes:
+  - {id: head-lifts-out-of-the-water, form: head}
+  - {id: legs-sink, form: sink}
+easier: [freestyle-swim]
+harder: []
+animation:
+  file: swim-sprint-intervals
+  seconds: 1.3
+  angles:
+    knee: [5, 25]
+    hip: [-15, 15]
+    shoulder: [15, 175]
+    elbow: [10, 80]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

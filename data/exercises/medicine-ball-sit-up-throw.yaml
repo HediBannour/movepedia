@@ -1,0 +1,58 @@
+id: mv-1062
+slug: medicine-ball-sit-up-throw
+name: {en: Medicine Ball Sit-Up Throw, fr: Redressement et lancer de ballon}
+aliases:
+  en: [Sit-Up and Throw]
+  fr: [Abdominaux avec lancer]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [medicine_ball, wall]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit facing a wall with your knees bent, the ball above your head.
+    - Lie back slowly.
+    - Sit up fast and throw the ball at the wall.
+    - Catch it and go back down with it.
+  fr:
+    - Asseyez-vous face à un mur, genoux pliés, ballon au-dessus de la tête.
+    - Allongez-vous lentement.
+    - Redressez-vous vite et lancez le ballon contre le mur.
+    - Rattrapez-le et redescendez avec lui.
+breathing: sharp
+cautions: [spine]
+mistakes:
+  - {id: feet-lift-off-the-floor, form: pull}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: medicine-ball-sit-up-throw
+  seconds: 3.4
+  angles:
+    hip: [60, 150]
+    shoulder: [90, 145]
+    elbow: [35, 70]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

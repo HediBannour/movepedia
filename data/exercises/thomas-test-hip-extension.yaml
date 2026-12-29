@@ -1,0 +1,56 @@
+id: mv-0609
+slug: thomas-test-hip-extension
+name: {en: Thomas Test Hip Extension, fr: Test de Thomas}
+aliases:
+  en: [Modified Thomas Test, Bench Hip Flexor Length Test]
+  fr: []
+pattern: mobility
+position: supine
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [bench]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your hips at the end of a firm table and hold one knee against your chest.
+    - Keep your lower back flat on the table.
+    - Let the other leg hang over the edge, completely relaxed.
+    - The professional who is with you looks at how low the thigh comes and how far the knee bends.
+    - Change sides. Do not do this test alone.
+  fr:
+    - Allongez-vous sur le dos, hanches au bord d'une table solide, et tenez un genou contre la poitrine.
+    - Gardez le bas du dos à plat sur la table.
+    - Laissez pendre l'autre jambe au-delà du bord, complètement relâchée.
+    - Le professionnel qui vous accompagne regarde jusqu'où descend la cuisse et de combien se plie le genou.
+    - Changez de côté. Ne faites pas ce test seul.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: leg-does-not-reach-down, form: half}
+easier: []
+harder: []
+animation:
+  file: thomas-test-hip-extension
+  seconds: 6
+  angles:
+    hip: [-15, 5]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: [test]
+audience: []
+reviews: []
+translations: {fr: machine}

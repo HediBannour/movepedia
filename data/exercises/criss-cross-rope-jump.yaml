@@ -1,0 +1,60 @@
+id: mv-1072
+slug: criss-cross-rope-jump
+name: {en: Criss-Cross Rope Jump, fr: Corde à sauter bras croisés}
+aliases:
+  en: [Crossover Jump Rope]
+  fr: [Croisé à la corde]
+pattern: jump
+position: standing
+level: intermediate
+goals: [coordination, conditioning]
+practices: []
+equipment: [jump_rope]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Skip normally to find your rhythm.
+    - As the rope passes overhead, cross your arms low in front of you.
+    - Jump through the loop.
+    - Open your arms for the next jump.
+  fr:
+    - Sautez normalement pour trouver le rythme.
+    - Quand la corde passe au-dessus de la tête, croisez les bras bas devant vous.
+    - Sautez dans la boucle.
+    - Rouvrez les bras au saut suivant.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: hands-cross-too-high, form: high}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: torso-leans-forward, form: lean}
+easier: [boxer-step, jump-rope-side-swing]
+harder: [double-under]
+animation:
+  file: criss-cross-rope-jump
+  seconds: 1.5
+  angles:
+    knee: [5, 40]
+    hip: [-5, 15]
+    ankle: [-20, 15]
+    shoulder: [20, 80]
+    elbow: [5, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

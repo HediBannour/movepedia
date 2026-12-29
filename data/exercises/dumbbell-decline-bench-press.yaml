@@ -1,0 +1,56 @@
+id: mv-0204
+slug: dumbbell-decline-bench-press
+name: {en: Dumbbell Decline Bench Press, fr: Développé décliné avec haltères}
+aliases:
+  en: [DB Decline Bench Press, Decline Dumbbell Press, Decline DB Bench Press, Decline Dumbbell Chest Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell, decline_bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock your legs and lie on the declined bench with your shoulder blades pulled together. Hold a dumbbell in each hand above your shoulders, palms facing your feet.
+    - Bend your elbows and lower the weights slowly beside your chest.
+    - Keep your wrists straight above your elbows.
+    - Push the weights up until your arms are straight.
+  fr:
+    - Calez les jambes et allongez-vous sur le banc décliné, omoplates serrées. Tenez un haltère dans chaque main au-dessus des épaules, paumes vers les pieds.
+    - Pliez les coudes et descendez lentement les charges de chaque côté de la poitrine.
+    - Gardez les poignets droits, au-dessus des coudes.
+    - Poussez les charges jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: []
+harder: []
+animation:
+  file: dumbbell-decline-bench-press
+  seconds: 3.4
+  angles:
+    shoulder: [55, 85]
+    elbow: [25, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

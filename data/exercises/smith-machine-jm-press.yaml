@@ -1,0 +1,54 @@
+id: mv-1951
+slug: smith-machine-jm-press
+name: {en: Smith Machine JM Press, fr: JM press à la barre guidée}
+aliases:
+  en: [Smith JM Press]
+  fr: []
+pattern: elbow_extension
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [smith_machine, bench]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench under the guided bar, hold it above your chest with your hands shoulder-width apart and unlock it.
+    - Bend your elbows and lower the bar towards your throat, elbows pointing forward.
+    - Stop when your forearms meet your upper arms.
+    - Straighten your arms and bring the bar back above your chest.
+  fr:
+    - Allongez-vous sur le banc sous la barre guidée, tenez-la au-dessus de la poitrine, mains à largeur d'épaules, et déverrouillez-la.
+    - Pliez les coudes et descendez la barre vers la gorge, coudes vers l'avant.
+    - Arrêtez-vous quand l'avant-bras rejoint le bras.
+    - Tendez les bras et ramenez la barre au-dessus de la poitrine.
+breathing: lower
+cautions: [bench, machine]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-elbows, form: half}
+easier: []
+harder: [jm-press]
+animation:
+  file: smith-machine-jm-press
+  seconds: 3.6
+  angles:
+    shoulder: [20, 90]
+    elbow: [25, 150]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

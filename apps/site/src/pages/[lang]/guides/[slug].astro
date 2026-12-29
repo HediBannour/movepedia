@@ -1,0 +1,82 @@
+---
+import type { Language } from '@movepedia/data'
+import { entry } from '@movepedia/data'
+import { reviewIn } from '@movepedia/data/schema'
+import { Plate } from '@/components/Plate'
+import Proof from '@/components/Proof.astro'
+import { guides } from '@/i18n/guides'
+import { ui } from '@/i18n/ui'
+import Page from '@/layouts/Page.astro'
+import { bySlug, languages, library, plate, say, spoken } from '@/lib/library'
+
+export const getStaticPaths = () => languages.flatMap((lang) => library.guides.map((g) => ({ params: { lang, slug: g.slug } })))
+const language = Astro.params.lang as Language
+const g = library.guides.find((x) => x.slug === Astro.params.slug)!
+const t = guides[language]
+const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+const title = say(g.title, language)
+const reviewed = !!reviewIn(g.reviews, language)
+const at = library.guides.indexOf(g)
+const also = [1, 2, 3].map((n) => library.guides[(at + n) % library.guides.length])
+const data = { '@context': 'https://schema.org', '@type': 'Article', headline: title, description: say(g.short, language), inLanguage: language, license: 'https://creativecommons.org/licenses/by/4.0/', author: { '@type': 'Organization', name: 'Movepedia contributors' }, citation: [...new Set(g.parts.flatMap((p) => p.text.flatMap((x) => (x.by ?? []).map((c) => c.ref))))].map((id) => library.references.find((r) => r.id === id)!).map((r) => ({ '@type': 'ScholarlyArticle', name: r.title, url: r.url ?? `https://doi.org/${r.doi}`, datePublished: String(r.year) })) }
+---
+
+<Page language={language} title={title} description={say(g.short, language)} path={`/guides/${g.slug}/`} section="guides" index={reviewed} data={data}>
+  <article class="wrap page">
+    <p><a href={`${base}/${language}/guides/`}>{t.title}</a></p>
+    <h1>{title}</h1>
+    <p class="short">{say(g.short, language)}</p>
+    {!reviewed && <p class="soft small">{t.unreviewed}</p>}
+    <p class="note" role="status" hidden data-about={`guides/${g.slug}`}>{ui[language].exercise.alert}</p>
+    <div class="columns">
+      <div class="text">
+        {
+          g.parts.map((p) => (
+            <section>
+              <h2>{say(p.title, language)}</h2>
+              {p.text.map((x) => <div class="said"><p>{say(x, language)}</p>{x.by && <Proof language={language} by={x.by} />}</div>)}
+            </section>
+          ))
+        }
+      </div>
+      <aside>
+        <h2>{t.practice}</h2>
+        <ul>{g.practice.map((x) => <li>{say(x, language)}</li>)}</ul>
+        <p class="soft small">{t.practiceText}</p>
+      </aside>
+    </div>
+    <p class="note read">{t.care}</p>
+    {g.exercises.length > 0 && (
+      <section class="more">
+        <h2>{t.exercises}</h2>
+        <Plate items={g.exercises.map((s) => bySlug.get(s)!).filter((e) => spoken(e).includes(language)).map((e) => entry(e, language))} {...plate(language)} />
+      </section>
+    )}
+    <nav class="also" aria-label={t.next}>
+      <h2>{t.next}</h2>
+      <ul class="row">
+        {also.map((o) => <li><a href={`${base}/${language}/guides/${o.slug}/`}>{say(o.title, language)}</a></li>)}
+        <li><a href={`${base}/${language}/feedback/?about=guides/${g.slug}`}>{ui[language].exercise.report}</a></li>
+      </ul>
+    </nav>
+  </article>
+</Page>
+<style>
+  .page { padding-block: var(--s5) var(--s6); }
+  h1 { margin-block: var(--s2) var(--s3); }
+  .short { font-size: clamp(1.2rem, 1.1rem + 0.5vw, 1.45rem); line-height: 1.45; max-width: 46rem; border-inline-start: 6px solid var(--tape); padding-inline-start: var(--s4); margin-bottom: var(--s3); }
+  .columns { display: grid; grid-template-columns: minmax(0, 40rem) minmax(16rem, 24rem); gap: var(--s6) clamp(2rem, 6vw, 6rem); margin-block: var(--s6); align-items: start; }
+  section + section { margin-top: var(--s6); }
+  .text h2, aside h2, .more h2, .also h2 { font-size: 1.5rem; margin-bottom: var(--s3); }
+  .said + .said { margin-top: var(--s4); }
+  aside { background: var(--stage-low); padding: var(--s5); }
+  aside li + li { margin-top: var(--s3); }
+  aside li { padding-inline-start: 1.1rem; position: relative; }
+  aside li::before { content: ''; position: absolute; inset-inline-start: 0; top: 0.72em; width: 0.6rem; height: 3px; background: var(--ink); }
+  aside .small { margin-top: var(--s4); }
+  .more, .also { margin-top: var(--s6); }
+  .more :global(.plate) { grid-template-columns: repeat(auto-fit, minmax(min(9.5rem, 44%), 1fr)); }
+  .also li a { display: inline-flex; min-height: var(--tap); align-items: center; }
+  .also ul { gap: 0 var(--s5); }
+  @media (max-width: 60rem) { .columns { grid-template-columns: minmax(0, 1fr); } }
+</style>

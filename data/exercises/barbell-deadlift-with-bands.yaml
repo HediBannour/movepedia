@@ -1,0 +1,61 @@
+id: mv-1758
+slug: barbell-deadlift-with-bands
+name: {en: Barbell Deadlift with Bands, fr: Soulevé de terre à la barre avec élastiques}
+aliases:
+  en: [Banded Deadlift, Deadlift Against Bands]
+  fr: [Deadlift avec élastiques]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, power]
+practices: []
+equipment: [barbell, band]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with the middle of your feet under the bar, feet hip-width apart. Bands run from the floor over both ends of the bar and pull harder as you rise.
+    - Bend your hips and knees and grip the bar with straight arms, back flat.
+    - Tighten your trunk and push the floor away; the bar stays close to your legs.
+    - Stand tall, then lower the bar the same way.
+  fr:
+    - Placez le milieu des pieds sous la barre, pieds à largeur de hanches. Des élastiques relient le sol aux deux bouts de la barre et tirent plus fort en montant.
+    - Fléchissez hanches et genoux et saisissez la barre bras tendus, dos plat.
+    - Gainez-vous et poussez dans le sol ; la barre reste près des jambes.
+    - Tenez-vous droit, puis reposez la barre de la même façon.
+breathing: brace
+cautions: [heavy, back, band]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-start-too-low, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: []
+animation:
+  file: barbell-deadlift-with-bands
+  seconds: 4.2
+  angles:
+    knee: [5, 90]
+    hip: [5, 140]
+    ankle: [-5, 20]
+    shoulder: [20, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

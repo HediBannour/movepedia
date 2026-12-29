@@ -1,0 +1,55 @@
+id: mv-1905
+slug: incline-dumbbell-y-raise
+name: {en: Incline Dumbbell Y Raise, fr: "Élévation en Y sur banc incliné, haltères"}
+aliases:
+  en: [Chest-Supported Y Raise, Incline Y Raise, Prone Incline Y Raise]
+  fr: []
+pattern: rear_delt
+position: prone
+level: intermediate
+goals: [strength, posture]
+practices: []
+equipment: [dumbbell, incline_bench]
+muscles:
+  - {id: traps, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie face down on an inclined bench, a light dumbbell in each hand, arms hanging.
+    - Lift your straight arms forward and out, like a Y, thumbs up.
+    - Hold for a moment, shoulders away from your ears.
+    - Lower slowly and keep your neck long.
+  fr:
+    - À plat ventre sur un banc incliné, un haltère léger dans chaque main, bras pendants.
+    - Levez les bras tendus vers l'avant et l'extérieur, en Y, pouces vers le haut.
+    - Marquez un temps, épaules loin des oreilles.
+    - Redescendez lentement, nuque longue.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: body-swings-to-help, form: swing}
+  - {id: arms-stop-too-early, form: half}
+easier: []
+harder: []
+animation:
+  file: incline-dumbbell-y-raise
+  seconds: 3.2
+  angles:
+    shoulder: [95, 155]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

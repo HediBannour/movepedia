@@ -1,0 +1,58 @@
+id: mv-1037
+slug: ring-row
+name: {en: Ring Row, fr: Tirage aux anneaux}
+aliases:
+  en: [Gymnastic Ring Row]
+  fr: [Tirage incliné aux anneaux]
+pattern: horizontal_pull
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: [calisthenics]
+equipment: [rings]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the rings and lean back with straight arms.
+    - Keep your body in one line.
+    - Pull your chest to the rings, elbows close.
+    - Lower slowly; walk your feet forward to make it harder.
+  fr:
+    - Tenez les anneaux et penchez-vous en arrière, bras tendus.
+    - Gardez le corps en une seule ligne.
+    - Tirez la poitrine vers les anneaux, coudes serrés.
+    - Redescendez lentement ; avancez les pieds pour plus de difficulté.
+breathing: lift
+cautions: [anchor]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: elbows-stop-too-early, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: [pull-ups]
+animation:
+  file: ring-row
+  seconds: 3.2
+  angles:
+    ankle: [-15, 0]
+    shoulder: [30, 95]
+    elbow: [20, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-0735
+slug: pilates-roll-up
+name: {en: Pilates Roll-Up, fr: Enroulement du dos (Pilates)}
+aliases:
+  en: [Roll-Up]
+  fr: [Roll-up]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength, mobility]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your legs straight and your arms above your head.
+    - Bring your arms forward and peel your back off the mat, one part at a time.
+    - Reach over your legs with a round back.
+    - Roll down just as slowly.
+  fr:
+    - Sur le dos, jambes tendues, bras au-dessus de la tête.
+    - Amenez les bras devant et décollez le dos du tapis, petit à petit.
+    - Allez vers les pieds, dos rond.
+    - Redescendez aussi lentement.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: using-momentum, form: swing}
+  - {id: back-stays-flat, form: flat}
+  - {id: rushing-the-reps, form: tempo}
+easier: [pilates-spine-stretch-forward, pilates-half-roll-back]
+harder: [pilates-neck-pull, pilates-teaser]
+animation:
+  file: pilates-roll-up
+  seconds: 6.4
+  angles:
+    hip: [0, 125]
+    shoulder: [95, 170]
+    spine: [0, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,61 @@
+id: mv-1750
+slug: band-overhead-squat
+name: {en: Band Overhead Squat, fr: "Squat, élastique au-dessus de la tête"}
+aliases:
+  en: [Banded Overhead Squat, Overhead Squat with Band]
+  fr: [Overhead squat avec élastique]
+pattern: squat
+position: standing
+level: intermediate
+goals: [mobility, strength, warmup]
+practices: [weightlifting]
+equipment: [band]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a band above your head with a wide grip, arms straight, and pull it apart.
+    - Turn your toes out a little and keep the band tight.
+    - Squat down with your hands above the middle of your feet.
+    - Stand up without letting your arms come forward.
+  fr:
+    - Tenez un élastique au-dessus de la tête, prise large et bras tendus, et étirez-le.
+    - Tournez un peu les orteils vers l'extérieur et gardez l'élastique tendu.
+    - Descendez en squat, les mains au-dessus du milieu des pieds.
+    - Remontez sans laisser les bras partir en avant.
+breathing: lower
+cautions: [band, squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: fall}
+  - {id: heels-come-off-the-floor, form: heels}
+easier: []
+harder: [barbell-overhead-squat]
+animation:
+  file: band-overhead-squat
+  seconds: 5.5
+  angles:
+    knee: [5, 125]
+    hip: [-5, 95]
+    hip_side: [5, 20]
+    ankle: [10, 55]
+    shoulder: [130, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

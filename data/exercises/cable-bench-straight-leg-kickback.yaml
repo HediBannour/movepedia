@@ -1,0 +1,55 @@
+id: mv-0166
+slug: cable-bench-straight-leg-kickback
+name: {en: Cable Bench Straight-Leg Kickback, fr: "Extension de hanche à la poulie, sur banc"}
+aliases:
+  en: [Bench Cable Kickback, Straight-Leg Cable Kickback, Kneeling Bench Cable Kickback]
+  fr: []
+pattern: hinge
+position: quadruped
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable, bench]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Attach the low pulley to one ankle and get on your hands and knees on a bench. Keep the working leg straight.
+    - Tighten your belly.
+    - Push one leg back and up from the hip until the thigh is level with your trunk.
+    - Lower slowly without arching your back. Change sides.
+  fr:
+    - Fixez la poulie basse à une cheville et placez-vous à quatre pattes sur un banc. Gardez tendue la jambe qui travaille.
+    - Serrez le ventre.
+    - Poussez une jambe vers l'arrière et le haut jusqu'à ce que la cuisse soit dans l'axe du buste.
+    - Redescendez lentement sans creuser le dos. Changez de côté.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: hips-roll-open, form: open}
+  - {id: leg-stops-halfway, form: half}
+easier: []
+harder: []
+animation:
+  file: cable-bench-straight-leg-kickback
+  seconds: 3
+  angles:
+    hip: [-10, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

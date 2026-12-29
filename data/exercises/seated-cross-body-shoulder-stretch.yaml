@@ -1,0 +1,51 @@
+id: mv-0769
+slug: seated-cross-body-shoulder-stretch
+name: {en: Seated Cross-Body Shoulder Stretch, fr: "Étirement de l'épaule, bras croisé, assis"}
+aliases:
+  en: [Seated Cross-Body Stretch]
+  fr: [Étirement de l'arrière de l'épaule assis]
+pattern: stretch
+position: seated
+level: beginner
+goals: [mobility]
+practices: [office]
+equipment: [chair]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit tall and bring one arm across your chest.
+    - Hold it above the elbow with the other hand.
+    - Draw it gently towards you.
+    - Keep your shoulder low and your chest facing forward. Change sides.
+  fr:
+    - Asseyez-vous bien droit et passez un bras devant la poitrine.
+    - Tenez-le au-dessus du coude avec l'autre main.
+    - Ramenez-le doucement vers vous.
+    - Gardez l'épaule basse et la poitrine face à l'avant. Changez de côté.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: torso-turns-as-well, form: rotate}
+easier: []
+harder: []
+animation:
+  file: seated-cross-body-shoulder-stretch
+  seconds: 5.6
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

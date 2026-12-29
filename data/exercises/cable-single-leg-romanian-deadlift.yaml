@@ -1,0 +1,61 @@
+id: mv-1775
+slug: cable-single-leg-romanian-deadlift
+name: {en: Cable Single-Leg Romanian Deadlift, fr: Soulevé de terre sur une jambe à la poulie}
+aliases:
+  en: [Single-Leg Cable RDL, One-Leg Cable Deadlift]
+  fr: []
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Face a low pulley and stand on one leg with the knee slightly bent. Hold the handle in the hand on the side of the free leg.
+    - Tip forward from the hip and let the free leg rise behind you.
+    - Keep your hips level and your back flat until you feel the thigh stretch.
+    - Push the hip forward and return to standing. Change sides.
+  fr:
+    - Face à une poulie basse, debout sur une jambe, genou légèrement plié. Tenez la poignée dans la main du côté de la jambe libre.
+    - Basculez vers l'avant à partir de la hanche et laissez la jambe libre monter derrière vous.
+    - Gardez le bassin horizontal et le dos plat jusqu'à l'étirement de la cuisse.
+    - Poussez la hanche vers l'avant et redressez-vous. Changez de côté.
+breathing: brace
+cautions: [back, balance]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: head-is-thrown-back, form: neck}
+easier: []
+harder: []
+animation:
+  file: cable-single-leg-romanian-deadlift
+  seconds: 4.4
+  angles:
+    knee: [5, 45]
+    hip: [0, 110]
+    shoulder: [20, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

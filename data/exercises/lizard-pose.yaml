@@ -1,0 +1,58 @@
+id: mv-1244
+slug: lizard-pose
+name: {en: Lizard Pose, fr: Posture du lézard}
+aliases:
+  en: [Utthan Pristhasana]
+  fr: [Utthan Pristhasana]
+pattern: stretch
+position: plank
+level: intermediate
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: adductors, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - From a low lunge, place both hands inside the front foot.
+    - Move the front foot a little wider.
+    - Lower your forearms to the floor or to a block.
+    - Keep the back leg long, or put the knee down. Change sides.
+  fr:
+    - Depuis une fente basse, posez les deux mains à l'intérieur du pied avant.
+    - Écartez un peu ce pied.
+    - Descendez les avant-bras au sol ou sur une brique.
+    - Gardez la jambe arrière longue, ou posez le genou. Changez de côté.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: knee-caves-in, form: knees}
+  - {id: hips-roll-open}
+  - {id: bouncing}
+easier: [low-lunge]
+harder: []
+animation:
+  file: lizard-pose
+  seconds: 6.4
+  angles:
+    knee: [80, 100]
+    shoulder: [55, 75]
+    elbow: [5, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

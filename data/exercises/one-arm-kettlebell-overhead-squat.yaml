@@ -1,0 +1,61 @@
+id: mv-1484
+slug: one-arm-kettlebell-overhead-squat
+name: {en: One-Arm Kettlebell Overhead Squat, fr: "Squat, kettlebell au-dessus de la tête"}
+aliases:
+  en: [Single-Arm Kettlebell Overhead Squat, One-Arm Overhead Squat]
+  fr: [Overhead squat à un bras]
+pattern: squat
+position: standing
+level: advanced
+goals: [strength, mobility, balance]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold a kettlebell above one shoulder with a straight arm and stretch the other arm out to the side, feet shoulder-width apart.
+    - Squat down slowly and keep the weight above the middle of your feet.
+    - Go only as low as you can with a straight arm and a flat back.
+    - Stand up and stay tight. Change arms after your set.
+  fr:
+    - Tenez un kettlebell au-dessus d'une épaule, bras tendu, et écartez l'autre bras sur le côté, pieds à largeur d'épaules.
+    - Descendez lentement en gardant la charge au-dessus du milieu des pieds.
+    - N'allez pas plus bas que ce que permettent un bras tendu et un dos plat.
+    - Remontez en gardant le corps gainé. Changez de bras après la série.
+breathing: lower
+cautions: [overhead, squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+easier: []
+harder: []
+animation:
+  file: one-arm-kettlebell-overhead-squat
+  seconds: 4.4
+  angles:
+    knee: [5, 120]
+    hip: [0, 100]
+    hip_side: [5, 20]
+    ankle: [5, 40]
+    shoulder: [150, 170]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

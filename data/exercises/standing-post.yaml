@@ -1,0 +1,59 @@
+id: mv-1348
+slug: standing-post
+name: {en: Standing Post, fr: Posture de l'arbre (qigong)}
+aliases:
+  en: [Zhan Zhuang, Standing Like a Tree, Tree Hugging Stance, Standing Meditation]
+  fr: [Zhan zhuang]
+pattern: balance
+position: standing
+level: beginner
+goals: [posture, recovery, endurance]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet shoulder-width apart and your knees slightly bent.
+    - Round your arms in front of your chest, as if you were holding a tree.
+    - Let your shoulders drop and your weight sink into both feet.
+    - Breathe calmly. Start with one or two minutes.
+  fr:
+    - Debout, pieds à largeur d'épaules, genoux légèrement pliés.
+    - Arrondissez les bras devant la poitrine, comme pour enlacer un arbre.
+    - Laissez descendre les épaules et le poids dans les deux pieds.
+    - Respirez calmement. Commencez par une ou deux minutes.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: leaning-back, form: back}
+  - {id: arms-sink, form: low}
+easier: []
+harder: []
+animation:
+  file: standing-post
+  seconds: 7
+  angles:
+    knee: [10, 55]
+    hip: [0, 25]
+    ankle: [10, 30]
+    shoulder: [10, 60]
+    elbow: [15, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

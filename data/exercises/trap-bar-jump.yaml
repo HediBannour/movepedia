@@ -1,0 +1,60 @@
+id: mv-1539
+slug: trap-bar-jump
+name: {en: Trap Bar Jump, fr: Saut avec barre hexagonale}
+aliases:
+  en: [Trap Bar Jumps, Hex Bar Jump, Trap Bar Jump Squat]
+  fr: [Saut à la trap bar]
+pattern: jump
+position: standing
+level: advanced
+goals: [power]
+practices: []
+equipment: [trap_bar]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand inside the bar and hold it by its handles, arms straight. Use a light load.
+    - Push your hips back and bend your knees, back flat.
+    - Jump up with straight arms; the bar moves with you.
+    - Land softly, reset, then jump again.
+  fr:
+    - Placez-vous au centre de la barre et saisissez les poignées, bras tendus. Prenez une charge légère.
+    - Reculez les hanches et pliez les genoux, dos plat.
+    - Sautez, bras tendus ; la barre suit le corps.
+    - Atterrissez en douceur, replacez-vous, puis recommencez.
+breathing: sharp
+cautions: [impact, heavy]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: trap-bar-jump
+  seconds: 1.9
+  angles:
+    knee: [5, 90]
+    hip: [0, 95]
+    ankle: [-25, 30]
+    shoulder: [15, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

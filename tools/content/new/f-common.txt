@@ -1,0 +1,216 @@
+@ab-wheel-rollout-on-the-knees|i kneeling trunk_stability strength,muscle ab_wheel,mat lift back common|Roue abdominale à genoux|Ab Rollout, Kneeling Ab Wheel, Ab Roller|Ab wheel, Rouleau abdominal
+Kneel and hold the wheel under your shoulders with straight arms. | Tighten your belly and buttocks. | Roll forward and let your hips follow, without arching your back. | Stop before your back gives way, then pull the wheel back.
+À genoux, tenez la roue sous les épaules, bras tendus. | Serrez le ventre et les fessiers. | Roulez vers l'avant en laissant suivre les hanches, sans creuser le dos. | Arrêtez-vous avant que le dos ne cède, puis ramenez la roue.
+@barbell-rollout|i kneeling trunk_stability strength,muscle barbell,mat lift back|Déroulé avec une barre, à genoux|Barbell Ab Rollout, Kneeling Barbell Rollout|Rollout à la barre
+Load a bar with round plates and kneel behind it, hands shoulder-width apart. | Tighten your belly and buttocks. | Roll the bar forward and let your hips follow, back straight. | Pull the bar back under your shoulders.
+Chargez une barre de disques ronds et placez-vous à genoux derrière, mains à largeur d'épaules. | Serrez le ventre et les fessiers. | Roulez la barre vers l'avant en laissant suivre les hanches, dos droit. | Ramenez la barre sous les épaules.
+@standing-ab-wheel-rollout|a standing trunk_stability strength ab_wheel lift back,hard|Roue abdominale debout|Standing Ab Rollout|Ab wheel debout
+Stand and place the wheel on the floor in front of your feet. | Tighten your belly and buttocks. | Roll forward slowly until your body is long and low. | Pull the wheel back towards your feet. Use a wall to limit the distance at first.
+Debout, posez la roue au sol devant les pieds. | Serrez le ventre et les fessiers. | Roulez lentement vers l'avant jusqu'à être allongé près du sol. | Ramenez la roue vers les pieds. Au début, limitez la distance avec un mur.
+@plank-jack|b plank trunk_stability conditioning,endurance mat rhythm wrist,impact time common|Planche avec écart des pieds|Plank Jacks, Plank Jumping Jack|Jumping jack en planche
+Start in a plank on your hands with your feet together. | Jump both feet out to the sides. | Jump them back together. | Keep your hips at the same height throughout.
+Partez en planche sur les mains, pieds joints. | Sautez pour écarter les deux pieds. | Sautez pour les rejoindre. | Gardez les hanches à la même hauteur tout du long.
+@plank-shoulder-taps|b plank trunk_stability strength,posture mat rhythm wrist common|Planche, mains aux épaules|Shoulder Taps, Plank Taps|Touches d'épaules en planche
+Start in a plank on your hands with your feet apart. | Lift one hand and touch the opposite shoulder. | Put it down and change hands. | Keep your hips still, as if carrying a glass of water.
+Partez en planche sur les mains, pieds écartés. | Décollez une main et touchez l'épaule opposée. | Reposez-la et changez de main. | Gardez le bassin immobile, comme s'il portait un verre d'eau.
+@plank-with-leg-raise|i plank trunk_stability strength,posture mat lift hold|Planche avec jambe levée|Plank Leg Lifts, Three-Point Plank|Planche sur trois appuis
+Start in a plank on your forearms. | Lift one straight leg to hip height. | Hold for a moment without turning your hips. | Lower it and change legs.
+Partez en planche sur les avant-bras. | Levez une jambe tendue à hauteur de hanche. | Tenez un instant sans tourner le bassin. | Reposez-la et changez de jambe.
+@plank-with-opposite-arm-and-leg|a plank trunk_stability strength,balance,posture mat lift hold,wrist|Planche, bras et jambe opposés levés|Two-Point Plank, Plank Bird Dog, Superman Plank|Planche sur deux appuis
+Start in a plank on your hands with your feet apart. | Lift one arm forward and the opposite leg. | Hold for a moment with your hips level. | Put them down softly and change sides.
+Partez en planche sur les mains, pieds écartés. | Levez un bras devant et la jambe opposée. | Tenez un instant, bassin horizontal. | Reposez en douceur et changez de côté.
+@plank-with-knee-to-elbow|i plank trunk_stability strength,conditioning mat lift wrist|Planche, genou au coude|Spiderman Plank, Plank Knee to Elbow|Planche spiderman
+Start in a plank on your hands. | Bring one knee out and up towards the elbow on the same side. | Return the foot and change sides. | Keep your hips low and your shoulders above your hands.
+Partez en planche sur les mains. | Amenez un genou par l'extérieur vers le coude du même côté. | Reposez le pied et changez de côté. | Gardez les hanches basses et les épaules au-dessus des mains.
+@long-lever-plank|i plank trunk_stability strength mat hold hold,back time|Planche, coudes avancés|Long Lever Posterior Tilt Plank, Extended Plank|Planche à long levier
+Start in a plank on your forearms. | Move your elbows forward, ahead of your shoulders. | Squeeze your buttocks and tuck your pelvis under. | Hold and breathe; stop when your back begins to arch.
+Partez en planche sur les avant-bras. | Avancez les coudes devant les épaules. | Serrez les fessiers et rentrez le bassin. | Tenez en respirant ; arrêtez quand le dos commence à se creuser.
+@plank-from-elbows-to-hands|i plank trunk_stability strength,endurance mat rhythm wrist common|Planche, des coudes aux mains|Up-Down Plank, Plank Up-Downs, Plank to Push-Up|Planche commando
+Start in a plank on your forearms with your feet apart. | Place one hand, then the other, and straighten your arms. | Go back down one forearm at a time. | Change the leading arm and keep your hips level.
+Partez en planche sur les avant-bras, pieds écartés. | Posez une main, puis l'autre, et tendez les bras. | Redescendez un avant-bras après l'autre. | Changez le bras qui commence et gardez le bassin horizontal.
+@walkout-from-standing|b standing trunk_stability warmup,strength,mobility mat rhythm wrist common|Marche des mains depuis la position debout|Inchworm, Walkout, Hand Walkout|La chenille, Inchworm
+Stand tall, then bend forward and put your hands on the floor. | Walk your hands forward to a plank. | Pause with your body straight. | Walk your hands back and stand up.
+Debout, penchez-vous et posez les mains au sol. | Avancez les mains jusqu'à la planche. | Marquez un temps, corps droit. | Ramenez les mains et relevez-vous.
+@dead-bug-heel-taps|b supine trunk_stability posture,strength mat lift back common|Insecte mort, talon au sol|Heel Taps, Toe Taps, Tabletop Taps|Dead bug talon au sol
+Lie on your back with your knees above your hips and your arms towards the ceiling. | Press your lower back gently into the mat. | Lower one heel to the floor, knee still bent. | Bring it back and change legs.
+Sur le dos, genoux au-dessus des hanches, bras vers le plafond. | Appuyez doucement le bas du dos dans le tapis. | Descendez un talon jusqu'au sol, genou toujours plié. | Ramenez-le et changez de jambe.
+@side-plank-with-rotation|i side lateral_trunk strength,mobility mat lift hold uni|Planche latérale avec rotation|Side Plank Reach-Through, Thread the Needle Side Plank|Planche latérale, bras sous le corps
+Start in a side plank on your forearm with the upper arm raised. | Turn your chest down and slide the arm under your body. | Keep your hips high. | Turn back and raise the arm again. Change sides.
+Partez en planche latérale sur l'avant-bras, bras du dessus levé. | Tournez la poitrine vers le sol et passez le bras sous le corps. | Gardez les hanches hautes. | Revenez et relevez le bras. Changez de côté.
+@side-plank-knee-to-elbow|a side lateral_trunk strength,balance mat lift hold uni|Planche latérale, genou au coude|Side Plank Crunch|Crunch en planche latérale
+Start in a side plank on your forearm, with the upper arm and leg stretched. | Bring your upper elbow and knee together. | Stretch them out again. | Keep your hips high. Change sides.
+Partez en planche latérale sur l'avant-bras, bras et jambe du dessus tendus. | Rapprochez le coude et le genou du dessus. | Tendez-les de nouveau. | Gardez les hanches hautes. Changez de côté.
+@lying-heel-touches|b supine lateral_trunk strength mat rhythm comfort common|Mains aux talons, sur le dos|Heel Touches, Alternate Heel Touchers, Penguin Crunch|Touches de talons
+Lie on your back with your knees bent and your feet flat. | Lift your head and shoulders a little. | Slide one hand towards the heel on the same side. | Change sides and keep your shoulders off the mat.
+Sur le dos, genoux pliés, pieds à plat. | Décollez un peu la tête et les épaules. | Glissez une main vers le talon du même côté. | Changez de côté en gardant les épaules décollées.
+@standing-knee-to-elbow|b standing lateral_trunk conditioning,balance,warmup none lift comfort common|Genou au coude, debout|Standing Bicycle Crunch, Standing Cross-Body Crunch|Crunch debout
+Stand tall with your hands beside your head. | Lift one knee and bring the opposite elbow towards it. | Return to standing tall. | Change sides without pulling on your head.
+Debout, mains de chaque côté de la tête. | Levez un genou et approchez le coude opposé. | Redressez-vous complètement. | Changez de côté sans tirer sur la tête.
+@oblique-crunch|b supine lateral_trunk strength mat lift neck common|Crunch oblique|Cross Crunch, Twisting Crunch|Crunch croisé
+Lie on your back with your knees bent and your hands beside your head. | Lift one shoulder and turn it towards the opposite knee. | Lower slowly. | Change sides and let your belly do the work, not your arms.
+Sur le dos, genoux pliés, mains de chaque côté de la tête. | Décollez une épaule en la tournant vers le genou opposé. | Redescendez lentement. | Changez de côté ; c'est le ventre qui travaille, pas les bras.
+@lying-windshield-wipers|a supine rotation strength mat lift back|Essuie-glaces au sol|Floor Windshield Wipers, Lying Leg Twists|Essuie-glaces, jambes tendues
+Lie on your back with your arms out to the sides and your legs towards the ceiling. | Lower both legs to one side with control. | Stop before the opposite shoulder lifts. | Bring them back up and go to the other side. Bend your knees to make it easier.
+Sur le dos, bras sur les côtés, jambes vers le plafond. | Descendez les deux jambes d'un côté en contrôlant. | Arrêtez-vous avant que l'épaule opposée ne se décolle. | Remontez et allez de l'autre côté. Pliez les genoux pour simplifier.
+@landmine-rotation|i standing rotation strength,power landmine lift back|Rotation avec une barre fixée au sol|Landmine 180, Landmine Twist, Barbell Landmine Rotation|Landmine twist
+Stand with your feet apart and hold the end of the bar in front of your face with both hands. | Turn your trunk and lower the bar to one hip. | Let your feet turn a little and keep your arms almost straight. | Bring it back up and go to the other side.
+Debout, pieds écartés, tenez le bout de la barre devant le visage à deux mains. | Tournez le buste et descendez la barre vers une hanche. | Laissez les pieds tourner un peu et gardez les bras presque tendus. | Remontez et allez de l'autre côté.
+@plate-twist|i seated rotation strength plate,mat lift back|Rotation assise avec un disque|Weighted Russian Twist, Plate Russian Twist|Russian twist avec disque
+Sit with your knees bent, lean back a little and hold a plate in front of you. | Lift your feet if you can. | Turn your chest and take the plate to one side. | Go to the other side without rushing.
+Assis, genoux pliés, buste un peu en arrière, tenez un disque devant vous. | Décollez les pieds si vous le pouvez. | Tournez la poitrine et amenez le disque d'un côté. | Passez de l'autre côté sans vous presser.
+@lying-flutter-kicks|b supine trunk_flexion strength,endurance mat rhythm back time common|Battements de jambes sur le dos|Flutter Kicks|Petits battements, Flutter kicks
+Lie on your back with your hands beside your hips. | Lift both legs a little and press your lower back down. | Kick up and down in small, quick movements. | Raise your legs higher if your back lifts.
+Sur le dos, mains à côté des hanches. | Décollez un peu les deux jambes et appuyez le bas du dos. | Faites de petits battements rapides. | Montez les jambes si le dos se décolle.
+@lying-scissor-kicks|b supine trunk_flexion strength,endurance mat rhythm back time common|Ciseaux de jambes sur le dos|Scissor Kicks, Criss-Cross Legs|Ciseaux
+Lie on your back with your hands beside your hips. | Lift both legs a little and press your lower back down. | Open your legs, then cross one over the other. | Change the upper leg each time.
+Sur le dos, mains à côté des hanches. | Décollez un peu les deux jambes et appuyez le bas du dos. | Écartez les jambes, puis croisez-les. | Changez la jambe du dessus à chaque fois.
+@lying-leg-circles|i supine trunk_flexion strength mat rhythm back|Cercles de jambes sur le dos|Leg Circles, Double Leg Circles|Cercles des deux jambes
+Lie on your back with your hands beside your hips and your legs raised. | Draw a circle with both legs together. | Keep your lower back on the mat. | Make the circle smaller if you need to, and change direction.
+Sur le dos, mains à côté des hanches, jambes levées. | Tracez un cercle avec les deux jambes jointes. | Gardez le bas du dos au sol. | Réduisez le cercle si besoin et changez de sens.
+@crunch-with-legs-up|b supine trunk_flexion strength,muscle mat lift comfort common|Crunch jambes levées|Vertical Leg Crunch, Toe Touch Crunch, Toe Touches|Crunch, mains vers les pieds
+Lie on your back with your legs towards the ceiling. | Stretch your arms towards your feet. | Lift your shoulders and reach for your toes. | Lower slowly and keep your legs still.
+Sur le dos, jambes vers le plafond. | Tendez les bras vers les pieds. | Décollez les épaules et allez vers les orteils. | Redescendez lentement, jambes immobiles.
+@frog-crunch|b supine trunk_flexion strength mat lift neck|Crunch en grenouille|Butterfly Crunch, Frog Sit-Up Crunch|Crunch papillon
+Lie on your back with the soles of your feet together and your knees open. | Put your hands beside your head. | Lift your shoulders by rounding your upper back. | Lower slowly without pulling on your head.
+Sur le dos, plantes des pieds jointes, genoux ouverts. | Placez les mains de chaque côté de la tête. | Décollez les épaules en arrondissant le haut du dos. | Redescendez lentement sans tirer sur la tête.
+@hip-lift-with-legs-up|i supine trunk_flexion strength mat lift back|Lever de bassin, jambes levées|Vertical Hip Lift, Leg Raise Hip Thrust, Reverse Crunch with Straight Legs|Relevé de bassin
+Lie on your back with your legs towards the ceiling and your hands beside your hips. | Push your feet up and lift your hips a few centimetres. | Pause without swinging your legs. | Lower slowly.
+Sur le dos, jambes vers le plafond, mains à côté des hanches. | Poussez les pieds vers le haut et décollez les fesses de quelques centimètres. | Marquez un temps sans balancer les jambes. | Redescendez lentement.
+@seated-knee-tucks-on-a-bench|b seated trunk_flexion strength,muscle bench lift back common|Genoux à la poitrine, assis sur un banc|Bench Knee Tucks, Seated Leg Tucks, Seated Knee Raise|Rentrés de genoux sur banc
+Sit across a bench and hold the edge behind you. | Lean back and stretch your legs just above the floor. | Bring your knees and chest together. | Stretch out again without touching the floor.
+Assis en travers d'un banc, tenez le bord derrière vous. | Penchez-vous en arrière et tendez les jambes juste au-dessus du sol. | Rapprochez les genoux et la poitrine. | Tendez de nouveau sans toucher le sol.
+@hanging-oblique-knee-raise|i hanging trunk_flexion strength,muscle pullup_bar lift hang|Relevé de genoux oblique, suspendu|Hanging Twisting Knee Raise|Relevé de genoux en rotation
+Hang from a bar with straight arms. | Raise your knees and turn them to one side. | Lower slowly without swinging. | Change sides.
+Suspendez-vous à une barre, bras tendus. | Montez les genoux en les tournant d'un côté. | Redescendez lentement sans vous balancer. | Changez de côté.
+@prone-swimmers|b prone trunk_extension posture,strength,mobility mat rhythm shoulder|Nageur sur le ventre|Swimmers, Prone Swimmer, Reverse Snow Angel|Le nageur
+Lie on your stomach with your arms stretched forward and your chest slightly raised. | Sweep both arms out and back, off the floor. | Bring your hands behind your lower back. | Return the same way, looking at the floor.
+Sur le ventre, bras tendus devant, poitrine à peine décollée. | Ramenez les deux bras par les côtés, sans toucher le sol. | Amenez les mains derrière le bas du dos. | Revenez par le même chemin, regard vers le sol.
+@bodyweight-curtsy-lunge|b standing lunge strength,muscle none lower knee,balance|Fente croisée sans charge|Curtsy Lunge|Fente révérence
+Stand with your feet hip-width apart. | Step one foot back and across behind the other. | Lower until your back knee is close to the floor, front knee above the foot. | Push up and change sides.
+Debout, pieds à largeur de hanches. | Reculez un pied en le croisant derrière l'autre. | Descendez jusqu'à approcher le genou arrière du sol, genou avant au-dessus du pied. | Remontez et changez de côté.
+@overhead-lunge|a standing lunge strength,balance barbell lower overhead,technique|Fente, barre au-dessus de la tête|Barbell Overhead Lunge|Fente overhead
+Hold a light barbell above your head with a wide grip and straight arms. | Step forward and lower until your back knee is close to the floor. | Keep the bar above the middle of your body. | Push back to standing and change legs.
+Tenez une barre légère au-dessus de la tête, prise large, bras tendus. | Avancez un pied et descendez jusqu'à approcher le genou arrière du sol. | Gardez la barre au-dessus du milieu du corps. | Repoussez pour revenir et changez de jambe.
+@front-rack-lunge|i standing lunge strength,muscle barbell,rack lower heavy|Fente, barre devant|Barbell Front Rack Lunge, Front Loaded Lunge|Fente avant front rack
+Rest the barbell on the front of your shoulders, elbows high. | Step forward and lower until your back knee is close to the floor. | Keep your chest up. | Push back to standing and change legs.
+Posez la barre sur l'avant des épaules, coudes hauts. | Avancez un pied et descendez jusqu'à approcher le genou arrière du sol. | Gardez la poitrine haute. | Repoussez pour revenir et changez de jambe.
+@lunge-pulses|b standing lunge endurance,muscle none rhythm knee uni common|Petites fentes en bas|Pulse Lunge, Split Squat Pulses|Fentes pulsées
+Take a long step and lower into a lunge. | Rise only a few centimetres. | Go down again and keep pulsing. | Keep your front foot flat and your trunk upright. Change legs.
+Faites un grand pas et descendez en fente. | Remontez de quelques centimètres seulement. | Redescendez et continuez ces petits mouvements. | Gardez le pied avant à plat et le buste droit. Changez de jambe.
+@jumping-lunges|i standing jump power,conditioning none sharp impact,knee common|Fentes sautées|Jump Lunges, Split Jumps, Lunge Jumps, Jumping Split Squat|Fentes sautées alternées
+Start in a lunge with your trunk upright. | Jump up and swap your legs in the air. | Land softly in a lunge on the other side. | Find your balance before the next jump.
+Partez en fente, buste droit. | Sautez et changez de jambe en l'air. | Atterrissez en douceur en fente de l'autre côté. | Retrouvez l'équilibre avant le saut suivant.
+@skater-squat|a standing squat strength,balance none lower knee,balance uni|Squat du patineur|Airborne Lunge, Single-Leg Skater Squat|Skater squat
+Stand on one leg and bend the other knee behind you. | Lower slowly while your arms reach forward. | Bring the back knee close to the floor without putting weight on it. | Push up through your whole foot. Change legs.
+Debout sur une jambe, l'autre genou plié derrière. | Descendez lentement en tendant les bras devant. | Approchez le genou arrière du sol sans vous y appuyer. | Remontez en poussant sur tout le pied. Changez de jambe.
+@pistol-squat-to-a-box|i standing squat strength,balance box lower knee,balance uni common|Squat sur une jambe vers une caisse|Box Pistol Squat, Single-Leg Box Squat, Single-Leg Sit to Stand|Pistol squat sur caisse
+Stand on one leg in front of a box or a bench. | Stretch the other leg and both arms forward. | Sit back slowly until you touch the box. | Stand up through your whole foot. Change legs.
+Debout sur une jambe devant une caisse ou un banc. | Tendez l'autre jambe et les deux bras devant. | Reculez les fesses lentement jusqu'à toucher la caisse. | Remontez en poussant sur tout le pied. Changez de jambe.
+@kneeling-squat|b kneeling squat strength,muscle mat lift knee|Squat à genoux|Kneeling Hip Thrust, Kneeling Hip Hinge|Squat à genoux, extension de hanches
+Kneel with your knees hip-width apart and your trunk upright. | Sit back towards your heels. | Push your hips forward and squeeze your buttocks. | Finish tall without arching your back.
+À genoux, écartés à largeur de hanches, buste droit. | Reculez les fesses vers les talons. | Poussez les hanches vers l'avant en serrant les fessiers. | Terminez bien droit, sans creuser le dos.
+@barbell-overhead-squat|a standing squat strength,mobility barbell,rack lower technique,overhead common|Squat, barre au-dessus de la tête|Overhead Squat, OHS|Overhead squat, Squat d'arraché
+Hold the bar above your head with a wide grip and straight arms. | Push up against the bar and turn your toes out a little. | Squat down with the bar above the middle of your feet. | Stand up without letting your arms bend.
+Tenez la barre au-dessus de la tête, prise large, bras tendus. | Poussez contre la barre, pointes des pieds un peu ouvertes. | Descendez en gardant la barre au-dessus du milieu des pieds. | Remontez sans plier les bras.
+@barbell-jump-squat|a standing jump power barbell,rack sharp impact,heavy|Squat sauté avec barre|Loaded Jump Squat, Barbell Squat Jump|Jump squat à la barre
+Use a light bar and hold it firmly on your upper back. | Bend your knees quickly to a shallow squat. | Jump up while keeping the bar pressed on your back. | Land softly, reset, then jump again.
+Prenez une barre légère et tenez-la bien serrée sur le haut du dos. | Pliez vite les genoux, sans descendre bas. | Sautez en gardant la barre collée au dos. | Atterrissez en douceur, replacez-vous, puis recommencez.
+@kneeling-to-standing|b kneeling squat daily,strength mat lift knee common|De la position à genoux à la position debout|Kneel to Stand, Kneeling Get-Up, Squat Get-Up|Se relever du sol
+Kneel on a mat with your trunk upright. | Place one foot flat in front of you. | Lean forward a little and push through that foot to stand up. | Go back down one knee at a time. Change the leading leg.
+À genoux sur un tapis, buste droit. | Posez un pied à plat devant vous. | Penchez-vous un peu et poussez dans ce pied pour vous lever. | Redescendez un genou après l'autre. Changez la jambe qui commence.
+@lateral-box-jump|i standing jump power,coordination box sharp impact|Saut latéral sur caisse|Side Box Jump, Lateral Box Jumps|Box jump latéral
+Stand beside a stable box. | Bend your knees and swing your arms back. | Jump sideways onto the box and land softly on both feet. | Stand tall, then step down one foot at a time.
+Debout à côté d'une caisse stable. | Pliez les genoux et ramenez les bras en arrière. | Sautez de côté sur la caisse et atterrissez en douceur sur les deux pieds. | Redressez-vous, puis redescendez un pied après l'autre.
+@squat-jumps-in-and-out|i standing jump conditioning,power none sharp impact,knee|Squats sautés, pieds serrés puis écartés|In and Out Squat Jumps, Squat Jacks|Squats sautés in and out
+Start in a shallow squat with your feet close together. | Jump and land in a wide squat. | Jump again and land with your feet together. | Keep your knees in line with your toes and land softly.
+Partez en petit squat, pieds serrés. | Sautez et atterrissez en squat large. | Sautez de nouveau et atterrissez pieds serrés. | Gardez les genoux dans l'axe des orteils et atterrissez en douceur.
+@barbell-standing-calf-raise|i standing ankle strength,muscle barbell,rack lift heavy|Mollets debout avec une barre|Barbell Calf Raise|Extensions des mollets à la barre
+Rest the barbell on your upper back and stand hip-width apart. | Rise onto the balls of your feet. | Pause at the top. | Lower your heels slowly.
+Posez la barre sur le haut du dos, pieds à largeur de hanches. | Montez sur l'avant des pieds. | Marquez un temps en haut. | Redescendez les talons lentement.
+@lateral-band-walk|b standing hip_abduction strength,warmup band rhythm band common|Pas de côté avec élastique|Banded Side Steps, Monster Walk Sideways, Lateral Band Steps|Marche latérale avec élastique
+Place a loop band around your legs, above your ankles. | Bend your knees a little and keep tension in the band. | Take small steps to one side, feet never touching. | Come back to the other side and keep your trunk still.
+Placez une boucle élastique autour des jambes, au-dessus des chevilles. | Pliez un peu les genoux et gardez l'élastique tendu. | Faites de petits pas d'un côté, sans que les pieds se touchent. | Revenez de l'autre côté, buste immobile.
+@standing-band-kickback|b standing hinge muscle,strength band,support lift band uni|Extension de hanche debout avec élastique|Band Kickback, Banded Glute Kickback|Kickback élastique debout
+Fix the band low in front of you and around one ankle. | Hold on to a support and lean forward a little. | Push the leg back from the hip. | Return slowly without arching your back. Change legs.
+Fixez l'élastique bas devant vous et autour d'une cheville. | Tenez-vous à un appui et penchez-vous un peu. | Poussez la jambe vers l'arrière à partir de la hanche. | Revenez lentement sans creuser le dos. Changez de jambe.
+@standing-leg-curl|b standing knee_flexion strength,balance none lift balance uni|Flexion du genou debout|Standing Hamstring Curl, Bodyweight Leg Curl|Leg curl debout sans charge
+Stand tall on one leg, hands on your hips or on a support. | Bring the other heel towards your buttock. | Keep your knees side by side. | Lower slowly. Change legs.
+Debout sur une jambe, mains sur les hanches ou sur un appui. | Ramenez l'autre talon vers la fesse. | Gardez les genoux côte à côte. | Redescendez lentement. Changez de jambe.
+@one-arm-push-up|a plank horizontal_push strength none lower hard,wrist uni common|Pompe à un bras|Single-Arm Push-Up|Pompe unilatérale
+Start in a plank with your feet wide apart. | Place one hand under your chest and the other along your body. | Lower yourself with your shoulders as level as you can. | Push up without twisting. Change arms.
+Partez en planche, pieds très écartés. | Placez une main sous la poitrine et l'autre bras le long du corps. | Descendez en gardant les épaules le plus à l'horizontale possible. | Remontez sans vous tordre. Changez de bras.
+@clapping-push-up|a plank horizontal_push power none sharp hard,wrist|Pompe claquée|Clap Push-Up, Plyometric Push-Up|Pompe avec claquement de mains
+Start in a push-up position. | Lower your chest under control. | Push up so fast that your hands leave the floor, and clap once. | Land with soft elbows and find your line before the next one.
+Partez en position de pompe. | Descendez la poitrine en contrôlant. | Poussez assez vite pour décoller les mains et claquez-les une fois. | Atterrissez coudes souples et replacez-vous avant la suivante.
+@push-up-with-rotation|i plank horizontal_push strength,mobility none lower wrist|Pompe avec rotation|T Push-Up, Rotational Push-Up|Pompe en T
+Do a push-up with your body in one line. | At the top, turn your chest to one side and raise that arm. | Look at your hand and keep your hips high. | Come back and change sides after the next push-up.
+Faites une pompe, corps bien aligné. | En haut, tournez la poitrine d'un côté et levez ce bras. | Regardez la main et gardez les hanches hautes. | Revenez et changez de côté à la pompe suivante.
+@dumbbell-squeeze-press|b supine horizontal_push muscle,strength dumbbell,bench lift bench|Développé, haltères serrés l'un contre l'autre|Crush Press, Hex Press, Champagne Press|Squeeze press, Hex press
+Lie on a bench and hold two dumbbells above your chest, palms facing each other. | Press the dumbbells firmly together. | Lower them to your chest without losing contact. | Press up while still squeezing.
+Allongé sur un banc, tenez deux haltères au-dessus de la poitrine, paumes face à face. | Serrez fort les haltères l'un contre l'autre. | Descendez-les vers la poitrine sans perdre le contact. | Remontez en serrant toujours.
+@plate-squeeze-press|b standing horizontal_push muscle plate lift shoulder|Poussée avec un disque serré entre les mains|Svend Press, Plate Press-Out|Svend press
+Stand tall and squeeze a light plate between your palms at chest height. | Push it straight forward until your arms are almost straight. | Keep squeezing the whole time. | Bring it back slowly.
+Debout, serrez un disque léger entre les paumes à hauteur de poitrine. | Poussez-le droit devant jusqu'à avoir les bras presque tendus. | Serrez pendant tout le mouvement. | Ramenez-le lentement.
+@floor-fly|b supine chest_fly muscle,strength dumbbell,mat lift shoulder|Écarté couché au sol|Dumbbell Floor Fly|Écarté haltères au sol
+Lie on the floor with your knees bent and the dumbbells above your chest, palms facing each other. | Open your arms with your elbows slightly bent. | Stop when your upper arms touch the floor. | Close your arms as if around a barrel.
+Allongé au sol, genoux pliés, haltères au-dessus de la poitrine, paumes face à face. | Ouvrez les bras, coudes à peine pliés. | Arrêtez-vous quand les bras touchent le sol. | Refermez comme autour d'un tonneau.
+@archer-pull-up|a hanging vertical_pull strength pullup_bar lift hang,hard|Traction de l'archer|Archer Pull-Ups, Side-to-Side Pull-Up|Traction archer
+Hang from a bar with a wide grip. | Pull yourself towards one hand while the other arm straightens. | Bring your chin above the bar. | Lower slowly and change sides.
+Suspendez-vous à une barre, prise large. | Tirez-vous vers une main pendant que l'autre bras se tend. | Amenez le menton au-dessus de la barre. | Redescendez lentement et changez de côté.
+@bench-assisted-pull-up|b hanging vertical_pull strength,muscle pullup_bar,bench lift hang common|Traction avec les pieds sur un banc|Feet-Assisted Pull-Up, Leg-Assisted Pull-Up|Traction assistée avec un banc
+Place a stable bench in front of a pull-up bar and hold the bar. | Rest your feet on the bench. | Pull your elbows down and help with your legs as little as you can. | Lower slowly until your arms are straight.
+Placez un banc stable devant une barre de traction et saisissez la barre. | Posez les pieds sur le banc. | Tirez les coudes vers le bas en aidant le moins possible avec les jambes. | Redescendez lentement jusqu'à tendre les bras.
+@dumbbell-renegade-row|a plank horizontal_pull strength,posture dumbbell lift wrist,back|Rowing en planche avec haltères|Renegade Row, Plank Row, Commando Row|Renegade row
+Start in a plank with your hands on two stable dumbbells and your feet wide. | Pull one dumbbell to your ribs. | Keep your hips facing the floor. | Put it down softly and change sides.
+Partez en planche, mains sur deux haltères stables, pieds écartés. | Tirez un haltère vers les côtes. | Gardez le bassin face au sol. | Reposez en douceur et changez de côté.
+@smith-machine-inverted-row|b supine horizontal_pull strength,muscle smith_machine lift machine|Traction horizontale sous une barre guidée|Smith Machine Row, Bodyweight Row on Smith Machine|Inverted row à la Smith
+Lock the bar at hip height and hang under it with straight arms. | Keep your body straight from head to heels. | Pull your chest to the bar. | Lower slowly. Raise the bar to make it easier.
+Bloquez la barre à hauteur de hanches et suspendez-vous dessous, bras tendus. | Gardez le corps droit, de la tête aux talons. | Tirez la poitrine vers la barre. | Redescendez lentement. Montez la barre pour simplifier.
+@waiter-curl|b standing elbow_flexion muscle dumbbell lift wrist|Flexion des coudes, haltère porté à plat|Waiter's Curl, Plate Curl with Dumbbell|Curl du serveur
+Hold one dumbbell upright, both palms flat under the top end. | Keep your elbows beside your body. | Bend them and lift the weight towards your chest. | Lower slowly and keep your palms facing up.
+Tenez un haltère à la verticale, les deux paumes à plat sous la partie haute. | Gardez les coudes le long du corps. | Pliez-les et montez la charge vers la poitrine. | Redescendez lentement, paumes vers le haut.
+@landmine-curl|b standing elbow_flexion muscle landmine lift comfort|Flexion des coudes avec une barre fixée au sol|Barbell Landmine Curl|Curl landmine
+Stand facing the bar and hold its end with both hands, arms straight. | Keep your elbows beside your body. | Curl the end of the bar towards your chest. | Lower slowly.
+Debout face à la barre, tenez son extrémité à deux mains, bras tendus. | Gardez les coudes le long du corps. | Montez le bout de la barre vers la poitrine. | Redescendez lentement.
+@overhead-cable-curl|b standing elbow_flexion muscle cable lift shoulder|Flexion des coudes à la poulie haute|High Cable Curl, Crucifix Curl|Curl poulie haute, Curl crucifix
+Stand between two high pulleys and hold a handle in each hand, arms out to the sides. | Keep your upper arms still at shoulder height. | Bend your elbows and bring your hands towards your head. | Straighten slowly.
+Entre deux poulies hautes, une poignée dans chaque main, bras sur les côtés. | Gardez le haut des bras immobile, à hauteur d'épaules. | Pliez les coudes et amenez les mains vers la tête. | Tendez lentement.
+@lying-dumbbell-curl|b supine elbow_flexion muscle dumbbell,bench lift bench,shoulder|Flexion des coudes, couché sur le dos|Supine Dumbbell Curl, Flat Bench Curl|Curl couché aux haltères
+Lie on a high bench with a light dumbbell in each hand. | Let your arms hang beside the bench. | Bend your elbows without moving your upper arms. | Lower slowly until your arms are straight.
+Allongé sur un banc haut, un haltère léger dans chaque main. | Laissez pendre les bras de chaque côté du banc. | Pliez les coudes sans bouger le haut des bras. | Redescendez lentement jusqu'à tendre les bras.
+@ez-bar-curl|b standing elbow_flexion muscle,strength ez_bar lift elbow common|Flexion des coudes à la barre EZ|EZ Curl, EZ-Bar Biceps Curl|Curl barre EZ, Curl barre coudée
+Stand tall and hold the EZ bar on its angled parts, palms up. | Keep your elbows beside your body. | Curl the bar towards your shoulders. | Lower slowly until your arms are straight.
+Debout, tenez la barre EZ sur ses parties inclinées, paumes vers le haut. | Gardez les coudes le long du corps. | Montez la barre vers les épaules. | Redescendez lentement jusqu'à tendre les bras.
+@bodyweight-triceps-extension|i plank elbow_extension strength,muscle support lift elbow|Extension des triceps au poids du corps|Bodyweight Skull Crusher, Bar Triceps Extension|Triceps à la barre basse
+Hold a firm bar at waist height and step back until your body is straight. | Bend your elbows and bring your forehead towards the bar. | Keep your elbows narrow. | Push until your arms are straight. Raise the bar to make it easier.
+Tenez une barre solide à hauteur de taille et reculez jusqu'à avoir le corps droit. | Pliez les coudes et approchez le front de la barre. | Gardez les coudes serrés. | Poussez jusqu'à tendre les bras. Montez la barre pour simplifier.
+@standing-barbell-overhead-triceps-extension|i standing elbow_extension muscle,strength barbell lift head,elbow|Extension des triceps debout avec une barre|French Press, Standing French Press, Barbell Overhead Extension|French press debout, Barre au front debout
+Stand with one foot forward and hold a light barbell above your head, hands close. | Bend your elbows and lower the bar behind your head. | Keep your elbows pointing up and your ribs down. | Straighten your arms.
+Debout, un pied devant, tenez une barre légère au-dessus de la tête, mains serrées. | Pliez les coudes et descendez la barre derrière la tête. | Gardez les coudes vers le haut et les côtes basses. | Tendez les bras.
+@floor-dips|b support elbow_extension strength mat lower wrist,shoulder|Dips assis au sol|Floor Triceps Dip, Crab Dip|Dips au sol
+Sit with your knees bent and your hands behind you, fingers towards your feet. | Lift your hips. | Bend your elbows straight back and lower your hips. | Push up until your arms are straight.
+Assis, genoux pliés, mains derrière vous, doigts vers les pieds. | Décollez les hanches. | Pliez les coudes vers l'arrière et descendez les hanches. | Poussez jusqu'à tendre les bras.
+@cable-y-raise|i standing shoulder_raise strength,posture cable lift shoulder|Élévation en Y à la poulie|Cable Y-Raise, Low Cable Y Raise|Y raise à la poulie
+Stand between two low pulleys and hold the opposite handles, arms crossed. | Raise your arms up and out into a Y. | Keep your shoulders away from your ears as long as you can. | Lower slowly.
+Entre deux poulies basses, tenez les poignées opposées, bras croisés. | Levez les bras vers le haut et l'extérieur, en Y. | Gardez les épaules loin des oreilles le plus longtemps possible. | Redescendez lentement.
+@cable-external-rotation-at-90-degrees|i standing shoulder_rotation strength cable lift shoulder uni|Rotation externe à 90° à la poulie|90/90 Cable External Rotation|Rotation externe, bras levé, à la poulie
+Face the pulley and raise one elbow to shoulder height, forearm pointing forward. | Turn the forearm up until your hand is above the elbow. | Keep the elbow still. | Return slowly. Change arms.
+Face à la poulie, montez un coude à hauteur d'épaule, avant-bras vers l'avant. | Tournez l'avant-bras vers le haut jusqu'à avoir la main au-dessus du coude. | Gardez le coude immobile. | Revenez lentement. Changez de bras.
+@cable-reverse-wrist-curl|b seated wrist strength cable,bench lift wrist|Extension des poignets à la poulie|Cable Wrist Extension|Curl des poignets inversé à la poulie
+Sit in front of a low pulley and rest your forearms on your thighs, palms down. | Hold the bar with your wrists over your knees. | Lift the backs of your hands. | Lower slowly.
+Assis devant une poulie basse, avant-bras posés sur les cuisses, paumes vers le bas. | Tenez la barre, poignets au-delà des genoux. | Montez le dos des mains. | Redescendez lentement.
+@barbell-clean-pull|i standing olympic power,strength barbell brace technique|Tirage d'épaulé|Clean Pull|Clean pull
+Stand over the bar as for a deadlift, hands just outside your legs. | Push the floor away with a flat back. | Once the bar passes your knees, extend your hips, knees and ankles fast and shrug. | Keep your arms straight and lower the bar with control.
+Placez-vous comme pour un soulevé de terre, mains juste à l'extérieur des jambes. | Repoussez le sol, dos plat. | Quand la barre passe les genoux, tendez vite hanches, genoux et chevilles et haussez les épaules. | Gardez les bras tendus et redescendez en contrôlant.
+@snatch-from-blocks|a standing olympic power,strength barbell,box sharp technique,overhead|Arraché depuis des plots|Block Snatch|Arraché sur plots
+Place the bar on blocks near knee height and take a wide grip. | Set your back flat and your shoulders over the bar. | Extend fast, then pull yourself under the bar. | Catch it above your head with straight arms and stand up.
+Posez la barre sur des plots à hauteur de genoux et prenez une prise large. | Dos plat, épaules au-dessus de la barre. | Tendez-vous vite, puis glissez sous la barre. | Recevez-la au-dessus de la tête, bras tendus, et redressez-vous.
+@butt-kicks|b standing locomotion warmup,conditioning none rhythm impact time common|Talons-fesses|Butt Kickers, Heel Flicks|Talons aux fesses
+Jog on the spot with your trunk upright. | Bring each heel towards your buttock. | Keep your knees pointing at the floor. | Land softly on the balls of your feet.
+Trottinez sur place, buste droit. | Ramenez chaque talon vers la fesse. | Gardez les genoux vers le sol. | Atterrissez en douceur sur l'avant des pieds.
+@side-steps-with-arm-reach|b standing locomotion warmup,conditioning none rhythm comfort time common|Pas de côté, bras tendus|Step Touch with Arms, Side Step Reach, Low-Impact Jack|Pas chassés doux, Jumping jack sans saut
+Stand tall with your arms by your sides. | Step to one side and raise your arms to shoulder height. | Bring your feet together and lower your arms. | Go to the other side at an easy pace.
+Debout, bras le long du corps. | Faites un pas de côté en levant les bras à hauteur d'épaules. | Ramenez les pieds et baissez les bras. | Repartez de l'autre côté, à un rythme tranquille.
+@recumbent-bike|b seated locomotion conditioning,endurance machine rhythm cardio time common|Vélo semi-allongé|Recumbent Cycling, Recumbent Exercise Bike|Vélo couché d'appartement
+Adjust the seat so that your knee stays slightly bent when the pedal is furthest away. | Sit with your back against the backrest. | Pedal smoothly with your knees in line with your feet. | Add resistance only when the rhythm feels easy.
+Réglez le siège pour garder le genou un peu plié quand la pédale est au plus loin. | Asseyez-vous, dos contre le dossier. | Pédalez avec souplesse, genoux dans l'axe des pieds. | N'ajoutez de la résistance que lorsque le rythme devient facile.

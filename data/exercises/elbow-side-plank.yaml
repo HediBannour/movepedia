@@ -1,0 +1,56 @@
+id: mv-0496
+slug: elbow-side-plank
+name: {en: Elbow Side Plank, fr: Planche latérale}
+aliases:
+  en: [Side Plank, Forearm Side Plank, Side Bridge]
+  fr: [Gainage latéral]
+pattern: lateral_trunk
+position: side
+level: beginner
+goals: [strength, endurance, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your side and support yourself on one forearm, the elbow under your shoulder.
+    - Lift your hips into a straight line.
+    - Keep your chest open and your hips high.
+    - Hold and breathe. Change sides.
+  fr:
+    - Sur le côté, en appui sur un avant-bras, coude sous l'épaule.
+    - Montez le bassin pour former une ligne droite.
+    - Gardez la poitrine ouverte et le bassin haut.
+    - Tenez en respirant. Changez de côté.
+breathing: hold
+cautions: [hold]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: chest-rolls-forward, form: roll}
+  - {id: head-drops-forward, form: neck}
+easier: [kneeling-side-plank]
+harder: [dumbbell-side-plank, side-plank-pose, side-plank-with-rotation, human-flag, side-plank-with-leg-raise]
+animation:
+  file: elbow-side-plank
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

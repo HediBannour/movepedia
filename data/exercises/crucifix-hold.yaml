@@ -1,0 +1,56 @@
+id: mv-1445
+slug: crucifix-hold
+name: {en: Crucifix Hold, fr: "Bras en croix, haltères tenus"}
+aliases:
+  en: [Dumbbell Crucifix Hold, Dumbbell Iron Cross Hold, Lateral Raise Hold]
+  fr: [Maintien en croix avec haltères]
+pattern: shoulder_raise
+position: standing
+level: intermediate
+goals: [strength, endurance]
+practices: [strongman]
+equipment: [dumbbell]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: traps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall with your feet hip-width apart, a light dumbbell in each hand.
+    - Raise both arms out to the sides up to shoulder height, elbows almost straight.
+    - Keep your shoulders low, your belly tight and your wrists straight.
+    - Hold, then lower slowly before your arms start to drop.
+  fr:
+    - Debout, bien droit, pieds à largeur de hanches, un haltère léger dans chaque main.
+    - Montez les deux bras sur les côtés à hauteur d'épaules, coudes presque tendus.
+    - Gardez les épaules basses, le ventre contracté et les poignets droits.
+    - Tenez, puis redescendez lentement avant que les bras ne tombent.
+breathing: hold
+cautions: [shoulder, hold]
+mistakes:
+  - {id: arms-sink, form: drop}
+  - {id: lower-back-arches, form: arch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: crucifix-hold
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

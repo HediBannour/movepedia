@@ -1,0 +1,59 @@
+id: mv-0621
+slug: knee-to-wall-ankle-dorsiflexion-test
+name: {en: Knee to Wall Ankle Dorsiflexion Test, fr: Test de la cheville contre un mur}
+aliases:
+  en: [Weight-Bearing Lunge Test, Ankle Dorsiflexion Knee-to-Wall Screen]
+  fr: []
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [wall]
+muscles:
+  - {id: calves, role: primary}
+  - {id: tibialis, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand barefoot facing a wall, one foot along a tape measure that starts at the wall.
+    - Bend that knee and touch the wall with it. The heel stays on the floor and the knee follows the toes.
+    - Move the foot back little by little, as long as the knee touches the wall and the heel stays down.
+    - Write down the largest distance between your big toe and the wall, in centimetres.
+    - Measure three times on each side and keep the average.
+  fr:
+    - Tenez-vous pieds nus face à un mur, un pied le long d'un mètre ruban qui part du mur.
+    - Pliez ce genou et touchez le mur avec. Le talon reste au sol et le genou suit la direction des orteils.
+    - Reculez le pied petit à petit, tant que le genou touche le mur et que le talon reste au sol.
+    - Notez la plus grande distance entre le gros orteil et le mur, en centimètres.
+    - Mesurez trois fois de chaque côté et gardez la moyenne.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: heel-comes-off-the-floor, form: heels}
+  - {id: knee-caves-in, form: knees}
+easier: []
+harder: []
+animation:
+  file: knee-to-wall-ankle-dorsiflexion-test
+  seconds: 4.4
+  angles:
+    knee: [45, 70]
+    hip: [-5, 10]
+    ankle: [10, 30]
+    elbow: [60, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: [test]
+audience: []
+reviews: []
+translations: {fr: machine}

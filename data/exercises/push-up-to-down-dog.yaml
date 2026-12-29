@@ -1,0 +1,63 @@
+id: mv-0991
+slug: push-up-to-down-dog
+name: {en: Push-Up to Downward Dog, fr: Pompe et chien tête en bas}
+aliases:
+  en: [Pike Walk-Back Push-Up]
+  fr: [Pompe avec recul des hanches]
+pattern: horizontal_push
+position: plank
+level: beginner
+goals: [warmup, mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: lats, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Do one push-up.
+    - From the high plank, push your hips up and back.
+    - Press your chest towards your thighs and stretch your heels down.
+    - Come forward to the plank and start again.
+  fr:
+    - Faites une pompe.
+    - Depuis la planche, repoussez les hanches vers le haut et l'arrière.
+    - Rapprochez la poitrine des cuisses et étirez les talons vers le sol.
+    - Revenez en planche et recommencez.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: hips-stay-too-low, form: short}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: elbows-flare-out}
+  - {id: back-loses-its-length}
+easier: [incline-push-up]
+harder: []
+animation:
+  file: push-up-to-down-dog
+  seconds: 5.6
+  angles:
+    knee: [20, 40]
+    hip: [-10, 100]
+    ankle: [20, 45]
+    shoulder: [40, 145]
+    elbow: [5, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

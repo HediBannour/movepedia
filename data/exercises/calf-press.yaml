@@ -1,0 +1,53 @@
+id: mv-0076
+slug: calf-press
+name: {en: Calf Press, fr: Mollets à la presse}
+aliases:
+  en: [Calf Raise on the Leg Press, Leg Press Calf Raise]
+  fr: [Mollets à la presse à cuisses]
+pattern: ankle
+position: seated
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: calves, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit in the leg press and place the balls of your feet on the lower edge of the platform.
+    - Let your heels sink towards you until you feel a stretch.
+    - Push through your toes as far as you can, legs almost straight.
+    - Return slowly.
+  fr:
+    - Installez-vous à la presse et posez l'avant des pieds sur le bord bas de la plateforme.
+    - Laissez les talons descendre vers vous jusqu'à sentir un étirement.
+    - Poussez sur la pointe des pieds aussi loin que possible, jambes presque tendues.
+    - Revenez lentement.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: only-half-of-the-way-feet, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: calf-press
+  seconds: 3
+  angles:
+    knee: [10, 30]
+    hip: [45, 60]
+    ankle: [5, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

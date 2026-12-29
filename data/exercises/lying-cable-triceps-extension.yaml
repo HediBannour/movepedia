@@ -1,0 +1,51 @@
+id: mv-1949
+slug: lying-cable-triceps-extension
+name: {en: Lying Cable Triceps Extension, fr: Extension des bras allongé à la poulie}
+aliases:
+  en: [Cable Skullcrusher, Cable Lying Triceps Extension]
+  fr: [Skullcrusher à la poulie]
+pattern: elbow_extension
+position: supine
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [cable, bench]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on a bench with your head towards a low pulley. Hold the bar above your shoulders, arms straight, palms facing your feet.
+    - Keep your upper arms still and bend only your elbows.
+    - Lower the weight slowly towards the top of your head.
+    - Straighten your arms again.
+  fr:
+    - Allongez-vous sur un banc, tête vers une poulie basse. Tenez la barre au-dessus des épaules, bras tendus, paumes vers les pieds.
+    - Gardez le haut des bras immobile et pliez seulement les coudes.
+    - Descendez lentement la charge vers le haut de la tête.
+    - Tendez de nouveau les bras.
+breathing: lower
+cautions: [elbow]
+mistakes:
+  - {id: elbows-spread-apart, form: wide}
+  - {id: only-half-of-the-way-elbows, form: half}
+easier: []
+harder: []
+animation:
+  file: lying-cable-triceps-extension
+  seconds: 3.4
+  angles:
+    elbow: [10, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

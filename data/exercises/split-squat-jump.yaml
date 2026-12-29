@@ -1,0 +1,59 @@
+id: mv-1550
+slug: split-squat-jump
+name: {en: Split Squat Jump, fr: Squat fendu sauté}
+aliases:
+  en: [Split Squat Jumps, Split Jump Without Switch, Static Lunge Jump]
+  fr: [Split squat sauté]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, strength]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Start in a lunge with your trunk upright.
+    - Jump up and keep the same leg in front.
+    - Land softly in the same lunge, front heel down.
+    - Find your balance before the next jump. Change legs after your set.
+  fr:
+    - Partez en fente, buste droit.
+    - Sautez en gardant la même jambe devant.
+    - Atterrissez en douceur dans la même fente, talon avant posé.
+    - Retrouvez l'équilibre avant le saut suivant. Changez de jambe après la série.
+breathing: sharp
+cautions: [impact, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: split-squat-jump
+  seconds: 1.5
+  angles:
+    knee: [40, 90]
+    hip: [35, 80]
+    ankle: [0, 40]
+    shoulder: [15, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

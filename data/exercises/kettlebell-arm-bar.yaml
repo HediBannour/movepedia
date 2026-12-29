@@ -1,0 +1,59 @@
+id: mv-0967
+slug: kettlebell-arm-bar
+name: {en: Kettlebell Arm Bar, fr: "Bras tendu au kettlebell, rotation au sol"}
+aliases:
+  en: [Arm Bar Stretch]
+  fr: [Arm bar kettlebell]
+pattern: mobility
+position: supine
+level: intermediate
+goals: [mobility, balance]
+practices: []
+equipment: [kettlebell, mat]
+muscles:
+  - {id: rotator_cuff, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: chest, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your back and hold a light kettlebell above your shoulder with a straight arm.
+    - Bend the knee on the same side and roll slowly onto your other side.
+    - Let your hips turn while your arm stays vertical.
+    - Breathe a few times, then roll back.
+  fr:
+    - Allongez-vous sur le dos et tenez un kettlebell léger au-dessus de l'épaule, bras tendu.
+    - Pliez le genou du même côté et roulez lentement sur l'autre côté.
+    - Laissez tourner le bassin pendant que le bras reste vertical.
+    - Respirez quelques fois, puis revenez.
+breathing: hold
+cautions: [shoulder, head]
+mistakes:
+  - {id: arm-falls-forward, form: arm}
+  - {id: elbow-bends, form: elbow}
+  - {id: stages-run-together, form: tempo}
+  - {id: shoulders-round-forward}
+easier: []
+harder: []
+animation:
+  file: kettlebell-arm-bar
+  seconds: 8
+  angles:
+    knee: [40, 105]
+    hip: [55, 70]
+    elbow: [15, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

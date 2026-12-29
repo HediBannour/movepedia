@@ -1,0 +1,58 @@
+id: mv-0707
+slug: dolphin-pose
+name: {en: Dolphin Pose, fr: Posture du dauphin}
+aliases:
+  en: [Ardha Pincha Mayurasana]
+  fr: [Ardha Pincha Mayurasana]
+pattern: stretch
+position: support
+level: intermediate
+goals: [strength, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: lats, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel and put your forearms on the floor, elbows under your shoulders.
+    - Tuck your toes and lift your hips up and back.
+    - Press your forearms down and keep your head off the floor.
+    - Lengthen your back and breathe.
+  fr:
+    - À genoux, posez les avant-bras au sol, coudes sous les épaules.
+    - Retournez les orteils et montez les hanches vers le haut et l'arrière.
+    - Appuyez les avant-bras et gardez la tête décollée du sol.
+    - Allongez le dos et respirez.
+breathing: hold
+cautions: [shoulder]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [downward-facing-dog]
+harder: []
+animation:
+  file: dolphin-pose
+  seconds: 6.4
+  angles:
+    knee: [5, 70]
+    hip: [115, 130]
+    ankle: [35, 50]
+    shoulder: [145, 160]
+    elbow: [65, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

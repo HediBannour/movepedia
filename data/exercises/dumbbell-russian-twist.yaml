@@ -1,0 +1,56 @@
+id: mv-0480
+slug: dumbbell-russian-twist
+name: {en: Dumbbell Russian Twist, fr: Rotation russe avec haltère}
+aliases:
+  en: [Weighted Russian Twist, DB Russian Twist, Dumbbell Oblique Twist, Seated Dumbbell Russian Twist]
+  fr: [Russian twist]
+pattern: rotation
+position: seated
+level: intermediate
+goals: [strength, endurance]
+practices: []
+equipment: [dumbbell, mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on the floor, knees bent, and lean back a little with a straight back. Hold one dumbbell with both hands.
+    - Lift your feet if you can keep your back straight.
+    - Turn your shoulders to one side, then to the other.
+    - Turn your trunk, not only your arms.
+  fr:
+    - Asseyez-vous au sol, genoux pliés, et inclinez-vous légèrement en arrière, dos droit. Tenez un haltère à deux mains.
+    - Levez les pieds si le dos reste droit.
+    - Tournez les épaules d'un côté, puis de l'autre.
+    - Tournez le buste, pas seulement les bras.
+breathing: rhythm
+cautions: [back]
+mistakes:
+  - {id: only-the-arms-move, form: arms}
+  - {id: head-drops-forward, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [bodyweight-russian-twist]
+harder: []
+animation:
+  file: dumbbell-russian-twist
+  seconds: 3
+  angles:
+    elbow: [70, 90]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

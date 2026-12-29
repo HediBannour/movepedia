@@ -1,0 +1,61 @@
+id: mv-0065
+slug: assisted-pistol-squat
+name: {en: Assisted Pistol Squat, fr: Squat sur une jambe avec appui}
+aliases:
+  en: [Pole-Assisted Pistol Squat, Supported Pistol Squat]
+  fr: [Pistol squat assisté]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, balance, mobility]
+practices: []
+equipment: [support]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg next to a post and hold it with one hand, the other leg stretched out in front of you.
+    - Sit down slowly, heel on the floor. Help yourself with your hand as little as you can.
+    - Go as low as you control, then push through the whole foot to stand up.
+    - Change legs after the set.
+  fr:
+    - Debout sur une jambe à côté d'un montant que vous tenez d'une main, tendez l'autre jambe devant vous.
+    - Descendez lentement, talon au sol. Aidez-vous le moins possible avec la main.
+    - Descendez aussi bas que vous contrôlez, puis poussez avec tout le pied pour remonter.
+    - Changez de jambe après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: not-deep-enough, form: half}
+easier: [suspension-assisted-single-leg-squat]
+harder: [pistol-squat]
+animation:
+  file: assisted-pistol-squat
+  seconds: 4.4
+  angles:
+    knee: [10, 120]
+    hip: [10, 110]
+    ankle: [5, 35]
+    shoulder: [90, 110]
+    elbow: [5, 70]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

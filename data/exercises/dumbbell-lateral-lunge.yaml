@@ -1,0 +1,60 @@
+id: mv-0069
+slug: dumbbell-lateral-lunge
+name: {en: Dumbbell Lateral Lunge, fr: Fente latérale avec haltère}
+aliases:
+  en: [DB Lateral Lunge, Dumbbell Side Lunge, Weighted Lateral Lunge]
+  fr: [Fente sur le côté]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, mobility, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet together. Hold one dumbbell upright against your chest, both hands under the top end.
+    - Take a wide step to the side and sit back over that leg.
+    - Keep the other leg straight and both feet flat.
+    - Push off and return to the start. Change sides at each repetition.
+  fr:
+    - Debout, pieds joints. Tenez un haltère à la verticale contre la poitrine, les deux mains sous la partie haute.
+    - Faites un grand pas de côté et asseyez-vous sur cette jambe.
+    - Gardez l'autre jambe tendue et les deux pieds à plat.
+    - Poussez et revenez au départ. Changez de côté à chaque répétition.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: not-deep-enough, form: half}
+easier: [bodyweight-alternating-lateral-lunge]
+harder: [cossack-squat]
+animation:
+  file: dumbbell-lateral-lunge
+  seconds: 5.6
+  angles:
+    knee: [5, 95]
+    hip: [0, 95]
+    hip_side: [0, 45]
+    ankle: [-5, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

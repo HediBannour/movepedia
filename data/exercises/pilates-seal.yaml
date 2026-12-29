@@ -1,0 +1,55 @@
+id: mv-0739
+slug: pilates-seal
+name: {en: Pilates Seal, fr: Le phoque (Pilates)}
+aliases:
+  en: [Seal, Rolling Seal]
+  fr: [Seal]
+pattern: trunk_flexion
+position: seated
+level: intermediate
+goals: [coordination, balance]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your feet together, pass your hands inside your knees and hold your ankles.
+    - Lift your feet and round your back.
+    - Tap your feet together, then roll back to your shoulder blades.
+    - Tap again and roll up to balance.
+  fr:
+    - Asseyez-vous, pieds joints, passez les mains entre les genoux et tenez les chevilles.
+    - Décollez les pieds et arrondissez le dos.
+    - Tapez les pieds l'un contre l'autre, puis roulez jusqu'aux omoplates.
+    - Tapez encore et revenez en équilibre.
+breathing: rhythm
+cautions: [spine]
+mistakes:
+  - {id: head-falls-back, form: neck}
+  - {id: back-stays-flat, form: flat}
+easier: [pilates-rolling-like-a-ball]
+harder: [pilates-open-leg-rocker]
+animation:
+  file: pilates-seal
+  seconds: 3
+  angles:
+    hip: [115, 130]
+    shoulder: [55, 85]
+    elbow: [35, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

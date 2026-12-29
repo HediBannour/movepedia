@@ -1,0 +1,53 @@
+id: mv-1906
+slug: incline-dumbbell-t-raise
+name: {en: Incline Dumbbell T Raise, fr: "Élévation en T sur banc incliné, haltères"}
+aliases:
+  en: [Chest-Supported T Raise, Incline T Raise, Prone Incline T Raise]
+  fr: []
+pattern: rear_delt
+position: prone
+level: intermediate
+goals: [strength, posture]
+practices: []
+equipment: [dumbbell, incline_bench]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie face down on an inclined bench, a light dumbbell in each hand, arms hanging.
+    - Lift your straight arms out to the sides, like a T, and squeeze your shoulder blades together.
+    - Hold for a moment, shoulders away from your ears.
+    - Lower slowly and keep your neck long.
+  fr:
+    - À plat ventre sur un banc incliné, un haltère léger dans chaque main, bras pendants.
+    - Levez les bras tendus sur les côtés, en T, en serrant les omoplates.
+    - Marquez un temps, épaules loin des oreilles.
+    - Redescendez lentement, nuque longue.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: body-swings-to-help, form: swing}
+  - {id: arms-stop-too-early, form: half}
+easier: []
+harder: []
+animation:
+  file: incline-dumbbell-t-raise
+  seconds: 3.2
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

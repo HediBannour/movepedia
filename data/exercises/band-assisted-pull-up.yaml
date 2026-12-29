@@ -1,0 +1,60 @@
+id: mv-0449
+slug: band-assisted-pull-up
+name: {en: Band-Assisted Pull-Up, fr: Traction assistée par élastique}
+aliases:
+  en: [Band-Assisted Pullup, Banded Pull-Up, Assisted Pull-Up with Band, Band Pull-Up Assist]
+  fr: []
+pattern: vertical_pull
+position: hanging
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [pullup_bar, band]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms. Loop a band over the bar and put your feet or knees in it.
+    - Pull your shoulders down, away from your ears.
+    - Pull your chest towards the bar until your chin is above it.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Suspendez-vous à la barre, bras tendus. Passez un élastique sur la barre et placez-y les pieds ou les genoux.
+    - Abaissez les épaules, loin des oreilles.
+    - Tirez la poitrine vers la barre jusqu'à passer le menton.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [hang, band]
+mistakes:
+  - {id: chin-stays-below-the-bar, form: half}
+  - {id: chin-reaches-for-the-bar, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [foot-assisted-pull-up, lat-pulldown]
+harder: [chin-ups]
+animation:
+  file: band-assisted-pull-up
+  seconds: 3.4
+  angles:
+    shoulder: [60, 155]
+    elbow: [20, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

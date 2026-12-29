@@ -1,0 +1,61 @@
+id: mv-1029
+slug: frog-jump
+name: {en: Frog Jump, fr: Saut de grenouille}
+aliases:
+  en: [Frog Hop]
+  fr: [Bond de grenouille]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Squat down with your feet wide and your hands near the floor.
+    - Jump forward, stretching your legs.
+    - Land softly in the squat.
+    - Pause, then jump again.
+  fr:
+    - Accroupissez-vous, pieds écartés, mains près du sol.
+    - Sautez vers l'avant en tendant les jambes.
+    - Atterrissez en douceur en position accroupie.
+    - Marquez une pause, puis recommencez.
+breathing: sharp
+cautions: [impact, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: frog-jump
+  seconds: 2
+  angles:
+    knee: [5, 145]
+    hip: [5, 120]
+    hip_side: [10, 40]
+    ankle: [-15, 60]
+    shoulder: [50, 135]
+    elbow: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

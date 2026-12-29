@@ -1,0 +1,60 @@
+id: mv-0118
+slug: good-mornings
+name: {en: Good Mornings, fr: "Flexion du buste, barre sur le dos"}
+aliases:
+  en: [Barbell Good Morning]
+  fr: [Good morning]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, warmup]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: upper_back, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart and your knees slightly bent. Rest the barbell on your upper back, hands just outside your shoulders.
+    - Push your hips back and lean your trunk forward with a flat back.
+    - Stop before your back rounds.
+    - Push your hips forward to stand up.
+  fr:
+    - Debout, pieds à largeur de hanches, genoux légèrement pliés. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules.
+    - Reculez les hanches et penchez le buste vers l'avant, dos plat.
+    - Arrêtez-vous avant que le dos ne s'arrondisse.
+    - Poussez les hanches vers l'avant pour vous redresser.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [dumbbell-good-morning, bodyweight-good-morning]
+harder: []
+animation:
+  file: good-mornings
+  seconds: 4
+  angles:
+    knee: [5, 35]
+    hip: [-10, 105]
+    ankle: [0, 15]
+    shoulder: [20, 45]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

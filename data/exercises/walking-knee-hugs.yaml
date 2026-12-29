@@ -1,0 +1,59 @@
+id: mv-0626
+slug: walking-knee-hugs
+name: {en: Walking Knee Hugs, fr: Marche genou à la poitrine}
+aliases:
+  en: [Knee Hugs, Walking Knee Pulls, Knee-to-Chest Walk]
+  fr: []
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility, warmup, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Walk slowly and stop on one leg.
+    - Pull the other knee towards your chest with both hands.
+    - Stand tall for a moment.
+    - Put the foot down, step forward and change legs.
+  fr:
+    - Marchez lentement et arrêtez-vous sur une jambe.
+    - Ramenez l'autre genou vers la poitrine avec les deux mains.
+    - Tenez-vous bien droit un instant.
+    - Reposez le pied, avancez et changez de jambe.
+breathing: calm
+cautions: [balance]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: steps-too-quick, form: tempo}
+easier: []
+harder: []
+animation:
+  file: walking-knee-hugs
+  seconds: 5.4
+  angles:
+    knee: [5, 140]
+    hip: [-5, 130]
+    ankle: [0, 40]
+    shoulder: [25, 55]
+    elbow: [10, 55]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

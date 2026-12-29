@@ -1,0 +1,52 @@
+id: mv-1812
+slug: dumbbell-standing-calf-raise
+name: {en: Dumbbell Standing Calf Raise, fr: Montée sur pointes avec haltères}
+aliases:
+  en: [DB Calf Raise, Dumbbell Calf Raise, Standing Dumbbell Calf Raise]
+  fr: [Mollets debout avec haltères]
+pattern: ankle
+position: standing
+level: beginner
+goals: [strength, muscle, daily]
+practices: []
+equipment: [dumbbell, step]
+muscles:
+  - {id: calves, role: primary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with the balls of your feet on a step, near something you can hold. Hold a dumbbell in each hand at your sides.
+    - Let your heels sink below the step until you feel a stretch.
+    - Rise as high as you can onto your toes.
+    - Hold for a moment and lower slowly.
+  fr:
+    - Debout, avant des pieds sur une marche, près d'un appui. Tenez un haltère dans chaque main, le long du corps.
+    - Laissez descendre les talons sous la marche jusqu'à l'étirement.
+    - Montez le plus haut possible sur la pointe des pieds.
+    - Marquez un temps et redescendez lentement.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: heels-rise-only-half-of-the-way, form: half}
+  - {id: body-rocks-forward, form: soft}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: dumbbell-standing-calf-raise
+  seconds: 2.8
+  angles:
+    ankle: [-25, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

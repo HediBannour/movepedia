@@ -1,0 +1,91 @@
+---
+import type { Language } from '@movepedia/data'
+import Proof from '@/components/Proof.astro'
+import { tests } from '@/i18n/guides'
+import { tools } from '@/i18n/tools'
+import { colon } from '@/i18n/ui'
+import Measure from '@/islands/Measure'
+import Page from '@/layouts/Page.astro'
+import { bySlug, languages, library, picture, say, spoken } from '@/lib/library'
+import '@/styles/tools.css'
+import '@/styles/planner.css'
+
+export const getStaticPaths = () => languages.map((lang) => ({ params: { lang } }))
+const language = Astro.params.lang as Language
+const t = tests[language]
+const head = tools[language].tests
+const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+const alone = library.tests.filter((x) => x.alone)
+const pro = library.tests.filter((x) => !x.alone)
+const page = (slug: string) => `${base}/${spoken(bySlug.get(slug)!).includes(language) ? language : 'en'}/exercises/${slug}/`
+---
+
+<Page language={language} title={head.title} description={head.text} path="/tools/tests/" section="tools" index={false}>
+  <div class="wrap page">
+    <p class="no-print"><a href={`${base}/${language}/tools/`}>{tools[language].title}</a></p>
+    <h1>{head.title}</h1>
+    <p class="read lead">{t.lead}</p>
+    <ul class="row jump no-print">{alone.map((x) => <li><a href={`#${x.id}`}>{say(x.name, language)}</a></li>)}</ul>
+    {
+      alone.map((x) => (
+        <article id={x.id}>
+          <header>
+            <h2>{say(x.name, language)}</h2>
+            <p>{say(x.measures, language)}</p>
+          </header>
+          <a class="figure" href={page(x.exercise)}>
+            <img src={base + picture(x.exercise, 'strip')} alt="" loading="lazy" width={900} height={300} />
+            <span>{t.shown}</span>
+          </a>
+          <div class="two">
+            <div class="stack">
+              <h3>{t.how}</h3>
+              <p><strong>{t.need}</strong>{colon(language)}{say(x.need!, language).replace(/^./, (c) => c.toLowerCase())}</p>
+              <ol>{x.steps![language].map((s) => <li>{say({ en: s, fr: s }, language)}</li>)}</ol>
+              <p class="note"><strong>{t.care}.</strong> {say(x.care!, language)}</p>
+              <h3>{t.change}</h3>
+              <div><p>{say(x.change!, language)}</p><Proof language={language} by={x.change!.by!} /></div>
+              {x.note && <p>{say(x.note, language)}</p>}
+              <h3>{t.source}</h3>
+              <div><Proof language={language} by={x.protocol} /></div>
+            </div>
+            <Measure client:visible={{ rootMargin: '600px' }} language={language} test={x.id} unit={x.unit!} sides={!!x.sides} most={x.most!} least={x.change!.least} title={say(x.name, language)} />
+          </div>
+        </article>
+      ))
+    }
+    <section class="pro">
+      <h2>{t.pro}</h2>
+      <p class="read">{t.proText}</p>
+      <ul>
+        {pro.map((x) => (
+          <li>
+            <h3><a href={page(x.exercise)}>{say(x.name, language)}</a></h3>
+            <div><p>{say(x.measures, language)}</p>{x.protocol.length ? <Proof language={language} by={x.protocol} /> : <p class="soft small">{t.none}</p>}</div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</Page>
+<style>
+  .page { padding-block: var(--s5) var(--s6); }
+  h1 { margin-block: var(--s2); }
+  .lead { font-size: 1.15rem; }
+  .jump { margin-top: var(--s4); gap: 0 var(--s5); }
+  .jump a { display: inline-flex; align-items: center; min-height: var(--tap); }
+  article { margin-top: var(--s6); border-top: 3px solid var(--ink); padding-top: var(--s4); }
+  .figure { display: block; position: relative; background: var(--stage); margin-block: var(--s4); color: var(--ink); }
+  .figure img { max-height: 16rem; width: 100%; object-fit: contain; object-position: 0 100%; }
+  .figure span { position: absolute; right: var(--s3); bottom: var(--s3); background: var(--paper); padding: var(--s1) var(--s3); font-weight: 600; }
+  .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s5) var(--s6); align-items: start; }
+  ol { list-style: decimal; padding-inline-start: 1.4rem; }
+  ol li + li { margin-top: var(--s2); }
+  .stack h3 { margin-top: var(--s5); }
+  .stack h3:first-child { margin-top: 0; }
+  .pro { margin-top: var(--s7); }
+  .pro ul { margin-top: var(--s4); border-top: 3px solid var(--ink); }
+  .pro li { display: grid; grid-template-columns: minmax(12rem, 1fr) 2fr; gap: var(--s1) var(--s5); padding-block: var(--s4); border-bottom: 1px solid var(--rule); }
+  @media (max-width: 56rem) { .two { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 40rem) { .pro li { grid-template-columns: 1fr; } .figure span { position: static; display: block; } }
+</style>

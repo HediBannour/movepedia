@@ -1,0 +1,61 @@
+id: mv-1148
+slug: battle-rope-slam
+name: {en: Battle Rope Slam, fr: Frappe de cordes au sol}
+aliases:
+  en: [Rope Slams, Double-Arm Rope Slam]
+  fr: [Slam aux cordes]
+pattern: trunk_flexion
+position: standing
+level: beginner
+goals: [conditioning, power]
+practices: []
+equipment: [battle_ropes]
+muscles:
+  - {id: core, role: primary}
+  - {id: lats, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold one end of the rope in each hand, knees bent.
+    - Lift both arms and stand tall.
+    - Slam the ropes to the floor as you bend your hips.
+    - Repeat with rhythm, back straight.
+  fr:
+    - Tenez une extrémité de corde dans chaque main, genoux pliés.
+    - Levez les deux bras et grandissez-vous.
+    - Frappez le sol avec les cordes en pliant les hanches.
+    - Enchaînez en rythme, dos droit.
+breathing: sharp
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: legs-stay-too-straight, form: stiff}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: battle-rope-slam
+  seconds: 1.1
+  angles:
+    knee: [20, 85]
+    hip: [0, 110]
+    ankle: [-5, 25]
+    shoulder: [75, 130]
+    elbow: [15, 75]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

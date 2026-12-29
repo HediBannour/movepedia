@@ -1,0 +1,60 @@
+id: mv-1069
+slug: power-step-up-jump
+name: {en: Power Step-Up Jump, fr: Montée de marche sautée}
+aliases:
+  en: [Alternating Box Push-Off, Explosive Step-Up]
+  fr: [Changement de pied sauté sur caisse]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place one foot on a stable box, the other on the floor.
+    - Push hard on the raised foot and jump up.
+    - Change feet in the air.
+    - Land with the other foot on the box and go again.
+  fr:
+    - Posez un pied sur une caisse stable, l'autre au sol.
+    - Poussez fort sur le pied surélevé et sautez.
+    - Changez de pied en l'air.
+    - Retombez avec l'autre pied sur la caisse et recommencez.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: power-step-up-jump
+  seconds: 3.2
+  angles:
+    knee: [35, 125]
+    hip: [15, 140]
+    ankle: [-15, 45]
+    shoulder: [15, 65]
+    elbow: [55, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

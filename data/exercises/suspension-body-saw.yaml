@@ -1,0 +1,58 @@
+id: mv-0594
+slug: suspension-body-saw
+name: {en: Suspension Body Saw, fr: "Planche glissée, pieds dans les sangles"}
+aliases:
+  en: [Suspension Strap Body Saw, Suspended Plank Saw, Suspended Body Saw]
+  fr: []
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Put your feet in the straps and rest on your forearms, body straight.
+    - Make one straight line from your head to your heels.
+    - Tighten your belly and buttocks. Push yourself back a little and pull forward again.
+    - Your hips never sink.
+  fr:
+    - Glissez les pieds dans les sangles et posez-vous sur les avant-bras, corps droit.
+    - Formez une ligne droite de la tête aux talons.
+    - Serrez le ventre et les fessiers. Reculez légèrement et revenez vers l'avant.
+    - Le bassin ne s'affaisse jamais.
+breathing: hold
+cautions: [strap, wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-shoulders, form: half}
+  - {id: hips-are-too-high, form: pike}
+easier: [suspension-mountain-climber]
+harder: []
+animation:
+  file: suspension-body-saw
+  seconds: 3.4
+  angles:
+    shoulder: [85, 125]
+    elbow: [60, 100]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-1690
+slug: aqua-jumping-jacks
+name: {en: Aqua Jumping Jacks, fr: Jumping jacks dans l'eau}
+aliases:
+  en: [Water Jumping Jacks, Pool Jumping Jacks, Aquatic Jumping Jacks]
+  fr: [Pantin dans l'eau]
+pattern: jump
+position: standing
+level: beginner
+goals: [conditioning, coordination, warmup]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand in water up to your chest, feet together and arms by your sides.
+    - Jump your feet apart and open your arms under the surface.
+    - Push the water to bring your arms and legs back together.
+    - Land softly with bent knees and find a steady rhythm.
+  fr:
+    - Debout, de l'eau jusqu'à la poitrine, pieds joints et bras le long du corps.
+    - Sautez en écartant les pieds et ouvrez les bras sous la surface.
+    - Repoussez l'eau pour ramener bras et jambes.
+    - Retombez en souplesse, genoux pliés, et trouvez un rythme régulier.
+breathing: rhythm
+cautions: [water]
+mistakes:
+  - {id: arms-stop-too-early, form: small}
+  - {id: knees-cave-in, form: knees}
+easier: []
+harder: []
+animation:
+  file: aqua-jumping-jacks
+  seconds: 1.7
+  angles:
+    knee: [45, 65]
+    hip_side: [5, 20]
+    ankle: [5, 25]
+    shoulder: [10, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

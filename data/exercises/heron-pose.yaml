@@ -1,0 +1,57 @@
+id: mv-1313
+slug: heron-pose
+name: {en: Heron Pose, fr: Posture du héron}
+aliases:
+  en: [Krounchasana]
+  fr: [Krounchasana]
+pattern: stretch
+position: seated
+level: intermediate
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit with one leg folded, its foot beside or under your hip. Raise that hip on a cushion if you tilt.
+    - Bend the other knee and hold that foot or shin with both hands.
+    - Straighten the leg in front of you as far as your back stays long.
+    - Sit tall and breathe. Bend the knee to come out, then change legs.
+  fr:
+    - Asseyez-vous, une jambe repliée, pied à côté de la hanche ou dessous. Surélevez cette hanche avec un coussin si vous penchez.
+    - Pliez l'autre genou et saisissez ce pied ou ce tibia à deux mains.
+    - Tendez la jambe devant vous tant que le dos reste long.
+    - Tenez-vous droit et respirez. Pliez le genou pour sortir, puis changez de jambe.
+breathing: calm
+cautions: [knee, spine]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: stretched-leg-stays-bent, form: knees}
+easier: []
+harder: []
+animation:
+  file: heron-pose
+  seconds: 6.4
+  angles:
+    knee: [5, 60]
+    hip: [115, 140]
+    shoulder: [50, 100]
+    elbow: [15, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,64 @@
+id: mv-1604
+slug: sun-salutation-b
+name: {en: Sun Salutation B, fr: Salutation au soleil B}
+aliases:
+  en: [Surya Namaskar B, Sun Salute B]
+  fr: [Surya Namaskar B]
+pattern: mobility
+position: standing
+level: intermediate
+goals: [warmup, strength, endurance, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: core, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Bend your knees into Chair Pose with your arms raised, then fold forward.
+    - Step back to a plank, lower yourself, lift your chest and push back into downward dog.
+    - Step one foot forward into Warrior I; go through the plank again and do the other side.
+    - Take a few breaths in downward dog, step forward, and rise through Chair Pose.
+  fr:
+    - Pliez les genoux en posture de la chaise, bras levés, puis penchez-vous vers l'avant.
+    - Reculez en planche, descendez, montez la poitrine, puis poussez vers le chien tête en bas.
+    - Avancez un pied en guerrier I ; repassez par la planche et faites l'autre côté.
+    - Prenez quelques respirations en chien tête en bas, avancez les pieds et remontez en passant par la chaise.
+breathing: rhythm
+cautions: [spine, wrist, knee]
+mistakes:
+  - {id: back-rounds-or-sags, form: back}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: moving-ahead-of-the-breath, form: tempo}
+easier: [sun-salutation-a]
+harder: []
+animation:
+  file: sun-salutation-b
+  seconds: 32
+  angles:
+    knee: [15, 160]
+    hip: [-50, 170]
+    hip_side: [0, 25]
+    ankle: [-60, 60]
+    shoulder: [20, 180]
+    elbow: [5, 130]
+    spine: [0, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

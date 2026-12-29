@@ -1,0 +1,58 @@
+id: mv-0147
+slug: dumbbell-feet-elevated-glute-bridge
+name: {en: Dumbbell Feet-Elevated Glute Bridge, fr: Pont fessier pieds surélevés avec haltère}
+aliases:
+  en: [Weighted Feet-Elevated Glute Bridge, Dumbbell Feet-Elevated Hip Bridge]
+  fr: []
+pattern: hinge
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell, box, mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet on a box. Hold a dumbbell across the fold of your hips.
+    - Tuck your pelvis and tighten your belly.
+    - Push through your heels and lift your hips until your body is straight from knees to shoulders.
+    - Lower slowly.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds sur une caisse. Tenez un haltère dans le pli des hanches.
+    - Rentrez légèrement le bassin et serrez le ventre.
+    - Poussez dans les talons et montez les hanches jusqu'à aligner genoux, hanches et épaules.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [band-glute-bridge]
+harder: [barbell-glute-bridge]
+animation:
+  file: dumbbell-feet-elevated-glute-bridge
+  seconds: 3.4
+  angles:
+    hip: [30, 75]
+    ankle: [-45, -30]
+    elbow: [85, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

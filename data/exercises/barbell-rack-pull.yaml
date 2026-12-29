@@ -1,0 +1,62 @@
+id: mv-0095
+slug: barbell-rack-pull
+name: {en: Barbell Rack Pull, fr: Soulevé de terre partiel sur supports}
+aliases:
+  en: [Rack Pull, Rack Pulls, Barbell Rack Pulls]
+  fr: [Rack pull]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, muscle, daily]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with the middle of your feet under the bar, feet hip-width apart. The bar starts on supports at about knee height.
+    - Bend your hips and knees and grip the bar with straight arms, back flat.
+    - Tighten your trunk and push the floor away; the bar stays close to your legs.
+    - Stand tall, then lower the bar the same way.
+  fr:
+    - Placez le milieu des pieds sous la barre, pieds à largeur de hanches. La barre part de supports, à peu près à hauteur de genou.
+    - Fléchissez hanches et genoux et saisissez la barre bras tendus, dos plat.
+    - Gainez-vous et poussez dans le sol ; la barre reste près des jambes.
+    - Tenez-vous droit, puis reposez la barre de la même façon.
+breathing: brace
+cautions: [heavy, back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-start-too-low, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [kettlebell-sumo-deadlift]
+harder: [barbell-deadlift]
+animation:
+  file: barbell-rack-pull
+  seconds: 4.2
+  angles:
+    knee: [5, 50]
+    hip: [5, 100]
+    ankle: [-5, 10]
+    shoulder: [20, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

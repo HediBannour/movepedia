@@ -1,0 +1,58 @@
+id: mv-0332
+slug: landmine-press
+name: {en: Landmine Press, fr: Développé à la barre fixée au sol}
+aliases:
+  en: [Two-Hand Landmine Press, Two-Handed Landmine Press, Bilateral Landmine Press]
+  fr: [Landmine press]
+pattern: vertical_push
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, landmine]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: chest, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand facing the anchored bar and hold its end at your shoulder. Use both hands.
+    - Lean slightly into the bar and tighten your trunk.
+    - Push up and forward until your arms are straight.
+    - Return slowly.
+  fr:
+    - Debout face à la barre fixée au sol, tenez son extrémité à l'épaule. Tenez à deux mains.
+    - Penchez-vous légèrement vers la barre et gainez-vous.
+    - Poussez vers le haut et l'avant jusqu'à tendre les bras.
+    - Revenez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-do-not-straighten, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [viking-press]
+animation:
+  file: landmine-press
+  seconds: 3.2
+  angles:
+    shoulder: [30, 130]
+    elbow: [5, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

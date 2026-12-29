@@ -1,0 +1,69 @@
+id: mv-0140
+slug: barbell-hip-thrust
+name: {en: Barbell Hip Thrust, fr: Poussée de hanches à la barre}
+aliases:
+  en: [Hip Thrust, BB Hip Thrust, Barbell Glute Thrust]
+  fr: [Hip thrust]
+pattern: hinge
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, bench]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on the floor with your upper back against a bench, feet flat. Place the barbell, with a pad, across the fold of your hips.
+    - Tuck your chin and tighten your belly.
+    - Push through your heels and lift your hips until your thighs and trunk are level.
+    - Hold for a moment and lower slowly.
+  fr:
+    - Asseyez-vous au sol, haut du dos contre un banc, pieds à plat. Placez la barre, avec une protection, dans le pli des hanches.
+    - Rentrez le menton et serrez le ventre.
+    - Poussez dans les talons et montez les hanches jusqu'à aligner cuisses et buste.
+    - Marquez un temps et redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [barbell-glute-bridge, kettlebell-hip-thrust, bodyweight-hip-thrust, dumbbell-hip-thrust]
+harder: [b-stance-hip-thrust, hip-thrust-with-band-abduction]
+animation:
+  file: barbell-hip-thrust
+  seconds: 3.4
+  angles:
+    knee: [90, 115]
+    hip: [0, 80]
+    ankle: [-20, 0]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.3389/fphys.2023.1279170
+    authors: Plotkin et al.
+    title: Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift
+    year: 2023
+    read: abstract
+    claim:
+      en: In beginners who trained for nine weeks, this exercise and the squat made the glutes grow about as much. The squat made the thighs grow more.
+      fr: Chez des débutants entraînés neuf semaines, cet exercice et le squat ont fait grossir les fessiers à peu près autant. Le squat a fait grossir davantage les cuisses.
+    passage: Squat and hip thrust training elicited similar gluteal hypertrophy, greater thigh hypertrophy in SQ
+    level: trial
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

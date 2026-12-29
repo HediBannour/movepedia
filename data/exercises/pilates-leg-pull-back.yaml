@@ -1,0 +1,56 @@
+id: mv-1261
+slug: pilates-leg-pull-back
+name: {en: Pilates Leg Pull Back, fr: "Pilates : planche dorsale avec jambe levée"}
+aliases:
+  en: [Leg Pull Up, Leg Pull Supine]
+  fr: [Leg pull back]
+pattern: trunk_stability
+position: support
+level: intermediate
+goals: [strength]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your legs straight and lift your hips with your hands behind you.
+    - Kick one straight leg up.
+    - Lower it slowly without dropping your hips.
+    - Change legs.
+  fr:
+    - Asseyez-vous jambes tendues et levez les hanches, mains derrière vous.
+    - Lancez une jambe tendue vers le haut.
+    - Redescendez-la lentement sans baisser les hanches.
+    - Changez de jambe.
+breathing: lift
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: knees-bend, form: knees}
+  - {id: shoulders-sink-to-the-ears, form: shrug}
+easier: [reverse-plank]
+harder: []
+animation:
+  file: pilates-leg-pull-back
+  seconds: 5
+  angles:
+    hip: [15, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

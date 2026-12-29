@@ -1,0 +1,61 @@
+id: mv-1304
+slug: kneeling-jump-to-squat
+name: {en: Kneeling Jump to Squat, fr: Saut de genoux à squat}
+aliases:
+  en: [Kneeling Jump, Kneeling Squat Jump, Knee Jump, Knees-to-Feet Jump]
+  fr: [Saut depuis les genoux]
+pattern: jump
+position: kneeling
+level: advanced
+goals: [power]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel on a mat with your trunk upright and the tops of your feet on the floor.
+    - Sit back a little and swing your arms behind you.
+    - Swing your arms forward hard, drive your hips up and pull your feet under you.
+    - Land in a squat on both feet, then stand up. Step back down to your knees gently.
+  fr:
+    - À genoux sur un tapis, buste droit, dessus des pieds au sol.
+    - Reculez un peu les hanches et lancez les bras en arrière.
+    - Lancez fort les bras vers l'avant, montez les hanches et ramenez les pieds sous vous.
+    - Réceptionnez-vous en squat sur les deux pieds, puis relevez-vous. Redescendez doucement à genoux.
+breathing: sharp
+cautions: [impact, hard, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: kneeling-jump-to-squat
+  seconds: 4.6
+  angles:
+    knee: [15, 150]
+    hip: [5, 110]
+    hip_side: [5, 20]
+    ankle: [10, 60]
+    shoulder: [10, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

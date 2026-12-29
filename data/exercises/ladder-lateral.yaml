@@ -1,0 +1,59 @@
+id: mv-1098
+slug: ladder-lateral
+name: {en: Lateral Ladder Run, fr: Échelle de côté}
+aliases:
+  en: [Sideways Ladder Drill]
+  fr: [Échelle latérale]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, warmup]
+practices: [running]
+equipment: [ladder]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand sideways at one end of the ladder.
+    - Step into the first square with the leading foot, then the other.
+    - Move sideways, two feet in each square.
+    - Come back leading with the other foot.
+  fr:
+    - Placez-vous de profil à un bout de l'échelle.
+    - Entrez dans la première case avec le pied de tête, puis l'autre.
+    - Avancez de côté, deux pieds par case.
+    - Revenez en commençant par l'autre pied.
+breathing: rhythm
+cautions: [space]
+mistakes:
+  - {id: looking-at-the-feet, form: neck}
+  - {id: landing-on-the-whole-foot, form: heavy}
+  - {id: feet-cross, form: cross}
+  - {id: rushing-the-steps}
+easier: []
+harder: []
+animation:
+  file: ladder-lateral
+  seconds: 1
+  angles:
+    knee: [45, 105]
+    hip: [25, 55]
+    hip_side: [5, 20]
+    ankle: [5, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

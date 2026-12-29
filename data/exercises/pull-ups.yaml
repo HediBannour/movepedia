@@ -1,0 +1,70 @@
+id: mv-0444
+slug: pull-ups
+name: {en: Pull-Up, fr: "Traction, paumes vers l'avant"}
+aliases:
+  en: [Pull Up, Pullups, Strict Pull-Up, Overhand Pull-Up]
+  fr: [Tractions, Pull-up]
+pattern: vertical_pull
+position: hanging
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms. Palms face away from you, hands a little wider than your shoulders.
+    - Pull your shoulders down, away from your ears.
+    - Pull your chest towards the bar until your chin is above it.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Suspendez-vous à la barre, bras tendus. Paumes vers l'avant, mains un peu plus larges que les épaules.
+    - Abaissez les épaules, loin des oreilles.
+    - Tirez la poitrine vers la barre jusqu'à passer le menton.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: chin-stays-below-the-bar, form: half}
+  - {id: legs-kick-to-help, form: kick}
+  - {id: chin-reaches-for-the-bar, form: neck}
+easier: [chin-ups, neutral-grip-pull-up, bench-assisted-pull-up, ring-row, jumping-pull-up]
+harder: [weighted-pull-ups, wide-grip-pull-up, commando-pull-up, explosive-pull-up, sternum-pull-up, chest-to-bar-pull-up, ring-pull-up, towel-pull-up]
+animation:
+  file: pull-ups
+  seconds: 3.4
+  angles:
+    shoulder: [60, 155]
+    elbow: [20, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1519/JSC.0b013e3181f1598c
+    authors: Youdas et al.
+    title: Surface electromyographic activation patterns and elbow joint motion during a pull-up, chin-up, or perfect-pullup™ rotational exercise
+    year: 2010
+    read: abstract
+    claim:
+      en: The biceps and the chest work more with the palms towards you, the lower trapezius with the palms away.
+      fr: Les biceps et les pectoraux travaillent plus paumes vers soi, le bas du trapèze plus paumes vers l'avant.
+    passage: The pectoralis major and biceps brachii had significantly higher EMG activation during the chin-up than during the pull-up, whereas the lower trapezius was significantly more active during the pull-up.
+    level: observational
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

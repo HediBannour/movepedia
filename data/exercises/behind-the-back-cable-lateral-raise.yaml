@@ -1,0 +1,54 @@
+id: mv-1896
+slug: behind-the-back-cable-lateral-raise
+name: {en: Behind-the-Back Cable Lateral Raise, fr: "Élévation latérale à la poulie, câble derrière le dos"}
+aliases:
+  en: [Behind-the-Back Cable Side Raise, Rear Cable Lateral Raise]
+  fr: []
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand sideways to a low pulley and hold the handle behind your back with the far hand, the other hand on your hip.
+    - Bend your elbow slightly.
+    - Lift your arm out to the side to shoulder height.
+    - Lower slowly. Change arms.
+  fr:
+    - Debout, de profil par rapport à une poulie basse, tenez la poignée derrière le dos avec la main la plus éloignée, l'autre main sur la hanche.
+    - Pliez légèrement le coude.
+    - Levez le bras sur le côté jusqu'à hauteur d'épaule.
+    - Redescendez lentement. Changez de bras.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arm-goes-too-high, form: high}
+  - {id: elbow-bends-too-much, form: bent}
+easier: []
+harder: []
+animation:
+  file: behind-the-back-cable-lateral-raise
+  seconds: 3.2
+  angles:
+    shoulder: [15, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

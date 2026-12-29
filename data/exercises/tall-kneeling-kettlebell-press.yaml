@@ -1,0 +1,57 @@
+id: mv-1888
+slug: tall-kneeling-kettlebell-press
+name: {en: Tall-Kneeling Kettlebell Press, fr: Développé à genoux avec kettlebells}
+aliases:
+  en: [Kneeling Kettlebell Shoulder Press, Tall-Kneeling KB Overhead Press]
+  fr: []
+pattern: vertical_push
+position: kneeling
+level: intermediate
+goals: [strength, posture, balance]
+practices: []
+equipment: [kettlebell, mat]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel upright on a mat, hips straight, a kettlebell in each hand at shoulder height, resting against your forearms.
+    - Tighten your belly and buttocks. Do not lean back.
+    - Push the weight straight up until your arms are straight above your head.
+    - Lower it slowly to your shoulders.
+  fr:
+    - À genoux sur un tapis, hanches tendues, un kettlebell dans chaque main à hauteur d'épaules, posé contre l'avant-bras.
+    - Serrez le ventre et les fessiers. Ne vous penchez pas en arrière.
+    - Poussez la charge à la verticale jusqu'à tendre les bras au-dessus de la tête.
+    - Redescendez-la lentement aux épaules.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+easier: []
+harder: []
+animation:
+  file: tall-kneeling-kettlebell-press
+  seconds: 3.2
+  angles:
+    shoulder: [10, 170]
+    elbow: [20, 150]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

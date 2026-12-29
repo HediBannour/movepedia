@@ -1,0 +1,54 @@
+id: mv-1161
+slug: kneeling-shin-stretch
+name: {en: Kneeling Shin Stretch, fr: Étirement des tibias à genoux}
+aliases:
+  en: [Tibialis Stretch, Toes-Pointed Kneel]
+  fr: [Étirement de l'avant de la jambe]
+pattern: stretch
+position: kneeling
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: tibialis, role: primary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel on a mat with the tops of your feet on the floor.
+    - Sit back slowly towards your heels.
+    - Lean on your hands if your knees or ankles feel tight.
+    - Stay for a few easy breaths.
+  fr:
+    - À genoux sur un tapis, dessus des pieds au sol.
+    - Asseyez-vous lentement vers les talons.
+    - Appuyez-vous sur les mains si les genoux ou les chevilles tirent.
+    - Restez quelques respirations tranquilles.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: neck-folds-back, form: neck}
+  - {id: knees-spread-apart, form: knees}
+  - {id: hips-stay-off-the-heels}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: kneeling-shin-stretch
+  seconds: 6.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

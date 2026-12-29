@@ -1,0 +1,58 @@
+id: mv-1387
+slug: shuffle-t-step
+name: {en: Shuffle T-Step, fr: Pas en T (shuffle)}
+aliases:
+  en: [T-Step, Melbourne Shuffle T-Step]
+  fr: [T-step]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [coordination, conditioning]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand on one foot with the other knee lifted.
+    - Turn the toes of the standing foot in, then out, to travel sideways.
+    - Tap the other foot down when the toes turn out, and lift the knee when they turn in.
+    - Change legs to come back.
+  fr:
+    - Debout sur un pied, l'autre genou levé.
+    - Tournez la pointe du pied d'appui vers l'intérieur, puis l'extérieur, pour avancer de côté.
+    - Posez l'autre pied quand la pointe s'ouvre, et montez le genou quand elle se ferme.
+    - Changez de jambe pour revenir.
+breathing: rhythm
+cautions: [knee, space]
+mistakes:
+  - {id: knees-stay-locked, form: stiff}
+  - {id: looking-at-the-feet, form: neck}
+  - {id: foot-does-not-pivot, form: pivot}
+easier: []
+harder: []
+animation:
+  file: shuffle-t-step
+  seconds: 3
+  angles:
+    knee: [30, 90]
+    hip: [10, 60]
+    hip_side: [0, 15]
+    ankle: [-20, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,55 @@
+id: mv-0948
+slug: dumbbell-external-rotation-on-knee
+name: {en: Seated Dumbbell External Rotation, fr: "Rotation externe assise, coude sur le genou"}
+aliases:
+  en: [Elbow-on-Knee External Rotation]
+  fr: [Rotation externe coude sur le genou]
+pattern: shoulder_rotation
+position: seated
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: rotator_cuff, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Sit with one foot on the bench and rest your elbow on that knee.
+    - Hold a light dumbbell, forearm pointing up.
+    - Lower your forearm inwards and down slowly, in front of you.
+    - Turn it back up without lifting your elbow. Change arms after your set.
+  fr:
+    - Asseyez-vous, un pied sur le banc, et posez le coude sur ce genou.
+    - Tenez un haltère léger, avant-bras vertical.
+    - Descendez lentement l'avant-bras vers l'intérieur, devant vous.
+    - Remontez-le sans décoller le coude. Changez de bras après la série.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: elbow-leaves-the-knee, form: elbow}
+  - {id: back-rounds, form: back}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: shoulders-round-forward}
+  - {id: wrist-bends-back}
+easier: []
+harder: []
+animation:
+  file: dumbbell-external-rotation-on-knee
+  seconds: 3.6
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

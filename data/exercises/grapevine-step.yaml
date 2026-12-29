@@ -1,0 +1,61 @@
+id: mv-1274
+slug: grapevine-step
+name: {en: Grapevine Step, fr: Pas de la vigne}
+aliases:
+  en: [Grapevine, Vine Step]
+  fr: [Pas chassé croisé]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, conditioning]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Step to the side with one foot.
+    - Cross the other foot behind it.
+    - Step to the side again.
+    - Bring your feet together with a touch or a clap, then go back.
+  fr:
+    - Faites un pas de côté avec un pied.
+    - Croisez l'autre pied derrière.
+    - Refaites un pas de côté.
+    - Ramenez les pieds avec une touche ou un clap, puis repartez.
+breathing: rhythm
+cautions: [space]
+mistakes:
+  - {id: looking-at-the-feet, form: neck}
+  - {id: knees-stay-locked, form: stiff}
+  - {id: steps-are-too-long, form: long}
+  - {id: rushing-the-steps}
+  - {id: shoulders-creep-up-to-the-ears}
+easier: [step-touch]
+harder: [box-step]
+animation:
+  file: grapevine-step
+  seconds: 4.4
+  angles:
+    knee: [5, 70]
+    hip: [-10, 35]
+    hip_side: [0, 35]
+    ankle: [-20, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

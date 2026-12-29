@@ -1,0 +1,12 @@
+packages:
+  - packages/*
+  - apps/*
+
+# A new version waits one day before it may come in: most poisoned packages are found within hours.
+minimumReleaseAge: 1440
+
+# Two tools that come with Astro ask for old parsers with known weaknesses. The site uses neither of them. Try without these lines at each update of Astro.
+overrides:
+  vite-prerender-plugin>node-html-parser: ^9.0.0
+  svgo>css-select: ^7.0.0
+  svgo>css-what: ^8.1.0

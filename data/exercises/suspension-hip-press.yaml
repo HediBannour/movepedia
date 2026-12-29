@@ -1,0 +1,56 @@
+id: mv-0597
+slug: suspension-hip-press
+name: {en: Suspension Hip Press, fr: Pont fessier aux sangles}
+aliases:
+  en: [Suspension Strap Glute Bridge, Suspended Hip Bridge, Suspended Hip Press]
+  fr: []
+pattern: knee_flexion
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [straps, mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your heels in the straps, knees bent, arms on the floor.
+    - Press your heels down and lift your hips until your knees, hips and shoulders form a straight line.
+    - Keep your knees bent and your hips level.
+    - Lower your hips slowly.
+  fr:
+    - Allongez-vous sur le dos, talons dans les sangles, genoux pliés, bras au sol.
+    - Appuyez sur les talons et montez le bassin jusqu'à aligner genoux, hanches et épaules.
+    - Gardez les genoux pliés et le bassin horizontal.
+    - Redescendez lentement le bassin.
+breathing: lift
+cautions: [strap]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [suspension-hamstring-curl]
+animation:
+  file: suspension-hip-press
+  seconds: 3
+  angles:
+    hip: [20, 55]
+    shoulder: [20, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

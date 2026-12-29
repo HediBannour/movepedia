@@ -1,0 +1,58 @@
+id: mv-1236
+slug: chaturanga
+name: {en: Low Plank Pose, fr: Posture de la planche basse}
+aliases:
+  en: [Chaturanga Dandasana, Four-Limbed Staff Pose]
+  fr: [Chaturanga]
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, posture]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - From a high plank, move your shoulders slightly forward.
+    - Bend your elbows along your ribs.
+    - Stop when your upper arms are level with the floor.
+    - Keep your body straight, or put your knees down.
+  fr:
+    - Depuis la planche bras tendus, avancez légèrement les épaules.
+    - Pliez les coudes le long des côtes.
+    - Arrêtez-vous quand les bras sont parallèles au sol.
+    - Gardez le corps droit, ou posez les genoux.
+breathing: hold
+cautions: [wrist, shoulder]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+  - {id: elbows-flare-out}
+  - {id: shoulders-drop-below-the-elbows}
+easier: [bodyweight-knee-push-ups]
+harder: []
+animation:
+  file: chaturanga
+  seconds: 5.4
+  angles:
+    shoulder: [20, 80]
+    elbow: [5, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,55 @@
+id: mv-1444
+slug: cable-iron-cross
+name: {en: Cable Iron Cross, fr: Croix de fer aux poulies}
+aliases:
+  en: [Cable Crossover Iron Cross, Standing Cable Iron Cross, Cable Cross Pull-Down]
+  fr: [Bras en croix aux poulies hautes]
+pattern: chest_fly
+position: standing
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: chest, role: primary}
+  - {id: lats, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand between two high pulleys with a handle in each hand, arms out to the sides at shoulder height.
+    - Lower your shoulders and tighten your belly.
+    - With almost straight arms, pull both handles down to your hips.
+    - Let your arms rise slowly, no higher than your shoulders.
+  fr:
+    - Placez-vous entre deux poulies hautes, une poignée dans chaque main, bras ouverts sur les côtés à hauteur d'épaules.
+    - Abaissez les épaules et contractez le ventre.
+    - Bras presque tendus, tirez les deux poignées vers les hanches.
+    - Laissez remonter les bras lentement, sans dépasser les épaules.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: cable-iron-cross
+  seconds: 3.6
+  angles:
+    shoulder: [15, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

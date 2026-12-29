@@ -1,0 +1,61 @@
+id: mv-1472
+slug: one-and-a-quarter-squat
+name: {en: One-and-a-Quarter Squat, fr: Squat un et quart}
+aliases:
+  en: [1 1/4 Squat, One and a Quarter Back Squat]
+  fr: [Squat 1 1/4]
+pattern: squat
+position: standing
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet about shoulder-width apart, toes turned out a little. Rest the barbell on your upper back, hands just outside your shoulders.
+    - Bend your hips and knees together and sit down between your heels, chest up.
+    - Go as low as you can with a flat back and your heels down.
+    - Rise a quarter of the way, then go back down.
+    - "Push the floor away and stand up tall: that is one repetition."
+  fr:
+    - Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules.
+    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+    - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
+    - Remontez d'un quart, puis redescendez.
+    - "Poussez dans le sol et redressez-vous complètement : c'est une répétition."
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: squat-is-too-shallow, form: half}
+easier: [barbell-squat]
+harder: []
+animation:
+  file: one-and-a-quarter-squat
+  seconds: 5.8
+  angles:
+    knee: [5, 115]
+    hip: [-5, 115]
+    hip_side: [5, 20]
+    ankle: [10, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

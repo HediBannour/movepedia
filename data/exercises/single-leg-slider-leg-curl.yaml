@@ -1,0 +1,56 @@
+id: mv-0149
+slug: single-leg-slider-leg-curl
+name: {en: Single-Leg Slider Leg Curl, fr: Flexion d'une jambe glissée}
+aliases:
+  en: []
+  fr: []
+pattern: knee_flexion
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [slider, mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your back with one heel on a towel or slider, knee bent, and the other leg in the air.
+    - Lift your hips into a straight line.
+    - Slide your heel away slowly, hips high.
+    - Pull it back under your knee. Change legs after the set.
+  fr:
+    - Allongez-vous sur le dos, un talon sur une serviette ou un patin, genou plié, l'autre jambe en l'air.
+    - Montez les hanches pour former une ligne droite.
+    - Faites glisser lentement le talon vers l'avant, hanches hautes.
+    - Ramenez-le sous le genou. Changez de jambe après la série.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [towel-slide-leg-curl]
+harder: []
+animation:
+  file: single-leg-slider-leg-curl
+  seconds: 4
+  angles:
+    knee: [40, 85]
+    hip: [-5, 20]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

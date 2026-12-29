@@ -1,0 +1,68 @@
+id: mv-0229
+slug: push-up
+name: {en: Push-Up, fr: Pompe}
+aliases:
+  en: [Press-up, Pushup, Full Push-Up]
+  fr: [Pompes, Push-up]
+pattern: horizontal_push
+position: plank
+level: beginner
+goals: [strength, muscle, endurance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands on the floor under your shoulders or a little wider, and walk your feet back.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor.
+    - Push the floor away until your arms are straight.
+  fr:
+    - Mains au sol sous les épaules ou un peu plus larges, pieds reculés.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol.
+    - Repoussez le sol jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [bodyweight-knee-push-ups]
+harder: [decline-push-up, diamond-push-ups, wide-push-up, hand-release-push-up, plyometric-kettlebell-push-up, push-up-with-rotation, clapping-push-up, staggered-push-up, spiderman-push-up, hindu-push-up, ring-push-up, balance-dome-push-up, single-leg-push-up, tempo-push-up, push-up-hold, push-up-jack, deficit-push-up, medicine-ball-push-up, weighted-push-up, band-push-up, sphinx-push-up, push-up-with-shoulder-tap]
+animation:
+  file: push-up
+  seconds: 3
+  angles:
+    shoulder: [55, 80]
+    elbow: [5, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1016/j.jesf.2017.06.003
+    authors: Kikuchi and Nakazato
+    title: Low-load bench press and push-up induce similar muscle hypertrophy and strength gain
+    year: 2017
+    read: abstract
+    claim:
+      en: Over eight weeks, push-ups and a light bench press of similar load gave similar gains in muscle and strength.
+      fr: Sur huit semaines, les pompes et un développé couché léger de charge semblable ont donné des gains de muscle et de force semblables.
+    passage: Push-up exercise with similar load to 40%1RM bench press is comparably effective for muscle hypertrophy and strength gain over an 8-week training period.
+    level: trial
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

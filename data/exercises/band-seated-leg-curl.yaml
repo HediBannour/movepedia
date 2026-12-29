@@ -1,0 +1,53 @@
+id: mv-1807
+slug: band-seated-leg-curl
+name: {en: Band Seated Leg Curl, fr: Flexion des jambes assis avec élastique}
+aliases:
+  en: [Banded Seated Leg Curl, Seated Band Hamstring Curl]
+  fr: [Leg curl assis avec élastique]
+pattern: knee_flexion
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [band, bench]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on a bench facing a band fixed near the floor and loop it behind both ankles, legs almost straight.
+    - Hold the edge of the bench and sit tall.
+    - Bend your knees and pull your heels under the bench.
+    - Return slowly against the pull of the band.
+  fr:
+    - Asseyez-vous sur un banc face à un élastique fixé près du sol et passez-le derrière les deux chevilles, jambes presque tendues.
+    - Tenez le bord du banc, buste droit.
+    - Pliez les genoux et tirez les talons sous le banc.
+    - Revenez lentement en retenant l'élastique.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: only-half-of-the-way-knees, form: half}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: band-seated-leg-curl
+  seconds: 3.4
+  angles:
+    knee: [25, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

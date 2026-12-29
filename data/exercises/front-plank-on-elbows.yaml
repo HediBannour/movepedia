@@ -1,0 +1,54 @@
+id: mv-0489
+slug: front-plank-on-elbows
+name: {en: Front Plank on Elbows, fr: Planche sur les avant-bras}
+aliases:
+  en: [Forearm Plank, Plank]
+  fr: [Gainage, Planche]
+pattern: trunk_stability
+position: plank
+level: beginner
+goals: [strength, endurance, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Rest on your forearms and toes, elbows under your shoulders.
+    - Make one straight line from your head to your heels.
+    - Tighten your belly and buttocks.
+    - Hold and keep breathing. Stop when your hips sink.
+  fr:
+    - En appui sur les avant-bras et les orteils, coudes sous les épaules.
+    - Formez une ligne droite de la tête aux talons.
+    - Serrez le ventre et les fessiers.
+    - Tenez en respirant. Arrêtez quand le bassin s'affaisse.
+breathing: hold
+cautions: [hold]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: head-drops-forward, form: neck}
+easier: [hand-plank, knee-plank]
+harder: [rkc-plank, ab-wheel-rollout-on-the-knees, plank-with-leg-raise, stir-the-pot, pilates-leg-pull-front, stability-ball-plank, plank-with-arm-reach, weighted-plank]
+animation:
+  file: front-plank-on-elbows
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

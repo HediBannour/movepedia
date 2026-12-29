@@ -1,0 +1,65 @@
+id: mv-1520
+slug: hang-snatch-below-the-knees
+name: {en: Hang Snatch below the Knees, fr: Arraché départ sous les genoux}
+aliases:
+  en: [Below-Knee Hang Snatch, Low Hang Snatch, Hang Snatch from Below the Knee]
+  fr: [Hang snatch sous les genoux]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: traps, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with a wide grip, then lower the bar along your legs to just below your knees, back flat, arms straight.
+    - Stand up fast by straightening your hips, knees and ankles.
+    - Keep the bar close and pull yourself under it.
+    - Catch it overhead with straight arms in a squat, then stand tall.
+  fr:
+    - Debout, prise large, descendez la barre le long des jambes jusque sous les genoux, dos plat, bras tendus.
+    - Redressez-vous vite en tendant hanches, genoux et chevilles.
+    - Gardez la barre près du corps et glissez dessous.
+    - Recevez-la au-dessus de la tête, bras tendus, en squat, puis redressez-vous.
+breathing: brace
+cautions: [heavy, technique, overhead]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: []
+harder: []
+animation:
+  file: hang-snatch-below-the-knees
+  seconds: 5.6
+  angles:
+    knee: [5, 130]
+    hip: [-5, 115]
+    hip_side: [5, 20]
+    ankle: [-20, 50]
+    shoulder: [40, 145]
+    elbow: [5, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

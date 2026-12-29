@@ -1,0 +1,53 @@
+id: mv-0853
+slug: plate-twist
+name: {en: Plate Twist, fr: Rotation assise avec un disque}
+aliases:
+  en: [Weighted Russian Twist, Plate Russian Twist]
+  fr: [Russian twist avec disque]
+pattern: rotation
+position: seated
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [plate, mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your knees bent, lean back a little and hold a plate in front of you.
+    - Lift your feet if you can.
+    - Turn your chest and take the plate to one side.
+    - Go to the other side without rushing.
+  fr:
+    - Asseyez-vous, genoux pliés, buste un peu en arrière, et tenez un disque devant vous.
+    - Décollez les pieds si vous le pouvez.
+    - Tournez la poitrine et amenez le disque d'un côté.
+    - Passez de l'autre côté sans vous presser.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: only-the-arms-move, form: arms}
+  - {id: head-drops-forward, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [bodyweight-russian-twist]
+harder: []
+animation:
+  file: plate-twist
+  seconds: 3
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

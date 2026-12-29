@@ -1,0 +1,23 @@
+node_modules/
+.sources/
+build/
+dist/
+.astro/
+.wrangler/
+.dev.vars
+.env*
+*.log
+test-results/
+playwright-report/
+__pycache__/
+*.pyc
+.DS_Store
+# Working notes of the maintainer, not part of the public project
+/A-LIRE.html
+/docs/[0-9]-*.md
+/docs/ETAT.md
+/docs/preuves/
+apps/site/public/m/
+apps/site/public/data/
+apps/site/public/player/
+worker-configuration.d.ts

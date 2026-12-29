@@ -1,0 +1,61 @@
+id: mv-1281
+slug: uppercut
+name: {en: Uppercut, fr: Uppercut}
+aliases:
+  en: [Upward Punch]
+  fr: [Coup de poing remontant]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [power, coordination, conditioning]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Start in your guard and bend your knees slightly.
+    - Lower one shoulder a little.
+    - Push with your legs and turn your hips.
+    - Drive the fist up in front of you, palm towards you.
+  fr:
+    - En garde, pliez légèrement les genoux.
+    - Abaissez un peu une épaule.
+    - Poussez avec les jambes et tournez le bassin.
+    - Montez le poing devant vous, paume vers vous.
+breathing: sharp
+cautions: [strike]
+mistakes:
+  - {id: guard-hand-drops, form: guard}
+  - {id: only-the-arm-works, form: arm}
+  - {id: leaning-back, form: back}
+easier: [hook-punch]
+harder: []
+animation:
+  file: uppercut
+  seconds: 2.3
+  angles:
+    knee: [15, 65]
+    hip: [0, 30]
+    hip_side: [0, 35]
+    ankle: [0, 25]
+    shoulder: [25, 60]
+    elbow: [95, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

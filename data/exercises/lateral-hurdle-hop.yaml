@@ -1,0 +1,58 @@
+id: mv-1067
+slug: lateral-hurdle-hop
+name: {en: Lateral Hurdle Hop, fr: Saut latéral de haie}
+aliases:
+  en: [Side-to-Side Hurdle Hop]
+  fr: [Bond latéral]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: []
+equipment: [hurdles]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand beside a low hurdle or a line.
+    - Jump over it to the side with both feet together.
+    - Jump back as soon as you land.
+    - Keep your knees soft and your hips above your feet.
+  fr:
+    - Debout à côté d'une petite haie ou d'une ligne.
+    - Sautez par-dessus, de côté, pieds joints.
+    - Repartez dès la réception.
+    - Gardez les genoux souples et les hanches au-dessus des pieds.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [lateral-line-hops]
+harder: []
+animation:
+  file: lateral-hurdle-hop
+  seconds: 1.5
+  angles:
+    knee: [70, 85]
+    shoulder: [20, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

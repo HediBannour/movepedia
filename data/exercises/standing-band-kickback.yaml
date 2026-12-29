@@ -1,0 +1,56 @@
+id: mv-0878
+slug: standing-band-kickback
+name: {en: Standing Band Kickback, fr: Extension de hanche debout avec élastique}
+aliases:
+  en: [Band Kickback, Banded Glute Kickback]
+  fr: [Kickback élastique debout]
+pattern: hinge
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [band, support]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Fix the band low in front of you and around one ankle.
+    - Hold on to a support and lean forward a little.
+    - Push the leg back from the hip.
+    - Return slowly without arching your back. Change legs.
+  fr:
+    - Fixez l'élastique bas devant vous et autour d'une cheville.
+    - Tenez-vous à un appui et penchez-vous un peu.
+    - Poussez la jambe vers l'arrière à partir de la hanche.
+    - Revenez lentement sans creuser le dos. Changez de jambe.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: hips-roll-open, form: open}
+  - {id: leg-stops-halfway, form: half}
+easier: [fire-hydrants, standing-hip-extension]
+harder: [cable-kickback]
+animation:
+  file: standing-band-kickback
+  seconds: 3
+  angles:
+    knee: [5, 35]
+    hip: [-15, 25]
+    ankle: [0, 20]
+    elbow: [25, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

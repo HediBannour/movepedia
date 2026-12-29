@@ -1,0 +1,56 @@
+id: mv-1600
+slug: ear-pressure-pose
+name: {en: Ear Pressure Pose, fr: Posture de la pression des oreilles}
+aliases:
+  en: [Karnapidasana, Knee-to-Ear Pose, Raja Halasana]
+  fr: [Karnapidasana]
+pattern: stretch
+position: supine
+level: advanced
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Go into Plough Pose first, weight on your shoulders.
+    - Bend your knees and lower them beside your ears, only as far as is comfortable.
+    - Rest the tops of your feet on the floor and breathe slowly.
+    - Never turn your head. Roll down slowly.
+  fr:
+    - Installez-vous d'abord dans la charrue, poids sur les épaules.
+    - Pliez les genoux et descendez-les de chaque côté des oreilles, seulement jusqu'où c'est confortable.
+    - Posez le dessus des pieds au sol et respirez lentement.
+    - Ne tournez jamais la tête. Déroulez lentement.
+breathing: calm
+cautions: [neckload, spine]
+mistakes:
+  - {id: hips-stay-too-low, form: half}
+  - {id: knees-stay-far-from-the-ears, form: wide}
+easier: [plough-pose]
+harder: []
+animation:
+  file: ear-pressure-pose
+  seconds: 6.4
+  angles:
+    knee: [5, 80]
+    hip: [120, 170]
+    ankle: [-45, -20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

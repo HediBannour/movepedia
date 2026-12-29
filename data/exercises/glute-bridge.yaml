@@ -1,0 +1,59 @@
+id: mv-0135
+slug: glute-bridge
+name: {en: Glute Bridge, fr: Pont fessier}
+aliases:
+  en: [Floor Hip Thrust, Hip Bridge, Glute Bridges]
+  fr: [Relevé de bassin, Pont au sol]
+pattern: hinge
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet flat, close to your hips.
+    - Tuck your pelvis and tighten your belly.
+    - Push through your heels and lift your hips until your body is straight from knees to shoulders.
+    - Lower slowly.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds à plat près des hanches.
+    - Rentrez légèrement le bassin et serrez le ventre.
+    - Poussez dans les talons et montez les hanches jusqu'à aligner genoux, hanches et épaules.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [kneeling-squat, lying-pelvic-tilt]
+harder: [band-glute-bridge, single-leg-glute-bridge, bridge, balance-dome-glute-bridge, dumbbell-glute-bridge, kettlebell-glute-bridge, glute-bridge-with-band-abduction, feet-elevated-glute-bridge, glute-bridge-march, stability-ball-glute-bridge]
+animation:
+  file: glute-bridge
+  seconds: 3.2
+  angles:
+    knee: [85, 110]
+    hip: [-5, 60]
+    shoulder: [20, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

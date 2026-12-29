@@ -1,0 +1,62 @@
+id: mv-1223
+slug: clock-reach
+name: {en: Clock Reach, fr: Horloge sur une jambe}
+aliases:
+  en: [Single-Leg Clock Tap, Star Reach]
+  fr: [Toucher de l'horloge]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, strength]
+practices: []
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: calves, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg in the middle of an imaginary clock.
+    - Bend your knee and touch twelve o'clock with the other foot.
+    - Come back to the middle, then touch three, six and nine.
+    - Change legs.
+  fr:
+    - Debout sur une jambe, au centre d'une horloge imaginaire.
+    - Pliez le genou et touchez midi avec l'autre pied.
+    - Revenez au centre, puis touchez trois, six et neuf heures.
+    - Changez de jambe.
+breathing: hold
+cautions: [balance, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: weight-goes-onto-the-free-foot, form: weight}
+  - {id: back-rounds, form: back}
+  - {id: body-tips-to-one-side}
+  - {id: rushing-the-reps}
+easier: [single-leg-balance]
+harder: [single-leg-balance-reach]
+animation:
+  file: clock-reach
+  seconds: 9
+  angles:
+    knee: [15, 55]
+    hip: [-10, 50]
+    hip_side: [0, 30]
+    ankle: [-25, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,55 @@
+id: mv-1607
+slug: reclining-hand-to-big-toe-pose
+name: {en: Reclining Hand-to-Big-Toe Pose, fr: "Posture allongée, main au gros orteil"}
+aliases:
+  en: [Supta Padangusthasana, Supine Hand-to-Big-Toe Pose]
+  fr: [Supta Padangusthasana]
+pattern: stretch
+position: supine
+level: beginner
+goals: [mobility]
+practices: [yoga]
+equipment: [towel, mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your back with both legs straight.
+    - Lift one leg and take hold of the big toe, or loop a strap around the foot.
+    - Straighten that leg as far as you can while the other one stays on the floor.
+    - Keep your head and shoulders down and breathe. Change legs.
+  fr:
+    - Allongez-vous sur le dos, les deux jambes tendues.
+    - Montez une jambe et saisissez le gros orteil, ou passez une sangle autour du pied.
+    - Tendez cette jambe autant que possible pendant que l'autre reste au sol.
+    - Gardez la tête et les épaules au sol et respirez. Changez de jambe.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: hips-come-off-the-seat, form: hips}
+  - {id: stretched-leg-stays-bent, form: knees}
+easier: []
+harder: []
+animation:
+  file: reclining-hand-to-big-toe-pose
+  seconds: 6.4
+  angles:
+    knee: [5, 70]
+    hip: [65, 140]
+    elbow: [25, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

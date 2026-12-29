@@ -1,0 +1,59 @@
+id: mv-0604
+slug: 90-90-hip-switches
+name: {en: 90/90 Hip Switches, fr: Bascule des genoux assis}
+aliases:
+  en: [90/90 Hip Switch, 90 90 Switches]
+  fr: [90/90, Essuie-glaces]
+pattern: mobility
+position: seated
+level: beginner
+goals: [mobility, warmup]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on the floor with your knees bent and your feet wide apart, hands behind you.
+    - Let both knees fall slowly to one side.
+    - Bring them back up and over to the other side.
+    - Keep your chest tall.
+  fr:
+    - Asseyez-vous au sol, genoux pliés, pieds écartés, mains derrière vous.
+    - Laissez les deux genoux descendre lentement d'un côté.
+    - Ramenez-les et passez de l'autre côté.
+    - Gardez la poitrine haute.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: not-far-enough-hips, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: 90-90-hip-switches
+  seconds: 6
+  angles:
+    knee: [110, 125]
+    hip: [65, 130]
+    hip_side: [5, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

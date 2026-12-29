@@ -1,0 +1,61 @@
+id: mv-0965
+slug: bottoms-up-kettlebell-press
+name: {en: Bottoms-Up Kettlebell Press, fr: Développé kettlebell à l'envers}
+aliases:
+  en: [Upside-Down Kettlebell Press]
+  fr: [Développé bottoms-up]
+pattern: vertical_push
+position: standing
+level: advanced
+goals: [strength, balance]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: forearms, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold a light kettlebell upside down at your shoulder, its base towards the ceiling.
+    - Squeeze the handle hard and keep your wrist straight.
+    - Press it up slowly, forearm vertical.
+    - Lower it just as slowly, away from your face. Change arms after your set.
+  fr:
+    - Tenez un kettlebell léger à l'envers à l'épaule, base vers le plafond.
+    - Serrez fort la poignée et gardez le poignet droit.
+    - Poussez-le lentement vers le haut, avant-bras vertical.
+    - Redescendez aussi lentement, loin du visage. Changez de bras après la série.
+breathing: lift
+cautions: [head, overhead]
+mistakes:
+  - {id: wrist-bends-back, form: wrist}
+  - {id: body-tilts-with-the-weight, form: side}
+  - {id: arm-stops-short, form: half}
+  - {id: elbow-flares-out}
+  - {id: rushing-the-reps}
+easier: [bottoms-up-kettlebell-hold]
+harder: []
+animation:
+  file: bottoms-up-kettlebell-press
+  seconds: 4.2
+  angles:
+    shoulder: [20, 170]
+    elbow: [20, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,53 @@
+id: mv-2014
+slug: decline-oblique-crunch
+name: {en: Decline Oblique Crunch, fr: Enroulement en rotation sur banc décliné}
+aliases:
+  en: [Decline Twisting Crunch, Decline Bench Oblique Crunch]
+  fr: [Crunch oblique décliné]
+pattern: rotation
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [decline_bench]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock your feet and lie on the declined bench.
+    - Rest your hands lightly beside your head and keep your chin off your chest.
+    - Curl your trunk up and turn one shoulder towards the opposite knee.
+    - Lower slowly, then change sides.
+  fr:
+    - Calez les pieds et allongez-vous sur le banc décliné.
+    - Posez légèrement les mains de chaque côté de la tête, menton décollé de la poitrine.
+    - Enroulez le buste et tournez une épaule vers le genou opposé.
+    - Redescendez lentement, puis changez de côté.
+breathing: lift
+cautions: [neck]
+mistakes:
+  - {id: pulling-on-the-neck, form: pull}
+  - {id: only-the-arms-move, form: arms}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: decline-oblique-crunch
+  seconds: 4.4
+  angles:
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

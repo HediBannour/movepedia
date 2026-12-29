@@ -1,0 +1,56 @@
+id: mv-1989
+slug: band-assisted-chin-up
+name: {en: Band-Assisted Chin-Up, fr: "Traction paumes vers soi, assistée par élastique"}
+aliases:
+  en: [Banded Chin-Up, Assisted Chin-Up with Band]
+  fr: [Chin-up assisté]
+pattern: vertical_pull
+position: hanging
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [pullup_bar, band]
+muscles:
+  - {id: lats, role: primary}
+  - {id: biceps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms. Palms face you, hands shoulder-width apart. Loop a band over the bar and put one foot in it.
+    - Pull your shoulders down, away from your ears.
+    - Pull your chest towards the bar until your chin is above it.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Suspendez-vous à la barre, bras tendus. Paumes vers vous, mains à largeur d'épaules. Passez un élastique sur la barre et posez un pied dedans.
+    - Abaissez les épaules, loin des oreilles.
+    - Tirez la poitrine vers la barre jusqu'à passer le menton.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [hang, band]
+mistakes:
+  - {id: chin-stays-below-the-bar, form: half}
+  - {id: legs-kick-to-help, form: kick}
+  - {id: chin-reaches-for-the-bar, form: neck}
+easier: []
+harder: [chin-ups]
+animation:
+  file: band-assisted-chin-up
+  seconds: 3.4
+  angles:
+    shoulder: [10, 165]
+    elbow: [20, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

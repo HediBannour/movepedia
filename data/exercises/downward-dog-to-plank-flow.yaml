@@ -1,0 +1,60 @@
+id: mv-1606
+slug: downward-dog-to-plank-flow
+name: {en: Downward Dog to Plank Flow, fr: Du chien tête en bas à la planche}
+aliases:
+  en: [Down Dog to Plank, Wave Plank, Plank to Downward Dog]
+  fr: [Chien-planche]
+pattern: trunk_stability
+position: support
+level: beginner
+goals: [strength, mobility, warmup]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: lats, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start in Downward-Facing Dog, arms long.
+    - Breathe in and move your shoulders forward over your hands into a plank.
+    - Make one straight line from your head to your heels.
+    - Breathe out and push your hips up and back again.
+  fr:
+    - Partez du chien tête en bas, bras longs.
+    - Inspirez et avancez les épaules au-dessus des mains jusqu'à la planche.
+    - Alignez la tête, le bassin et les talons.
+    - Expirez et repoussez les hanches vers le haut et l'arrière.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: back-rounds-or-sags, form: back}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: moving-ahead-of-the-breath, form: tempo}
+easier: []
+harder: []
+animation:
+  file: downward-dog-to-plank-flow
+  seconds: 5.6
+  angles:
+    knee: [20, 45]
+    hip: [5, 110]
+    ankle: [25, 50]
+    shoulder: [65, 155]
+    elbow: [5, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

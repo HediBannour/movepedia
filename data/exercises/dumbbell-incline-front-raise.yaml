@@ -1,0 +1,56 @@
+id: mv-0304
+slug: dumbbell-incline-front-raise
+name: {en: Dumbbell Incline Front Raise, fr: "Élévation avant, poitrine sur banc incliné"}
+aliases:
+  en: [Incline Dumbbell Front Raise, Back-Supported Incline Front Raise]
+  fr: []
+pattern: rear_delt
+position: prone
+level: beginner
+goals: [muscle, posture]
+practices: []
+equipment: [dumbbell, incline_bench]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie face down on an inclined bench, a light dumbbell in each hand, arms hanging.
+    - Keep your arms almost straight.
+    - Lift them forward until they are in line with your body.
+    - Lower slowly.
+  fr:
+    - Allongez-vous sur le ventre sur un banc incliné, un haltère léger dans chaque main, bras pendants.
+    - Gardez les bras presque tendus.
+    - Levez-les vers l'avant jusqu'à l'alignement du corps.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: elbows-bend-too-much, form: bent}
+easier: []
+harder: []
+animation:
+  file: dumbbell-incline-front-raise
+  seconds: 3.2
+  angles:
+    shoulder: [50, 140]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

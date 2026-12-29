@@ -1,0 +1,54 @@
+id: mv-1900
+slug: alternating-dumbbell-front-raise
+name: {en: Alternating Dumbbell Front Raise, fr: Élévation avant alternée avec haltères}
+aliases:
+  en: [Alternating DB Front Raise, Alternate Dumbbell Front Raise]
+  fr: []
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall, belly tight. Hold a dumbbell in each hand in front of your thighs.
+    - Keep your arms almost straight.
+    - Lift one weight in front of you to shoulder height; the other arm stays down.
+    - Lower slowly, then change arms. Do not lean back.
+  fr:
+    - Debout, ventre serré. Tenez un haltère dans chaque main, devant les cuisses.
+    - Gardez les bras presque tendus.
+    - Levez une charge devant vous à hauteur d'épaule ; l'autre bras reste en bas.
+    - Redescendez lentement, puis changez de bras. Ne vous penchez pas en arrière.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arms-go-too-high, form: high}
+  - {id: elbows-bend-too-much, form: bent}
+easier: []
+harder: []
+animation:
+  file: alternating-dumbbell-front-raise
+  seconds: 5.2
+  angles:
+    shoulder: [20, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

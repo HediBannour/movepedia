@@ -1,0 +1,55 @@
+id: mv-0737
+slug: pilates-single-leg-circles
+name: {en: Pilates Single-Leg Circles, fr: Cercles d'une jambe (Pilates)}
+aliases:
+  en: [Single Leg Circles, One Leg Circle]
+  fr: [Cercles de jambe sur le dos]
+pattern: trunk_stability
+position: supine
+level: beginner
+goals: [mobility, coordination]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: core, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your back with one leg pointing at the ceiling.
+    - Draw a small circle with the whole leg.
+    - Keep your hips and your other leg still.
+    - Change direction, then change legs.
+  fr:
+    - Sur le dos, une jambe vers le plafond.
+    - Tracez un petit cercle avec toute la jambe.
+    - Gardez le bassin et l'autre jambe immobiles.
+    - Changez de sens, puis de jambe.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: hips-roll-open, form: open}
+  - {id: lifted-leg-bends, form: knees}
+easier: []
+harder: [pilates-corkscrew]
+animation:
+  file: pilates-single-leg-circles
+  seconds: 3
+  angles:
+    hip: [55, 110]
+    hip_side: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,64 @@
+id: mv-1442
+slug: kettlebell-sumo-high-pull
+name: {en: Kettlebell Sumo High Pull, fr: Tirage haut sumo au kettlebell}
+aliases:
+  en: [KB Sumo High Pull, Kettlebell Sumo Deadlift High Pull]
+  fr: [SDHP au kettlebell]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet wide, toes turned out, the kettlebell on the floor between them.
+    - Push your hips back, keep your back flat and take the handle with both hands.
+    - Push the floor away and stand up fast.
+    - As your hips open, pull the handle up to your chest, elbows high and wide. Lower it by the same path.
+  fr:
+    - Debout, pieds écartés, orteils vers l'extérieur, le kettlebell au sol entre les pieds.
+    - Reculez les hanches, gardez le dos plat et saisissez l'anse à deux mains.
+    - Repoussez le sol et redressez-vous vivement.
+    - Quand les hanches s'ouvrent, tirez l'anse vers la poitrine, coudes hauts et écartés. Redescendez par le même chemin.
+breathing: sharp
+cautions: [back, shoulder]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: arms-pull-too-early, form: arms}
+  - {id: knees-cave-in, form: knees}
+easier: []
+harder: []
+animation:
+  file: kettlebell-sumo-high-pull
+  seconds: 2.8
+  angles:
+    knee: [5, 105]
+    hip: [0, 130]
+    hip_side: [15, 40]
+    ankle: [-15, 20]
+    shoulder: [25, 50]
+    elbow: [15, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

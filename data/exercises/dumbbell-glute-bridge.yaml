@@ -1,0 +1,57 @@
+id: mv-1780
+slug: dumbbell-glute-bridge
+name: {en: Dumbbell Glute Bridge, fr: Pont fessier avec haltère}
+aliases:
+  en: [DB Glute Bridge, Weighted Glute Bridge]
+  fr: []
+pattern: hinge
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell, mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet flat, close to your hips. Hold a dumbbell across the fold of your hips with both hands.
+    - Tuck your pelvis and tighten your belly.
+    - Push through your heels and lift your hips until your body is straight from knees to shoulders.
+    - Lower slowly.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds à plat près des hanches. Tenez un haltère à deux mains dans le pli des hanches.
+    - Rentrez légèrement le bassin et serrez le ventre.
+    - Poussez dans les talons et montez les hanches jusqu'à aligner genoux, hanches et épaules.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [glute-bridge]
+harder: []
+animation:
+  file: dumbbell-glute-bridge
+  seconds: 3.2
+  angles:
+    knee: [85, 110]
+    hip: [-5, 60]
+    elbow: [65, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

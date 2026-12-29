@@ -1,0 +1,44 @@
+id: mv-1216
+slug: long-exhale-breathing
+name: {en: Long Exhale Breathing, fr: Respiration à expiration longue}
+aliases:
+  en: [Extended Exhale]
+  fr: [Expiration allongée]
+pattern: mobility
+position: seated
+level: beginner
+goals: [recovery, daily]
+practices: [breathing]
+equipment: [chair]
+muscles: []
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit or lie down comfortably.
+    - Breathe in quietly through your nose.
+    - Breathe out slowly, a little longer than you breathed in.
+    - Continue for a few minutes without forcing.
+  fr:
+    - Asseyez-vous ou allongez-vous confortablement.
+    - Inspirez calmement par le nez.
+    - Expirez lentement, un peu plus longtemps que l'inspiration.
+    - Continuez quelques minutes sans forcer.
+breathing: calm
+cautions: [breath]
+mistakes:
+  - {id: forcing-the-breath}
+  - {id: chest-lifts-with-the-breath}
+  - {id: shoulders-creep-up-to-the-ears}
+easier: [belly-breathing]
+harder: [box-breathing]
+animation: null
+sources:
+  - id: movepedia
+    for: [text, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

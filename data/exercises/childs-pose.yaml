@@ -1,0 +1,56 @@
+id: mv-0712
+slug: childs-pose
+name: {en: Child's Pose, fr: Posture de l'enfant}
+aliases:
+  en: [Balasana, Child Pose]
+  fr: [Balasana]
+pattern: stretch
+position: kneeling
+level: beginner
+goals: [recovery, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: lats, role: secondary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel with your big toes together and your knees apart.
+    - Sit back on your heels.
+    - Bend forward and rest your forehead on the mat.
+    - Stretch your arms in front and breathe into your back.
+  fr:
+    - À genoux, gros orteils joints et genoux écartés.
+    - Asseyez-vous sur les talons.
+    - Penchez-vous et posez le front sur le tapis.
+    - Allongez les bras devant et respirez dans le dos.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: hips-stay-off-the-heels, form: half}
+easier: []
+harder: [extended-puppy-pose]
+animation:
+  file: childs-pose
+  seconds: 6.4
+  angles:
+    knee: [115, 160]
+    hip: [115, 145]
+    shoulder: [120, 160]
+    elbow: [5, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

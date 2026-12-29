@@ -1,0 +1,55 @@
+id: mv-1205
+slug: roller-lats
+name: {en: Lat Foam Rolling, fr: Automassage du grand dorsal au rouleau}
+aliases:
+  en: [Foam Rolling the Lats]
+  fr: [Rouleau sur le côté du dos]
+pattern: mobility
+position: side
+level: beginner
+goals: [recovery, mobility]
+practices: [massage]
+equipment: [roller]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your side with a roller just below your armpit, arm stretched overhead.
+    - Lean slightly backwards.
+    - Roll slowly a few centimetres up and down.
+    - Take weight off with the other hand if it is too strong.
+  fr:
+    - Allongez-vous sur le côté, un rouleau juste sous l'aisselle, bras tendu au-dessus de la tête.
+    - Penchez-vous un peu vers l'arrière.
+    - Roulez lentement de quelques centimètres.
+    - Allégez avec l'autre main si c'est trop fort.
+breathing: calm
+cautions: [massage, shoulder]
+mistakes:
+  - {id: head-drops-forward, form: neck}
+  - {id: rolling-too-fast, form: tempo}
+  - {id: pressing-too-hard}
+  - {id: holding-the-breath}
+easier: []
+harder: []
+animation:
+  file: roller-lats
+  seconds: 5.6
+  angles:
+    shoulder: [45, 65]
+    elbow: [5, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

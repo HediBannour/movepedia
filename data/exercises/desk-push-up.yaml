@@ -1,0 +1,56 @@
+id: mv-0780
+slug: desk-push-up
+name: {en: Desk Push-Up, fr: Pompe contre un bureau}
+aliases:
+  en: [Counter Push-Up, Desk Press-Up]
+  fr: [Pompe inclinée au bureau]
+pattern: horizontal_push
+position: plank
+level: beginner
+goals: [strength, muscle]
+practices: [office]
+equipment: [desk]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Put your hands on the edge of a heavy, stable desk, a little wider than your shoulders.
+    - Step back until your body is straight.
+    - Bend your elbows and bring your chest towards the edge.
+    - Push away until your arms are straight.
+  fr:
+    - Posez les mains au bord d'un bureau lourd et stable, un peu plus larges que les épaules.
+    - Reculez jusqu'à avoir le corps droit.
+    - Pliez les coudes et approchez la poitrine du bord.
+    - Repoussez jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [wall-push-up]
+harder: [incline-push-up]
+animation:
+  file: desk-push-up
+  seconds: 3.2
+  angles:
+    shoulder: [60, 75]
+    elbow: [5, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

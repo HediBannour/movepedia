@@ -1,0 +1,60 @@
+id: mv-1663
+slug: power-skip-for-distance
+name: {en: Power Skip for Distance, fr: Sautillés explosifs en longueur}
+aliases:
+  en: [Long Skips, Power Skips for Distance]
+  fr: [Power skip en longueur]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Skip forward at an easy pace to find your rhythm.
+    - On each hop, drive one knee and the opposite arm forward.
+    - Push off to travel as far as you can, not as high.
+    - Land softly on the front of your foot and go straight into the next one.
+  fr:
+    - Avancez en sautillant doucement pour trouver le rythme.
+    - À chaque sautillement, lancez un genou et le bras opposé vers l'avant.
+    - Poussez pour aller le plus loin possible, pas le plus haut.
+    - Retombez en souplesse sur l'avant du pied et enchaînez.
+breathing: sharp
+cautions: [impact, space]
+mistakes:
+  - {id: knees-stay-too-low, form: low}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: torso-leans-back, form: back}
+easier: []
+harder: []
+animation:
+  file: power-skip-for-distance
+  seconds: 1.5
+  angles:
+    knee: [45, 100]
+    hip: [30, 95]
+    ankle: [-5, 30]
+    shoulder: [10, 85]
+    elbow: [50, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

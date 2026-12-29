@@ -1,0 +1,56 @@
+id: mv-1128
+slug: band-upright-row
+name: {en: Band Upright Row, fr: Tirage menton à l'élastique}
+aliases:
+  en: [Resistance Band Upright Row]
+  fr: [Tirage vertical élastique]
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [band]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: traps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand on the band and hold it in front of your thighs.
+    - Lead with your elbows and pull your hands up to your chest.
+    - Stop with your elbows at shoulder height.
+    - Lower slowly.
+  fr:
+    - Debout sur l'élastique, tenez-le devant les cuisses.
+    - Menez avec les coudes et montez les mains vers la poitrine.
+    - Arrêtez-vous quand les coudes sont à hauteur d'épaules.
+    - Redescendez lentement.
+breathing: lift
+cautions: [band, shoulder]
+mistakes:
+  - {id: elbows-go-too-high, form: high}
+  - {id: body-swings-to-help, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: band-upright-row
+  seconds: 3.2
+  angles:
+    shoulder: [20, 95]
+    elbow: [10, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

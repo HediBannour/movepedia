@@ -1,0 +1,63 @@
+id: mv-0527
+slug: snatch-grip-high-pull
+name: {en: Snatch-Grip High Pull, fr: "Tirage haut, prise d'arraché"}
+aliases:
+  en: [High Pull, Snatch High Pull, Wide-Grip High Pull]
+  fr: [High pull]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: traps, role: primary}
+  - {id: glutes, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start with a wide grip, the bar close to your legs, back flat.
+    - Push the floor away and keep the bar close.
+    - Straighten your hips, knees and ankles fast and lift your shoulders. Finish by pulling your elbows high.
+    - Lower the bar under control.
+  fr:
+    - Prise large, barre près des jambes, dos plat.
+    - Poussez dans le sol en gardant la barre près du corps.
+    - Tendez vite hanches, genoux et chevilles et haussez les épaules. Finissez en montant les coudes.
+    - Redescendez la barre en contrôlant.
+breathing: brace
+cautions: [heavy, technique]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+easier: []
+harder: []
+animation:
+  file: snatch-grip-high-pull
+  seconds: 4.4
+  angles:
+    knee: [5, 100]
+    hip: [-5, 145]
+    ankle: [-15, 20]
+    shoulder: [40, 135]
+    elbow: [10, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

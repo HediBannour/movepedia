@@ -1,0 +1,57 @@
+id: mv-0221
+slug: dumbbell-pullover
+name: {en: Dumbbell Pullover, fr: Pullover avec haltère}
+aliases:
+  en: [Pullover, DB Pullover, Flat Bench Dumbbell Pullover, Dumbbell Chest Pullover]
+  fr: [Pull-over]
+pattern: vertical_pull
+position: supine
+level: intermediate
+goals: [muscle, mobility]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: lats, role: primary}
+  - {id: chest, role: primary}
+  - {id: triceps, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back on a bench and hold one dumbbell above your chest with both hands, arms almost straight.
+    - Lower the weight in an arc behind your head.
+    - Stop before your ribs lift or your back arches.
+    - Pull it back above your chest by the same path.
+  fr:
+    - Allongez-vous sur le dos sur un banc et tenez un haltère à deux mains au-dessus de la poitrine, bras presque tendus.
+    - Descendez la charge en arc derrière la tête.
+    - Arrêtez-vous avant que les côtes ne montent ou que le dos ne se creuse.
+    - Ramenez-la au-dessus de la poitrine par le même chemin.
+breathing: lower
+cautions: [shoulder]
+mistakes:
+  - {id: ribs-lift-and-the-back-arches, form: arch}
+  - {id: only-half-of-the-way-shoulders, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: dumbbell-pullover
+  seconds: 3.8
+  angles:
+    shoulder: [105, 175]
+    elbow: [20, 70]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

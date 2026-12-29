@@ -1,0 +1,56 @@
+id: mv-1618
+slug: pilates-kneeling-side-kick
+name: {en: Pilates Kneeling Side Kick, fr: "Pilates : coup de pied sur le côté, à genoux"}
+aliases:
+  en: [Kneeling Side Kick, Kneeling Side Kicks]
+  fr: [Kneeling side kick]
+pattern: hip_abduction
+position: kneeling
+level: advanced
+goals: [strength, balance, coordination]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: obliques, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel, lean to one side and put one hand on the floor under your shoulder; the other hand goes behind your head.
+    - Lift the top leg to hip height, knee straight.
+    - Kick it forward, then swing it back, without moving your trunk.
+    - Keep your chest open and look straight ahead. Change sides.
+  fr:
+    - À genoux, penchez-vous d'un côté et posez une main au sol sous l'épaule ; l'autre main va derrière la tête.
+    - Levez la jambe du dessus à hauteur de hanche, genou tendu.
+    - Lancez-la vers l'avant, puis ramenez-la en arrière, sans bouger le buste.
+    - Gardez la poitrine ouverte et regardez droit devant vous. Changez de côté.
+breathing: rhythm
+cautions: [wrist, balance]
+mistakes:
+  - {id: raised-leg-drops, form: drop}
+  - {id: hips-roll-back, form: roll}
+  - {id: lifted-leg-bends, form: knees}
+easier: [pilates-side-kick]
+harder: []
+animation:
+  file: pilates-kneeling-side-kick
+  seconds: 2.6
+  angles:
+    hip: [-15, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

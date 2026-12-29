@@ -1,0 +1,55 @@
+id: mv-0917
+slug: barbell-board-press
+name: {en: Board Press, fr: Développé couché avec planche}
+aliases:
+  en: [Bench Press with Boards, Two-Board Press]
+  fr: [Développé couché sur cale]
+pattern: horizontal_push
+position: supine
+level: advanced
+goals: [strength]
+practices: []
+equipment: [barbell, bench, rack]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Ask a partner to hold one or more boards on your chest.
+    - Unrack the bar and lower it until it touches the boards.
+    - Pause without letting the bar sink.
+    - Press it back up to straight arms.
+  fr:
+    - Demandez à un partenaire de tenir une ou plusieurs planchettes sur votre poitrine.
+    - Décrochez la barre et descendez-la jusqu'aux planchettes.
+    - Marquez une pause sans relâcher la barre.
+    - Repoussez-la jusqu'à tendre les bras.
+breathing: brace
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: bar-stops-above-the-boards, form: half}
+  - {id: wrists-bend-back}
+easier: []
+harder: []
+animation:
+  file: barbell-board-press
+  seconds: 3.6
+  angles:
+    shoulder: [55, 90]
+    elbow: [15, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

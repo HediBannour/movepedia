@@ -1,0 +1,57 @@
+id: mv-1965
+slug: kneeling-high-pulley-row
+name: {en: Kneeling High Pulley Row, fr: "Tirage haut à la poulie, à genoux"}
+aliases:
+  en: [Kneeling High Cable Row, Kneeling Rope High Row]
+  fr: []
+pattern: horizontal_pull
+position: kneeling
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [cable, mat]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel facing a high pulley and hold one end of the rope in each hand.
+    - Lean back a little and start with straight arms.
+    - Pull the rope towards your upper belly, elbows down and back, and squeeze your shoulder blades together.
+    - Return slowly without letting your shoulders rise.
+  fr:
+    - À genoux face à une poulie haute, tenez un bout de la corde dans chaque main.
+    - Penchez-vous légèrement en arrière et partez bras tendus.
+    - Tirez la corde vers le haut du ventre, coudes vers le bas et l'arrière, et serrez les omoplates.
+    - Revenez lentement sans laisser monter les épaules.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: elbows-stop-too-early, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: kneeling-high-pulley-row
+  seconds: 3.2
+  angles:
+    shoulder: [20, 130]
+    elbow: [20, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

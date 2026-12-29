@@ -1,0 +1,60 @@
+id: mv-1327
+slug: penetration-step
+name: {en: Penetration Step, fr: Pas de pénétration (lutte)}
+aliases:
+  en: [Wrestling Shot, Shot Step, Takedown Step]
+  fr: [Entrée aux jambes]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [power, coordination, conditioning]
+practices: [martial_arts]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Start in a low stance on a mat, one foot ahead, hands in front of you.
+    - Lower your hips, then take a long step forward.
+    - Let your front knee glide down to the mat as your hips keep moving forward, chest up.
+    - Bring the back foot forward and stand up again. Change sides.
+  fr:
+    - En position basse sur un tapis, un pied devant, mains devant vous.
+    - Baissez les hanches, puis faites un grand pas vers l'avant.
+    - Laissez le genou avant glisser jusqu'au tapis pendant que les hanches avancent, poitrine haute.
+    - Ramenez le pied arrière devant et relevez-vous. Changez de côté.
+breathing: sharp
+cautions: [knee]
+mistakes:
+  - {id: back-rounds, form: bend}
+  - {id: eyes-go-to-the-floor, form: head}
+easier: []
+harder: []
+animation:
+  file: penetration-step
+  seconds: 3.2
+  angles:
+    knee: [65, 150]
+    hip: [70, 135]
+    hip_side: [10, 65]
+    ankle: [-45, 40]
+    shoulder: [55, 80]
+    elbow: [65, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

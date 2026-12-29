@@ -1,0 +1,54 @@
+id: mv-1116
+slug: cable-oblique-crunch
+name: {en: Cable Oblique Crunch, fr: Crunch oblique à la poulie}
+aliases:
+  en: [Kneeling Cable Oblique Crunch]
+  fr: [Enroulement oblique à la poulie]
+pattern: trunk_flexion
+position: kneeling
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable, mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel facing the high pulley and hold the rope beside your head.
+    - Curl down and bring one elbow towards the opposite knee.
+    - Let the cable open you up again slowly.
+    - Change sides.
+  fr:
+    - À genoux face à la poulie haute, tenez la corde près de la tête.
+    - Enroulez-vous et amenez un coude vers le genou opposé.
+    - Laissez le câble vous rouvrir lentement.
+    - Changez de côté.
+breathing: lift
+cautions: [neck]
+mistakes:
+  - {id: hips-sit-back-to-pull, form: hips}
+  - {id: only-the-arms-move, form: arms}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: cable-oblique-crunch
+  seconds: 3
+  angles:
+    hip: [10, 25]
+    spine: [5, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

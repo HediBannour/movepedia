@@ -1,0 +1,55 @@
+id: mv-0475
+slug: lying-straight-leg-raise
+name: {en: Lying Straight-Leg Raise, fr: Levée de jambes au sol}
+aliases:
+  en: [Lying Leg Raise, Leg Raise, Supine Straight-Leg Raise, Floor Straight-Leg Raise]
+  fr: [Relevé de jambes]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your legs straight and your hands beside your hips.
+    - Press your lower back into the floor.
+    - Lift your legs together until they point up.
+    - Lower them slowly and stop before your back arches.
+  fr:
+    - Allongez-vous sur le dos, jambes tendues, mains près des hanches.
+    - Plaquez le bas du dos au sol.
+    - Levez les deux jambes jusqu'à la verticale.
+    - Redescendez-les lentement et arrêtez-vous avant que le dos ne se creuse.
+breathing: lift
+cautions: [lowback]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [reverse-crunch, lying-flutter-kicks]
+harder: [bench-dragon-flag]
+animation:
+  file: lying-straight-leg-raise
+  seconds: 3.6
+  angles:
+    hip: [10, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

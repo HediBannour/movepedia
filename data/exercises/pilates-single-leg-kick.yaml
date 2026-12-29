@@ -1,0 +1,54 @@
+id: mv-0753
+slug: pilates-single-leg-kick
+name: {en: Pilates Single-Leg Kick, fr: "Battement d'une jambe, sur le ventre (Pilates)"}
+aliases:
+  en: [Single Leg Kick]
+  fr: [Single leg kick]
+pattern: knee_flexion
+position: prone
+level: beginner
+goals: [strength, coordination]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your stomach, propped on your forearms.
+    - Lift your belly and lengthen your lower back.
+    - Kick one heel towards your buttock with two small beats.
+    - Change legs and keep your chest lifted.
+  fr:
+    - Sur le ventre, en appui sur les avant-bras.
+    - Rentrez le ventre et allongez le bas du dos.
+    - Ramenez un talon vers la fesse en deux petits battements.
+    - Changez de jambe et gardez la poitrine haute.
+breathing: rhythm
+cautions: [spine]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: lower-back-arches, form: arch}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: [pilates-double-leg-kick]
+animation:
+  file: pilates-single-leg-kick
+  seconds: 2.4
+  angles:
+    knee: [20, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

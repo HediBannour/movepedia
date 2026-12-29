@@ -1,0 +1,60 @@
+id: mv-0651
+slug: bounds
+name: {en: Bounds, fr: Foulées bondissantes}
+aliases:
+  en: [Bounding, Running Bounds, Alternate-Leg Bounds]
+  fr: []
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: quads, role: primary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Start with a few running steps.
+    - Push off hard with one leg and drive the other knee up.
+    - Fly forward.
+    - Land on the other foot, under your body, and push off again.
+  fr:
+    - Partez en quelques foulées.
+    - Poussez fort sur une jambe et montez l'autre genou.
+    - Projetez-vous vers l'avant.
+    - Posez l'autre pied sous le corps et repoussez.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: knees-stay-too-low, form: low}
+easier: []
+harder: []
+animation:
+  file: bounds
+  seconds: 1.1
+  angles:
+    knee: [5, 145]
+    hip: [-5, 95]
+    ankle: [-25, 40]
+    shoulder: [10, 70]
+    elbow: [25, 95]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

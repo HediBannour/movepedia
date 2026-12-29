@@ -1,0 +1,59 @@
+id: mv-0990
+slug: hand-release-push-up
+name: {en: Hand-Release Push-Up, fr: Pompe mains décollées}
+aliases:
+  en: [Dead-Stop Push-Up]
+  fr: [Pompe avec relâche des mains]
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, endurance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - From a high plank, lower yourself until your chest rests on the floor.
+    - Lift your hands off the floor for a moment.
+    - Put them back beside your chest and tighten your belly.
+    - Push up in one piece.
+  fr:
+    - Depuis la planche, descendez jusqu'à poser la poitrine au sol.
+    - Décollez les mains un instant.
+    - Reposez-les près de la poitrine et contractez le ventre.
+    - Repoussez d'un seul bloc.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+  - {id: elbows-flare-out}
+easier: [push-up]
+harder: []
+animation:
+  file: hand-release-push-up
+  seconds: 4.2
+  angles:
+    ankle: [15, 30]
+    shoulder: [55, 80]
+    elbow: [5, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

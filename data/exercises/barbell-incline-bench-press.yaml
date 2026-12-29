@@ -1,0 +1,66 @@
+id: mv-0193
+slug: barbell-incline-bench-press
+name: {en: Barbell Incline Bench Press, fr: Développé incliné à la barre}
+aliases:
+  en: [Incline Bench Press, Incline Barbell Press, Incline BB Bench Press]
+  fr: [Développé incliné]
+pattern: horizontal_push
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, incline_bench, rack]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the bench at about 30 degrees and lie back with your feet flat and your shoulder blades pulled together. Hold the barbell with your palms facing your feet; it comes down to your upper chest.
+    - Lift the bar out and bring it above your shoulders, arms straight.
+    - Lower it slowly to the middle of your chest, elbows at about 45 to 70 degrees from your sides.
+    - Push it back up until your arms are straight.
+  fr:
+    - Réglez le banc à 30 degrés environ et installez-vous, pieds à plat, omoplates serrées. Tenez la barre, paumes vers les pieds ; elle descend vers le haut de la poitrine.
+    - Décrochez la barre et amenez-la au-dessus des épaules, bras tendus.
+    - Descendez-la lentement au milieu de la poitrine, coudes écartés du corps d'environ 45 à 70 degrés.
+    - Repoussez-la jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: [dumbbell-incline-bench-press]
+harder: [barbell-high-incline-bench-press, reverse-grip-incline-bench-press]
+animation:
+  file: barbell-incline-bench-press
+  seconds: 3.6
+  angles:
+    shoulder: [60, 85]
+    elbow: [15, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.70252/FDNB1158
+    authors: Chaves et al.
+    title: Effects of Horizontal and Incline Bench Press on Neuromuscular Adaptations in Untrained Young Men
+    year: 2020
+    read: abstract
+    claim:
+      en: In beginners, the top of the chest grew more with this version than with the flat bench. Gains in strength were similar.
+      fr: Chez des débutants, le haut des pectoraux a plus grossi avec cette version que sur banc plat. Les gains de force étaient semblables.
+    passage: The changes in the second intercostal space of the pectoralis major was greatest in the incline pressure group compared with the horizontal
+    level: trial
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

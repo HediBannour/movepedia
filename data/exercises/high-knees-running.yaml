@@ -1,0 +1,62 @@
+id: mv-0650
+slug: high-knees-running
+name: {en: High Knees Running, fr: Montées de genoux}
+aliases:
+  en: [High Knees, High Knees Sprint in Place, Running High Knees]
+  fr: [Montée de genoux]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall, eyes forward, shoulders relaxed. Lift your knees to hip height, on the spot or moving slowly.
+    - Take short, light steps and land under your body.
+    - Swing your bent arms from the shoulders.
+    - Keep a pace at which you control your breathing.
+  fr:
+    - Tenez-vous droit, regard devant, épaules relâchées. Montez les genoux à hauteur de hanche, sur place ou en avançant peu.
+    - Faites des pas courts et légers, le pied sous le corps.
+    - Balancez les bras pliés à partir des épaules.
+    - Gardez une allure où vous contrôlez votre respiration.
+breathing: rhythm
+cautions: [cardio, impact]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: knees-stay-too-low, form: low}
+easier: [butt-kicks, jogging-in-place]
+harder: []
+animation:
+  file: high-knees-running
+  seconds: 0.6
+  angles:
+    knee: [30, 145]
+    hip: [15, 125]
+    hip_side: [0, 15]
+    ankle: [-30, 20]
+    shoulder: [15, 50]
+    elbow: [85, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

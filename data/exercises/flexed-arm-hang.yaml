@@ -1,0 +1,55 @@
+id: mv-0997
+slug: flexed-arm-hang
+name: {en: Flexed-Arm Hang, fr: Maintien menton au-dessus de la barre}
+aliases:
+  en: [Chin-Over-Bar Hold, Bent-Arm Hang]
+  fr: [Suspension bras fléchis]
+pattern: vertical_pull
+position: hanging
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [pullup_bar, box]
+muscles:
+  - {id: lats, role: primary}
+  - {id: biceps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Step on a box and take the bar with your chin above it.
+    - Lift your feet and keep your elbows close.
+    - Hold still and keep breathing.
+    - Lower yourself slowly when you get tired.
+  fr:
+    - Montez sur une caisse et prenez la barre, menton au-dessus.
+    - Décollez les pieds et gardez les coudes serrés.
+    - Tenez immobile en continuant à respirer.
+    - Redescendez lentement quand vous fatiguez.
+breathing: hold
+cautions: [hang]
+mistakes:
+  - {id: chin-stays-below-the-bar, form: low}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: holding-the-breath}
+  - {id: legs-kick-to-help}
+easier: []
+harder: [negative-pull-up]
+animation:
+  file: flexed-arm-hang
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

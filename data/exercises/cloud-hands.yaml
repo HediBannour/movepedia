@@ -1,0 +1,62 @@
+id: mv-1293
+slug: cloud-hands
+name: {en: Cloud Hands, fr: Mains comme des nuages}
+aliases:
+  en: [Wave Hands Like Clouds, Yun Shou]
+  fr: [Yun shou]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, coordination, mobility]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet wide and your knees soft.
+    - One hand passes in front of your face, the other in front of your belly.
+    - Turn your waist slowly and move your weight to that side.
+    - Swap your hands and turn the other way.
+  fr:
+    - Debout, pieds écartés, genoux souples.
+    - Une main passe devant le visage, l'autre devant le ventre.
+    - Tournez lentement la taille et passez le poids de ce côté.
+    - Inversez les mains et tournez dans l'autre sens.
+breathing: calm
+cautions: [balance]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: body-leans-to-the-side, form: lean}
+  - {id: standing-too-tall, form: tall}
+  - {id: rushing-the-steps}
+easier: []
+harder: []
+animation:
+  file: cloud-hands
+  seconds: 7.2
+  angles:
+    knee: [40, 60]
+    hip: [10, 35]
+    hip_side: [10, 35]
+    shoulder: [40, 105]
+    elbow: [10, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

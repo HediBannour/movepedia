@@ -1,0 +1,62 @@
+id: mv-0666
+slug: steady-state-rowing-machine
+name: {en: Steady-State Rowing Machine, fr: Rameur à allure régulière}
+aliases:
+  en: [Indoor Rowing, Rowing Machine]
+  fr: [Rameur, Ergomètre]
+pattern: locomotion
+position: seated
+level: beginner
+goals: [conditioning, endurance]
+practices: []
+equipment: [rower]
+muscles:
+  - {id: quads, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Strap in your feet and hold the handle, arms straight, back flat.
+    - Push with your legs first.
+    - Then lean back slightly and pull the handle to your lower ribs.
+    - "Return in the reverse order: arms, trunk, legs."
+  fr:
+    - Attachez les pieds et tenez la poignée, bras tendus, dos plat.
+    - Poussez d'abord avec les jambes.
+    - Inclinez-vous ensuite légèrement et tirez la poignée vers le bas des côtes.
+    - "Revenez dans l'ordre inverse : bras, buste, jambes."
+breathing: rhythm
+cautions: [cardio, back]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: leaning-too-far-back, form: over}
+easier: []
+harder: [rowing-intervals]
+animation:
+  file: steady-state-rowing-machine
+  seconds: 2.6
+  angles:
+    knee: [35, 130]
+    hip: [75, 155]
+    ankle: [-10, 55]
+    shoulder: [25, 120]
+    elbow: [5, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

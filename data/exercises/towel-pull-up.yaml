@@ -1,0 +1,56 @@
+id: mv-1994
+slug: towel-pull-up
+name: {en: Towel Pull-Up, fr: Traction à la serviette}
+aliases:
+  en: [Towel Grip Pull-Up, Two-Towel Pull-Up]
+  fr: []
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength, endurance]
+practices: []
+equipment: [pullup_bar, towel]
+muscles:
+  - {id: lats, role: primary}
+  - {id: forearms, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Loop two strong towels over the bar, take one in each hand and hang with straight arms.
+    - Pull your shoulders down, away from your ears.
+    - Squeeze the towels hard and pull your chest up until your chin is level with your hands.
+    - Lower slowly. Stop before your grip gives way.
+  fr:
+    - Passez deux serviettes solides sur la barre, prenez-en une dans chaque main et suspendez-vous bras tendus.
+    - Abaissez les épaules, loin des oreilles.
+    - Serrez fort les serviettes et tirez-vous vers le haut jusqu'à amener le menton à hauteur des mains.
+    - Redescendez lentement. Arrêtez avant que la prise ne lâche.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: chin-stays-below-the-hands, form: half}
+  - {id: legs-kick-to-help, form: kick}
+  - {id: head-pushes-forward, form: neck}
+easier: [pull-ups]
+harder: []
+animation:
+  file: towel-pull-up
+  seconds: 3.4
+  angles:
+    shoulder: [20, 175]
+    elbow: [5, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

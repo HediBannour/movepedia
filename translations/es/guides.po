@@ -1,0 +1,1306 @@
+# Movepedia in Spanish: guides and tests.
+# Draft written by an AI on 26 December 2026. Nobody has read it: that is what "fuzzy" means on every text.
+# Take the mark off a text when you have read and corrected it. How it works: docs/TRANSLATING.md
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Source-Language: en\n"
+
+#. French: Les muscles en quelques mots
+#, fuzzy
+msgctxt "guides/anatomy/title"
+msgid "Muscles in a few words"
+msgstr "Los músculos en pocas palabras"
+
+#. French: Un muscle ne sait que tirer. Il fait bouger les articulations qu'il croise. C'est pourquoi les muscles travaillent par paires et en équipe, et pourquoi un exercice en fait travailler plusieurs.
+#, fuzzy
+msgctxt "guides/anatomy/short"
+msgid "A muscle can only pull. It moves the joints that it crosses. That is why muscles work in pairs and in teams, and why one exercise trains several at once."
+msgstr "Un músculo solo puede tirar. Mueve las articulaciones que cruza. Por eso los músculos trabajan en parejas y en equipo, y por eso un ejercicio entrena varios a la vez."
+
+#. French: Tirer, jamais pousser
+#, fuzzy
+msgctxt "guides/anatomy/parts/0/title"
+msgid "Pulling, never pushing"
+msgstr "Tirar, nunca empujar"
+
+#. French: Un muscle s'attache à des os de part et d'autre d'une articulation. Quand il se raccourcit, il les rapproche. Pour repousser un objet, le triceps tire et tend le coude.
+#, fuzzy
+msgctxt "guides/anatomy/parts/0/text/0"
+msgid "A muscle is fixed to bones on both sides of a joint. When it shortens, it brings them closer. To push something away, the triceps pulls the elbow straight."
+msgstr "Un músculo está fijado a huesos a ambos lados de una articulación. Cuando se acorta, los acerca. Para empujar algo, el tríceps tira del codo hasta estirarlo."
+
+#. French: Le muscle de l'autre côté fait l'inverse. Le biceps plie le coude, le triceps le tend. Travaillez les deux côtés.
+#, fuzzy
+msgctxt "guides/anatomy/parts/0/text/1"
+msgid "The muscle on the other side does the opposite. The biceps bends the elbow, the triceps straightens it. Train both sides."
+msgstr "El músculo del otro lado hace lo contrario. El bíceps dobla el codo, el tríceps lo estira. Entrene los dos lados."
+
+#. French: Trois façons de travailler
+#, fuzzy
+msgctxt "guides/anatomy/parts/1/title"
+msgid "Three ways to work"
+msgstr "Tres formas de trabajar"
+
+#. French: Un muscle travaille en se raccourcissant (se lever), en tenant (rester à mi-hauteur) et en s'allongeant sous une charge (s'asseoir lentement). Ce sont les mouvements nouveaux avec beaucoup de descente qui donnent des courbatures.
+#, fuzzy
+msgctxt "guides/anatomy/parts/1/text/0"
+msgid "A muscle works while it shortens (standing up), while it holds (staying halfway), and while it lengthens under a load (sitting down slowly). New movements with a lot of lowering are the ones that make you sore."
+msgstr "Un músculo trabaja mientras se acorta (al levantarse), mientras sostiene (al quedarse a medio camino) y mientras se alarga bajo una carga (al sentarse despacio). Los movimientos nuevos con mucha bajada son los que dan agujetas."
+
+#. French: Quelle quantité de muscle
+#, fuzzy
+msgctxt "guides/anatomy/parts/2/title"
+msgid "How much muscle"
+msgstr "Cuánto músculo"
+
+#. French: Chez 468 adultes mesurés par IRM, le muscle représentait environ 38 % du poids du corps chez les hommes et 31 % chez les femmes.
+#, fuzzy
+msgctxt "guides/anatomy/parts/2/text/0"
+msgid "In 468 adults measured by MRI, muscle made up about 38% of body weight in men and 31% in women."
+msgstr "En 468 adultos medidos por resonancia magnética, el músculo representaba alrededor del 38% del peso corporal en los hombres y del 31% en las mujeres."
+
+#. French: Cette quantité baisse nettement à partir de 50 ans environ, surtout dans les jambes.
+#, fuzzy
+msgctxt "guides/anatomy/parts/2/text/1"
+msgid "The amount falls clearly from about the age of 50, above all in the legs."
+msgstr "La cantidad baja claramente a partir de los 50 años, sobre todo en las piernas."
+
+#. French: Ouvrez la page Muscles, tournez le corps et cliquez : chaque muscle montre à quoi il sert et quels exercices le travaillent.
+#, fuzzy
+msgctxt "guides/anatomy/practice/0"
+msgid "Open the page Muscles, turn the body and click: each muscle shows what it does and which exercises train it."
+msgstr "Abra la página Músculos, gire el cuerpo y haga clic: cada músculo muestra lo que hace y qué ejercicios lo entrenan."
+
+#. French: Sur Movepedia, le rouge montre les muscles qui mènent le mouvement et les hachures orange ceux qui aident. C'est une estimation d'après le mouvement, pas une mesure.
+#, fuzzy
+msgctxt "guides/anatomy/practice/1"
+msgid "On Movepedia, red shows the muscles that lead the movement and orange stripes those that help. It is an estimate from the movement, not a measurement."
+msgstr "En Movepedia, el rojo muestra los músculos que dirigen el movimiento y las rayas naranjas los que ayudan. Es una estimación a partir del movimiento, no una medida."
+
+#. French: Pourquoi un exercice est difficile
+#, fuzzy
+msgctxt "guides/biomechanics/title"
+msgid "Why an exercise is hard"
+msgstr "Por qué un ejercicio es difícil"
+
+#. French: Ce qui compte n'est pas seulement le poids, mais sa distance à l'articulation. Éloigner une charge ou changer un angle modifie davantage l'exercice qu'ajouter un disque.
+#, fuzzy
+msgctxt "guides/biomechanics/short"
+msgid "What counts is not only the weight, but how far it is from the joint. Moving a load away, or changing an angle, changes the exercise more than adding a plate."
+msgstr "No cuenta solo el peso, sino la distancia que lo separa de la articulación. Alejar una carga o cambiar un ángulo cambia el ejercicio más que añadir un disco."
+
+#. French: Le levier
+#, fuzzy
+msgctxt "guides/biomechanics/parts/0/title"
+msgid "The lever"
+msgstr "La palanca"
+
+#. French: Tenez une bouteille près de vous, puis bras tendu. Même bouteille, mais l'épaule travaille bien plus : la charge est plus loin de l'articulation. Cette distance s'appelle le bras de levier.
+#, fuzzy
+msgctxt "guides/biomechanics/parts/0/text/0"
+msgid "Hold a bottle close to you, then with a straight arm. Same bottle, but the shoulder works much harder: the load is farther from the joint. This distance is called the lever arm."
+msgstr "Sostenga una botella cerca del cuerpo y luego con el brazo estirado. Es la misma botella, pero el hombro trabaja mucho más: la carga está más lejos de la articulación. Esta distancia se llama brazo de palanca."
+
+#. French: C'est pour cela qu'une pompe sur les genoux est plus facile, et qu'une planche devient plus dure quand les coudes avancent.
+#, fuzzy
+msgctxt "guides/biomechanics/parts/0/text/1"
+msgid "That is why a push-up on the knees is easier, and why a plank gets harder as the elbows move forward."
+msgstr "Por eso una flexión con las rodillas en el suelo es más fácil, y por eso una plancha se vuelve más dura cuando los codos avanzan."
+
+#. French: Amplitude complète ou partielle ?
+#, fuzzy
+msgctxt "guides/biomechanics/parts/1/title"
+msgid "Full or partial range?"
+msgstr "¿Recorrido completo o parcial?"
+
+#. French: Sur 16 études, travailler sur toute l'amplitude donnait plus de force, et plus de muscle dans les jambes, que des mouvements partiels.
+#, fuzzy
+msgctxt "guides/biomechanics/parts/1/text/0"
+msgid "Across 16 studies, moving through the full range gave more strength, and more muscle in the legs, than partial movements."
+msgstr "En 16 estudios, moverse en todo el recorrido dio más fuerza, y más músculo en las piernas, que los movimientos parciales."
+
+#. French: L'amplitude complète est celle que vous contrôlez sans douleur. Elle n'est pas la même pour tout le monde.
+#, fuzzy
+msgctxt "guides/biomechanics/parts/1/text/1"
+msgid "Full range means the range that you control without pain. It is not the same for everyone."
+msgstr "Recorrido completo quiere decir el que usted controla sin dolor. No es igual para todos."
+
+#. French: Il n'y a pas un seul bon squat
+#, fuzzy
+msgctxt "guides/biomechanics/parts/2/title"
+msgid "There is no single right squat"
+msgstr "No hay una sola sentadilla correcta"
+
+#. French: Un squat fait bouger ensemble les chevilles, les genoux, les hanches et la colonne. Deux personnes au geste correct ne se ressemblent pas.
+#, fuzzy
+msgctxt "guides/biomechanics/parts/2/text/0"
+msgid "A squat moves the ankles, knees, hips and spine together. Two people with good form do not look the same."
+msgstr "Una sentadilla mueve a la vez los tobillos, las rodillas, las caderas y la columna. Dos personas con buena ejecución no se ven iguales."
+
+#. French: Dans une petite étude sur 11 hommes, ceux dont les chevilles se pliaient davantage gardaient le tronc plus droit. La longueur des cuisses n'expliquait pas nettement la différence.
+#, fuzzy
+msgctxt "guides/biomechanics/parts/2/text/1"
+msgid "In a small study of 11 men, those whose ankles bent further kept the trunk more upright. The length of the thighs did not clearly explain the difference."
+msgstr "En un pequeño estudio con 11 hombres, aquellos cuyos tobillos se doblaban más mantenían el tronco más erguido. La longitud de los muslos no explicaba claramente la diferencia."
+
+#. French: Trop dur ? Raccourcissez le levier avant d'abandonner : pliez les genoux, rapprochez la charge, surélevez les mains.
+#, fuzzy
+msgctxt "guides/biomechanics/practice/0"
+msgid "Too hard? Shorten the lever before you give up: bend the knees, bring the load closer, raise the hands."
+msgstr "¿Demasiado difícil? Acorte la palanca antes de renunciar: doble las rodillas, acerque la carga, eleve las manos."
+
+#. French: Ralentissez la figure sur une fiche et observez les angles : le point le plus dur est souvent celui où la charge est la plus éloignée de l'articulation.
+#, fuzzy
+msgctxt "guides/biomechanics/practice/1"
+msgid "Slow the figure down on an exercise page and watch the angles: the hardest point is often where the load is farthest from the joint."
+msgstr "Ponga la figura más despacio en una página de ejercicio y mire los ángulos: el punto más duro suele estar donde la carga queda más lejos de la articulación."
+
+#. French: Respirer pendant l'effort
+#, fuzzy
+msgctxt "guides/breathing/title"
+msgid "Breathing during effort"
+msgstr "Respirar durante el esfuerzo"
+
+#. French: Avec des charges légères ou moyennes, soufflez pendant l'effort. Avec des charges lourdes, la plupart des gens bloquent un instant leur respiration. Cela rigidifie le tronc et fait monter la tension.
+#, fuzzy
+msgctxt "guides/breathing/short"
+msgid "With light and medium loads, breathe out while you push or pull. With heavy loads, most people hold their breath for a moment. It stiffens the trunk and raises blood pressure."
+msgstr "Con cargas ligeras y medias, espire mientras empuja o tira. Con cargas pesadas, la mayoría de las personas aguanta la respiración un momento. Eso pone rígido el tronco y sube la tensión arterial."
+
+#. French: Bloquer sa respiration
+#, fuzzy
+msgctxt "guides/breathing/parts/0/title"
+msgid "Holding your breath"
+msgstr "Aguantar la respiración"
+
+#. French: Au-dessus de 80 % du maximum, ou près de l'échec, un court blocage est inévitable.
+#, fuzzy
+msgctxt "guides/breathing/parts/0/text/0"
+msgid "Above 80% of the maximum, or close to failure, a short hold is unavoidable."
+msgstr "Por encima del 80% del máximo, o cerca del fallo, un breve bloqueo es inevitable."
+
+#. French: Ce blocage augmente la pression dans le ventre, ce qui peut aider le tronc à rester rigide. Il augmente aussi la tension artérielle.
+#, fuzzy
+msgctxt "guides/breathing/parts/0/text/1"
+msgid "The hold raises the pressure in the belly, which may help the trunk stay stiff. It also raises blood pressure."
+msgstr "El bloqueo aumenta la presión en el vientre, lo que puede ayudar al tronco a mantenerse rígido. También sube la tensión arterial."
+
+#. French: Respirer pour se calmer
+#, fuzzy
+msgctxt "guides/breathing/parts/1/title"
+msgid "Breathing to calm down"
+msgstr "Respirar para calmarse"
+
+#. French: Dans 12 essais avec 785 adultes, des exercices de respiration s'accompagnaient d'un peu moins de stress que l'absence d'exercice. La plupart de ces essais avaient des défauts.
+#, fuzzy
+msgctxt "guides/breathing/parts/1/text/0"
+msgid "In 12 trials with 785 adults, breathing exercises went with a little less stress than doing nothing special. Most of these trials had flaws."
+msgstr "En 12 ensayos con 785 adultos, los ejercicios de respiración se acompañaron de un poco menos de estrés que no hacer nada especial. La mayoría de estos ensayos tenía defectos."
+
+#. French: Inspirez sur la partie facile, soufflez sur la partie difficile. Si vous perdez le fil, continuez simplement à respirer.
+#, fuzzy
+msgctxt "guides/breathing/practice/0"
+msgid "Breathe in on the easy part, out on the hard part. If you lose count, just keep breathing."
+msgstr "Inspire en la parte fácil y espire en la difícil. Si pierde la cuenta, simplemente siga respirando."
+
+#. French: Hypertension, maladie du cœur ou des yeux, grossesse : demandez à votre médecin avant de porter lourd, et ne bloquez pas votre respiration.
+#, fuzzy
+msgctxt "guides/breathing/practice/1"
+msgid "High blood pressure, heart or eye disease, pregnancy: ask your doctor before heavy loads, and do not hold your breath."
+msgstr "Tensión alta, enfermedad del corazón o de los ojos, embarazo: pregunte a su médico antes de usar cargas pesadas y no aguante la respiración."
+
+#. French: La tête tourne ? Posez la charge, asseyez-vous, respirez normalement.
+#, fuzzy
+msgctxt "guides/breathing/practice/2"
+msgid "Dizzy? Put the load down, sit, breathe normally."
+msgstr "¿Mareo? Deje la carga, siéntese, respire con normalidad."
+
+#. French: Reprendre après une pause
+#, fuzzy
+msgctxt "guides/coming-back/title"
+msgid "Coming back after a break"
+msgstr "Volver después de una pausa"
+
+#. French: Vous perdez moins que vous ne le craignez, et cela revient plus vite que la première fois. Reprenez plus léger qu'avant et laissez passer quelques semaines.
+#, fuzzy
+msgctxt "guides/coming-back/short"
+msgid "You lose less than you fear, and it comes back faster than the first time. Start lighter than before and give it a few weeks."
+msgstr "Pierde menos de lo que teme, y vuelve más deprisa que la primera vez. Empiece más ligero que antes y dese unas semanas."
+
+#. French: Ce que coûte une pause
+#, fuzzy
+msgctxt "guides/coming-back/parts/0/title"
+msgid "What a break costs"
+msgstr "Lo que cuesta una pausa"
+
+#. French: Arrêter le renforcement fait baisser la force et la puissance, d'autant plus que l'arrêt dure. La perte est plus grande après 65 ans.
+#, fuzzy
+msgctxt "guides/coming-back/parts/0/text/0"
+msgid "Stopping strength training lowers strength and power, and more so the longer it lasts. The loss is larger after 65."
+msgstr "Dejar el entrenamiento de fuerza reduce la fuerza y la potencia, y más cuanto más dura la pausa. La pérdida es mayor después de los 65 años."
+
+#. French: Cela revient vite
+#, fuzzy
+msgctxt "guides/coming-back/parts/1/title"
+msgid "It comes back quickly"
+msgstr "Vuelve deprisa"
+
+#. French: Dans un essai, un groupe s'est entraîné 20 semaines de suite. L'autre a fait une pause de 10 semaines au milieu. À la fin, les deux étaient aussi forts, car la force et le muscle sont vite revenus.
+#, fuzzy
+msgctxt "guides/coming-back/parts/1/text/0"
+msgid "In a trial, one group trained 20 weeks in a row. The other took a 10-week break in the middle. Both ended up equally strong, because strength and size came back quickly."
+msgstr "En un ensayo, un grupo entrenó 20 semanas seguidas. El otro hizo una pausa de 10 semanas en medio. Los dos acabaron igual de fuertes, porque la fuerza y el tamaño volvieron deprisa."
+
+#. French: Un essai plus petit avec 14 jeunes hommes a trouvé la même chose avec des pauses de 3 semaines.
+#, fuzzy
+msgctxt "guides/coming-back/parts/1/text/1"
+msgid "A smaller trial with 14 young men found the same with breaks of 3 weeks."
+msgstr "Un ensayo más pequeño, con 14 hombres jóvenes, encontró lo mismo con pausas de 3 semanas."
+
+#. French: Après quelques semaines d'arrêt, reprenez avec environ la moitié des séries et des charges nettement plus légères. Les premières courbatures seront plus fortes que d'habitude.
+#, fuzzy
+msgctxt "guides/coming-back/practice/0"
+msgid "After a few weeks off, start with about half of the sets and clearly lighter loads. Soreness on the first days will be stronger than usual."
+msgstr "Después de unas semanas sin entrenar, empiece con cerca de la mitad de las series y cargas claramente más ligeras. Las agujetas de los primeros días serán más fuertes de lo habitual."
+
+#. French: Après une blessure, une opération ou une maladie, demandez à la personne qui vous a soigné quand et comment reprendre.
+#, fuzzy
+msgctxt "guides/coming-back/practice/1"
+msgid "After an injury, an operation or an illness, ask the person who treated you when to start again and with what."
+msgstr "Después de una lesión, una operación o una enfermedad, pregunte a quien le trató cuándo volver a empezar y con qué."
+
+#. French: Ne cherchez pas à rattraper les séances manquées. Faites simplement la suivante.
+#, fuzzy
+msgctxt "guides/coming-back/practice/2"
+msgid "Do not try to make up for lost sessions. Just do the next one."
+msgstr "No intente recuperar las sesiones perdidas. Haga simplemente la siguiente."
+
+#. French: Débuter
+#, fuzzy
+msgctxt "guides/getting-started/title"
+msgid "Getting started"
+msgstr "Empezar"
+
+#. French: Commencez par moins que ce que vous imaginez, et revenez. Un peu de mouvement régulier compte déjà, et le test de la parole vous dit à quel point forcer.
+#, fuzzy
+msgctxt "guides/getting-started/short"
+msgid "Start with less than you think you need, and come back. A little regular movement already counts, and the talk test tells you how hard to go."
+msgstr "Empiece con menos de lo que cree necesitar, y vuelva. Un poco de movimiento regular ya cuenta, y la prueba de hablar le dice con qué intensidad ir."
+
+#. French: Quelle quantité viser
+#, fuzzy
+msgctxt "guides/getting-started/parts/0/title"
+msgid "How much to aim for"
+msgstr "Cuánto conviene hacer"
+
+#. French: Pour les adultes, l'Organisation mondiale de la santé propose 150 à 300 minutes d'activité modérée par semaine, ou 75 à 150 minutes d'activité intense.
+#, fuzzy
+msgctxt "guides/getting-started/parts/0/text/0"
+msgid "For adults, the World Health Organization suggests 150 to 300 minutes of moderate activity a week, or 75 to 150 minutes of vigorous activity."
+msgstr "Para los adultos, la Organización Mundial de la Salud propone de 150 a 300 minutos de actividad moderada por semana, o de 75 a 150 minutos de actividad intensa."
+
+#. French: Si vous en êtes loin, commencez quand même : un peu d'activité vaut mieux que rien.
+#, fuzzy
+msgctxt "guides/getting-started/parts/0/text/1"
+msgid "If that is far away, start anyway: some activity is better than none."
+msgstr "Si eso queda lejos, empiece igual: algo de actividad es mejor que nada."
+
+#. French: Ajoutez du renforcement pour les grands muscles 2 ou 3 jours par semaine. Poids, élastiques ou votre propre corps, tout marche.
+#, fuzzy
+msgctxt "guides/getting-started/parts/0/text/2"
+msgid "Add strength work for the large muscles 2 or 3 days a week. Weights, elastic bands or your own body all work."
+msgstr "Añada trabajo de fuerza para los grandes músculos 2 o 3 días por semana. Sirven las pesas, las bandas elásticas o su propio cuerpo."
+
+#. French: À quel point forcer
+#, fuzzy
+msgctxt "guides/getting-started/parts/1/title"
+msgid "How hard to go"
+msgstr "Con qué intensidad"
+
+#. French: Essayez de parler. Si parler reste facile, l'effort est modéré. Si vous ne pouvez dire que quelques mots, il est intense.
+#, fuzzy
+msgctxt "guides/getting-started/parts/1/text/0"
+msgid "Try to talk. If speech stays comfortable, the effort is moderate. If you can only say a few words, it is hard."
+msgstr "Intente hablar. Si puede hablar con comodidad, el esfuerzo es moderado. Si solo puede decir unas pocas palabras, es intenso."
+
+#. French: La plus petite dose utile de renforcement
+#, fuzzy
+msgctxt "guides/getting-started/parts/2/title"
+msgid "The smallest useful dose of strength work"
+msgstr "La dosis mínima útil de fuerza"
+
+#. French: Chez des hommes déjà entraînés, une seule série difficile de 6 à 12 répétitions, 2 ou 3 fois par semaine, suffisait pour gagner en force au squat et au développé couché. Davantage de travail donne davantage, mais une série n'est pas rien.
+#, fuzzy
+msgctxt "guides/getting-started/parts/2/text/0"
+msgid "In men who already trained, a single hard set of 6 to 12 repetitions, 2 or 3 times a week, was enough to get stronger on the squat and the bench press. More work gives more, but one set is not nothing."
+msgstr "En hombres que ya entrenaban, una sola serie dura de 6 a 12 repeticiones, 2 o 3 veces por semana, bastó para ganar fuerza en la sentadilla y el press de banca. Más trabajo da más, pero una serie no es nada despreciable."
+
+#. French: Choisissez quelques mouvements que vous pouvez faire sans y penser : un pour pousser, un pour tirer, un pour les jambes, un pour le tronc.
+#, fuzzy
+msgctxt "guides/getting-started/practice/0"
+msgid "Choose a few movements that you can do without thinking: one to push, one to pull, one for the legs, one for the trunk."
+msgstr "Elija unos pocos movimientos que pueda hacer sin pensar: uno para empujar, uno para tirar, uno para las piernas, uno para el tronco."
+
+#. French: Arrêtez chaque série tant que le geste ressemble encore au premier.
+#, fuzzy
+msgctxt "guides/getting-started/practice/1"
+msgid "Stop each set while the movement still looks like the first one."
+msgstr "Termine cada serie mientras el movimiento todavía se parezca al primero."
+
+#. French: Placez vos séances à jours fixes. Oublier est un problème plus courant qu'un mauvais programme.
+#, fuzzy
+msgctxt "guides/getting-started/practice/2"
+msgid "Put your sessions on fixed days. Forgetting is a more common problem than a bad programme."
+msgstr "Ponga sus sesiones en días fijos. El olvido es un problema más frecuente que un mal programa."
+
+#. French: Réduire le risque de blessure
+#, fuzzy
+msgctxt "guides/injury-prevention/title"
+msgid "Lowering the risk of injury"
+msgstr "Reducir el riesgo de lesión"
+
+#. French: Le renforcement et le travail d'équilibre s'accompagnent de nettement moins de blessures sportives. S'étirer seulement, non. Rien ne supprime complètement le risque.
+#, fuzzy
+msgctxt "guides/injury-prevention/short"
+msgid "Strength and balance training go with clearly fewer sports injuries. Stretching alone does not. Nothing brings the risk to zero."
+msgstr "El entrenamiento de fuerza y de equilibrio se acompaña de claramente menos lesiones deportivas. Estirar por sí solo, no. Nada reduce el riesgo a cero."
+
+#. French: Ce qui marche
+#, fuzzy
+msgctxt "guides/injury-prevention/parts/0/title"
+msgid "What works"
+msgstr "Lo que funciona"
+
+#. French: Une revue de 25 essais avec 26 610 personnes a comparé les méthodes. Le renforcement ramenait les blessures sportives à moins d'un tiers, le travail d'équilibre à environ la moitié. Les étirements ne changeaient rien.
+#, fuzzy
+msgctxt "guides/injury-prevention/parts/0/text/0"
+msgid "A review of 25 trials with 26,610 people compared the methods. Strength training cut sports injuries to less than a third, balance training to about half. Stretching changed nothing."
+msgstr "Una revisión de 25 ensayos con 26.610 personas comparó los métodos. El entrenamiento de fuerza redujo las lesiones deportivas a menos de un tercio, el de equilibrio a cerca de la mitad. Estirar no cambió nada."
+
+#. French: Ces essais suivaient des personnes qui font du sport. Votre propre bénéfice peut être plus faible.
+#, fuzzy
+msgctxt "guides/injury-prevention/parts/0/text/1"
+msgid "These trials followed people who play sport. Your own benefit may be smaller."
+msgstr "Estos ensayos siguieron a personas que hacen deporte. Su propio beneficio puede ser menor."
+
+#. French: Les blessures d'usure étaient presque divisées par deux par les programmes d'exercices.
+#, fuzzy
+msgctxt "guides/injury-prevention/parts/0/text/2"
+msgid "Injuries from repeated strain were almost halved by exercise programmes."
+msgstr "Los programas de ejercicio redujeron casi a la mitad las lesiones por esfuerzos repetidos."
+
+#. French: Chez les personnes âgées
+#, fuzzy
+msgctxt "guides/injury-prevention/parts/1/title"
+msgid "In older people"
+msgstr "En las personas mayores"
+
+#. French: L'exercice réduit le nombre de chutes de 23 % chez les personnes de plus de 60 ans qui vivent chez elles. Les programmes qui marchent travaillent l'équilibre et les gestes du quotidien.
+#, fuzzy
+msgctxt "guides/injury-prevention/parts/1/text/0"
+msgid "Exercise lowers the number of falls by 23% in people over 60 who live at home. The programmes that work train balance and everyday movements."
+msgstr "El ejercicio reduce un 23% el número de caídas en las personas de más de 60 años que viven en casa. Los programas que funcionan entrenan el equilibrio y los gestos de todos los días."
+
+#. French: Augmentez une seule chose à la fois, et laissez quelques semaines au corps pour suivre.
+#, fuzzy
+msgctxt "guides/injury-prevention/practice/0"
+msgid "Increase one thing at a time, and give the body a few weeks to follow."
+msgstr "Aumente una sola cosa cada vez y dé al cuerpo unas semanas para adaptarse."
+
+#. French: Une douleur qui change votre façon de bouger est une raison d'arrêter, pas d'insister.
+#, fuzzy
+msgctxt "guides/injury-prevention/practice/1"
+msgid "A pain that changes the way you move is a reason to stop, not to push through."
+msgstr "Un dolor que cambia su forma de moverse es una razón para parar, no para aguantar."
+
+#. French: Réglez les barres de sécurité, dégagez le sol, mettez les colliers. Les accidents de matériel sont les plus faciles à éviter.
+#, fuzzy
+msgctxt "guides/injury-prevention/practice/2"
+msgid "Set the safety bars, clear the floor, close the collars. Accidents with equipment are the easiest to avoid."
+msgstr "Coloque las barras de seguridad, despeje el suelo, cierre los topes. Los accidentes con el material son los más fáciles de evitar."
+
+#. French: Choisir la charge
+#, fuzzy
+msgctxt "guides/load/title"
+msgid "Choosing the load"
+msgstr "Elegir la carga"
+
+#. French: Pour prendre du muscle, les charges légères et lourdes marchent toutes si la série est difficile. Pour gagner en force, allez vers le lourd. Il n'est pas nécessaire d'aller à l'échec.
+#, fuzzy
+msgctxt "guides/load/short"
+msgid "For bigger muscles, light and heavy loads both work if the set is hard. For more strength, go heavier. You do not need to reach failure."
+msgstr "Para músculos más grandes, sirven tanto las cargas ligeras como las pesadas si la serie es dura. Para más fuerza, use más peso. No necesita llegar al fallo."
+
+#. French: Lourd ou léger ?
+#, fuzzy
+msgctxt "guides/load/parts/0/title"
+msgid "Heavy or light?"
+msgstr "¿Pesado o ligero?"
+
+#. French: Dans 21 études où chaque série allait à l'échec, les muscles grossissaient autant avec des charges légères qu'avec des charges lourdes. La force sur une répétition augmentait davantage avec du lourd.
+#, fuzzy
+msgctxt "guides/load/parts/0/text/0"
+msgid "In 21 studies where every set went to failure, muscles grew as much with light loads as with heavy ones. Strength on one repetition grew more with heavy loads."
+msgstr "En 21 estudios en los que cada serie llegaba al fallo, los músculos crecieron igual con cargas ligeras que con pesadas. La fuerza en una repetición aumentó más con cargas pesadas."
+
+#. French: Un bilan de 137 synthèses, publié en 2026 par l'American College of Sports Medicine, dit ce qui aide le plus la force : au moins 80 % du poids que vous pouvez soulever une seule fois, toute l'amplitude du geste, deux ou trois séries, en début de séance, au moins deux fois par semaine.
+#, fuzzy
+msgctxt "guides/load/parts/0/text/1"
+msgid "A summary of 137 reviews, published in 2026 by the American College of Sports Medicine, says what helps strength most: at least 80% of the heaviest weight you can lift once, the whole range of motion, two or three sets, early in the session, at least twice a week."
+msgstr "Una síntesis de 137 revisiones, publicada en 2026 por el American College of Sports Medicine, dice qué ayuda más a la fuerza: al menos el 80% del mayor peso que puede levantar una vez, el recorrido completo, dos o tres series, al principio de la sesión, al menos dos veces por semana."
+
+#. French: Jusqu'à l'échec ?
+#, fuzzy
+msgctxt "guides/load/parts/1/title"
+msgid "Until failure?"
+msgstr "¿Hasta el fallo?"
+
+#. French: Sur 15 études chez de jeunes adultes, s'arrêter avant l'échec donnait la même force et la même taille de muscle.
+#, fuzzy
+msgctxt "guides/load/parts/1/text/0"
+msgid "Across 15 studies in young adults, stopping before failure gave the same strength and size."
+msgstr "En 15 estudios con adultos jóvenes, parar antes del fallo dio la misma fuerza y el mismo tamaño."
+
+#. French: Le bilan de 2026 constate la même chose. Il ajoute que le type de matériel et les programmes très élaborés changent peu de chose : choisissez ce que vous continuerez à faire.
+#, fuzzy
+msgctxt "guides/load/parts/1/text/1"
+msgid "The 2026 summary finds the same thing. It adds that the type of equipment and very elaborate programmes change little: choose what you will keep doing."
+msgstr "La síntesis de 2026 llega a lo mismo. Añade que el tipo de material y los programas muy elaborados cambian poco: elija lo que vaya a seguir haciendo."
+
+#. French: Combien de séries ?
+#, fuzzy
+msgctxt "guides/load/parts/2/title"
+msgid "How many sets?"
+msgstr "¿Cuántas series?"
+
+#. French: Davantage de séries par semaine développent davantage le muscle, dans la limite de ce qui a été étudié. Le gain de chaque série ajoutée est petit : environ 0,4 % sur 15 études.
+#, fuzzy
+msgctxt "guides/load/parts/2/text/0"
+msgid "More sets per week build more muscle, up to the amounts studied. The gain of each added set is small: about 0.4% in 15 studies."
+msgstr "Más series por semana dan más músculo, hasta las cantidades estudiadas. La ganancia de cada serie añadida es pequeña: alrededor del 0,4% en 15 estudios."
+
+#. French: Pour prendre du muscle, le bilan de 2026 donne un repère : dix séries par semaine ou plus pour chaque groupe musculaire. Moins de séries aident déjà.
+#, fuzzy
+msgctxt "guides/load/parts/2/text/1"
+msgid "To build muscle, the 2026 summary gives a mark: ten sets a week or more for each muscle group. Fewer sets still help."
+msgstr "Para ganar músculo, la síntesis de 2026 da una referencia: diez series por semana o más para cada grupo muscular. Menos series también ayudan."
+
+#. French: À nombre de séries égal, travailler un muscle une ou plusieurs fois par semaine ne change pas nettement la force. Répartissez-les comme cela vous arrange.
+#, fuzzy
+msgctxt "guides/load/parts/2/text/2"
+msgid "Once the number of sets is the same, training a muscle once or several times a week makes no clear difference for strength. Spread them as it suits you."
+msgstr "Con el mismo número de series, entrenar un músculo una o varias veces por semana no cambia claramente la fuerza. Repártalas como le convenga."
+
+#. French: Arrêtez-vous quand vous pensez pouvoir faire encore deux ou trois bonnes répétitions.
+#, fuzzy
+msgctxt "guides/load/practice/0"
+msgid "Stop when you think that you could still do two or three good repetitions."
+msgstr "Pare cuando crea que aún podría hacer dos o tres repeticiones buenas."
+
+#. French: Quand toutes les séries deviennent faciles, ajoutez d'abord une répétition, puis un peu de poids.
+#, fuzzy
+msgctxt "guides/load/practice/1"
+msgid "When every set becomes easy, first add a repetition, then a little weight."
+msgstr "Cuando todas las series se vuelvan fáciles, añada primero una repetición y luego un poco de peso."
+
+#. French: Changez une seule chose à la fois : la charge, le nombre de séries ou l'exercice.
+#, fuzzy
+msgctxt "guides/load/practice/2"
+msgid "Change one thing at a time: load, sets or exercise."
+msgstr "Cambie una sola cosa cada vez: la carga, las series o el ejercicio."
+
+#. French: La posture
+#, fuzzy
+msgctxt "guides/posture/title"
+msgid "Posture"
+msgstr "Postura"
+
+#. French: Il n'existe pas une seule bonne posture qui protège tout le monde. Changer souvent de position et avoir des muscles solides compte plus que se tenir parfaitement droit.
+#, fuzzy
+msgctxt "guides/posture/short"
+msgid "There is no single good posture that protects everyone. Changing position often, and having strong muscles, matters more than sitting perfectly straight."
+msgstr "No hay una única buena postura que proteja a todo el mundo. Cambiar a menudo de posición y tener músculos fuertes importa más que sentarse perfectamente recto."
+
+#. French: Posture et mal de dos
+#, fuzzy
+msgctxt "guides/posture/parts/0/title"
+msgid "Posture and back pain"
+msgstr "Postura y dolor de espalda"
+
+#. French: Une synthèse de 41 revues n'a trouvé aucun accord sur le fait que rester assis, debout, se pencher ou avoir telle forme de dos cause le mal de dos. Certains vont avec lui, ce qui ne prouve pas une cause.
+#, fuzzy
+msgctxt "guides/posture/parts/0/text/0"
+msgid "A review of 41 reviews found no agreement that sitting, standing, bending or a given shape of the spine causes back pain. Some of these go together with it, which does not prove a cause."
+msgstr "Una revisión de 41 revisiones no encontró acuerdo en que sentarse, estar de pie, inclinarse o una forma concreta de la columna cause dolor de espalda. Algunas de estas cosas lo acompañan, lo que no demuestra una causa."
+
+#. French: Soulever avec le dos rond
+#, fuzzy
+msgctxt "guides/posture/parts/1/title"
+msgid "Lifting with a round back"
+msgstr "Levantar con la espalda redonda"
+
+#. French: Les rares études sur ce point, de faible qualité, n'ont pas trouvé qu'un bas du dos plus rond en soulevant mène au mal de dos.
+#, fuzzy
+msgctxt "guides/posture/parts/1/text/0"
+msgid "The few studies on this, of low quality, did not find that a rounder lower back during lifting leads to back pain."
+msgstr "Los pocos estudios sobre esto, de baja calidad, no encontraron que una zona lumbar más redondeada al levantar provoque dolor de espalda."
+
+#. French: Elles portaient sur des tâches de levage, pas sur des barres très lourdes. Avec du lourd, Movepedia conseille toujours un dos qui garde sa forme : le geste est plus stable.
+#, fuzzy
+msgctxt "guides/posture/parts/1/text/1"
+msgid "They looked at everyday lifting, not at very heavy bars. For heavy loads, Movepedia still advises a back that keeps its shape: it makes the movement steadier."
+msgstr "Observaron gestos de todos los días, no barras muy pesadas. Para cargas pesadas, Movepedia sigue aconsejando una espalda que conserve su forma: hace el movimiento más estable."
+
+#. French: Rester moins assis
+#, fuzzy
+msgctxt "guides/posture/parts/2/title"
+msgid "Sitting less"
+msgstr "Sentarse menos"
+
+#. French: Rester moins longtemps assis est conseillé à tout le monde. Personne ne sait dire exactement combien d'heures sont de trop.
+#, fuzzy
+msgctxt "guides/posture/parts/2/text/0"
+msgid "Sitting less is recommended for everyone. Nobody knows exactly how many hours are too many."
+msgstr "Se recomienda a todo el mundo sentarse menos. Nadie sabe exactamente cuántas horas son demasiadas."
+
+#. French: La meilleure position est la suivante. Bougez avant de vous sentir raide.
+#, fuzzy
+msgctxt "guides/posture/practice/0"
+msgid "The next position is the best one. Move before you feel stiff."
+msgstr "La mejor postura es la siguiente. Muévase antes de sentirse rígido."
+
+#. French: Mettez l'écran à hauteur des yeux et posez les avant-bras : c'est plus confortable, et cela suffit comme raison.
+#, fuzzy
+msgctxt "guides/posture/practice/1"
+msgid "Put the screen at eye level and rest your forearms: it is more comfortable, and that is reason enough."
+msgstr "Ponga la pantalla a la altura de los ojos y apoye los antebrazos: es más cómodo, y con eso basta."
+
+#. French: Un mal de dos avec de la fièvre, une jambe qui faiblit ou des difficultés à uriner : appelez un médecin le jour même.
+#, fuzzy
+msgctxt "guides/posture/practice/2"
+msgid "Back pain with fever, weakness in a leg, or trouble passing urine: call a doctor the same day."
+msgstr "Dolor de espalda con fiebre, debilidad en una pierna o dificultad para orinar: llame a un médico el mismo día."
+
+#. French: Adapter selon son profil
+#, fuzzy
+msgctxt "guides/profiles/title"
+msgid "Adapting to who you are"
+msgstr "Adaptarse a quien es usted"
+
+#. French: Les mêmes mouvements servent presque à tout le monde. Ce qui change : la charge, l'amplitude, l'appui et le rythme. Avec une maladie, une grossesse ou une opération récente, un professionnel de santé décide avec vous.
+#, fuzzy
+msgctxt "guides/profiles/short"
+msgid "The same movements serve almost everyone. What changes is the load, the range, the support and the pace. With an illness, a pregnancy or a recent operation, a health professional decides with you."
+msgstr "Los mismos movimientos sirven a casi todo el mundo. Lo que cambia es la carga, el recorrido, el apoyo y el ritmo. Con una enfermedad, un embarazo o una operación reciente, un profesional de la salud decide con usted."
+
+#. French: Enfants et adolescents
+#, fuzzy
+msgctxt "guides/profiles/parts/0/title"
+msgid "Children and teenagers"
+msgstr "Niños y adolescentes"
+
+#. French: Une moyenne de 60 minutes d'activité soutenue par jour, sur la semaine, est bénéfique pour la santé. Jouer compte.
+#, fuzzy
+msgctxt "guides/profiles/parts/0/text/0"
+msgid "An average of 60 minutes of lively activity a day, across the week, brings health benefits. Playing counts."
+msgstr "Una media de 60 minutos de actividad animada al día, a lo largo de la semana, aporta beneficios para la salud. Jugar cuenta."
+
+#. French: Le renforcement convient avec un adulte qui connaît les mouvements : le geste d'abord, des charges légères, pas de concours.
+#, fuzzy
+msgctxt "guides/profiles/parts/0/text/1"
+msgid "Strength work is fine when an adult who knows the movements is there: clean form first, light loads, no contest."
+msgstr "El trabajo de fuerza está bien cuando hay un adulto que conoce los movimientos: primero una ejecución limpia, cargas ligeras, nada de competir."
+
+#. French: Après 65 ans
+#, fuzzy
+msgctxt "guides/profiles/parts/1/title"
+msgid "After 65"
+msgstr "Después de los 65"
+
+#. French: Le renforcement est l'un des meilleurs moyens de freiner la perte de force et de muscle, et de rester autonome.
+#, fuzzy
+msgctxt "guides/profiles/parts/1/text/0"
+msgid "Strength training is one of the best ways to slow the loss of strength and muscle, and to stay independent."
+msgstr "El entrenamiento de fuerza es una de las mejores formas de frenar la pérdida de fuerza y de músculo, y de seguir siendo independiente."
+
+#. French: Ajoutez de l'équilibre : les programmes fondés sur l'équilibre et les gestes du quotidien réduisent le nombre de chutes de 24 %.
+#, fuzzy
+msgctxt "guides/profiles/parts/1/text/1"
+msgid "Add balance work: programmes built on balance and everyday movements lower the number of falls by 24%."
+msgstr "Añada trabajo de equilibrio: los programas basados en el equilibrio y los gestos de todos los días reducen un 24% el número de caídas."
+
+#. French: Femmes, hommes, et toute autre personne
+#, fuzzy
+msgctxt "guides/profiles/parts/2/title"
+msgid "Women, men, and everyone else"
+msgstr "Mujeres, hombres y todos los demás"
+
+#. French: En moyenne, les hommes ont plus de muscle que les femmes, surtout dans le haut du corps. Cela ne dit rien de vous : choisissez la charge d'après ce que vous soulevez, pas d'après votre sexe.
+#, fuzzy
+msgctxt "guides/profiles/parts/2/text/0"
+msgid "On average men have more muscle than women, above all in the upper body. This says nothing about you: choose the load from what you can lift, not from your sex."
+msgstr "De media, los hombres tienen más músculo que las mujeres, sobre todo en la parte superior del cuerpo. Eso no dice nada de usted: elija la carga según lo que puede levantar, no según su sexo."
+
+#. French: Grossesse, maladie, handicap
+#, fuzzy
+msgctxt "guides/profiles/parts/3/title"
+msgid "Pregnancy, illness, disability"
+msgstr "Embarazo, enfermedad, discapacidad"
+
+#. French: L'Organisation mondiale de la santé a des recommandations pour la grossesse, les maladies de longue durée et le handicap : y être actif est aussi encouragé. La façon de faire dépend de votre situation, et Movepedia ne la connaît pas.
+#, fuzzy
+msgctxt "guides/profiles/parts/3/text/0"
+msgid "The World Health Organization has recommendations for pregnancy, long-term illness and disability: being active is encouraged there too. How to do it depends on your situation, and Movepedia does not know it."
+msgstr "La Organización Mundial de la Salud tiene recomendaciones para el embarazo, las enfermedades de larga duración y la discapacidad: también ahí se anima a mantenerse activo. Cómo hacerlo depende de su situación, y Movepedia no la conoce."
+
+#. French: Moins stable ? Faites les exercices debout près d'un mur ou d'une chaise lourde.
+#, fuzzy
+msgctxt "guides/profiles/practice/0"
+msgid "Less steady? Do the standing exercises next to a wall or a heavy chair."
+msgstr "¿Menos estable? Haga los ejercicios de pie junto a una pared o una silla pesada."
+
+#. French: Peu d'amplitude ? Surélevez les mains ou l'assise, puis redescendez au fil des semaines.
+#, fuzzy
+msgctxt "guides/profiles/practice/1"
+msgid "Short on range? Raise the hands or the seat, and lower them again over the weeks."
+msgstr "¿Le falta recorrido? Eleve las manos o el asiento y vuelva a bajarlos con las semanas."
+
+#. French: Movepedia ne publie de version pour des personnes fragiles qu'après l'accord d'un professionnel nommé.
+#, fuzzy
+msgctxt "guides/profiles/practice/2"
+msgid "Movepedia only publishes versions for fragile people once a named professional has approved them."
+msgstr "Movepedia solo publica versiones para personas frágiles cuando un profesional con nombre las ha aprobado."
+
+#. French: La récupération
+#, fuzzy
+msgctxt "guides/recovery/title"
+msgid "Recovery"
+msgstr "Recuperación"
+
+#. French: Les courbatures après un effort nouveau sont normales et passent. Bouger doucement et se faire masser les soulage un peu. S'étirer après ne semble rien y changer.
+#, fuzzy
+msgctxt "guides/recovery/short"
+msgid "Soreness after a new effort is normal and goes away. Gentle movement and massage ease it a little. Stretching afterwards does not seem to change it."
+msgstr "Las agujetas después de un esfuerzo nuevo son normales y se van. El movimiento suave y el masaje las alivian un poco. Estirar después no parece cambiarlas."
+
+#. French: Ce qui soulage les courbatures
+#, fuzzy
+msgctxt "guides/recovery/parts/0/title"
+msgid "What eases soreness"
+msgstr "Lo que alivia las agujetas"
+
+#. French: Une revue de 99 études a trouvé moins de courbatures avec le mouvement doux, le massage, les vêtements de compression et l'eau froide. Le massage arrivait en tête.
+#, fuzzy
+msgctxt "guides/recovery/parts/0/text/0"
+msgid "A review of 99 studies found less soreness with gentle movement, massage, compression garments and cold water. Massage came first."
+msgstr "Una revisión de 99 estudios encontró menos agujetas con el movimiento suave, el masaje, la ropa de compresión y el agua fría. El masaje quedó primero."
+
+#. French: Ces études suivent la sensation de courbature. Se sentir mieux n'est pas la même chose que progresser.
+#, fuzzy
+msgctxt "guides/recovery/parts/0/text/1"
+msgid "These studies follow the feeling of soreness. Feeling better is not the same as getting stronger."
+msgstr "Estos estudios miden la sensación de agujetas. Sentirse mejor no es lo mismo que hacerse más fuerte."
+
+#. French: S'étirer après l'entraînement
+#, fuzzy
+msgctxt "guides/recovery/parts/1/title"
+msgid "Stretching after training"
+msgstr "Estirar después de entrenar"
+
+#. French: Dans 11 essais, s'étirer après l'exercice ne changeait ni les courbatures à 24, 48 ou 72 heures, ni le retour de la force. Les essais étaient petits et souvent fragiles : cette conclusion peut évoluer.
+#, fuzzy
+msgctxt "guides/recovery/parts/1/text/0"
+msgid "In 11 trials, stretching after exercise changed neither soreness at 24, 48 or 72 hours nor the return of strength. The trials were small and often weak: this may change."
+msgstr "En 11 ensayos, estirar después del ejercicio no cambió ni las agujetas a las 24, 48 o 72 horas ni la vuelta de la fuerza. Los ensayos eran pequeños y a menudo débiles: esto puede cambiar."
+
+#. French: Étirez-vous si cela vous plaît ou pour gagner en amplitude. N'y comptez pas pour être frais le lendemain.
+#, fuzzy
+msgctxt "guides/recovery/parts/1/text/1"
+msgid "Stretch if you enjoy it or want to gain range. Do not count on it to be fresh the next day."
+msgstr "Estire si le gusta o si quiere ganar recorrido. No cuente con ello para estar fresco al día siguiente."
+
+#. French: Un muscle courbaturé peut retravailler, plus léger. Une douleur vive, un gonflement ou une articulation qui se bloque, c'est autre chose : arrêtez et consultez.
+#, fuzzy
+msgctxt "guides/recovery/practice/0"
+msgid "Sore muscles can work again, lighter. Sharp pain, swelling or a joint that locks is something else: stop and see a professional."
+msgstr "Unos músculos con agujetas pueden volver a trabajar, con menos carga. Un dolor agudo, una hinchazón o una articulación que se bloquea es otra cosa: pare y vea a un profesional."
+
+#. French: Des urines foncées avec des muscles très douloureux et gonflés après un effort extrême sont une urgence.
+#, fuzzy
+msgctxt "guides/recovery/practice/1"
+msgid "Dark urine and very painful, swollen muscles after an extreme effort are an emergency."
+msgstr "Orina oscura y músculos muy doloridos e hinchados después de un esfuerzo extremo son una urgencia."
+
+#. French: Le sommeil et l'alimentation font l'essentiel. Rien de ce qui s'achète ne les remplace.
+#, fuzzy
+msgctxt "guides/recovery/practice/2"
+msgid "Sleep and food do most of the work. Nothing that you buy replaces them."
+msgstr "El sueño y la comida hacen la mayor parte del trabajo. Nada de lo que se compra los sustituye."
+
+#. French: Le sommeil
+#, fuzzy
+msgctxt "guides/sleep/title"
+msgid "Sleep"
+msgstr "Sueño"
+
+#. French: Le sommeil et l'exercice s'aident l'un l'autre. Une mauvaise nuit coûte un peu de performance ; ce n'est pas une raison pour ne plus bouger.
+#, fuzzy
+msgctxt "guides/sleep/short"
+msgid "Sleep and exercise help each other. A bad night costs some performance; it is not a reason to give up moving."
+msgstr "El sueño y el ejercicio se ayudan entre sí. Una mala noche cuesta algo de rendimiento; no es una razón para dejar de moverse."
+
+#. French: Combien
+#, fuzzy
+msgctxt "guides/sleep/parts/0/title"
+msgid "How much"
+msgstr "Cuánto"
+
+#. French: Pour les adultes, les experts conseillent 7 heures ou plus par nuit, régulièrement.
+#, fuzzy
+msgctxt "guides/sleep/parts/0/text/0"
+msgid "For adults, experts recommend 7 hours or more a night, regularly."
+msgstr "Para los adultos, los expertos recomiendan 7 horas o más por noche, con regularidad."
+
+#. French: Après une nuit courte
+#, fuzzy
+msgctxt "guides/sleep/parts/1/title"
+msgid "After a short night"
+msgstr "Después de una noche corta"
+
+#. French: Sur 69 publications, dormir 6 heures ou moins faisait baisser la performance d'environ 7,6 % en moyenne. Les efforts du matin en souffraient peu, ceux de l'après-midi davantage. Presque toutes les personnes étudiées étaient des hommes.
+#, fuzzy
+msgctxt "guides/sleep/parts/1/text/0"
+msgid "Across 69 publications, sleeping 6 hours or less lowered performance by about 7.6% on average. Efforts in the morning suffered little, those later in the day more. Nearly all the people studied were men."
+msgstr "En 69 publicaciones, dormir 6 horas o menos redujo el rendimiento alrededor de un 7,6% de media. Los esfuerzos de la mañana se resintieron poco; los de más tarde, más. Casi todas las personas estudiadas eran hombres."
+
+#. French: L'exercice aide à dormir
+#, fuzzy
+msgctxt "guides/sleep/parts/2/title"
+msgid "Exercise helps sleep"
+msgstr "El ejercicio ayuda a dormir"
+
+#. French: Dans 66 études, les personnes qui faisaient régulièrement de l'exercice dormaient un peu plus longtemps, s'endormaient un peu plus vite et trouvaient leur sommeil meilleur.
+#, fuzzy
+msgctxt "guides/sleep/parts/2/text/0"
+msgid "In 66 studies, people who exercised regularly slept a little longer, fell asleep a little faster, and found their sleep better."
+msgstr "En 66 estudios, las personas que hacían ejercicio con regularidad dormían un poco más, se dormían un poco antes y encontraban mejor su sueño."
+
+#. French: Après une mauvaise nuit, gardez la séance et allégez-la : moins de séries, des charges plus légères.
+#, fuzzy
+msgctxt "guides/sleep/practice/0"
+msgid "After a bad night, keep the session and make it easier: fewer sets, lighter loads."
+msgstr "Después de una mala noche, mantenga la sesión y hágala más fácil: menos series, cargas más ligeras."
+
+#. French: Très fatigué ? Évitez les barres lourdes et les gestes où une erreur coûte cher.
+#, fuzzy
+msgctxt "guides/sleep/practice/1"
+msgid "Very tired? Leave out heavy bars and movements where a mistake costs a lot."
+msgstr "¿Mucho cansancio? Deje las barras pesadas y los movimientos en los que un error cuesta caro."
+
+#. French: Des ronflements forts, ou une somnolence toute la journée pendant des semaines : parlez-en à un médecin.
+#, fuzzy
+msgctxt "guides/sleep/practice/2"
+msgid "Loud snoring, or sleepy all day for weeks: talk about it with a doctor."
+msgstr "Ronquidos fuertes, o sueño todo el día durante semanas: háblelo con un médico."
+
+#. French: L'échauffement
+#, fuzzy
+msgctxt "guides/warm-up/title"
+msgid "Warming up"
+msgstr "Calentar"
+
+#. French: Quelques minutes de mouvements qui ressemblent à la suite. Cela aide le plus souvent la performance. Les longs étirements tenus juste avant un effort, non.
+#, fuzzy
+msgctxt "guides/warm-up/short"
+msgid "A few minutes of movement that looks like what comes next. It usually helps performance. Long held stretches just before an effort do not."
+msgstr "Unos minutos de movimiento parecido a lo que viene después. Suele ayudar al rendimiento. Los estiramientos largos justo antes de un esfuerzo, no."
+
+#. French: Est-ce utile ?
+#, fuzzy
+msgctxt "guides/warm-up/parts/0/title"
+msgid "Does it help?"
+msgstr "¿Sirve de algo?"
+
+#. French: Dans 32 études, un échauffement actif améliorait la performance dans 79 % des mesures, et faisait rarement du tort.
+#, fuzzy
+msgctxt "guides/warm-up/parts/0/text/0"
+msgid "In 32 studies, an active warm-up improved performance in 79% of the measures, and rarely did harm."
+msgstr "En 32 estudios, un calentamiento activo mejoró el rendimiento en el 79% de las medidas y rara vez perjudicó."
+
+#. French: Au football, une routine complète, le 11+, s'accompagnait de 39 % de blessures en moins. Elle travaille la force et l'équilibre : c'est plus qu'un échauffement.
+#, fuzzy
+msgctxt "guides/warm-up/parts/0/text/1"
+msgid "In football, a complete routine, the 11+, went with 39% fewer injuries. It trains strength and balance: it is more than a warm-up."
+msgstr "En el fútbol, una rutina completa, el 11+, se acompañó de un 39% menos de lesiones. Entrena la fuerza y el equilibrio: es más que un calentamiento."
+
+#. French: Et les étirements ?
+#, fuzzy
+msgctxt "guides/warm-up/parts/1/title"
+msgid "What about stretching?"
+msgstr "¿Y los estiramientos?"
+
+#. French: Tenir un étirement une minute ou plus par muscle juste avant un effort fait baisser la performance d'environ 5 %. En dessous d'une minute, la perte est d'environ 1 %.
+#, fuzzy
+msgctxt "guides/warm-up/parts/1/text/0"
+msgid "Holding a stretch for a minute or more per muscle just before an effort lowers performance by about 5%. Under a minute, the loss is about 1%."
+msgstr "Mantener un estiramiento un minuto o más por músculo justo antes de un esfuerzo reduce el rendimiento alrededor de un 5%. Por debajo de un minuto, la pérdida es de alrededor del 1%."
+
+#. French: Quand on bouge après l'étirement, la perte n'est plus nette. Vous pouvez vous étirer pendant l'échauffement si vous aimez cela, puis bougez.
+#, fuzzy
+msgctxt "guides/warm-up/parts/1/text/1"
+msgid "When movement follows the stretch, the loss is no longer clear. You can stretch in a warm-up if you like it, then move."
+msgstr "Cuando al estiramiento le sigue movimiento, la pérdida ya no es clara. Puede estirar en el calentamiento si le gusta, y luego moverse."
+
+#. French: Commencez doucement : marchez, pédalez ou bougez les bras jusqu'à avoir chaud.
+#, fuzzy
+msgctxt "guides/warm-up/practice/0"
+msgid "Begin gently: walk, pedal or move your arms until you feel warm."
+msgstr "Empiece suave: camine, pedalee o mueva los brazos hasta entrar en calor."
+
+#. French: Faites ensuite le mouvement de votre séance, plus lentement et plus léger, puis ajoutez la charge par étapes.
+#, fuzzy
+msgctxt "guides/warm-up/practice/1"
+msgid "Then do the movement of your session, slower and lighter, and add load step by step."
+msgstr "Después haga el movimiento de su sesión, más despacio y más ligero, y añada carga poco a poco."
+
+#. French: Salle froide, matin tôt ou charges lourdes : prenez plus de temps.
+#, fuzzy
+msgctxt "guides/warm-up/practice/2"
+msgid "Cold room, early morning or heavy loads: take longer."
+msgstr "Sala fría, primera hora de la mañana o cargas pesadas: tómese más tiempo."
+
+#. French: Équilibre sur une jambe
+#, fuzzy
+msgctxt "tests/one-leg-balance/name"
+msgid "Balance on one leg"
+msgstr "Equilibrio sobre una pierna"
+
+#. French: Combien de temps vous tenez sur une jambe, les yeux ouverts.
+#, fuzzy
+msgctxt "tests/one-leg-balance/measures"
+msgid "How long you can stand on one leg with your eyes open."
+msgstr "Cuánto tiempo puede estar sobre una pierna con los ojos abiertos."
+
+#. French: Une montre avec les secondes, un sol dégagé, et un mur ou une table lourde à portée de main.
+#, fuzzy
+msgctxt "tests/one-leg-balance/need"
+msgid "A clock with seconds, a clear floor, and a wall or a heavy table within reach."
+msgstr "Un reloj con segundos, un suelo despejado y una pared o una mesa pesada al alcance de la mano."
+
+#. French: Placez-vous à côté du mur, sans le tenir. Gardez les yeux ouverts.
+#, fuzzy
+msgctxt "tests/one-leg-balance/steps/0"
+msgid "Stand next to the wall, without holding it. Keep your eyes open."
+msgstr "Póngase de pie junto a la pared, sin apoyarse. Mantenga los ojos abiertos."
+
+#. French: Levez un pied. Le temps commence quand le pied quitte le sol.
+#, fuzzy
+msgctxt "tests/one-leg-balance/steps/1"
+msgid "Lift one foot. The clock starts when the foot leaves the floor."
+msgstr "Levante un pie. El reloj empieza cuando el pie deja el suelo."
+
+#. French: Bougez les bras ou le corps autant qu'il le faut, mais gardez le pied d'appui immobile.
+#, fuzzy
+msgctxt "tests/one-leg-balance/steps/2"
+msgid "Move your arms or your body as much as you need, but keep the standing foot still."
+msgstr "Mueva los brazos o el cuerpo cuanto necesite, pero no mueva el pie de apoyo."
+
+#. French: Arrêtez le temps quand le pied levé touche le sol ou l'autre jambe, quand le pied d'appui bouge, ou quand vous tenez le mur.
+#, fuzzy
+msgctxt "tests/one-leg-balance/steps/3"
+msgid "Stop the clock when the lifted foot touches the floor or the other leg, when the standing foot moves, or when you hold the wall."
+msgstr "Pare el reloj cuando el pie levantado toque el suelo o la otra pierna, cuando se mueva el pie de apoyo o cuando se agarre a la pared."
+
+#. French: Faites trois essais de chaque côté et notez le meilleur. Arrêtez à 60 secondes.
+#, fuzzy
+msgctxt "tests/one-leg-balance/steps/4"
+msgid "Do three tries on each side and write down the best one. Stop at 60 seconds."
+msgstr "Haga tres intentos por lado y anote el mejor. Pare a los 60 segundos."
+
+#. French: Si vous êtes tombé au cours de l'année, ou si vous vous sentez instable, ne faites pas ce test seul : demandez à quelqu'un de rester à côté de vous, et parlez-en à un médecin.
+#, fuzzy
+msgctxt "tests/one-leg-balance/care"
+msgid "If you have fallen in the last year, or if you feel unsteady, do not do this test alone: ask someone to stand next to you, and talk about it with a doctor."
+msgstr "Si se ha caído en el último año o se siente inestable, no haga esta prueba a solas: pida a alguien que se ponga a su lado y háblelo con un médico."
+
+#. French: Chez des personnes de plus de 50 ans, deux tests faits la même semaine différaient tellement que seul un changement d'environ 23 secondes ou plus dépasse clairement le hasard. Regardez la tendance sur plusieurs mois, pas un résultat isolé.
+#, fuzzy
+msgctxt "tests/one-leg-balance/change"
+msgid "In people over 50, two tests in the same week differed so much that only a change of about 23 seconds or more clearly goes beyond chance. Look at the trend over months, not at one result."
+msgstr "En personas de más de 50 años, dos pruebas en la misma semana variaban tanto que solo un cambio de unos 23 segundos o más supera claramente el azar. Mire la tendencia de los meses, no un solo resultado."
+
+#. French: Les durées baissent avec l'âge, chez les hommes comme chez les femmes. L'arrêt à 60 secondes est notre choix, pour garder un test court.
+#, fuzzy
+msgctxt "tests/one-leg-balance/note"
+msgid "Times go down with age, in men and women alike. Stopping at 60 seconds is our choice, to keep the test short."
+msgstr "Los tiempos bajan con la edad, igual en hombres que en mujeres. Parar a los 60 segundos es una decisión nuestra, para que la prueba sea corta."
+
+#. French: Se lever d'une chaise en 30 secondes
+#, fuzzy
+msgctxt "tests/chair-stand/name"
+msgid "Stand up from a chair in 30 seconds"
+msgstr "Levantarse de una silla en 30 segundos"
+
+#. French: La force et l'endurance de vos jambes.
+#, fuzzy
+msgctxt "tests/chair-stand/measures"
+msgid "The strength and endurance of your legs."
+msgstr "La fuerza y la resistencia de sus piernas."
+
+#. French: Une chaise solide sans accoudoirs, d'environ 43 cm de haut, le dossier contre un mur, et un minuteur.
+#, fuzzy
+msgctxt "tests/chair-stand/need"
+msgid "A firm chair without armrests, about 43 cm high, with its back against a wall, and a timer."
+msgstr "Una silla firme sin reposabrazos, de unos 43 cm de alto, con el respaldo contra una pared, y un cronómetro."
+
+#. French: Asseyez-vous au milieu de la chaise, pieds à plat au sol.
+#, fuzzy
+msgctxt "tests/chair-stand/steps/0"
+msgid "Sit in the middle of the chair, feet flat on the floor."
+msgstr "Siéntese en el centro de la silla, con los pies bien apoyados en el suelo."
+
+#. French: Croisez les bras sur la poitrine, mains sur les épaules opposées. Gardez le dos droit.
+#, fuzzy
+msgctxt "tests/chair-stand/steps/1"
+msgid "Cross your arms on your chest, hands on the opposite shoulders. Keep your back straight."
+msgstr "Cruce los brazos sobre el pecho, con las manos en los hombros opuestos. Mantenga la espalda recta."
+
+#. French: Lancez un minuteur de 30 secondes.
+#, fuzzy
+msgctxt "tests/chair-stand/steps/2"
+msgid "Start a timer of 30 seconds."
+msgstr "Ponga en marcha un cronómetro de 30 segundos."
+
+#. French: Levez-vous complètement, puis asseyez-vous. Répétez autant de fois que possible sans vous aider des bras.
+#, fuzzy
+msgctxt "tests/chair-stand/steps/3"
+msgid "Stand up fully, then sit down again. Repeat as many times as you can without using your arms."
+msgstr "Levántese del todo y vuelva a sentarse. Repita tantas veces como pueda sin usar los brazos."
+
+#. French: Comptez les fois où vous êtes complètement debout. Si vous êtes à plus de la moitié de la montée à la fin, comptez-la aussi.
+#, fuzzy
+msgctxt "tests/chair-stand/steps/4"
+msgid "Count the times that you stand up fully. If you are more than halfway up at the end, count that one too."
+msgstr "Cuente las veces que se levanta del todo. Si al final está más de medio levantado, cuente también esa."
+
+#. French: Quelqu'un doit rester à côté de vous si vous avez plus de 65 ans ou si vous êtes instable. Si vous ne pouvez pas vous lever sans les bras, arrêtez : c'est une information utile pour votre médecin.
+#, fuzzy
+msgctxt "tests/chair-stand/care"
+msgid "Someone should stand next to you if you are over 65 or unsteady. If you cannot stand up without your arms, stop: it is useful information for your doctor."
+msgstr "Alguien debería estar a su lado si tiene más de 65 años o se siente inestable. Si no puede levantarse sin los brazos, pare: es una información útil para su médico."
+
+#. French: Chez 50 personnes âgées ayant des troubles articulaires ou musculaires, un écart de moins de 2,4 pouvait venir du hasard. Retenez 3 ou plus.
+#, fuzzy
+msgctxt "tests/chair-stand/change"
+msgid "In 50 older adults with joint or muscle problems, a change of less than 2.4 could come from chance. Count on 3 or more."
+msgstr "En 50 personas mayores con problemas articulares o musculares, un cambio de menos de 2,4 podía deberse al azar. Cuente a partir de 3."
+
+#. French: Genou contre le mur
+#, fuzzy
+msgctxt "tests/knee-to-wall/name"
+msgid "Knee to the wall"
+msgstr "La rodilla a la pared"
+
+#. French: De combien votre cheville se plie.
+#, fuzzy
+msgctxt "tests/knee-to-wall/measures"
+msgid "How far your ankle bends."
+msgstr "Cuánto se dobla su tobillo."
+
+#. French: Un mur et un mètre ruban posé au sol, qui part du mur.
+#, fuzzy
+msgctxt "tests/knee-to-wall/need"
+msgid "A wall and a tape measure on the floor, starting at the wall."
+msgstr "Una pared y una cinta métrica en el suelo, que empiece en la pared."
+
+#. French: Tenez-vous pieds nus face au mur, un pied le long du mètre ruban.
+#, fuzzy
+msgctxt "tests/knee-to-wall/steps/0"
+msgid "Stand barefoot facing the wall, one foot along the tape measure."
+msgstr "Descalzo y de cara a la pared, ponga un pie a lo largo de la cinta métrica."
+
+#. French: Pliez le genou et touchez le mur avec. Le talon reste au sol et le genou suit la direction des orteils.
+#, fuzzy
+msgctxt "tests/knee-to-wall/steps/1"
+msgid "Bend the knee and touch the wall with it. The heel stays on the floor and the knee follows the toes."
+msgstr "Doble la rodilla y toque la pared con ella. El talón se queda en el suelo y la rodilla sigue la dirección de los dedos."
+
+#. French: Reculez le pied petit à petit, tant que le genou touche et que le talon reste au sol.
+#, fuzzy
+msgctxt "tests/knee-to-wall/steps/2"
+msgid "Move the foot back little by little, as long as the knee touches and the heel stays down."
+msgstr "Lleve el pie hacia atrás poco a poco, mientras la rodilla toque y el talón siga apoyado."
+
+#. French: Notez la plus grande distance entre le gros orteil et le mur, en centimètres.
+#, fuzzy
+msgctxt "tests/knee-to-wall/steps/3"
+msgid "Write down the largest distance between the big toe and the wall, in centimetres."
+msgstr "Anote la mayor distancia entre el dedo gordo y la pared, en centímetros."
+
+#. French: Mesurez trois fois de chaque côté et gardez la moyenne.
+#, fuzzy
+msgctxt "tests/knee-to-wall/steps/4"
+msgid "Measure three times on each side and keep the average."
+msgstr "Mida tres veces por lado y quédese con la media."
+
+#. French: Ne forcez pas. Un pincement à l'avant de la cheville ou une douleur : arrêtez.
+#, fuzzy
+msgctxt "tests/knee-to-wall/care"
+msgid "Do not force. A pinch at the front of the ankle or pain: stop."
+msgstr "No fuerce. Un pinchazo delante del tobillo o dolor: pare."
+
+#. French: Sur 12 études, un écart de moins de 1,9 cm mesuré par la même personne pouvait venir du hasard.
+#, fuzzy
+msgctxt "tests/knee-to-wall/change"
+msgid "Across 12 studies, a change of less than 1.9 cm measured by the same person could come from chance."
+msgstr "En 12 estudios, un cambio de menos de 1,9 cm medido por la misma persona podía deberse al azar."
+
+#. French: Atteindre loin devant sur une jambe
+#, fuzzy
+msgctxt "tests/reach-forward/name"
+msgid "Reach forward on one leg"
+msgstr "Alcanzar hacia delante sobre una pierna"
+
+#. French: Votre équilibre pendant que la jambe se plie.
+#, fuzzy
+msgctxt "tests/reach-forward/measures"
+msgid "Your balance while the leg bends."
+msgstr "Su equilibrio mientras la pierna se dobla."
+
+#. French: Un mètre ruban posé au sol devant vous, et un mur à portée de main.
+#, fuzzy
+msgctxt "tests/reach-forward/need"
+msgid "A tape measure on the floor in front of you, and a wall within reach."
+msgstr "Una cinta métrica en el suelo delante de usted y una pared al alcance de la mano."
+
+#. French: Tenez-vous pieds nus sur une jambe, gros orteil au zéro du mètre ruban.
+#, fuzzy
+msgctxt "tests/reach-forward/steps/0"
+msgid "Stand barefoot on one leg, big toe at the zero of the tape measure."
+msgstr "Descalzo, póngase sobre una pierna, con el dedo gordo en el cero de la cinta métrica."
+
+#. French: Faites glisser l'autre pied vers l'avant le long du ruban, le plus loin possible, presque sans appui.
+#, fuzzy
+msgctxt "tests/reach-forward/steps/1"
+msgid "Slide the other foot forward along the tape, as far as you can, almost without weight on it."
+msgstr "Deslice el otro pie hacia delante a lo largo de la cinta, lo más lejos que pueda, casi sin peso en él."
+
+#. French: Revenez au départ sans perdre l'équilibre. Si vous prenez appui sur ce pied ou si vous tombez, l'essai ne compte pas.
+#, fuzzy
+msgctxt "tests/reach-forward/steps/2"
+msgid "Come back to the start without losing your balance. If you put weight on the foot or fall, the try does not count."
+msgstr "Vuelva al inicio sin perder el equilibrio. Si apoya peso en ese pie o se cae, el intento no cuenta."
+
+#. French: Entraînez-vous d'abord six fois de chaque côté, car les premiers essais font progresser le résultat.
+#, fuzzy
+msgctxt "tests/reach-forward/steps/3"
+msgid "Practise six times on each side first, because results get better with the first tries."
+msgstr "Practique primero seis veces por lado, porque los resultados mejoran con los primeros intentos."
+
+#. French: Faites ensuite trois essais de chaque côté et notez la moyenne, en centimètres.
+#, fuzzy
+msgctxt "tests/reach-forward/steps/4"
+msgid "Then do three tries on each side and write down the average, in centimetres."
+msgstr "Después haga tres intentos por lado y anote la media, en centímetros."
+
+#. French: Pour des personnes stables sur une jambe. Ne le faites pas si un genou ou une cheville vous fait mal.
+#, fuzzy
+msgctxt "tests/reach-forward/care"
+msgid "For people who are steady on one leg. Leave it out if a knee or an ankle hurts."
+msgstr "Para personas estables sobre una pierna. No la haga si le duele una rodilla o un tobillo."
+
+#. French: Chez 64 militaires, la moyenne de trois essais variait de 2 à 3,5 cm d'un examinateur à l'autre. Nous ne retenons donc un changement qu'à partir de 6 cm.
+#, fuzzy
+msgctxt "tests/reach-forward/change"
+msgid "In 64 soldiers, the average of three tries was off by 2 to 3.5 cm from one tester to the next. We therefore count a change from 6 cm."
+msgstr "En 64 soldados, la media de tres intentos variaba de 2 a 3,5 cm de un examinador a otro. Por eso contamos un cambio a partir de 6 cm."
+
+#. French: Les études utilisent un cadre de mesure. Avec un ruban au sol, comparez seulement avec vos propres résultats.
+#, fuzzy
+msgctxt "tests/reach-forward/note"
+msgid "The studies use a measuring frame. With a tape on the floor, only compare with your own results."
+msgstr "Los estudios usan un marco de medida. Con una cinta en el suelo, compárese solo con sus propios resultados."
+
+#. French: Test de Thomas
+#, fuzzy
+msgctxt "tests/thomas-test/name"
+msgid "Thomas test"
+msgstr "Prueba de Thomas"
+
+#. French: La longueur des muscles à l'avant de la hanche et de la cuisse.
+#, fuzzy
+msgctxt "tests/thomas-test/measures"
+msgid "How long the muscles at the front of the hip and thigh are."
+msgstr "Lo largos que son los músculos de la parte delantera de la cadera y del muslo."
+
+#. French: Sauts latéraux chronométrés
+#, fuzzy
+msgctxt "tests/side-hop/name"
+msgid "Timed side hops"
+msgstr "Saltos laterales cronometrados"
+
+#. French: Comment une jambe saute sur le côté quand elle fatigue. Utilisé après une blessure au genou.
+#, fuzzy
+msgctxt "tests/side-hop/measures"
+msgid "How one leg jumps sideways when it gets tired. Used after a knee injury."
+msgstr "Cómo salta una pierna hacia el lado cuando se cansa. Se usa después de una lesión de rodilla."
+
+#. French: Pompe sautée
+#, fuzzy
+msgctxt "tests/plyometric-push-up/name"
+msgid "Jumping push-up"
+msgstr "Flexión con salto"
+
+#. French: La force de poussée des bras, sur une plateforme qui mesure la force.
+#, fuzzy
+msgctxt "tests/plyometric-push-up/measures"
+msgid "How hard the arms push, on a plate that measures force."
+msgstr "Con qué fuerza empujan los brazos, sobre una placa que mide la fuerza."
+
+#. French: Amplitude du genou
+#, fuzzy
+msgctxt "tests/knee-range/name"
+msgid "Range of the knee"
+msgstr "Recorrido de la rodilla"
+
+#. French: De combien le genou se plie et se tend, avec un instrument qui lit les angles.
+#, fuzzy
+msgctxt "tests/knee-range/measures"
+msgid "How far the knee bends and straightens, with an instrument that reads angles."
+msgstr "Cuánto se dobla y se estira la rodilla, con un instrumento que lee los ángulos."
+
+#. French: Rotation de hanche assis
+#, fuzzy
+msgctxt "tests/hip-rotation/name"
+msgid "Hip rotation while seated"
+msgstr "Rotación de la cadera en posición sentada"
+
+#. French: De combien la cuisse tourne dans la hanche.
+#, fuzzy
+msgctxt "tests/hip-rotation/measures"
+msgid "How far the thigh turns in the hip."
+msgstr "Cuánto gira el muslo en la cadera."
+
+#. French: Lever le bras, allongé sur le dos
+#, fuzzy
+msgctxt "tests/shoulder-flexion/name"
+msgid "Raise the arm, lying on the back"
+msgstr "Levantar el brazo, tumbado boca arriba"
+
+#. French: Jusqu'où le bras monte sans que le dos se creuse.
+#, fuzzy
+msgctxt "tests/shoulder-flexion/measures"
+msgid "How far the arm goes overhead without the back arching."
+msgstr "Hasta dónde sube el brazo por encima de la cabeza sin que la espalda se arquee."
+
+#. French: Endurance en rotation d'épaule
+#, fuzzy
+msgctxt "tests/shoulder-rotation-endurance/name"
+msgid "Endurance in shoulder rotation"
+msgstr "Resistencia en rotación del hombro"
+
+#. French: Combien de temps l'épaule tourne vers l'intérieur contre un élastique.
+#, fuzzy
+msgctxt "tests/shoulder-rotation-endurance/measures"
+msgid "How long the shoulder can turn inward against a band."
+msgstr "Cuánto tiempo puede el hombro girar hacia dentro contra una banda."
+
+#. French: Des fiches relues par des professionnels
+#, fuzzy
+msgctxt "roadmap/ideas/professional-review/title"
+msgid "Pages reviewed by professionals"
+msgstr "Páginas revisadas por profesionales"
+
+#. French: Aucune fiche n'a encore été relue par un professionnel de santé ou du sport. Nous cherchons des kinésithérapeutes, des médecins et des entraîneurs qui acceptent de signer ce qu'ils vérifient.
+#, fuzzy
+msgctxt "roadmap/ideas/professional-review/text"
+msgid "No page has been reviewed by a health or sports professional yet. We are looking for physiotherapists, doctors and coaches who agree to sign what they check."
+msgstr "Ningún profesional de la salud o del deporte ha revisado todavía una página. Buscamos fisioterapeutas, médicos y entrenadores que acepten firmar lo que comprueban."
+
+#. French: Davantage de mouvements
+#, fuzzy
+msgctxt "roadmap/ideas/movement-without-3d/title"
+msgid "More movements"
+msgstr "Más movimientos"
+
+#. French: Certaines fiches n'ont pour l'instant que du texte et attendent leur animation. Des milliers d'autres mouvements connus méritent encore une page.
+#, fuzzy
+msgctxt "roadmap/ideas/movement-without-3d/text"
+msgid "Some pages have words only for now and wait for their animation. Thousands of other known movements still deserve a page."
+msgstr "Algunas páginas solo tienen texto por ahora y esperan su animación. Miles de otros movimientos conocidos aún merecen una página."
+
+#. French: L'espagnol et d'autres langues
+#, fuzzy
+msgctxt "roadmap/ideas/other-languages/title"
+msgid "Spanish and other languages"
+msgstr "Español y otros idiomas"
+
+#. French: L'espagnol est écrit à l'état de brouillon et attend des personnes pour le relire. Une langue s'ouvre quand des personnes qui la parlent en ont relu les mots ; toute langue peut commencer.
+#, fuzzy
+msgctxt "roadmap/ideas/other-languages/text"
+msgid "Spanish is drafted and waits for people who read it. A language opens when people who speak it have read its words; any language can begin."
+msgstr "El español está escrito en borrador y espera a personas que lo lean. Un idioma se abre cuando personas que lo hablan han leído sus palabras; cualquier idioma puede empezar."
+
+#. French: Des mouvements pour les personnes âgées
+#, fuzzy
+msgctxt "roadmap/ideas/seniors/title"
+msgid "Movements for older people"
+msgstr "Movimientos para personas mayores"
+
+#. French: Les exercices sur chaise et la prévention des chutes se préparent, mais restent cachés tant qu'un professionnel ne les a pas relus.
+#, fuzzy
+msgctxt "roadmap/ideas/seniors/text"
+msgid "Chair exercises and fall prevention are being prepared, but stay hidden until a professional has reviewed them."
+msgstr "Se preparan ejercicios en silla y para prevenir caídas, pero permanecen ocultos hasta que un profesional los revise."
+
+#. French: Davantage de corps différents
+#, fuzzy
+msgctxt "roadmap/ideas/more-bodies/title"
+msgid "More kinds of bodies"
+msgstr "Más tipos de cuerpos"
+
+#. French: Des corps plus ronds et plus âgés sont là, pour les mouvements qu'ils montrent bien. Les enfants, les femmes enceintes et les personnes en fauteuil roulant attendent la relecture d'un professionnel.
+#, fuzzy
+msgctxt "roadmap/ideas/more-bodies/text"
+msgid "Larger and older bodies are there for the movements that they can show well. Children, pregnant women and people who use a wheelchair wait for a professional review."
+msgstr "Hay cuerpos más grandes y mayores para los movimientos que pueden mostrar bien. Los niños, las mujeres embarazadas y las personas en silla de ruedas esperan una revisión profesional."
+
+#. French: Proposer une fiche sans GitHub
+#, fuzzy
+msgctxt "roadmap/ideas/propose-on-site/title"
+msgid "Propose a page without GitHub"
+msgstr "Proponer una página sin GitHub"
+
+#. French: La page « Proposer un exercice » reçoit votre texte sans compte. Une personne le lit avant toute publication.
+#, fuzzy
+msgctxt "roadmap/ideas/propose-on-site/text"
+msgid "The page \"Propose an exercise\" receives your text without an account. A person reads it before anything is published."
+msgstr "La página «Proponer un ejercicio» recibe su texto sin cuenta. Una persona lo lee antes de publicar nada."
+
+#. French: Deux exercices côte à côte
+#, fuzzy
+msgctxt "roadmap/ideas/compare/title"
+msgid "Two exercises side by side"
+msgstr "Dos ejercicios lado a lado"
+
+#. French: Voir deux mouvements en même temps, au même rythme, pour comprendre ce qui change.
+#, fuzzy
+msgctxt "roadmap/ideas/compare/text"
+msgid "See two movements at the same time, at the same pace, to understand what changes."
+msgstr "Ver dos movimientos al mismo tiempo, al mismo ritmo, para entender lo que cambia."
+
+#. French: Des consignes en langue des signes
+#, fuzzy
+msgctxt "roadmap/ideas/sign-language/title"
+msgid "Instructions in sign language"
+msgstr "Instrucciones en lengua de signos"
+
+#. French: Il faut pour cela des personnes qui signent et qui relisent dans chaque pays.
+#, fuzzy
+msgctxt "roadmap/ideas/sign-language/text"
+msgid "This needs signers and reviewers in each country."
+msgstr "Esto necesita personas que signen y que revisen en cada país."

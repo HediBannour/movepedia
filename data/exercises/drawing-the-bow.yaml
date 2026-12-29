@@ -1,0 +1,61 @@
+id: mv-1341
+slug: drawing-the-bow
+name: {en: Drawing the Bow, fr: Tirer l'arc des deux côtés}
+aliases:
+  en: [Drawing the Bow to Shoot the Hawk, Baduanjin Second Piece, Zuo You Kai Gong]
+  fr: [Baduanjin 2]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, posture, coordination]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand in a wide squat with your wrists crossed in front of your chest.
+    - Stretch one arm out to the side, palm facing out, and look at that hand.
+    - Pull the other elbow back, as if you were drawing a bow.
+    - Bring your wrists back together and change sides.
+  fr:
+    - En squat large, poignets croisés devant la poitrine.
+    - Tendez un bras sur le côté, paume vers l'extérieur, et regardez cette main.
+    - Tirez l'autre coude en arrière, comme pour bander un arc.
+    - Croisez de nouveau les poignets et changez de côté.
+breathing: calm
+cautions: [knee, shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: torso-leans-forward, form: lean}
+  - {id: elbow-drops-below-the-shoulder, form: low}
+easier: []
+harder: []
+animation:
+  file: drawing-the-bow
+  seconds: 7.6
+  angles:
+    knee: [45, 80]
+    hip: [15, 45]
+    ankle: [20, 35]
+    shoulder: [55, 90]
+    elbow: [5, 150]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

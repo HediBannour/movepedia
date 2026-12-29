@@ -1,0 +1,35 @@
+import { both } from './ui'
+
+export const account = both(
+  {
+    title: 'Account', lead: 'Movepedia works without an account. An account does two things: it keeps your programmes, log and favourites the same on several devices, and it lets you vote.',
+    how: 'No name, no e-mail address, no password. A passkey opens the account: your fingerprint, your face or the code of your device, which never leave it.',
+    age: 'I am 15 or older', create: 'Create an account', enter: 'Sign in', have: 'I already have an account', lost: 'I have lost my passkey', lostText: 'Type the recovery code that you received when you created the account.', recover: 'Open with the code', codeLabel: 'Recovery code',
+    recovery: 'Keep this recovery code', recoveryText: 'It is the only way back if you lose your passkey. Nobody can send it to you again, because we do not know who you are. Write it down or save it, then continue.', copy: 'Copy', copied: 'Copied', file: 'Save as a file', written: 'I have kept it', newCode: 'Here is your new code. The old one stops working in a quarter of an hour.',
+    addNow: 'Add a passkey on this device, so that you do not need the code next time.',
+    codeText: 'It opens the account if you lose your passkeys. If you cannot find it any more, make a new one while the account is open here.', codeNew: 'Make a new code',
+    whose: 'Whose data is this?', whoseText: { one: 'This device already holds one document that does not come from this account: a session, a programme, a favourite… Nothing is sent before you choose.', other: 'This device already holds {n} documents that do not come from this account: sessions, programmes, favourites… Nothing is sent before you choose.' },
+    whoseMine: 'It is mine: add it to this account', whoseErase: 'Erase it from this device', whoseLost: 'What is not saved anywhere else will be lost.',
+    sync: 'Your devices', upToDate: 'Up to date, {d}', syncing: 'Synchronising…', never: 'Not synchronised yet', now: 'Synchronise now', docs: { one: '{n} document in the account', other: '{n} documents in the account' }, refused: '{n} documents could not be sent. They stay on this device.', kept: 'If two devices change the same programme while offline, both versions are kept.', stays: 'The results of your tests and your display settings are never sent. They stay on this device.',
+    keys: 'Passkeys', key: 'Added on {d}', add: 'Add a passkey', remove: 'Remove', keysText: 'Add one for each device or password manager that you use.',
+    data: 'Your data', export: 'Download everything the account holds', leave: 'Sign out', leaveKeep: 'Sign out and keep my data on this device', leaveClear: 'Sign out and erase my data from this device', leaveAll: 'Sign out on all devices',
+    delete: 'Delete the account', deleteText: 'The account, its passkeys, its votes and all its documents are erased from the server at once. Technical copies made by our host disappear within 7 days. The data on this device stays.', deleteSure: 'Yes, delete the account', cancel: 'Cancel', deleted: 'The account is deleted. The data on this device is still here.', left: 'You are signed out.', idle: 'An account that nobody opens for two years is erased.',
+    privacy: 'What Movepedia knows about you',
+  },
+  {
+    title: 'Compte', lead: 'Movepedia fonctionne sans compte. Un compte sert à deux choses : garder vos programmes, votre carnet et vos favoris identiques sur plusieurs appareils, et voter.',
+    how: 'Ni nom, ni adresse e-mail, ni mot de passe. Une clé d\'accès ouvre le compte : votre empreinte, votre visage ou le code de votre appareil, qui n\'en sortent jamais.',
+    age: 'J\'ai 15 ans ou plus', create: 'Créer un compte', enter: 'Se connecter', have: 'J\'ai déjà un compte', lost: 'J\'ai perdu ma clé d\'accès', lostText: 'Tapez le code de secours reçu à la création du compte.', recover: 'Ouvrir avec le code', codeLabel: 'Code de secours',
+    recovery: 'Gardez ce code de secours', recoveryText: 'C\'est le seul moyen de revenir si vous perdez votre clé d\'accès. Personne ne pourra vous le renvoyer, car nous ne savons pas qui vous êtes. Notez-le ou enregistrez-le, puis continuez.', copy: 'Copier', copied: 'Copié', file: 'Enregistrer en fichier', written: 'Je l\'ai gardé', newCode: 'Voici votre nouveau code. L\'ancien cesse de fonctionner dans un quart d\'heure.',
+    addNow: 'Ajoutez une clé d\'accès sur cet appareil : vous n\'aurez plus besoin du code.',
+    codeText: 'Il ouvre le compte si vous perdez vos clés d\'accès. Si vous ne le retrouvez plus, créez-en un nouveau tant que le compte est ouvert ici.', codeNew: 'Créer un nouveau code',
+    whose: 'À qui sont ces données ?', whoseText: { one: 'Cet appareil garde déjà un document qui ne vient pas de ce compte : une séance, un programme, un favori… Rien n\'est envoyé avant votre choix.', other: 'Cet appareil garde déjà {n} documents qui ne viennent pas de ce compte : séances, programmes, favoris… Rien n\'est envoyé avant votre choix.' },
+    whoseMine: 'Elles sont à moi : les ajouter à ce compte', whoseErase: 'Les effacer de cet appareil', whoseLost: 'Ce qui n\'est enregistré nulle part ailleurs sera perdu.',
+    sync: 'Vos appareils', upToDate: 'À jour, {d}', syncing: 'Synchronisation…', never: 'Pas encore synchronisé', now: 'Synchroniser maintenant', docs: { one: '{n} document dans le compte', other: '{n} documents dans le compte' }, refused: '{n} documents n\'ont pas pu être envoyés. Ils restent sur cet appareil.', kept: 'Si deux appareils modifient le même programme hors ligne, les deux versions sont gardées.', stays: 'Les résultats de vos tests et vos réglages d\'affichage ne sont jamais envoyés. Ils restent sur cet appareil.',
+    keys: 'Clés d\'accès', key: 'Ajoutée le {d}', add: 'Ajouter une clé d\'accès', remove: 'Retirer', keysText: 'Ajoutez-en une pour chaque appareil ou gestionnaire de mots de passe que vous utilisez.',
+    data: 'Vos données', export: 'Télécharger tout ce que contient le compte', leave: 'Se déconnecter', leaveKeep: 'Me déconnecter et garder mes données sur cet appareil', leaveClear: 'Me déconnecter et effacer mes données de cet appareil', leaveAll: 'Déconnecter tous les appareils',
+    delete: 'Supprimer le compte', deleteText: 'Le compte, ses clés d\'accès, ses votes et tous ses documents sont effacés du serveur aussitôt. Les copies techniques de notre hébergeur disparaissent sous 7 jours. Les données de cet appareil restent.', deleteSure: 'Oui, supprimer le compte', cancel: 'Annuler', deleted: 'Le compte est supprimé. Les données de cet appareil sont toujours là.', left: 'La session est fermée.', idle: 'Un compte que personne n\'ouvre pendant deux ans est effacé.',
+    privacy: 'Ce que Movepedia sait de vous',
+  },
+  process.env.WORDS_account,
+)

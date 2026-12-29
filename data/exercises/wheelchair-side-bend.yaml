@@ -1,0 +1,53 @@
+id: mv-0818
+slug: wheelchair-side-bend
+name: {en: Wheelchair Side Bend, fr: Étirement latéral en fauteuil}
+aliases:
+  en: [Seated Side Stretch]
+  fr: [Flexion latérale en fauteuil]
+pattern: lateral_trunk
+position: seated
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [wheelchair]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock the brakes and hold a wheel or an armrest with one hand.
+    - Raise the other arm.
+    - Bend to the side of the lower hand.
+    - Breathe, return and change sides.
+  fr:
+    - Bloquez les freins et tenez une roue ou un accoudoir d'une main.
+    - Levez l'autre bras.
+    - Inclinez-vous du côté de la main posée.
+    - Respirez, revenez et changez de côté.
+breathing: calm
+cautions: [balance]
+mistakes:
+  - {id: bending-forward-as-well, form: lean}
+  - {id: not-far-enough-torso, form: half}
+easier: [wheelchair-side-lean]
+harder: []
+animation:
+  file: wheelchair-side-bend
+  seconds: 5
+  angles:
+    shoulder: [25, 45]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: [sensitive]
+audience: [wheelchair]
+reviews: []
+translations: {fr: machine}

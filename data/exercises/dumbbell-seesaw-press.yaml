@@ -1,0 +1,59 @@
+id: mv-0943
+slug: dumbbell-seesaw-press
+name: {en: Dumbbell Seesaw Press, fr: Développé en balançoire aux haltères}
+aliases:
+  en: [See-Saw Press]
+  fr: [Développé alterné simultané]
+pattern: vertical_push
+position: standing
+level: intermediate
+goals: [strength, coordination]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: core, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with a dumbbell at each shoulder.
+    - Press one weight up.
+    - As it comes down, press the other one up, so that they pass each other.
+    - Keep your body still between the two.
+  fr:
+    - Debout, un haltère à chaque épaule.
+    - Poussez une charge vers le haut.
+    - Pendant qu'elle descend, poussez l'autre, de sorte qu'elles se croisent.
+    - Gardez le buste immobile entre les deux.
+breathing: rhythm
+cautions: [overhead]
+mistakes:
+  - {id: body-tips-to-one-side, form: side}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: body-swings-to-help}
+easier: []
+harder: []
+animation:
+  file: dumbbell-seesaw-press
+  seconds: 3.6
+  angles:
+    shoulder: [30, 170]
+    elbow: [25, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

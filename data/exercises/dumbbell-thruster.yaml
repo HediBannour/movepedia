@@ -1,0 +1,64 @@
+id: mv-0023
+slug: dumbbell-thruster
+name: {en: Dumbbell Thruster, fr: Thruster avec haltères}
+aliases:
+  en: [DB Thruster, Dumbbell Squat to Press, Two-Dumbbell Thruster, Front Squat to Overhead Press with Dumbbells]
+  fr: [Squat et développé]
+pattern: squat
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet shoulder-width apart. Hold a dumbbell in each hand at shoulder height.
+    - Squat down with your chest up.
+    - Stand up fast and use that speed to push the weight overhead.
+    - Lock your arms above your head, then bring the weight back to your shoulders as you go down.
+  fr:
+    - Debout, pieds à largeur d'épaules. Tenez un haltère dans chaque main à hauteur d'épaules.
+    - Descendez en squat, buste droit.
+    - Relevez-vous vite et servez-vous de cet élan pour pousser la charge au-dessus de la tête.
+    - Tendez les bras en haut, puis ramenez la charge aux épaules en redescendant.
+breathing: lower
+cautions: [overhead, squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: squat-is-too-shallow, form: half}
+easier: [kettlebell-thruster]
+harder: [barbell-thruster]
+animation:
+  file: dumbbell-thruster
+  seconds: 4
+  angles:
+    knee: [5, 120]
+    hip: [-5, 95]
+    hip_side: [5, 20]
+    ankle: [5, 40]
+    shoulder: [50, 175]
+    elbow: [5, 140]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

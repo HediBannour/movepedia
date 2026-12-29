@@ -1,0 +1,60 @@
+id: mv-0422
+slug: kettlebell-renegade-rows
+name: {en: Kettlebell Renegade Row, fr: Tirage en planche sur kettlebells}
+aliases:
+  en: [Kettlebell Renegade Row, KB Renegade Row, Plank Row with Kettlebells]
+  fr: [Renegade row]
+pattern: horizontal_pull
+position: plank
+level: intermediate
+goals: [strength, conditioning]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: core, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Take a push-up position with your hands on two kettlebells, feet wide apart.
+    - Tighten your belly and buttocks.
+    - Pull one weight to your hip without turning your trunk.
+    - Put it down and change sides.
+  fr:
+    - Position de pompe, mains sur deux kettlebells, pieds écartés.
+    - Serrez le ventre et les fessiers.
+    - Tirez une charge vers la hanche sans tourner le buste.
+    - Reposez-la et changez de côté.
+breathing: lift
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-turn-with-the-row, form: twist}
+  - {id: elbow-stops-too-early, form: half}
+easier: []
+harder: [dumbbell-renegade-row]
+animation:
+  file: kettlebell-renegade-rows
+  seconds: 5
+  angles:
+    shoulder: [35, 85]
+    elbow: [5, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

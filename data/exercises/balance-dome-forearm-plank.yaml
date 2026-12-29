@@ -1,0 +1,55 @@
+id: mv-1437
+slug: balance-dome-forearm-plank
+name: {en: Balance Dome Forearm Plank, fr: "Planche sur les avant-bras, sur demi-ballon"}
+aliases:
+  en: [BOSU Plank, BOSU Forearm Plank, BOSU Ball Plank]
+  fr: [Gainage sur BOSU]
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [balance_pad]
+muscles:
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Place the dome flat side down and put your forearms on top of it, elbows under your shoulders.
+    - Step your feet back one after the other until your body is straight.
+    - Tighten your belly and buttocks and push the dome away from you.
+    - Hold and breathe calmly while the dome moves a little under you.
+  fr:
+    - Placez le demi-ballon côté plat au sol et posez les avant-bras dessus, coudes sous les épaules.
+    - Reculez les pieds l'un après l'autre jusqu'à aligner le corps.
+    - Contractez le ventre et les fessiers et repoussez le dôme.
+    - Tenez en respirant calmement pendant que le dôme bouge un peu sous vous.
+breathing: hold
+cautions: [hold]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: hips-are-too-high, form: high}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: balance-dome-forearm-plank
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

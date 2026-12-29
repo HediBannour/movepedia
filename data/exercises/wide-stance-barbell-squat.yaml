@@ -1,0 +1,59 @@
+id: mv-1467
+slug: wide-stance-barbell-squat
+name: {en: Wide-Stance Barbell Squat, fr: Squat large à la barre}
+aliases:
+  en: [Sumo Squat with Barbell, Barbell Sumo Squat]
+  fr: [Squat sumo à la barre]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, muscle, daily]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: adductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet well wider than your shoulders, toes turned out. Rest the barbell on your upper back, hands just outside your shoulders.
+    - Sit down between your heels and press your knees out over your toes, chest up.
+    - Go as low as you can with a flat back and your heels down.
+    - Push the floor away and stand up tall.
+  fr:
+    - Debout, pieds nettement plus écartés que les épaules, pointes ouvertes. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules.
+    - Descendez entre vos talons en poussant les genoux au-dessus des orteils, buste droit.
+    - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
+    - Poussez dans le sol et redressez-vous complètement.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: squat-is-too-shallow, form: half}
+easier: []
+harder: []
+animation:
+  file: wide-stance-barbell-squat
+  seconds: 4
+  angles:
+    knee: [5, 110]
+    hip: [-5, 105]
+    hip_side: [15, 35]
+    ankle: [5, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

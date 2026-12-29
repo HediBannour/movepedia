@@ -1,0 +1,56 @@
+id: mv-0838
+slug: plank-shoulder-taps
+name: {en: Plank Shoulder Taps, fr: "Planche, mains aux épaules"}
+aliases:
+  en: [Shoulder Taps, Plank Taps]
+  fr: [Touches d'épaules en planche]
+pattern: trunk_stability
+position: plank
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start in a plank on your hands with your feet apart.
+    - Lift one hand and touch the opposite shoulder.
+    - Put it down and change hands.
+    - Keep your hips still, as if carrying a glass of water.
+  fr:
+    - Partez en planche sur les mains, pieds écartés.
+    - Décollez une main et touchez l'épaule opposée.
+    - Reposez-la et changez de main.
+    - Gardez le bassin immobile, comme s'il portait un verre d'eau.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: hips-rotate, form: rotate}
+  - {id: hips-drop, form: sag}
+  - {id: rushing-the-reps, form: tempo}
+easier: [hand-plank]
+harder: [plank-with-opposite-arm-and-leg]
+animation:
+  file: plank-shoulder-taps
+  seconds: 4
+  angles:
+    shoulder: [45, 85]
+    elbow: [5, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

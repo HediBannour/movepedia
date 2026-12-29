@@ -1,0 +1,53 @@
+id: mv-1915
+slug: side-lying-internal-rotation
+name: {en: Side-Lying Internal Rotation, fr: Rotation interne couché sur le côté}
+aliases:
+  en: [Lying Dumbbell Internal Rotation, Side-Lying Shoulder Internal Rotation]
+  fr: [Rotation interne à l'haltère]
+pattern: shoulder_rotation
+position: side
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [dumbbell, mat]
+muscles:
+  - {id: rotator_cuff, role: primary}
+  - {id: chest, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side with a light dumbbell in the lower hand, elbow bent to a right angle in front of your ribs.
+    - Let your forearm come down slowly towards the floor in front of you.
+    - Turn your forearm up towards your belly without moving the elbow.
+    - Lower it slowly. Change sides after your set.
+  fr:
+    - Allongez-vous sur le côté, un haltère léger dans la main du dessous, coude plié à angle droit devant les côtes.
+    - Laissez descendre lentement l'avant-bras vers le sol devant vous.
+    - Ramenez l'avant-bras vers le ventre sans bouger le coude.
+    - Redescendez lentement. Changez de côté après la série.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: chest-rolls-forward, form: roll}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: side-lying-internal-rotation
+  seconds: 3.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

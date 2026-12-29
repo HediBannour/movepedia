@@ -1,0 +1,58 @@
+id: mv-1602
+slug: tripod-headstand
+name: {en: Tripod Headstand, fr: "Équilibre sur la tête, mains au sol"}
+aliases:
+  en: [Sirsasana II, Salamba Sirsasana II, Three-Point Headstand]
+  fr: [Équilibre en trépied, Sirsasana II]
+pattern: balance
+position: support
+level: advanced
+goals: [balance, posture]
+practices: [calisthenics]
+equipment: [mat, wall]
+muscles:
+  - {id: core, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel near a wall. Put the top of your head on the mat and your hands flat, closer to your knees, to draw a triangle.
+    - Press into your hands, elbows above your wrists, so that little weight stays on your head.
+    - Walk your feet in, then lift one knee at a time.
+    - Straighten your legs slowly, hold briefly and come down the same way.
+  fr:
+    - À genoux près d'un mur, posez le sommet de la tête sur le tapis et les mains à plat, plus près des genoux, pour dessiner un triangle.
+    - Appuyez dans les mains, coudes au-dessus des poignets, pour laisser peu de poids sur la tête.
+    - Rapprochez les pieds, puis montez un genou après l'autre.
+    - Tendez lentement les jambes, tenez brièvement et redescendez par le même chemin.
+breathing: hold
+cautions: [hard, headstand]
+mistakes:
+  - {id: legs-fall-over-the-head, form: arch}
+  - {id: elbows-spread-apart, form: wide}
+easier: []
+harder: []
+animation:
+  file: tripod-headstand
+  seconds: 6.4
+  angles:
+    knee: [5, 130]
+    hip: [0, 120]
+    elbow: [50, 70]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

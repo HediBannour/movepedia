@@ -1,0 +1,60 @@
+id: mv-1412
+slug: volleyball-forearm-pass
+name: {en: Volleyball Forearm Pass, fr: Manchette au volley}
+aliases:
+  en: [Volleyball Bump, Volleyball Dig, Forearm Pass]
+  fr: [Réception en manchette]
+pattern: squat
+position: standing
+level: beginner
+goals: [coordination, endurance]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet wide, knees bent, chest slightly forward.
+    - Join your hands and straighten your arms in front of you.
+    - Let the ball land on your forearms, just above the wrists.
+    - Push with your legs to lift the ball; your arms stay straight and below your shoulders.
+  fr:
+    - Pieds écartés, genoux pliés, buste un peu en avant.
+    - Joignez les mains et tendez les bras devant vous.
+    - Recevez le ballon sur les avant-bras, juste au-dessus des poignets.
+    - Poussez avec les jambes pour relever le ballon ; les bras restent tendus et sous les épaules.
+breathing: rhythm
+cautions: [knee]
+mistakes:
+  - {id: legs-stay-too-straight, form: stiff}
+  - {id: arms-swing-above-the-shoulders, form: swing}
+  - {id: elbows-bend, form: bent}
+easier: []
+harder: []
+animation:
+  file: volleyball-forearm-pass
+  seconds: 2.6
+  angles:
+    knee: [40, 90]
+    hip: [35, 95]
+    ankle: [15, 50]
+    shoulder: [65, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

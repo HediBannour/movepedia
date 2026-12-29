@@ -1,0 +1,59 @@
+id: mv-0424
+slug: wide-grip-seated-cable-row
+name: {en: Wide-Grip Seated Cable Row, fr: "Tirage horizontal à la poulie, prise large"}
+aliases:
+  en: [Wide-Grip Cable Row, Wide Bar Seated Row, Wide-Grip Seated Row]
+  fr: []
+pattern: horizontal_pull
+position: seated
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: lats, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your feet on the supports and your knees slightly bent. Hold a long bar with a wide grip.
+    - Start with straight arms.
+    - Pull the handle towards your belly and squeeze your shoulder blades together.
+    - Return slowly without rounding your back.
+  fr:
+    - Asseyez-vous droit, pieds sur les appuis, genoux légèrement pliés. Tenez une barre longue, prise large.
+    - Partez bras tendus.
+    - Tirez la poignée vers le ventre et serrez les omoplates.
+    - Revenez lentement sans arrondir le dos.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: leaning-far-back, form: swing}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: wide-grip-seated-cable-row
+  seconds: 3.2
+  angles:
+    shoulder: [60, 85]
+    elbow: [20, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

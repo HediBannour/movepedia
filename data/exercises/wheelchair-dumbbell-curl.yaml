@@ -1,0 +1,54 @@
+id: mv-0827
+slug: wheelchair-dumbbell-curl
+name: {en: Wheelchair Dumbbell Curl, fr: "Flexion des coudes en fauteuil, haltères"}
+aliases:
+  en: [Seated Biceps Curl]
+  fr: [Curl biceps en fauteuil]
+pattern: elbow_flexion
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [wheelchair, dumbbell]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock the brakes and hold a dumbbell in each hand beside the wheels, palms forward.
+    - Bend your elbows and lift the weights towards your shoulders.
+    - Keep your elbows beside your body.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Bloquez les freins, un haltère dans chaque main à côté des roues, paumes vers l'avant.
+    - Pliez les coudes et montez les charges vers les épaules.
+    - Gardez les coudes le long du corps.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [elbow]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: elbows-drift-forward, form: forward}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: wheelchair-dumbbell-curl
+  seconds: 3
+  angles:
+    shoulder: [20, 35]
+    elbow: [15, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: [sensitive]
+audience: [wheelchair]
+reviews: []
+translations: {fr: machine}

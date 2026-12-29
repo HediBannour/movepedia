@@ -1,0 +1,59 @@
+id: mv-0976
+slug: front-rack-carry
+name: {en: Front-Rack Carry, fr: Marche charges aux épaules}
+aliases:
+  en: [Racked Carry, Kettlebell Rack Walk]
+  fr: [Port en position épaulée]
+pattern: carry
+position: standing
+level: intermediate
+goals: [strength, posture]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: core, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Bring two weights to your shoulders, elbows close to your ribs.
+    - Stand tall without leaning back.
+    - Walk slowly and breathe behind the tightened belly.
+    - Stop before your back gets tired.
+  fr:
+    - Amenez deux charges aux épaules, coudes près des côtes.
+    - Tenez-vous droit sans vous pencher en arrière.
+    - Marchez lentement en respirant, ventre contracté.
+    - Arrêtez avant que le dos ne fatigue.
+breathing: hold
+cautions: [back]
+mistakes:
+  - {id: body-tips-to-one-side, form: side}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: leaning-back}
+easier: [kettlebell-farmers-carry, goblet-carry]
+harder: [overhead-carry, zercher-carry, single-arm-front-rack-carry]
+animation:
+  file: front-rack-carry
+  seconds: 2.8
+  angles:
+    knee: [15, 80]
+    hip: [5, 40]
+    ankle: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

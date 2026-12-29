@@ -1,0 +1,28 @@
+slug: warm-up
+title: { en: Warming up, fr: L'échauffement }
+short:
+  en: 'A few minutes of movement that looks like what comes next. It usually helps performance. Long held stretches just before an effort do not.'
+  fr: 'Quelques minutes de mouvements qui ressemblent à la suite. Cela aide le plus souvent la performance. Les longs étirements tenus juste avant un effort, non.'
+parts:
+  - title: { en: Does it help?, fr: Est-ce utile ? }
+    text:
+      - en: 'In 32 studies, an active warm-up improved performance in 79% of the measures, and rarely did harm.'
+        fr: 'Dans 32 études, un échauffement actif améliorait la performance dans 79 % des mesures, et faisait rarement du tort.'
+        by: [{ ref: fradkin-2010, passage: 'Warm-up was shown to improve performance in 79% of the criterions examined.' }]
+      - en: 'In football, a complete routine, the 11+, went with 39% fewer injuries. It trains strength and balance: it is more than a warm-up.'
+        fr: 'Au football, une routine complète, le 11+, s''accompagnait de 39 % de blessures en moins. Elle travaille la force et l''équilibre : c''est plus qu''un échauffement.'
+        by: [{ ref: thorborg-2017, passage: 'the FIFA 11+ prevention programme which has a substantial injury-preventing effect by reducing football injuries by 39%' }]
+  - title: { en: What about stretching?, fr: Et les étirements ? }
+    text:
+      - en: 'Holding a stretch for a minute or more per muscle just before an effort lowers performance by about 5%. Under a minute, the loss is about 1%.'
+        fr: 'Tenir un étirement une minute ou plus par muscle juste avant un effort fait baisser la performance d''environ 5 %. En dessous d''une minute, la perte est d''environ 1 %.'
+        by: [{ ref: behm-2016, passage: 'A dose-response relationship illustrated greater performance deficits with ≥60 s (-4.6%) than with <60 s (-1.1%) SS per muscle group.' }]
+      - en: 'When movement follows the stretch, the loss is no longer clear. You can stretch in a warm-up if you like it, then move.'
+        fr: 'Quand on bouge après l''étirement, la perte n''est plus nette. Vous pouvez vous étirer pendant l''échauffement si vous aimez cela, puis bougez.'
+        by: [{ ref: behm-2016, passage: 'when these activities were included, no clear performance effect was observed' }]
+practice:
+  - { en: 'Begin gently: walk, pedal or move your arms until you feel warm.', fr: 'Commencez doucement : marchez, pédalez ou bougez les bras jusqu''à avoir chaud.' }
+  - { en: 'Then do the movement of your session, slower and lighter, and add load step by step.', fr: 'Faites ensuite le mouvement de votre séance, plus lentement et plus léger, puis ajoutez la charge par étapes.' }
+  - { en: 'Cold room, early morning or heavy loads: take longer.', fr: 'Salle froide, matin tôt ou charges lourdes : prenez plus de temps.' }
+exercises: [jumping-jack, arm-circles-front-back, leg-swings-front-to-back, walking-knee-hugs, bodyweight-squat-to-stand, worlds-greatest-stretch]
+reviews: []

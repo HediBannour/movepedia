@@ -1,0 +1,59 @@
+id: mv-1979
+slug: kneeling-lat-pulldown
+name: {en: Kneeling Lat Pulldown, fr: "Tirage vertical à la poulie, à genoux"}
+aliases:
+  en: [Kneeling Cable Pulldown, Tall-Kneeling Lat Pulldown]
+  fr: []
+pattern: vertical_pull
+position: kneeling
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable, mat]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel under a high pulley with your trunk upright and hold the bar with straight arms, hands a little wider than your shoulders.
+    - Tighten your belly and buttocks.
+    - Pull down to the top of your chest, elbows towards your sides.
+    - Let the handle rise slowly until your arms are straight.
+  fr:
+    - À genoux sous une poulie haute, buste droit, tenez la barre bras tendus, mains un peu plus écartées que les épaules.
+    - Serrez le ventre et les fessiers.
+    - Tirez jusqu'en haut de la poitrine, coudes vers les côtes.
+    - Laissez remonter lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: leaning-far-back, form: swing}
+  - {id: hands-stop-too-high, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: kneeling-lat-pulldown
+  seconds: 3.4
+  angles:
+    shoulder: [55, 150]
+    elbow: [15, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

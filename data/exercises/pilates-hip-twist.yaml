@@ -1,0 +1,56 @@
+id: mv-0752
+slug: pilates-hip-twist
+name: {en: Pilates Hip Twist, fr: "Cercles de jambes, assis (Pilates)"}
+aliases:
+  en: [Hip Twist, Pilates Hip Circles]
+  fr: [Hip twist]
+pattern: rotation
+position: seated
+level: advanced
+goals: [strength, coordination]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit leaning back on your hands, chest open.
+    - Raise both legs together in front of you.
+    - "Draw a circle: to one side, down, to the other side and up."
+    - Change direction each time and keep your chest still.
+  fr:
+    - Asseyez-vous en appui sur les mains derrière vous, poitrine ouverte.
+    - Levez les deux jambes jointes devant vous.
+    - "Tracez un cercle : d'un côté, en bas, de l'autre côté, en haut."
+    - Changez de sens à chaque fois et gardez la poitrine immobile.
+breathing: rhythm
+cautions: [spine, hard]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: knees-bend, form: knees}
+easier: [pilates-teaser]
+harder: []
+animation:
+  file: pilates-hip-twist
+  seconds: 4.2
+  angles:
+    hip: [70, 100]
+    hip_side: [0, 15]
+    shoulder: [75, 95]
+    elbow: [5, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

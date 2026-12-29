@@ -1,0 +1,56 @@
+id: mv-1808
+slug: stability-ball-single-leg-curl
+name: {en: Stability Ball Single-Leg Curl, fr: Flexion d'une jambe sur ballon}
+aliases:
+  en: [Single-Leg Swiss Ball Leg Curl, One-Leg Stability Ball Hamstring Curl]
+  fr: [Leg curl une jambe swiss ball]
+pattern: knee_flexion
+position: supine
+level: advanced
+goals: [strength, balance]
+practices: []
+equipment: [ball, mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your back with one heel on a large ball and the other leg held just above it, arms on the floor.
+    - Lift your hips until your body is straight from shoulders to heel.
+    - Roll the ball towards you with that heel, hips high and level.
+    - Roll it away slowly. Change legs.
+  fr:
+    - Allongez-vous sur le dos, un talon sur un gros ballon, l'autre jambe tenue juste au-dessus, bras au sol.
+    - Montez les hanches jusqu'à aligner épaules, hanches et talon.
+    - Ramenez le ballon avec ce talon, bassin haut et horizontal.
+    - Repoussez-le lentement. Changez de jambe.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: only-half-of-the-way-knees, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [stability-ball-leg-curl]
+harder: []
+animation:
+  file: stability-ball-single-leg-curl
+  seconds: 3.8
+  angles:
+    knee: [35, 90]
+    ankle: [-60, -45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

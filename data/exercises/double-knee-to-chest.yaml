@@ -1,0 +1,57 @@
+id: mv-1157
+slug: double-knee-to-chest
+name: {en: Double Knee to Chest, fr: Deux genoux vers la poitrine}
+aliases:
+  en: [Knees-to-Chest Pose, Wind-Relieving Pose]
+  fr: [Genoux à la poitrine]
+pattern: stretch
+position: supine
+level: beginner
+goals: [mobility, recovery]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: primary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back and bring both knees towards you.
+    - Wrap your arms around your shins or behind your thighs.
+    - Rock gently from side to side if it feels good.
+    - Put your feet down one at a time.
+  fr:
+    - Allongez-vous sur le dos et ramenez les deux genoux vers vous.
+    - Entourez les tibias ou l'arrière des cuisses avec les bras.
+    - Bercez-vous doucement de côté si c'est agréable.
+    - Reposez les pieds l'un après l'autre.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: head-lifts-off-the-mat, form: neck}
+  - {id: not-far-enough-hips, form: half}
+  - {id: holding-the-breath}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: double-knee-to-chest
+  seconds: 6.4
+  angles:
+    knee: [95, 135]
+    hip: [65, 145]
+    shoulder: [50, 65]
+    elbow: [35, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

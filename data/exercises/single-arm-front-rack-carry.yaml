@@ -1,0 +1,57 @@
+id: mv-1798
+slug: single-arm-front-rack-carry
+name: {en: Single-Arm Front-Rack Carry, fr: "Marche, une charge à l'épaule"}
+aliases:
+  en: [Single-Arm Rack Carry, One-Arm Kettlebell Rack Walk]
+  fr: []
+pattern: carry
+position: standing
+level: intermediate
+goals: [strength, posture, balance]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Bring one kettlebell to your shoulder, elbow close to your ribs.
+    - "Stand tall: do not lean towards the free side."
+    - Walk slowly and breathe behind the tightened belly.
+    - Put the weight down and change sides.
+  fr:
+    - Amenez un kettlebell à l'épaule, coude près des côtes.
+    - "Tenez-vous droit : ne penchez pas du côté libre."
+    - Marchez lentement en respirant, ventre contracté.
+    - Reposez la charge et changez de côté.
+breathing: hold
+cautions: [back]
+mistakes:
+  - {id: body-tips-to-one-side, form: side}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [front-rack-carry]
+harder: []
+animation:
+  file: single-arm-front-rack-carry
+  seconds: 2.8
+  angles:
+    knee: [15, 80]
+    hip: [5, 40]
+    ankle: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

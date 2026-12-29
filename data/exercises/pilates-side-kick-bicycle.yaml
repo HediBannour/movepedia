@@ -1,0 +1,58 @@
+id: mv-1617
+slug: pilates-side-kick-bicycle
+name: {en: Pilates Side Kick Bicycle, fr: "Pilates : bicyclette sur le côté"}
+aliases:
+  en: [Bicycle on the Side, Side-Lying Bicycle, "Side Kick Series: Bicycle"]
+  fr: [Bicyclette sur le côté]
+pattern: hip_abduction
+position: side
+level: intermediate
+goals: [strength, coordination]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side with your legs a little in front of you.
+    - Lift the upper leg to hip height and swing it forward, knee straight.
+    - Bend the knee, take it back behind your hip, then straighten the leg, as if you were pedalling.
+    - Keep your trunk still. Pedal the other way round, then change sides.
+  fr:
+    - Allongez-vous sur le côté, jambes un peu en avant.
+    - Levez la jambe du dessus à hauteur de hanche et lancez-la vers l'avant, genou tendu.
+    - Pliez le genou, ramenez-le derrière la hanche, puis tendez la jambe, comme pour pédaler.
+    - Gardez le buste immobile. Pédalez dans l'autre sens, puis changez de côté.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: hips-roll-back, form: roll}
+  - {id: leg-stops-halfway, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [pilates-side-kick]
+harder: []
+animation:
+  file: pilates-side-kick-bicycle
+  seconds: 2.8
+  angles:
+    knee: [5, 120]
+    hip: [-20, 80]
+    shoulder: [20, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

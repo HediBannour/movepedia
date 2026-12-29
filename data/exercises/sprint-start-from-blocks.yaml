@@ -1,0 +1,61 @@
+id: mv-1392
+slug: sprint-start-from-blocks
+name: {en: Sprint Start from Blocks, fr: Départ en starting-blocks}
+aliases:
+  en: [Block Start, Crouch Start, Four-Point Start]
+  fr: [Départ accroupi]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: [running, sports]
+equipment: [sports_gear]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: primary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Put your feet against the blocks and your hands behind the line, on your fingers, a little wider than your shoulders.
+    - On "set", lift your hips slightly higher than your shoulders.
+    - On the signal, push with both legs and throw one arm forward.
+    - Run out low and straighten up over the first steps.
+  fr:
+    - Placez les pieds contre les blocs et les mains derrière la ligne, sur les doigts, un peu plus larges que les épaules.
+    - À « prêts », montez les hanches légèrement au-dessus des épaules.
+    - Au signal, poussez avec les deux jambes et lancez un bras vers l'avant.
+    - Partez bas et redressez-vous sur les premières foulées.
+breathing: sharp
+cautions: [impact, space]
+mistakes:
+  - {id: torso-comes-up-too-early, form: up}
+  - {id: hips-stay-too-low, form: low}
+  - {id: head-is-thrown-back, form: head}
+easier: []
+harder: []
+animation:
+  file: sprint-start-from-blocks
+  seconds: 4.8
+  angles:
+    knee: [35, 145]
+    hip: [0, 170]
+    ankle: [-5, 45]
+    shoulder: [10, 105]
+    elbow: [5, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

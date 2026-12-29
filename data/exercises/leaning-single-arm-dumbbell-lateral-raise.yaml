@@ -1,0 +1,56 @@
+id: mv-0292
+slug: leaning-single-arm-dumbbell-lateral-raise
+name: {en: Leaning Single-Arm Dumbbell Lateral Raise, fr: Élévation latérale penchée avec haltère}
+aliases:
+  en: [Leaning Dumbbell Lateral Raise, One-Arm Leaning Lateral Raise, Leaning Single-Arm DB Lateral Raise, Dumbbell Leaning Lateral Raise]
+  fr: []
+pattern: shoulder_raise
+position: standing
+level: intermediate
+goals: [muscle]
+practices: []
+equipment: [dumbbell, support]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold a post with one hand and a dumbbell in the other, and lean away from the post.
+    - Bend your elbow slightly.
+    - Lift your arm out to the side to shoulder height.
+    - Lower slowly. Change arms.
+  fr:
+    - Tenez un montant d'une main et un haltère de l'autre, puis penchez-vous à l'opposé du montant.
+    - Pliez légèrement le coude.
+    - Levez le bras sur le côté jusqu'à hauteur d'épaule.
+    - Redescendez lentement. Changez de bras.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: arm-goes-too-high, form: high}
+  - {id: elbow-bends-too-much, form: bent}
+easier: [cable-low-single-arm-lateral-raise]
+harder: []
+animation:
+  file: leaning-single-arm-dumbbell-lateral-raise
+  seconds: 3.2
+  angles:
+    shoulder: [15, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

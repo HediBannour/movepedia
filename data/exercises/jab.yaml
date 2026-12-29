@@ -1,0 +1,58 @@
+id: mv-1278
+slug: jab
+name: {en: Jab, fr: Direct du bras avant}
+aliases:
+  en: [Lead Straight Punch]
+  fr: [Jab]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, conditioning, power]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with one foot forward, knees soft, hands by your face.
+    - Push off lightly from the back foot.
+    - Stretch the front arm straight and turn your palm down at the end.
+    - Bring your hand back to your face at once.
+  fr:
+    - Un pied devant, genoux souples, mains près du visage.
+    - Poussez légèrement sur le pied arrière.
+    - Tendez le bras avant et tournez la paume vers le bas à la fin.
+    - Ramenez aussitôt la main au visage.
+breathing: sharp
+cautions: [strike]
+mistakes:
+  - {id: guard-hand-drops, form: guard}
+  - {id: elbow-swings-out, form: flare}
+  - {id: body-falls-forward, form: lean}
+  - {id: arm-stays-out}
+  - {id: shoulders-creep-up-to-the-ears}
+easier: []
+harder: [cross-punch]
+animation:
+  file: jab
+  seconds: 2
+  angles:
+    shoulder: [50, 100]
+    elbow: [20, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

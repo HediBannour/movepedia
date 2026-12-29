@@ -1,0 +1,62 @@
+id: mv-1032
+slug: kick-through
+name: {en: Kick-Through, fr: Passage de jambe au sol}
+aliases:
+  en: [Bear Kick-Through, Sit-Through]
+  fr: [Sit-through]
+pattern: rotation
+position: quadruped
+level: intermediate
+goals: [conditioning, coordination]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start on hands and feet, knees just off the floor.
+    - Turn your hips and pass one leg under your body.
+    - Lift the opposite hand and kick the leg out to the side.
+    - Come back and change sides.
+  fr:
+    - Départ sur les mains et les pieds, genoux à peine décollés.
+    - Tournez le bassin et passez une jambe sous le corps.
+    - Levez la main opposée et tendez la jambe sur le côté.
+    - Revenez et changez de côté.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: shoulders-sink-to-the-ears, form: sink}
+  - {id: hips-drop, form: sag}
+  - {id: speed-without-control, form: tempo}
+easier: [bear-plank-shoulder-tap]
+harder: []
+animation:
+  file: kick-through
+  seconds: 3.4
+  angles:
+    knee: [5, 125]
+    hip: [85, 175]
+    hip_side: [0, 30]
+    ankle: [-20, 50]
+    shoulder: [40, 80]
+    elbow: [5, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

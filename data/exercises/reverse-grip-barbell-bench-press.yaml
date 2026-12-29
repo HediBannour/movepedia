@@ -1,0 +1,57 @@
+id: mv-0192
+slug: reverse-grip-barbell-bench-press
+name: {en: Reverse-Grip Barbell Bench Press, fr: "Développé couché, prise inversée"}
+aliases:
+  en: [Reverse Grip Bench Press, Underhand-Grip Bench Press, Reverse-Grip Barbell Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, bench, rack]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench with your eyes under the bar, feet flat, shoulder blades pulled together. Hold the bar with your palms facing your head.
+    - Lift the bar out and bring it above your shoulders, arms straight.
+    - Lower it slowly to the middle of your chest, elbows at about 45 to 70 degrees from your sides.
+    - Push it back up until your arms are straight.
+  fr:
+    - Allongez-vous sur le banc, yeux sous la barre, pieds à plat, omoplates serrées. Tenez la barre paumes tournées vers la tête.
+    - Décrochez la barre et amenez-la au-dessus des épaules, bras tendus.
+    - Descendez-la lentement au milieu de la poitrine, coudes écartés du corps d'environ 45 à 70 degrés.
+    - Repoussez-la jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+  - {id: hips-come-off-the-bench, form: hips}
+easier: []
+harder: []
+animation:
+  file: reverse-grip-barbell-bench-press
+  seconds: 3.6
+  angles:
+    shoulder: [0, 80]
+    elbow: [20, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

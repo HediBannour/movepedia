@@ -1,0 +1,60 @@
+id: mv-0411
+slug: single-arm-landmine-row
+name: {en: Single-Arm Landmine Row, fr: Tirage à un bras à la barre fixée au sol}
+aliases:
+  en: [One-Arm Long Bar Row]
+  fr: []
+pattern: horizontal_pull
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, landmine]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Support yourself with one hand and bend forward with a flat back. Hold the end of the bar next to the plate.
+    - Let the other arm hang straight.
+    - Pull the weight towards your hip, elbow close to your side.
+    - Lower slowly without turning your trunk. Change sides.
+  fr:
+    - Prenez appui d'une main et penchez-vous, dos plat. Tenez la barre près du disque.
+    - Laissez pendre l'autre bras tendu.
+    - Tirez la charge vers la hanche, coude près du corps.
+    - Redescendez lentement sans tourner le buste. Changez de côté.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: body-jerks-up, form: swing}
+  - {id: elbow-stops-too-early, form: half}
+easier: []
+harder: []
+animation:
+  file: single-arm-landmine-row
+  seconds: 3.2
+  angles:
+    shoulder: [30, 60]
+    elbow: [20, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

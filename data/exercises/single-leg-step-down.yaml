@@ -1,0 +1,59 @@
+id: mv-0067
+slug: single-leg-step-down
+name: {en: Single-Leg Step-Down, fr: Descente de marche sur une jambe}
+aliases:
+  en: [Step-Down to Floor Tap, Box Step-Down with Floor Tap, Floor-Tap Step-Down]
+  fr: [Step-down]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, balance, daily]
+practices: []
+equipment: [step]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on a low step on one leg, the other foot hanging free.
+    - Bend the standing leg slowly and lower the free heel towards the floor.
+    - Keep your hips level and your knee in line with your toes.
+    - Touch lightly and push back up. Change legs after your set.
+  fr:
+    - Debout sur une marche basse, sur une jambe, l'autre pied dans le vide.
+    - Fléchissez lentement la jambe d'appui et descendez le talon libre vers le sol.
+    - Gardez le bassin horizontal et le genou dans l'axe des orteils.
+    - Effleurez le sol et remontez. Changez de jambe après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: not-deep-enough, form: half}
+easier: []
+harder: [suspension-assisted-single-leg-squat]
+animation:
+  file: single-leg-step-down
+  seconds: 4
+  angles:
+    knee: [5, 95]
+    hip: [0, 75]
+    ankle: [5, 45]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

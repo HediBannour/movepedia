@@ -1,0 +1,22 @@
+{
+  "name": "@movepedia/player",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Plays Movepedia exercises in 3D on an anatomical body.",
+  "license": "MIT",
+  "scripts": {
+    "build": "vite build"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./before": "./src/before.ts",
+    "./export": "./src/export.ts",
+    "./element": "./src/element.ts",
+    "./inflate": "./src/inflate.ts"
+  },
+  "dependencies": {
+    "gifenc": "^1.0.3",
+    "mediabunny": "^1.66.8",
+    "three": "^0.188.0"
+  }
+}

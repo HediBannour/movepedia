@@ -1,0 +1,58 @@
+id: mv-0263
+slug: cable-standing-single-arm-chest-press
+name: {en: Cable Standing Single-Arm Chest Press, fr: "Développé debout à la poulie, un bras"}
+aliases:
+  en: [Single-Arm Cable Chest Press, One-Arm Cable Press, Unilateral Cable Chest Press, Single-Arm Standing Cable Press]
+  fr: []
+pattern: horizontal_push
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your back to the pulley, one foot in front of the other, the handle at chest height. Do not let the pull turn your trunk.
+    - Tighten your trunk.
+    - Push forward until your arm is straight, without leaning.
+    - Return slowly. Change arms after your set.
+  fr:
+    - Debout dos à la poulie, un pied devant l'autre, poignée à hauteur de poitrine. Ne laissez pas la traction tourner le buste.
+    - Gainez-vous.
+    - Poussez vers l'avant jusqu'à tendre le bras, sans vous pencher.
+    - Revenez lentement. Changez de bras après la série.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbow-flares-out, form: flare}
+easier: []
+harder: []
+animation:
+  file: cable-standing-single-arm-chest-press
+  seconds: 3.2
+  angles:
+    shoulder: [45, 90]
+    elbow: [25, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

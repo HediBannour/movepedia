@@ -1,0 +1,60 @@
+id: mv-0656
+slug: steady-state-ride
+name: {en: Steady-State Ride, fr: Vélo à allure régulière}
+aliases:
+  en: [Steady State Cycling, Zone 2 Ride, Endurance Ride]
+  fr: []
+pattern: locomotion
+position: seated
+level: beginner
+goals: [conditioning, endurance]
+practices: []
+equipment: [bike]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - "Set the saddle at hip height: your knee stays slightly bent at the bottom. Keep an even pace at which you can talk."
+    - Keep your knees in line with your feet.
+    - Push down and pull through evenly.
+    - Keep your trunk still and your shoulders relaxed.
+  fr:
+    - "Réglez la selle à hauteur de hanche : le genou reste légèrement plié en bas. Gardez une allure régulière où vous pouvez parler."
+    - Gardez les genoux dans l'axe des pieds.
+    - Poussez et tirez de façon régulière.
+    - Gardez le buste stable et les épaules relâchées.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: knees-point-outwards, form: knees}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [cycling-warmup, recumbent-bike]
+harder: [cycling-intervals]
+animation:
+  file: steady-state-ride
+  seconds: 0.8
+  angles:
+    knee: [30, 120]
+    hip: [70, 125]
+    ankle: [0, 25]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

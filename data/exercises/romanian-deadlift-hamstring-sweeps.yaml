@@ -1,0 +1,58 @@
+id: mv-0123
+slug: romanian-deadlift-hamstring-sweeps
+name: {en: Romanian Deadlift Hamstring Sweeps, fr: Balayages dynamiques des ischio-jambiers}
+aliases:
+  en: [RDL Hamstring Sweeps, Hamstring Sweep, Standing Hamstring Sweep]
+  fr: []
+pattern: mobility
+position: standing
+level: beginner
+goals: [warmup, mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with one heel in front of you, that leg straight, toes up.
+    - Push your hips back with a flat back and sweep both hands past your foot.
+    - Rise as your hands swing up, take a step and change legs.
+  fr:
+    - Debout, un talon devant vous, jambe tendue, orteils relevés.
+    - Reculez les hanches, dos plat, et balayez avec les deux mains le long du pied.
+    - Remontez avec l'élan des bras, faites un pas et changez de jambe.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: []
+animation:
+  file: romanian-deadlift-hamstring-sweeps
+  seconds: 5.6
+  angles:
+    knee: [5, 75]
+    hip: [5, 120]
+    ankle: [-20, 25]
+    shoulder: [15, 90]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

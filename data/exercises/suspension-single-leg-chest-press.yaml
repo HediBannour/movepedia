@@ -1,0 +1,59 @@
+id: mv-0581
+slug: suspension-single-leg-chest-press
+name: {en: Suspension Single-Leg Chest Press, fr: Développé aux sangles sur une jambe}
+aliases:
+  en: [Suspension Strap Single-Leg Chest Press, Suspension One-Leg Chest Press, Suspended Single-Leg Chest Press]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold the handles, turn your back to the anchor and lean forward on straight arms. Keep one foot off the floor.
+    - Keep one straight line from your head to your heels.
+    - Bend your elbows and lower your chest between your hands.
+    - Push back until your arms are straight. Change feet after your set.
+  fr:
+    - Tenez les poignées, dos à l'attache, et penchez-vous vers l'avant sur vos bras tendus. Gardez un pied décollé.
+    - Gardez une ligne droite de la tête aux talons.
+    - Pliez les coudes et descendez la poitrine entre les mains.
+    - Repoussez jusqu'à tendre les bras. Changez de pied après la série.
+breathing: lower
+cautions: [strap]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: [suspension-chest-press]
+harder: [suspension-single-arm-chest-press]
+animation:
+  file: suspension-single-leg-chest-press
+  seconds: 3.2
+  angles:
+    shoulder: [65, 90]
+    elbow: [25, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

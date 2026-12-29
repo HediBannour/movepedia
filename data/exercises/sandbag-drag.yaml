@@ -1,0 +1,57 @@
+id: mv-1049
+slug: sandbag-drag
+name: {en: Plank Sandbag Drag, fr: Traction de sac en planche}
+aliases:
+  en: [Sandbag Pull-Through]
+  fr: [Tirer un sac en planche]
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength]
+practices: [strongman]
+equipment: [sandbag]
+muscles:
+  - {id: core, role: primary}
+  - {id: lats, role: primary}
+  - {id: obliques, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Take a wide high plank with a sandbag beside you.
+    - Reach under your body and grip the bag.
+    - Drag it to the other side without turning your hips.
+    - Change arms.
+  fr:
+    - En planche bras tendus, pieds écartés, un sac à côté de vous.
+    - Passez la main sous le corps et saisissez le sac.
+    - Tirez-le de l'autre côté sans tourner le bassin.
+    - Changez de bras.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: hips-rotate, form: rotate}
+  - {id: hips-drop, form: sag}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: sandbag-drag
+  seconds: 6.4
+  angles:
+    shoulder: [15, 80]
+    elbow: [5, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

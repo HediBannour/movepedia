@@ -1,0 +1,57 @@
+id: mv-1031
+slug: scorpion-reach
+name: {en: Prone Scorpion Reach, fr: Rotation du scorpion au sol}
+aliases:
+  en: [Scorpion Stretch, Prone Scorpion]
+  fr: [Scorpion sur le ventre]
+pattern: rotation
+position: prone
+level: beginner
+goals: [mobility, warmup]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your stomach with your arms out to the sides.
+    - Lift one leg, bend the knee and reach the foot towards the opposite hand.
+    - Let your hip open and keep your shoulders low.
+    - Come back and change sides.
+  fr:
+    - À plat ventre, bras écartés.
+    - Levez une jambe, pliez le genou et dirigez le pied vers la main opposée.
+    - Laissez la hanche s'ouvrir et gardez les épaules basses.
+    - Revenez et changez de côté.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: shoulder-lifts-off-the-floor, form: roll}
+  - {id: movement-is-too-small-hips, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: scorpion-reach
+  seconds: 6
+  angles:
+    knee: [10, 95]
+    hip_side: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

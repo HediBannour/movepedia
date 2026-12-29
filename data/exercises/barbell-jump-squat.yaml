@@ -1,0 +1,57 @@
+id: mv-0872
+slug: barbell-jump-squat
+name: {en: Barbell Jump Squat, fr: Squat sauté avec barre}
+aliases:
+  en: [Loaded Jump Squat, Barbell Squat Jump]
+  fr: [Jump squat à la barre]
+pattern: jump
+position: standing
+level: advanced
+goals: [power]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Use a light bar and hold it firmly on your upper back.
+    - Bend your knees quickly to a shallow squat.
+    - Jump up while keeping the bar pressed on your back.
+    - Land softly, reset, then jump again.
+  fr:
+    - Prenez une barre légère et tenez-la bien serrée sur le haut du dos.
+    - Pliez vite les genoux, sans descendre bas.
+    - Sautez en gardant la barre collée au dos.
+    - Atterrissez en douceur, replacez-vous, puis recommencez.
+breathing: sharp
+cautions: [impact, heavy]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [jump-squats]
+harder: []
+animation:
+  file: barbell-jump-squat
+  seconds: 1.8
+  angles:
+    knee: [5, 105]
+    hip: [0, 95]
+    ankle: [-25, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

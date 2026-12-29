@@ -1,0 +1,55 @@
+id: mv-0501
+slug: hanging-leg-raise
+name: {en: Hanging Leg Raise, fr: Levée de jambes suspendu}
+aliases:
+  en: [Straight-Leg Hanging Raise, Bar Hanging Leg Raise]
+  fr: []
+pattern: trunk_flexion
+position: hanging
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: forearms, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms, shoulders down.
+    - Keep your legs together and almost straight.
+    - Lift them without swinging.
+    - Lower them slowly.
+  fr:
+    - Suspendez-vous à la barre, bras tendus, épaules basses.
+    - Gardez les jambes jointes et presque tendues.
+    - Levez-les sans élan.
+    - Redescendez-les lentement.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: legs-lift-only-a-little, form: half}
+  - {id: body-swings, form: swing}
+easier: [hanging-knee-raises, hanging-oblique-knee-raise]
+harder: [toes-to-bar, skin-the-cat]
+animation:
+  file: hanging-leg-raise
+  seconds: 3.2
+  angles:
+    hip: [0, 95]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

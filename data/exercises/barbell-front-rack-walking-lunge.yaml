@@ -1,0 +1,59 @@
+id: mv-1731
+slug: barbell-front-rack-walking-lunge
+name: {en: Barbell Front-Rack Walking Lunge, fr: "Fentes marchées, barre devant"}
+aliases:
+  en: [Front-Rack Walking Lunge, Front-Loaded Walking Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: advanced
+goals: [strength, conditioning, balance]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with free space in front of you. Rest the barbell on the front of your shoulders, elbows high.
+    - Take a long step and lower your back knee towards the floor.
+    - Push through the front foot and step straight into the next lunge with the other leg.
+    - Keep your trunk upright from step to step.
+  fr:
+    - Debout, avec de l'espace devant vous. Posez la barre sur l'avant des épaules, coudes hauts.
+    - Faites un grand pas et descendez le genou arrière vers le sol.
+    - Poussez sur le pied avant et enchaînez directement avec l'autre jambe.
+    - Gardez le buste droit d'un pas à l'autre.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: upper-back-slouches, form: slouch}
+easier: [barbell-walking-lunge]
+harder: []
+animation:
+  file: barbell-front-rack-walking-lunge
+  seconds: 5.2
+  angles:
+    knee: [20, 110]
+    hip: [5, 85]
+    ankle: [5, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

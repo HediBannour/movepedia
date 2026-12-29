@@ -1,0 +1,52 @@
+id: mv-0734
+slug: pilates-hundred
+name: {en: Pilates Hundred, fr: Le cent (Pilates)}
+aliases:
+  en: [The Hundred]
+  fr: [The Hundred, Les cent battements]
+pattern: trunk_stability
+position: supine
+level: beginner
+goals: [strength, endurance]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: triceps, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back and lift your head, shoulders and legs.
+    - Stretch your arms along your body, just above the mat.
+    - Pump your arms up and down with small, quick beats.
+    - Breathe in for five beats and out for five beats; keep your lower back down.
+  fr:
+    - Sur le dos, décollez la tête, les épaules et les jambes.
+    - Tendez les bras le long du corps, juste au-dessus du tapis.
+    - Faites de petits battements rapides des bras.
+    - Inspirez sur cinq battements, soufflez sur cinq ; gardez le bas du dos au sol.
+breathing: rhythm
+cautions: [lowback]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+easier: [dead-bug]
+harder: [hollow-body-hold]
+animation:
+  file: pilates-hundred
+  seconds: 0.8
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

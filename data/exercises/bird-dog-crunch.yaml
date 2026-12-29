@@ -1,0 +1,62 @@
+id: mv-2027
+slug: bird-dog-crunch
+name: {en: Bird Dog Crunch, fr: "Quatre pattes, coude et genou opposés"}
+aliases:
+  en: [Bird Dog Elbow to Knee, Quadruped Crunch, Bird Dog Knee-to-Elbow]
+  fr: [Bird dog coude au genou]
+pattern: trunk_stability
+position: quadruped
+level: beginner
+goals: [strength, balance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel on all fours with your hands under your shoulders and your knees under your hips.
+    - Tighten your belly and keep your back flat.
+    - Stretch one arm forward and the opposite leg back.
+    - Round your back and bring that elbow and knee together under your belly.
+    - Stretch out again. Change sides after your set.
+  fr:
+    - À quatre pattes, mains sous les épaules, genoux sous les hanches.
+    - Serrez le ventre et gardez le dos plat.
+    - Tendez un bras vers l'avant et la jambe opposée vers l'arrière.
+    - Arrondissez le dos et rapprochez ce coude et ce genou sous le ventre.
+    - Tendez de nouveau. Changez de côté après la série.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-rotate, form: rotate}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: bird-dog-crunch
+  seconds: 3.6
+  angles:
+    knee: [5, 145]
+    hip: [0, 125]
+    shoulder: [75, 175]
+    elbow: [5, 95]
+    spine: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

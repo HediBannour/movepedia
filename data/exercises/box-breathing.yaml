@@ -1,0 +1,43 @@
+id: mv-1215
+slug: box-breathing
+name: {en: Box Breathing, fr: Respiration carrée}
+aliases:
+  en: [Square Breathing, Four-Square Breathing]
+  fr: [Respiration en carré]
+pattern: mobility
+position: seated
+level: beginner
+goals: [recovery, daily]
+practices: [breathing]
+equipment: [chair]
+muscles: []
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit comfortably with your back straight.
+    - Breathe in while you count to four.
+    - Pause, breathe out, and pause again, each for the same count.
+    - Shorten the counts if you feel short of air.
+  fr:
+    - Asseyez-vous confortablement, dos droit.
+    - Inspirez en comptant jusqu'à quatre.
+    - Faites une pause, expirez, puis une nouvelle pause, chacune sur le même compte.
+    - Raccourcissez si vous manquez d'air.
+breathing: calm
+cautions: [breath]
+mistakes:
+  - {id: forcing-the-breath}
+  - {id: shoulders-creep-up-to-the-ears}
+easier: [long-exhale-breathing]
+harder: []
+animation: null
+sources:
+  - id: movepedia
+    for: [text, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

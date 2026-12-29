@@ -1,0 +1,56 @@
+id: mv-2000
+slug: one-leg-front-lever
+name: {en: One-Leg Front Lever, fr: "Planche avant, une jambe pliée"}
+aliases:
+  en: [Single-Leg Front Lever, Half-Tuck Front Lever]
+  fr: [Front lever une jambe]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength, posture]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: core, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hang from a bar with straight arms.
+    - Pull your body up until it lies flat, face to the ceiling.
+    - Stretch one leg out in line with your body and keep the other knee bent towards your chest.
+    - Hold for a few seconds, then change legs or lower slowly.
+  fr:
+    - Suspendez-vous à une barre, bras tendus.
+    - Montez le corps jusqu'à l'horizontale, visage vers le plafond.
+    - Tendez une jambe dans l'axe du corps et gardez l'autre genou plié vers la poitrine.
+    - Tenez quelques secondes, puis changez de jambe ou redescendez lentement.
+breathing: hold
+cautions: [hard, hang]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: hips-drop, form: low}
+easier: []
+harder: [front-lever]
+animation:
+  file: one-leg-front-lever
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

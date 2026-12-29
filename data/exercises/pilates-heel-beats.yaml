@@ -1,0 +1,53 @@
+id: mv-0756
+slug: pilates-heel-beats
+name: {en: Pilates Heel Beats, fr: Battements de talons (Pilates)}
+aliases:
+  en: [Heel Beats, Beats on Stomach]
+  fr: [Heel beats]
+pattern: hinge
+position: prone
+level: beginner
+goals: [strength]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your stomach with your forehead on your hands.
+    - Tighten your buttocks and lift both straight legs a little.
+    - Beat your heels together with small, quick movements.
+    - Keep your lower back long.
+  fr:
+    - Sur le ventre, front posé sur les mains.
+    - Serrez les fessiers et décollez un peu les deux jambes tendues.
+    - Battez les talons l'un contre l'autre, petits et rapides.
+    - Gardez le bas du dos long.
+breathing: rhythm
+cautions: [spine]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: knees-bend, form: knees}
+easier: []
+harder: []
+animation:
+  file: pilates-heel-beats
+  seconds: 0.8
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

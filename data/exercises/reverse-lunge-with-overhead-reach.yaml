@@ -1,0 +1,63 @@
+id: mv-1726
+slug: reverse-lunge-with-overhead-reach
+name: {en: Reverse Lunge with Overhead Reach, fr: "Fente arrière, bras levés"}
+aliases:
+  en: [Reverse Lunge with Reach, Overhead Reach Reverse Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, mobility, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: side_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart.
+    - Take a long step back and lower that knee towards the floor.
+    - Keep your weight on the front foot and your trunk upright.
+    - At the bottom, reach both arms overhead without arching your lower back.
+    - Lower your arms, push through the front heel and bring the back foot forward again. Change legs at each repetition.
+  fr:
+    - Debout, pieds à largeur de hanches.
+    - Faites un grand pas en arrière et descendez ce genou vers le sol.
+    - Gardez le poids sur le pied avant et le buste droit.
+    - En bas, levez les deux bras au-dessus de la tête sans cambrer le bas du dos.
+    - Baissez les bras, poussez dans le talon avant et ramenez le pied arrière. Changez de jambe à chaque répétition.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: lower-back-arches, form: arch}
+easier: [bodyweight-reverse-lunge]
+harder: []
+animation:
+  file: reverse-lunge-with-overhead-reach
+  seconds: 6.6
+  angles:
+    knee: [10, 110]
+    hip: [-5, 90]
+    ankle: [10, 40]
+    shoulder: [15, 175]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-1881
+slug: seated-arnold-press
+name: {en: Seated Arnold Press, fr: Développé Arnold assis}
+aliases:
+  en: [Seated Dumbbell Arnold Press, Seated DB Arnold Press]
+  fr: [Arnold press assis]
+pattern: vertical_push
+position: seated
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your back on the pad and your feet flat, a dumbbell in each hand at shoulder height, palms facing you.
+    - Tighten your belly and keep your back in place.
+    - Push the weights up while turning your palms forward, until your arms are straight.
+    - Lower them slowly, turning your palms back towards you.
+  fr:
+    - Asseyez-vous droit, dos au dossier, pieds à plat, un haltère dans chaque main à hauteur d'épaules, paumes vers vous.
+    - Serrez le ventre et gardez le dos en place.
+    - Poussez les charges vers le haut en tournant les paumes vers l'avant, jusqu'à tendre les bras.
+    - Redescendez lentement en ramenant les paumes vers vous.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: weight-drifts-forward, form: front}
+easier: []
+harder: []
+animation:
+  file: seated-arnold-press
+  seconds: 3.8
+  angles:
+    shoulder: [20, 170]
+    elbow: [25, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

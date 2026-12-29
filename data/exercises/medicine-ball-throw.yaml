@@ -1,0 +1,59 @@
+id: mv-0540
+slug: medicine-ball-throw
+name: {en: Medicine Ball Throw, fr: Lancer de médecine-ball}
+aliases:
+  en: [Medicine Ball Chest Pass, Med Ball Chest Throw, Med Ball Throw]
+  fr: []
+pattern: horizontal_push
+position: standing
+level: intermediate
+goals: [power]
+practices: []
+equipment: [medicine_ball, wall]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand facing a wall, one foot in front, the ball at your chest.
+    - Turn a little, then push the ball hard against the wall.
+    - Use your legs and trunk, not only your arms.
+    - Catch it softly and repeat.
+  fr:
+    - Face à un mur, un pied devant, ballon contre la poitrine.
+    - Prenez un léger élan, puis poussez fort le ballon contre le mur.
+    - Servez-vous des jambes et du buste, pas seulement des bras.
+    - Rattrapez-le en souplesse et recommencez.
+breathing: sharp
+cautions: [comfort]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: medicine-ball-throw
+  seconds: 2.4
+  angles:
+    hip: [25, 40]
+    shoulder: [35, 90]
+    elbow: [20, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

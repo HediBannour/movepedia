@@ -1,0 +1,59 @@
+id: mv-1146
+slug: sled-drag-backward
+name: {en: Backward Sled Drag, fr: Traction de traîneau à reculons}
+aliases:
+  en: [Reverse Sled Drag]
+  fr: [Traîneau en marche arrière]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [strength, conditioning]
+practices: []
+equipment: [sled]
+muscles:
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Fix straps or a harness to the sled and face it.
+    - Sit back slightly with straight arms.
+    - Walk backwards with short steps, pushing through the front of your feet.
+    - Keep your back straight.
+  fr:
+    - Fixez des sangles ou un harnais au traîneau et faites-lui face.
+    - Asseyez-vous légèrement vers l'arrière, bras tendus.
+    - Reculez à petits pas en poussant sur l'avant des pieds.
+    - Gardez le dos droit.
+breathing: rhythm
+cautions: [knee]
+mistakes:
+  - {id: back-rounds, form: round}
+  - {id: standing-too-tall, form: tall}
+  - {id: steps-are-too-long, form: long}
+easier: []
+harder: []
+animation:
+  file: sled-drag-backward
+  seconds: 1.3
+  angles:
+    knee: [60, 115]
+    hip: [50, 85]
+    ankle: [-10, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

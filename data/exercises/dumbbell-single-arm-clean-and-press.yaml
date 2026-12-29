@@ -1,0 +1,64 @@
+id: mv-0529
+slug: dumbbell-single-arm-clean-and-press
+name: {en: Dumbbell Single-Arm Clean and Press, fr: Épaulé et développé à un bras avec haltère}
+aliases:
+  en: [Single-Arm Dumbbell Clean and Press, One-Arm Dumbbell Clean and Press, Dumbbell Clean and Press, DB Clean and Press]
+  fr: []
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, strength, conditioning]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: glutes, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Start with one dumbbell near the floor, held in one hand, back flat.
+    - Stand up fast and bring the weight to your shoulder.
+    - Steady yourself.
+    - Push it overhead, then lower it to your shoulder and to the floor under control. Change arms after the set.
+  fr:
+    - Partez un haltère près du sol, tenu d'une main, dos plat.
+    - Redressez-vous vite et amenez la charge à l'épaule.
+    - Stabilisez-vous.
+    - Poussez-la au-dessus de la tête, puis ramenez-la à l'épaule et au sol en contrôlant. Changez de bras après la série.
+breathing: brace
+cautions: [technique, overhead]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: []
+harder: []
+animation:
+  file: dumbbell-single-arm-clean-and-press
+  seconds: 4.6
+  angles:
+    knee: [5, 110]
+    hip: [-5, 155]
+    ankle: [-20, 25]
+    shoulder: [25, 170]
+    elbow: [20, 140]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,53 @@
+id: mv-0393
+slug: controlled-forearm-pronation-supination
+name: {en: Controlled Forearm Pronation Supination, fr: Rotation contrôlée de l'avant-bras}
+aliases:
+  en: [Dumbbell Pronation-Supination, Forearm Rotation Drill, Dumbbell Forearm Rotation, Pronation/Supination Drill]
+  fr: []
+pattern: wrist
+position: seated
+level: beginner
+goals: [strength, mobility]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: forearms, role: primary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Sit and rest one forearm on your thigh, a light dumbbell held upright.
+    - Turn your palm slowly towards the floor.
+    - Turn it slowly towards the ceiling.
+    - Move only your forearm. Change arms.
+  fr:
+    - Asseyez-vous, un avant-bras posé sur la cuisse, un haltère léger à la verticale.
+    - Tournez lentement la paume vers le sol.
+    - Tournez-la lentement vers le plafond.
+    - Ne bougez que l'avant-bras. Changez de bras.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: palm-turns-only-halfway, form: half}
+  - {id: forearms-lift-off-the-legs, form: lift}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: controlled-forearm-pronation-supination
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

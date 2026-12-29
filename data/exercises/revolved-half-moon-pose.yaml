@@ -1,0 +1,56 @@
+id: mv-1585
+slug: revolved-half-moon-pose
+name: {en: Revolved Half Moon Pose, fr: Demi-lune en torsion}
+aliases:
+  en: [Parivrtta Ardha Chandrasana, Twisted Half Moon]
+  fr: [Parivrtta Ardha Chandrasana]
+pattern: rotation
+position: standing
+level: advanced
+goals: [balance, strength]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: obliques, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - From a standing split, or from warrior III, put the opposite hand on the floor or on a block under your shoulder.
+    - Straighten the standing leg while the other one stays level behind you.
+    - Turn your chest towards the standing leg and raise the upper arm.
+    - Push through the lifted heel. Return slowly and change sides.
+  fr:
+    - Depuis le grand écart debout ou le guerrier III, posez la main opposée au sol ou sur une brique, sous l'épaule.
+    - Tendez la jambe d'appui pendant que l'autre reste à l'horizontale derrière vous.
+    - Tournez la poitrine vers la jambe d'appui et levez le bras du dessus.
+    - Poussez dans le talon levé. Revenez lentement et changez de côté.
+breathing: hold
+cautions: [balance, spine]
+mistakes:
+  - {id: hips-roll-open, form: open}
+  - {id: not-far-enough-torso, form: half}
+easier: []
+harder: []
+animation:
+  file: revolved-half-moon-pose
+  seconds: 6.4
+  angles:
+    hip: [75, 105]
+    shoulder: [65, 115]
+    elbow: [5, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

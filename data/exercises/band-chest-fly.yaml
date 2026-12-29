@@ -1,0 +1,54 @@
+id: mv-1129
+slug: band-chest-fly
+name: {en: Band Chest Fly, fr: Écarté à l'élastique}
+aliases:
+  en: [Resistance Band Fly]
+  fr: [Écarté pectoral élastique]
+pattern: chest_fly
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [band]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Fix the band behind you at chest height and hold an end in each hand.
+    - Open your arms with soft elbows.
+    - Bring your hands together in front of your chest.
+    - Open again slowly.
+  fr:
+    - Fixez l'élastique derrière vous à hauteur de poitrine, une extrémité dans chaque main.
+    - Ouvrez les bras, coudes souples.
+    - Rapprochez les mains devant la poitrine.
+    - Rouvrez lentement.
+breathing: lift
+cautions: [band, shoulder]
+mistakes:
+  - {id: elbows-bend-into-a-press, form: bent}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: shoulders-round-forward}
+  - {id: arms-go-too-far-back}
+easier: []
+harder: []
+animation:
+  file: band-chest-fly
+  seconds: 3.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

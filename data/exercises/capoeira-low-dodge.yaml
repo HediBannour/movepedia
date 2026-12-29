@@ -1,0 +1,60 @@
+id: mv-1333
+slug: capoeira-low-dodge
+name: {en: Capoeira Low Dodge, fr: Negativa}
+aliases:
+  en: [Capoeira Negativa, Capoeira Low Esquiva]
+  fr: [Esquive au ras du sol (capoeira)]
+pattern: squat
+position: standing
+level: intermediate
+goals: [mobility, coordination, strength]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: obliques, role: primary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Squat low, on the balls of your feet.
+    - Stretch one leg in front of you and lean to the side of the bent leg.
+    - Take some weight on your hand on that side, the other arm in front of your face.
+    - Come back to the squat and change sides.
+  fr:
+    - Accroupissez-vous, sur l'avant des pieds.
+    - Tendez une jambe devant vous et penchez-vous du côté de la jambe pliée.
+    - Prenez un peu de poids sur la main de ce côté, l'autre bras devant le visage.
+    - Revenez accroupi et changez de côté.
+breathing: rhythm
+cautions: [knee, wrist]
+mistakes:
+  - {id: standing-too-tall, form: high}
+  - {id: face-is-not-covered, form: guard}
+easier: []
+harder: []
+animation:
+  file: capoeira-low-dodge
+  seconds: 4.6
+  angles:
+    knee: [5, 150]
+    hip: [105, 170]
+    hip_side: [10, 35]
+    ankle: [-45, 5]
+    shoulder: [65, 110]
+    elbow: [45, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

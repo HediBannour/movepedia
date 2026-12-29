@@ -1,0 +1,62 @@
+id: mv-0665
+slug: vertical-climber
+name: {en: Vertical Climber, fr: Grimpeur vertical}
+aliases:
+  en: [VersaClimber, Versa Climber, VersaClimber Machine]
+  fr: []
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lats, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Step onto the machine and hold the handles lightly. Move the opposite arm and leg together.
+    - Stand tall; do not hang on the handles.
+    - Move your arms and legs smoothly.
+    - Start gently and increase the effort little by little.
+  fr:
+    - Montez sur la machine et tenez légèrement les poignées. Bougez ensemble le bras et la jambe opposés.
+    - Tenez-vous droit, sans vous suspendre aux poignées.
+    - Bougez bras et jambes avec fluidité.
+    - Commencez doucement et augmentez peu à peu.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: hanging-on-the-handles, form: lean}
+  - {id: knees-cave-in, form: knees}
+easier: []
+harder: []
+animation:
+  file: vertical-climber
+  seconds: 1.1
+  angles:
+    knee: [65, 120]
+    hip: [60, 100]
+    ankle: [5, 20]
+    shoulder: [80, 135]
+    elbow: [25, 75]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

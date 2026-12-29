@@ -1,0 +1,61 @@
+id: mv-0127
+slug: dumbbell-farmer-carry
+name: {en: Dumbbell Farmer Carry, fr: Marche du fermier avec haltères}
+aliases:
+  en: [Farmer's Carry, Farmer's Walk, DB Farmer's Carry, Farmer's Walk with Dumbbells, Dumbbell Farmer's Walk, Two-Dumbbell Farmer Carry]
+  fr: [Marche du fermier, Farmer walk, Porter des sacs]
+pattern: carry
+position: standing
+level: beginner
+goals: [strength, daily, conditioning]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: traps, role: primary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Pick up the weights with a flat back and stand tall.
+    - Pull your shoulders down and keep your trunk tight.
+    - Walk with short, even steps without swaying.
+    - Put the weights down with a flat back.
+  fr:
+    - Soulevez les charges dos plat et tenez-vous droit.
+    - Abaissez les épaules et gardez le corps gainé.
+    - Marchez à petits pas réguliers, sans vous balancer.
+    - Reposez les charges dos plat.
+breathing: hold
+cautions: [back]
+mistakes:
+  - {id: body-tips-to-one-side, form: side}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: [trap-bar-carry]
+animation:
+  file: dumbbell-farmer-carry
+  seconds: 2.8
+  angles:
+    knee: [15, 80]
+    hip: [5, 40]
+    ankle: [5, 20]
+    elbow: [10, 30]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

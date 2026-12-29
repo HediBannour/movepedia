@@ -1,0 +1,57 @@
+id: mv-1238
+slug: peacock-pose
+name: {en: Peacock Pose, fr: Posture du paon}
+aliases:
+  en: [Mayurasana]
+  fr: [Mayurasana]
+pattern: balance
+position: support
+level: advanced
+goals: [balance, strength]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: forearms, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel and place your hands on the floor, fingers towards your feet.
+    - Bring your elbows together against your belly.
+    - Stretch your legs back and lean forward.
+    - Lift your feet until your body is level.
+  fr:
+    - À genoux, posez les mains au sol, doigts vers les pieds.
+    - Rapprochez les coudes contre le ventre.
+    - Tendez les jambes vers l'arrière et penchez-vous.
+    - Décollez les pieds jusqu'à l'horizontale.
+breathing: hold
+cautions: [hard, wrist]
+mistakes:
+  - {id: legs-drop, form: sag}
+  - {id: head-drops-forward, form: neck}
+  - {id: holding-the-breath}
+easier: []
+harder: []
+animation:
+  file: peacock-pose
+  seconds: 6.4
+  angles:
+    hip: [0, 15]
+    elbow: [55, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

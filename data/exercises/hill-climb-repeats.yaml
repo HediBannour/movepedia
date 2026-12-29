@@ -1,0 +1,61 @@
+id: mv-0648
+slug: hill-climb-repeats
+name: {en: Hill Climb Repeats, fr: Répétitions en côte}
+aliases:
+  en: [Cycling Hill Repeats, Cycling Hill Climbs, Bike Hill Repeats]
+  fr: [Côtes]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: primary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall, eyes forward, shoulders relaxed. Run up a slope, walk back down and repeat.
+    - Take short, light steps and land under your body.
+    - Swing your bent arms from the shoulders.
+    - Keep a pace at which you control your breathing.
+  fr:
+    - Tenez-vous droit, regard devant, épaules relâchées. Montez une côte en courant, redescendez en marchant et recommencez.
+    - Faites des pas courts et légers, le pied sous le corps.
+    - Balancez les bras pliés à partir des épaules.
+    - Gardez une allure où vous contrôlez votre respiration.
+breathing: rhythm
+cautions: [cardio, impact]
+mistakes:
+  - {id: foot-lands-too-far-in-front, form: stride}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: too-much-up-and-down, form: bounce}
+easier: [running-intervals]
+harder: []
+animation:
+  file: hill-climb-repeats
+  seconds: 0.7
+  angles:
+    knee: [20, 125]
+    hip: [5, 75]
+    ankle: [-5, 45]
+    shoulder: [10, 65]
+    elbow: [85, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

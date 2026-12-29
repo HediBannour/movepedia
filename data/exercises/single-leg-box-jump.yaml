@@ -1,0 +1,60 @@
+id: mv-1549
+slug: single-leg-box-jump
+name: {en: Single-Leg Box Jump, fr: "Saut sur caisse, une jambe"}
+aliases:
+  en: [One-Leg Box Jump, Single-Leg Jump to Box]
+  fr: [Box jump une jambe]
+pattern: jump
+position: standing
+level: advanced
+goals: [power, balance]
+practices: []
+equipment: [box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg, a short step in front of a low, firm box.
+    - Bend that knee and swing your arms back.
+    - Jump and land softly on the same foot, whole on the box, knee bent.
+    - Stand up, put the other foot down, then step down. Change legs after your set.
+  fr:
+    - Debout sur une jambe, à un petit pas d'une caisse basse et stable.
+    - Pliez ce genou et lancez les bras en arrière.
+    - Sautez et posez-vous en douceur sur le même pied, entier sur la caisse, genou plié.
+    - Redressez-vous, posez l'autre pied, puis descendez d'un pas. Changez de jambe après la série.
+breathing: sharp
+cautions: [impact, hard]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [box-jump]
+harder: []
+animation:
+  file: single-leg-box-jump
+  seconds: 4.2
+  angles:
+    knee: [5, 130]
+    hip: [-5, 80]
+    ankle: [-10, 45]
+    shoulder: [10, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-1372
+slug: over-the-top
+name: {en: Over the Top, fr: Passage par-dessus le step}
+aliases:
+  en: [Over the Step, Step Over the Top]
+  fr: [Traversée du step]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, coordination]
+practices: [dance]
+equipment: [step]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand side-on to the step.
+    - Step onto it with the nearest foot, then bring the other foot up.
+    - Step down on the other side and touch the floor with the second foot.
+    - Go back the other way. Look where you put your feet at first.
+  fr:
+    - Debout, de profil par rapport au step.
+    - Montez dessus avec le pied le plus proche, puis amenez l'autre pied.
+    - Descendez de l'autre côté et touchez le sol avec le second pied.
+    - Repartez dans l'autre sens. Au début, regardez où vous posez les pieds.
+breathing: rhythm
+cautions: [knee, balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: looking-at-the-feet, form: neck}
+  - {id: torso-leans-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: over-the-top
+  seconds: 4.8
+  angles:
+    knee: [5, 80]
+    hip: [5, 40]
+    hip_side: [0, 35]
+    ankle: [-45, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,60 @@
+id: mv-0949
+slug: kroc-row
+name: {en: Kroc Row, fr: Tirage Kroc}
+aliases:
+  en: [High-Rep Dumbbell Row, Heavy Dumbbell Row]
+  fr: [Tirage haltère lourd]
+pattern: horizontal_pull
+position: standing
+level: advanced
+goals: [strength, endurance]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lean on a bench or a rack with one hand, back straight.
+    - Hold a heavy dumbbell and let your shoulder stretch down.
+    - Pull the weight to your hip; a little body movement is allowed.
+    - Do many reps without letting your back round. Change arms after your set.
+  fr:
+    - Appuyez une main sur un banc ou un support, dos droit.
+    - Tenez un haltère lourd et laissez l'épaule s'étirer vers le bas.
+    - Tirez la charge vers la hanche ; un léger mouvement du corps est permis.
+    - Faites beaucoup de répétitions sans arrondir le dos. Changez de bras après la série.
+breathing: rhythm
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: elbow-stops-too-early, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: hips-turn-with-the-row}
+  - {id: grip-gives-up-first}
+easier: []
+harder: []
+animation:
+  file: kroc-row
+  seconds: 3.2
+  angles:
+    shoulder: [20, 70]
+    elbow: [20, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

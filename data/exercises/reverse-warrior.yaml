@@ -1,0 +1,55 @@
+id: mv-0698
+slug: reverse-warrior
+name: {en: Reverse Warrior, fr: Guerrier inversé}
+aliases:
+  en: [Viparita Virabhadrasana, Peaceful Warrior]
+  fr: [Viparita Virabhadrasana, Guerrier paisible]
+pattern: lunge
+position: standing
+level: beginner
+goals: [mobility, strength]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Start from Warrior II with the front knee bent.
+    - Rest your back hand lightly on your back leg.
+    - Raise your front arm up and over while your side stretches.
+    - Keep the front knee bent and breathe. Change sides.
+  fr:
+    - Partez du Guerrier II, genou avant plié.
+    - Posez légèrement la main arrière sur la jambe arrière.
+    - Levez le bras avant vers le haut et l'arrière en étirant le côté.
+    - Gardez le genou avant plié et respirez. Changez de côté.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: not-far-enough-torso, form: half}
+easier: [warrior-ii]
+harder: []
+animation:
+  file: reverse-warrior
+  seconds: 6.4
+  angles:
+    shoulder: [90, 165]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

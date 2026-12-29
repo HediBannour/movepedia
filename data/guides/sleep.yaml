@@ -1,0 +1,27 @@
+slug: sleep
+title: { en: Sleep, fr: Le sommeil }
+short:
+  en: 'Sleep and exercise help each other. A bad night costs some performance; it is not a reason to give up moving.'
+  fr: 'Le sommeil et l''exercice s''aident l''un l''autre. Une mauvaise nuit coûte un peu de performance ; ce n''est pas une raison pour ne plus bouger.'
+parts:
+  - title: { en: How much, fr: Combien }
+    text:
+      - en: 'For adults, experts recommend 7 hours or more a night, regularly.'
+        fr: 'Pour les adultes, les experts conseillent 7 heures ou plus par nuit, régulièrement.'
+        by: [{ ref: watson-2015, passage: 'Adults should sleep 7 or more hours per night on a regular basis to promote optimal health.' }]
+  - title: { en: After a short night, fr: Après une nuit courte }
+    text:
+      - en: 'Across 69 publications, sleeping 6 hours or less lowered performance by about 7.6% on average. Efforts in the morning suffered little, those later in the day more. Nearly all the people studied were men.'
+        fr: 'Sur 69 publications, dormir 6 heures ou moins faisait baisser la performance d''environ 7,6 % en moyenne. Les efforts du matin en souffraient peu, ceux de l''après-midi davantage. Presque toutes les personnes étudiées étaient des hommes.'
+        by: [{ ref: craven-2022, passage: 'Results indicated a negative impact of sleep loss on the percentage change (%Δ) in exercise performance (n = 959 [89%] male; mean %Δ =  - 7.56%' }, { ref: craven-2022, passage: 'The negative effects of sleep loss on different exercise tasks performed in the PM were consistent, while tasks performed in the AM were largely unaffected.' }]
+  - title: { en: Exercise helps sleep, fr: L'exercice aide à dormir }
+    text:
+      - en: 'In 66 studies, people who exercised regularly slept a little longer, fell asleep a little faster, and found their sleep better.'
+        fr: 'Dans 66 études, les personnes qui faisaient régulièrement de l''exercice dormaient un peu plus longtemps, s''endormaient un peu plus vite et trouvaient leur sommeil meilleur.'
+        by: [{ ref: kredlow-2015, passage: 'Regular exercise has small beneficial effects on total sleep time and sleep efficiency, small-to-medium beneficial effects on sleep onset latency, and moderate beneficial effects on sleep quality.' }]
+practice:
+  - { en: 'After a bad night, keep the session and make it easier: fewer sets, lighter loads.', fr: 'Après une mauvaise nuit, gardez la séance et allégez-la : moins de séries, des charges plus légères.' }
+  - { en: 'Very tired? Leave out heavy bars and movements where a mistake costs a lot.', fr: 'Très fatigué ? Évitez les barres lourdes et les gestes où une erreur coûte cher.' }
+  - { en: 'Loud snoring, or sleepy all day for weeks: talk about it with a doctor.', fr: 'Des ronflements forts, ou une somnolence toute la journée pendant des semaines : parlez-en à un médecin.' }
+exercises: []
+reviews: []

@@ -1,0 +1,65 @@
+id: mv-0661
+slug: air-bike
+name: {en: Air Bike, fr: Vélo à air}
+aliases:
+  en: [Assault Bike, Fan Bike, Echo Bike, Air Assault Bike]
+  fr: [Air bike]
+pattern: locomotion
+position: seated
+level: intermediate
+goals: [conditioning, endurance]
+practices: []
+equipment: [bike]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - "Set the saddle at hip height: your knee stays slightly bent at the bottom. Push and pull the handles with your arms."
+    - Keep your knees in line with your feet.
+    - Push down and pull through evenly.
+    - Keep your trunk still and your shoulders relaxed.
+  fr:
+    - "Réglez la selle à hauteur de hanche : le genou reste légèrement plié en bas. Poussez et tirez les poignées avec les bras."
+    - Gardez les genoux dans l'axe des pieds.
+    - Poussez et tirez de façon régulière.
+    - Gardez le buste stable et les épaules relâchées.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: knees-point-outwards, form: knees}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: air-bike
+  seconds: 0.9
+  angles:
+    knee: [30, 105]
+    hip: [50, 90]
+    ankle: [-15, 40]
+    shoulder: [35, 70]
+    elbow: [50, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

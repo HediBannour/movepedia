@@ -1,0 +1,57 @@
+id: mv-1959
+slug: dumbbell-rear-delt-row
+name: {en: Dumbbell Rear Delt Row, fr: "Tirage avec haltères, coudes ouverts"}
+aliases:
+  en: [DB Rear Delt Row, Wide-Elbow Dumbbell Row, High Dumbbell Row]
+  fr: []
+pattern: horizontal_pull
+position: standing
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: traps, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Bend forward from the hips with a flat back and slightly bent knees. Hold a dumbbell in each hand, palms facing you.
+    - Let your arms hang straight.
+    - Pull your elbows out to the sides and up to shoulder height, squeezing your shoulder blades together.
+    - Lower slowly. Your trunk stays still.
+  fr:
+    - Penchez-vous à partir des hanches, dos plat, genoux légèrement pliés. Tenez un haltère dans chaque main, paumes vers vous.
+    - Laissez pendre les bras tendus.
+    - Tirez les coudes vers l'extérieur et vers le haut, à hauteur d'épaules, en serrant les omoplates.
+    - Redescendez lentement. Le buste ne bouge pas.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: body-jerks-up, form: swing}
+  - {id: elbows-stop-too-early, form: half}
+easier: []
+harder: []
+animation:
+  file: dumbbell-rear-delt-row
+  seconds: 3.2
+  angles:
+    shoulder: [60, 95]
+    elbow: [20, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

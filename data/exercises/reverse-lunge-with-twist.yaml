@@ -1,0 +1,62 @@
+id: mv-1725
+slug: reverse-lunge-with-twist
+name: {en: Reverse Lunge with Twist, fr: Fente arrière avec rotation}
+aliases:
+  en: [Reverse Lunge with Rotation, Medicine Ball Reverse Lunge Twist]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, mobility, balance]
+practices: []
+equipment: [medicine_ball]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: core, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart. Hold a medicine ball in front of your chest, elbows bent.
+    - Take a long step back and lower that knee towards the floor.
+    - Keep your weight on the front foot and your trunk upright.
+    - At the bottom, turn your chest towards the front leg, hips still, then come back to the middle.
+    - Push through the front heel and bring the back foot forward again. Change legs at each repetition.
+  fr:
+    - Debout, pieds à largeur de hanches. Tenez un médecine-ball devant la poitrine, coudes fléchis.
+    - Faites un grand pas en arrière et descendez ce genou vers le sol.
+    - Gardez le poids sur le pied avant et le buste droit.
+    - En bas, tournez la poitrine vers la jambe avant, bassin immobile, puis revenez au centre.
+    - Poussez dans le talon avant et ramenez le pied arrière. Changez de jambe à chaque répétition.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: only-the-arms-move, form: arms}
+easier: [bodyweight-reverse-lunge]
+harder: []
+animation:
+  file: reverse-lunge-with-twist
+  seconds: 6.6
+  angles:
+    knee: [10, 110]
+    hip: [-5, 90]
+    ankle: [10, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

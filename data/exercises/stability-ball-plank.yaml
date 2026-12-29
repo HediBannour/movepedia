@@ -1,0 +1,53 @@
+id: mv-2025
+slug: stability-ball-plank
+name: {en: Stability Ball Plank, fr: "Planche, avant-bras sur un ballon"}
+aliases:
+  en: [Swiss Ball Plank, Exercise Ball Plank, Forearm Plank on Ball]
+  fr: [Planche sur ballon]
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength, endurance, posture]
+practices: []
+equipment: [ball, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Rest your forearms on a ball, elbows under your shoulders, and put your toes on the floor, feet apart.
+    - Make one straight line from your head to your heels.
+    - Tighten your belly and buttocks.
+    - Hold and keep breathing. Stop when your hips sink.
+  fr:
+    - Posez les avant-bras sur un ballon, coudes sous les épaules, et les orteils au sol, pieds écartés.
+    - Formez une ligne droite de la tête aux talons.
+    - Serrez le ventre et les fessiers.
+    - Tenez en respirant. Arrêtez quand le bassin s'affaisse.
+breathing: hold
+cautions: [hold, ball]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: hips-are-too-high, form: pike}
+easier: [front-plank-on-elbows]
+harder: []
+animation:
+  file: stability-ball-plank
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

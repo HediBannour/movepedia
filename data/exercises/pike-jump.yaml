@@ -1,0 +1,62 @@
+id: mv-1557
+slug: pike-jump
+name: {en: Pike Jump, fr: Saut carpé}
+aliases:
+  en: [Piked Jump, Jumping Pike]
+  fr: [Saut carpé jambes serrées]
+pattern: jump
+position: standing
+level: advanced
+goals: [power, mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: calves, role: primary}
+  - {id: core, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart.
+    - Bend your knees and swing your arms back.
+    - Jump, lift both straight legs in front of you, together, and reach for your feet.
+    - Lower your legs in time and land softly with bent knees.
+  fr:
+    - Debout, pieds à largeur de hanches.
+    - Pliez les genoux et lancez les bras en arrière.
+    - Sautez, levez devant vous les deux jambes tendues et serrées, et tendez les mains vers les pieds.
+    - Redescendez les jambes à temps et réceptionnez-vous en souplesse, genoux pliés.
+breathing: sharp
+cautions: [impact, hard]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [tuck-jump]
+harder: []
+animation:
+  file: pike-jump
+  seconds: 2.5
+  angles:
+    knee: [5, 100]
+    hip: [-5, 130]
+    ankle: [-45, 35]
+    shoulder: [10, 140]
+    elbow: [5, 25]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

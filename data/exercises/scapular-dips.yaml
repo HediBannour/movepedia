@@ -1,0 +1,53 @@
+id: mv-1874
+slug: scapular-dips
+name: {en: Scapular Dips, fr: Dips d'omoplates}
+aliases:
+  en: [Scap Dips, Straight-Arm Dips, Shoulder-Blade Dips]
+  fr: [Dips scapulaires]
+pattern: vertical_push
+position: support
+level: beginner
+goals: [strength, posture, warmup]
+practices: []
+equipment: [dip_bars]
+muscles:
+  - {id: traps, role: primary}
+  - {id: lats, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold yourself up on the bars with straight arms, shoulders down.
+    - Without bending your elbows, let your body sink and your shoulders rise towards your ears.
+    - Push the bars down and lift your body by lowering your shoulders.
+    - Hold for a moment and start again.
+  fr:
+    - Tenez-vous sur les barres, bras tendus, épaules basses.
+    - Sans plier les coudes, laissez descendre le corps et monter les épaules vers les oreilles.
+    - Poussez sur les barres et soulevez le corps en abaissant les épaules.
+    - Marquez un temps et recommencez.
+breathing: lower
+cautions: [shoulder]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [parallel-bar-dips]
+animation:
+  file: scapular-dips
+  seconds: 2.8
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

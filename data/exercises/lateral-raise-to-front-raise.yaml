@@ -1,0 +1,56 @@
+id: mv-0302
+slug: lateral-raise-to-front-raise
+name: {en: Lateral Raise to Front Raise, fr: Élévation latérale puis avant}
+aliases:
+  en: [Lateral Raise into Front Raise, Side Raise to Front Raise, Combo Lateral and Front Raise]
+  fr: []
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with a dumbbell in each hand at your sides, palms facing in, elbows slightly bent.
+    - Lift your arms out to the sides to shoulder height.
+    - Without lowering them, bring your arms together in front of you.
+    - Open them again to the sides, then lower slowly without swinging.
+  fr:
+    - Debout, bien droit, un haltère dans chaque main le long du corps, paumes vers l'intérieur, coudes légèrement pliés.
+    - Montez les bras sur les côtés jusqu'à hauteur d'épaules.
+    - Sans les baisser, ramenez les bras devant vous.
+    - Rouvrez-les sur les côtés, puis redescendez lentement, sans élan.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arms-go-too-high, form: high}
+  - {id: elbows-bend-too-much, form: bent}
+easier: []
+harder: []
+animation:
+  file: lateral-raise-to-front-raise
+  seconds: 4.6
+  angles:
+    shoulder: [10, 95]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

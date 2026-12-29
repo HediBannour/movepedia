@@ -1,0 +1,53 @@
+id: mv-1921
+slug: kettlebell-hammer-curl
+name: {en: Kettlebell Hammer Curl, fr: Flexion en prise marteau avec kettlebells}
+aliases:
+  en: [KB Hammer Curl, Neutral-Grip Kettlebell Curl]
+  fr: [Curl marteau kettlebell]
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your elbows close to your sides. Hold a kettlebell in each hand at your sides. Your palms face each other all the way.
+    - Bend your elbows and lift the weight towards your shoulders.
+    - Keep your upper arms and trunk still.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Debout, coudes près du corps. Tenez un kettlebell dans chaque main, le long du corps. Les paumes se font face du début à la fin.
+    - Pliez les coudes et montez la charge vers les épaules.
+    - Gardez le haut des bras et le buste immobiles.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: elbows-drift-forward, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+easier: []
+harder: []
+animation:
+  file: kettlebell-hammer-curl
+  seconds: 3.2
+  angles:
+    elbow: [10, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

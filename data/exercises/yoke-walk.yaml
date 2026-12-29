@@ -1,0 +1,60 @@
+id: mv-1044
+slug: yoke-walk
+name: {en: Yoke Walk, fr: Marche avec le joug}
+aliases:
+  en: [Yoke Carry, Super Yoke]
+  fr: [Port de joug]
+pattern: carry
+position: standing
+level: advanced
+goals: [strength]
+practices: [strongman]
+equipment: [strongman]
+muscles:
+  - {id: core, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Get under the crossbar and place it on your upper back.
+    - Tighten your belly and stand up.
+    - Walk with short, quick steps and let the load settle.
+    - Stop before you put it down.
+  fr:
+    - Glissez-vous sous la traverse et calez-la sur le haut du dos.
+    - Contractez le ventre et redressez-vous.
+    - Marchez à petits pas rapides en laissant la charge se stabiliser.
+    - Arrêtez-vous avant de la reposer.
+breathing: hold
+cautions: [back, hard]
+mistakes:
+  - {id: body-tips-to-one-side, form: side}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: steps-are-too-long}
+easier: [bear-hug-carry]
+harder: []
+animation:
+  file: yoke-walk
+  seconds: 2.8
+  angles:
+    knee: [15, 80]
+    hip: [5, 40]
+    ankle: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

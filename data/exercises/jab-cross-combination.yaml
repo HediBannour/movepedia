@@ -1,0 +1,59 @@
+id: mv-1633
+slug: jab-cross-combination
+name: {en: Jab-Cross Combination, fr: "Direct avant, direct arrière"}
+aliases:
+  en: [One-Two Combo, One-Two Punch, 1-2 Combo]
+  fr: [Une-deux]
+pattern: rotation
+position: standing
+level: beginner
+goals: [coordination, conditioning, power]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: obliques, role: primary}
+  - {id: chest, role: secondary}
+  - {id: calves, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start in your guard, weight balanced.
+    - Stretch the front arm straight, then bring the hand back to your cheek.
+    - As it comes back, turn your back foot, your hips and your shoulder and send the rear hand straight.
+    - Return to your guard before you start again.
+  fr:
+    - En garde, poids réparti.
+    - Tendez le bras avant, puis ramenez la main à la joue.
+    - Pendant qu'elle revient, tournez le pied arrière, le bassin et l'épaule et envoyez la main arrière tout droit.
+    - Revenez en garde avant de recommencer.
+breathing: sharp
+cautions: [strike]
+mistakes:
+  - {id: hips-do-not-turn, form: hips}
+  - {id: arm-stays-out, form: guard}
+  - {id: body-falls-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: jab-cross-combination
+  seconds: 2.4
+  angles:
+    hip: [20, 35]
+    hip_side: [0, 25]
+    shoulder: [50, 105]
+    elbow: [25, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

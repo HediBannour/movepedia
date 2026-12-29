@@ -1,0 +1,55 @@
+id: mv-0355
+slug: band-curl
+name: {en: Band Curl, fr: Flexion des bras avec élastique}
+aliases:
+  en: [Resistance Band Curl, Band Bicep Curl, Standing Band Curl, Band Biceps Curl]
+  fr: []
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [band]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your elbows close to your sides. Stand on the band and hold its ends.
+    - Bend your elbows and pull your hands towards your shoulders.
+    - Keep your upper arms and trunk still.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Debout, coudes près du corps. Placez-vous debout sur l'élastique et tenez ses extrémités.
+    - Pliez les coudes et amenez les mains vers les épaules.
+    - Gardez le haut des bras et le buste immobiles.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: elbows-drift-forward, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+easier: []
+harder: [dumbbell-curl]
+animation:
+  file: band-curl
+  seconds: 3.2
+  angles:
+    elbow: [10, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

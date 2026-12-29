@@ -1,0 +1,201 @@
+@curl pattern=elbow_flexion pos=standing goals=muscle,strength breath=lift caut=
+Stand tall with your elbows close to your sides. {h} | Bend your elbows and lift the weight towards your shoulders. | Keep your upper arms and trunk still. | Lower slowly until your arms are straight.
+Debout, coudes près du corps. {h} | Pliez les coudes et montez la charge vers les épaules. | Gardez le haut des bras et le buste immobiles. | Redescendez lentement jusqu'à tendre les bras.
+@curl1 pattern=elbow_flexion pos=standing goals=muscle breath=lift caut= uni
+Stand tall with your elbow close to your side. {h} | Bend your elbow and lift the weight towards your shoulder. | Keep your trunk still. | Lower slowly. Change arms.
+Debout, coude près du corps. {h} | Pliez le coude et montez la charge vers l'épaule. | Gardez le buste immobile. | Redescendez lentement. Changez de bras.
+@curlseat pattern=elbow_flexion pos=seated goals=muscle breath=lift caut=
+Sit with your feet flat and your arms hanging down. {h} | Bend your elbows and lift the weights towards your shoulders. | Keep your upper arms still. | Lower slowly until your arms are straight.
+Assis, pieds à plat, bras pendants. {h} | Pliez les coudes et montez les charges vers les épaules. | Gardez le haut des bras immobile. | Redescendez lentement jusqu'à tendre les bras.
+@preacher pattern=elbow_flexion pos=seated goals=muscle breath=lift caut=elbow
+Rest the backs of your upper arms on the sloping pad. {h} | Bend your elbows and lift the weight. | Keep your upper arms on the pad. | Lower slowly and stop just before your arms are fully straight.
+Posez l'arrière des bras sur le pupitre incliné. {h} | Pliez les coudes et montez la charge. | Gardez les bras posés sur le pupitre. | Redescendez lentement et arrêtez-vous juste avant l'extension complète.
+@isocurl pattern=elbow_flexion pos=standing goals=strength breath=hold caut=hold
+Stand on the middle of a towel and hold both ends, elbows at a right angle. | Pull up steadily as if you wanted to do a curl; the towel does not move. | Build up the effort over a few seconds. | Hold, then release slowly.
+Debout au milieu d'une serviette, tenez les deux bouts, coudes à angle droit. | Tirez vers le haut de façon continue ; la serviette ne bouge pas. | Augmentez l'effort en quelques secondes. | Tenez, puis relâchez doucement.
+@pushdown pattern=elbow_extension pos=standing goals=muscle,strength breath=lift caut=
+Stand facing the high pulley with your elbows close to your sides. {h} | Keep your upper arms still. | Push the handle down until your arms are straight. | Let it rise slowly to chest height.
+Debout face à la poulie haute, coudes près du corps. {h} | Gardez le haut des bras immobile. | Poussez la poignée vers le bas jusqu'à tendre les bras. | Laissez-la remonter lentement à hauteur de poitrine.
+@triohead pattern=elbow_extension pos=standing goals=muscle,strength breath=lift caut=elbow,overhead
+Hold the weight or handle above your head with your elbows pointing up. {h} | Keep your upper arms still. | Lower the weight slowly behind your head. | Straighten your arms again without arching your back.
+Tenez la charge ou la poignée au-dessus de la tête, coudes vers le haut. {h} | Gardez le haut des bras immobile. | Descendez lentement la charge derrière la tête. | Tendez de nouveau les bras sans creuser le dos.
+@kickback pattern=elbow_extension pos=standing goals=muscle breath=lift caut=back
+Bend forward from the hips with a flat back. {h} | Lift your upper arms level with your trunk and keep them there. | Straighten your elbows backwards. | Bend them again slowly.
+Penchez-vous à partir des hanches, dos plat. {h} | Placez le haut des bras le long du buste et gardez-les là. | Tendez les coudes vers l'arrière. | Pliez-les de nouveau lentement.
+@trimachine pattern=elbow_extension pos=seated goals=muscle breath=lift caut=machine
+Sit and rest your upper arms on the pad, hands on the handles. | Keep your elbows in line with the pivot. | Push the handles until your arms are straight. | Return slowly.
+Asseyez-vous, bras posés sur le coussin, mains sur les poignées. | Gardez les coudes alignés avec l'axe. | Poussez les poignées jusqu'à tendre les bras. | Revenez lentement.
+@wristcurl pattern=wrist pos=seated goals=strength,muscle breath=lift caut=
+Sit and rest your forearms on your thighs, palms up, wrists past your knees. {h} | Let your wrists bend back slowly. | Curl your hands up as far as you can. | Keep your forearms on your legs.
+Assis, avant-bras posés sur les cuisses, paumes vers le haut, poignets au-delà des genoux. {h} | Laissez les poignets s'étendre lentement. | Enroulez les mains vers le haut le plus loin possible. | Gardez les avant-bras sur les jambes.
+@wristext pattern=wrist pos=seated goals=strength breath=lift caut=
+Sit and rest your forearms on your thighs, palms down, wrists past your knees. {h} | Let your hands drop slowly. | Lift the backs of your hands as far as you can. | Keep your forearms on your legs.
+Assis, avant-bras posés sur les cuisses, paumes vers le bas, poignets au-delà des genoux. {h} | Laissez descendre lentement les mains. | Relevez le dos des mains le plus loin possible. | Gardez les avant-bras sur les jambes.
+@pronation pattern=wrist pos=seated goals=strength,mobility breath=calm caut= uni
+Sit and rest one forearm on your thigh, a light dumbbell held upright. | Turn your palm slowly towards the floor. | Turn it slowly towards the ceiling. | Move only your forearm. Change arms.
+Assis, un avant-bras posé sur la cuisse, un haltère léger à la verticale. | Tournez lentement la paume vers le sol. | Tournez-la lentement vers le plafond. | Ne bougez que l'avant-bras. Changez de bras.
+@wristroller pattern=wrist pos=standing goals=strength,endurance breath=hold caut=
+Stand tall and hold the roller in front of you with both hands, the weight hanging from the cord. | Turn the roller with one hand after the other to wind up the cord. | Keep your shoulders low. | Unwind slowly the same way.
+Debout, tenez le rouleau devant vous à deux mains, la charge suspendue à la corde. | Tournez le rouleau une main après l'autre pour enrouler la corde. | Gardez les épaules basses. | Déroulez lentement de la même façon.
+@pinch pattern=wrist pos=standing goals=strength,endurance breath=hold caut=
+Stand tall and pinch a plate in each hand between your thumb and fingers. | Keep your arms straight and your shoulders low. | Hold as long as your grip is safe. | Put the plates down before they slip.
+Debout, pincez un disque dans chaque main entre le pouce et les doigts. | Gardez les bras tendus et les épaules basses. | Tenez tant que la prise est sûre. | Reposez les disques avant qu'ils ne glissent.
+@ohhold pattern=vertical_push pos=standing goals=strength,endurance breath=hold caut=overhead
+Push the weight overhead and lock your arms. | Keep your ribs down and your belly tight. | Hold the weight above the middle of your feet. | Lower it under control.
+Poussez la charge au-dessus de la tête et tendez les bras. | Gardez les côtes basses et le ventre serré. | Tenez la charge au-dessus du milieu des pieds. | Redescendez-la en contrôlant.
+@landpress pattern=vertical_push pos=standing goals=strength,muscle breath=lift caut=
+Stand facing the anchored bar and hold its end at your shoulder. {h} | Lean slightly into the bar and tighten your trunk. | Push up and forward until your arms are straight. | Return slowly.
+Debout face à la barre fixée au sol, tenez son extrémité à l'épaule. {h} | Penchez-vous légèrement vers la barre et gainez-vous. | Poussez vers le haut et l'avant jusqu'à tendre les bras. | Revenez lentement.
+@cuban pattern=shoulder_rotation pos=standing goals=strength,muscle breath=lift caut=shoulder,overhead
+Stand tall with a light bar in front of you. | Pull it up until your elbows are at shoulder height. | Turn your forearms up, elbows still. | Press overhead, then return through the same steps.
+Debout, une barre légère devant vous. | Tirez-la jusqu'à avoir les coudes à hauteur d'épaules. | Tournez les avant-bras vers le haut, coudes immobiles. | Poussez au-dessus de la tête, puis revenez par les mêmes étapes.
+@antigravity pattern=vertical_push pos=prone goals=strength,mobility breath=lift caut=shoulder
+Lie face down on an inclined bench with a light bar in front of your shoulders. | Lift the bar off and keep your chest on the bench. | Push the bar forward and up in line with your body. | Pull it back slowly.
+Allongez-vous sur le ventre sur un banc incliné, une barre légère devant les épaules. | Soulevez la barre en gardant la poitrine sur le banc. | Poussez la barre devant vous, dans l'axe du corps. | Ramenez-la lentement.
+@ytraise pattern=rear_delt pos=prone goals=strength,posture breath=lift caut=
+Lie face down on an inclined bench with your arms hanging. | Lift your straight arms forward and out, like a Y. | Lower, then lift them straight out to the sides, like a T. | Move slowly and keep your neck long.
+Allongez-vous sur le ventre sur un banc incliné, bras pendants. | Levez les bras tendus vers l'avant et l'extérieur, en Y. | Redescendez, puis levez-les sur les côtés, en T. | Bougez lentement, nuque longue.
+@row pattern=horizontal_pull pos=standing goals=strength,muscle,posture breath=lift caut=back
+Bend forward from the hips with a flat back and slightly bent knees. {h} | Let your arms hang straight. | Pull the weight towards your belly and squeeze your shoulder blades together. | Lower slowly. Your trunk stays still.
+Penchez-vous à partir des hanches, dos plat, genoux légèrement pliés. {h} | Laissez pendre les bras tendus. | Tirez la charge vers le ventre et serrez les omoplates. | Redescendez lentement. Le buste ne bouge pas.
+@pendlay pattern=horizontal_pull pos=standing goals=strength,power breath=brace caut=back,heavy
+Stand over the bar and bend forward until your trunk is about level, back flat. | Grip the bar a little wider than your shoulders. | Pull it fast to your lower chest. | Put it back on the floor each time.
+Au-dessus de la barre, penchez-vous jusqu'à ce que le buste soit presque horizontal, dos plat. | Saisissez la barre un peu plus large que les épaules. | Tirez-la vite vers le bas de la poitrine. | Reposez-la au sol à chaque fois.
+@row1 pattern=horizontal_pull pos=standing goals=strength,muscle breath=lift caut=back uni
+Support yourself with one hand and bend forward with a flat back. {h} | Let the other arm hang straight. | Pull the weight towards your hip, elbow close to your side. | Lower slowly without turning your trunk. Change sides.
+Prenez appui d'une main et penchez-vous, dos plat. {h} | Laissez pendre l'autre bras tendu. | Tirez la charge vers la hanche, coude près du corps. | Redescendez lentement sans tourner le buste. Changez de côté.
+@gorilla pattern=horizontal_pull pos=standing goals=strength,conditioning breath=lift caut=back uni
+Stand wide with two kettlebells between your feet and bend forward, back flat. | Hold both handles. | Pull one bell to your hip while you push the other into the floor. | Put it down and change sides.
+Jambes écartées, deux kettlebells entre les pieds, penchez-vous dos plat. | Tenez les deux poignées. | Tirez une charge vers la hanche en appuyant l'autre dans le sol. | Reposez-la et changez de côté.
+@rowsupport pattern=horizontal_pull pos=prone goals=muscle,strength,posture breath=lift caut=
+Lie with your chest on the bench and let your arms hang. {h} | Keep your chest on the pad. | Pull the weight up and squeeze your shoulder blades together. | Lower slowly until your arms are straight.
+Allongez-vous poitrine sur le banc, bras pendants. {h} | Gardez la poitrine sur le coussin. | Tirez la charge vers le haut et serrez les omoplates. | Redescendez lentement jusqu'à tendre les bras.
+@invrow pattern=horizontal_pull pos=hanging goals=strength,muscle,posture breath=lift caut=anchor
+Hang under a fixed bar with straight arms, heels on the floor. | Make one straight line from your heels to your head. | Pull your chest to the bar and squeeze your shoulder blades. | Lower slowly.
+Suspendez-vous sous une barre fixe, bras tendus, talons au sol. | Formez une ligne droite des talons à la tête. | Tirez la poitrine vers la barre et serrez les omoplates. | Redescendez lentement.
+@doorrow pattern=horizontal_pull pos=standing goals=strength,posture breath=lift caut=anchor
+Pass a towel around a solid door post and hold both ends. | Lean back with straight arms and a straight body. | Pull your chest towards the post. | Return slowly.
+Passez une serviette autour d'un montant de porte solide et tenez les deux bouts. | Penchez-vous en arrière, bras tendus et corps droit. | Tirez la poitrine vers le montant. | Revenez lentement.
+@renegade pattern=horizontal_pull pos=plank goals=strength,conditioning breath=lift caut=wrist uni
+Take a push-up position with your hands on two kettlebells, feet wide apart. | Tighten your belly and buttocks. | Pull one weight to your hip without turning your trunk. | Put it down and change sides.
+Position de pompe, mains sur deux kettlebells, pieds écartés. | Serrez le ventre et les fessiers. | Tirez une charge vers la hanche sans tourner le buste. | Reposez-la et changez de côté.
+@seatedrow pattern=horizontal_pull pos=seated goals=strength,muscle,posture breath=lift caut=
+Sit tall with your feet on the supports and your knees slightly bent. {h} | Start with straight arms. | Pull the handle towards your belly and squeeze your shoulder blades together. | Return slowly without rounding your back.
+Asseyez-vous droit, pieds sur les appuis, genoux légèrement pliés. {h} | Partez bras tendus. | Tirez la poignée vers le ventre et serrez les omoplates. | Revenez lentement sans arrondir le dos.
+@seatedrow1 pattern=horizontal_pull pos=seated goals=strength,muscle breath=lift caut= uni
+Sit tall with your feet on the supports, one hand on the handle. {h} | Start with a straight arm. | Pull the handle to your side without turning your trunk. | Return slowly. Change arms.
+Asseyez-vous droit, pieds sur les appuis, une main sur la poignée. {h} | Partez bras tendu. | Tirez la poignée vers le flanc sans tourner le buste. | Revenez lentement. Changez de bras.
+@standrow pattern=horizontal_pull pos=standing goals=strength,muscle,posture breath=lift caut=
+Stand facing the pulley with your knees slightly bent. {h} | Tighten your trunk. | Pull the handle towards you and squeeze your shoulder blades together. | Return slowly.
+Debout face à la poulie, genoux légèrement pliés. {h} | Gainez-vous. | Tirez la poignée vers vous et serrez les omoplates. | Revenez lentement.
+@rowmachine pattern=horizontal_pull pos=seated goals=strength,muscle,posture breath=lift caut=machine
+Set the seat so that the handles are level with your chest, and rest your chest on the pad. {h} | Start with straight arms. | Pull the handles back and squeeze your shoulder blades together. | Return slowly.
+Réglez le siège pour que les poignées soient à hauteur de poitrine, poitrine sur le coussin. {h} | Partez bras tendus. | Tirez les poignées vers l'arrière et serrez les omoplates. | Revenez lentement.
+@facepull pattern=rear_delt pos=standing goals=posture,muscle,warmup breath=lift caut=
+Hold the rope or handle at about face height, arms straight. {h} | Pull towards your face with your elbows high. | Turn your hands back at the end and squeeze your shoulder blades. | Return slowly.
+Tenez la corde ou la poignée à peu près à hauteur du visage, bras tendus. {h} | Tirez vers le visage, coudes hauts. | Tournez les mains vers l'arrière à la fin et serrez les omoplates. | Revenez lentement.
+@pullup pattern=vertical_pull pos=hanging goals=strength,muscle breath=lift caut=hang
+Hang from the bar with straight arms. {h} | Pull your shoulders down, away from your ears. | Pull your chest towards the bar until your chin is above it. | Lower slowly until your arms are straight.
+Suspendez-vous à la barre, bras tendus. {h} | Abaissez les épaules, loin des oreilles. | Tirez la poitrine vers la barre jusqu'à passer le menton. | Redescendez lentement jusqu'à tendre les bras.
+@hang pattern=vertical_pull pos=hanging goals=endurance,mobility,strength breath=hold caut=hang
+Hang with straight arms. {h} | Pull your shoulders slightly down, away from your ears. | Keep your body still and breathe. | Step down before your grip gives way.
+Suspendez-vous, bras tendus. {h} | Abaissez légèrement les épaules, loin des oreilles. | Gardez le corps immobile et respirez. | Descendez avant que la prise ne lâche.
+@scappull pattern=vertical_pull pos=hanging goals=strength,warmup breath=lift caut=hang
+Hang from the bar with straight arms and let your shoulders rise. | Without bending your elbows, pull your shoulder blades down. | Your body rises a few centimetres. | Let it sink again slowly.
+Suspendez-vous à la barre, bras tendus, épaules relâchées. | Sans plier les coudes, abaissez les omoplates. | Le corps monte de quelques centimètres. | Relâchez lentement.
+@muscleup pattern=vertical_pull pos=hanging goals=power,strength breath=sharp caut=hang,hard
+Hang from the bar with straight arms. | Pull fast and high, chest towards the bar. | Lean over the bar and turn your wrists on top. | Push up until your arms are straight, then lower under control.
+Suspendez-vous à la barre, bras tendus. | Tirez vite et haut, poitrine vers la barre. | Basculez le buste au-dessus de la barre et passez les poignets. | Poussez jusqu'à tendre les bras, puis redescendez en contrôlant.
+@pulldown pattern=vertical_pull pos=seated goals=strength,muscle breath=lift caut=
+Sit with your thighs under the pads and take hold with straight arms. {h} | Lean back very slightly, chest up. | Pull down to the top of your chest, elbows towards your sides. | Let the handle rise slowly until your arms are straight.
+Asseyez-vous, cuisses sous les coussins, et saisissez la poignée bras tendus. {h} | Inclinez-vous à peine en arrière, poitrine haute. | Tirez jusqu'en haut de la poitrine, coudes vers les côtes. | Laissez remonter lentement jusqu'à tendre les bras.
+@bandpulldown pattern=vertical_pull pos=seated goals=strength,muscle breath=lift caut=band
+Hold the band above you with straight arms, trunk upright. {h} | Pull your shoulders down. | Pull your elbows down to your sides. | Let your arms rise slowly.
+Tenez l'élastique au-dessus de vous, bras tendus, buste droit. {h} | Abaissez les épaules. | Tirez les coudes vers les côtes. | Laissez remonter lentement les bras.
+@straightarm pattern=vertical_pull pos=standing goals=muscle breath=lift caut=
+Stand facing the high pulley, a step away, leaning slightly forward. {h} | Keep your arms almost straight. | Pull the handle down in an arc to your thighs. | Let it rise slowly.
+Debout face à la poulie haute, un pas en arrière, légèrement penché. {h} | Gardez les bras presque tendus. | Tirez la poignée en arc jusqu'aux cuisses. | Laissez-la remonter lentement.
+@crunch pattern=trunk_flexion pos=supine goals=strength,muscle breath=lift caut=neck
+Lie on your back with your knees bent and your feet flat. {h} | Keep a fist of space between your chin and chest. | Curl your head and shoulders off the floor and bring your ribs towards your pelvis. | Lower slowly.
+Allongez-vous sur le dos, genoux pliés, pieds à plat. {h} | Gardez l'espace d'un poing entre le menton et la poitrine. | Enroulez la tête et les épaules et rapprochez les côtes du bassin. | Redescendez lentement.
+@situp pattern=trunk_flexion pos=supine goals=strength,endurance breath=lift caut=neck,back
+Lie on your back with your knees bent and your feet flat. {h} | Curl up, first your head, then your shoulders and your back. | Sit up tall. | Roll back down slowly, one part after the other.
+Allongez-vous sur le dos, genoux pliés, pieds à plat. {h} | Enroulez-vous : la tête, puis les épaules, puis le dos. | Asseyez-vous bien droit. | Redescendez lentement en déroulant.
+@vup pattern=trunk_flexion pos=supine goals=strength breath=lift caut=neck,back
+Lie on your back, arms stretched behind your head, legs straight. | Lift your legs and trunk at the same time. | Reach for your feet. | Lower everything slowly.
+Allongez-vous sur le dos, bras tendus derrière la tête, jambes tendues. | Levez en même temps les jambes et le buste. | Allez toucher vos pieds. | Redescendez lentement le tout.
+@hollow pattern=trunk_stability pos=supine goals=strength,endurance breath=hold caut=back,hold
+Lie on your back and press your lower back into the floor. | Lift your shoulders and your straight legs a little off the floor, arms behind your head. | Keep your lower back down. | Hold. Bend your knees if your back lifts.
+Allongez-vous sur le dos et plaquez le bas du dos au sol. | Décollez légèrement les épaules et les jambes tendues, bras derrière la tête. | Gardez le bas du dos au sol. | Tenez. Pliez les genoux si le dos décolle.
+@legraise pattern=trunk_flexion pos=supine goals=strength breath=lift caut=back
+Lie on your back with your legs straight and your hands beside your hips. | Press your lower back into the floor. | Lift your legs together until they point up. | Lower them slowly and stop before your back arches.
+Allongez-vous sur le dos, jambes tendues, mains près des hanches. | Plaquez le bas du dos au sol. | Levez les deux jambes jusqu'à la verticale. | Redescendez-les lentement et arrêtez-vous avant que le dos ne se creuse.
+@revcrunch pattern=trunk_flexion pos=supine goals=strength breath=lift caut=back
+Lie on your back with your knees above your hips. | Curl your pelvis off the floor and bring your knees towards your chest. | Do not use a swing. | Lower your pelvis slowly.
+Allongez-vous sur le dos, genoux au-dessus des hanches. | Enroulez le bassin et ramenez les genoux vers la poitrine. | Ne prenez pas d'élan. | Reposez lentement le bassin.
+@bicycle pattern=rotation pos=supine goals=strength,endurance breath=calm caut=neck
+Lie on your back, hands lightly at your head, shoulders off the floor. | Bring one knee in and turn the opposite shoulder towards it. | Stretch the other leg. | Change sides slowly, without pulling on your neck.
+Allongez-vous sur le dos, mains légèrement posées à la tête, épaules décollées. | Ramenez un genou et tournez l'épaule opposée vers lui. | Tendez l'autre jambe. | Changez de côté lentement, sans tirer sur la nuque.
+@deadbug pattern=trunk_stability pos=supine goals=strength,posture,warmup breath=lower caut=
+Lie on your back, arms pointing up, knees above your hips. {h} | Press your lower back gently into the floor. | Lower one arm and the opposite leg slowly towards the floor. | Return and change sides. Your back does not move.
+Allongez-vous sur le dos, bras vers le plafond, genoux au-dessus des hanches. {h} | Appuyez doucement le bas du dos au sol. | Descendez lentement un bras et la jambe opposée vers le sol. | Revenez et changez de côté. Le dos ne bouge pas.
+@russian pattern=rotation pos=seated goals=strength,endurance breath=calm caut=back
+Sit on the floor, knees bent, and lean back a little with a straight back. {h} | Lift your feet if you can keep your back straight. | Turn your shoulders to one side, then to the other. | Turn your trunk, not only your arms.
+Assis au sol, genoux pliés, inclinez-vous légèrement en arrière, dos droit. {h} | Levez les pieds si le dos reste droit. | Tournez les épaules d'un côté, puis de l'autre. | Tournez le buste, pas seulement les bras.
+@declinecrunch pattern=trunk_flexion pos=supine goals=strength,muscle breath=lift caut=neck
+Lock your feet and lie on the declined bench. {h} | Keep a fist of space between your chin and chest. | Curl your trunk up. | Lower slowly.
+Calez les pieds et allongez-vous sur le banc décliné. {h} | Gardez l'espace d'un poing entre le menton et la poitrine. | Enroulez le buste vers le haut. | Redescendez lentement.
+@dragonflag pattern=trunk_stability pos=supine goals=strength breath=lower caut=hard,neck
+Lie on a bench and hold the edge behind your head. | Lift your legs and hips until only your shoulders touch the bench. | Lower your straight body slowly. | Stop before your lower back arches, then lift again.
+Allongez-vous sur un banc et tenez le bord derrière la tête. | Levez les jambes et le bassin jusqu'à n'avoir que les épaules sur le banc. | Descendez lentement le corps bien droit. | Arrêtez-vous avant que le bas du dos ne se creuse, puis remontez.
+@cablecrunch pattern=trunk_flexion pos=kneeling goals=strength,muscle breath=lift caut=neck
+Kneel facing the high pulley and hold the rope beside your head. | Keep your hips still. | Curl your trunk and bring your elbows towards your knees. | Rise slowly.
+À genoux face à la poulie haute, tenez la corde de chaque côté de la tête. | Gardez les hanches immobiles. | Enroulez le buste et rapprochez les coudes des genoux. | Remontez lentement.
+@crunchmachine pattern=trunk_flexion pos=seated goals=strength,muscle breath=lift caut=machine
+Sit in the machine, feet locked, hands on the handles. | Breathe out and curl your ribs towards your pelvis. | Pull with your belly, not your arms. | Return slowly.
+Installez-vous dans la machine, pieds calés, mains sur les poignées. | Soufflez et rapprochez les côtes du bassin. | Tirez avec le ventre, pas avec les bras. | Revenez lentement.
+@torsomachine pattern=rotation pos=seated goals=strength breath=lift caut=machine,back uni
+Sit tall with your legs fixed and your chest or arms against the pad. | Start with a small range and a light weight. | Turn your trunk slowly to one side. | Return slowly. Change sides.
+Asseyez-vous droit, jambes fixes, poitrine ou bras contre le coussin. | Commencez avec une petite amplitude et une charge légère. | Tournez lentement le buste d'un côté. | Revenez lentement. Changez de côté.
+@plank pattern=trunk_stability pos=plank goals=strength,endurance,posture breath=hold caut=hold
+Rest on your forearms and toes, elbows under your shoulders. {h} | Make one straight line from your head to your heels. | Tighten your belly and buttocks. | Hold and keep breathing. Stop when your hips sink.
+En appui sur les avant-bras et les orteils, coudes sous les épaules. {h} | Formez une ligne droite de la tête aux talons. | Serrez le ventre et les fessiers. | Tenez en respirant. Arrêtez quand le bassin s'affaisse.
+@handplank pattern=trunk_stability pos=plank goals=strength,endurance breath=hold caut=wrist,hold
+Place your hands under your shoulders, arms straight, feet back. | Make one straight line from your head to your heels. | Push the floor away and tighten your belly. | Hold and keep breathing.
+Mains sous les épaules, bras tendus, pieds reculés. | Formez une ligne droite de la tête aux talons. | Repoussez le sol et serrez le ventre. | Tenez en respirant.
+@bodysaw pattern=trunk_stability pos=plank goals=strength breath=calm caut=back
+Take a forearm plank with your feet on sliders. | Push your body back a little with your forearms. | Pull it forward again. | Your hips never sink.
+En planche sur les avant-bras, pieds sur des patins. | Reculez légèrement le corps en poussant avec les avant-bras. | Ramenez-le vers l'avant. | Le bassin ne s'affaisse jamais.
+@climber pattern=trunk_stability pos=plank goals=conditioning,endurance breath=calm caut=wrist
+Take a push-up position with straight arms. {h} | Pull one knee towards your chest. | Change legs quickly, like running. | Keep your shoulders above your hands and your hips low.
+Position de pompe, bras tendus. {h} | Ramenez un genou vers la poitrine. | Changez de jambe rapidement, comme en courant. | Gardez les épaules au-dessus des mains et le bassin bas.
+@birddog pattern=trunk_stability pos=quadruped goals=posture,balance,warmup breath=calm caut= uni
+Kneel on all fours with your hands under your shoulders and your knees under your hips. | Tighten your belly and keep your back flat. | Stretch one arm forward and the opposite leg back. | Hold for a moment, return and change sides.
+À quatre pattes, mains sous les épaules, genoux sous les hanches. | Serrez le ventre et gardez le dos plat. | Tendez un bras devant et la jambe opposée derrière. | Tenez un instant, revenez et changez de côté.
+@bearcrawl pattern=locomotion pos=quadruped goals=conditioning,endurance,coordination breath=calm caut=wrist
+Start on your hands and toes with your knees bent, just above the floor. | Move one hand and the opposite foot forward at the same time. | Take small steps and keep your back flat. | Keep your knees low.
+En appui sur les mains et les orteils, genoux pliés juste au-dessus du sol. | Avancez une main et le pied opposé en même temps. | Faites de petits pas, dos plat. | Gardez les genoux bas.
+@sideplank pattern=lateral_trunk pos=side goals=strength,endurance,posture breath=hold caut=hold uni
+Lie on your side and support yourself on one arm, the elbow or hand under your shoulder. {h} | Lift your hips into a straight line. | Keep your chest open and your hips high. | Hold and breathe. Change sides.
+Sur le côté, en appui sur un bras, coude ou main sous l'épaule. {h} | Montez le bassin pour former une ligne droite. | Gardez la poitrine ouverte et le bassin haut. | Tenez en respirant. Changez de côté.
+@copenhagen pattern=hip_adduction pos=side goals=strength breath=hold caut=hard uni
+Lie on your side, supported on one arm, with the upper foot or knee on a bench. | Press the upper leg into the bench and lift your hips. | Bring the lower leg up to the bench. | Hold or lower slowly. Change sides.
+Sur le côté, en appui sur un bras, pied ou genou du dessus sur un banc. | Appuyez la jambe du dessus sur le banc et montez le bassin. | Ramenez la jambe du dessous vers le banc. | Tenez ou redescendez lentement. Changez de côté.
+@hangknee pattern=trunk_flexion pos=hanging goals=strength breath=lift caut=hang
+Hang from the bar or support yourself on the bars, shoulders down. {h} | Do not swing. | Lift your knees and curl your pelvis up. | Lower your legs slowly.
+Suspendez-vous à la barre ou tenez-vous sur les barres, épaules basses. {h} | Ne vous balancez pas. | Montez les genoux et enroulez le bassin. | Redescendez lentement les jambes.
+@hangleg pattern=trunk_flexion pos=hanging goals=strength breath=lift caut=hang
+Hang from the bar or support yourself on the bars, shoulders down. {h} | Keep your legs together and almost straight. | Lift them without swinging. | Lower them slowly.
+Suspendez-vous à la barre ou tenez-vous sur les barres, épaules basses. {h} | Gardez les jambes jointes et presque tendues. | Levez-les sans élan. | Redescendez-les lentement.
+@lsit pattern=trunk_stability pos=support goals=strength breath=hold caut=hold
+Hold yourself up on the bars with straight arms, shoulders down. | Lift your straight legs in front of you until they are level. | Keep your back tall and your toes pointed. | Hold and breathe. Bend your knees to make it easier.
+Tenez-vous sur les barres, bras tendus, épaules basses. | Levez les jambes tendues devant vous jusqu'à l'horizontale. | Gardez le dos droit et les pointes tendues. | Tenez en respirant. Pliez les genoux pour simplifier.
+@chop pattern=rotation pos=standing goals=strength,power breath=lift caut=back uni
+Stand sideways to the anchor with your feet wide apart and hold the handle with both hands. {h} | Keep your arms almost straight. | Turn your hips and trunk together and move the handle across your body. | Return slowly. Change sides.
+De côté par rapport à l'attache, pieds écartés, tenez la poignée à deux mains. {h} | Gardez les bras presque tendus. | Tournez ensemble les hanches et le buste et faites passer la poignée devant vous. | Revenez lentement. Changez de côté.
+@pallof pattern=trunk_stability pos=standing goals=strength,posture breath=lift caut= uni
+Stand sideways to the anchor and hold the handle at your chest with both hands. {h} | Tighten your trunk. | Push your hands straight forward and do not let the pull turn you. | Bring them back slowly. Change sides.
+De côté par rapport à l'attache, tenez la poignée à deux mains contre la poitrine. {h} | Gainez-vous. | Tendez les bras droit devant sans vous laisser tourner. | Ramenez-les lentement. Changez de côté.
+@sidebend pattern=lateral_trunk pos=standing goals=strength breath=lift caut=back uni
+Stand tall with the weight in one hand. {h} | Bend slowly sideways towards the weight. | Rise until you are upright. | Do not lean forward. Change sides.
+Debout, la charge dans une main. {h} | Penchez-vous lentement sur le côté de la charge. | Remontez jusqu'à la verticale. | Ne vous penchez pas en avant. Changez de côté.

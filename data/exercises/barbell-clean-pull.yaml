@@ -1,0 +1,60 @@
+id: mv-0901
+slug: barbell-clean-pull
+name: {en: Barbell Clean Pull, fr: Tirage d'épaulé}
+aliases:
+  en: [Clean Pull]
+  fr: [Clean pull]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: quads, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand over the bar as for a deadlift, hands just outside your legs.
+    - Push the floor away with a flat back.
+    - Once the bar passes your knees, extend your hips, knees and ankles fast and shrug.
+    - Keep your arms straight and lower the bar with control.
+  fr:
+    - Placez-vous comme pour un soulevé de terre, mains juste à l'extérieur des jambes.
+    - Repoussez le sol, dos plat.
+    - Quand la barre passe les genoux, tendez vite hanches, genoux et chevilles et haussez les épaules.
+    - Gardez les bras tendus et redescendez en contrôlant.
+breathing: brace
+cautions: [technique]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+easier: [barbell-deadlift, clean-deadlift]
+harder: [power-clean]
+animation:
+  file: barbell-clean-pull
+  seconds: 4.1
+  angles:
+    knee: [5, 100]
+    hip: [-5, 140]
+    ankle: [-20, 20]
+    shoulder: [25, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

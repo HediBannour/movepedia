@@ -1,0 +1,57 @@
+id: mv-0686
+slug: chair-pose
+name: {en: Chair Pose, fr: Posture de la chaise}
+aliases:
+  en: [Utkatasana]
+  fr: [Utkatasana]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, posture]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet together or hip-width apart.
+    - Raise your arms beside your ears.
+    - Bend your knees and sit back as if on a chair.
+    - Keep your heels down and your back long, and breathe.
+  fr:
+    - Debout, pieds joints ou à largeur de hanches.
+    - Levez les bras à côté des oreilles.
+    - Pliez les genoux et reculez les fesses comme pour vous asseoir.
+    - Gardez les talons au sol et le dos long, et respirez.
+breathing: hold
+cautions: [knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-loses-its-length, form: back}
+  - {id: not-deep-enough, form: half}
+easier: []
+harder: [revolved-chair-pose]
+animation:
+  file: chair-pose
+  seconds: 6.4
+  angles:
+    knee: [25, 95]
+    hip: [5, 95]
+    ankle: [20, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

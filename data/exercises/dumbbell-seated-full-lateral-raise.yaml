@@ -1,0 +1,56 @@
+id: mv-0288
+slug: dumbbell-seated-full-lateral-raise
+name: {en: Dumbbell Seated Full Lateral Raise, fr: Élévation latérale complète assis}
+aliases:
+  en: [Backless Bench Lateral Raise, Seated Side Lateral Raise]
+  fr: []
+pattern: shoulder_raise
+position: seated
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: traps, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your feet flat, a dumbbell in each hand at your sides, palms facing in.
+    - Bend your elbows slightly.
+    - Lift your arms out to the sides and keep going until the weights are above your head.
+    - Lower slowly by the same path, without swinging.
+  fr:
+    - Asseyez-vous droit, pieds à plat, un haltère dans chaque main le long du corps, paumes vers l'intérieur.
+    - Pliez légèrement les coudes.
+    - Montez les bras sur les côtés et continuez jusqu'à avoir les charges au-dessus de la tête.
+    - Redescendez lentement par le même chemin, sans élan.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-bend-too-much, form: bent}
+easier: []
+harder: []
+animation:
+  file: dumbbell-seated-full-lateral-raise
+  seconds: 4.2
+  angles:
+    shoulder: [10, 175]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

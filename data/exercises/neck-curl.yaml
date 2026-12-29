@@ -1,0 +1,53 @@
+id: mv-0639
+slug: neck-curl
+name: {en: Neck Curl, fr: Flexion du cou sur banc}
+aliases:
+  en: [Neck Flexion Curl, Neck Flexor Curl, Supine Neck Curl]
+  fr: []
+pattern: neck
+position: supine
+level: beginner
+goals: [strength]
+practices: []
+equipment: [bench]
+muscles:
+  - {id: neck, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back on a bench so that your head is free.
+    - Move only your head, slowly.
+    - Bring your chin towards your chest and return.
+    - Stop at once if you feel dizzy.
+  fr:
+    - Allongez-vous sur le dos sur un banc, la tête dans le vide.
+    - Ne bougez que la tête, lentement.
+    - Amenez le menton vers la poitrine et revenez.
+    - Arrêtez tout de suite en cas de vertige.
+breathing: lift
+cautions: [neckcare]
+mistakes:
+  - {id: shoulders-lift-to-help, form: lift}
+  - {id: head-moves-only-a-little, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: neck-curl
+  seconds: 3
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

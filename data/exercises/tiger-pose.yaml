@@ -1,0 +1,60 @@
+id: mv-1310
+slug: tiger-pose
+name: {en: Tiger Pose, fr: Posture du tigre}
+aliases:
+  en: [Vyaghrasana, One-Legged Bow on All Fours]
+  fr: [Vyaghrasana]
+pattern: balance
+position: quadruped
+level: intermediate
+goals: [mobility, balance]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Kneel on all fours with your hands under your shoulders.
+    - Lift one leg behind you and bend the knee.
+    - Reach back with the opposite hand and take hold of that foot.
+    - Press the foot into the hand to open your chest and thigh. Breathe, let go slowly and change sides.
+  fr:
+    - À quatre pattes, mains sous les épaules.
+    - Levez une jambe derrière vous et pliez le genou.
+    - Tendez la main opposée vers l'arrière et saisissez ce pied.
+    - Poussez le pied dans la main pour ouvrir la poitrine et la cuisse. Respirez, relâchez lentement et changez de côté.
+breathing: hold
+cautions: [knee, spine]
+mistakes:
+  - {id: hips-roll-open, form: open}
+  - {id: neck-folds-back, form: neck}
+easier: []
+harder: []
+animation:
+  file: tiger-pose
+  seconds: 6.4
+  angles:
+    knee: [60, 120]
+    hip: [-15, 25]
+    ankle: [-60, -15]
+    shoulder: [45, 100]
+    elbow: [55, 130]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

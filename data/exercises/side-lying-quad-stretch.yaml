@@ -1,0 +1,57 @@
+id: mv-1153
+slug: side-lying-quad-stretch
+name: {en: Side-Lying Quad Stretch, fr: Étirement du quadriceps couché sur le côté}
+aliases:
+  en: [Lying Quad Stretch]
+  fr: [Étirement de la cuisse sur le côté]
+pattern: stretch
+position: side
+level: beginner
+goals: [mobility, recovery]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: primary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your side, head on your lower arm.
+    - Bend the top knee and hold the ankle or the foot.
+    - Bring the heel towards your buttock and keep your knees together.
+    - Push the hip gently forward. Change legs.
+  fr:
+    - Allongez-vous sur le côté, tête sur le bras du dessous.
+    - Pliez le genou du dessus et tenez la cheville ou le pied.
+    - Amenez le talon vers la fesse en gardant les genoux joints.
+    - Poussez doucement la hanche vers l'avant. Changez de jambe.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: knee-drifts-out, form: open}
+  - {id: lower-back-arches, form: arch}
+  - {id: hips-roll-back, form: roll}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: side-lying-quad-stretch
+  seconds: 6.4
+  angles:
+    knee: [95, 145]
+    hip: [-10, 35]
+    shoulder: [20, 50]
+    elbow: [35, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

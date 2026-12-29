@@ -1,0 +1,70 @@
+id: mv-0458
+slug: wide-grip-lat-pulldown
+name: {en: Wide-Grip Lat Pulldown, fr: "Tirage vertical, prise large"}
+aliases:
+  en: [Wide-Grip Cable Lat Pulldown, Wide-Grip Cable Pulldown, Wide-Bar Lat Pulldown, Wide-Bar Pulldown]
+  fr: []
+pattern: vertical_pull
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your thighs under the pads and take hold with straight arms. Hold the ends of the bar.
+    - Lean back very slightly, chest up.
+    - Pull down to the top of your chest, elbows towards your sides.
+    - Let the handle rise slowly until your arms are straight.
+  fr:
+    - Asseyez-vous, cuisses sous les coussins, et saisissez la poignée bras tendus. Tenez les extrémités de la barre.
+    - Inclinez-vous à peine en arrière, poitrine haute.
+    - Tirez jusqu'en haut de la poitrine, coudes vers les côtes.
+    - Laissez remonter lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: leaning-far-back, form: swing}
+  - {id: bar-stops-too-high, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: wide-grip-lat-pulldown
+  seconds: 3.4
+  angles:
+    hip: [60, 75]
+    shoulder: [70, 140]
+    elbow: [25, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1097/JSC.0000000000000232
+    authors: Andersen et al.
+    title: Effects of grip width on muscle strength and activation in the lat pull-down
+    year: 2014
+    read: abstract
+    claim:
+      en: In 15 men, a narrow, medium or wide grip made the back work about as much over the whole movement.
+      fr: Chez 15 hommes, une prise étroite, moyenne ou large a fait travailler le dos à peu près autant sur le mouvement entier.
+    passage: There was similar EMG activation between grip widths for latissimus, trapezius, or infraspinatus
+    level: observational
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

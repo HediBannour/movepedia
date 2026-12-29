@@ -1,0 +1,61 @@
+id: mv-1224
+slug: slow-high-march
+name: {en: Slow High March, fr: Marche lente genoux hauts}
+aliases:
+  en: [Balance March, Slow March]
+  fr: [Montées de genoux lentes]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, daily, coordination]
+practices: []
+equipment: [support]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand next to a support.
+    - Lift one knee slowly to hip height.
+    - Hold it for two seconds on the other leg.
+    - Put the foot down quietly and change sides.
+  fr:
+    - Debout près d'un appui.
+    - Montez lentement un genou à hauteur de hanche.
+    - Tenez deux secondes sur l'autre jambe.
+    - Reposez le pied sans bruit et changez de côté.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: knees-stay-too-low, form: low}
+  - {id: torso-leans-back, form: back}
+  - {id: hip-drops-to-the-side, form: sway}
+  - {id: steps-too-quick}
+  - {id: body-tips-to-one-side}
+easier: []
+harder: []
+animation:
+  file: slow-high-march
+  seconds: 6
+  angles:
+    knee: [10, 100]
+    hip: [5, 90]
+    ankle: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

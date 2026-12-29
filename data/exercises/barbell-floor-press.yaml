@@ -1,0 +1,56 @@
+id: mv-0201
+slug: barbell-floor-press
+name: {en: Barbell Floor Press, fr: Développé au sol à la barre}
+aliases:
+  en: [BB Floor Press, Barbell Floor Bench Press, Floor Barbell Bench Press]
+  fr: [Floor press]
+pattern: horizontal_push
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, mat]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the floor with your knees bent. Hold the barbell with your palms facing your feet.
+    - Lower the weight slowly until your upper arms rest on the floor.
+    - Stay still for a moment.
+    - Push the weight up until your arms are straight.
+  fr:
+    - Allongez-vous au sol, genoux pliés. Tenez la barre paumes tournées vers les pieds.
+    - Descendez lentement la charge jusqu'à ce que les bras touchent le sol.
+    - Restez un instant immobile.
+    - Poussez la charge jusqu'à tendre les bras.
+breathing: lower
+cautions: [heavy]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: arms-stop-above-the-floor, form: half}
+easier: []
+harder: []
+animation:
+  file: barbell-floor-press
+  seconds: 3.6
+  angles:
+    shoulder: [50, 85]
+    elbow: [20, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

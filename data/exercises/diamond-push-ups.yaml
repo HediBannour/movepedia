@@ -1,0 +1,58 @@
+id: mv-0232
+slug: diamond-push-ups
+name: {en: Diamond Push-Up, fr: Pompe diamant}
+aliases:
+  en: [Close-Hand Push-Up, Tricep Push-Up]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, muscle, endurance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands together on the floor under your chest, thumbs and index fingers touching, and walk your feet back.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor.
+    - Push the floor away until your arms are straight.
+  fr:
+    - Posez les mains jointes au sol sous la poitrine, pouces et index en contact, et reculez les pieds.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol.
+    - Repoussez le sol jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [push-up]
+harder: [dumbbell-close-grip-push-up, archer-push-up, bodyweight-triceps-extension]
+animation:
+  file: diamond-push-ups
+  seconds: 3
+  angles:
+    shoulder: [60, 85]
+    elbow: [5, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

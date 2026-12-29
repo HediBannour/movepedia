@@ -1,0 +1,59 @@
+id: mv-1302
+slug: pool-edge-kick
+name: {en: Wall Kicks in the Pool, fr: Battements au bord du bassin}
+aliases:
+  en: [Poolside Flutter Kick]
+  fr: [Battements de jambes accroché au bord]
+pattern: swim
+position: prone
+level: beginner
+goals: [conditioning, endurance]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hold the edge of the pool and stretch your body near the surface.
+    - Kick from your hips with long, loose legs.
+    - Keep your heels just under the water.
+    - Breathe normally and rest when your legs get heavy.
+  fr:
+    - Tenez le bord du bassin et allongez le corps près de la surface.
+    - Battez des jambes depuis les hanches, jambes longues et relâchées.
+    - Gardez les talons juste sous l'eau.
+    - Respirez normalement et reposez-vous quand les jambes deviennent lourdes.
+breathing: swim
+cautions: [water]
+mistakes:
+  - {id: kicking-from-the-knees, form: knees}
+  - {id: head-lifts-too-high-to-breathe, form: head}
+  - {id: legs-sink, form: sink}
+  - {id: holding-the-breath}
+easier: []
+harder: [swim-kick-drill]
+animation:
+  file: pool-edge-kick
+  seconds: 1.1
+  angles:
+    knee: [5, 25]
+    hip: [-15, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

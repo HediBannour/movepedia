@@ -1,0 +1,56 @@
+id: mv-1858
+slug: weighted-push-up
+name: {en: Weighted Push-Up, fr: Pompe lestée}
+aliases:
+  en: [Plate-Loaded Push-Up, Loaded Push-Up]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [plate]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands on the floor under your shoulders or a little wider, and walk your feet back. Ask someone to place a plate flat on your upper back.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor.
+    - Push the floor away until your arms are straight.
+  fr:
+    - Mains au sol sous les épaules ou un peu plus larges, pieds reculés. Demandez à quelqu'un de poser un disque à plat sur le haut du dos.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol.
+    - Repoussez le sol jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [push-up]
+harder: []
+animation:
+  file: weighted-push-up
+  seconds: 3
+  angles:
+    shoulder: [55, 80]
+    elbow: [5, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

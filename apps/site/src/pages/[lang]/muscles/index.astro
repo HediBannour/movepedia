@@ -1,0 +1,29 @@
+---
+import type { Language } from '@movepedia/data'
+import BodyMap from '@/islands/BodyMap'
+import { ui } from '@/i18n/ui'
+import Page from '@/layouts/Page.astro'
+import { entries, languages, library, media } from '@/lib/library'
+import '@/styles/bodymap.css'
+
+export const getStaticPaths = () => languages.map((lang) => ({ params: { lang } }))
+const language = Astro.params.lang as Language
+const t = ui[language].muscles
+const all = entries(language)
+const groups = Object.entries(library.terms.regions).map(([region, name]) => ({
+  name: name[language],
+  muscles: library.muscles.filter((m) => m.region === region).map((m) => ({ id: m.id, name: m.name[language], plain: m.plain[language], structures: m.structures, count: all.filter((e) => e.primary.includes(m.id)).length })),
+})).filter((g) => g.muscles.length)
+---
+
+<Page language={language} title={t.title} description={t.lead} path="/muscles/" section="muscles">
+  <div class="wrap page">
+    <h1>{t.title}</h1>
+    <p class="soft">{t.lead}</p>
+    <BodyMap client:load language={language} media={media.base} groups={groups} still={{ front: `${media.base}/pictures/body/front.webp`, back: `${media.base}/pictures/body/back.webp` }} />
+  </div>
+</Page>
+<style>
+  .page { padding-block: var(--s5) var(--s6); }
+  .page > p { margin-block: var(--s2) var(--s5); }
+</style>

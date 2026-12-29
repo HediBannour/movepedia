@@ -1,0 +1,69 @@
+id: mv-0395
+slug: barbell-bent-over-row
+name: {en: Barbell Bent-Over Row, fr: Tirage buste penché à la barre}
+aliases:
+  en: [Bent-Over Row, Barbell Row, Row, Bent-Over Barbell Row, Standing Bent-Over Barbell Row]
+  fr: [Rowing buste penché, Rowing, Rowing barre]
+pattern: horizontal_pull
+position: standing
+level: intermediate
+goals: [strength, muscle, posture]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the barbell with your hands about shoulder-width apart and bend forward from the hips, back flat, knees slightly bent.
+    - Let your arms hang straight.
+    - Pull the weight towards your belly and squeeze your shoulder blades together.
+    - Lower slowly. Your trunk stays still.
+  fr:
+    - Tenez la barre, mains à peu près à largeur d'épaules, et penchez-vous à partir des hanches, dos plat, genoux légèrement pliés.
+    - Laissez pendre les bras tendus.
+    - Tirez la charge vers le ventre et serrez les omoplates.
+    - Redescendez lentement. Le buste ne bouge pas.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: body-jerks-up, form: swing}
+  - {id: elbows-stop-too-early, form: half}
+easier: [dumbbell-row-bilateral]
+harder: [pendlay-row]
+animation:
+  file: barbell-bent-over-row
+  seconds: 3.2
+  angles:
+    elbow: [25, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1519/JSC.0b013e3181942019
+    authors: Fenwick et al.
+    title: "Comparison of different rowing exercises: trunk muscle activation and lumbar spine motion, load, and stiffness"
+    year: 2009
+    read: abstract
+    claim:
+      en: Among three rows compared, this one made both sides of the back work hard, and put the most load on the lower back.
+      fr: Parmi trois tirages comparés, celui-ci faisait beaucoup travailler les deux côtés du dos, et chargeait le plus le bas du dos.
+    passage: The standing bent-over row produced large activation symmetrically across the back, but it produced the largest lumbar spine load.
+    level: observational
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

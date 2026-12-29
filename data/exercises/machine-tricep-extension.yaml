@@ -1,0 +1,54 @@
+id: mv-0386
+slug: machine-tricep-extension
+name: {en: Machine Tricep Extension, fr: Extension des bras à la machine}
+aliases:
+  en: [Tricep Extension Machine, Triceps Extension Machine, Seated Tricep Machine]
+  fr: []
+pattern: elbow_extension
+position: seated
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit and rest your upper arms on the pad, hands on the handles.
+    - Keep your elbows in line with the pivot.
+    - Push the handles until your arms are straight.
+    - Return slowly.
+  fr:
+    - Asseyez-vous, bras posés sur le coussin, mains sur les poignées.
+    - Gardez les coudes alignés avec l'axe.
+    - Poussez les poignées jusqu'à tendre les bras.
+    - Revenez lentement.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: arms-do-not-straighten, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: machine-tricep-extension
+  seconds: 3.2
+  angles:
+    elbow: [20, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

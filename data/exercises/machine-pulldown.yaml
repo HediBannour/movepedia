@@ -1,0 +1,60 @@
+id: mv-0464
+slug: machine-pulldown
+name: {en: Machine Pulldown, fr: Tirage vertical à la machine}
+aliases:
+  en: [Seated Machine Pulldown]
+  fr: []
+pattern: vertical_pull
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [machine, plate]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your thighs under the pads and take hold with straight arms. Hold the handles of the machine.
+    - Lean back very slightly, chest up.
+    - Pull down to the top of your chest, elbows towards your sides.
+    - Let the handle rise slowly until your arms are straight.
+  fr:
+    - Asseyez-vous, cuisses sous les coussins, et saisissez la poignée bras tendus. Tenez les poignées de la machine.
+    - Inclinez-vous à peine en arrière, poitrine haute.
+    - Tirez jusqu'en haut de la poitrine, coudes vers les côtes.
+    - Laissez remonter lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: leaning-far-back, form: swing}
+  - {id: handles-stop-too-high, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: machine-pulldown
+  seconds: 3.3
+  angles:
+    shoulder: [60, 130]
+    elbow: [25, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

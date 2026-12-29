@@ -1,0 +1,54 @@
+id: mv-1168
+slug: supine-chest-stretch-roller
+name: {en: Roller Chest Opener, fr: Ouverture de poitrine sur rouleau}
+aliases:
+  en: [Lying Pec Stretch on Foam Roller]
+  fr: [Étirement des pectoraux sur rouleau]
+pattern: stretch
+position: supine
+level: beginner
+goals: [mobility, posture, recovery]
+practices: []
+equipment: [roller]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie along a foam roller, with your head and hips on it.
+    - Bend your knees and place your feet wide.
+    - Open your arms to the sides, palms up.
+    - Let gravity do the work for a few breaths.
+  fr:
+    - Allongez-vous dans la longueur d'un rouleau, tête et bassin dessus.
+    - Pliez les genoux, pieds écartés.
+    - Ouvrez les bras sur les côtés, paumes vers le ciel.
+    - Laissez agir la gravité pendant quelques respirations.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: elbows-bend-too-much, form: bent}
+  - {id: head-lifts-off-the-mat, form: neck}
+  - {id: holding-the-breath}
+easier: []
+harder: []
+animation:
+  file: supine-chest-stretch-roller
+  seconds: 6.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

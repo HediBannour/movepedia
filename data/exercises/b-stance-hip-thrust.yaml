@@ -1,0 +1,60 @@
+id: mv-0141
+slug: b-stance-hip-thrust
+name: {en: B-Stance Hip Thrust, fr: "Poussée de hanches, appui décalé"}
+aliases:
+  en: [Kickstand Hip Thrust, Staggered-Stance Hip Thrust, Offset Hip Thrust]
+  fr: [Hip thrust B-stance]
+pattern: hinge
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, bench]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Sit on the floor with your upper back against a bench, feet flat. Place the barbell, with a pad, across the fold of your hips. Put one foot further forward; it only helps with balance.
+    - Tuck your chin and tighten your belly.
+    - Push through your heels and lift your hips until your thighs and trunk are level.
+    - Hold for a moment and lower slowly. Change legs after your set.
+  fr:
+    - Asseyez-vous au sol, haut du dos contre un banc, pieds à plat. Placez la barre, avec une protection, dans le pli des hanches. Avancez un pied, qui sert seulement à l'équilibre.
+    - Rentrez le menton et serrez le ventre.
+    - Poussez dans les talons et montez les hanches jusqu'à aligner cuisses et buste.
+    - Marquez un temps et redescendez lentement. Changez de jambe après la série.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [barbell-hip-thrust]
+harder: []
+animation:
+  file: b-stance-hip-thrust
+  seconds: 3.4
+  angles:
+    knee: [90, 115]
+    hip: [0, 80]
+    ankle: [-20, 0]
+    elbow: [50, 70]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

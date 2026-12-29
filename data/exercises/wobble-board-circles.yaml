@@ -1,0 +1,57 @@
+id: mv-1441
+slug: wobble-board-circles
+name: {en: Wobble Board Circles, fr: Cercles sur plateau d'équilibre}
+aliases:
+  en: [Wobble Board Ankle Circles, Balance Board Circles, Wobble Board Rolls]
+  fr: [Cercles sur plateau de Freeman]
+pattern: ankle
+position: standing
+level: intermediate
+goals: [balance, mobility, coordination]
+practices: []
+equipment: [balance_pad]
+muscles:
+  - {id: calves, role: primary}
+  - {id: tibialis, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Place the board near a wall and stand in the middle, feet apart, knees soft.
+    - Tilt the board forward, then roll its edge round in a slow circle.
+    - Let your ankles do the work while your hips stay almost still.
+    - Do a few circles, then change direction.
+  fr:
+    - Placez le plateau près d'un mur et tenez-vous au milieu, pieds écartés, genoux souples.
+    - Inclinez le plateau vers l'avant, puis faites tourner son bord en un cercle lent.
+    - Laissez travailler les chevilles pendant que le bassin bouge à peine.
+    - Faites quelques cercles, puis changez de sens.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: hips-circle-instead-of-the-ankles, form: hips}
+  - {id: knees-stay-locked, form: stiff}
+  - {id: eyes-go-to-the-floor, form: neck}
+easier: []
+harder: []
+animation:
+  file: wobble-board-circles
+  seconds: 3.2
+  angles:
+    knee: [20, 45]
+    ankle: [10, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

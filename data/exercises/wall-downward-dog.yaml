@@ -1,0 +1,56 @@
+id: mv-1587
+slug: wall-downward-dog
+name: {en: Wall Downward Dog, fr: Chien tête en bas au mur}
+aliases:
+  en: [Wall Dog, Half Dog at the Wall, Wall L Stretch, Right-Angle Pose at the Wall]
+  fr: [Demi-chien au mur]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility, posture, warmup]
+practices: [yoga]
+equipment: [wall]
+muscles:
+  - {id: lats, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand facing a wall and put your hands on it at hip height.
+    - Walk your feet back until they are under your hips and your trunk is level.
+    - Press your hands into the wall and lengthen your back; bend your knees if you need to.
+    - Let your chest sink a little between your arms and breathe.
+  fr:
+    - Debout face à un mur, posez les mains dessus à hauteur de hanches.
+    - Reculez les pieds jusqu'à les placer sous les hanches, buste à l'horizontale.
+    - Poussez les mains dans le mur et allongez le dos ; pliez les genoux si besoin.
+    - Laissez descendre un peu la poitrine entre les bras et respirez.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: [downward-facing-dog]
+animation:
+  file: wall-downward-dog
+  seconds: 6.4
+  angles:
+    hip: [75, 120]
+    shoulder: [115, 165]
+    elbow: [5, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

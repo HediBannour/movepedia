@@ -1,0 +1,56 @@
+id: mv-0206
+slug: dumbbell-neutral-high-incline-bench-press
+name: {en: Dumbbell Neutral High Incline Bench Press, fr: "Développé très incliné avec haltères, prise neutre"}
+aliases:
+  en: [Neutral-Grip High Incline Press, Palms-In High Incline Dumbbell Press, DB Neutral-Grip High Incline Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell, incline_bench]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: chest, role: primary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the bench at about 45 to 60 degrees and lie back with your feet flat and your shoulder blades pulled together. Hold a dumbbell in each hand above your shoulders, palms facing each other.
+    - Bend your elbows and lower the weights slowly beside your chest.
+    - Keep your wrists straight above your elbows.
+    - Push the weights up until your arms are straight.
+  fr:
+    - Réglez le banc entre 45 et 60 degrés environ et installez-vous, pieds à plat, omoplates serrées. Tenez un haltère dans chaque main au-dessus des épaules, paumes face à face.
+    - Pliez les coudes et descendez lentement les charges de chaque côté de la poitrine.
+    - Gardez les poignets droits, au-dessus des coudes.
+    - Poussez les charges jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: []
+harder: []
+animation:
+  file: dumbbell-neutral-high-incline-bench-press
+  seconds: 3.4
+  angles:
+    shoulder: [35, 85]
+    elbow: [20, 140]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

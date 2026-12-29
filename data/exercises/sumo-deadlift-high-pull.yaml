@@ -1,0 +1,64 @@
+id: mv-1443
+slug: sumo-deadlift-high-pull
+name: {en: Sumo Deadlift High Pull, fr: Soulevé de terre sumo et tirage haut}
+aliases:
+  en: [SDHP, Barbell Sumo High Pull, Sumo High Pull]
+  fr: [Tirage haut sumo à la barre]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: traps, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet wide and your toes turned out, the bar over the middle of your feet. Take it with a narrow grip, arms inside your knees.
+    - Keep your back flat and push the floor away.
+    - When your hips are open, shrug and pull the bar up to your upper chest, elbows high.
+    - "Lower the bar by the same path: arms first, then hips and knees."
+  fr:
+    - Debout, pieds écartés et orteils vers l'extérieur, la barre au-dessus du milieu des pieds. Saisissez-la en prise étroite, bras entre les genoux.
+    - Gardez le dos plat et repoussez le sol.
+    - Quand les hanches sont ouvertes, haussez les épaules et tirez la barre jusqu'en haut de la poitrine, coudes hauts.
+    - "Redescendez par le même chemin : les bras d'abord, puis les hanches et les genoux."
+breathing: sharp
+cautions: [back, shoulder]
+mistakes:
+  - {id: arms-pull-too-early, form: arms}
+  - {id: back-rounds, form: back}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: sumo-deadlift-high-pull
+  seconds: 3.9
+  angles:
+    knee: [5, 100]
+    hip: [-5, 130]
+    hip_side: [20, 40]
+    ankle: [-30, 15]
+    shoulder: [15, 105]
+    elbow: [20, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1260
+slug: pilates-leg-pull-front
+name: {en: Pilates Leg Pull Front, fr: "Pilates : planche avec jambe levée"}
+aliases:
+  en: [Leg Pull Down, Leg Pull Prone]
+  fr: [Leg pull front]
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Take a high plank with your legs together.
+    - Lift one straight leg a little.
+    - Rock back and forward on the standing foot.
+    - Put the leg down and change sides.
+  fr:
+    - En planche bras tendus, jambes jointes.
+    - Levez un peu une jambe tendue.
+    - Basculez vers l'arrière puis l'avant sur le pied d'appui.
+    - Reposez la jambe et changez de côté.
+breathing: hold
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: lower-back-arches, form: arch}
+  - {id: shoulders-sink-to-the-ears, form: shrug}
+  - {id: hips-turn-with-the-leg}
+easier: [front-plank-on-elbows]
+harder: []
+animation:
+  file: pilates-leg-pull-front
+  seconds: 5
+  angles:
+    hip: [-20, 5]
+    ankle: [-20, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

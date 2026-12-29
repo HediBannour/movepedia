@@ -1,0 +1,55 @@
+id: mv-0157
+slug: roman-chair-45-degree-side-bend
+name: {en: Roman Chair 45-Degree Side Bend, fr: Flexion latérale au banc à 45 degrés}
+aliases:
+  en: [45-Degree Back Extension Side Bend, Roman Chair Oblique Side Bend]
+  fr: []
+pattern: lateral_trunk
+position: side
+level: beginner
+goals: [strength]
+practices: []
+equipment: [hyper_bench]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand sideways in the bench with your hip on the pad and your feet locked.
+    - Lower your trunk sideways as far as is comfortable.
+    - Rise until your body is straight.
+    - Do not turn your chest. Change sides.
+  fr:
+    - Placez-vous de côté sur le banc, hanche sur le coussin, pieds calés.
+    - Descendez le buste sur le côté, sans forcer.
+    - Remontez jusqu'à ce que le corps soit droit.
+    - Ne tournez pas la poitrine. Changez de côté.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: trunk-twists, form: twist}
+  - {id: only-half-of-the-way-torso, form: half}
+easier: []
+harder: []
+animation:
+  file: roman-chair-45-degree-side-bend
+  seconds: 3.6
+  angles:
+    spine: [0, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-1282
+slug: front-kick
+name: {en: Front Kick, fr: Coup de pied de face}
+aliases:
+  en: [Snap Kick, Mae Geri]
+  fr: [Mae geri]
+pattern: balance
+position: standing
+level: beginner
+goals: [power, coordination, balance]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: primary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in your guard.
+    - Lift the knee of the back leg in front of you.
+    - Extend the leg and push through the ball of the foot.
+    - Bend the knee again before you put the foot down. Practise with each leg.
+  fr:
+    - En garde.
+    - Montez le genou de la jambe arrière devant vous.
+    - Tendez la jambe en poussant avec l'avant du pied.
+    - Repliez le genou avant de reposer le pied. Entraînez-vous avec chaque jambe.
+breathing: sharp
+cautions: [strike, balance]
+mistakes:
+  - {id: body-falls-back, form: back}
+  - {id: hands-drop-from-the-face, form: guard}
+  - {id: knee-does-not-lift-first, form: swing}
+easier: [leg-check]
+harder: [roundhouse-kick, martial-arts-side-kick, axe-kick, crescent-kick]
+animation:
+  file: front-kick
+  seconds: 2.6
+  angles:
+    knee: [5, 120]
+    hip: [15, 100]
+    hip_side: [0, 20]
+    ankle: [-30, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

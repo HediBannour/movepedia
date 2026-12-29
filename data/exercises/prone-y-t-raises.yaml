@@ -1,0 +1,56 @@
+id: mv-0309
+slug: prone-y-t-raises
+name: {en: Prone Y T Raises, fr: Élévations en Y et en T sur banc}
+aliases:
+  en: [Prone YT Raise, YT Raise, Scapular Y-T Raise]
+  fr: []
+pattern: rear_delt
+position: prone
+level: intermediate
+goals: [strength, posture]
+practices: []
+equipment: [incline_bench]
+muscles:
+  - {id: traps, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie face down on an inclined bench with your arms hanging.
+    - Lift your straight arms forward and out, like a Y.
+    - Lower, then lift them straight out to the sides, like a T.
+    - Move slowly and keep your neck long.
+  fr:
+    - Allongez-vous sur le ventre sur un banc incliné, bras pendants.
+    - Levez les bras tendus vers l'avant et l'extérieur, en Y.
+    - Redescendez, puis levez-les sur les côtés, en T.
+    - Bougez lentement, nuque longue.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: elbows-bend-into-a-row, form: bent}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [wall-angels]
+harder: []
+animation:
+  file: prone-y-t-raises
+  seconds: 5.2
+  angles:
+    shoulder: [90, 155]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

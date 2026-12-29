@@ -1,0 +1,59 @@
+id: mv-1332
+slug: capoeira-squat-guard
+name: {en: Capoeira Squat Guard, fr: Cocorinha}
+aliases:
+  en: [Capoeira Squat, Capoeira Crouch Guard]
+  fr: [Garde accroupie (capoeira)]
+pattern: squat
+position: standing
+level: beginner
+goals: [mobility, coordination]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your knees bent and your arms in front of you.
+    - Squat as low as you can, chest close to your thighs.
+    - Bring one forearm in front of your face and the other hand near the floor for balance.
+    - Look straight ahead, then stand up again. Change sides each time.
+  fr:
+    - Debout, genoux pliés, bras devant vous.
+    - Accroupissez-vous aussi bas que possible, poitrine près des cuisses.
+    - Amenez un avant-bras devant le visage et l'autre main près du sol pour l'équilibre.
+    - Regardez droit devant vous, puis relevez-vous. Changez de côté à chaque fois.
+breathing: rhythm
+cautions: [knee]
+mistakes:
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: face-is-not-covered, form: guard}
+easier: []
+harder: []
+animation:
+  file: capoeira-squat-guard
+  seconds: 3.8
+  angles:
+    knee: [75, 150]
+    hip: [55, 145]
+    hip_side: [0, 35]
+    ankle: [35, 55]
+    shoulder: [45, 120]
+    elbow: [15, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

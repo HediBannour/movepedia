@@ -1,0 +1,55 @@
+id: mv-0161
+slug: bodyweight-hip-abduction
+name: {en: Bodyweight Hip Abduction, fr: "Levée de jambe sur le côté, allongé"}
+aliases:
+  en: [Side Leg Raise]
+  fr: [Abduction de hanche]
+pattern: hip_abduction
+position: side
+level: beginner
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: glutes, role: primary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side in a straight line, the lower leg relaxed.
+    - Lift the upper leg with the toes pointing forward.
+    - Stop before your hips roll.
+    - Lower slowly. Change sides.
+  fr:
+    - Allongez-vous sur le côté, bien aligné, jambe du dessous relâchée.
+    - Levez la jambe du dessus, orteils vers l'avant.
+    - Arrêtez-vous avant que le bassin ne tourne.
+    - Redescendez lentement. Changez de côté.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: trunk-lifts-to-help, form: side}
+  - {id: hips-roll-back, form: roll}
+  - {id: rushing-the-reps, form: tempo}
+easier: [banded-clamshell]
+harder: [band-hip-abduction, lateral-band-walk]
+animation:
+  file: bodyweight-hip-abduction
+  seconds: 3
+  angles:
+    hip_side: [0, 45]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

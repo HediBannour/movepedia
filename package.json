@@ -1,0 +1,46 @@
+{
+  "name": "movepedia",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Movepedia: a free, open encyclopedia of human movement.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "packageManager": "pnpm@10.29.3",
+  "scripts": {
+    "data": "tsx packages/data/src/cli.ts",
+    "files": "tsx packages/data/src/build.ts",
+    "player": "pnpm --filter @movepedia/player build",
+    "assemble": "node tools/assemble.mjs",
+    "site": "tsx tools/translate.ts build && pnpm --filter @movepedia/site build && node tools/finish.mjs",
+    "build": "pnpm data && pnpm files && pnpm player && pnpm assemble && pnpm site",
+    "preview": "pnpm --filter @movepedia/site preview",
+    "test": "vitest run",
+    "types": "pnpm --filter @movepedia/api types && tsc -p apps/site --noEmit --runExternalCode && tsc -p packages/player && tsc -p packages/player/tsconfig.tools.json && tsc -p tools && tsc -p e2e",
+    "admin": "tsx tools/admin.ts",
+    "ready": "tsx tools/ready.ts",
+    "e2e": "node tools/browser-tests.mjs",
+    "links": "node tools/links.mjs",
+    "online": "tsx tools/online.ts",
+    "contribution": "tsx tools/contribution.ts",
+    "review": "tsx tools/review.ts",
+    "translate": "tsx tools/translate.ts",
+    "packages": "node tools/packages.mjs",
+    "demo": "node tools/demo/demo.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "meshoptimizer": "^1.3.0",
+    "sharp": "0.35.6",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "yaml": "^2.9.1"
+  }
+}

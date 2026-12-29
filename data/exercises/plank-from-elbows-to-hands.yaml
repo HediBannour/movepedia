@@ -1,0 +1,55 @@
+id: mv-0843
+slug: plank-from-elbows-to-hands
+name: {en: Plank from Elbows to Hands, fr: "Planche, des coudes aux mains"}
+aliases:
+  en: [Up-Down Plank, Plank Up-Downs, Plank to Push-Up]
+  fr: [Planche commando]
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength, endurance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: chest, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start in a plank on your forearms with your feet apart.
+    - Place one hand, then the other, and straighten your arms.
+    - Go back down one forearm at a time.
+    - Change the leading arm and keep your hips level.
+  fr:
+    - Partez en planche sur les avant-bras, pieds écartés.
+    - Posez une main, puis l'autre, et tendez les bras.
+    - Redescendez un avant-bras après l'autre.
+    - Changez le bras qui commence et gardez le bassin horizontal.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: hips-rotate, form: rotate}
+  - {id: hips-drop, form: sag}
+easier: [hand-plank, walkout-from-standing]
+harder: []
+animation:
+  file: plank-from-elbows-to-hands
+  seconds: 4.8
+  angles:
+    shoulder: [70, 120]
+    elbow: [5, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

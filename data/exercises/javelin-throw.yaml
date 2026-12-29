@@ -1,0 +1,66 @@
+id: mv-1405
+slug: javelin-throw
+name: {en: Javelin Throw, fr: Lancer du javelot}
+aliases:
+  en: [Standing Javelin Throw, Javelin]
+  fr: [Javelot, Lancer de javelot]
+pattern: rotation
+position: standing
+level: advanced
+goals: [power, coordination]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: lats, role: primary}
+  - {id: obliques, role: primary}
+  - {id: glutes, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand side-on with the javelin over your shoulder, its point forward and slightly up.
+    - Stretch your throwing arm out behind you, palm up.
+    - Take a long step onto a firm front leg while your hips turn forward.
+    - Pull the javelin over your shoulder, elbow first, and let go above your head. Nobody stands in front of you.
+  fr:
+    - De profil, javelot au-dessus de l'épaule, pointe vers l'avant et légèrement vers le haut.
+    - Allongez derrière vous le bras qui lance, paume vers le haut.
+    - Faites un grand pas sur une jambe avant solide pendant que les hanches tournent vers l'avant.
+    - Tirez le javelot au-dessus de l'épaule, coude en premier, et lâchez-le au-dessus de la tête. Personne ne se tient devant vous.
+breathing: sharp
+cautions: [gesture, space]
+mistakes:
+  - {id: only-the-arm-works, form: arm}
+  - {id: step-is-too-short, form: short}
+  - {id: arm-drops-below-the-shoulder, form: low}
+easier: []
+harder: []
+animation:
+  file: javelin-throw
+  seconds: 3.8
+  angles:
+    knee: [5, 75]
+    hip: [-20, 70]
+    hip_side: [0, 45]
+    ankle: [-10, 40]
+    shoulder: [30, 145]
+    elbow: [5, 140]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

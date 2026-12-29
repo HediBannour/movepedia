@@ -1,0 +1,54 @@
+id: mv-0762
+slug: seated-spinal-twist-on-a-chair
+name: {en: Seated Spinal Twist on a Chair, fr: Torsion du dos sur une chaise}
+aliases:
+  en: [Chair Twist, Seated Spinal Rotation]
+  fr: [Rotation du buste assis]
+pattern: rotation
+position: seated
+level: beginner
+goals: [mobility, posture]
+practices: [office]
+equipment: [chair]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: lower_back, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit tall with your feet flat on the floor.
+    - Turn your chest to one side and hold the back of the chair.
+    - Grow taller as you breathe in, turn a little more as you breathe out.
+    - Keep both hips on the seat. Change sides.
+  fr:
+    - Asseyez-vous bien droit, pieds à plat au sol.
+    - Tournez la poitrine d'un côté et tenez le dossier.
+    - Grandissez-vous en inspirant, tournez un peu plus en soufflant.
+    - Gardez les deux fesses sur l'assise. Changez de côté.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: only-the-head-turns, form: arms}
+easier: []
+harder: []
+animation:
+  file: seated-spinal-twist-on-a-chair
+  seconds: 6
+  angles:
+    shoulder: [35, 100]
+    elbow: [75, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

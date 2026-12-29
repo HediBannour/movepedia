@@ -1,0 +1,91 @@
+# Leg work with machines, cables, bands and no load that differs from a page by the support or by using one leg.
+@machine-single-leg-extension|machine-leg-extension|+uni|Extension d'une jambe à la machine|Single-Leg Extension Machine, One-Leg Leg Extension, Unilateral Leg Extension|Leg extension une jambe
+3=Straighten one leg while the other rests, and hold for a moment at the top. | 4=Lower the weight slowly. Change legs after your set.
+3=Tendez une jambe pendant que l'autre se repose et marquez un temps en haut. | 4=Redescendez lentement. Changez de jambe après la série.
+@band-leg-extension|seated-leg-extension-on-a-chair|goals=strength,muscle eq=band,bench ca=knee,band >|Extension des jambes avec élastique|Banded Leg Extension, Resistance Band Leg Extension|Leg extension avec élastique
+1=Sit tall on a bench with a band fixed behind you and looped around both ankles. | 2=Straighten both knees until your legs are level. | 3=Tighten your thighs for a moment. | 4=Lower slowly against the pull of the band.
+1=Assis bien droit sur un banc, un élastique fixé derrière vous et passé autour des deux chevilles. | 2=Tendez les deux genoux jusqu'à l'horizontale. | 3=Contractez les cuisses un instant. | 4=Redescendez lentement en retenant l'élastique.
+@cable-single-leg-extension|seated-leg-extension-on-a-chair|goals=strength,muscle eq=cable,bench +uni >|Extension d'une jambe à la poulie|Cable Leg Extension, Seated Cable Knee Extension|Leg extension à la poulie
+1=Sit tall on a bench with your back to a low pulley, the cuff on one ankle. | 2=Straighten that knee until the leg is level. | 4=Lower slowly. Change legs after your set.
+1=Assis bien droit sur un banc, dos à une poulie basse, la sangle à une cheville. | 2=Tendez ce genou jusqu'à l'horizontale. | 4=Redescendez lentement. Changez de jambe après la série.
+@single-leg-seated-leg-curl|seated-leg-curl|+uni|Flexion d'une jambe assis|Unilateral Seated Leg Curl, One-Leg Seated Leg Curl|Leg curl assis une jambe
+3=Bend one knee and pull that heel under the seat while the other leg rests. | 4=Return slowly until the leg is almost straight. Change legs after your set.
+3=Pliez un genou et tirez ce talon sous le siège pendant que l'autre jambe se repose. | 4=Revenez lentement jusqu'à ce que la jambe soit presque tendue. Changez de jambe après la série.
+@single-leg-lying-leg-curl|lying-leg-curl|+uni|Flexion d'une jambe allongé|Unilateral Lying Leg Curl, One-Leg Lying Leg Curl, Single-Leg Prone Leg Curl|Leg curl allongé une jambe
+3=Bend one knee and bring that heel towards your buttock while the other leg rests. | 4=Lower slowly until the leg is almost straight. Change legs after your set.
+3=Pliez un genou et amenez ce talon vers la fesse pendant que l'autre jambe se repose. | 4=Redescendez lentement jusqu'à ce que la jambe soit presque tendue. Changez de jambe après la série.
+@standing-cable-leg-curl|standing-leg-curl|goals=strength,muscle eq=cable >|Flexion d'une jambe à la poulie, debout|Cable Standing Leg Curl, Standing Cable Hamstring Curl|Leg curl debout à la poulie
+1=Face a low pulley with the cuff on one ankle and hold on to the frame. | 2=Bring that heel towards your buttock. | 4=Lower slowly against the pull. Change legs.
+1=Face à une poulie basse, la sangle à une cheville, tenez le montant. | 2=Amenez ce talon vers la fesse. | 4=Redescendez lentement en retenant la charge. Changez de jambe.
+@band-standing-leg-curl|standing-leg-curl|goals=strength,muscle eq=band,support ca=balance,band >|Flexion d'une jambe avec élastique, debout|Banded Standing Leg Curl, Standing Band Hamstring Curl|Leg curl debout avec élastique
+1=Fix a band near the floor in front of you, loop it around one ankle and hold on to a support. | 2=Bring that heel towards your buttock. | 4=Lower slowly against the pull of the band. Change legs.
+1=Fixez un élastique près du sol devant vous, passez-le autour d'une cheville et tenez un appui. | 2=Amenez ce talon vers la fesse. | 4=Redescendez lentement en retenant l'élastique. Changez de jambe.
+@band-seated-leg-curl|seated-leg-curl|goals=strength,muscle eq=band,bench ca=band|Flexion des jambes assis avec élastique|Banded Seated Leg Curl, Seated Band Hamstring Curl|Leg curl assis avec élastique
+1=Sit on a bench facing a band fixed near the floor and loop it behind both ankles, legs almost straight. | 2=Hold the edge of the bench and sit tall. | 3=Bend your knees and pull your heels under the bench. | 4=Return slowly against the pull of the band.
+1=Assis sur un banc face à un élastique fixé près du sol, passez-le derrière les deux chevilles, jambes presque tendues. | 2=Tenez le bord du banc, buste droit. | 3=Pliez les genoux et tirez les talons sous le banc. | 4=Revenez lentement en retenant l'élastique.
+@stability-ball-single-leg-curl|stability-ball-leg-curl|L=a +uni >|Flexion d'une jambe sur ballon|Single-Leg Swiss Ball Leg Curl, One-Leg Stability Ball Hamstring Curl|Leg curl une jambe swiss ball
+1=Lie on your back with one heel on a large ball and the other leg held just above it, arms on the floor. | 2=Lift your hips until your body is straight from shoulders to heel. | 3=Roll the ball towards you with that heel, hips high and level. | 4=Roll it away slowly. Change legs.
+1=Allongez-vous sur le dos, un talon sur un gros ballon, l'autre jambe tenue juste au-dessus, bras au sol. | 2=Montez les hanches jusqu'à aligner épaules, hanches et talon. | 3=Ramenez le ballon avec ce talon, bassin haut et horizontal. | 4=Repoussez-le lentement. Changez de jambe.
+@high-foot-leg-press|machine-leg-press||Presse à cuisses, pieds hauts|High-Stance Leg Press, High Foot Placement Leg Press|Leg press pieds hauts
+1=Sit with your back and hips flat against the pads, feet shoulder-width apart, high on the platform. | 4=Push the platform away through your heels without locking your knees hard.
+1=Asseyez-vous, dos et bassin plaqués contre les coussins, pieds à largeur d'épaules, en haut du plateau. | 4=Repoussez le plateau avec les talons, sans verrouiller brutalement les genoux.
+@low-foot-leg-press|machine-leg-press|ca=machine,knee|Presse à cuisses, pieds bas|Low-Stance Leg Press, Quad-Focused Leg Press|Leg press pieds bas
+1=Sit with your back and hips flat against the pads, feet hip-width apart, low on the platform. | 3=Stop before your heels or your lower back lift off.
+1=Asseyez-vous, dos et bassin plaqués contre les coussins, pieds à largeur de hanches, en bas du plateau. | 3=Arrêtez-vous avant que les talons ou le bas du dos ne décollent.
+@narrow-stance-hack-squat|machine-hack-squat|ca=machine,knee|Hack squat à la machine, pieds serrés|Close-Stance Hack Squat, Feet-Together Hack Squat|
+1=Stand on the platform with your feet close together, your body flat against the pads and your shoulders under the supports.
+1=Debout sur le plateau, pieds rapprochés, corps plaqué contre les coussins, épaules sous les supports.
+@dumbbell-standing-calf-raise|kettlebell-calf-raise|eq=dumbbell,step +common|Montée sur pointes avec haltères|DB Calf Raise, Dumbbell Calf Raise, Standing Dumbbell Calf Raise|Mollets debout avec haltères
+1>$DBS
+1>$DBS
+@barbell-rocking-calf-raise|barbell-standing-calf-raise|ca=balance|Bascule talons-pointes à la barre|Rocking Standing Calf Raise, Barbell Heel-to-Toe Rock|
+1=Rest the barbell on your upper back and stand with your feet hip-width apart. | 2=Rock back a little onto your heels and lift your toes. | 3=Rock forward and rise onto the balls of your feet. | 4=Keep your body straight: only your ankles move.
+1=Posez la barre sur le haut du dos, pieds à largeur de hanches. | 2=Basculez légèrement sur les talons en levant les orteils. | 3=Basculez vers l'avant et montez sur la pointe des pieds. | 4=Gardez le corps droit : seules les chevilles bougent.
+@goblet-calf-raise|kettlebell-calf-raise|eq=dumbbell,step|Montée sur pointes, haltère contre la poitrine|Goblet Standing Calf Raise, Dumbbell Goblet Calf Raise|
+1>$GOB
+1>$GOB
+@smith-machine-single-leg-calf-raise|smith-machine-calf-raise|L=i +uni >|Montée sur pointe à la barre guidée, une jambe|Single-Leg Smith Machine Calf Raise, One-Leg Smith Calf Raise|
+1=Stand on one leg with the ball of the foot on a step. Set the guided bar on your upper back and unlock it. | 2=Let the heel sink below the step until you feel a stretch. | 3=Rise as high as you can onto your toes, hips level. | 4=Hold for a moment and lower slowly. Change legs.
+1=Debout sur une jambe, l'avant du pied sur une marche. Placez la barre guidée sur le haut du dos et déverrouillez-la. | 2=Laissez descendre le talon sous la marche jusqu'à sentir un étirement. | 3=Montez le plus haut possible sur la pointe, bassin horizontal. | 4=Marquez un temps et redescendez lentement. Changez de jambe.
+@cable-standing-calf-raise|kettlebell-calf-raise|eq=cable,step|Montée sur pointes à la poulie|Cable Calf Raise, Low-Pulley Calf Raise|Mollets debout à la poulie
+1>Face a low pulley and hold the handle in front of your thighs, arms straight.
+1>Face à une poulie basse, tenez la poignée devant les cuisses, bras tendus.
+@single-leg-seated-calf-raise|seated-calf-raise|+uni|Mollet assis avec haltère, une jambe|One-Leg Seated Calf Raise, Single-Leg Dumbbell Seated Calf Raise|
+1=Sit with the ball of one foot on a step, the other foot on the floor. Rest a dumbbell on the working thigh, just above the knee. | 2=Let the heel sink until you feel a stretch. | 4=Lower slowly. Change legs after your set.
+1=Assis, l'avant d'un pied sur une marche, l'autre pied au sol. Posez un haltère sur la cuisse qui travaille, juste au-dessus du genou. | 2=Laissez descendre le talon jusqu'à sentir un étirement. | 4=Redescendez lentement. Changez de jambe après la série.
+@standing-hip-abduction|band-hip-abduction|goals=strength,balance,warmup eq=support ca=balance +common <|Levée de jambe latérale debout|Standing Side Leg Raise, Standing Leg Abduction, Side Leg Swing with Support|Abduction de hanche debout
+1=Stand tall on one leg beside a support, one hand resting on it.
+1=Debout sur une jambe, bien droit, à côté d'un appui, une main posée dessus.
+@standing-hip-extension|standing-band-kickback|goals=strength,balance,daily eq=support ca=balance <|Extension de hanche debout|Standing Leg Extension to the Back, Standing Glute Kickback, Standing Back Leg Raise|Lever de jambe arrière debout
+1=Stand tall on one leg and hold on to a support. | 2=Tighten your belly and lean forward only a little. | 3=Push the other leg back from the hip, knee straight.
+1=Debout sur une jambe, bien droit, tenez un appui. | 2=Serrez le ventre et ne vous penchez que très peu. | 3=Poussez l'autre jambe vers l'arrière à partir de la hanche, genou tendu.
+@band-hip-adduction|cable-hip-adduction|goals=strength,balance eq=band,support ca=balance,band|Adduction de hanche avec élastique|Banded Hip Adduction, Standing Band Adduction, Band Inner Thigh Pull|
+1=Fix a band near the floor beside you and loop it around the ankle closest to it.
+1=Fixez un élastique près du sol, à côté de vous, et passez-le autour de la cheville la plus proche.
+@band-hip-flexion|cable-hip-flexion|eq=band,support ca=balance,band|Montée de genou avec élastique|Banded Hip Flexion, Standing Band Knee Raise|Flexion de hanche avec élastique
+1=Turn your back to a band fixed near the floor and loop it around one ankle.
+1=Dos à un élastique fixé près du sol, passez-le autour d'une cheville.
+@dumbbell-donkey-kick|quadruped-bent-knee-hip-extension|L=i eq=dumbbell,mat >|Extension de hanche à quatre pattes avec haltère|DB Donkey Kick, Weighted Donkey Kick|Donkey kick avec haltère
+1=Kneel on all fours with your hands under your shoulders and your knees under your hips. Hold a light dumbbell in the bend of one knee, heel pulled in. | 3=Push that sole towards the ceiling until the thigh is level with your trunk, without letting go of the weight.
+1=À quatre pattes, mains sous les épaules, genoux sous les hanches. Coincez un haltère léger au creux d'un genou, talon serré. | 3=Poussez cette plante de pied vers le plafond jusqu'à ce que la cuisse soit dans l'axe du buste, sans lâcher la charge.
+@quadruped-straight-leg-raise|quadruped-bent-knee-hip-extension||Lever de jambe tendue à quatre pattes|Straight-Leg Donkey Kick, Quadruped Straight-Leg Hip Extension, All-Fours Leg Lift|
+1=Kneel on all fours with your hands under your shoulders, one leg stretched out behind you, toes on the floor. | 3=Lift the straight leg from the hip until it is level with your trunk.
+1=À quatre pattes, mains sous les épaules, une jambe tendue derrière vous, pointe du pied au sol. | 3=Levez la jambe tendue à partir de la hanche jusqu'à l'axe du buste.
+@band-fire-hydrant|fire-hydrants|goals=strength,warmup eq=band,mat ca=comfort,band >|Ouverture de hanche à quatre pattes avec élastique|Banded Fire Hydrant, Mini-Band Fire Hydrant|Fire hydrant avec élastique
+1+Place a small band around your thighs, just above the knees.
+1+Placez un petit élastique autour des cuisses, juste au-dessus des genoux.
+@clamshell|banded-clamshell|goals=strength,warmup eq=mat ca=comfort +common <|Coquillage|Hip Clamshell, Side-Lying Clamshell, Clam Exercise|Clamshell, Ouverture de hanche sur le côté
+1=Lie on your side with your hips and knees bent and your head on your arm.
+1=Allongez-vous sur le côté, hanches et genoux pliés, tête sur le bras.
+@band-side-lying-leg-raise|side-lying-leg-raise|goals=strength,muscle eq=band,mat ca=comfort,band >|Lever de jambe sur le côté avec élastique|Banded Side-Lying Leg Raise, Band Side-Lying Hip Abduction|
+1+Place a small band around both legs, just above the ankles.
+1+Placez un petit élastique autour des deux jambes, juste au-dessus des chevilles.
+@seated-band-hip-abduction|machine-hip-abduction|goals=strength,warmup,daily eq=band,chair ca=band|Écartement des genoux assis avec élastique|Banded Seated Hip Abduction, Seated Band Abduction, Chair Band Abduction|Abduction assise avec élastique
+1=Sit tall on a chair with a small band around your thighs, just above the knees, feet flat. | 4=Return slowly without letting the band go slack.
+1=Assis bien droit sur une chaise, un petit élastique autour des cuisses, juste au-dessus des genoux, pieds à plat. | 4=Revenez lentement sans laisser l'élastique se détendre.
+@leaning-machine-hip-abduction|machine-hip-abduction||Écartement des cuisses à la machine, buste penché|Forward-Lean Hip Abduction Machine, Leaning Forward Hip Abduction|Machine à abducteurs buste penché
+1=Sit on the front of the seat with your knees against the outside of the cushions. Lean your trunk forward with a flat back and hold on in front of you.
+1=Asseyez-vous à l'avant du siège, genoux contre l'extérieur des coussins. Penchez le buste vers l'avant, dos plat, et tenez-vous devant vous.
+@band-donkey-kick|quadruped-bent-knee-hip-extension|eq=band,mat ca=comfort,band >|Extension de hanche à quatre pattes avec élastique|Banded Donkey Kick, Resistance Band Donkey Kick|Donkey kick avec élastique
+1=Kneel on all fours with your hands under your shoulders and your knees under your hips. Loop a band under one knee and around the sole of the other foot. | 3=Push that sole towards the ceiling until the thigh is level with your trunk.
+1=À quatre pattes, mains sous les épaules, genoux sous les hanches. Passez un élastique sous un genou et autour de la plante de l'autre pied. | 3=Poussez cette plante de pied vers le plafond jusqu'à ce que la cuisse soit dans l'axe du buste.

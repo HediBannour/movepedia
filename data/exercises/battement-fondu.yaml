@@ -1,0 +1,59 @@
+id: mv-1354
+slug: battement-fondu
+name: {en: Fondu, fr: Battement fondu}
+aliases:
+  en: [Ballet Fondu]
+  fr: [Fondu]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, coordination, balance]
+practices: [dance]
+equipment: [support]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg beside a support, the other foot at your ankle.
+    - Bend both knees together, smoothly.
+    - Straighten both legs at the same time as the free leg opens in front of you.
+    - Keep your hips level and your knees over your feet. Change legs.
+  fr:
+    - Debout sur une jambe, près d'un appui, l'autre pied à la cheville.
+    - Pliez les deux genoux ensemble, en souplesse.
+    - Tendez les deux jambes en même temps, la jambe libre s'ouvre devant vous.
+    - Gardez le bassin à niveau et les genoux au-dessus des pieds. Changez de jambe.
+breathing: rhythm
+cautions: [balance, knee]
+mistakes:
+  - {id: knee-turns-in, form: knee}
+  - {id: hip-lifts-to-help, form: hitch}
+  - {id: knees-do-not-work-together, form: split}
+easier: []
+harder: []
+animation:
+  file: battement-fondu
+  seconds: 4.6
+  angles:
+    knee: [5, 95]
+    hip: [35, 50]
+    hip_side: [0, 35]
+    ankle: [5, 40]
+    elbow: [75, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

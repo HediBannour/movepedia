@@ -1,0 +1,61 @@
+id: mv-0574
+slug: suspension-assisted-single-leg-squat
+name: {en: Suspension-Assisted Single-Leg Squat, fr: Squat sur une jambe aux sangles}
+aliases:
+  en: [Suspension Strap Pistol Squat, Suspension Assisted Pistol Squat, Suspended Assisted Single-Leg Squat]
+  fr: [Pistol squat assisté]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold the handles in front of you with slightly bent arms. Stand on one leg and stretch the other one forward.
+    - Lower yourself slowly; use the straps only for balance.
+    - Keep your heel on the floor and your back flat.
+    - Push through the whole foot to stand up. Change sides.
+  fr:
+    - Tenez les poignées devant vous, bras légèrement pliés. Sur une jambe, tendez l'autre devant vous.
+    - Descendez lentement ; les sangles ne servent qu'à l'équilibre.
+    - Gardez le talon au sol et le dos plat.
+    - Poussez avec tout le pied pour vous relever. Changez de côté.
+breathing: lower
+cautions: [strap]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: hanging-on-the-straps, form: lean}
+  - {id: back-rounds, form: back}
+easier: [single-leg-step-down]
+harder: [assisted-pistol-squat]
+animation:
+  file: suspension-assisted-single-leg-squat
+  seconds: 3.4
+  angles:
+    knee: [5, 120]
+    hip: [-10, 95]
+    ankle: [15, 50]
+    shoulder: [15, 100]
+    elbow: [55, 90]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

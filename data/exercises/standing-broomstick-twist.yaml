@@ -1,0 +1,52 @@
+id: mv-1464
+slug: standing-broomstick-twist
+name: {en: Standing Broomstick Twist, fr: Rotation du buste avec un bâton}
+aliases:
+  en: [Broomstick Twist, Stick Twist, Standing Torso Twist with Stick]
+  fr: [Torsion du buste au bâton]
+pattern: rotation
+position: standing
+level: beginner
+goals: [mobility, warmup, posture]
+practices: []
+equipment: [dowel]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart and rest a light stick across your upper back.
+    - Hold it wide with both hands.
+    - Turn your chest to one side; your hips keep looking forward.
+    - Go to the other side at a calm, even speed.
+  fr:
+    - Debout, pieds à largeur de hanches, posez un bâton léger sur le haut du dos.
+    - Tenez-le largement, à deux mains.
+    - Tournez la poitrine d'un côté ; les hanches restent face à l'avant.
+    - Allez de l'autre côté, à une vitesse calme et régulière.
+breathing: rhythm
+cautions: [spine]
+mistakes:
+  - {id: hips-turn-as-well, form: hips}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: standing-broomstick-twist
+  seconds: 3
+  angles:
+    elbow: [65, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

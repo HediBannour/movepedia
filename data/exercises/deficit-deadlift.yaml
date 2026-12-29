@@ -1,0 +1,63 @@
+id: mv-0097
+slug: deficit-deadlift
+name: {en: Deficit Deadlift, fr: Soulevé de terre surélevé}
+aliases:
+  en: [Deadlift from a Deficit, Deficit Barbell Deadlift, Conventional Deficit Deadlift]
+  fr: []
+pattern: hinge
+position: standing
+level: advanced
+goals: [strength, muscle, daily]
+practices: []
+equipment: [barbell, step]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand on a low, firm step to make the path longer, feet hip-width apart, the middle of your feet under the bar.
+    - Bend your hips and knees and grip the bar with straight arms, back flat.
+    - Tighten your trunk and push the floor away; the bar stays close to your legs.
+    - Stand tall, then lower the bar the same way.
+  fr:
+    - Montez sur une marche basse et stable pour allonger le trajet, pieds à largeur de hanches, leur milieu sous la barre.
+    - Fléchissez hanches et genoux et saisissez la barre bras tendus, dos plat.
+    - Gainez-vous et poussez dans le sol ; la barre reste près des jambes.
+    - Tenez-vous droit, puis reposez la barre de la même façon.
+breathing: brace
+cautions: [heavy, back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-start-too-low, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [barbell-deadlift]
+harder: []
+animation:
+  file: deficit-deadlift
+  seconds: 4.2
+  angles:
+    knee: [10, 95]
+    hip: [5, 150]
+    ankle: [-5, 15]
+    shoulder: [20, 70]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

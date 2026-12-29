@@ -1,0 +1,55 @@
+id: mv-1119
+slug: cable-reverse-fly
+name: {en: Cable Reverse Fly, fr: Écarté inversé à la poulie}
+aliases:
+  en: [Cable Rear Delt Fly, Standing Reverse Cable Crossover]
+  fr: [Oiseau à la poulie]
+pattern: rear_delt
+position: standing
+level: beginner
+goals: [muscle, posture]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: side_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set two pulleys at shoulder height and hold the left one in your right hand and the right one in your left.
+    - Stand in the middle, arms crossed in front of you.
+    - Open your arms wide with soft elbows.
+    - Come back slowly.
+  fr:
+    - Réglez deux poulies à hauteur d'épaules et tenez celle de gauche de la main droite, et inversement.
+    - Au centre, bras croisés devant vous.
+    - Ouvrez largement les bras, coudes souples.
+    - Revenez lentement.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: torso-leans-back, form: lean}
+  - {id: hands-stop-too-early, form: half}
+  - {id: elbows-bend-into-a-row}
+easier: []
+harder: []
+animation:
+  file: cable-reverse-fly
+  seconds: 3.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

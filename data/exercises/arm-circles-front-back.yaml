@@ -1,0 +1,57 @@
+id: mv-0338
+slug: arm-circles-front-back
+name: {en: Arm Circles Front / Back, fr: Cercles de bras}
+aliases:
+  en: [Arm Circles, Arm Rotations, Forward and Backward Arm Circles]
+  fr: []
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, warmup]
+practices: []
+equipment: [none]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your arms out to the sides.
+    - Draw circles with straight arms, small at first, then larger.
+    - Keep your shoulders low.
+    - Change direction.
+  fr:
+    - Debout, bras écartés sur les côtés.
+    - Tracez des cercles bras tendus, petits puis plus grands.
+    - Gardez les épaules basses.
+    - Changez de sens.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: head-drops-forward, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: arm-circles-front-back
+  seconds: 2.6
+  angles:
+    shoulder: [75, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

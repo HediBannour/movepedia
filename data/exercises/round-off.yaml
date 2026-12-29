@@ -1,0 +1,64 @@
+id: mv-1419
+slug: round-off
+name: {en: Round-Off, fr: Rondade}
+aliases:
+  en: [Roundoff]
+  fr: [Rondade en gymnastique]
+pattern: balance
+position: standing
+level: advanced
+goals: [coordination, power]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Take a few quick steps, then a long step forward with your arms up beside your ears.
+    - Put your hands down one after the other, turned to the side, as in a cartwheel.
+    - Bring your legs together at the top and turn your hips.
+    - Push through your shoulders and land on both feet at once, facing the way you came.
+  fr:
+    - Prenez un peu d'élan, puis faites un grand pas avant, bras levés près des oreilles.
+    - Posez les mains l'une après l'autre, tournées sur le côté, comme pour une roue.
+    - Joignez les jambes en haut et tournez le bassin.
+    - Repoussez le sol avec les épaules et retombez sur les deux pieds en même temps, face au point de départ.
+breathing: sharp
+cautions: [acrobatic]
+mistakes:
+  - {id: feet-do-not-meet, form: apart}
+  - {id: elbows-bend, form: bent}
+  - {id: hips-stay-behind-the-hands, form: pike}
+easier: []
+harder: []
+animation:
+  file: round-off
+  seconds: 6
+  angles:
+    knee: [5, 140]
+    hip: [0, 140]
+    hip_side: [0, 45]
+    ankle: [-30, 50]
+    shoulder: [95, 170]
+    elbow: [5, 75]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1809
+slug: high-foot-leg-press
+name: {en: High-Foot Leg Press, fr: "Presse à cuisses, pieds hauts"}
+aliases:
+  en: [High-Stance Leg Press, High Foot Placement Leg Press]
+  fr: [Leg press pieds hauts]
+pattern: squat
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: quads, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your back and hips flat against the pads, feet shoulder-width apart, high on the platform.
+    - Release the safety and bend your knees slowly towards your chest.
+    - Stop before your lower back lifts off the pad.
+    - Push the platform away through your heels without locking your knees hard.
+  fr:
+    - Asseyez-vous, dos et bassin plaqués contre les coussins, pieds à largeur d'épaules, en haut du plateau.
+    - Libérez la sécurité et fléchissez lentement les genoux vers la poitrine.
+    - Arrêtez-vous avant que le bas du dos ne décolle.
+    - Repoussez le plateau avec les talons, sans verrouiller brutalement les genoux.
+breathing: lower
+cautions: [machine]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: only-half-of-the-way-down-knees, form: half}
+easier: []
+harder: []
+animation:
+  file: high-foot-leg-press
+  seconds: 3.8
+  angles:
+    knee: [30, 115]
+    hip: [105, 150]
+    hip_side: [10, 25]
+    ankle: [5, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

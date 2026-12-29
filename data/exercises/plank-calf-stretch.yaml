@@ -1,0 +1,57 @@
+id: mv-1630
+slug: plank-calf-stretch
+name: {en: Plank Calf Stretch, fr: Étirement du mollet en planche}
+aliases:
+  en: [Push-Up Position Calf Stretch, Crossed-Foot Calf Stretch, Downward Dog Single-Leg Calf Stretch]
+  fr: [Étirement du mollet mains au sol]
+pattern: stretch
+position: support
+level: beginner
+goals: [mobility, recovery]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: calves, role: primary}
+  - {id: core, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Start in a high plank and lift your hips a little.
+    - Rest one foot on the heel of the other.
+    - Push the lower heel towards the floor with your knee straight.
+    - Hold and breathe, then change legs.
+  fr:
+    - Partez en planche, bras tendus, et montez un peu les hanches.
+    - Posez un pied sur le talon de l'autre.
+    - Poussez le talon du dessous vers le sol, genou tendu.
+    - Tenez en respirant, puis changez de jambe.
+breathing: calm
+cautions: [wrist]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: knees-bend, form: knees}
+  - {id: heel-stays-high, form: half}
+easier: [standing-calf-stretch-at-a-wall]
+harder: []
+animation:
+  file: plank-calf-stretch
+  seconds: 5.6
+  angles:
+    knee: [5, 30]
+    hip: [25, 40]
+    ankle: [25, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

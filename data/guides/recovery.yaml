@@ -1,0 +1,25 @@
+slug: recovery
+title: { en: Recovery, fr: La récupération }
+short:
+  en: 'Soreness after a new effort is normal and goes away. Gentle movement and massage ease it a little. Stretching afterwards does not seem to change it.'
+  fr: 'Les courbatures après un effort nouveau sont normales et passent. Bouger doucement et se faire masser les soulage un peu. S''étirer après ne semble rien y changer.'
+parts:
+  - title: { en: What eases soreness, fr: Ce qui soulage les courbatures }
+    text:
+      - en: 'A review of 99 studies found less soreness with gentle movement, massage, compression garments and cold water. Massage came first.'
+        fr: 'Une revue de 99 études a trouvé moins de courbatures avec le mouvement doux, le massage, les vêtements de compression et l''eau froide. Le massage arrivait en tête.'
+        by: [{ ref: dupuy-2018, passage: 'Active recovery, massage, compression garments, immersion, contrast water therapy, and cryotherapy induced a small to large decrease [...] in the magnitude of DOMS, while there was no change for the other methods. Massage was found to be the most powerful technique for recovering from DOMS and fatigue.' }]
+      - en: 'These studies follow the feeling of soreness. Feeling better is not the same as getting stronger.'
+        fr: 'Ces études suivent la sensation de courbature. Se sentir mieux n''est pas la même chose que progresser.'
+  - title: { en: Stretching after training, fr: S'étirer après l'entraînement }
+    text:
+      - en: 'In 11 trials, stretching after exercise changed neither soreness at 24, 48 or 72 hours nor the return of strength. The trials were small and often weak: this may change.'
+        fr: 'Dans 11 essais, s''étirer après l''exercice ne changeait ni les courbatures à 24, 48 ou 72 heures, ni le retour de la force. Les essais étaient petits et souvent fragiles : cette conclusion peut évoluer.'
+        by: [{ ref: afonso-2021, passage: 'no effect of post-exercise stretching on 24, 48, or 72-h post-exercise DOMS was noted when compared to passive recovery' }, { ref: afonso-2021, passage: 'Data is scarce, heterogeneous, and confidence in cumulative evidence is very low.' }]
+      - { en: Stretch if you enjoy it or want to gain range. Do not count on it to be fresh the next day., fr: 'Étirez-vous si cela vous plaît ou pour gagner en amplitude. N''y comptez pas pour être frais le lendemain.' }
+practice:
+  - { en: 'Sore muscles can work again, lighter. Sharp pain, swelling or a joint that locks is something else: stop and see a professional.', fr: 'Un muscle courbaturé peut retravailler, plus léger. Une douleur vive, un gonflement ou une articulation qui se bloque, c''est autre chose : arrêtez et consultez.' }
+  - { en: 'Dark urine and very painful, swollen muscles after an extreme effort are an emergency.', fr: 'Des urines foncées avec des muscles très douloureux et gonflés après un effort extrême sont une urgence.' }
+  - { en: 'Sleep and food do most of the work. Nothing that you buy replaces them.', fr: 'Le sommeil et l''alimentation font l''essentiel. Rien de ce qui s''achète ne les remplace.' }
+exercises: [cycling-cooldown, running-cooldown, cat-camel]
+reviews: []

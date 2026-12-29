@@ -1,0 +1,58 @@
+id: mv-0969
+slug: kettlebell-lateral-lunge
+name: {en: Kettlebell Lateral Lunge, fr: Fente latérale au kettlebell}
+aliases:
+  en: [Goblet Lateral Lunge, Kettlebell Side Lunge]
+  fr: [Fente de côté au kettlebell]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, mobility]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a kettlebell against your chest.
+    - Step out to the side and sit back over that leg.
+    - Keep the other leg straight, foot flat.
+    - Push back to the middle and change sides.
+  fr:
+    - Tenez un kettlebell contre la poitrine.
+    - Faites un pas de côté et asseyez-vous vers l'arrière sur cette jambe.
+    - Gardez l'autre jambe tendue, pied à plat.
+    - Repoussez vers le centre et changez de côté.
+breathing: lower
+cautions: [knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: not-deep-enough, form: half}
+easier: []
+harder: []
+animation:
+  file: kettlebell-lateral-lunge
+  seconds: 5.6
+  angles:
+    knee: [5, 95]
+    hip: [0, 95]
+    hip_side: [0, 45]
+    ankle: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

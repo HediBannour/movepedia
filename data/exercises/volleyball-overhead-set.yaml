@@ -1,0 +1,61 @@
+id: mv-1413
+slug: volleyball-overhead-set
+name: {en: Volleyball Overhead Set, fr: Passe haute au volley}
+aliases:
+  en: [Volleyball Set, Volleyball Setting, Volleyball Overhead Pass]
+  fr: [Passe à dix doigts]
+pattern: vertical_push
+position: standing
+level: intermediate
+goals: [coordination]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: quads, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Get under the ball with bent knees, hands open above your forehead like a window.
+    - Take the ball on your fingertips, elbows slightly forward.
+    - Push with your legs, then straighten your arms and wrists together.
+    - Finish with long arms, hands pointing where the ball goes.
+  fr:
+    - Placez-vous sous le ballon, genoux pliés, mains ouvertes en fenêtre au-dessus du front.
+    - Prenez le ballon du bout des doigts, coudes légèrement vers l'avant.
+    - Poussez avec les jambes, puis tendez bras et poignets ensemble.
+    - Finissez bras allongés, mains dirigées vers l'endroit où va le ballon.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: legs-stay-too-straight, form: stiff}
+  - {id: ball-is-taken-too-low, form: low}
+  - {id: elbows-spread-apart, form: wide}
+easier: []
+harder: []
+animation:
+  file: volleyball-overhead-set
+  seconds: 2.6
+  angles:
+    knee: [20, 70]
+    hip: [20, 50]
+    ankle: [0, 45]
+    shoulder: [105, 140]
+    elbow: [25, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

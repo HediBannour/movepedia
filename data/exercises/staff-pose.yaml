@@ -1,0 +1,57 @@
+id: mv-1235
+slug: staff-pose
+name: {en: Staff Pose, fr: Posture du bâton}
+aliases:
+  en: [Dandasana, Seated Staff]
+  fr: [Dandasana]
+pattern: trunk_stability
+position: seated
+level: beginner
+goals: [posture, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: quads, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit with your legs straight in front of you, feet pulled up.
+    - Place your hands beside your hips.
+    - Grow tall through the top of your head.
+    - Sit on a folded blanket if your back rounds.
+  fr:
+    - Asseyez-vous, jambes tendues devant vous, pieds relevés.
+    - Posez les mains à côté des hanches.
+    - Grandissez-vous par le sommet de la tête.
+    - Asseyez-vous sur une couverture pliée si le dos s'arrondit.
+breathing: hold
+cautions: [back]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: knees-bend, form: knees}
+  - {id: shoulders-creep-up-to-the-ears}
+  - {id: knees-roll-forwards}
+  - {id: holding-the-breath}
+easier: []
+harder: [boat-pose]
+animation:
+  file: staff-pose
+  seconds: 6.4
+  angles:
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

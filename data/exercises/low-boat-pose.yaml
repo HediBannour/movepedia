@@ -1,0 +1,56 @@
+id: mv-1599
+slug: low-boat-pose
+name: {en: Low Boat Pose, fr: Posture du demi-bateau}
+aliases:
+  en: [Ardha Navasana, Half Boat, Low Boat]
+  fr: [Ardha Navasana]
+pattern: trunk_stability
+position: seated
+level: intermediate
+goals: [strength, endurance]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Start in Boat Pose, legs straight or slightly bent.
+    - Lower your trunk and your legs until your shoulder blades hover just above the floor.
+    - Press your lower back down and stretch your arms forward.
+    - Hold briefly and keep breathing, then come back up or rest.
+  fr:
+    - Partez de la posture du bateau, jambes tendues ou légèrement pliées.
+    - Descendez le buste et les jambes jusqu'à frôler le sol avec les omoplates.
+    - Plaquez le bas du dos et tendez les bras vers l'avant.
+    - Tenez brièvement en respirant, puis remontez ou reposez-vous.
+breathing: hold
+cautions: [lowback, hold]
+mistakes:
+  - {id: legs-drop, form: half}
+  - {id: head-drops-forward, form: neck}
+  - {id: lower-back-arches, form: arch}
+easier: [boat-pose]
+harder: []
+animation:
+  file: low-boat-pose
+  seconds: 6.4
+  angles:
+    hip: [45, 85]
+    elbow: [5, 20]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

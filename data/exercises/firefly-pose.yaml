@@ -1,0 +1,59 @@
+id: mv-1239
+slug: firefly-pose
+name: {en: Firefly Pose, fr: Posture de la luciole}
+aliases:
+  en: [Tittibhasana]
+  fr: [Tittibhasana]
+pattern: balance
+position: support
+level: advanced
+goals: [balance, strength, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Squat with your feet wide and pass your arms between your legs.
+    - Place your hands behind your heels and your thighs high on your arms.
+    - Sit back slightly to lift your feet.
+    - Straighten your legs as far as you can.
+  fr:
+    - Accroupissez-vous, pieds écartés, et passez les bras entre les jambes.
+    - Posez les mains derrière les talons et les cuisses haut sur les bras.
+    - Reculez légèrement le bassin pour décoller les pieds.
+    - Tendez les jambes autant que possible.
+breathing: hold
+cautions: [hard, wrist]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: head-drops-forward, form: neck}
+  - {id: shoulders-sink}
+  - {id: holding-the-breath}
+easier: [crow-pose]
+harder: []
+animation:
+  file: firefly-pose
+  seconds: 6.4
+  angles:
+    knee: [10, 70]
+    shoulder: [50, 70]
+    elbow: [5, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

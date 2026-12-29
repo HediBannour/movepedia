@@ -1,0 +1,54 @@
+id: mv-1804
+slug: single-leg-lying-leg-curl
+name: {en: Single-Leg Lying Leg Curl, fr: Flexion d'une jambe allongé}
+aliases:
+  en: [Unilateral Lying Leg Curl, One-Leg Lying Leg Curl, Single-Leg Prone Leg Curl]
+  fr: [Leg curl allongé une jambe]
+pattern: knee_flexion
+position: prone
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie face down with your knees just past the edge of the bench.
+    - Press your hips into the bench.
+    - Bend one knee and bring that heel towards your buttock while the other leg rests.
+    - Lower slowly until the leg is almost straight. Change legs after your set.
+  fr:
+    - Allongez-vous sur le ventre, genoux juste au bord du banc.
+    - Plaquez les hanches sur le banc.
+    - Pliez un genou et amenez ce talon vers la fesse pendant que l'autre jambe se repose.
+    - Redescendez lentement jusqu'à ce que la jambe soit presque tendue. Changez de jambe après la série.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: hips-lift-to-help, form: hips}
+  - {id: only-half-of-the-way-knees, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: single-leg-lying-leg-curl
+  seconds: 3.4
+  angles:
+    knee: [10, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

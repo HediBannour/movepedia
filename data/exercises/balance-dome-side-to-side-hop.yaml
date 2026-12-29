@@ -1,0 +1,60 @@
+id: mv-1436
+slug: balance-dome-side-to-side-hop
+name: {en: Balance Dome Side-to-Side Hop, fr: Sauts de côté par-dessus le demi-ballon}
+aliases:
+  en: [BOSU Side-to-Side Hop, BOSU Lateral Hop, Lateral Hops over a Balance Dome]
+  fr: [Sauts latéraux sur BOSU]
+pattern: jump
+position: standing
+level: intermediate
+goals: [conditioning, coordination, balance]
+practices: []
+equipment: [balance_pad]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
+  - {id: calves, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand beside the dome with one foot in the middle of it and the other on the floor.
+    - Push off and pass over the top, changing feet on the dome.
+    - Put the outside foot on the floor, knee bent, and go straight back the other way.
+    - Keep your chest up and your steps quick and quiet.
+  fr:
+    - Debout à côté du demi-ballon, un pied au milieu et l'autre au sol.
+    - Poussez et passez de l'autre côté en changeant de pied sur le dôme.
+    - Posez le pied extérieur au sol, genou plié, et repartez aussitôt dans l'autre sens.
+    - Gardez le buste droit, avec des appuis rapides et silencieux.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: back-rounds, form: back}
+  - {id: knees-cave-in, form: knees}
+easier: []
+harder: []
+animation:
+  file: balance-dome-side-to-side-hop
+  seconds: 2.4
+  angles:
+    knee: [5, 85]
+    hip: [15, 60]
+    ankle: [-5, 45]
+    shoulder: [25, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

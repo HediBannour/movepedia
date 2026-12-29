@@ -1,0 +1,54 @@
+id: mv-1825
+slug: clamshell
+name: {en: Clamshell, fr: Coquillage}
+aliases:
+  en: [Hip Clamshell, Side-Lying Clamshell, Clam Exercise]
+  fr: [Clamshell, Ouverture de hanche sur le côté]
+pattern: hip_abduction
+position: side
+level: beginner
+goals: [strength, warmup]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: glutes, role: primary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side with your hips and knees bent and your head on your arm.
+    - Keep your feet together and your hips stacked.
+    - Open the upper knee as far as you can without rolling back.
+    - Close slowly. Change sides.
+  fr:
+    - Allongez-vous sur le côté, hanches et genoux pliés, tête sur le bras.
+    - Gardez les pieds joints et le bassin bien empilé.
+    - Ouvrez le genou du dessus sans rouler en arrière.
+    - Refermez lentement. Changez de côté.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-roll-back, form: roll}
+  - {id: legs-open-only-halfway, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [banded-clamshell]
+animation:
+  file: clamshell
+  seconds: 3
+  angles:
+    hip: [25, 50]
+    hip_side: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

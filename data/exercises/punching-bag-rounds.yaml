@@ -1,0 +1,61 @@
+id: mv-1290
+slug: punching-bag-rounds
+name: {en: Punching Bag Rounds, fr: Rounds au sac de frappe}
+aliases:
+  en: [Heavy Bag Workout]
+  fr: [Travail au sac]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, coordination, power]
+practices: [martial_arts]
+equipment: [punching_bag]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: obliques, role: primary}
+  - {id: chest, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Wrap your hands and put on gloves.
+    - Stand one arm's length from the bag.
+    - Work in short combinations and move around it.
+    - Rest between rounds, and stop if your wrists hurt.
+  fr:
+    - Bandez vos mains et mettez des gants.
+    - Tenez-vous à une longueur de bras du sac.
+    - Enchaînez des combinaisons courtes en tournant autour.
+    - Reposez-vous entre les rounds, et arrêtez si les poignets font mal.
+breathing: rhythm
+cautions: [strike, cardio]
+mistakes:
+  - {id: guard-hand-drops, form: guard}
+  - {id: hips-do-not-turn, form: hips}
+  - {id: wrists-bend-back, form: wrists}
+easier: [shadow-boxing]
+harder: []
+animation:
+  file: punching-bag-rounds
+  seconds: 3.4
+  angles:
+    knee: [40, 60]
+    hip: [10, 40]
+    hip_side: [0, 35]
+    ankle: [0, 15]
+    shoulder: [50, 105]
+    elbow: [45, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

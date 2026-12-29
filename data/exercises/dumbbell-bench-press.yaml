@@ -1,0 +1,57 @@
+id: mv-0202
+slug: dumbbell-bench-press
+name: {en: Dumbbell Bench Press, fr: Développé couché avec haltères}
+aliases:
+  en: [DB Bench Press, Flat Dumbbell Bench Press, Flat DB Press, Dumbbell Flat Bench Press]
+  fr: [Développé haltères, Couché haltères]
+pattern: horizontal_push
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench with your feet flat and your shoulder blades pulled together. Hold a dumbbell in each hand above your shoulders, palms facing your feet.
+    - Bend your elbows and lower the weights slowly beside your chest.
+    - Keep your wrists straight above your elbows.
+    - Push the weights up until your arms are straight.
+  fr:
+    - Allongez-vous sur le banc, pieds à plat, omoplates serrées. Tenez un haltère dans chaque main au-dessus des épaules, paumes vers les pieds.
+    - Pliez les coudes et descendez lentement les charges de chaque côté de la poitrine.
+    - Gardez les poignets droits, au-dessus des coudes.
+    - Poussez les charges jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+  - {id: hips-come-off-the-bench, form: hips}
+easier: [floor-press, dumbbell-squeeze-press]
+harder: [barbell-bench-press, dumbbell-single-arm-chest-press, alternating-dumbbell-bench-press, stability-ball-dumbbell-bench-press]
+animation:
+  file: dumbbell-bench-press
+  seconds: 3.4
+  angles:
+    shoulder: [55, 90]
+    elbow: [25, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

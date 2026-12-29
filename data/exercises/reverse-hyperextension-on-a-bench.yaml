@@ -1,0 +1,54 @@
+id: mv-1795
+slug: reverse-hyperextension-on-a-bench
+name: {en: Reverse Hyperextension on a Bench, fr: Extension inversée des hanches sur banc plat}
+aliases:
+  en: [Flat-Bench Reverse Hyperextension, Bench Reverse Hyper]
+  fr: []
+pattern: hinge
+position: prone
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [bench]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie face down along a flat bench with your hips at the edge, and hold on to its sides.
+    - Start with your feet just above the floor, then lift both legs together with your buttocks.
+    - Stop when your legs are in line with your trunk.
+    - Lower slowly without swinging.
+  fr:
+    - Allongez-vous sur le ventre sur un banc plat, hanches au bord, et tenez les côtés du banc.
+    - Partez les pieds juste au-dessus du sol, puis levez les deux jambes ensemble avec les fessiers.
+    - Arrêtez-vous quand les jambes sont dans l'axe du buste.
+    - Redescendez lentement, sans élan.
+breathing: lift
+cautions: [lowback]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: legs-swing-to-help, form: swing}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [reverse-hyperextension]
+animation:
+  file: reverse-hyperextension-on-a-bench
+  seconds: 3.6
+  angles:
+    hip: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

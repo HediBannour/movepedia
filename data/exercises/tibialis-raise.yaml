@@ -1,0 +1,53 @@
+id: mv-0186
+slug: tibialis-raise
+name: {en: Tibialis Raise, fr: Relevé de l'avant du pied}
+aliases:
+  en: [Tib Raise, Shin Raise, Wall Tibialis Raise]
+  fr: [Tibial antérieur]
+pattern: ankle
+position: standing
+level: beginner
+goals: [strength, warmup]
+practices: []
+equipment: [wall]
+muscles:
+  - {id: tibialis, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lean your back against a wall with your feet a short step in front, legs straight.
+    - Pull your toes and the front of your feet up towards your shins.
+    - Hold for a moment.
+    - Lower slowly.
+  fr:
+    - Dos appuyé contre un mur, pieds un petit pas devant, jambes tendues.
+    - Relevez les orteils et l'avant des pieds vers les tibias.
+    - Marquez un temps.
+    - Redescendez lentement.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: toes-lift-only-half-of-the-way, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [seated-toe-raises]
+harder: [dumbbell-tibialis-raise]
+animation:
+  file: tibialis-raise
+  seconds: 2.6
+  angles:
+    ankle: [-20, 20]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1350
+slug: battement-degage
+name: {en: Dégagé, fr: Battement dégagé}
+aliases:
+  en: [Battement Glissé, Ballet Dégagé]
+  fr: [Dégagé, Battement glissé]
+pattern: balance
+position: standing
+level: beginner
+goals: [coordination, strength]
+practices: [dance]
+equipment: [support]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg beside a support, feet turned out.
+    - Brush the other foot along the floor until the toes point.
+    - Let them leave the floor by a few centimetres, knee straight.
+    - Close quickly and lightly. You can also work to the side and behind you. Change legs.
+  fr:
+    - Debout sur une jambe, près d'un appui, pieds ouverts.
+    - Brossez le sol avec l'autre pied jusqu'à pointer les orteils.
+    - Laissez-les décoller de quelques centimètres, genou tendu.
+    - Refermez vite et sans bruit. Travaillez aussi sur le côté et derrière. Changez de jambe.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: hips-turn-with-the-leg, form: hips}
+  - {id: knees-bend, form: knees}
+  - {id: torso-leans-back, form: back}
+easier: []
+harder: []
+animation:
+  file: battement-degage
+  seconds: 2
+  angles:
+    knee: [5, 25]
+    hip: [-5, 45]
+    ankle: [-55, 5]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

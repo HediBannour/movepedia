@@ -1,0 +1,64 @@
+id: mv-0539
+slug: wall-ball
+name: {en: Wall Ball, fr: Lancer de ballon contre un mur}
+aliases:
+  en: [Wall Ball Shot, Wall Ball Shots, WB Shot]
+  fr: [Wall ball]
+pattern: squat
+position: standing
+level: intermediate
+goals: [conditioning, power]
+practices: []
+equipment: [medicine_ball, wall]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand facing a wall and hold the ball at your chest.
+    - Squat down with your chest up.
+    - Stand up fast and throw the ball high against the wall.
+    - Catch it and go straight into the next squat.
+  fr:
+    - Face à un mur, ballon contre la poitrine.
+    - Descendez en squat, buste droit.
+    - Relevez-vous vite et lancez le ballon haut contre le mur.
+    - Rattrapez-le et enchaînez avec le squat suivant.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: squat-is-too-shallow, form: half}
+easier: []
+harder: []
+animation:
+  file: wall-ball
+  seconds: 2.8
+  angles:
+    knee: [5, 125]
+    hip: [-5, 95]
+    hip_side: [5, 25]
+    ankle: [-10, 45]
+    shoulder: [40, 110]
+    elbow: [65, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

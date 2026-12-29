@@ -1,0 +1,55 @@
+id: mv-1710
+slug: bulgarian-split-squat-hold
+name: {en: Bulgarian Split Squat Hold, fr: Squat bulgare tenu}
+aliases:
+  en: [Isometric Bulgarian Split Squat, Rear-Foot-Elevated Split Squat Hold]
+  fr: [Squat bulgare isométrique]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, endurance]
+practices: []
+equipment: [bench]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand a long step in front of a bench and rest the top of your back foot on it.
+    - Lower your hips straight down until your front thigh is about level.
+    - Keep the front heel down and the knee in line with your toes.
+    - Hold still with your trunk upright, then push through the front foot to stand up. Change sides.
+  fr:
+    - Placez-vous à un grand pas devant un banc et posez-y le dessus du pied arrière.
+    - Descendez les hanches à la verticale jusqu'à ce que la cuisse avant soit à peu près horizontale.
+    - Gardez le talon avant au sol et le genou dans l'axe des orteils.
+    - Tenez sans bouger, buste droit, puis poussez sur le pied avant pour remonter. Changez de côté.
+breathing: hold
+cautions: [hold]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: not-deep-enough, form: high}
+easier: []
+harder: []
+animation:
+  file: bulgarian-split-squat-hold
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

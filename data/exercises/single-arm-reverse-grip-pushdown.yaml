@@ -1,0 +1,53 @@
+id: mv-1943
+slug: single-arm-reverse-grip-pushdown
+name: {en: Single-Arm Reverse-Grip Pushdown, fr: "Extension d'un bras à la poulie, prise inversée"}
+aliases:
+  en: [Single-Arm Underhand Pushdown, One-Arm Reverse-Grip Pushdown]
+  fr: []
+pattern: elbow_extension
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand facing the high pulley and hold a single handle with your palm up, elbow close to your side.
+    - Keep your upper arm still.
+    - Push the handle down until your arm is straight.
+    - Let it rise slowly to chest height. Change arms after your set.
+  fr:
+    - Debout face à la poulie haute, tenez une seule poignée, paume vers le haut, coude près du corps.
+    - Gardez le haut du bras immobile.
+    - Poussez la poignée vers le bas jusqu'à tendre le bras.
+    - Laissez-la remonter lentement à hauteur de poitrine. Changez de bras après la série.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: elbow-drifts-forward, form: drift}
+  - {id: leaning-on-the-weight, form: lean}
+  - {id: arm-does-not-straighten, form: half}
+easier: []
+harder: []
+animation:
+  file: single-arm-reverse-grip-pushdown
+  seconds: 3
+  angles:
+    elbow: [10, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

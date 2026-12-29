@@ -1,0 +1,147 @@
+# Breathing advice and cautions, shared by the exercises.
+breathing:
+  lower:
+    en: Breathe in as you go down, breathe out as you come up.
+    fr: Inspirez en descendant, expirez en remontant.
+  lift:
+    en: Breathe out during the effort, breathe in as you return.
+    fr: Expirez pendant l'effort, inspirez au retour.
+  brace:
+    en: Breathe in and tighten your belly before you lift, then breathe out near the top.
+    fr: Inspirez et contractez le ventre avant de soulever, puis expirez vers le haut.
+  hold:
+    en: Keep breathing calmly; never hold your breath.
+    fr: Continuez à respirer calmement, sans jamais bloquer.
+  calm:
+    en: Breathe slowly and relax a little more each time you breathe out.
+    fr: Respirez lentement et relâchez un peu plus à chaque expiration.
+  sharp:
+    en: Breathe out sharply during the fast part.
+    fr: Expirez vivement pendant la phase rapide.
+  rhythm:
+    en: Breathe freely, with a steady rhythm.
+    fr: Respirez librement, à un rythme régulier.
+  swim:
+    en: Breathe out in the water and breathe in when your mouth is out.
+    fr: Expirez dans l'eau et inspirez quand la bouche est dehors.
+cautions:
+  squat:
+    en: Go only as low as you can with your heels down and a straight back.
+    fr: Descendez seulement tant que les talons restent au sol et le dos droit.
+  heavy:
+    en: Learn the movement without weight first; use safety bars or a spotter when it gets heavy.
+    fr: Apprenez d'abord le geste sans charge ; utilisez des barres de sécurité ou un pareur quand c'est lourd.
+  back:
+    en: Stop if your back rounds or if you feel pain.
+    fr: Arrêtez si le dos s'arrondit ou si vous ressentez une douleur.
+  overhead:
+    en: Check that there is free space above you, and stay within a comfortable shoulder range.
+    fr: Vérifiez l'espace libre au-dessus de vous et restez dans une amplitude d'épaule confortable.
+  balance:
+    en: Keep a wall or a stable support within reach.
+    fr: Gardez un mur ou un appui stable à portée de main.
+  hold:
+    en: Stop as soon as you can no longer keep the position.
+    fr: Arrêtez dès que vous ne tenez plus la position.
+  machine:
+    en: Adjust the machine and its safety stops before you start.
+    fr: Réglez la machine et ses butées de sécurité avant de commencer.
+  knee:
+    en: If your knees hurt, make the movement smaller or stop.
+    fr: Si les genoux font mal, réduisez le mouvement ou arrêtez.
+  hard:
+    en: "This is a demanding exercise: master the easier versions first."
+    fr: "Exercice exigeant : maîtrisez d'abord les versions plus faciles."
+  band:
+    en: Check the band for cracks and fix it firmly; keep it away from your eyes.
+    fr: Vérifiez l'état de l'élastique et sa fixation ; gardez-le loin des yeux.
+  bench:
+    en: Use a stable bench, and a spotter or safety bars for heavy sets.
+    fr: Utilisez un banc stable, et un pareur ou des barres de sécurité quand c'est lourd.
+  elbow:
+    en: Go lighter or easier if your elbows are sensitive.
+    fr: Prenez plus léger ou plus facile si vos coudes sont sensibles.
+  shoulder:
+    en: Stay within a range that does not pinch your shoulder.
+    fr: Restez dans une amplitude qui ne pince pas l'épaule.
+  wrist:
+    en: Warm up your wrists first. If they hurt, use handles or stop.
+    fr: Échauffez d'abord les poignets. S'ils font mal, prenez des poignées ou arrêtez.
+  head:
+    en: Keep the path of the weight away from your head.
+    fr: Gardez la charge à distance de la tête.
+  anchor:
+    en: Check that the attachment is firm before you put your weight on it.
+    fr: Vérifiez la solidité du point d'attache avant d'y mettre votre poids.
+  hang:
+    en: Check that what you hang from is firm, and step down instead of dropping.
+    fr: Vérifiez la solidité de ce qui vous porte et descendez sans vous laisser tomber.
+  neck:
+    en: Do not pull on your neck.
+    fr: Ne tirez pas sur la nuque.
+  neckcare:
+    en: Move slowly and gently; stop if you feel dizzy, numb or in pain.
+    fr: Bougez lentement et en douceur ; arrêtez en cas de vertige, d'engourdissement ou de douleur.
+  technique:
+    en: "This is a technical lift: learn it with an empty bar or a light weight and, if possible, a coach."
+    fr: "Geste technique : apprenez-le barre vide ou avec une charge légère et, si possible, avec un entraîneur."
+  impact:
+    en: Land softly on a surface that does not slip, and build up little by little.
+    fr: Posez les pieds en douceur, sur un sol qui ne glisse pas, et progressez peu à peu.
+  strap:
+    en: Check the anchor and the straps before each session.
+    fr: Vérifiez le point d'attache et les sangles avant chaque séance.
+  water:
+    en: Never swim alone; stay where you can stand if you are learning.
+    fr: Ne nagez jamais seul ; restez où vous avez pied si vous débutez.
+  cardio:
+    en: Start easily and increase little by little; stop if you feel chest pain, dizziness or unusual breathlessness.
+    fr: Commencez doucement et augmentez peu à peu ; arrêtez en cas de douleur à la poitrine, de vertige ou d'essoufflement inhabituel.
+  comfort:
+    en: Stop if you feel a sharp or unusual pain.
+    fr: Arrêtez en cas de douleur vive ou inhabituelle.
+  massage:
+    en: Stay on the soft part of the muscle; never roll on the spine, a joint or a sore, swollen place.
+    fr: Restez sur la partie molle du muscle ; ne roulez jamais sur la colonne, une articulation ou une zone douloureuse ou gonflée.
+  strike:
+    en: Strike the air or a soft target slowly at first; protect your hands and feet before you hit a bag.
+    fr: Frappez d'abord lentement, dans le vide ou sur une cible souple ; protégez vos mains et vos pieds avant de taper dans un sac.
+  breath:
+    en: Never force; go back to normal breathing if you feel dizzy, and never practise in water or at the wheel.
+    fr: Ne forcez jamais ; reprenez une respiration normale en cas de vertige, et ne pratiquez jamais dans l'eau ou au volant.
+  space:
+    en: Clear the space around you and check that the ground does not slip.
+    fr: Dégagez l'espace autour de vous et vérifiez que le sol ne glisse pas.
+  gesture:
+    en: Learn the movement slowly before you add speed; stop if a joint or your back hurts.
+    fr: Apprenez le geste lentement avant d'accélérer ; arrêtez si une articulation ou le dos fait mal.
+  acrobatic:
+    en: Learn this figure with a coach who supports you, on soft mats.
+    fr: Apprenez cette figure avec un entraîneur qui vous aide, sur des tapis souples.
+  ball:
+    en: Place the ball on a floor that does not slip, and check that it is firm and undamaged.
+    fr: Posez le ballon sur un sol qui ne glisse pas ; vérifiez qu'il est bien gonflé et en bon état.
+  headstand:
+    en: Learn it near a wall, keep the weight off your neck, and come down if your neck or head hurts.
+    fr: Apprenez près d'un mur, ne chargez pas la nuque et redescendez si la nuque ou la tête fait mal.
+  spine:
+    en: Stay within a range that feels easy for your back, and stop if it hurts.
+    fr: Restez dans une amplitude confortable pour le dos et arrêtez s'il fait mal.
+  lowback:
+    en: Stop if your lower back arches or hurts.
+    fr: Arrêtez si le bas du dos se cambre ou fait mal.
+  neckload:
+    en: Keep your weight on your shoulders, never on your neck; stop if your neck hurts.
+    fr: Gardez le poids sur les épaules, jamais sur la nuque ; arrêtez si la nuque fait mal.
+  headfloor:
+    en: Lower slowly so that your head never hits the floor; a mat helps.
+    fr: Descendez lentement pour que la tête ne heurte jamais le sol ; un tapis aide.
+  fall:
+    en: Learn it from a low position, on a mat, with your chin tucked so that your head never hits the floor.
+    fr: Apprenez-la depuis une position basse, sur un tapis, menton rentré pour que la tête ne touche jamais le sol.
+  helmet:
+    en: Keep your helmet on, and learn away from traffic and crowds.
+    fr: Gardez votre casque et apprenez à l'écart de la circulation et de la foule.
+  boat:
+    en: Keep your life jacket on and never go out alone.
+    fr: Gardez votre gilet de sauvetage et ne sortez jamais seul.

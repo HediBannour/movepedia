@@ -1,0 +1,57 @@
+id: mv-1271
+slug: tendu
+name: {en: Tendu, fr: Battement tendu}
+aliases:
+  en: [Battement Tendu]
+  fr: [Tendu]
+pattern: balance
+position: standing
+level: beginner
+goals: [coordination, balance]
+practices: [dance]
+equipment: [support]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand on one leg with your feet turned out.
+    - Slide the other foot along the floor until only the toes touch.
+    - Keep both knees straight and your hips still.
+    - Slide it back to close your feet. Change legs after your set.
+  fr:
+    - Debout sur une jambe, pieds ouverts.
+    - Glissez l'autre pied au sol jusqu'à ce que seuls les orteils touchent.
+    - Gardez les genoux tendus et le bassin immobile.
+    - Ramenez-le en glissant pour refermer. Changez de jambe après la série.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: hips-turn-with-the-leg, form: hips}
+  - {id: knees-bend, form: knees}
+  - {id: rushing-the-reps, form: tempo}
+easier: [releve]
+harder: [arabesque, grand-battement]
+animation:
+  file: tendu
+  seconds: 3.2
+  angles:
+    knee: [5, 25]
+    hip: [-5, 30]
+    ankle: [-55, 5]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

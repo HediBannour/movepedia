@@ -1,0 +1,53 @@
+id: mv-1598
+slug: half-lotus-pose
+name: {en: Half Lotus Pose, fr: Posture du demi-lotus}
+aliases:
+  en: [Ardha Padmasana, Half Lotus]
+  fr: [Ardha Padmasana]
+pattern: stretch
+position: seated
+level: intermediate
+goals: [mobility, recovery]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit cross-legged first, with your hips already warm.
+    - Place one foot high on the opposite thigh, turning from the hip.
+    - Leave the other foot on the floor under the opposite leg.
+    - Sit tall and breathe. Come out at once if a knee hurts, and change legs next time.
+  fr:
+    - Asseyez-vous d'abord en tailleur, hanches déjà échauffées.
+    - Placez un pied haut sur la cuisse opposée, en tournant depuis la hanche.
+    - Laissez l'autre pied au sol, sous la jambe opposée.
+    - Tenez-vous droit et respirez. Sortez tout de suite de la posture si un genou fait mal, et changez de jambe la fois suivante.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: head-pushes-forward, form: neck}
+easier: []
+harder: [lotus-pose]
+animation:
+  file: half-lotus-pose
+  seconds: 6.4
+  angles:
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

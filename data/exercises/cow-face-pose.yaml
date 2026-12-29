@@ -1,0 +1,59 @@
+id: mv-1251
+slug: cow-face-pose
+name: {en: Cow Face Pose, fr: Posture de la tête de vache}
+aliases:
+  en: [Gomukhasana]
+  fr: [Gomukhasana]
+pattern: stretch
+position: seated
+level: intermediate
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: triceps, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit and stack one knee over the other, feet beside your hips.
+    - Raise one arm and bend it behind your head.
+    - Bring the other hand up behind your back.
+    - Hold a strap between your hands if they do not meet. Change sides.
+  fr:
+    - Asseyez-vous et empilez un genou sur l'autre, pieds près des hanches.
+    - Levez un bras et pliez-le derrière la tête.
+    - Remontez l'autre main dans le dos.
+    - Tenez une sangle entre les mains si elles ne se touchent pas. Changez de côté.
+breathing: calm
+cautions: [shoulder, knee]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: top-elbow-drops, form: flare}
+  - {id: forcing-until-it-hurts}
+  - {id: head-pushes-forward}
+easier: []
+harder: []
+animation:
+  file: cow-face-pose
+  seconds: 6.4
+  angles:
+    shoulder: [40, 85]
+    elbow: [70, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

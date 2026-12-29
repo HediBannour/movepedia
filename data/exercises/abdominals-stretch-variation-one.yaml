@@ -1,0 +1,55 @@
+id: mv-0616
+slug: abdominals-stretch-variation-one
+name: {en: Straight-Arm Abdominal Stretch, fr: "Étirement du ventre, bras tendus"}
+aliases:
+  en: [Cobra Stretch, Prone Abdominal Stretch]
+  fr: [Cobra]
+pattern: mobility
+position: prone
+level: beginner
+goals: [mobility, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your stomach with your hands beside your shoulders.
+    - Press gently and lift your chest, up to straight arms if it is comfortable; your hips stay down.
+    - Keep your shoulders away from your ears.
+    - Stay as long as it is comfortable and lower slowly.
+  fr:
+    - Allongez-vous sur le ventre, mains à côté des épaules.
+    - Appuyez doucement et relevez la poitrine, jusqu'à tendre les bras si c'est confortable ; le bassin reste au sol.
+    - Gardez les épaules loin des oreilles.
+    - Restez tant que c'est confortable et redescendez lentement.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: shoulders-sink-to-the-ears, form: shrug}
+  - {id: head-is-thrown-back, form: neck}
+easier: [prone-press-up-spinal-extension]
+harder: []
+animation:
+  file: abdominals-stretch-variation-one
+  seconds: 6
+  angles:
+    elbow: [35, 90]
+    spine: [25, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

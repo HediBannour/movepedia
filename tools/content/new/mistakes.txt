@@ -1,0 +1,584 @@
+# New mistakes: + id | region | English | French | correction | correction in French
++hips-rotate | hips | Hips rotate | Bassin qui tourne | Spread your feet wider and move more slowly. | Écartez davantage les pieds et bougez plus lentement.
++dropping-down | hips | Dropping onto the seat | Se laisser tomber sur l'assise | Lower yourself slowly until you touch the seat. | Descendez lentement jusqu'à toucher l'assise.
++dropping-onto-the-box | hips | Dropping onto the box | Se laisser tomber sur la caisse | Lower yourself slowly; use a higher box if you cannot. | Descendez lentement ; prenez une caisse plus haute si vous n'y arrivez pas.
++only-the-hips-move | hips | Only the hips move | Seules les hanches bougent | Bend your elbows; your hips only follow. | Pliez les coudes ; les hanches ne font que suivre.
++knees-roll-forwards | knees | Knees roll forwards | Genoux qui roulent vers l'avant | Keep your kneecaps pointing up and go less far. | Gardez les rotules vers le haut et allez moins loin.
++knee-swings-forward | knees | Knee swings forward | Genou qui part vers l'avant | Keep your thigh still and bend only your knee. | Gardez la cuisse immobile et ne pliez que le genou.
++knee-drifts-out | knees | Knee drifts out to the side | Genou qui part sur le côté | Bring your knees side by side. | Gardez les genoux côte à côte.
++knees-spread-apart | knees | Knees spread apart | Genoux qui s'écartent | Keep your knees in line with your hips. | Gardez les genoux dans l'axe des hanches.
++hips-stay-behind | hips | Hips stay behind | Hanches qui restent en arrière | Let your hips move forward together with your arms. | Laissez les hanches avancer en même temps que les bras.
++hips-stay-off-the-heels | hips | Hips stay off the heels | Fesses loin des talons | Open your knees wider or put a cushion under your hips. | Écartez davantage les genoux ou glissez un coussin sous les fesses.
++hips-leave-the-knees | hips | Hips move away from above the knees | Hanches qui quittent l'aplomb des genoux | Keep your hips above your knees. | Gardez les hanches au-dessus des genoux.
++bending-from-the-hips | hips | Bending from the hips | Se pencher à partir des hanches | Keep your pelvis still and round only your back. | Gardez le bassin immobile et n'arrondissez que le dos.
++hips-come-off-the-seat | hips | Hips lift on one side | Fesse qui se décolle | Keep both hips down and go a little less far. | Gardez les deux fesses posées et allez un peu moins loin.
++neck-folds-back | neck | Neck folds back | Nuque cassée en arrière | Keep your neck long and lift your chest instead. | Gardez la nuque longue et montez plutôt la poitrine.
++neck-stays-tense | neck | Neck stays tense | Nuque qui reste crispée | Let your head hang and relax your neck. | Laissez pendre la tête et relâchez la nuque.
++head-falls-back | neck | Head falls back | Tête qui part en arrière | Keep your chin tucked and never roll onto your neck. | Gardez le menton rentré et ne roulez jamais sur la nuque.
++back-loses-its-length | back | Back rounds | Dos qui s'arrondit | Lengthen your back first and go a little less far; bend your knees if you need to. | Allongez d'abord le dos et allez un peu moins loin ; pliez les genoux si besoin.
++using-momentum | back | Using momentum | Prendre de l'élan | Go slower, and bend your knees a little if you get stuck. | Allez plus lentement et pliez un peu les genoux si vous bloquez.
++hips-stay-too-low | hips | Hips stay too low | Hanches trop basses | Push the floor away and lift your hips higher. | Repoussez le sol et montez davantage les hanches.
++arms-sink | shoulders | Arms sink | Bras qui descendent | Keep your hands at shoulder height. | Gardez les mains à hauteur d'épaules.
++elbows-bend | elbows | Elbows bend | Coudes qui plient | Keep your arms straight; choose an easier version if you cannot. | Gardez les bras tendus ; prenez une version plus facile si vous n'y arrivez pas.
++torso-turns-as-well | torso | Torso turns as well | Buste qui tourne aussi | Keep your chest facing forward and move only the arm or the head. | Gardez la poitrine vers l'avant et ne bougez que le bras ou la tête.
++body-twists-open | torso | Body twists open | Corps qui se tord | Spread your feet wider and keep your shoulders level. | Écartez davantage les pieds et gardez les épaules à l'horizontale.
++shoulder-lifts-off-the-floor | shoulders | Shoulder lifts off the floor | Épaule qui se décolle du sol | Go less far, or bend your knees. | Allez moins loin, ou pliez les genoux.
++shoulders-rest-on-the-floor | shoulders | Shoulders stay on the floor | Épaules qui restent au sol | Round your upper back until your shoulder blades leave the mat. | Arrondissez le haut du dos jusqu'à décoller les omoplates.
++legs-swing-to-help | hips | Legs swing to help | Jambes qui se balancent pour aider | Keep your legs still and make the movement smaller. | Gardez les jambes immobiles et réduisez le mouvement.
++shape-is-lost | hips | Body folds at the hips | Corps qui se plie aux hanches | Keep the same shape and make the rocks smaller. | Gardez la même forme et réduisez le balancement.
++torso-leans-back | torso | Torso leans back | Buste qui part en arrière | Stay tall; use less height or less weight. | Restez bien droit ; montez moins haut ou allégez.
++hips-move-away-from-the-wall | hips | Hips move away from the wall | Hanches qui s'éloignent du mur | Bring your hands closer and squeeze your buttocks. | Rapprochez les mains et serrez les fessiers.
++swinging-from-the-hips | hips | Swinging from the hips | Balancement qui part des hanches | Start the swing from your shoulders, legs straight. | Lancez le balancement avec les épaules, jambes tendues.
++torso-follows-the-push | torso | Torso falls forward with each push | Buste qui tombe à chaque poussée | Keep your back long and let your arms do the work. | Gardez le dos long et laissez travailler les bras.
++only-the-head-turns | neck | Only the head turns | Seule la tête tourne | Turn your chest first; your head follows. | Tournez d'abord la poitrine ; la tête suit.
++head-tilts-as-it-turns | neck | Head tilts as it turns | Tête qui s'incline en tournant | Keep your chin level and turn less far. | Gardez le menton à l'horizontale et tournez moins loin.
++whole-torso-leans | torso | Whole torso leans | Tout le buste s'incline | Keep both hips heavy and move only your head. | Gardez les deux fesses lourdes et ne bougez que la tête.
++feet-roll-onto-their-edges | feet | Feet roll onto their edges | Pieds qui basculent sur le bord | Keep both soles flat and open your knees less. | Gardez les deux plantes à plat et ouvrez moins les genoux.
++leaning-on-the-hands | torso | Leaning on the hands | S'appuyer sur les mains | Touch the support with your fingertips only. | N'effleurez l'appui que du bout des doigts.
++back-foot-turns-out | feet | Back foot turns out | Pied arrière qui s'ouvre | Point your back toes straight at the wall. | Dirigez les orteils arrière droit vers le mur.
++shoulders-swing-instead | torso | Shoulders swing instead of the hips | Épaules qui bougent à la place du bassin | Keep your head still and move only your hips. | Gardez la tête immobile et ne bougez que le bassin.
++shoulders-sink | shoulders | Shoulders sink | Épaules qui s'affaissent | Push the floor away and bring your shoulders towards your ears. | Repoussez le sol et rapprochez les épaules des oreilles.
+# Which correction goes with a label of the animations: label -> id, or label -> id : movements
+Back rounds -> back-rounds : wheelchair-propulsion landmine-rotation skater-squat pistol-squat-to-a-box kneeling-squat kneeling-to-standing
+Back rounds -> back-loses-its-length
+Body swings to help -> using-momentum : pilates-roll-up pilates-neck-pull pilates-teaser
+Body swings to help -> body-swings : hanging-oblique-knee-raise
+Body folds at the hips -> shape-is-lost
+Body twists open -> body-twists-open
+Arms go too low -> arms-sink
+Arms stop too low -> arms-stop-too-early
+Dropping onto the seat -> dropping-down
+Elbow drops -> elbows-drop
+Elbows leave the sides -> elbow-leaves-the-side
+Guard hand drops -> hands-drop-from-the-face
+Head drops below the arms -> head-drops-forward
+Head hangs back -> neck-folds-back
+Head is thrown back -> head-falls-back : pilates-rolling-like-a-ball pilates-seal pilates-open-leg-rocker
+Head is thrown back -> neck-folds-back : standing-back-extension wheelchair-chest-opener upward-facing-dog
+Head pokes forward -> head-pushes-forward
+Head pushes forward -> neck-stays-tense
+Hips are too high -> hips-stay-off-the-heels : childs-pose
+Hips bend -> bending-from-the-hips : pilates-spine-stretch-forward seated-upper-back-stretch
+Hips do not open fully -> hips-stop-too-low
+Hips lift to help -> hips-come-off-the-seat
+Hips sit back to pull -> hips-leave-the-knees
+Hips stick up -> hips-are-too-high
+Hips stop too low -> hips-stop-too-low : pilates-jackknife
+Hips stop too low -> hips-stay-too-low
+Knee bends -> knees-bend
+Knee does not straighten fully -> knees-do-not-straighten
+Knees bend too much -> knees-bend
+Knees open during the roll -> knees-spread-apart
+Knees point outwards -> knees-spread-apart : bow-pose bridge
+Knees stop halfway -> only-half-of-the-way-hips
+Leg stops halfway -> only-half-of-the-way-hips : side-lying-leg-raise
+Legs swing to help -> legs-kick-to-help : archer-pull-up
+Legs swing to help -> legs-swing-to-help
+Not far enough -> arms-do-not-straighten : wheelchair-band-chest-press
+Not far enough -> elbows-stop-too-early : wheelchair-band-row wheelchair-band-pulldown
+Not far enough -> only-half-of-the-way-shoulders : wheelchair-band-pull-apart
+Not high enough -> arms-do-not-straighten : wheelchair-push-up
+Not high enough -> arms-stop-short : wheelchair-dumbbell-overhead-press
+Not high enough -> toes-lift-only-half-of-the-way : seated-toe-raises
+Not high enough -> heels-rise-only-half-of-the-way
+Not low enough -> only-half-of-the-way-down-elbows
+Not open enough -> only-the-arms-move
+Only the elbows turn -> only-the-arms-move
+Shoulders rest on the floor -> shoulders-rest-on-the-floor
+Shoulders stay low -> shoulders-rest-on-the-floor
+Too small a movement -> back-moves-only-a-little
+Torso falls forward -> chest-falls-forward
+Torso leans back -> torso-leans-back
+Torso swings back -> torso-leans-back
+Torso sways from side to side -> body-tips-to-one-side
+Torso turns with the arm -> torso-turns-as-well
+Torso turns with the head -> torso-turns-as-well
+# For the movements known by their text only.
++rolling-too-fast | torso | Rolling too fast | Rouler trop vite | Move slowly and stop a few breaths where it feels tight. | Avancez lentement et arrêtez-vous quelques respirations là où ça tire.
++rolling-over-a-joint | torso | Rolling over a joint or the spine | Rouler sur une articulation ou la colonne | Stay on the soft part of the muscle. | Restez sur la partie molle du muscle.
++pressing-too-hard | torso | Pressing until it hurts | Appuyer jusqu'à avoir mal | Take some weight on your hands or on the other leg. | Reprenez une partie du poids sur les mains ou sur l'autre jambe.
++bouncing | torso | Bouncing in the stretch | Donner des à-coups dans l'étirement | Hold still and let the muscle relax. | Restez immobile et laissez le muscle se relâcher.
++holding-the-breath | torso | Holding the breath | Bloquer la respiration | Keep breathing quietly from start to finish. | Continuez à respirer calmement du début à la fin.
++looking-at-the-feet | neck | Looking at the feet | Regarder ses pieds | Lift your eyes and slow down until the steps are familiar. | Levez les yeux et ralentissez jusqu'à connaître les pas.
++steps-are-too-long | feet | Steps are too long | Pas trop longs | Take shorter, quicker steps under your hips. | Faites des pas plus courts et plus rapides, sous les hanches.
++load-drifts-away | arms | The weight drifts away from the body | La charge s'éloigne du corps | Keep the weight close to you all the way. | Gardez la charge près de vous tout du long.
++grip-gives-up-first | wrists | The grip opens too early | La prise lâche trop tôt | Choose a lighter weight, or make shorter sets. | Prenez moins lourd ou faites des séries plus courtes.
++throwing-with-the-arms-only | arms | Throwing with the arms only | Lancer seulement avec les bras | Start the throw from your legs and your hips. | Faites partir le lancer des jambes et des hanches.
++hips-do-not-turn | hips | Hips do not turn | Bassin qui ne tourne pas | Turn your hips and your back foot together with the strike. | Tournez le bassin et le pied arrière en même temps que le coup.
++arm-stays-out | arms | The arm stays out after the strike | Bras qui reste tendu après le coup | Bring your hand back to your face as fast as it left. | Ramenez la main au visage aussi vite qu'elle est partie.
++feet-cross | feet | Feet cross | Pieds qui se croisent | Move the foot on the side you are going to first. | Bougez d'abord le pied du côté où vous allez.
++rushing-the-steps | feet | Rushing before the steps are known | Accélérer avant de connaître les pas | Walk through it first, then speed up. | Faites-le d'abord en marchant, puis accélérez.
++knee-turns-in | knees | Knee does not follow the foot | Genou qui ne suit pas le pied | Turn out from your hip, less far, and keep your knee above your toes. | Ouvrez depuis la hanche, moins loin, et gardez le genou au-dessus des orteils.
++body-tilts-with-the-weight | torso | The body leans with the weight | Corps qui penche avec la charge | Stand tall with level shoulders, or take a lighter weight. | Tenez-vous droit, épaules à la même hauteur, ou prenez moins lourd.
++swinging-the-weight-with-the-arms | arms | Lifting with the arms | Tirer avec les bras | Let your legs and hips start the weight; your arms only guide it. | Laissez les jambes et les hanches lancer la charge ; les bras ne font que guider.
++weight-crashes-on-the-forearm | wrists | The weight bangs on the forearm | La charge cogne l'avant-bras | Turn your hand around the handle early, close to your body. | Tournez tôt la main autour de la poignée, près du corps.
++body-sinks-in-the-water | hips | The body sinks | Corps qui s'enfonce | Lie long near the surface and keep your legs moving. | Allongez-vous près de la surface et gardez les jambes en mouvement.
++chest-lifts-with-the-breath | chest | Only the chest moves | Seule la poitrine bouge | Let your belly rise first, without forcing. | Laissez d'abord le ventre se gonfler, sans forcer.
++forcing-the-breath | chest | Forcing the breath | Forcer la respiration | Take smaller, quieter breaths; go back to normal breathing if you feel dizzy. | Faites des respirations plus petites et silencieuses ; reprenez une respiration normale en cas de vertige.
+# --- Second wave (sets mv_g to mv_z). A later line wins over an earlier one.
++knees-stay-locked | knees | Knees stay locked | Genoux verrouillés | Keep your knees soft, never locked. | Gardez les genoux souples, jamais verrouillés.
++only-the-arm-works | torso | Only the arm works | Seul le bras travaille | Start from your legs and hips, and let your arm follow. | Partez des jambes et des hanches, et laissez le bras suivre.
++arms-pull-too-early | elbows | Arms pull too early | Bras qui tirent trop tôt | Keep your arms long until your legs and hips are straight. | Gardez les bras longs jusqu'à ce que les jambes et les hanches soient tendues.
++standing-too-tall | hips | Standing too tall | Position trop haute | Bend your knees and sit lower. | Pliez les genoux et descendez davantage le bassin.
++landing-on-the-whole-foot | feet | Landing on the whole foot | Tout le pied tape le sol | Stay on the balls of your feet and touch the floor lightly. | Restez sur l'avant des pieds et touchez le sol légèrement.
++head-lifts-on-the-back | neck | Head is lifted | Tête relevée | Rest your head in the water, ears under, and look straight up. | Posez la tête dans l'eau, oreilles immergées, et regardez vers le haut.
++leaning-back | back | Leaning back | Buste en arrière | Stand tall, ribs above your hips. | Tenez-vous droit, côtes au-dessus du bassin.
++torso-leans-forward | torso | Torso leans forward | Buste penché en avant | Stand tall and look straight ahead. | Redressez-vous et regardez droit devant.
++torso-leans-too-far-forward | torso | Torso leans too far forward | Buste trop penché en avant | Lean a little from your ankles, not from your waist. | Penchez-vous un peu depuis les chevilles, pas depuis la taille.
++guard-hand-drops | wrists | Other hand drops | L'autre main descend | Keep your free hand beside your cheek. | Gardez la main libre contre la joue.
++kicking-from-the-knees | knees | Kicking from the knees | Battre depuis les genoux | Kick from your hips with long, loose legs. | Battez depuis les hanches, jambes longues et souples.
++hips-rise-first | hips | Hips rise first | Hanches qui montent en premier | Push the floor away and raise your chest and hips together. | Repoussez le sol et montez la poitrine et les hanches ensemble.
++body-falls-forward | torso | Body falls forward | Corps qui tombe en avant | Keep your weight between your two feet. | Gardez le poids entre les deux pieds.
++hip-lifts-to-help | hips | Hip lifts to help | Hanche qui monte pour aider | Keep both hips level and lift your leg less high. | Gardez les deux hanches à la même hauteur et levez la jambe moins haut.
++body-falls-back | back | Body falls back | Corps qui part en arrière | Stay tall on your standing leg and kick less high. | Restez grand sur la jambe d'appui et frappez moins haut.
++standing-foot-does-not-turn | feet | Standing foot does not turn | Pied d'appui qui ne tourne pas | Turn on the ball of your standing foot, heel towards the target. | Pivotez sur l'avant du pied d'appui, talon vers la cible.
++hips-stay-stiff | hips | Hips stay stiff | Hanches raides | Let one knee bend and the hip drops on its own. | Laissez un genou se plier : la hanche suit d'elle-même.
++arms-hang-still | shoulders | Arms hang still | Bras immobiles | Bend your elbows and swing your arms with your legs. | Pliez les coudes et balancez les bras avec les jambes.
++hips-lift-off-the-seat | hips | Hips lift off the seat | Fesses qui décollent du siège | Stay seated, back tall, and use less resistance. | Restez assis, dos droit, et prenez moins de résistance.
++hips-turn-as-well | hips | Hips turn as well | Bassin qui tourne aussi | Keep your hips still and turn only your chest. | Gardez le bassin immobile et ne tournez que la poitrine.
++back-rounds-or-sags | back | Back rounds or sags | Dos rond ou creusé | Keep your belly firm and your back long in every pose. | Gardez le ventre ferme et le dos long dans chaque posture.
++hips-turn-with-the-leg | hips | Hips turn with the leg | Bassin qui tourne avec la jambe | Keep your hips square to the front and move only your leg. | Gardez le bassin de face et ne bougez que la jambe.
++hips-drop-as-if-sitting | hips | Hips drop as if sitting | Bassin qui s'enfonce, comme assis | Push your hips and belly up towards the surface. | Poussez les hanches et le ventre vers la surface.
++leg-lifts-only-a-little | hips | Leg barely lifts | Jambe à peine levée | Go a little further, slowly, without moving your hips. | Allez un peu plus loin, lentement, sans bouger le bassin.
++chest-leaves-the-pad | torso | Chest leaves the pad | Poitrine qui décolle du dossier | Press your chest into the pad and use less weight. | Gardez la poitrine contre le dossier et prenez moins lourd.
++body-leans-to-the-side | torso | Body leans to the side | Corps qui penche sur le côté | Keep your shoulders level, above your hips. | Gardez les épaules à la même hauteur, au-dessus du bassin.
++raised-leg-drops | hips | Raised leg drops | Jambe levée qui descend | Lift from your hip and reach through your heel. | Levez depuis la hanche et étirez-vous jusqu'au talon.
++legs-fall-over-the-head | hips | Legs fall behind the head | Jambes qui passent derrière la tête | Keep your ribs in and your legs above your hips; practise near a wall. | Rentrez les côtes et gardez les jambes au-dessus du bassin ; entraînez-vous près d'un mur.
++feet-on-one-line | feet | Feet on one line | Pieds sur une même ligne | Leave the width of your hips between your feet. | Laissez la largeur du bassin entre les pieds.
++face-is-not-covered | wrists | Face is not covered | Visage non protégé | Keep one arm in front of your face. | Gardez un bras devant le visage.
++heels-do-not-come-down | feet | Heels do not come down | Talons qui ne se posent pas | Roll through your foot and put your heels down after each jump. | Déroulez le pied et posez les talons après chaque saut.
++toes-hang-down | feet | Toes hang down | Pointe du pied qui pend | Pull your toes up towards your shin. | Ramenez les orteils vers le tibia.
++torso-comes-up-too-early | torso | Torso comes up too early | Buste qui se redresse trop tôt | Stay leaning forward and push the floor back for the first steps. | Restez penché en avant et poussez le sol vers l'arrière pendant les premiers pas.
++torso-too-upright | torso | Torso too upright | Buste trop droit | Lean forward more, with a long back. | Penchez-vous davantage, le dos long.
++pushing-off-the-lower-foot | feet | Pushing off the lower foot | Pousser avec le pied du bas | Put your weight on the foot on the step and let the other one follow. | Mettez votre poids sur le pied de la marche et laissez l'autre suivre.
++hands-stop-too-early | shoulders | Hands stop too early | Mains qui s'arrêtent trop tôt | Open your arms until they are in line with your shoulders. | Ouvrez les bras jusqu'à la ligne des épaules.
++trunk-stays-on-the-floor | torso | Trunk stays on the floor | Buste qui reste au sol | Lift your shoulder blades at the same time as your legs. | Décollez les omoplates en même temps que les jambes.
++lower-back-lifts-off-the-bench | back | Lower back lifts off the bench | Bas du dos qui décolle du banc | Press your lower back down and lower your legs less far. | Appuyez le bas du dos et descendez moins les jambes.
++hips-push-out-to-the-side | hips | Hips push out to the side | Bassin qui part sur le côté | Keep your hips still and bend only at the waist. | Gardez le bassin immobile et ne pliez que la taille.
++hip-lifts-off-the-floor | hips | Hip lifts off the floor | Hanche qui décolle du sol | Press your hip into the floor and pull your foot less. | Appuyez la hanche au sol et tirez moins le pied.
++lying-leg-bends | knees | Lying leg bends | Jambe au sol qui se plie | Press the back of the lying thigh into the floor. | Appuyez l'arrière de la cuisse au sol.
++hips-lift-off-the-floor | hips | Hips lift off the floor | Bassin qui décolle du sol | Keep your hips heavy on the floor and make the movement smaller. | Gardez le bassin lourd au sol et faites un mouvement plus petit.
++eyes-go-to-the-floor | neck | Eyes go to the floor | Regard vers le sol | Keep looking straight ahead. | Continuez à regarder devant vous.
++feet-come-together | feet | Feet come together | Pieds qui se rejoignent | Move one foot, then the other, and keep the same distance between them. | Bougez un pied puis l'autre, en gardant le même écart.
++leg-stays-low | hips | Leg stays low | Jambe trop basse | Swing your leg from the hip, a little higher each time. | Lancez la jambe depuis la hanche, un peu plus haut à chaque fois.
++too-much-weight-on-the-front-foot | hips | Too much weight on the front foot | Trop de poids sur le pied avant | Sit on your back leg; your front foot only touches the floor. | Asseyez-vous sur la jambe arrière ; le pied avant ne fait que toucher le sol.
++standing-heel-lifts | feet | Heel of the standing leg lifts | Talon d'appui qui décolle | Press your standing heel down and lift the other leg less high. | Appuyez le talon d'appui au sol et levez l'autre jambe moins haut.
++knee-drops-forward | knees | Knee drops forward | Genou qui tombe vers l'avant | Open your thigh from the hip and point your knee to the side. | Ouvrez la cuisse depuis la hanche et dirigez le genou sur le côté.
++shoulders-move-with-the-hips | shoulders | Shoulders move with the hips | Épaules qui suivent les hanches | Keep your chest still and let only your hips move. | Gardez la poitrine immobile et ne bougez que les hanches.
++hips-turn-sideways | hips | Hips turn sideways | Bassin qui se tourne | Keep facing forward and let your legs go to the side. | Restez de face et laissez les jambes aller sur le côté.
++feet-land-side-by-side | feet | Feet land side by side | Pieds posés côte à côte | Put your heel just in front of your other toes, near a wall. | Posez le talon juste devant les orteils de l'autre pied, près d'un mur.
++landing-with-a-thud | feet | Landing with a thud | Réception bruyante | Put more weight on your hands and land softly on your toes. | Mettez plus de poids sur les mains et posez les pieds en douceur.
++pushing-straight-back | feet | Pushing straight back | Pousser droit vers l'arrière | Push out to the side with the whole blade or all the wheels. | Poussez sur le côté avec toute la lame ou toutes les roues.
++hips-stay-behind-the-hands | hips | Hips stay behind the hands | Bassin qui ne passe pas au-dessus des mains | Kick up harder and bring your hips above your hands. | Lancez la jambe plus fort et amenez le bassin au-dessus des mains.
++body-does-not-roll | torso | Body stays flat, no roll | Corps qui reste à plat | Roll your body a little to each side as the arm reaches. | Faites rouler un peu le corps de chaque côté quand le bras s'allonge.
++body-rolls-onto-the-front | torso | Body rolls onto the front | Corps qui bascule sur le ventre | Keep your top hip above the lower one. | Gardez la hanche du dessus à l'aplomb de l'autre.
++legs-open-too-little | hips | Legs open too little | Jambes trop peu ouvertes | Take one leg well forward and the other well back. | Envoyez une jambe loin devant et l'autre loin derrière.
++elbow-drops-below-the-shoulder | elbows | Elbow drops below the shoulder | Coude sous l'épaule | Keep your elbow at shoulder height as your arm comes forward. | Gardez le coude à hauteur d'épaule quand le bras passe devant.
++step-is-too-short | feet | Step is too short | Pas trop court | Take a long step towards the target. | Faites un grand pas vers la cible.
++pulling-with-bent-arms | elbows | Pulling with bent arms | Tirer avec les bras pliés | Keep your arms straight and lift with your legs. | Gardez les bras tendus et soulevez avec les jambes.
++whole-leg-turns | knees | Whole leg turns | Toute la jambe tourne | Keep your knee still and move only your foot. | Gardez le genou immobile et ne bougez que le pied.
++only-the-chest-turns | hips | Only the chest turns | Seule la poitrine tourne | Turn your hips and your chest together around the standing leg. | Tournez ensemble le bassin et la poitrine autour de la jambe d'appui.
++trunk-drops | back | Trunk drops | Buste qui descend | Shorten the hold and keep your body in one line. | Tenez moins longtemps et gardez le corps en ligne.
++hips-move-back | hips | Hips move back | Bassin qui recule | Keep your hips above your feet. | Gardez le bassin au-dessus des pieds.
++hardly-any-pressure | knees | Hardly any pressure | Pression trop faible | Squeeze slowly and firmly, and hold for a few seconds. | Serrez lentement et fermement, et tenez quelques secondes.
++bar-tips | wrists | Bar tips forward | Barre qui bascule | Hold the middle of the bar and keep your wrist straight. | Tenez le milieu de la barre et gardez le poignet droit.
++elbow-leaves-the-knee | elbows | Elbow leaves the knee | Coude qui quitte le genou | Keep your elbow resting on your knee and turn only your forearm. | Gardez le coude posé sur le genou et ne tournez que l'avant-bras.
++upper-arms-leave-the-pad | elbows | Upper arms leave the pad | Bras qui décollent du pupitre | Keep the back of your arms on the pad and use less weight. | Gardez l'arrière des bras sur le pupitre et prenez moins lourd.
++upper-arms-move | elbows | Upper arms move | Bras qui bougent | Keep your upper arms pointing at the ceiling and move only your forearms. | Gardez les bras dirigés vers le plafond et ne bougez que les avant-bras.
++shoulders-leave-the-floor | shoulders | Shoulders leave the floor | Épaules qui décollent du sol | Keep your shoulders on the floor; go less far or use less weight. | Gardez les épaules au sol ; allez moins loin ou prenez moins lourd.
++body-turns | torso | Body turns | Corps qui tourne | Squeeze your belly and legs to stay facing forward. | Serrez le ventre et les jambes pour rester de face.
++knees-bend-in-the-swing | knees | Knees bend and kick | Genoux qui se plient dans l'élan | Keep your legs long and start the swing from your shoulders. | Gardez les jambes longues et lancez l'élan avec les épaules.
++legs-do-the-work | hips | Legs do the work | Jambes qui font le travail | Rest your legs lightly and pull with your arms. | Posez les jambes légèrement et tirez avec les bras.
++climbing-with-the-arms-only | knees | Climbing with the arms only | Grimper seulement avec les bras | Clamp the rope between your feet and push with your legs. | Pincez la corde entre les pieds et poussez avec les jambes.
++swinging-the-arms | arms | Swinging the arms | Élan avec les bras | Keep your arms beside your ears and lift with your belly. | Gardez les bras près des oreilles et montez avec le ventre.
++knees-close-to-help | knees | Knees close to help | Genoux qui se referment | Let your knees stay open and lift with your belly. | Laissez les genoux ouverts et montez avec le ventre.
++arm-falls-forward | arms | Arm leaves the vertical | Bras qui quitte la verticale | Keep your arm straight up and the weight above your shoulder. | Gardez le bras à la verticale, la charge au-dessus de l'épaule.
++turning-too-far | torso | Turning too far | Tourner trop loin | Turn slowly, only as far as your chest goes without forcing. | Tournez lentement, jusqu'où la poitrine va sans forcer.
++arms-pull-instead | arms | Arms pull instead | Bras qui tirent à la place du ventre | Keep your hands still beside your head and curl your trunk. | Gardez les mains fixes près de la tête et enroulez le buste.
++legs-barely-go-to-the-side | hips | Legs barely go to the side | Jambes qui vont à peine sur le côté | Lower your legs a little further each time, under control. | Descendez les jambes un peu plus à chaque fois, en contrôlant.
++hands-cross-too-high | wrists | Hands cross too high | Mains croisées trop haut | Cross your arms at hip height, hands well past your sides. | Croisez les bras à hauteur des hanches, mains bien au-delà du corps.
++feet-lift-off-the-floor | feet | Feet lift off the floor | Pieds qui décollent du sol | Keep your feet on the floor and make the movement smaller. | Gardez les pieds au sol et faites un mouvement plus petit.
++knees-lift-off-the-floor | knees | Knees lift off the floor | Genoux qui décollent du sol | Lean back less far, or put cushions under your back. | Penchez-vous moins en arrière, ou glissez des coussins sous le dos.
++top-elbow-drops | elbows | Top elbow drops to the side | Coude du haut qui s'écarte | Point your top elbow to the ceiling; hold a strap if your hands do not meet. | Dirigez le coude du haut vers le plafond ; tenez une sangle si les mains ne se rejoignent pas.
++hips-roll-to-the-side | hips | Hips roll to the side | Bassin qui bascule sur le côté | Keep both buttocks heavy on the floor and curve less. | Gardez les deux fesses lourdes au sol et courbez-vous moins.
++knee-opens-as-the-foot-lowers | knees | Knee opens as the foot lowers | Genou qui s'ouvre quand le pied descend | Keep your knee bent at a right angle and move from your hip. | Gardez le genou plié à angle droit et bougez depuis la hanche.
++back-lifts-in-one-block | back | Back lifts in one block | Dos qui monte d'un bloc | Tuck your pelvis, then peel your back off the mat bit by bit. | Basculez le bassin, puis décollez le dos petit à petit.
++hips-leave-the-wall | hips | Hips leave the wall | Bassin qui quitte le mur | Keep your hips against the wall and bend your knees a little. | Gardez le bassin contre le mur et pliez un peu les genoux.
++chest-stays-low | torso | Chest stays low | Poitrine trop basse | Lift your chest by pushing your feet into your hands. | Montez la poitrine en poussant les pieds dans les mains.
++hands-stay-too-high | wrists | Hands stay too high | Mains trop hautes | Lower your hands towards your belly, palms still touching. | Descendez les mains vers le ventre, paumes toujours jointes.
++hips-stay-back | hips | Hips stay back | Bassin qui reste en arrière | Squeeze your buttock and bring your hips forward. | Serrez la fesse et amenez le bassin vers l'avant.
++crossed-knee-closes | knees | Crossed knee closes | Genou croisé qui se referme | Push the crossed knee gently away from you. | Poussez doucement le genou croisé loin de vous.
++arms-leave-the-wall | shoulders | Arms leave the wall | Bras qui quittent le mur | Go only as high as your arms stay against the wall. | Ne montez que tant que les bras restent contre le mur.
++forearm-is-forced-down | shoulders | Forearm is forced to the floor | Avant-bras forcé vers le sol | Press lightly and stop at the first gentle pull. | Appuyez légèrement et arrêtez-vous à la première tension douce.
++head-rolls-backwards | neck | Head rolls backwards | Tête qui roule en arrière | Draw only the front half of the circle, from shoulder to shoulder. | Ne dessinez que la moitié avant du cercle, d'une épaule à l'autre.
++circles-are-too-small | wrists | Circles are too small | Cercles trop petits | Draw the largest circle that stays comfortable. | Dessinez le plus grand cercle qui reste confortable.
++hand-pulls-on-the-head | neck | Hand pulls hard on the head | Main qui tire fort sur la tête | Let only the weight of your hand rest on your head. | Ne laissez peser que le poids de la main sur la tête.
++palms-come-off-the-floor | wrists | Palms come off the floor | Paumes qui décollent du sol | Move back less far and keep your whole palm down. | Reculez moins et gardez toute la paume au sol.
++heel-stays-high | feet | Heel stays high | Talon qui reste haut | Push your heel gently towards the floor, knee straight. | Poussez doucement le talon vers le sol, genou tendu.
++elbow-swings-out | elbows | Elbow swings out | Coude qui s'écarte | Send your fist straight, elbow under it. | Envoyez le poing tout droit, le coude dessous.
++bending-at-the-waist-only | back | Bending at the waist only | Se pencher seulement à la taille | Bend your knees and keep your back straight. | Pliez les genoux et gardez le dos droit.
++elbow-snaps-straight | elbows | Elbow snaps straight | Coude qui claque en bout de course | Stop just before your arm is fully straight. | Arrêtez-vous juste avant que le bras soit tendu.
++knee-does-not-lift-first | knees | Knee does not lift first | Genou qui ne monte pas d'abord | Lift your knee first, then extend your leg. | Montez d'abord le genou, puis tendez la jambe.
++toes-point-up | feet | Toes point up | Orteils vers le haut | Turn your foot flat and push with the heel. | Tournez le pied à l'horizontale et poussez avec le talon.
++standing-leg-stays-bent | knees | Standing leg stays bent | Jambe d'appui qui reste pliée | Rise on the ball of your standing foot and push your hips forward. | Montez sur l'avant du pied d'appui et poussez le bassin vers l'avant.
++block-stays-too-low | arms | Forearm stays in front of the face | Avant-bras qui reste devant le visage | Finish with your forearm above your forehead. | Terminez avec l'avant-bras au-dessus du front.
++back-leg-stays-bent | knees | Back leg stays bent | Jambe arrière pliée | Push your back heel down and straighten your back leg. | Appuyez le talon arrière et tendez la jambe arrière.
++feet-too-close-together | feet | Feet too close together | Pieds trop rapprochés | Spread your feet wider than your hips. | Écartez les pieds plus que la largeur du bassin.
++knees-hit-the-floor | knees | Knees hit the floor | Genoux qui tapent le sol | Land on your feet with your knees off the floor. | Arrivez sur les pieds, genoux décollés du sol.
++weight-goes-onto-the-neck | neck | Weight goes onto the neck | Poids sur le cou | Keep the weight on your shoulders, never on your head or neck. | Gardez le poids sur les épaules, jamais sur la tête ni le cou.
++hips-do-not-slide-away | hips | Hips do not slide away | Bassin qui ne recule pas | Push with your foot and send your hips far behind you. | Poussez avec le pied et envoyez le bassin loin derrière.
++staying-flat-on-the-back | torso | Staying flat on the back | Rester à plat sur le dos | Turn onto your side before you move your hips. | Tournez-vous sur le côté avant de bouger le bassin.
++reaching-back-with-the-hands | wrists | Reaching back with the hands | Mains qui cherchent le sol derrière | Keep your arms in front, then slap the floor beside you. | Gardez les bras devant, puis frappez le sol à côté de vous.
++arm-lands-behind-the-shoulder | shoulders | Arm lands behind the shoulder | Bras posé derrière l'épaule | Slap the floor beside your hip, palm down. | Frappez le sol près de la hanche, paume vers le bas.
++heels-drop-hard-on-locked-knees | knees | Heels drop hard on locked knees | Talons qui tombent, genoux verrouillés | Keep your knees soft and let your heels down gently. | Gardez les genoux souples et posez les talons en douceur.
++knees-do-not-work-together | knees | The two knees do not work together | Les deux genoux ne vont pas ensemble | Bend and straighten both legs at the same time. | Pliez et tendez les deux jambes en même temps.
++whole-leg-swings | hips | Whole leg swings | Toute la jambe balance | Keep your thigh still and extend from the knee. | Gardez la cuisse immobile et tendez depuis le genou.
++knee-points-to-the-floor | knees | Knee points to the floor | Genou qui pointe vers le sol | Lift your knee to the height of your foot. | Montez le genou à la hauteur du pied.
++hips-slide-forward | hips | Hips slide forward | Bassin qui part en avant | Keep your hips above your feet and bend from your upper back. | Gardez le bassin au-dessus des pieds et courbez le haut du dos.
++feet-do-not-cross-again | feet | Feet do not cross again | Pieds qui ne se recroisent pas | Open your legs just enough to change feet, and close in fifth. | Ouvrez juste assez les jambes pour changer de pied, et refermez en cinquième.
++heel-stays-low | feet | Heel stays low | Talon trop bas | Rise higher on the ball of your foot. | Montez davantage sur l'avant du pied.
++heel-hangs-off-the-step | feet | Heel hangs off the step | Talon dans le vide | Put your whole foot on the step. | Posez tout le pied sur la marche.
++back-moves-in-one-piece | back | Back moves in one piece | Dos raide, d'un bloc | Start from your chest and let the wave travel down to your hips. | Partez de la poitrine et laissez la vague descendre jusqu'aux hanches.
++sliding-foot-leaves-the-floor | feet | Sliding foot leaves the floor | Pied qui décolle au lieu de glisser | Keep the sliding foot flat and light on the floor. | Gardez le pied qui glisse à plat et léger au sol.
++no-lean-into-the-turn | torso | No lean into the turn | Pas d'inclinaison dans le virage | Lean your whole body slightly towards the inside of the turn. | Penchez légèrement tout le corps vers l'intérieur du virage.
++knee-bent-at-landing | knees | Knee is bent when the foot lands | Genou plié à la pose du pied | Land on your heel with a straight knee, with a shorter step. | Posez le talon genou tendu, avec un pas plus court.
++both-feet-leave-the-ground | feet | Both feet leave the ground | Les deux pieds quittent le sol | Slow down until one foot always touches the ground. | Ralentissez jusqu'à garder toujours un pied au sol.
++heels-sink | feet | Heels sink | Talons qui redescendent | Stay high on the balls of your feet; walk less far if needed. | Restez haut sur l'avant des pieds ; marchez moins loin si besoin.
++steps-get-shorter | feet | Steps get shorter and wider | Pas plus courts et plus larges | Slow down and keep your usual step; stay near a wall. | Ralentissez et gardez votre pas habituel ; restez près d'un mur.
++foot-does-not-clear-the-bar | feet | Foot does not clear the bar | Pied trop bas au-dessus de l'obstacle | Lift your knee higher before you step over. | Montez davantage le genou avant d'enjamber.
++leg-swings-round-the-side | hips | Leg swings round the side | Jambe qui passe par le côté | Lift your knee straight in front of you. | Montez le genou droit devant vous.
++running-parts-are-too-fast | torso | Running parts are too fast | Parties courues trop rapides | Run at a pace at which you can still talk. | Courez à une allure où vous pouvez encore parler.
++arms-stay-bent-and-still | elbows | Arms stay bent and still | Bras pliés et immobiles | Swing your arms long from the shoulder and push on the pole behind you. | Balancez les bras longs depuis l'épaule et poussez sur le bâton derrière vous.
++hips-rock-from-side-to-side | hips | Hips rock from side to side | Bassin qui balance d'un côté à l'autre | Take smaller steps and keep your hips level. | Faites de plus petits pas et gardez le bassin stable.
++hands-cross | shoulders | Hands cross | Mains qui se croisent | Move the hand on the side you are going to first. | Bougez d'abord la main du côté où vous allez.
++legs-do-not-push | hips | Legs do not push | Jambes qui ne poussent pas | Push with the inside of your knee and foot as you pull. | Poussez avec l'intérieur du genou et du pied pendant que vous tirez.
++legs-help | knees | Knees bend and push | Genoux qui se plient et poussent | Let your legs drag behind you, long and relaxed. | Laissez les jambes traîner derrière vous, longues et relâchées.
++weight-on-the-heels | torso | Weight on the heels | Poids sur les talons | Press your shins against the front of your boots, hands in front. | Appuyez les tibias contre l'avant des chaussures, les mains devant.
++whole-body-leans-into-the-turn | torso | Whole body leans into the turn | Tout le corps penche dans le virage | Tilt your legs and keep your chest above the outside ski. | Inclinez les jambes et gardez la poitrine au-dessus du ski extérieur.
++circles-are-too-big | hips | Circles are too big | Cercles trop grands | Make small, quick movements forward and back. | Faites de petits mouvements rapides d'avant en arrière.
++bouncing-too-high | feet | Bouncing too high | Rebonds trop hauts | Press down into the mat instead of jumping up. | Appuyez dans la toile au lieu de sauter.
++legs-come-apart | hips | Legs come apart and swing | Jambes qui s'écartent et balancent | Squeeze your legs together and point your toes. | Serrez les jambes et tendez les pointes de pied.
++arms-apart | shoulders | Arms apart | Bras écartés | Put one hand on the other and squeeze your ears between your arms. | Posez une main sur l'autre et serrez les oreilles entre les bras.
++knees-open-too-wide | knees | Knees open wider than the feet | Genoux plus écartés que les pieds | Keep your knees inside the line of your feet. | Gardez les genoux à l'intérieur de la ligne des pieds.
++feet-stay-pointed | feet | Feet stay pointed | Pieds tendus | Bend your ankles and turn your toes out before you push. | Pliez les chevilles et tournez les orteils vers l'extérieur avant de pousser.
++arms-press-instead-of-sweeping | elbows | Arms press instead of sweeping | Bras qui appuient au lieu de balayer | Sweep your hands in and out, palms slightly tilted. | Balayez avec les mains vers l'intérieur puis l'extérieur, paumes un peu inclinées.
++paddling-with-the-hands | shoulders | Paddling with cupped hands | Pagayer avec les mains | Close your hands loosely and move your arms as in running. | Fermez les mains sans serrer et bougez les bras comme en courant.
++walking-on-tiptoe | feet | Walking on tiptoe | Marcher sur la pointe des pieds | Put your heel down first, then the whole foot. | Posez d'abord le talon, puis tout le pied.
++body-rises-before-contact | hips | Body rises before contact | Corps qui se redresse avant l'impact | Keep the same height until the ball is gone. | Gardez la même hauteur jusqu'au départ de la balle.
++hips-slide-sideways | hips | Hips slide sideways | Bassin qui glisse sur le côté | Turn your hips on the spot, as if you stood in a barrel. | Tournez le bassin sur place, comme dans un tonneau.
++back-shoulder-drops | shoulders | Back shoulder drops | Épaule arrière qui tombe | Keep your shoulders level and turn around your spine. | Gardez les épaules à la même hauteur et tournez autour de la colonne.
++weight-stays-on-the-back-foot | hips | Weight stays on the back foot | Poids qui reste sur le pied arrière | Push from your back foot and finish on your front leg. | Poussez avec le pied arrière et terminez sur la jambe avant.
++contact-is-too-late | wrists | Contact is too late | Frappe trop tardive | Meet the ball in front of you. | Frappez la balle devant vous.
++contact-is-too-low | elbows | Contact is too low | Frappe trop basse | Reach up and strike with a long arm, in front of you. | Allongez le bras et frappez haut, devant vous.
++arm-drops-below-the-shoulder | shoulders | Arm drops below the shoulder | Bras sous la hauteur d'épaule | Keep your arm long, at shoulder height. | Gardez le bras long, à hauteur d'épaule.
++elbow-drops-and-throws | elbows | Elbow drops and throws | Coude qui tombe : le poids est lancé | Keep your elbow behind the shot and push it from your neck. | Gardez le coude derrière le poids et poussez-le depuis le cou.
++arm-bends-in-the-swing | elbows | Arm bends in the swing | Bras qui se plie dans l'élan | Let your arm swing like a pendulum, straight and relaxed. | Laissez le bras balancer comme un pendule, tendu et relâché.
++elbow-points-out | elbows | Elbow points out | Coude vers l'extérieur | Keep your elbow under the ball, pointing at the hoop. | Gardez le coude sous le ballon, dirigé vers le panier.
++ball-is-shot-from-the-chest | wrists | Ball is shot from the chest | Ballon lancé depuis la poitrine | Bring the ball above your forehead before you release it. | Amenez le ballon au-dessus du front avant de le lâcher.
++slapping-the-ball | elbows | Slapping the ball with a flat arm | Taper le ballon, bras raide | Push the ball with your fingers and let your wrist follow. | Poussez le ballon avec les doigts et laissez le poignet suivre.
++arms-swing-above-the-shoulders | shoulders | Arms swing above the shoulders | Bras qui montent au-dessus des épaules | Lift with your legs and stop your arms at shoulder height. | Poussez avec les jambes et arrêtez les bras à hauteur d'épaule.
++ball-is-taken-too-low | wrists | Ball is taken at the chest | Ballon pris à la poitrine | Move under the ball and take it above your forehead. | Placez-vous sous le ballon et prenez-le au-dessus du front.
++leaning-back-when-kicking | torso | Leaning back when kicking | Buste en arrière au moment du tir | Keep your chest above the ball. | Gardez la poitrine au-dessus du ballon.
++foot-is-loose | feet | Foot is loose | Pied relâché | Point your toes and lock your ankle. | Tendez la pointe du pied et verrouillez la cheville.
++standing-foot-too-far-behind | feet | Standing foot is too far behind the ball | Pied d'appui trop loin derrière le ballon | Place your standing foot beside the ball. | Placez le pied d'appui à côté du ballon.
++ball-runs-too-far-ahead | feet | Ball runs too far ahead | Ballon qui part trop loin | Touch the ball lightly at every step. | Touchez le ballon légèrement à chaque pas.
++feet-do-not-meet | feet | Feet do not meet at the top | Pieds qui ne se rejoignent pas | Bring your legs together above your hands before you land. | Réunissez les jambes au-dessus des mains avant de redescendre.
++legs-stay-together | hips | Legs stay together | Jambes qui restent serrées | Keep your legs wide in the split, one after the other. | Gardez les jambes en grand écart, l'une après l'autre.
++jumping-up-instead-of-back | hips | Jumping straight up instead of back | Sauter vers le haut et non vers l'arrière | Sit back as if on a chair, then push backwards, with a spotter. | Asseyez-vous comme sur une chaise, puis poussez vers l'arrière, avec un pareur.
++kick-goes-forwards | hips | Kick goes forwards, not up | Jambes lancées devant et non vers le haut | Kick your legs up and push with your hands. | Lancez les jambes vers le haut et poussez avec les mains.
++pushing-off-with-a-jump | feet | Feet push off with a jump | Départ en sautant | Lean your shoulders forward until your feet float off the floor. | Avancez les épaules jusqu'à ce que les pieds décollent seuls.
++jumping-over-instead-of-running-over | hips | Jumping over instead of running over | Sauter la haie au lieu de la courir | Attack the hurdle from further away and stay low. | Attaquez la haie de plus loin et restez bas.
++trail-knee-stays-down | hips | Back knee stays down | Genou arrière trop bas | Bring your back knee up and round to the side. | Montez le genou arrière et ramenez-le par le côté.
++last-step-is-too-long | feet | Last step is too long | Dernier pas trop long | Take a slightly shorter last step and push up. | Raccourcissez un peu le dernier pas et poussez vers le haut.
++feet-drop-before-landing | feet | Feet drop before landing | Pieds qui tombent trop tôt | Reach your heels far in front before you land. | Envoyez les talons loin devant avant de vous poser.
++kicking-without-looking | neck | Kicking without looking | Frapper sans regarder | Turn your head first and find the target over your shoulder. | Tournez d'abord la tête et cherchez la cible par-dessus l'épaule.
++knees-touch-first | knees | Knees touch the board first | Genoux posés en premier | Push hard with your hands and bring both feet under you at once. | Poussez fort avec les mains et ramenez les deux pieds d'un coup.
++hand-rises-at-release | wrists | Hand rises at release | Main qui monte au lâcher | Finish with your hand at waist height and the disc flat. | Terminez la main à hauteur de taille, le disque à plat.
++ankles-roll-inwards | feet | Ankles roll inwards | Chevilles qui s'affaissent | Press your big toe, little toe and heel down evenly. | Appuyez autant le gros orteil, le petit orteil et le talon.
++platform-tilts | wrists | The platform tilts | Plateau qui penche | Press evenly with both hands and go more slowly. | Appuyez autant avec les deux mains et allez plus lentement.
++step-back-is-too-short | knees | Step back is too short | Pas arrière trop court | Step back far enough for both knees to bend to about a right angle. | Reculez assez pour que les deux genoux plient à angle droit environ.
++hips-circle-instead-of-the-ankles | hips | Hips circle instead of the ankles | Bassin qui tourne à la place des chevilles | Keep your hips still above the board and move from your ankles. | Gardez le bassin immobile au-dessus du plateau et bougez depuis les chevilles.
++weight-goes-onto-the-free-foot | hips | Weight goes onto the free foot | Poids sur le pied libre | Touch the floor only lightly with your free foot. | Ne faites qu'effleurer le sol avec le pied libre.
++back-twists-to-lift | back | Back twists to lift the load | Dos qui se tord pour soulever | Lift straight up with your legs, then turn the load onto your shoulder. | Soulevez droit avec les jambes, puis amenez la charge sur l'épaule.
++bending-the-back-legs-straight | back | Bending the back, legs straight | Dos plié, jambes tendues | Bend your knees and hips and keep your back long. | Pliez les genoux et les hanches et gardez le dos long.
++hanging-on-bent-arms | elbows | Hanging on bent arms | Suspendu bras pliés | Hang on straight arms and push with your legs. | Gardez les bras tendus et poussez avec les jambes.
++hips-far-from-the-wall | hips | Hips far from the wall | Bassin loin du mur | Turn one hip towards the wall and stand on your toes. | Tournez une hanche vers le mur et poussez sur la pointe des pieds.
++dropping-onto-the-floor | hips | Dropping onto the floor | Se laisser tomber au sol | Lower your hips close to your heels before you roll back. | Descendez le bassin près des talons avant de rouler en arrière.
++feet-and-hands-touch-the-floor | feet | Feet and hands touch the floor | Pieds et mains qui touchent le sol | Keep your belly tight and roll in one block. | Gardez le ventre serré et roulez d'un seul bloc.
++head-moves | neck | Head moves | Tête qui bouge | Push more gently: your head must not move at all. | Poussez moins fort : la tête ne doit pas bouger du tout.
++head-swings | neck | Head swings | Tête lancée avec élan | Move slowly, with a light weight. | Bougez lentement, avec une charge légère.
++arms-cross-in-front | arms | Arms cross in front | Bras qui se croisent devant | Swing your hands from hip to cheek, straight forward and back. | Balancez les mains de la hanche à la joue, droit d'avant en arrière.
+Back rounds -> back-rounds
+Back rounds -> back-loses-its-length : set:mv_r_yoga set:mv_s_pilates set:mv_t_stretch set:mv_v_dance set:mv_x_water
+Body swings to help -> body-swings-to-help
+Head is thrown back -> head-is-thrown-back
+Head is thrown back -> neck-folds-back : set:mv_r_yoga set:mv_t_stretch
+Head pushes forward -> head-pushes-forward
+Head pushes forward -> neck-stays-tense : ragdoll-pose big-toe-pose
+Arms go too low -> arms-go-too-low
+Arms go too low -> arms-sink : five-pointed-star-pose
+Hips stop too low -> hips-stop-too-low
+Hips sit back to pull -> hips-sit-back-to-pull
+Hips sit back to pull -> hips-leave-the-knees : low-lunge-twist half-camel-pose
+Knees bend too much -> squatting-instead-of-hinging
+Knees point outwards -> knees-point-outwards : outdoor-cycling
+Too small a movement -> feet-move-only-half-of-the-way : band-ankle-eversion band-ankle-inversion
+Only half of the movement -> knees-do-not-straighten : machine-single-leg-extension band-leg-extension cable-single-leg-extension terminal-knee-extension
+Only half of the movement -> only-half-of-the-way-knees
+Head is lifted -> head-lifts-out-of-the-water
+Head is lifted -> head-lifts-on-the-back : double-arm-backstroke back-float sidestroke side-kick-drill
+Knee stays low -> knees-stay-too-low
+Knee stays too low -> knees-stay-too-low
+Knee stops too low -> knees-stay-too-low
+Knees stop too early -> knees-stay-too-low
+Knees stay low -> knees-stay-too-low
+Hands drop -> hands-drop-from-the-face
+Hands are too low -> hands-drop-from-the-face
+Head cranes up -> head-is-thrown-back
+Head looks far ahead -> head-is-thrown-back
+Legs stay straight -> legs-stay-too-straight
+Legs too straight -> legs-stay-too-straight
+Legs almost straight -> legs-stay-too-straight
+Bell swings far from the body -> load-drifts-away
+Box far from the body -> load-drifts-away
+Leaning to one side -> body-tilts-with-the-weight
+Leaning to the side of the weight -> body-tilts-with-the-weight
+Elbows do not come back far enough -> elbows-stop-too-early
+Pulling only half way -> elbows-stop-too-early
+Hips sink -> hips-drop
+Hips turn open -> hips-roll-open
+Hips open to the side -> hips-roll-open
+Front knee caves in -> knee-caves-in
+Front knee falls inwards -> knee-caves-in
+Front knee turns in -> knee-caves-in
+Knee turns in -> knee-caves-in
+Knee falls inwards -> knee-caves-in
+Standing knee falls inwards -> knee-caves-in
+Body leans forward -> torso-leans-forward
+Body tips forwards -> torso-leans-forward
+Torso tips forward -> torso-leans-forward
+Trunk tips forward -> torso-leans-forward
+Trunk tips forward -> chest-falls-forward : jerk-dip-squat
+Bending forward -> torso-leans-forward
+Bending towards the leg -> torso-leans-forward
+Head drops -> head-drops-forward
+Head hangs down -> head-drops-forward
+Head hangs -> head-drops-forward
+Head pushed far forward -> head-drops-forward
+Head is pushed forward -> head-pushes-forward
+Hips rise too high -> hips-are-too-high
+Hips stay high -> hips-are-too-high
+Hips too high -> not-deep-enough
+Hips too high -> hips-are-too-high : bear-crawl-sled-drag
+Hips and legs sink -> legs-sink
+Pulling with the hands -> pulling-on-the-neck
+Knees fall apart -> knees-spread-apart
+Knees slide apart -> knees-spread-apart
+Knees fall outwards -> knees-spread-apart
+Shoulders rise -> shoulders-creep-up-to-the-ears
+Shoulders rise to the ears -> shoulders-creep-up-to-the-ears
+Shoulder creeps up to the ear -> shoulders-creep-up-to-the-ears
+Front shoulder rises -> shoulders-creep-up-to-the-ears
+Lower back sags -> lower-back-arches
+Body arches -> lower-back-arches
+Ribs push forward -> lower-back-arches
+Body leans to help -> body-leans-away
+Trunk leans to help -> body-leans-away
+Trunk sways with the leg -> body-leans-away
+Only a small lift -> leg-lifts-only-a-little
+Legs barely lift -> legs-lift-only-a-little
+Legs barely lift -> leg-lifts-only-a-little : side-v-up
+Trunk leans to the side -> body-leans-to-the-side
+Body leans off the axis -> body-leans-to-the-side
+Whole body leans over -> body-leans-to-the-side
+Torso rocks from side to side -> body-leans-to-the-side
+Shoulder sinks -> shoulders-sink-to-the-ears
+Shoulder sinks to the ear -> shoulders-sink-to-the-ears
+Back rounds to the floor -> back-rounds
+Back rounds at the bottom -> back-rounds
+Back rounds at the start -> back-rounds
+Back rounds on the way up -> back-rounds
+Back bends over the knee -> back-rounds
+Shoulder lifts off the mat -> shoulder-lifts-off-the-floor
+Shoulders lift off the floor -> shoulders-leave-the-floor
+Knees stay stiff -> knees-stay-locked
+Knee is locked -> knees-stay-locked
+Knees locked -> knees-stay-locked
+Knees do not bend -> knees-stay-locked
+Knees roll inwards -> knee-turns-in
+Standing knee rolls in -> knee-turns-in
+Knees turn in -> knees-cave-in
+Knees fall inwards -> knees-cave-in
+Pushing off with the lower foot -> pushing-off-the-lower-foot
+Pushing off the floor foot -> pushing-off-the-lower-foot
+Hip drops on the free side -> hip-drops-to-the-side
+Hip drops on one side -> hip-drops-to-the-side
+Hip drops out to the side -> hip-drops-to-the-side
+One hip drops -> hip-drops-to-the-side
+Pelvis tips to one side -> hip-drops-to-the-side
+Hips shift to the side -> hip-drops-to-the-side
+Knee moves forward -> knee-swings-forward
+Thigh swings forward -> knee-swings-forward
+Bending at the hips -> hips-bend
+Hips push back -> hips-bend
+Knees barely open -> legs-open-only-halfway
+Knee barely opens -> legs-open-only-halfway
+Wrist bends back -> wrists-bend-back
+Wrist bends on the bag -> wrists-bend-back
+Body rolls back -> hips-roll-back
+Body rolls forward -> chest-rolls-forward
+Trunk turns with the arm -> torso-turns-as-well
+Trunk turns to help -> torso-turns-as-well
+Trunk turns too much -> torso-turns-as-well
+Torso turns -> torso-turns-as-well
+Shoulders turn with the head -> torso-turns-as-well
+Back rocks with the arms -> torso-turns-as-well
+Chest does not reach the bar -> chest-stays-far-from-the-bar
+Bar stays above the chest -> chest-stays-far-from-the-bar
+Swinging the legs -> legs-swing-to-help
+Legs swing up -> legs-swing-to-help
+Legs swing forward -> legs-swing-to-help
+Elbows bend in the catch -> arms-do-not-lock-out
+Bar drifts forward -> weight-drifts-forward
+Standing up between steps -> standing-too-tall
+Knees straighten between sides -> standing-too-tall
+Hips stay too high -> standing-too-tall
+Hips rise with each step -> standing-too-tall
+Leg does not rise high enough -> leg-stays-low
+Back leg stays low -> leg-stays-low
+Head goes down -> eyes-go-to-the-floor
+Looking at the floor -> eyes-go-to-the-floor
+Head stays down -> eyes-go-to-the-floor
+Heel lifts -> heel-comes-off-the-floor
+Heels lift -> heels-come-off-the-floor
+Heels come off the floor in the dip -> heels-come-off-the-floor
+Turning the hips to run sideways -> hips-turn-sideways
+Hips turn towards the way -> hips-turn-sideways
+Hips do not rise -> hips-stay-too-low
+Hips drag on the floor -> hips-stay-too-low
+Only the arms pull -> only-the-arms-move
+Only the arms pull -> legs-do-not-push : army-crawl
+Only the arm moves -> only-the-arms-move
+Only the arms turn -> only-the-arms-move
+Only the arms move -> only-the-arms-move
+Only the elbows move -> only-the-arms-move
+Hips do not pass over the hands -> hips-stay-behind-the-hands
+Lunge is too shallow -> not-deep-enough
+Hips move back instead -> hips-move-back
+Knees lock and lean back -> hips-move-back
+Hips lift off the bench -> hips-lift-to-help
+Heels do not go down -> only-half-of-the-way-feet
+Heel does not go down -> only-half-of-the-way-feet
+Heels barely go down -> heels-sink-only-half-of-the-way
+Toes barely lift -> toes-lift-only-half-of-the-way
+Heels barely rise -> heels-rise-only-half-of-the-way
+Hips lift -> hips-lift-off-the-floor
+Not far enough to the side -> only-half-of-the-way-torso
+Coming up only a little -> only-half-of-the-way-torso
+Torso follows the club -> body-swings-to-help
+Hips move with the weight -> body-swings-to-help
+Plate stops too low -> only-half-of-the-way-elbows
+Shoulder stays below the bar -> only-half-of-the-way-elbows
+Half range -> only-half-of-the-way-down-elbows
+Elbows leave the floor -> elbows-drift-forward
+Elbows drift towards the head -> upper-arms-move
+Elbow drifts down -> upper-arms-move
+Elbows bend to help -> elbows-bend
+Elbow bends to help -> elbows-bend
+Elbow bends -> elbows-bend
+Lower arm bends -> elbows-bend
+Elbows bend under the body -> elbows-bend
+Arms collapse -> elbows-bend
+Wrists barely move -> only-half-of-the-way-wrists
+Body turns under the bar -> body-turns
+Pulling with bent arms too soon -> arms-pull-too-early
+Chin sinks below the bar -> chin-stays-below-the-bar
+Chest stays too low -> chin-stays-below-the-bar
+Arm falls forward -> arm-falls-forward
+Arm leans away from vertical -> arm-falls-forward
+Hips stay on the bench -> legs-lift-only-a-little
+Shoulders turn as well -> shoulders-move-with-the-hips
+Shoulders turn with the hips -> shoulders-move-with-the-hips
+Trunk turns towards the band -> trunk-gives-way-to-the-pull
+Hips barely open -> movement-is-too-small-hips
+Knees barely move -> movement-is-too-small-hips
+Leaning back to help -> leaning-back-to-help
+Leaning back -> leaning-back
+Leaning back -> leaning-back-when-kicking : football-instep-kick
+Body leans back -> leaning-back
+Elbows stay low -> elbows-drop
+Elbow stays low -> elbows-drop
+Elbows hang too low -> elbows-drop
+Elbow drops below the fist -> elbows-drop
+Arms alone -> throwing-with-the-arms-only
+Feet lift off -> feet-lift-off-the-floor
+Elbows wide open -> elbows-flare-out
+Elbows open wide -> elbows-flare-out
+Hips turn too -> hips-turn-as-well
+Whole body turns -> hips-turn-as-well
+Elbow drops to the side -> top-elbow-drops
+Raised leg drops -> raised-leg-drops
+Hip does not move to the wall -> not-far-enough-hips
+Hips barely move back -> not-far-enough-hips
+Chest stays on the floor -> not-far-enough-torso
+Circles are too small -> circles-are-too-small
+Hand pulls the head down hard -> hand-pulls-on-the-head
+Hands pull the head down hard -> hand-pulls-on-the-head
+Only the arm works -> only-the-arm-works
+Hand does not come back to the face -> arm-stays-out
+Bending at the waist only -> bending-at-the-waist-only
+Leg swings without lifting the knee -> knee-does-not-lift-first
+Body falls away from the kick -> body-falls-back
+Back knee bends -> back-leg-stays-bent
+Body falls over the front leg -> torso-tips-over-the-front-leg
+Feet too far from the hips -> feet-stay-too-far-out
+Weight goes onto the head -> weight-goes-onto-the-neck
+Weight rolls onto the neck -> weight-goes-onto-the-neck
+Front hand drops -> guard-hand-drops
+Arms hang down -> face-is-not-covered
+Elbows stay bent -> arms-do-not-straighten
+Head tips back -> head-tilts-as-it-turns
+Chin drops -> head-tilts-as-it-turns
+Head is held up -> neck-stays-tense
+Body sways -> body-rocks-forward
+Arms sink -> arms-sink
+Arms drop -> arms-sink
+Arms drop into the hoop -> arms-sink
+Head drops back -> neck-folds-back
+Chin lifts and head tips back -> neck-folds-back
+Heel of the standing foot stays low -> heel-stays-low
+Heels stay down -> heel-stays-low
+Heels stay low on the two quick steps -> heel-stays-low
+Heel hangs off the platform -> heel-hangs-off-the-step
+Only the toes are on the step -> heel-hangs-off-the-step
+Back stays stiff -> back-moves-in-one-piece
+Hips turn with the legs -> hips-turn-with-the-leg
+Pelvis turns with the leg -> hips-turn-with-the-leg
+Foot lands far in front -> foot-lands-too-far-in-front
+Front knee bends -> knees-bend
+Knees bend in the air -> knees-bend
+Leaning on the front -> hanging-on-the-handles
+Hips swing from side to side -> hips-rock-from-side-to-side
+Hands push down -> arms-press-instead-of-sweeping
+Legs pedal instead of kicking -> kicking-from-the-knees
+Arms stay by the sides -> arms-stop-too-early
+Arms stop halfway -> arms-stop-too-early
+Arms float -> arms-hang-still
+Torso swings -> leaning-on-the-weight
+Torso bends over -> leaning-on-the-weight
+Elbows lock -> elbow-snaps-straight
+Contact is too late, beside the body -> contact-is-too-late
+Ball is hit too low -> contact-is-too-low
+Shuttle is hit too low -> contact-is-too-low
+Ball is hit with a bent arm -> contact-is-too-low
+Hand drops below the shoulder -> arm-drops-below-the-shoulder
+Kick starts before the hips have turned -> hips-do-not-turn
+Feet are not in line -> feet-land-side-by-side
+Back twists to lift the bag -> back-twists-to-lift
+Legs drop in the L -> legs-drop
+Head tilts -> head-moves
+Hips sag in the plank -> hips-sag
+Pressing too hard -> pressing-too-hard
+Not far enough -> only-half-of-the-way-feet : band-calf-press
+Not far enough -> knee-bends-only-a-little : double-knee-to-chest
+Standing too tall -> standing-too-tall

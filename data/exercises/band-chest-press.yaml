@@ -1,0 +1,55 @@
+id: mv-1846
+slug: band-chest-press
+name: {en: Band Chest Press, fr: Développé poitrine debout avec élastique}
+aliases:
+  en: [Banded Chest Press, Standing Band Chest Press, Resistance Band Chest Press]
+  fr: []
+pattern: horizontal_push
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [band]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Fix a band behind you at chest height. Stand with one foot in front of the other and hold one end in each hand beside your chest.
+    - Tighten your trunk.
+    - Push both hands forward until your arms are straight, without leaning.
+    - Return slowly.
+  fr:
+    - Fixez un élastique derrière vous à hauteur de poitrine. Debout, un pied devant l'autre, tenez une extrémité dans chaque main, près de la poitrine.
+    - Gainez-vous.
+    - Poussez les deux mains vers l'avant jusqu'à tendre les bras, sans vous pencher.
+    - Revenez lentement.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-flare-out, form: flare}
+easier: []
+harder: []
+animation:
+  file: band-chest-press
+  seconds: 3.2
+  angles:
+    shoulder: [55, 90]
+    elbow: [25, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

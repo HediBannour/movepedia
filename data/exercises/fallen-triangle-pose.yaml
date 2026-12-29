@@ -1,0 +1,56 @@
+id: mv-1589
+slug: fallen-triangle-pose
+name: {en: Fallen Triangle Pose, fr: Triangle tombé}
+aliases:
+  en: [Patita Tarasana, Fallen Star Pose, Side Kick-Through Pose]
+  fr: [Patita Tarasana]
+pattern: rotation
+position: support
+level: intermediate
+goals: [strength, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Start in Downward-Facing Dog.
+    - Bring one knee forward, turn your hips and pass that leg under your body until it is straight out to the side.
+    - Put the edge of that foot on the floor, lift your hips and raise the upper arm.
+    - Push the floor away and breathe. Go back the same way and change sides.
+  fr:
+    - Partez du chien tête en bas.
+    - Avancez un genou, tournez les hanches et passez cette jambe sous le corps jusqu'à la tendre sur le côté.
+    - Posez le tranchant de ce pied au sol, montez les hanches et levez le bras du dessus.
+    - Repoussez le sol et respirez. Revenez par le même chemin et changez de côté.
+breathing: hold
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: shoulders-sink-to-the-ears, form: sink}
+easier: []
+harder: []
+animation:
+  file: fallen-triangle-pose
+  seconds: 6.4
+  angles:
+    shoulder: [85, 135]
+    elbow: [5, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

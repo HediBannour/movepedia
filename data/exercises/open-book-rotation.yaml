@@ -1,0 +1,56 @@
+id: mv-0611
+slug: open-book-rotation
+name: {en: Open Book Rotation, fr: Ouverture du buste sur le côté}
+aliases:
+  en: [Side-Lying Thoracic Rotation, Open Book Stretch, Open Book Rotation Stretch]
+  fr: [Livre ouvert, Open book]
+pattern: rotation
+position: side
+level: beginner
+goals: [mobility, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: chest, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side with your knees bent and your arms stretched in front, palms facing each other.
+    - Lift the upper arm and open it to the other side.
+    - Follow your hand with your eyes; your knees stay together.
+    - Breathe out, stay a moment, then close. Change sides.
+  fr:
+    - Allongez-vous sur le côté, genoux pliés, bras tendus devant, paumes face à face.
+    - Levez le bras du dessus et ouvrez-le de l'autre côté.
+    - Suivez la main du regard ; les genoux restent joints.
+    - Soufflez, restez un instant, puis refermez. Changez de côté.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: hips-roll-back-with-the-chest, form: hips}
+  - {id: not-far-enough-torso, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: open-book-rotation
+  seconds: 6.4
+  angles:
+    shoulder: [80, 100]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

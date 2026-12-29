@@ -1,0 +1,59 @@
+id: mv-1152
+slug: couch-stretch
+name: {en: Couch Stretch, fr: Étirement du canapé}
+aliases:
+  en: [Rear-Foot-on-Wall Quad Stretch]
+  fr: [Étirement des quadriceps pied au mur]
+pattern: stretch
+position: kneeling
+level: intermediate
+goals: [mobility]
+practices: []
+equipment: [wall, mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Kneel with one shin up against a wall or a couch, knee on a cushion.
+    - Place the other foot flat in front of you.
+    - Tighten the glute of the back leg and lift your chest slowly.
+    - Stop where the front of the thigh stretches without pain. Change legs.
+  fr:
+    - À genoux, un tibia contre un mur ou un canapé, genou sur un coussin.
+    - Posez l'autre pied à plat devant vous.
+    - Contractez le fessier de la jambe arrière et redressez lentement le buste.
+    - Arrêtez-vous quand l'avant de la cuisse s'étire sans douleur. Changez de jambe.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: hips-stay-back, form: half}
+  - {id: bouncing}
+easier: [standing-hip-flexor-stretch]
+harder: []
+animation:
+  file: couch-stretch
+  seconds: 6.4
+  angles:
+    knee: [145, 160]
+    hip: [-40, 10]
+    ankle: [15, 30]
+    shoulder: [55, 85]
+    elbow: [120, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

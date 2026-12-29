@@ -1,0 +1,55 @@
+id: mv-0683
+slug: standing-side-stretch
+name: {en: Standing Side Stretch, fr: Étirement latéral debout}
+aliases:
+  en: [Standing Side Bend, Crescent Moon Pose, Urdhva Hastasana Side Bend]
+  fr: [Demi-lune debout, Inclinaison latérale debout]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility, posture]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: lats, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand tall and raise your arms above your head.
+    - Press both feet into the floor.
+    - Lean to one side without turning your chest.
+    - Breathe into the stretched side. Come back up and change sides.
+  fr:
+    - Tenez-vous droit et levez les bras au-dessus de la tête.
+    - Appuyez les deux pieds dans le sol.
+    - Penchez-vous d'un côté sans tourner la poitrine.
+    - Respirez dans le côté étiré. Remontez et changez de côté.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: bending-forward-as-well, form: lean}
+  - {id: not-far-enough-torso, form: half}
+easier: [seated-side-bend-on-a-chair]
+harder: []
+animation:
+  file: standing-side-stretch
+  seconds: 6.4
+  angles:
+    hip_side: [0, 15]
+    shoulder: [145, 175]
+    spine: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-2040
+slug: overhead-pallof-press
+name: {en: Overhead Pallof Press, fr: Poussée Pallof au-dessus de la tête}
+aliases:
+  en: [Pallof Overhead Press, Anti-Lateral-Flexion Press]
+  fr: [Pallof press vertical]
+pattern: trunk_stability
+position: standing
+level: intermediate
+goals: [strength, posture]
+practices: []
+equipment: [band]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand sideways to the anchor and hold the handle at your chest with both hands. Fix the band at chest height.
+    - Tighten your trunk.
+    - Push your hands up above your head and do not let the pull bend you to the side.
+    - Bring them back slowly. Change sides.
+  fr:
+    - De côté par rapport à l'attache, tenez la poignée à deux mains contre la poitrine. Fixez l'élastique à hauteur de poitrine.
+    - Gainez-vous.
+    - Poussez les mains au-dessus de la tête sans laisser la traction vous pencher sur le côté.
+    - Ramenez-les lentement. Changez de côté.
+breathing: lift
+cautions: [band, overhead]
+mistakes:
+  - {id: body-leans-to-the-side, form: side}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [pallof-press]
+harder: []
+animation:
+  file: overhead-pallof-press
+  seconds: 3.6
+  angles:
+    shoulder: [25, 170]
+    elbow: [25, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

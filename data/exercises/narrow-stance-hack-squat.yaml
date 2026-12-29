@@ -1,0 +1,56 @@
+id: mv-1811
+slug: narrow-stance-hack-squat
+name: {en: Narrow-Stance Hack Squat, fr: "Hack squat à la machine, pieds serrés"}
+aliases:
+  en: [Close-Stance Hack Squat, Feet-Together Hack Squat]
+  fr: []
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand on the platform with your feet close together, your body flat against the pads and your shoulders under the supports.
+    - Release the safety and bend your hips and knees slowly.
+    - Go as low as you can with your hips and back on the pad.
+    - Push through your whole foot to rise.
+  fr:
+    - Debout sur le plateau, pieds rapprochés, corps plaqué contre les coussins, épaules sous les supports.
+    - Libérez la sécurité et fléchissez lentement hanches et genoux.
+    - Descendez aussi bas que possible en gardant bassin et dos en contact.
+    - Poussez avec tout le pied pour remonter.
+breathing: lower
+cautions: [machine, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: squat-is-too-shallow, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: narrow-stance-hack-squat
+  seconds: 4
+  angles:
+    knee: [40, 110]
+    hip: [45, 95]
+    ankle: [-15, 0]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

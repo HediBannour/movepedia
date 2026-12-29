@@ -1,0 +1,53 @@
+id: mv-1936
+slug: lying-high-cable-curl
+name: {en: Lying High-Cable Curl, fr: "Flexion des bras à la poulie haute, allongé"}
+aliases:
+  en: [Lying Overhead Cable Curl, Supine High-Pulley Curl]
+  fr: [Curl couché à la poulie haute]
+pattern: elbow_flexion
+position: supine
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [cable, bench]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on a bench with your head towards a high pulley. Hold the bar above your shoulders, arms straight, palms facing your head.
+    - Keep your upper arms still.
+    - Bend your elbows and bring the bar towards your forehead.
+    - Straighten slowly.
+  fr:
+    - Allongez-vous sur un banc, tête vers une poulie haute. Tenez la barre au-dessus des épaules, bras tendus, paumes vers la tête.
+    - Gardez le haut des bras immobile.
+    - Pliez les coudes et amenez la barre vers le front.
+    - Tendez lentement.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: upper-arms-move, form: drift}
+  - {id: arms-do-not-straighten, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: lying-high-cable-curl
+  seconds: 3.4
+  angles:
+    elbow: [10, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

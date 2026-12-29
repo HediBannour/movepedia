@@ -1,0 +1,57 @@
+id: mv-1783
+slug: glute-bridge-with-ball-squeeze
+name: {en: Glute Bridge with Ball Squeeze, fr: Pont fessier avec ballon entre les genoux}
+aliases:
+  en: [Ball-Squeeze Glute Bridge, Glute Bridge with Adductor Squeeze]
+  fr: []
+pattern: hinge
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [ball, mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: adductors, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet flat, close to your hips. Hold a small ball between your knees.
+    - Tuck your pelvis and tighten your belly.
+    - Push through your heels and lift your hips until your body is straight from knees to shoulders. Keep squeezing the ball all the way up and down.
+    - Lower slowly.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds à plat près des hanches. Tenez un petit ballon entre les genoux.
+    - Rentrez légèrement le bassin et serrez le ventre.
+    - Poussez dans les talons et montez les hanches jusqu'à aligner genoux, hanches et épaules. Serrez le ballon pendant toute la montée et la descente.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: glute-bridge-with-ball-squeeze
+  seconds: 3.2
+  angles:
+    knee: [85, 110]
+    hip: [-5, 60]
+    shoulder: [20, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

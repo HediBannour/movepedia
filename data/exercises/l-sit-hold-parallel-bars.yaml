@@ -1,0 +1,55 @@
+id: mv-0505
+slug: l-sit-hold-parallel-bars
+name: {en: L-Sit Hold Parallel Bars, fr: Équerre aux barres parallèles}
+aliases:
+  en: [Parallel Bars L-Sit, Dip Bar L-Sit Hold]
+  fr: [L-sit]
+pattern: trunk_stability
+position: support
+level: intermediate
+goals: [strength]
+practices: [calisthenics]
+equipment: [dip_bars]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hold yourself up on the bars with straight arms, shoulders down.
+    - Lift your straight legs in front of you until they are level.
+    - Keep your back tall and your toes pointed.
+    - Hold and breathe. Bend your knees to make it easier.
+  fr:
+    - Tenez-vous sur les barres, bras tendus, épaules basses.
+    - Levez les jambes tendues devant vous jusqu'à l'horizontale.
+    - Gardez le dos droit et les pointes tendues.
+    - Tenez en respirant. Pliez les genoux pour simplifier.
+breathing: hold
+cautions: [hold]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: upper-back-slouches, form: slouch}
+easier: [dip-bar-knee-raise]
+harder: [weighted-parallel-bar-straight-leg-raise]
+animation:
+  file: l-sit-hold-parallel-bars
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

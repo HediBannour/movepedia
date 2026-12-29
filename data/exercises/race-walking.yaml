@@ -1,0 +1,63 @@
+id: mv-1104
+slug: race-walking
+name: {en: Race Walking, fr: Marche athlétique}
+aliases:
+  en: [Athletic Walking]
+  fr: [Marche sportive de compétition]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: tibialis, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Keep one foot on the ground at all times.
+    - Land on your heel with a straight knee.
+    - Let your hips roll and take quick steps.
+    - Drive your bent arms close to your body.
+  fr:
+    - Gardez toujours un pied au sol.
+    - Posez le talon, genou tendu.
+    - Laissez rouler le bassin et faites des pas rapides.
+    - Balancez les bras pliés près du corps.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: knee-bent-at-landing, form: bent}
+  - {id: both-feet-leave-the-ground, form: flight}
+  - {id: torso-leans-forward, form: forward}
+  - {id: steps-are-too-long}
+  - {id: shoulders-creep-up-to-the-ears}
+easier: []
+harder: []
+animation:
+  file: race-walking
+  seconds: 0.7
+  angles:
+    knee: [5, 70]
+    hip: [-15, 45]
+    ankle: [0, 30]
+    shoulder: [10, 70]
+    elbow: [80, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

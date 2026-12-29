@@ -1,0 +1,57 @@
+id: mv-0942
+slug: dumbbell-w-press
+name: {en: Dumbbell W Press, fr: Développé en W aux haltères}
+aliases:
+  en: [W Press]
+  fr: [Développé W]
+pattern: vertical_push
+position: standing
+level: intermediate
+goals: [muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - "Stand with light dumbbells at shoulder height, elbows wide and low: your arms draw a W."
+    - Press the weights up and slightly inwards.
+    - Stop just before your arms lock.
+    - Lower them back into the W.
+  fr:
+    - "Debout, haltères légers à hauteur d'épaules, coudes ouverts et bas : les bras dessinent un W."
+    - Poussez les charges vers le haut et légèrement vers l'intérieur.
+    - Arrêtez-vous juste avant de verrouiller les bras.
+    - Redescendez en W.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: wrists-bend-back}
+easier: []
+harder: []
+animation:
+  file: dumbbell-w-press
+  seconds: 3.2
+  angles:
+    shoulder: [20, 155]
+    elbow: [20, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

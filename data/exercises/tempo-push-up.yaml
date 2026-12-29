@@ -1,0 +1,56 @@
+id: mv-1852
+slug: tempo-push-up
+name: {en: Tempo Push-Up, fr: Pompe à descente lente}
+aliases:
+  en: [Slow Push-Up, Slow Eccentric Push-Up]
+  fr: [Pompe tempo]
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [none]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands on the floor under your shoulders or a little wider, and walk your feet back.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor. Take about three seconds to go down.
+    - Push the floor away until your arms are straight.
+  fr:
+    - Mains au sol sous les épaules ou un peu plus larges, pieds reculés.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol. Prenez environ trois secondes pour descendre.
+    - Repoussez le sol jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [push-up]
+harder: []
+animation:
+  file: tempo-push-up
+  seconds: 6
+  angles:
+    shoulder: [55, 80]
+    elbow: [5, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

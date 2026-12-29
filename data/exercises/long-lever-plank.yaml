@@ -1,0 +1,54 @@
+id: mv-0842
+slug: long-lever-plank
+name: {en: Long-Lever Plank, fr: "Planche, coudes avancés"}
+aliases:
+  en: [Long Lever Posterior Tilt Plank, Extended Plank]
+  fr: [Planche à long levier]
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Start in a plank on your forearms.
+    - Move your elbows forward, ahead of your shoulders.
+    - Squeeze your buttocks and tuck your pelvis under.
+    - Hold and breathe; stop when your back begins to arch.
+  fr:
+    - Partez en planche sur les avant-bras.
+    - Avancez les coudes devant les épaules.
+    - Serrez les fessiers et rentrez le bassin.
+    - Tenez en respirant ; arrêtez quand le dos commence à se creuser.
+breathing: hold
+cautions: [hold, lowback]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: hips-are-too-high, form: pike}
+easier: [plank-with-leg-raise]
+harder: []
+animation:
+  file: long-lever-plank
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

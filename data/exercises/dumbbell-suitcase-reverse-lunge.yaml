@@ -1,0 +1,60 @@
+id: mv-1718
+slug: dumbbell-suitcase-reverse-lunge
+name: {en: Dumbbell Suitcase Reverse Lunge, fr: "Fente arrière, un seul haltère"}
+aliases:
+  en: [Single-Dumbbell Reverse Lunge, Offset Reverse Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart. Hold one dumbbell at your side, on the side of the leg that steps back, and rest the other hand on your hip.
+    - Take a long step back and lower that knee towards the floor.
+    - Keep your weight on the front foot and your trunk upright. Do not lean towards the weight.
+    - Push through the front heel and bring the back foot forward again. Change sides after your set.
+  fr:
+    - Debout, pieds à largeur de hanches. Tenez un seul haltère le long du corps, du côté de la jambe qui recule, l'autre main sur la hanche.
+    - Faites un grand pas en arrière et descendez ce genou vers le sol.
+    - Gardez le poids sur le pied avant et le buste droit. Ne penchez pas du côté de la charge.
+    - Poussez dans le talon avant et ramenez le pied arrière. Changez de côté après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: []
+harder: []
+animation:
+  file: dumbbell-suitcase-reverse-lunge
+  seconds: 3.6
+  angles:
+    knee: [10, 110]
+    hip: [5, 90]
+    ankle: [10, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

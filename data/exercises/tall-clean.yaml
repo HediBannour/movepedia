@@ -1,0 +1,63 @@
+id: mv-0921
+slug: tall-clean
+name: {en: Tall Clean, fr: Épaulé départ debout}
+aliases:
+  en: [Tall Power Clean]
+  fr: [Épaulé sans élan]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, coordination]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: traps, role: primary}
+  - {id: quads, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with a light bar in front of your thighs.
+    - Shrug and pull yourself under the bar, without dipping first.
+    - Turn your elbows quickly in front and catch the bar on your shoulders.
+    - Stand up, then lower the bar.
+  fr:
+    - Debout, une barre légère devant les cuisses.
+    - Haussez les épaules et tirez-vous sous la barre, sans fléchir avant.
+    - Passez vite les coudes devant et recevez la barre sur les épaules.
+    - Redressez-vous, puis redescendez la barre.
+breathing: sharp
+cautions: [technique]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+  - {id: elbows-fall-in-the-rack}
+easier: []
+harder: []
+animation:
+  file: tall-clean
+  seconds: 4.4
+  angles:
+    knee: [5, 130]
+    hip: [-5, 105]
+    hip_side: [5, 20]
+    ankle: [-15, 45]
+    shoulder: [25, 90]
+    elbow: [20, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

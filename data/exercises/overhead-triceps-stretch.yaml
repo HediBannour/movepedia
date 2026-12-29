@@ -1,0 +1,54 @@
+id: mv-1164
+slug: overhead-triceps-stretch
+name: {en: Overhead Triceps Stretch, fr: Étirement des triceps}
+aliases:
+  en: [Behind-the-Head Triceps Stretch]
+  fr: [Étirement du triceps derrière la tête]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: lats, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Raise one arm and bend the elbow so that your hand goes behind your neck.
+    - Hold the elbow with the other hand.
+    - Guide it gently inwards.
+    - Keep your head up and change sides.
+  fr:
+    - Levez un bras et pliez le coude pour amener la main derrière la nuque.
+    - Tenez le coude avec l'autre main.
+    - Guidez-le doucement vers l'intérieur.
+    - Gardez la tête droite et changez de côté.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: head-pushes-forward, form: neck}
+  - {id: lower-back-arches, form: arch}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: overhead-triceps-stretch
+  seconds: 6.4
+  angles:
+    shoulder: [155, 175]
+    elbow: [90, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

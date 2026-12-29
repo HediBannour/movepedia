@@ -1,0 +1,56 @@
+id: mv-0514
+slug: cable-side-bend
+name: {en: Cable Side Bend, fr: Flexion latérale à la poulie}
+aliases:
+  en: [Standing Cable Side Bend, Cable Oblique Side Bend, Cable Lateral Flexion, Oblique Cable Side Bend]
+  fr: [Obliques poulie]
+pattern: lateral_trunk
+position: standing
+level: beginner
+goals: [strength]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Set the pulley at its lowest point, stand sideways to it and hold the handle in the nearer hand.
+    - Bend slowly sideways towards the pulley.
+    - Rise until you are upright.
+    - Do not lean forward. Change sides.
+  fr:
+    - Réglez la poulie au plus bas, placez-vous de côté et tenez la poignée de la main la plus proche.
+    - Penchez-vous lentement sur le côté, vers la poulie.
+    - Remontez jusqu'à la verticale.
+    - Ne vous penchez pas en avant. Changez de côté.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: bending-forward-as-well, form: lean}
+  - {id: trunk-twists, form: twist}
+easier: []
+harder: []
+animation:
+  file: cable-side-bend
+  seconds: 3.4
+  angles:
+    shoulder: [5, 20]
+    spine: [0, 20]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

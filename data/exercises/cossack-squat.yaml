@@ -1,0 +1,61 @@
+id: mv-0070
+slug: cossack-squat
+name: {en: Cossack Squat, fr: Squat cosaque}
+aliases:
+  en: [Cossack Squats, Bodyweight Cossack Squat, Deep Side Squat]
+  fr: [Cossack squat]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [mobility, strength, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your feet very wide apart.
+    - Shift your weight to one side and sit down deep over that leg.
+    - Keep the other leg straight, toes pointing up.
+    - Rise and go down on the other side.
+  fr:
+    - Debout, pieds très écartés.
+    - Portez le poids d'un côté et descendez profondément sur cette jambe.
+    - Gardez l'autre jambe tendue, orteils vers le haut.
+    - Remontez et descendez de l'autre côté.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: not-deep-enough, form: half}
+easier: [dumbbell-lateral-lunge]
+harder: [dumbbell-cossack-squat, kettlebell-cossack-squat, barbell-cossack-squat]
+animation:
+  file: cossack-squat
+  seconds: 6.4
+  angles:
+    knee: [5, 125]
+    hip: [5, 100]
+    hip_side: [30, 65]
+    ankle: [-20, 50]
+    shoulder: [25, 45]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

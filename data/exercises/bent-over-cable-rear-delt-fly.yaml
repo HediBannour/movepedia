@@ -1,0 +1,54 @@
+id: mv-1904
+slug: bent-over-cable-rear-delt-fly
+name: {en: Bent-Over Cable Rear Delt Fly, fr: "Oiseau aux poulies, buste penché"}
+aliases:
+  en: [Bent-Over Cable Reverse Fly, Bent-Over Cable Lateral Raise]
+  fr: []
+pattern: rear_delt
+position: standing
+level: beginner
+goals: [muscle, posture]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: side_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand between two low pulleys, the left handle in your right hand and the right one in your left. Lean forward from the hips with a flat back.
+    - Keep your arms almost straight.
+    - Open your arms out to the sides to shoulder height.
+    - Return slowly.
+  fr:
+    - Debout entre deux poulies basses, la poignée gauche dans la main droite et la droite dans la main gauche. Penchez-vous à partir des hanches, dos plat.
+    - Gardez les bras presque tendus.
+    - Ouvrez les bras sur les côtés à hauteur d'épaules.
+    - Revenez lentement.
+breathing: lift
+cautions: [shoulder, back]
+mistakes:
+  - {id: elbows-bend-into-a-row, form: bent}
+  - {id: chest-swings-up, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: bent-over-cable-rear-delt-fly
+  seconds: 3.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

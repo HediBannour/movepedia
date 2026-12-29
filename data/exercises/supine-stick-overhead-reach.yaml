@@ -1,0 +1,55 @@
+id: mv-1320
+slug: supine-stick-overhead-reach
+name: {en: Supine Stick Overhead Reach, fr: "Bâton au-dessus de la tête, sur le dos"}
+aliases:
+  en: [Supine Dowel Overhead Reach, Lying Stick Shoulder Flexion, Supine Stick Pullover]
+  fr: [Flexion des épaules allongé avec un bâton]
+pattern: mobility
+position: supine
+level: beginner
+goals: [mobility, posture]
+practices: []
+equipment: [mat, dowel]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: lats, role: primary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and hold a stick above your chest, arms straight.
+    - Press your lower back gently into the floor.
+    - Take the stick back over your head, only as far as your ribs stay down.
+    - Come back slowly and breathe normally.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, et tenez un bâton au-dessus de la poitrine, bras tendus.
+    - Plaquez doucement le bas du dos au sol.
+    - Emmenez le bâton au-dessus de la tête, seulement tant que les côtes restent basses.
+    - Revenez lentement et respirez normalement.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: elbows-bend, form: bent}
+  - {id: head-lifts-off-the-mat, form: neck}
+easier: []
+harder: []
+animation:
+  file: supine-stick-overhead-reach
+  seconds: 5.2
+  angles:
+    shoulder: [90, 160]
+    elbow: [20, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

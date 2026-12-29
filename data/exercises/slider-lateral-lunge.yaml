@@ -1,0 +1,61 @@
+id: mv-1027
+slug: slider-lateral-lunge
+name: {en: Slider Lateral Lunge, fr: Fente latérale sur patin}
+aliases:
+  en: [Sliding Side Lunge]
+  fr: [Fente de côté glissée]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, mobility]
+practices: []
+equipment: [slider]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with one foot on a slider.
+    - Bend the other knee and slide the foot out to the side.
+    - Keep the sliding leg straight.
+    - Pull it back in as you stand up. Change legs after your set.
+  fr:
+    - Debout, un pied sur un patin.
+    - Pliez l'autre genou et glissez le pied sur le côté.
+    - Gardez tendue la jambe qui glisse.
+    - Ramenez-la en vous relevant. Changez de jambe après la série.
+breathing: lower
+cautions: [knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: rushing-the-reps}
+easier: []
+harder: []
+animation:
+  file: slider-lateral-lunge
+  seconds: 3.6
+  angles:
+    knee: [10, 95]
+    hip: [0, 100]
+    hip_side: [0, 45]
+    ankle: [-10, 15]
+    shoulder: [25, 125]
+    elbow: [10, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-0207
+slug: floor-press
+name: {en: Floor Press, fr: Développé au sol avec haltères}
+aliases:
+  en: [Dumbbell Floor Press, DB Floor Press, Dumbbell Floor Chest Press, Two-Dumbbell Floor Press]
+  fr: [Floor press]
+pattern: horizontal_push
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell, mat]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the floor with your knees bent. Hold a dumbbell in each hand above your shoulders, palms facing your feet.
+    - Lower the weight slowly until your upper arms rest on the floor.
+    - Stay still for a moment.
+    - Push the weight up until your arms are straight.
+  fr:
+    - Allongez-vous au sol, genoux pliés. Tenez un haltère dans chaque main au-dessus des épaules, paumes vers les pieds.
+    - Descendez lentement la charge jusqu'à ce que les bras touchent le sol.
+    - Restez un instant immobile.
+    - Poussez la charge jusqu'à tendre les bras.
+breathing: lower
+cautions: [heavy]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: arms-stop-above-the-floor, form: half}
+easier: [machine-chest-press]
+harder: [dumbbell-bench-press, floor-fly]
+animation:
+  file: floor-press
+  seconds: 3.4
+  angles:
+    shoulder: [50, 85]
+    elbow: [25, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

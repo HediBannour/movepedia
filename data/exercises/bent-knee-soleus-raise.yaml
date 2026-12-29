@@ -1,0 +1,55 @@
+id: mv-0182
+slug: bent-knee-soleus-raise
+name: {en: Bent-Knee Soleus Raise, fr: "Montée sur pointes, genoux pliés"}
+aliases:
+  en: [Standing Bent-Knee Soleus Raise, Knee-Bent Calf Raise, Standing Soleus Raise]
+  fr: []
+pattern: ankle
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [step]
+muscles:
+  - {id: calves, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with the balls of your feet on a step and your knees bent, near a support.
+    - Keep the same bend in your knees all the time.
+    - Rise onto your toes.
+    - Lower your heels slowly below the step.
+  fr:
+    - Debout, avant des pieds sur une marche, genoux pliés, près d'un appui.
+    - Gardez toujours la même flexion des genoux.
+    - Montez sur la pointe des pieds.
+    - Descendez lentement les talons sous la marche.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: heels-rise-only-half-of-the-way, form: half}
+  - {id: body-rocks-forward, form: soft}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: bent-knee-soleus-raise
+  seconds: 2.8
+  angles:
+    ankle: [-5, 45]
+    elbow: [95, 120]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

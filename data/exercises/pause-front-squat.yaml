@@ -1,0 +1,59 @@
+id: mv-1478
+slug: pause-front-squat
+name: {en: Pause Front Squat, fr: Squat avant avec pause}
+aliases:
+  en: [Paused Front Squat]
+  fr: [Front squat avec pause]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, muscle, daily]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet about shoulder-width apart, toes turned out a little. Rest the barbell on the front of your shoulders, elbows high.
+    - Bend your hips and knees together and sit down between your heels, chest up.
+    - Go as low as you can with a flat back and your heels down. Stay still for two seconds, elbows high.
+    - Push the floor away and stand up tall.
+  fr:
+    - Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. Posez la barre sur l'avant des épaules, coudes hauts.
+    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+    - Descendez aussi bas que possible en gardant le dos plat et les talons posés. Restez immobile deux secondes, coudes hauts.
+    - Poussez dans le sol et redressez-vous complètement.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: squat-is-too-shallow, form: half}
+easier: [front-squat]
+harder: []
+animation:
+  file: pause-front-squat
+  seconds: 5.2
+  angles:
+    knee: [5, 120]
+    hip: [5, 105]
+    hip_side: [5, 20]
+    ankle: [5, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

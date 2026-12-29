@@ -1,0 +1,59 @@
+id: mv-1145
+slug: wide-stance-leg-press
+name: {en: Wide-Stance Leg Press, fr: Presse à cuisses pieds écartés}
+aliases:
+  en: [Sumo Leg Press]
+  fr: [Presse sumo]
+pattern: squat
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: adductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your back flat and your feet wide and high, toes turned out.
+    - Unlock the platform.
+    - Lower it with your knees following your toes.
+    - Push back through your heels.
+  fr:
+    - Asseyez-vous, dos plaqué, pieds écartés et hauts, orteils vers l'extérieur.
+    - Déverrouillez la plateforme.
+    - Descendez-la, genoux dans l'axe des orteils.
+    - Repoussez par les talons.
+breathing: lower
+cautions: [machine, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: only-half-of-the-way-down-knees, form: half}
+  - {id: back-leaves-the-pad}
+  - {id: knees-stay-locked}
+easier: []
+harder: []
+animation:
+  file: wide-stance-leg-press
+  seconds: 3.8
+  angles:
+    knee: [30, 115]
+    hip: [100, 130]
+    hip_side: [20, 40]
+    ankle: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

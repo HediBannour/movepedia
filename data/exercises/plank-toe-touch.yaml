@@ -1,0 +1,59 @@
+id: mv-1455
+slug: plank-toe-touch
+name: {en: Plank Toe Touch, fr: "Planche, main vers le pied opposé"}
+aliases:
+  en: [Down Dog Toe Touch, Plank to Toe Touch, Plank Opposite Toe Tap]
+  fr: [Planche et toucher de pied]
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength, coordination, mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start in a push-up position, hands under your shoulders.
+    - Push your hips up and back.
+    - Reach one hand under you towards the opposite shin or foot.
+    - Come back to a straight plank and change sides.
+  fr:
+    - Placez-vous en position de pompe, mains sous les épaules.
+    - Poussez les hanches vers le haut et l'arrière.
+    - Allongez une main sous vous vers le tibia ou le pied opposé.
+    - Revenez en planche bien droite et changez de côté.
+breathing: hold
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: plank-toe-touch
+  seconds: 5.2
+  angles:
+    knee: [20, 85]
+    hip: [5, 130]
+    shoulder: [45, 175]
+    elbow: [5, 100]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

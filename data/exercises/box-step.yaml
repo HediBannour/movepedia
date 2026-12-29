@@ -1,0 +1,59 @@
+id: mv-1276
+slug: box-step
+name: {en: Box Step, fr: Pas en carré}
+aliases:
+  en: [Box Step Dance]
+  fr: [Pas de base en carré]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Step forward with your left foot.
+    - Step to the side with your right foot, then close your feet.
+    - Step back with your right foot.
+    - Step to the side with your left foot and close; the steps draw a square.
+  fr:
+    - Avancez le pied gauche.
+    - Faites un pas de côté avec le pied droit, puis fermez.
+    - Reculez le pied droit.
+    - Faites un pas de côté avec le pied gauche et fermez ; les pas dessinent un carré.
+breathing: rhythm
+cautions: [space]
+mistakes:
+  - {id: looking-at-the-feet, form: neck}
+  - {id: knees-stay-locked, form: stiff}
+  - {id: steps-are-too-long, form: long}
+  - {id: rushing-the-steps}
+easier: [grapevine-step]
+harder: []
+animation:
+  file: box-step
+  seconds: 3.6
+  angles:
+    knee: [5, 50]
+    hip: [-25, 20]
+    hip_side: [0, 35]
+    ankle: [-10, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

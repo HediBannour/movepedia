@@ -1,0 +1,58 @@
+id: mv-1648
+slug: forward-stance
+name: {en: Forward Stance, fr: Position longue vers l'avant}
+aliases:
+  en: [Zenkutsu-Dachi, Front Stance, Bow Stance, Gong Bu]
+  fr: [Zenkutsu-dachi, Gong bu]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, endurance, posture]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand tall, then take a long step forward, feet hip-width apart.
+    - Bend the front knee above the foot and straighten the back leg.
+    - Keep both feet flat and your hips facing forward.
+    - Hold with an upright trunk, then change legs.
+  fr:
+    - Debout, bien droit, faites un grand pas vers l'avant, pieds à largeur de hanches.
+    - Pliez le genou avant au-dessus du pied et tendez la jambe arrière.
+    - Gardez les deux pieds à plat et le bassin face à vous.
+    - Tenez, buste droit, puis changez de jambe.
+breathing: hold
+cautions: [knee]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: torso-leans-forward, form: lean}
+  - {id: back-leg-stays-bent, form: bent}
+easier: []
+harder: []
+animation:
+  file: forward-stance
+  seconds: 5.2
+  angles:
+    knee: [15, 85]
+    hip: [5, 65]
+    hip_side: [0, 15]
+    ankle: [-15, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

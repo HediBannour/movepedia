@@ -1,0 +1,57 @@
+id: mv-1788
+slug: bodyweight-hip-thrust
+name: {en: Bodyweight Hip Thrust, fr: Poussée de hanches sans charge}
+aliases:
+  en: [Unweighted Hip Thrust, Bench Hip Thrust]
+  fr: [Hip thrust sans charge]
+pattern: hinge
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [bench]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on the floor with your upper back against a bench, feet flat. Rest your elbows on the bench.
+    - Tuck your chin and tighten your belly.
+    - Push through your heels and lift your hips until your thighs and trunk are level.
+    - Hold for a moment and lower slowly.
+  fr:
+    - Asseyez-vous au sol, haut du dos contre un banc, pieds à plat. Posez les coudes sur le banc.
+    - Rentrez le menton et serrez le ventre.
+    - Poussez dans les talons et montez les hanches jusqu'à aligner cuisses et buste.
+    - Marquez un temps et redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [barbell-hip-thrust]
+animation:
+  file: bodyweight-hip-thrust
+  seconds: 3.4
+  angles:
+    knee: [90, 115]
+    hip: [0, 80]
+    ankle: [-20, 0]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

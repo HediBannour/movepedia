@@ -1,0 +1,67 @@
+id: mv-0499
+slug: copenhagen-plank
+name: {en: Copenhagen Plank, fr: Planche de Copenhague}
+aliases:
+  en: [Copenhagen Side Plank, Copenhagen Adductor Plank, Bench Copenhagen Plank]
+  fr: [Gainage adducteurs]
+pattern: hip_adduction
+position: side
+level: advanced
+goals: [strength]
+practices: []
+equipment: [bench]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: obliques, role: primary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side, supported on one arm, with the upper foot or knee on a bench.
+    - Press the upper leg into the bench and lift your hips.
+    - Bring the lower leg up to the bench.
+    - Hold or lower slowly. Change sides.
+  fr:
+    - Sur le côté, en appui sur un bras, pied ou genou du dessus sur un banc.
+    - Appuyez la jambe du dessus sur le banc et montez le bassin.
+    - Ramenez la jambe du dessous vers le banc.
+    - Tenez ou redescendez lentement. Changez de côté.
+breathing: hold
+cautions: [hard]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: chest-rolls-forward, form: roll}
+  - {id: head-drops-forward, form: neck}
+easier: [dumbbell-side-plank]
+harder: []
+animation:
+  file: copenhagen-plank
+  seconds: 3.6
+  angles:
+    spine: [0, 20]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1111/sms.12585
+    authors: Ishøi et al.
+    title: "Large eccentric strength increase using the Copenhagen Adduction exercise in football: A randomized controlled trial"
+    year: 2016
+    read: abstract
+    claim:
+      en: In young football players, eight weeks of a progressive programme clearly strengthened the inner thighs.
+      fr: Chez de jeunes footballeurs, huit semaines d'un programme progressif ont nettement renforcé l'intérieur des cuisses.
+    passage: The intervention group demonstrated a 35.7% increase in EHAD
+    level: trial
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

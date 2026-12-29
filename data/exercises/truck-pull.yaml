@@ -1,0 +1,63 @@
+id: mv-1051
+slug: truck-pull
+name: {en: Vehicle Pull, fr: Traction de véhicule}
+aliases:
+  en: [Truck Pull]
+  fr: [Tirer un camion]
+pattern: locomotion
+position: standing
+level: advanced
+goals: [strength, power]
+practices: [strongman]
+equipment: [strongman]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Wear a harness fixed to the vehicle, with somebody at the brakes.
+    - Lean far forward with a straight back.
+    - Drive with short, powerful steps.
+    - Keep it moving until the end, then let the driver stop it.
+  fr:
+    - Portez un harnais relié au véhicule, avec une personne au frein.
+    - Penchez-vous loin vers l'avant, dos droit.
+    - Poussez à petits pas puissants.
+    - Gardez le mouvement jusqu'au bout, puis laissez le conducteur freiner.
+breathing: rhythm
+cautions: [hard, back]
+mistakes:
+  - {id: torso-too-upright, form: up}
+  - {id: back-rounds, form: round}
+  - {id: steps-are-too-long, form: long}
+  - {id: hips-rise-above-the-shoulders}
+easier: []
+harder: []
+animation:
+  file: truck-pull
+  seconds: 1.3
+  angles:
+    knee: [5, 100]
+    hip: [-5, 80]
+    hip_side: [0, 15]
+    ankle: [5, 60]
+    shoulder: [50, 90]
+    elbow: [25, 75]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

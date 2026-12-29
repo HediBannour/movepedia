@@ -1,0 +1,59 @@
+id: mv-1000
+slug: korean-dip
+name: {en: Korean Dip, fr: Dips barre dans le dos}
+aliases:
+  en: [Behind-the-Back Dip, Reverse Bar Dip]
+  fr: [Dips coréens]
+pattern: vertical_push
+position: support
+level: advanced
+goals: [strength]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on a bar, hands behind you, then slide forward until your arms carry you.
+    - Lean a little forward with straight legs.
+    - Bend your elbows and lower yourself as far as your shoulders allow.
+    - Push back up.
+  fr:
+    - Asseyez-vous sur une barre, mains derrière vous, et glissez vers l'avant jusqu'à ce que vos bras vous portent.
+    - Penchez-vous un peu vers l'avant, jambes tendues.
+    - Pliez les coudes et descendez selon ce que permettent les épaules.
+    - Repoussez vers le haut.
+breathing: lower
+cautions: [hard, shoulder]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-flare-out, form: flare}
+easier: [straight-bar-dip]
+harder: []
+animation:
+  file: korean-dip
+  seconds: 3.4
+  angles:
+    hip: [5, 25]
+    shoulder: [25, 80]
+    elbow: [25, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

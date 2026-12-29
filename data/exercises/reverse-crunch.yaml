@@ -1,0 +1,56 @@
+id: mv-0476
+slug: reverse-crunch
+name: {en: Reverse Crunch, fr: Enroulement du bassin}
+aliases:
+  en: [Reverse Crunches, Reverse Ab Curl, Hip Curl]
+  fr: [Crunch inversé]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees above your hips.
+    - Curl your pelvis off the floor and bring your knees towards your chest.
+    - Do not use a swing.
+    - Lower your pelvis slowly.
+  fr:
+    - Allongez-vous sur le dos, genoux au-dessus des hanches.
+    - Enroulez le bassin et ramenez les genoux vers la poitrine.
+    - Ne prenez pas d'élan.
+    - Reposez lentement le bassin.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [lying-straight-leg-raise, hip-lift-with-legs-up, decline-reverse-crunch]
+animation:
+  file: reverse-crunch
+  seconds: 3
+  angles:
+    knee: [90, 110]
+    spine: [0, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,136 @@
+# Bench presses, push-ups, dips and planches that differ from a page by the grip, the load, the support or the rhythm.
+@paused-bench-press|barbell-bench-press|goals=strength,muscle >|Développé couché avec pause|Barbell Pause Bench Press, Competition Bench Press, Long-Pause Bench Press|Bench press avec pause
+3+Stay still on your chest for one to two seconds, without relaxing.
+3+Restez immobile sur la poitrine une à deux secondes, sans relâcher.
+@feet-up-bench-press|barbell-bench-press|ca=bench,balance >|Développé couché, pieds levés|Feet-Up Barbell Bench Press, Legs-Up Bench Press, Feet-In-The-Air Bench Press|Bench press pieds levés
+1=Lie on the bench with your eyes under the bar and your shoulder blades pulled together. Lift your feet, hips and knees bent. Hold the barbell with your palms facing your feet. | 3+Keep your lower back on the bench.
+1=Allongez-vous sur le banc, les yeux sous la barre, omoplates serrées. Levez les pieds, hanches et genoux pliés. Tenez la barre paumes vers les pieds. | 3+Gardez le bas du dos sur le banc.
+@bench-press-with-chains|barbell-bench-press|goals=strength,power >|Développé couché avec chaînes|Chain Bench Press, Barbell Bench Press with Chains|Bench press avec chaînes
+1+Chains hang from both ends of the bar: they leave the floor as you push, so the weight grows on the way up.
+1+Des chaînes pendent aux deux bouts de la barre : elles quittent le sol quand vous poussez et la charge augmente vers le haut.
+@bench-press-with-bands|barbell-bench-press|goals=strength,power eq=barbell,bench,rack,band ca=bench,band >|Développé couché avec élastiques|Banded Bench Press, Bench Press Against Bands|Bench press avec élastiques
+1+Bands run from the floor over both ends of the bar and pull harder as you push.
+1+Des élastiques relient le sol aux deux bouts de la barre et tirent plus fort quand vous poussez.
+@reverse-band-bench-press|barbell-bench-press|goals=strength eq=barbell,bench,rack,band ca=bench,band|Développé couché allégé par des élastiques|Lightened Bench Press, Band-Assisted Bench Press|Bench press élastiques inversés
+1+Bands hung from the top of the rack hold part of the weight, mostly near your chest.
+1+Des élastiques fixés en haut du rack portent une partie de la charge, surtout près de la poitrine.
+@close-grip-floor-press|barbell-floor-press||Développé au sol à la barre, prise serrée|Close-Grip Barbell Floor Press, Narrow-Grip Floor Press|Floor press prise serrée
+1=Lie on the floor with your knees bent. Hold the barbell with your hands about shoulder width apart. | 2+Keep your elbows close to your sides.
+1=Allongez-vous au sol, genoux pliés. Tenez la barre, mains à peu près à largeur d'épaules. | 2+Gardez les coudes près du corps.
+@close-grip-incline-bench-press|barbell-incline-bench-press||Développé incliné, prise serrée|Incline Close-Grip Bench Press, Narrow-Grip Incline Press|
+1=Set the bench at about 30 degrees and lie back with your feet flat and your shoulder blades pulled together. Hold the barbell with your hands about shoulder width apart. | 3=Lower it slowly to your upper chest, elbows close to your sides.
+1=Réglez le banc à environ 30 degrés et allongez-vous, pieds à plat, omoplates serrées. Tenez la barre, mains à peu près à largeur d'épaules. | 3=Descendez-la lentement vers le haut de la poitrine, coudes près du corps.
+@reverse-grip-incline-bench-press|barbell-incline-bench-press|L=a >|Développé incliné, prise inversée|Incline Reverse-Grip Bench Press, Underhand Incline Bench Press|
+1=Set the bench at about 30 degrees and lie back with your feet flat and your shoulder blades pulled together. Hold the bar with your palms facing your head, thumbs wrapped around it. | 3=Lower it slowly to your chest, elbows close to your sides.
+1=Réglez le banc à environ 30 degrés et allongez-vous, pieds à plat, omoplates serrées. Tenez la barre paumes vers la tête, pouces bien enroulés autour. | 3=Descendez-la lentement vers la poitrine, coudes près du corps.
+@alternating-dumbbell-bench-press|dumbbell-bench-press|goals=strength,muscle,balance >|Développé couché alterné avec haltères|Alternating DB Bench Press, Alternating Dumbbell Chest Press|
+2=Keep one arm straight and lower the other weight slowly beside your chest. | 4=Push it back up, then change arms. Do not let your trunk roll.
+2=Gardez un bras tendu et descendez lentement l'autre haltère à côté de la poitrine. | 4=Repoussez-le, puis changez de bras. Ne laissez pas le buste rouler.
+@alternating-kettlebell-floor-press|kettlebell-floor-press|goals=strength,muscle,balance|Développé au sol alterné avec kettlebells|Alternating KB Floor Press|
+2=Keep one arm straight and lower the other weight slowly until your upper arm rests on the floor. | 4=Push the weight back up, then change arms.
+2=Gardez un bras tendu et descendez lentement l'autre charge jusqu'à poser l'arrière du bras au sol. | 4=Repoussez la charge, puis changez de bras.
+@single-arm-dumbbell-floor-press|floor-press|goals=strength,balance +uni|Développé au sol à un bras avec haltère|One-Arm Dumbbell Floor Press, Single-Arm Floor Press, DB Single-Arm Floor Press|
+1=Lie on the floor with your knees bent. Hold one dumbbell above your shoulder. | 2=Tighten your trunk and lower the weight slowly until your upper arm rests on the floor. | 4=Push the weight up until your arm is straight. Change arms after your set.
+1=Allongez-vous au sol, genoux pliés. Tenez un haltère au-dessus de l'épaule. | 2=Serrez le ventre et descendez lentement la charge jusqu'à poser l'arrière du bras au sol. | 4=Poussez la charge jusqu'à tendre le bras. Changez de bras après la série.
+@single-arm-kettlebell-floor-press|kettlebell-floor-press|L=b goals=strength,balance +uni|Développé au sol à un bras avec kettlebell|One-Arm Kettlebell Floor Press, KB Single-Arm Floor Press|
+1=Lie on the floor with your knees bent. Hold one kettlebell above your shoulder, the bell resting against your forearm. | 2=Tighten your trunk and lower the weight slowly until your upper arm rests on the floor. | 4=Push the weight up until your arm is straight. Change arms after your set.
+1=Allongez-vous au sol, genoux pliés. Tenez un kettlebell au-dessus de l'épaule, la boule contre l'avant-bras. | 2=Serrez le ventre et descendez lentement la charge jusqu'à poser l'arrière du bras au sol. | 4=Poussez la charge jusqu'à tendre le bras. Changez de bras après la série.
+@stability-ball-dumbbell-bench-press|dumbbell-bench-press|L=i goals=strength,balance eq=dumbbell,ball ca=bench,balance >|Développé couché sur ballon avec haltères|Swiss Ball Dumbbell Press, Stability Ball Chest Press, DB Press on Stability Ball|
+1=Sit on a large ball and walk your feet forward until your head and upper back rest on it, hips level with your knees. Hold a dumbbell in each hand above your shoulders, palms facing your feet. | 3=Keep your hips high and your wrists straight above your elbows.
+1=Assis sur un gros ballon, avancez les pieds jusqu'à y poser la tête et le haut du dos, hanches à hauteur des genoux. Tenez un haltère dans chaque main au-dessus des épaules, paumes vers les pieds. | 3=Gardez les hanches hautes et les poignets droits au-dessus des coudes.
+@stability-ball-dumbbell-fly|dumbbell-chest-fly|L=i goals=muscle,balance eq=dumbbell,ball ca=shoulder,balance >|Écarté couché sur ballon avec haltères|Swiss Ball Dumbbell Fly, Stability Ball Chest Fly|
+1=Sit on a large ball and walk your feet forward until your head and upper back rest on it, hips level with your knees. Hold a light dumbbell in each hand above your shoulders, palms facing each other.
+1=Assis sur un gros ballon, avancez les pieds jusqu'à y poser la tête et le haut du dos, hanches à hauteur des genoux. Tenez un haltère léger dans chaque main au-dessus des épaules, paumes face à face.
+@single-arm-dumbbell-fly|dumbbell-chest-fly|goals=muscle,balance +uni|Écarté couché à un bras avec haltère|One-Arm Dumbbell Fly, Single-Arm DB Chest Fly|
+1=Lie on the bench with your feet flat and wide. Hold one dumbbell above your shoulder, palm facing in. | 2=Bend your elbow a little and keep that bend; tighten your trunk so that you do not roll. | 3=Open your arm in a wide arc until you feel your chest stretch. | 4=Bring the weight back above you in the same arc. Change arms after your set.
+1=Allongez-vous sur le banc, pieds à plat et écartés. Tenez un haltère au-dessus de l'épaule, paume vers l'intérieur. | 2=Pliez légèrement le coude et gardez cet angle ; serrez le ventre pour ne pas rouler. | 3=Ouvrez le bras en grand arc jusqu'à sentir la poitrine s'étirer. | 4=Ramenez la charge au-dessus de vous par le même arc. Changez de bras après la série.
+@incline-cable-fly|cable-bench-chest-fly|eq=cable,incline_bench|Écarté incliné aux poulies|Incline Bench Cable Fly, Incline Cable Chest Fly|
+1=Set a bench at about 30 degrees between two low pulleys. Lie back with your feet flat and hold one handle in each hand. | 4=Bring your hands together above your upper chest in the same arc.
+1=Placez un banc à environ 30 degrés entre deux poulies basses. Allongez-vous, pieds à plat, une poignée dans chaque main. | 4=Ramenez les mains au-dessus du haut de la poitrine par le même arc.
+@band-chest-press|cable-chest-press|eq=band ca=band|Développé poitrine debout avec élastique|Banded Chest Press, Standing Band Chest Press, Resistance Band Chest Press|
+1=Fix a band behind you at chest height. Stand with one foot in front of the other and hold one end in each hand beside your chest. | 3=Push both hands forward until your arms are straight, without leaning.
+1=Fixez un élastique derrière vous à hauteur de poitrine. Debout, un pied devant l'autre, tenez une extrémité dans chaque main, près de la poitrine. | 3=Poussez les deux mains vers l'avant jusqu'à tendre les bras, sans vous pencher.
+@seated-cable-chest-press|cable-chest-press|pos=seated eq=cable,bench|Développé assis à la poulie|Cable Seated Press, Seated Cable Press|
+1=Sit tall with your back to the pulleys, feet flat, one handle in each hand beside your chest. | 3=Push both hands forward until your arms are straight.
+1=Assis bien droit, dos aux poulies, pieds à plat, une poignée dans chaque main près de la poitrine. | 3=Poussez les deux mains vers l'avant jusqu'à tendre les bras.
+@decline-diamond-push-up|decline-push-up|L=a >|Pompe diamant pieds surélevés|Feet-Elevated Diamond Push-Up, Decline Close-Grip Push-Up|
+1=Place your hands together on the floor under your chest, thumbs and index fingers touching, and your feet on a bench. | 3+Keep your elbows close to your sides.
+1=Posez les mains l'une contre l'autre au sol sous la poitrine, pouces et index en contact, et les pieds sur un banc. | 3+Gardez les coudes près du corps.
+@knee-diamond-push-up|bodyweight-knee-push-ups|>|Pompe diamant sur les genoux|Kneeling Diamond Push-Up, Knee Close-Grip Push-Up, Knee Tricep Push-Up|
+1=Place your hands together on the floor under your chest, thumbs and index fingers touching, and put your knees on the floor. | 2=Make one straight line from your head to your knees and tighten your belly. | 3+Keep your elbows close to your sides.
+1=Posez les mains l'une contre l'autre au sol sous la poitrine, pouces et index en contact, et posez les genoux. | 2=Alignez la tête, les hanches et les genoux et serrez le ventre. | 3+Gardez les coudes près du corps.
+@wide-knee-push-up|bodyweight-knee-push-ups||Pompe large sur les genoux|Kneeling Wide Push-Up, Wide-Grip Knee Push-Up|
+1=Place your hands on the floor, clearly wider than your shoulders, and put your knees on the floor. | 2=Make one straight line from your head to your knees and tighten your belly.
+1=Posez les mains au sol, nettement plus écartées que les épaules, et posez les genoux. | 2=Alignez la tête, les hanches et les genoux et serrez le ventre.
+@single-leg-push-up|push-up|L=i goals=strength,balance >|Pompe sur une jambe|One-Leg Push-Up, Push-Up with One Leg Raised|
+1+Lift one foot off the floor. | 4+Change legs after your set.
+1+Décollez un pied du sol. | 4+Changez de jambe après la série.
+@tempo-push-up|push-up|L=i goals=strength,muscle >|Pompe à descente lente|Slow Push-Up, Slow Eccentric Push-Up|Pompe tempo
+3+Take about three seconds to go down.
+3+Prenez environ trois secondes pour descendre.
+@push-up-hold|push-up|L=i goals=strength,endurance br=hold ca=hold,wrist +time >|Pompe tenue en bas|Low Push-Up Hold, Isometric Push-Up, Bottom Push-Up Hold|Pompe isométrique
+3=Bend your elbows, lower your chest close to the floor and stay there. | 4=Hold still and keep breathing, then push the floor away or put your knees down.
+3=Pliez les coudes, descendez la poitrine près du sol et restez là. | 4=Tenez sans bouger, en respirant, puis repoussez le sol ou posez les genoux.
+@push-up-jack|push-up|L=i goals=endurance,conditioning,strength ca=wrist,cardio >|Pompe avec écart de jambes|Jack Push-Up, Jumping Jack Push-Up|Pompe jack
+3=Jump your feet apart as you bend your elbows and lower your chest close to the floor. | 4=Push the floor away and jump your feet back together.
+3=Écartez les pieds d'un petit saut en pliant les coudes et descendez la poitrine près du sol. | 4=Repoussez le sol en ramenant les pieds d'un petit saut.
+@deficit-push-up|push-up|L=i eq=block ca=wrist,shoulder >|Pompe surélevée, mains sur deux blocs|Deep Push-Up, Push-Up on Blocks|Pompe en amplitude
+1=Place your hands on two firm blocks, a little wider than your shoulders, and walk your feet back. | 3=Bend your elbows and lower your chest between the blocks, as low as is comfortable for your shoulders.
+1=Posez les mains sur deux blocs stables, un peu plus écartés que les épaules, et reculez les pieds. | 3=Pliez les coudes et descendez la poitrine entre les blocs, aussi bas que vos épaules le permettent sans gêne.
+@medicine-ball-push-up|push-up|L=i goals=strength,muscle,balance eq=medicine_ball ca=wrist,balance >|Pompe, mains sur un médecine-ball|Med Ball Push-Up, Two-Hand Medicine Ball Push-Up|
+1=Place both hands on a medicine ball under your chest, on a floor that does not slip, and walk your feet back. | 3=Bend your elbows close to your sides and lower your chest towards the ball. | 4=Push up until your arms are straight, without letting the ball roll.
+1=Posez les deux mains sur un médecine-ball sous la poitrine, sur un sol qui ne glisse pas, et reculez les pieds. | 3=Pliez les coudes près du corps et descendez la poitrine vers le ballon. | 4=Poussez jusqu'à tendre les bras, sans laisser rouler le ballon.
+@stability-ball-push-up|incline-push-up|L=i goals=strength,balance eq=ball ca=wrist,balance >|Pompe, mains sur un gros ballon|Swiss Ball Push-Up, Hands-on-Ball Push-Up|Pompe swiss ball
+1=Place your hands on the sides of a large ball, under your chest, and walk your feet back until your body is straight. | 3=Bend your elbows and lower your chest towards the ball. | 4=Push up until your arms are straight, without letting the ball roll.
+1=Posez les mains sur les côtés d'un gros ballon, sous la poitrine, et reculez les pieds jusqu'à aligner le corps. | 3=Pliez les coudes et descendez la poitrine vers le ballon. | 4=Poussez jusqu'à tendre les bras, sans laisser rouler le ballon.
+@weighted-push-up|push-up|L=i goals=strength,muscle eq=plate >|Pompe lestée|Plate-Loaded Push-Up, Loaded Push-Up|
+1+Ask someone to place a plate flat on your upper back.
+1+Demandez à quelqu'un de poser un disque à plat sur le haut du dos.
+@band-push-up|push-up|L=i goals=strength,muscle eq=band ca=wrist,band >|Pompe avec élastique|Banded Push-Up, Resistance Band Push-Up|
+1=Pass a band across your upper back and hold its ends under your palms. Place your hands under your shoulders or a little wider, and walk your feet back. | 4+The band pulls harder as you rise.
+1=Passez un élastique sur le haut du dos et tenez ses extrémités sous les paumes. Posez les mains sous les épaules ou un peu plus larges et reculez les pieds. | 4+L'élastique tire plus fort en montant.
+@knuckle-push-up|push-up|L=i ca=comfort|Pompe sur les poings|Fist Push-Up|
+1=Place your fists on a soft surface under your shoulders, wrists straight, and walk your feet back.
+1=Posez les poings sur une surface souple sous les épaules, poignets droits, et reculez les pieds.
+@sphinx-push-up|push-up|L=i goals=strength,muscle eq=mat ca=elbow >|Pompe du sphinx|Forearm-to-Straight-Arm Push-Up, Tricep Extension Push-Up|Pompe avant-bras au sol
+1=Rest on your forearms and toes, hands flat on the floor, elbows a little in front of your shoulders. | 3=Press your palms into the floor and straighten both elbows together. | 4=Bend your elbows slowly until your forearms touch the floor again.
+1=En appui sur les avant-bras et les orteils, mains à plat, coudes un peu en avant des épaules. | 3=Appuyez les paumes dans le sol et tendez les deux coudes ensemble. | 4=Pliez lentement les coudes jusqu'à reposer les avant-bras.
+@push-up-with-shoulder-tap|push-up|L=i goals=strength,balance,endurance >|Pompe et main à l'épaule|Shoulder Tap Push-Up, Push-Up Shoulder Taps|
++4=At the top, touch one shoulder with the opposite hand, then the other, without letting your hips turn.
++4=En haut, touchez une épaule avec la main opposée, puis l'autre, sans laisser tourner le bassin.
+@dive-bomber-push-up|hindu-push-up|L=a >|Pompe du bombardier en piqué|Dive Bomber, Dive Bomber Pushup|Pompe dive bomber
+4=Bend your elbows and glide back the same way, chest close to the floor, until your hips are high again.
+4=Pliez les coudes et revenez par le même chemin, poitrine près du sol, jusqu'à relever les hanches.
+@freestanding-handstand-push-up|wall-handstand-push-up|eq=mat goals=strength,balance >|Pompe en équilibre sans mur|Free Handstand Push-Up, Freestanding HSPU|Pompe en ATR libre
+1=Kick up to a handstand and find your balance. | 2=Bend your elbows slowly and lower your head a little in front of your hands, body tight. | 4=Push up until your arms are straight and find your balance again.
+1=Montez en équilibre sur les mains et stabilisez-vous. | 2=Pliez lentement les coudes et descendez la tête un peu en avant des mains, corps gainé. | 4=Poussez jusqu'à tendre les bras et retrouvez l'équilibre.
+@elevated-pike-push-up|pike-push-up|L=a eq=box >|Pompe en V, pieds surélevés|Feet-Elevated Pike Push-Up, Box Pike Push-Up, Decline Pike Push-Up|Pike push-up pieds surélevés
+1=Put your feet on a box and your hands on the floor, hips high above your shoulders. | 4=Push the floor away until your arms are straight.
+1=Pieds sur une caisse, mains au sol, hanches hautes au-dessus des épaules. | 4=Repoussez le sol jusqu'à tendre les bras.
+@advanced-tuck-planche|tuck-planche|eq=mat >|Planche groupée, dos plat|Advanced Tucked Planche, Flat-Back Tuck Planche, Open Tuck Planche|Planche groupée avancée
+3=Lift your feet with your knees bent, then move your knees away from your chest until your back is flat and your hips are level with your shoulders. | 4=Hold with your arms locked and keep breathing.
+3=Décollez les pieds, genoux pliés, puis éloignez les genoux de la poitrine jusqu'à avoir le dos plat, hanches à hauteur d'épaules. | 4=Tenez bras verrouillés, en respirant.
+@straddle-planche|tuck-planche|eq=mat >|Planche jambes écartées|Straddled Planche|Planche écart
+3=Lift your feet and stretch both legs back, spread wide, until your body is level. | 4=Hold with your arms locked, hips level with your shoulders, and keep breathing.
+3=Décollez les pieds et tendez les deux jambes vers l'arrière, très écartées, jusqu'à être à l'horizontale. | 4=Tenez bras verrouillés, hanches à hauteur d'épaules, en respirant.
+@weighted-dips|parallel-bar-dips|L=a eq=dip_bars,plate >|Dips lestés|Weighted Parallel Bar Dips, Belt Dips, Loaded Dips|
+1=Hang a plate from a dip belt. Hold yourself up on the bars with straight arms, shoulders down. | 3=Lower yourself slowly until your upper arms are about level.
+1=Accrochez un disque à une ceinture de lest. En appui sur les barres, bras tendus, épaules basses. | 3=Descendez lentement jusqu'à ce que les bras soient à peu près à l'horizontale.
+@triceps-dips|parallel-bar-dips||Dips buste droit|Upright Dips, Tricep Parallel Bar Dips|Dips triceps
+2=Keep your trunk upright and bend your elbows straight back, close to your sides.
+2=Gardez le buste droit et pliez les coudes vers l'arrière, près du corps.
+@band-assisted-dips|parallel-bar-dips|L=b eq=dip_bars,band ca=shoulder,band <|Dips assistés par un élastique|Banded Dips, Assisted Dips with Band|
+1=Stretch a strong band between the two bars and put your knees on it. Hold yourself up with straight arms, shoulders down.
+1=Tendez un élastique solide entre les deux barres et posez-y les genoux. En appui, bras tendus, épaules basses.
+@machine-assisted-dips|parallel-bar-dips|L=b eq=machine ca=shoulder,machine <|Dips assistés à la machine|Assisted Dip Machine, Assisted Dips|
+1=Choose how much help you want: the bigger the weight, the easier it is. Kneel on the pad and hold yourself up with straight arms, shoulders down.
+1=Réglez l'aide : plus la charge est grande, plus c'est facile. À genoux sur le coussin, en appui bras tendus, épaules basses.
+@feet-elevated-bench-dips|bench-dips|eq=bench >|Dips entre deux bancs|Elevated Bench Dips, Bench Dips with Feet Up, Two-Bench Dips|
+1=Place your hands on the edge of a bench beside your hips and your heels on a second bench in front of you, then slide your hips off.
+1=Placez les mains au bord d'un banc, à côté des hanches, et les talons sur un second banc devant vous, puis avancez les hanches dans le vide.
+@weighted-bench-dips|feet-elevated-bench-dips|L=a eq=bench,plate >|Dips entre deux bancs, lestés|Plate-Loaded Bench Dips, Loaded Bench Dips|
+1+Ask someone to lay a plate flat on your thighs.
+1+Demandez à quelqu'un de poser un disque à plat sur vos cuisses.
+@scapular-dips|parallel-bar-dips|L=b goals=strength,posture,warmup <|Dips d'omoplates|Scap Dips, Straight-Arm Dips, Shoulder-Blade Dips|Dips scapulaires
+2=Without bending your elbows, let your body sink and your shoulders rise towards your ears. | 3=Push the bars down and lift your body by lowering your shoulders. | 4=Hold for a moment and start again.
+2=Sans plier les coudes, laissez descendre le corps et monter les épaules vers les oreilles. | 3=Poussez sur les barres et soulevez le corps en abaissant les épaules. | 4=Marquez un temps et recommencez.

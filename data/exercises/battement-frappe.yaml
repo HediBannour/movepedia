@@ -1,0 +1,57 @@
+id: mv-1355
+slug: battement-frappe
+name: {en: Frappé, fr: Battement frappé}
+aliases:
+  en: [Ballet Frappé]
+  fr: [Frappé]
+pattern: balance
+position: standing
+level: intermediate
+goals: [coordination, power]
+practices: [dance]
+equipment: [support]
+muscles:
+  - {id: quads, role: primary}
+  - {id: calves, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg beside a support, the other foot at your ankle.
+    - Send that foot out to the side in one quick strike, until the knee is straight.
+    - Bring it back to the ankle under control.
+    - Keep your thigh still and the rhythm even. Change legs.
+  fr:
+    - Debout sur une jambe, près d'un appui, l'autre pied à la cheville.
+    - Lancez ce pied sur le côté d'un geste vif, jusqu'à tendre le genou.
+    - Ramenez-le à la cheville en contrôlant.
+    - Gardez la cuisse immobile et le rythme régulier. Changez de jambe.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: whole-leg-swings, form: thigh}
+  - {id: hip-lifts-to-help, form: hitch}
+  - {id: leg-does-not-straighten, form: knees}
+easier: []
+harder: []
+animation:
+  file: battement-frappe
+  seconds: 1.5
+  angles:
+    knee: [5, 70]
+    hip: [0, 25]
+    ankle: [-50, 10]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

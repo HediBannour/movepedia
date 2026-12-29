@@ -1,0 +1,59 @@
+id: mv-1748
+slug: cable-lateral-lunge
+name: {en: Cable Lateral Lunge, fr: Fente latérale à la poulie}
+aliases:
+  en: [Low-Pulley Lateral Lunge, Cable Side Lunge, Cable Goblet Lateral Lunge]
+  fr: [Fente de côté à la poulie basse]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, mobility]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Face a low pulley and hold the handle with both hands in front of your chest.
+    - Step out to the side and sit back over that leg. The cable helps you to keep your balance.
+    - Keep the other leg straight, foot flat.
+    - Push back to the middle and change sides.
+  fr:
+    - Face à une poulie basse, tenez la poignée à deux mains devant la poitrine.
+    - Faites un grand pas de côté et asseyez-vous sur cette jambe. Le câble vous aide à garder l'équilibre.
+    - Gardez l'autre jambe tendue, pied à plat.
+    - Repoussez vers le centre et changez de côté.
+breathing: lower
+cautions: [knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: not-deep-enough, form: half}
+easier: []
+harder: []
+animation:
+  file: cable-lateral-lunge
+  seconds: 5.6
+  angles:
+    knee: [5, 95]
+    hip: [0, 95]
+    hip_side: [0, 45]
+    ankle: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

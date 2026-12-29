@@ -1,0 +1,71 @@
+id: mv-0099
+slug: barbell-romanian-deadlift
+name: {en: Barbell Romanian Deadlift, fr: Soulevé de terre roumain à la barre}
+aliases:
+  en: [Romanian Deadlift, RDL, Barbell RDL, BB Romanian Deadlift]
+  fr: [Soulevé de terre roumain, RDL, Romanian deadlift]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart and your knees slightly bent. Hold the barbell in front of your thighs, palms facing you.
+    - Push your hips back and let the weight slide down along your legs, back flat.
+    - Stop when you feel the back of your thighs stretch.
+    - Push your hips forward to stand up.
+  fr:
+    - Debout, pieds à largeur de hanches, genoux légèrement pliés. Tenez la barre devant les cuisses, paumes vers vous.
+    - Reculez les hanches et laissez la charge glisser le long des jambes, dos plat.
+    - Arrêtez-vous quand l'arrière des cuisses s'étire.
+    - Poussez les hanches vers l'avant pour vous redresser.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [dumbbell-stiff-leg-deadlift, cable-romanian-deadlift, smith-machine-romanian-deadlift, dumbbell-romanian-deadlift]
+harder: [deficit-barbell-romanian-deadlift, paused-romanian-deadlift, snatch-grip-romanian-deadlift]
+animation:
+  file: barbell-romanian-deadlift
+  seconds: 4
+  angles:
+    knee: [10, 45]
+    hip: [5, 105]
+    shoulder: [20, 55]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1371/journal.pone.0229507
+    authors: Martín-Fuentes et al.
+    title: Electromyographic activity in deadlift exercise and its variants. A systematic review
+    year: 2020
+    read: abstract
+    claim:
+      en: In a review of studies, this version made the hamstrings work more than the lower back.
+      fr: Dans une revue d'études, cette version a fait travailler les ischio-jambiers plus que le bas du dos.
+    passage: the Romanian Deadlift is associated with lower activation for erector spinae than for biceps femoris and semitendinosus
+    level: systematic-review
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

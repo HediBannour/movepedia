@@ -1,0 +1,56 @@
+id: mv-0210
+slug: kettlebell-incline-bench-press
+name: {en: Kettlebell Incline Bench Press, fr: Développé incliné avec kettlebells}
+aliases:
+  en: [KB Incline Bench Press, Incline Kettlebell Press, Kettlebell Incline Press, Double Kettlebell Incline Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [kettlebell, incline_bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the bench at about 30 degrees and lie back with your feet flat and your shoulder blades pulled together. Hold a kettlebell in each hand above your shoulders.
+    - Bend your elbows and lower the weights slowly beside your chest.
+    - Keep your wrists straight above your elbows.
+    - Push the weights up until your arms are straight.
+  fr:
+    - Réglez le banc à 30 degrés environ et installez-vous, pieds à plat, omoplates serrées. Tenez un kettlebell dans chaque main au-dessus des épaules.
+    - Pliez les coudes et descendez lentement les charges de chaque côté de la poitrine.
+    - Gardez les poignets droits, au-dessus des coudes.
+    - Poussez les charges jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: []
+harder: []
+animation:
+  file: kettlebell-incline-bench-press
+  seconds: 3.4
+  angles:
+    shoulder: [55, 90]
+    elbow: [20, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

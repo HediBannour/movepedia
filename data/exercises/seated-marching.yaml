@@ -1,0 +1,55 @@
+id: mv-0774
+slug: seated-marching
+name: {en: Seated Marching, fr: Marche assise}
+aliases:
+  en: [Seated March, Chair Marching, Seated Knee Lifts]
+  fr: [Montées de genoux assis]
+pattern: trunk_stability
+position: seated
+level: beginner
+goals: [daily, warmup]
+practices: [office]
+equipment: [chair]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall at the front of a chair, away from the backrest.
+    - Lift one knee a few centimetres.
+    - Lower it and lift the other one.
+    - Keep a steady rhythm and a still trunk.
+  fr:
+    - Asseyez-vous bien droit au bord d'une chaise, sans toucher le dossier.
+    - Levez un genou de quelques centimètres.
+    - Reposez-le et levez l'autre.
+    - Gardez un rythme régulier et le buste immobile.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: torso-leans-back, form: lean}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: steps-too-quick, form: tempo}
+easier: []
+harder: [standing-knee-to-elbow]
+animation:
+  file: seated-marching
+  seconds: 3.4
+  angles:
+    knee: [85, 110]
+    hip: [90, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

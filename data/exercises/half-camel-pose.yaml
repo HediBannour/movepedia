@@ -1,0 +1,55 @@
+id: mv-1592
+slug: half-camel-pose
+name: {en: Half Camel Pose, fr: Posture du demi-chameau}
+aliases:
+  en: [Ardha Ustrasana, One-Arm Camel Pose, Half Camel]
+  fr: [Ardha Ustrasana]
+pattern: trunk_extension
+position: kneeling
+level: beginner
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Kneel with your knees hip-width apart and your trunk upright.
+    - Push your hips forward and lift your chest.
+    - Reach back with one hand to your heel and raise the other arm.
+    - Keep your neck long and breathe. Come up slowly and change sides.
+  fr:
+    - À genoux, genoux à largeur de hanches, buste droit.
+    - Avancez les hanches et montez la poitrine.
+    - Amenez une main vers le talon et levez l'autre bras.
+    - Gardez la nuque longue et respirez. Remontez lentement et changez de côté.
+breathing: calm
+cautions: [spine, neckcare]
+mistakes:
+  - {id: neck-folds-back, form: neck}
+  - {id: hips-leave-the-knees, form: hips}
+easier: []
+harder: [camel-pose]
+animation:
+  file: half-camel-pose
+  seconds: 6.4
+  angles:
+    shoulder: [10, 80]
+    spine: [0, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

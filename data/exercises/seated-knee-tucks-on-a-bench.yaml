@@ -1,0 +1,57 @@
+id: mv-0860
+slug: seated-knee-tucks-on-a-bench
+name: {en: Seated Knee Tucks on a Bench, fr: "Genoux à la poitrine, assis sur un banc"}
+aliases:
+  en: [Bench Knee Tucks, Seated Leg Tucks, Seated Knee Raise]
+  fr: [Rentrés de genoux sur banc]
+pattern: trunk_flexion
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [bench]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit across a bench and hold the edge behind you.
+    - Lean back and stretch your legs just above the floor.
+    - Bring your knees and chest together.
+    - Stretch out again without touching the floor.
+  fr:
+    - Asseyez-vous en travers d'un banc et tenez le bord derrière vous.
+    - Penchez-vous en arrière et tendez les jambes juste au-dessus du sol.
+    - Rapprochez les genoux et la poitrine.
+    - Tendez de nouveau sans toucher le sol.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: only-half-of-the-way-hips, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [crunches]
+harder: [v-up]
+animation:
+  file: seated-knee-tucks-on-a-bench
+  seconds: 2.8
+  angles:
+    knee: [15, 125]
+    hip: [60, 120]
+    shoulder: [30, 50]
+    elbow: [50, 75]
+    spine: [5, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-1985
+slug: close-grip-pull-up
+name: {en: Close-Grip Pull-Up, fr: "Traction, prise serrée"}
+aliases:
+  en: [Narrow-Grip Pull-Up, Close-Grip Overhand Pull-Up]
+  fr: [Pull-up prise serrée]
+pattern: vertical_pull
+position: hanging
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: biceps, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms. Palms face away from you, hands closer than your shoulders.
+    - Pull your shoulders down, away from your ears.
+    - Pull your chest towards the bar until your chin is above it.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Suspendez-vous à la barre, bras tendus. Paumes vers l'avant, mains plus rapprochées que les épaules.
+    - Abaissez les épaules, loin des oreilles.
+    - Tirez la poitrine vers la barre jusqu'à passer le menton.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: chin-stays-below-the-bar, form: half}
+  - {id: legs-kick-to-help, form: kick}
+  - {id: chin-reaches-for-the-bar, form: neck}
+easier: []
+harder: []
+animation:
+  file: close-grip-pull-up
+  seconds: 3.4
+  angles:
+    shoulder: [35, 170]
+    elbow: [25, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

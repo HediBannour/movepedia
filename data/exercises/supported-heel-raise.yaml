@@ -1,0 +1,53 @@
+id: mv-0782
+slug: supported-heel-raise
+name: {en: Supported Heel Raise, fr: Montée sur la pointe des pieds avec appui}
+aliases:
+  en: [Standing Heel Raise with Support, Bodyweight Calf Raise]
+  fr: [Mollets debout avec appui]
+pattern: ankle
+position: standing
+level: beginner
+goals: [strength, daily]
+practices: [office]
+equipment: [support]
+muscles:
+  - {id: calves, role: primary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall and rest your fingertips on a stable support.
+    - Rise onto the balls of both feet.
+    - Pause at the top.
+    - Lower slowly until your heels touch the floor.
+  fr:
+    - Debout, posez le bout des doigts sur un appui stable.
+    - Montez sur l'avant des deux pieds.
+    - Marquez un temps en haut.
+    - Redescendez lentement jusqu'à poser les talons.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: heels-rise-only-half-of-the-way, form: half}
+  - {id: leaning-on-the-hands, form: lean}
+  - {id: rushing-the-reps, form: tempo}
+easier: [seated-heel-raises]
+harder: [single-leg-standing-calf-raise, barbell-standing-calf-raise]
+animation:
+  file: supported-heel-raise
+  seconds: 3
+  angles:
+    ankle: [-25, 5]
+    elbow: [5, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

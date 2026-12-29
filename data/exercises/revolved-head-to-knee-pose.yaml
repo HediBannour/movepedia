@@ -1,0 +1,56 @@
+id: mv-1596
+slug: revolved-head-to-knee-pose
+name: {en: Revolved Head-to-Knee Pose, fr: "Inclinaison latérale, une jambe pliée"}
+aliases:
+  en: [Parivrtta Janu Sirsasana, Revolved Seated Head to Knee]
+  fr: [Parivrtta Janu Sirsasana]
+pattern: rotation
+position: seated
+level: intermediate
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lats, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit with one leg straight out to the side and the other foot against your inner thigh.
+    - Slide the near hand along the straight leg and lean sideways over it.
+    - Reach the upper arm over your head and turn your chest towards the ceiling.
+    - Keep both hips on the floor and breathe. Change sides.
+  fr:
+    - Asseyez-vous, une jambe tendue sur le côté, l'autre pied contre l'intérieur de la cuisse.
+    - Glissez la main proche le long de la jambe tendue et penchez-vous de côté au-dessus d'elle.
+    - Passez le bras du dessus au-dessus de la tête et tournez la poitrine vers le plafond.
+    - Gardez les deux hanches au sol et respirez. Changez de côté.
+breathing: calm
+cautions: [spine, knee]
+mistakes:
+  - {id: chest-rolls-forward, form: roll}
+  - {id: hips-come-off-the-seat, form: hips}
+easier: [head-to-knee-pose]
+harder: []
+animation:
+  file: revolved-head-to-knee-pose
+  seconds: 6.4
+  angles:
+    hip: [75, 90]
+    shoulder: [50, 105]
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

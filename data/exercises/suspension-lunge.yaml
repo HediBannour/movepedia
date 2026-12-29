@@ -1,0 +1,61 @@
+id: mv-0599
+slug: suspension-lunge
+name: {en: Suspension Lunge, fr: "Fente, pied arrière dans la sangle"}
+aliases:
+  en: [Suspension Strap Bulgarian Split Squat, Suspension Rear-Foot-Suspended Lunge, Suspended Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your back to the anchor and place one foot behind you in the strap.
+    - Lower your hips straight down until your front thigh is about level.
+    - Keep the front heel down and the knee in line with your toes.
+    - Push through the front foot to stand up. Change legs after your set.
+  fr:
+    - Debout, dos au point d'attache, placez un pied derrière vous dans la sangle.
+    - Descendez les hanches à la verticale jusqu'à ce que la cuisse avant soit à peu près horizontale.
+    - Gardez le talon avant au sol et le genou dans l'axe des orteils.
+    - Poussez sur le pied avant pour remonter. Changez de jambe après la série.
+breathing: lower
+cautions: [balance, strap]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-rounds, form: back}
+easier: []
+harder: []
+animation:
+  file: suspension-lunge
+  seconds: 3.4
+  angles:
+    knee: [25, 110]
+    hip: [15, 80]
+    ankle: [10, 45]
+    shoulder: [15, 60]
+    elbow: [20, 80]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,55 @@
+id: mv-0602
+slug: suspension-side-plank
+name: {en: Suspension Side Plank, fr: "Planche latérale, pieds dans les sangles"}
+aliases:
+  en: [Suspension Strap Side Plank, Suspension Feet-in-Straps Side Plank, Suspended Side Plank]
+  fr: []
+pattern: lateral_trunk
+position: side
+level: intermediate
+goals: [strength, endurance, posture]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your side and support yourself on one arm, the elbow or hand under your shoulder. Put your feet in the straps, one in front of the other.
+    - Lift your hips into a straight line.
+    - Keep your chest open and your hips high.
+    - Hold and breathe. Change sides.
+  fr:
+    - Sur le côté, en appui sur un bras, coude ou main sous l'épaule. Placez les pieds dans les sangles, l'un devant l'autre.
+    - Montez le bassin pour former une ligne droite.
+    - Gardez la poitrine ouverte et le bassin haut.
+    - Tenez en respirant. Changez de côté.
+breathing: hold
+cautions: [hold, strap]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: []
+animation:
+  file: suspension-side-plank
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-0287
+slug: dumbbell-seated-lateral-raises
+name: {en: Dumbbell Seated Lateral Raise, fr: Élévation latérale assis avec haltères}
+aliases:
+  en: [Back-Supported Seated Lateral Raise, Back-Supported Dumbbell Lateral Raise, Seated Lateral Raise with Back Support]
+  fr: []
+pattern: shoulder_raise
+position: seated
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your feet flat. Hold a dumbbell in each hand at your sides, palms facing in. Stop at shoulder height.
+    - Bend your elbows slightly.
+    - Lift your arms out to the sides, elbows leading.
+    - Lower slowly without swinging.
+  fr:
+    - Asseyez-vous droit, pieds à plat. Tenez un haltère dans chaque main, le long du corps, paumes vers l'intérieur. Arrêtez-vous à hauteur d'épaules.
+    - Pliez légèrement les coudes.
+    - Levez les bras sur les côtés, coudes en premier.
+    - Redescendez lentement, sans élan.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arms-go-too-high, form: high}
+  - {id: elbows-bend-too-much, form: bent}
+easier: []
+harder: []
+animation:
+  file: dumbbell-seated-lateral-raises
+  seconds: 3.2
+  angles:
+    shoulder: [10, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

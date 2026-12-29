@@ -1,0 +1,54 @@
+id: mv-0855
+slug: lying-scissor-kicks
+name: {en: Lying Scissor Kicks, fr: Ciseaux de jambes sur le dos}
+aliases:
+  en: [Scissor Kicks, Criss-Cross Legs]
+  fr: [Ciseaux]
+pattern: trunk_flexion
+position: supine
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: abductors, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back with your hands beside your hips.
+    - Lift both legs a little and press your lower back down.
+    - Open your legs, then cross one over the other.
+    - Change the upper leg each time.
+  fr:
+    - Sur le dos, mains à côté des hanches.
+    - Décollez un peu les deux jambes et appuyez le bas du dos.
+    - Écartez les jambes, puis croisez-les.
+    - Changez la jambe du dessus à chaque fois.
+breathing: rhythm
+cautions: [lowback]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: knees-bend, form: knees}
+easier: []
+harder: [lying-leg-circles]
+animation:
+  file: lying-scissor-kicks
+  seconds: 1.9
+  angles:
+    hip_side: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,62 @@
+id: mv-0054
+slug: dumbbell-bulgarian-split-squat
+name: {en: Dumbbell Bulgarian Split Squat, fr: Squat bulgare avec haltères}
+aliases:
+  en: [DB Bulgarian Split Squat, Rear-Foot-Elevated Split Squat with Dumbbells, Dumbbell RFESS, Bulgarian Split Squat with Dumbbells]
+  fr: [Fente bulgare]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand a long step in front of a bench and rest the top of your back foot on it. Hold a dumbbell in each hand at your sides, palms facing in.
+    - Lower your hips straight down until your front thigh is about level.
+    - Keep the front heel down and the knee in line with your toes.
+    - Push through the front foot to stand up. Change legs after your set.
+  fr:
+    - Placez-vous à un grand pas devant un banc et posez-y le dessus du pied arrière. Tenez un haltère dans chaque main, le long du corps, paumes vers l'intérieur.
+    - Descendez les hanches à la verticale jusqu'à ce que la cuisse avant soit à peu près horizontale.
+    - Gardez le talon avant au sol et le genou dans l'axe des orteils.
+    - Poussez sur le pied avant pour remonter. Changez de jambe après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [bulgarian-split-squat]
+harder: [barbell-bulgarian-split-squat]
+animation:
+  file: dumbbell-bulgarian-split-squat
+  seconds: 3.8
+  angles:
+    knee: [20, 105]
+    hip: [35, 100]
+    ankle: [-5, 45]
+    elbow: [10, 25]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

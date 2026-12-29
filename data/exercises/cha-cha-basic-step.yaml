@@ -1,0 +1,58 @@
+id: mv-1376
+slug: cha-cha-basic-step
+name: {en: Cha-Cha Basic Step, fr: Pas de base du cha-cha-cha}
+aliases:
+  en: [Cha-Cha-Cha Basic, Cha-Cha Basic]
+  fr: [Cha-cha-cha]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, conditioning]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Step forward with your left foot, then put your weight back on the right one.
+    - "Take three quick steps to the left: side, close, side."
+    - Step back with your right foot, then put your weight back on the left one.
+    - Take three quick steps to the right. Keep all your steps small.
+  fr:
+    - Avancez le pied gauche, puis reposez votre poids sur le droit.
+    - "Faites trois pas rapides vers la gauche : côté, fermé, côté."
+    - Reculez le pied droit, puis reposez votre poids sur le gauche.
+    - Faites trois pas rapides vers la droite. Gardez tous les pas petits.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: hips-stay-stiff, form: hips}
+  - {id: steps-are-too-long, form: long}
+  - {id: looking-at-the-feet, form: neck}
+easier: []
+harder: []
+animation:
+  file: cha-cha-basic-step
+  seconds: 4
+  angles:
+    knee: [25, 60]
+    hip: [-5, 25]
+    hip_side: [0, 30]
+    ankle: [10, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

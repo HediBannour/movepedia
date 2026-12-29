@@ -1,0 +1,58 @@
+id: mv-0888
+slug: dumbbell-renegade-row
+name: {en: Dumbbell Renegade Row, fr: Rowing en planche avec haltères}
+aliases:
+  en: [Renegade Row, Plank Row, Commando Row]
+  fr: [Renegade row]
+pattern: horizontal_pull
+position: plank
+level: advanced
+goals: [strength, posture]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: core, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start in a plank with your hands on two stable dumbbells and your feet wide.
+    - Pull one dumbbell to your ribs.
+    - Keep your hips facing the floor.
+    - Put it down softly and change sides.
+  fr:
+    - Partez en planche, mains sur deux haltères stables, pieds écartés.
+    - Tirez un haltère vers les côtes.
+    - Gardez le bassin face au sol.
+    - Reposez en douceur et changez de côté.
+breathing: lift
+cautions: [wrist, back]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-turn-with-the-row, form: twist}
+  - {id: elbow-stops-too-early, form: half}
+easier: [kettlebell-renegade-rows]
+harder: [man-maker]
+animation:
+  file: dumbbell-renegade-row
+  seconds: 5
+  angles:
+    shoulder: [35, 80]
+    elbow: [30, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

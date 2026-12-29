@@ -1,0 +1,58 @@
+id: mv-1736
+slug: balance-dome-push-up
+name: {en: Balance Dome Push-Up, fr: Pompe sur demi-ballon retourné}
+aliases:
+  en: [BOSU Push-Up, BOSU Ball Push-Up, Unstable Push-Up]
+  fr: [Pompe sur BOSU]
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [balance_pad]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Turn the dome over, flat side up, and hold its edges.
+    - Walk your feet back until your body makes one straight line.
+    - Bend your elbows and lower your chest towards the platform without letting it tilt.
+    - Push back up until your arms are straight.
+  fr:
+    - Retournez le demi-ballon, côté plat vers le haut, et tenez-le par les bords.
+    - Reculez les pieds jusqu'à aligner tout le corps.
+    - Pliez les coudes et descendez la poitrine vers le plateau sans le laisser basculer.
+    - Repoussez jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: platform-tilts, form: tilt}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [push-up]
+harder: []
+animation:
+  file: balance-dome-push-up
+  seconds: 3
+  angles:
+    ankle: [0, 15]
+    shoulder: [55, 75]
+    elbow: [5, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

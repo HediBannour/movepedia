@@ -1,0 +1,61 @@
+id: mv-1294
+slug: water-walking
+name: {en: Water Walking, fr: Marche dans l'eau}
+aliases:
+  en: [Pool Walking, Aqua Walking]
+  fr: [Aquamarche]
+pattern: swim
+position: standing
+level: beginner
+goals: [conditioning, daily, recovery]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+  - {id: lats, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand in water up to your waist or chest.
+    - Walk forward with your whole foot on the bottom.
+    - Swing your arms under the water.
+    - Go backwards and sideways too.
+  fr:
+    - Debout dans l'eau, à hauteur de taille ou de poitrine.
+    - Avancez en posant tout le pied au fond.
+    - Balancez les bras sous l'eau.
+    - Marchez aussi à reculons et de côté.
+breathing: rhythm
+cautions: [water]
+mistakes:
+  - {id: torso-leans-forward, form: lean}
+  - {id: walking-on-tiptoe, form: toes}
+  - {id: arms-hang-still, form: arms}
+  - {id: eyes-go-to-the-floor}
+easier: []
+harder: [deep-water-running]
+animation:
+  file: water-walking
+  seconds: 1.9
+  angles:
+    knee: [25, 100]
+    hip: [10, 55]
+    ankle: [5, 30]
+    shoulder: [10, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

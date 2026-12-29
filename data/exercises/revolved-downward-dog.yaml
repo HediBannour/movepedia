@@ -1,0 +1,55 @@
+id: mv-1588
+slug: revolved-downward-dog
+name: {en: Revolved Downward Dog, fr: Chien tête en bas en torsion}
+aliases:
+  en: [Parivrtta Adho Mukha Svanasana, Twisted Downward Dog, Downward Dog Ankle Reach]
+  fr: [Parivrtta Adho Mukha Svanasana]
+pattern: rotation
+position: support
+level: intermediate
+goals: [mobility, balance]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lats, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Start in Downward-Facing Dog with your feet hip-width apart.
+    - Press one hand firmly into the floor.
+    - Take the other hand back to the outside of the opposite shin or ankle.
+    - Turn your chest and look under your arm. Breathe, go back and change sides.
+  fr:
+    - Partez du chien tête en bas, pieds à largeur de hanches.
+    - Appuyez fermement une main au sol.
+    - Amenez l'autre main vers l'extérieur du tibia ou de la cheville opposée.
+    - Tournez la poitrine et regardez sous le bras. Respirez, revenez et changez de côté.
+breathing: calm
+cautions: [wrist]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: hips-roll-open, form: open}
+easier: [downward-facing-dog]
+harder: []
+animation:
+  file: revolved-downward-dog
+  seconds: 6.4
+  angles:
+    shoulder: [30, 150]
+    elbow: [5, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

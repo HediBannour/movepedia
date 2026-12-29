@@ -1,0 +1,61 @@
+id: mv-0875
+slug: squat-jumps-in-and-out
+name: {en: Squat Jumps in and out, fr: "Squats sautés, pieds serrés puis écartés"}
+aliases:
+  en: [In and Out Squat Jumps, Squat Jacks]
+  fr: [Squats sautés in and out]
+pattern: jump
+position: standing
+level: intermediate
+goals: [conditioning, power]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start in a shallow squat with your feet close together.
+    - Jump and land in a wide squat.
+    - Jump again and land with your feet together.
+    - Keep your knees in line with your toes and land softly.
+  fr:
+    - Partez en petit squat, pieds serrés.
+    - Sautez et atterrissez en squat large.
+    - Sautez de nouveau et atterrissez pieds serrés.
+    - Gardez les genoux dans l'axe des orteils et atterrissez en douceur.
+breathing: sharp
+cautions: [impact, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [jump-squats, star-jump]
+harder: [tuck-jump]
+animation:
+  file: squat-jumps-in-and-out
+  seconds: 1.9
+  angles:
+    knee: [40, 100]
+    hip: [25, 100]
+    hip_side: [10, 35]
+    ankle: [-5, 30]
+    shoulder: [20, 75]
+    elbow: [40, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,52 @@
+id: mv-0771
+slug: seated-assisted-neck-stretch
+name: {en: Seated Assisted Neck Stretch, fr: "Étirement du cou avec la main, assis"}
+aliases:
+  en: [Seated Upper Trap Stretch, Assisted Neck Side Bend]
+  fr: [Étirement du trapèze assis]
+pattern: stretch
+position: seated
+level: beginner
+goals: [mobility, recovery]
+practices: [office]
+equipment: [chair]
+muscles:
+  - {id: traps, role: primary}
+  - {id: neck, role: primary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit tall and hold the seat with one hand.
+    - Tilt your head away from that side.
+    - Rest the other hand on your head without pulling.
+    - Breathe and let the weight of the hand do the work. Change sides.
+  fr:
+    - Asseyez-vous bien droit et tenez l'assise d'une main.
+    - Inclinez la tête du côté opposé.
+    - Posez l'autre main sur la tête, sans tirer.
+    - Respirez et laissez agir le poids de la main. Changez de côté.
+breathing: calm
+cautions: [neckcare]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: whole-torso-leans, form: lean}
+easier: []
+harder: []
+animation:
+  file: seated-assisted-neck-stretch
+  seconds: 6
+  angles:
+    elbow: [90, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,61 @@
+id: mv-1150
+slug: curved-treadmill-run
+name: {en: Self-Powered Treadmill Run, fr: Course sur tapis sans moteur}
+aliases:
+  en: [Curved Treadmill Run, Non-Motorized Treadmill]
+  fr: [Tapis incurvé]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning]
+practices: [running]
+equipment: [treadmill]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: primary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Step on near the back and hold the rails.
+    - Walk forward; the belt starts to move.
+    - Run up the curve to go faster, and drift back to slow down.
+    - Look ahead and stay near the middle.
+  fr:
+    - Montez vers l'arrière en tenant les barres.
+    - Avancez en marchant ; la bande se met en mouvement.
+    - Courez plus haut dans la courbe pour accélérer et laissez-vous reculer pour ralentir.
+    - Regardez devant vous et restez près du milieu.
+breathing: rhythm
+cautions: [cardio]
+mistakes:
+  - {id: hanging-on-the-handles, form: hold}
+  - {id: steps-are-too-long, form: long}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: torso-leans-back}
+  - {id: eyes-go-to-the-floor}
+easier: []
+harder: []
+animation:
+  file: curved-treadmill-run
+  seconds: 0.7
+  angles:
+    knee: [25, 125]
+    hip: [10, 65]
+    ankle: [0, 30]
+    shoulder: [10, 45]
+    elbow: [80, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

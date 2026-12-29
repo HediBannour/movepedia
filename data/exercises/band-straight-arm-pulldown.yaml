@@ -1,0 +1,56 @@
+id: mv-1981
+slug: band-straight-arm-pulldown
+name: {en: Band Straight-Arm Pulldown, fr: Tirage bras tendus avec élastique}
+aliases:
+  en: [Straight-Arm Band Pulldown, Banded Straight-Arm Pulldown, Band Lat Pushdown]
+  fr: []
+pattern: vertical_pull
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [band]
+muscles:
+  - {id: lats, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Fix a band high in front of you. Stand a step away, leaning slightly forward, one end in each hand.
+    - Keep your arms almost straight.
+    - Pull your hands down in an arc to your thighs.
+    - Let it rise slowly.
+  fr:
+    - Fixez un élastique en hauteur devant vous. Reculez d'un pas, buste légèrement penché vers l'avant, une extrémité dans chaque main.
+    - Gardez les bras presque tendus.
+    - Tirez les mains vers les cuisses en arc de cercle.
+    - Laissez-la remonter lentement.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: elbows-bend-it-becomes-a-pushdown, form: bent}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: body-swings-to-help, form: swing}
+easier: []
+harder: []
+animation:
+  file: band-straight-arm-pulldown
+  seconds: 3.2
+  angles:
+    shoulder: [35, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,54 @@
+id: mv-0757
+slug: pilates-side-kick
+name: {en: Pilates Side Kick, fr: Coup de pied sur le côté (Pilates)}
+aliases:
+  en: [Side Kick, Side Leg Kick]
+  fr: [Side kick]
+pattern: hip_abduction
+position: side
+level: beginner
+goals: [strength, coordination]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side with your legs a little in front of you.
+    - Lift the upper leg to hip height.
+    - Swing it forward with two small beats, then back.
+    - Keep your trunk still. Change sides.
+  fr:
+    - Allongez-vous sur le côté, jambes un peu en avant.
+    - Levez la jambe du dessus à hauteur de hanche.
+    - Balancez-la devant avec deux petits battements, puis derrière.
+    - Gardez le buste immobile. Changez de côté.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: hips-roll-back, form: roll}
+  - {id: knees-bend, form: knees}
+easier: [side-lying-leg-raise]
+harder: [pilates-side-kick-bicycle, pilates-kneeling-side-kick]
+animation:
+  file: pilates-side-kick
+  seconds: 2.6
+  angles:
+    hip: [-15, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1359
+slug: saute
+name: {en: Sauté, fr: Sauté en première}
+aliases:
+  en: [First Position Jump, Ballet Jump, Temps Levé Sauté]
+  fr: [Sauté, Temps levé en première]
+pattern: jump
+position: standing
+level: beginner
+goals: [power, coordination]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your heels together and your feet turned out.
+    - Bend your knees with your heels on the floor.
+    - Jump straight up and stretch your knees and feet.
+    - Land softly, toes first, then heels, knees bent.
+  fr:
+    - Debout, talons joints, pieds ouverts.
+    - Pliez les genoux, talons au sol.
+    - Sautez à la verticale en tendant les genoux et les pieds.
+    - Retombez en souplesse, orteils puis talons, genoux pliés.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: heels-do-not-come-down, form: heels}
+  - {id: torso-leans-forward, form: back}
+easier: []
+harder: []
+animation:
+  file: saute
+  seconds: 1.5
+  angles:
+    knee: [10, 65]
+    hip_side: [5, 30]
+    ankle: [-50, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

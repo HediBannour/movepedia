@@ -1,0 +1,61 @@
+id: mv-1418
+slug: clock-lunge
+name: {en: Clock Lunge, fr: Fentes en horloge}
+aliases:
+  en: [Three-Way Lunge, Multi-Directional Lunge, Around-the-Clock Lunge]
+  fr: [Fentes multidirectionnelles]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, balance, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart, as if at the centre of a clock face.
+    - Lunge straight ahead with one leg and push back to the centre.
+    - With the same leg, lunge out to the side, then straight behind you, coming back to the centre each time.
+    - Keep the standing foot flat and your trunk upright. Change sides after your set.
+  fr:
+    - Debout, pieds à largeur de hanches, comme au centre d'un cadran d'horloge.
+    - Faites une fente droit devant avec une jambe et revenez au centre.
+    - Avec la même jambe, faites une fente sur le côté, puis droit derrière vous, en revenant au centre à chaque fois.
+    - Gardez le pied d'appui à plat et le buste droit. Changez de côté après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: not-deep-enough, form: half}
+easier: []
+harder: []
+animation:
+  file: clock-lunge
+  seconds: 8.4
+  angles:
+    knee: [5, 110]
+    hip: [-5, 85]
+    hip_side: [0, 50]
+    ankle: [0, 50]
+    shoulder: [25, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

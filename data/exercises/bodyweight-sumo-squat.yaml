@@ -1,0 +1,60 @@
+id: mv-1011
+slug: bodyweight-sumo-squat
+name: {en: Bodyweight Sumo Squat, fr: Squat sumo sans charge}
+aliases:
+  en: [Wide-Stance Squat, Plié Squat]
+  fr: [Squat large sans charge]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet wide and your toes turned out.
+    - Lower yourself between your heels, back upright.
+    - Keep your knees in line with your toes.
+    - Push up and tighten your glutes.
+  fr:
+    - Debout, pieds écartés, orteils vers l'extérieur.
+    - Descendez entre vos talons, dos droit.
+    - Gardez les genoux dans l'axe des orteils.
+    - Remontez en contractant les fessiers.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+  - {id: squat-is-too-shallow}
+easier: [bodyweight-squat]
+harder: [horse-stance]
+animation:
+  file: bodyweight-sumo-squat
+  seconds: 4
+  angles:
+    knee: [5, 100]
+    hip: [0, 95]
+    hip_side: [20, 35]
+    ankle: [-5, 25]
+    shoulder: [15, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

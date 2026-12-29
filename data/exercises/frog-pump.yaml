@@ -1,0 +1,58 @@
+id: mv-0138
+slug: frog-pump
+name: {en: Frog Pump, fr: Pont fessier en grenouille}
+aliases:
+  en: [Frog Pumps, Frog Bridge, Butterfly Glute Bridge]
+  fr: [Frog pump]
+pattern: hinge
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with the soles of your feet together, close to your hips, and your knees open to the sides.
+    - Tuck your pelvis and tighten your belly.
+    - Push through the outer edges of your feet and lift your hips until they are in line with your knees and shoulders.
+    - Lower slowly.
+  fr:
+    - Allongez-vous sur le dos, plantes des pieds jointes près des hanches, genoux ouverts sur les côtés.
+    - Rentrez légèrement le bassin et serrez le ventre.
+    - Poussez dans le bord extérieur des pieds et montez les hanches jusqu'à les aligner avec les genoux et les épaules.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-stop-too-low, form: half}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: frog-pump
+  seconds: 2.6
+  angles:
+    knee: [120, 135]
+    hip: [-10, 50]
+    shoulder: [20, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

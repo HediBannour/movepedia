@@ -1,0 +1,56 @@
+id: mv-0781
+slug: standing-shoulder-stretch-at-a-desk
+name: {en: Standing Shoulder Stretch at a Desk, fr: Étirement des épaules contre un bureau}
+aliases:
+  en: [Desk Lat Stretch, Desk Downward Dog]
+  fr: [Chien tête en bas au bureau]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility, posture]
+practices: [office]
+equipment: [desk]
+muscles:
+  - {id: lats, role: primary}
+  - {id: chest, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand facing a stable desk and put your hands on it, shoulder-width apart.
+    - Walk back and bend forward from your hips.
+    - Let your chest sink between your arms.
+    - Keep your neck in line with your back and breathe.
+  fr:
+    - Debout face à un bureau stable, posez les mains dessus, à largeur d'épaules.
+    - Reculez et penchez-vous à partir des hanches.
+    - Laissez descendre la poitrine entre les bras.
+    - Gardez la nuque dans l'axe du dos et respirez.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: [downward-facing-dog]
+animation:
+  file: standing-shoulder-stretch-at-a-desk
+  seconds: 6
+  angles:
+    knee: [25, 40]
+    hip: [50, 105]
+    shoulder: [85, 125]
+    elbow: [5, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,53 @@
+id: mv-1924
+slug: zottman-preacher-curl
+name: {en: Zottman Preacher Curl, fr: Flexion Zottman au pupitre}
+aliases:
+  en: [Preacher Zottman Curl, Dumbbell Zottman Preacher Curl]
+  fr: [Zottman au pupitre]
+pattern: elbow_flexion
+position: seated
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [dumbbell, preacher_bench]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rest the backs of your upper arms on the sloping pad. Hold the dumbbells with your palms up.
+    - Bend your elbows and lift the weight.
+    - At the top, turn your palms down without lifting your arms off the pad.
+    - Lower slowly with your palms down, then turn them up again at the bottom.
+  fr:
+    - Posez l'arrière des bras sur le pupitre incliné. Tenez les haltères paumes vers le haut.
+    - Pliez les coudes et montez la charge.
+    - En haut, tournez les paumes vers le bas sans décoller les bras du pupitre.
+    - Redescendez lentement paumes vers le bas, puis retournez-les en bas.
+breathing: lift
+cautions: [elbow]
+mistakes:
+  - {id: upper-arms-leave-the-pad, form: lift}
+  - {id: arms-do-not-straighten, form: half}
+  - {id: wrists-bend-back, form: wrists}
+easier: [dumbbell-preacher-curl]
+harder: []
+animation:
+  file: zottman-preacher-curl
+  seconds: 5.4
+  angles:
+    elbow: [15, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

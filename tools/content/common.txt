@@ -1,0 +1,16 @@
+# The movements that most people look for. They come first in lists and searches.
+bodyweight-squat barbell-squat front-squat dumbbell-goblet-squat pistol-squat wall-sit
+forward-lunge walking-lunge bodyweight-reverse-lunge bulgarian-split-squat bodyweight-step-up bodyweight-alternating-lateral-lunge
+machine-leg-press machine-leg-extension seated-leg-curl lying-leg-curl nordic-hamstring-curl
+barbell-deadlift barbell-romanian-deadlift sumo-deadlift trap-bar-deadlift dumbbell-stiff-leg-deadlift good-mornings kettlebell-swing hip-hinge-drill
+glute-bridge single-leg-glute-bridge barbell-hip-thrust cable-kickback fire-hydrants banded-clamshell machine-hip-abduction
+standing-calf-raise-machine single-leg-standing-calf-raise seated-calf-raise
+push-up incline-push-up bodyweight-knee-push-ups diamond-push-ups barbell-bench-press dumbbell-bench-press barbell-incline-bench-press dumbbell-incline-bench-press machine-chest-press dumbbell-chest-fly cable-pec-fly machine-pec-fly dumbbell-pullover parallel-bar-dips bench-dips
+barbell-overhead-press standing-dumbbell-overhead-press dumbbell-seated-overhead-press arnold-press dumbbell-lateral-raise dumbbell-front-raise dumbbell-rear-delt-fly cable-rope-face-pulls barbell-shrug dumbbell-shrug barbell-upright-row band-external-rotation
+dumbbell-curl barbell-curl dumbbell-hammer-curl dumbbell-concentration-curl ez-bar-preacher-curl cable-bar-pushdown cable-rope-pushdown ez-bar-skullcrusher dumbbell-tricep-kickback dumbbell-wrist-curl
+barbell-bent-over-row dumbbell-single-arm-row machine-seated-cable-row inverted-row suspension-row lat-pulldown pull-ups chin-ups dead-hang band-row
+crunches sit-up bicycle-crunches reverse-crunch lying-straight-leg-raise hanging-leg-raise dead-bug bodyweight-russian-twist front-plank-on-elbows hand-plank elbow-side-plank mountain-climber bird-dog supermans hollow-body-hold pallof-press back-extension
+power-clean barbell-clean-and-jerk barbell-snatch burpee kettlebell-turkish-get-up dumbbell-farmer-carry wall-ball
+vertical-jump box-jump jumping-jack jump-rope jump-squats high-knees-running
+cat-camel spiderman-stretch worlds-greatest-stretch half-kneeling-hip-flexor-rock prone-press-up-spinal-extension open-book-rotation single-leg-balance adductor-groin-stretch arm-circles-front-back leg-swings-front-to-back
+treadmill-run long-run running-intervals hiking indoor-cycling-spin-bike elliptical steady-state-rowing-machine stair-climber freestyle-swim breaststroke-swim backstroke-swim

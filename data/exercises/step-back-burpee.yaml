@@ -1,0 +1,62 @@
+id: mv-1568
+slug: step-back-burpee
+name: {en: Step-Back Burpee, fr: Burpee sans saut}
+aliases:
+  en: [Low-Impact Burpee, Walk-Out Burpee, Modified Burpee]
+  fr: [Burpee en marchant]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, endurance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: core, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall, then squat down and put your hands on the floor.
+    - Step one foot back, then the other, into a push-up position.
+    - Step your feet forward again, one after the other.
+    - Stand up tall and raise your arms.
+  fr:
+    - Debout, descendez en squat et posez les mains au sol.
+    - Reculez un pied, puis l'autre, jusqu'à la position de pompe.
+    - Ramenez les pieds l'un après l'autre.
+    - Relevez-vous et levez les bras.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: head-drops-forward, form: neck}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: [burpee]
+animation:
+  file: step-back-burpee
+  seconds: 6
+  angles:
+    knee: [5, 155]
+    hip: [-5, 175]
+    hip_side: [5, 70]
+    ankle: [-5, 60]
+    shoulder: [15, 155]
+    elbow: [5, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

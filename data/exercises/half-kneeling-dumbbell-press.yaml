@@ -1,0 +1,59 @@
+id: mv-0944
+slug: half-kneeling-dumbbell-press
+name: {en: Half-Kneeling Dumbbell Press, fr: Développé un genou au sol}
+aliases:
+  en: [Half-Kneeling Shoulder Press, Kneeling One-Arm Press]
+  fr: [Développé haltère en chevalier servant]
+pattern: vertical_push
+position: kneeling
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [dumbbell, mat]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel on one knee, the weight at the shoulder on that same side.
+    - Tighten your glutes and your belly.
+    - Press the weight up without leaning.
+    - Lower it slowly; change sides at the next set.
+  fr:
+    - Un genou au sol, la charge à l'épaule de ce même côté.
+    - Contractez les fessiers et le ventre.
+    - Poussez la charge vers le haut sans pencher.
+    - Redescendez lentement ; changez de côté à la série suivante.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: body-tilts-with-the-weight, form: side}
+  - {id: arm-stops-short, form: half}
+easier: []
+harder: []
+animation:
+  file: half-kneeling-dumbbell-press
+  seconds: 3.2
+  angles:
+    shoulder: [20, 170]
+    elbow: [20, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

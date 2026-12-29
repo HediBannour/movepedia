@@ -1,0 +1,62 @@
+id: mv-1696
+slug: dumbbell-step-up-with-knee-drive
+name: {en: Dumbbell Step-Up with Knee Drive, fr: "Montée sur caisse avec haltères, genou levé"}
+aliases:
+  en: [DB Step-Up with Knee Drive, Dumbbell High-Knee Step-Up]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, power, balance]
+practices: []
+equipment: [dumbbell, box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in front of a firm box. Hold a dumbbell in each hand at your sides.
+    - Place one whole foot on the box and push through the heel.
+    - As you rise, drive the other knee up to hip height and balance.
+    - Step down slowly and under control. Change legs after your set.
+  fr:
+    - Debout devant une caisse stable. Tenez un haltère dans chaque main, le long du corps.
+    - Posez tout un pied sur la caisse et poussez dans le talon.
+    - En montant, levez l'autre genou à hauteur de hanche et stabilisez-vous.
+    - Redescendez lentement, en contrôlant. Changez de jambe après la série.
+breathing: lift
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: leaning-over-to-push-off, form: lean}
+  - {id: upper-back-slouches, form: slouch}
+easier: [step-up-with-knee-drive]
+harder: []
+animation:
+  file: dumbbell-step-up-with-knee-drive
+  seconds: 6.7
+  angles:
+    knee: [10, 120]
+    hip: [5, 105]
+    hip_side: [0, 15]
+    ankle: [0, 55]
+    shoulder: [15, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

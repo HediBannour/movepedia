@@ -1,0 +1,57 @@
+id: mv-1643
+slug: back-kick
+name: {en: Back Kick, fr: Coup de pied arrière}
+aliases:
+  en: [Rear Kick, Ushiro Geri]
+  fr: [Ushiro geri]
+pattern: balance
+position: standing
+level: intermediate
+goals: [power, balance, coordination]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: quads, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Turn your back to the target and look at it over your shoulder.
+    - Lift one knee close to the other.
+    - Push the heel straight back while your trunk leans forward.
+    - Pull the knee back in before you put the foot down. Practise with each leg.
+  fr:
+    - Tournez le dos à la cible et regardez-la par-dessus l'épaule.
+    - Montez un genou près de l'autre.
+    - Poussez le talon droit vers l'arrière pendant que le buste se penche en avant.
+    - Ramenez le genou avant de reposer le pied. Entraînez-vous avec chaque jambe.
+breathing: sharp
+cautions: [strike, balance]
+mistakes:
+  - {id: hands-drop-from-the-face, form: guard}
+  - {id: hips-roll-open, form: open}
+  - {id: lower-back-arches, form: arch}
+easier: []
+harder: []
+animation:
+  file: back-kick
+  seconds: 2.9
+  angles:
+    knee: [5, 115]
+    hip: [-15, 95]
+    ankle: [-5, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

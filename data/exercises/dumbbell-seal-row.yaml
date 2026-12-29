@@ -1,0 +1,57 @@
+id: mv-1962
+slug: dumbbell-seal-row
+name: {en: Dumbbell Seal Row, fr: Tirage à plat ventre sur banc avec haltères}
+aliases:
+  en: [DB Seal Row, Flat-Bench Dumbbell Row]
+  fr: [Seal row avec haltères]
+pattern: horizontal_pull
+position: prone
+level: beginner
+goals: [muscle, strength, posture]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie face down along a flat bench that is high enough for your arms to hang freely, a dumbbell in each hand.
+    - Keep your chest on the pad.
+    - Pull the weight up and squeeze your shoulder blades together.
+    - Lower slowly until your arms are straight.
+  fr:
+    - À plat ventre sur un banc plat assez haut pour laisser pendre les bras, un haltère dans chaque main.
+    - Gardez la poitrine sur le coussin.
+    - Tirez la charge vers le haut et serrez les omoplates.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: elbows-stop-too-early, form: half}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: dumbbell-seal-row
+  seconds: 3.2
+  angles:
+    shoulder: [50, 85]
+    elbow: [20, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

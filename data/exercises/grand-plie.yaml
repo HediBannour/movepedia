@@ -1,0 +1,60 @@
+id: mv-1269
+slug: grand-plie
+name: {en: Grand Plié in Second, fr: Grand plié en seconde}
+aliases:
+  en: [Second Position Plié]
+  fr: [Grand plié]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, mobility]
+practices: [dance]
+equipment: [support]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet wide and turned out.
+    - Bend your knees until your thighs are almost level.
+    - Keep your trunk upright and your knees over your feet.
+    - Come up by pressing your inner thighs together.
+  fr:
+    - Debout, pieds écartés et ouverts.
+    - Pliez les genoux jusqu'à avoir les cuisses presque à l'horizontale.
+    - Gardez le buste droit et les genoux au-dessus des pieds.
+    - Remontez en rapprochant l'intérieur des cuisses.
+breathing: rhythm
+cautions: [knee]
+mistakes:
+  - {id: knee-turns-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: rushing-the-reps}
+easier: [demi-plie]
+harder: []
+animation:
+  file: grand-plie
+  seconds: 4.6
+  angles:
+    knee: [5, 95]
+    hip: [-5, 45]
+    hip_side: [20, 60]
+    ankle: [-10, 30]
+    elbow: [80, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

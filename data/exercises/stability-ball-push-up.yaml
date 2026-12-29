@@ -1,0 +1,57 @@
+id: mv-1857
+slug: stability-ball-push-up
+name: {en: Stability Ball Push-Up, fr: "Pompe, mains sur un gros ballon"}
+aliases:
+  en: [Swiss Ball Push-Up, Hands-on-Ball Push-Up]
+  fr: [Pompe swiss ball]
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [ball]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands on the sides of a large ball, under your chest, and walk your feet back until your body is straight.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows and lower your chest towards the ball.
+    - Push up until your arms are straight, without letting the ball roll.
+  fr:
+    - Posez les mains sur les côtés d'un gros ballon, sous la poitrine, et reculez les pieds jusqu'à aligner le corps.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine vers le ballon.
+    - Poussez jusqu'à tendre les bras, sans laisser rouler le ballon.
+breathing: lower
+cautions: [wrist, ball]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [incline-push-up]
+harder: []
+animation:
+  file: stability-ball-push-up
+  seconds: 3
+  angles:
+    ankle: [-15, 0]
+    shoulder: [30, 70]
+    elbow: [5, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

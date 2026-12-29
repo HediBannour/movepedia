@@ -1,0 +1,60 @@
+id: mv-0798
+slug: bridge
+name: {en: Bridge, fr: Pont}
+aliases:
+  en: [Full Bridge, Wheel Pose, Urdhva Dhanurasana, Backbend]
+  fr: [Pont complet, Urdhva Dhanurasana]
+pattern: trunk_extension
+position: support
+level: intermediate
+goals: [mobility, strength]
+practices: [yoga, calisthenics]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: quads, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back with your feet near your hips and your hands beside your ears.
+    - Push through your hands and feet to lift your hips.
+    - Straighten your arms and open your chest.
+    - Breathe, then tuck your chin and lower slowly.
+  fr:
+    - Sur le dos, pieds près des fesses, mains à côté des oreilles.
+    - Poussez dans les mains et les pieds pour monter le bassin.
+    - Tendez les bras et ouvrez la poitrine.
+    - Respirez, puis rentrez le menton et redescendez lentement.
+breathing: hold
+cautions: [spine, wrist]
+mistakes:
+  - {id: knees-spread-apart, form: knees}
+  - {id: hips-stay-too-low, form: half}
+easier: [camel-pose, glute-bridge]
+harder: [bridge-walkover-prep]
+animation:
+  file: bridge
+  seconds: 5.4
+  angles:
+    knee: [60, 130]
+    hip: [-45, 70]
+    ankle: [-25, 10]
+    shoulder: [140, 175]
+    elbow: [5, 130]
+    spine: [0, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

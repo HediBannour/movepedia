@@ -1,0 +1,62 @@
+id: mv-0032
+slug: dumbbell-alternating-forward-lunge
+name: {en: Dumbbell Alternating Forward Lunge, fr: Fentes avant alternées avec haltères}
+aliases:
+  en: [Alternating Dumbbell Lunge, DB Alternating Forward Lunge, Alternating Forward Lunge with Dumbbells, Alternating Dumbbell Forward Lunges]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart. Hold a dumbbell in each hand at your sides, palms facing in. Change legs at each repetition.
+    - Take a long step forward and lower your back knee towards the floor.
+    - Keep your front heel down and your trunk upright.
+    - Push through the front foot and step back to the start.
+  fr:
+    - Debout, pieds à largeur de hanches. Tenez un haltère dans chaque main, le long du corps, paumes vers l'intérieur. Changez de jambe à chaque répétition.
+    - Faites un grand pas en avant et descendez le genou arrière vers le sol.
+    - Gardez le talon avant au sol et le buste droit.
+    - Poussez sur le pied avant et revenez au départ.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: []
+harder: []
+animation:
+  file: dumbbell-alternating-forward-lunge
+  seconds: 5.6
+  angles:
+    knee: [5, 110]
+    hip: [0, 85]
+    ankle: [-10, 40]
+    elbow: [10, 30]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

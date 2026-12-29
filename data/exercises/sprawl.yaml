@@ -1,0 +1,63 @@
+id: mv-1287
+slug: sprawl
+name: {en: Sprawl, fr: Sprawl}
+aliases:
+  en: [Wrestler's Sprawl]
+  fr: [Défense au sol de lutte]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, power]
+practices: [martial_arts]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand in a low, ready position.
+    - Drop your hands to the floor and throw your legs back.
+    - Push your hips down towards the mat.
+    - Jump your feet back in and stand up in your guard.
+  fr:
+    - En position basse, prêt.
+    - Posez les mains au sol et projetez les jambes en arrière.
+    - Poussez les hanches vers le tapis.
+    - Ramenez les pieds d'un saut et relevez-vous en garde.
+breathing: sharp
+cautions: [wrist, impact]
+mistakes:
+  - {id: hips-are-too-high, form: high}
+  - {id: knees-hit-the-floor, form: knees}
+  - {id: landing-on-stiff-legs}
+easier: []
+harder: []
+animation:
+  file: sprawl
+  seconds: 3.4
+  angles:
+    knee: [15, 145]
+    hip: [-35, 160]
+    hip_side: [15, 70]
+    ankle: [-25, 40]
+    shoulder: [50, 85]
+    elbow: [5, 90]
+    spine: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

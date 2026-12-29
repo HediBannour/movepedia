@@ -1,0 +1,55 @@
+id: mv-0260
+slug: cable-low-to-high-fly
+name: {en: Cable Low-to-High Fly, fr: "Écarté aux poulies, de bas en haut"}
+aliases:
+  en: [Cable Fly Low-to-High, Low-to-High Cable Fly, Upward Cable Fly]
+  fr: [Vis-à-vis poulie basse]
+pattern: chest_fly
+position: standing
+level: intermediate
+goals: [muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand between the pulleys, one foot in front of the other, a handle in each hand. Set the pulleys low and finish with your hands at face height.
+    - Bend your elbows a little and keep that bend.
+    - Bring your hands together in front of you in a wide arc.
+    - Open slowly until you feel your chest stretch.
+  fr:
+    - Debout entre les poulies, un pied devant l'autre, une poignée dans chaque main. Réglez les poulies en bas et finissez mains à hauteur du visage.
+    - Pliez légèrement les coudes et gardez cet angle.
+    - Ramenez les mains devant vous en un grand arc.
+    - Ouvrez lentement jusqu'à sentir la poitrine s'étirer.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: elbows-bend-into-a-press, form: bent}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: cable-low-to-high-fly
+  seconds: 3.4
+  angles:
+    shoulder: [45, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

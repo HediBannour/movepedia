@@ -1,0 +1,112 @@
+# Jumps, ropes, jacks, burpees, throws and battle ropes that differ from a page by the feet, the load or the direction.
+@jump-rope-high-knees|alternate-foot-jump-rope|L=i goals=conditioning,coordination,endurance >|Corde à sauter, montées de genoux|High Knees Jump Rope, High-Knee Skipping|Montées de genoux à la corde
+2=Pass it under one foot, then the other, and lift each knee to hip height. | 4=Keep your trunk tall; do not lean back.
+2=Passez-la sous un pied puis l'autre, en montant chaque genou à hauteur de hanche. | 4=Gardez le buste droit, sans vous pencher en arrière.
+@single-leg-jump-rope|jump-rope|L=i goals=power,coordination,balance ca=impact,balance +uni -common >|Corde à sauter sur un pied|One-Leg Jump Rope, Single-Leg Skipping|Corde à sauter à cloche-pied
+1=Stand tall on one foot, the other foot just behind you. Turn the rope with your wrists, elbows close to your sides. | 2=Bounce on the ball of your foot with an almost straight knee. | 4=Keep your hips level. Change feet after a few jumps.
+1=Debout sur un pied, l'autre juste derrière vous. Faites tourner la corde avec les poignets, coudes près du corps. | 2=Rebondissez sur l'avant du pied, genou presque tendu. | 4=Gardez les hanches de niveau. Changez de pied après quelques sauts.
+@side-to-side-jump-rope|jump-rope|goals=conditioning,coordination -common|Corde à sauter de droite à gauche|Ski Jump Rope, Skier Jump Rope, Lateral Jump Rope|Le skieur à la corde
+2=Jump with your feet together, a small step to one side at each turn, then back to the other. | 4=Keep your shoulders facing forward.
+2=Sautez pieds joints, en vous décalant d'un petit pas d'un côté puis de l'autre à chaque tour. | 4=Gardez les épaules face à l'avant.
+@front-to-back-jump-rope|jump-rope|goals=conditioning,coordination -common|Corde à sauter d'avant en arrière|Bell Jump Rope, Forward-Backward Jump Rope|La cloche à la corde
+2=Jump with your feet together, a small step forward at one turn, a small step back at the next.
+2=Sautez pieds joints, un petit pas vers l'avant à un tour, un petit pas vers l'arrière au suivant.
+@jump-rope-jacks|jump-rope|goals=conditioning,coordination -common|Corde à sauter, pieds écartés et serrés|Jumping Jack Jump Rope, Straddle Jump Rope|Jacks à la corde
+2=Land with your feet apart at one turn and together at the next.
+2=Retombez pieds écartés à un tour, pieds serrés au suivant.
+@jump-rope-scissors|jump-rope|goals=conditioning,coordination -common|Corde à sauter en ciseaux|Scissor Jump Rope, Split-Step Jump Rope|Ciseaux à la corde
+2=Land with one foot in front and the other behind, and swap them at each turn.
+2=Retombez un pied devant, l'autre derrière, et inversez-les à chaque tour.
+@backward-jump-rope|jump-rope|L=i goals=coordination,conditioning -common|Corde à sauter en arrière|Reverse Jump Rope, Backwards Skipping|Corde à sauter à l'envers
+1=Stand tall with the rope in front of your feet. Turn it backwards over your head with your wrists, elbows close to your sides. | 2=Jump as it comes down behind your heels.
+1=Debout, corde devant les pieds. Faites-la tourner vers l'arrière au-dessus de la tête avec les poignets, coudes près du corps. | 2=Sautez quand elle arrive derrière les talons.
+@jump-rope-side-swing|criss-cross-rope-jump|L=b <|Corde à sauter avec balancé sur le côté|Side Swing Jump Rope, Jump Rope Side Swipes|Balancé latéral à la corde
+2=Bring both hands to one side and let the rope swing past your hip without jumping through it. | 3=Open your hands and jump over the rope. | 4=Swing it past the other side, then jump again.
+2=Amenez les deux mains d'un côté et laissez la corde passer le long de la hanche, sans sauter dedans. | 3=Ouvrez les mains et sautez par-dessus la corde. | 4=Balancez-la de l'autre côté, puis sautez de nouveau.
+@drop-landing|depth-jump|L=i goals=power,coordination ca=impact <|Réception amortie depuis une caisse|Depth Drop, Altitude Landing, Drop and Stick|Drop landing
+3=Land on both feet at once, bend your hips and knees and stop without a sound. | 4=Hold for two seconds, knees in line with your toes, then stand up.
+3=Posez les deux pieds en même temps, pliez hanches et genoux et arrêtez-vous sans bruit. | 4=Tenez deux secondes, genoux dans l'axe des orteils, puis redressez-vous.
+@single-leg-box-jump|box-jump|L=a goals=power,balance ca=impact,hard,balance +uni -common >|Saut sur caisse, une jambe|One-Leg Box Jump, Single-Leg Jump to Box|Box jump une jambe
+1=Stand on one leg, a short step in front of a low, firm box. | 3=Jump and land softly on the same foot, whole on the box, knee bent. | 4=Stand up, put the other foot down, then step down. Change legs after your set.
+1=Debout sur une jambe, à un petit pas d'une caisse basse et stable. | 3=Sautez et posez-vous en douceur sur le même pied, entier sur la caisse, genou plié. | 4=Redressez-vous, posez l'autre pied, puis descendez d'un pas. Changez de jambe après la série.
+@split-squat-jump|jumping-lunges|goals=power,strength +uni -common|Squat fendu sauté|Split Squat Jumps, Split Jump Without Switch, Static Lunge Jump|Split squat sauté
+2=Jump up and keep the same leg in front. | 3=Land softly in the same lunge, front heel down. | 4=Find your balance before the next jump. Change legs after your set.
+2=Sautez en gardant la même jambe devant. | 3=Atterrissez en douceur dans la même fente, talon avant posé. | 4=Retrouvez l'équilibre avant le saut suivant. Changez de jambe après la série.
+@lateral-line-hops|lateral-hurdle-hop|L=b goals=conditioning,coordination,warmup eq=none br=rhythm ca=impact +time <|Petits sauts latéraux au-dessus d'une ligne|Side-to-Side Line Hops, Lateral Line Jumps, Side Line Hops|Sauts latéraux sur une ligne
+1=Stand beside a line on the floor, feet together. | 2=Hop over it to the side with both feet, just high enough. | 4=Stay on the balls of your feet and keep your hips above the line.
+1=Debout à côté d'une ligne tracée au sol, pieds joints. | 2=Sautez de l'autre côté à deux pieds, juste assez haut. | 4=Restez sur l'avant des pieds et gardez les hanches au-dessus de la ligne.
+@forward-and-backward-line-hops|lateral-line-hops||Petits sauts d'avant en arrière au-dessus d'une ligne|Front-to-Back Line Hops, Forward Line Jumps|Sauts avant-arrière sur une ligne
+1=Stand behind a line on the floor, feet together. | 2=Hop over it forwards with both feet, just high enough. | 3=Hop back as soon as you land.
+1=Debout derrière une ligne tracée au sol, pieds joints. | 2=Sautez par-dessus vers l'avant à deux pieds, juste assez haut. | 3=Revenez en arrière dès la réception.
+@single-leg-pogo-hop|pogo-hops|L=i goals=power,balance,coordination ca=impact,balance +uni >|Petits sauts sur une jambe|Single-Leg Pogo Jumps, One-Leg Ankle Hop, Single-Leg Pogos|Pogo jumps une jambe
+1=Stand tall on one foot, the other knee lifted a little. | 2=Bounce on the ball of your foot with an almost straight knee. | 4=Keep your hips level. Change feet after your set.
+1=Debout sur un pied, l'autre genou un peu levé. | 2=Rebondissez sur l'avant du pied, genou presque tendu. | 4=Gardez les hanches de niveau. Changez de pied après la série.
+@single-leg-vertical-jump|vertical-jump|L=a goals=power,balance ca=impact,balance +uni -common >|Saut vertical sur une jambe|One-Leg Vertical Jump, Single-Leg Countermovement Jump|
+1=Stand on one leg, the other foot off the floor. | 2=Bend your knee and swing your arms back. | 3=Jump straight up and drive the free knee upwards. | 4=Land softly on the same foot with a bent knee and steady yourself. Change legs after your set.
+1=Debout sur une jambe, l'autre pied décollé. | 2=Pliez le genou et lancez les bras en arrière. | 3=Sautez à la verticale en montant le genou libre. | 4=Réceptionnez-vous en souplesse sur le même pied, genou plié, et stabilisez-vous. Changez de jambe après la série.
+@butt-kick-jump|tuck-jump|goals=power,conditioning,warmup|Saut talons-fesses|Butt Kicker Jump, Heel-to-Butt Jump, Jumping Butt Kicks|Talons-fesses sauté
+2=Bend your knees a little and swing your arms back. | 3=Jump and bring both heels towards your buttocks, thighs pointing down.
+2=Pliez un peu les genoux et lancez les bras en arrière. | 3=Sautez et ramenez les deux talons vers les fesses, cuisses vers le bas.
+@straddle-jump|tuck-jump|L=a goals=power,mobility ca=impact,hard >|Saut écart|Toe Touch Jump, Straddle Leap, Wide Toe Touch Jump|Saut carpé écart
+3=Jump, lift both straight legs out to the sides and reach for your feet. | 4=Bring your legs back together and land softly with bent knees.
+3=Sautez, levez les deux jambes tendues sur les côtés et tendez les mains vers les pieds. | 4=Rassemblez les jambes et réceptionnez-vous en souplesse, genoux pliés.
+@pike-jump|tuck-jump|L=a goals=power,mobility ca=impact,hard >|Saut carpé|Piked Jump, Jumping Pike|Saut carpé jambes serrées
+3=Jump, lift both straight legs in front of you, together, and reach for your feet. | 4=Lower your legs in time and land softly with bent knees.
+3=Sautez, levez devant vous les deux jambes tendues et serrées, et tendez les mains vers les pieds. | 4=Redescendez les jambes à temps et réceptionnez-vous en souplesse, genoux pliés.
+@lateral-bound-and-stick|skater-bound|goals=power,balance,coordination|Bond latéral avec arrêt|Lateral Bound with Stick, Lateral Hop and Hold, Skater Stick|Skater jump avec arrêt
+3=Bend your knee, stop and hold for two seconds without touching the floor with the other foot. | 4=Then push off to the other side.
+3=Pliez le genou, arrêtez-vous et tenez deux secondes sans poser l'autre pied. | 4=Repartez ensuite de l'autre côté.
+@seal-jack|jumping-jack|-common|Saut avec écart, bras à l'horizontale|Seal Jacks, Seal Jump, Clapping Jack|Jumping jack du phoque
+1=Stand tall with your feet together and your arms straight in front of you, palms touching. | 2=Jump your feet apart and open your arms wide at shoulder height. | 3=Jump back and bring your hands together in front of you.
+1=Debout, pieds joints, bras tendus devant vous, paumes l'une contre l'autre. | 2=Sautez en écartant les pieds et ouvrez grand les bras à hauteur d'épaules. | 3=Revenez en sautant et rapprochez les mains devant vous.
+@plyo-jack|jumping-jack|L=i goals=conditioning,power ca=impact -common >|Saut avec écart et squat|Plyo Jacks, Power Jack, Squat Jack|Power jack
+2=Jump up, land with your feet wide and go down into a squat, arms overhead. | 3=Push the floor away and jump your feet back together. | 4=Land softly, knees in line with your toes.
+2=Sautez, retombez pieds écartés et descendez en squat, bras au-dessus de la tête. | 3=Repoussez le sol et revenez pieds joints en sautant. | 4=Atterrissez en souplesse, genoux dans l'axe des orteils.
+@cross-jack|jumping-jack|-common|Saut avec croisement des bras et des jambes|Criss-Cross Jack, Crossover Jack, Cross Jacks|Jumping jack croisé
+1=Stand with your feet apart and your arms out to the sides. | 2=Jump, crossing your feet and your arms in front of you. | 3=Jump back out, then cross the other way.
+1=Debout, pieds écartés, bras ouverts sur les côtés. | 2=Sautez en croisant les pieds et les bras devant vous. | 3=Écartez de nouveau en sautant, puis croisez dans l'autre sens.
+@scissor-jack|jumping-jack|-common|Saut en ciseaux|Scissor Jacks, Scissor Hops, Split Jack|Ciseaux sautés
+1=Stand with one foot in front and the other behind, the opposite arm raised. | 2=Jump and swap your feet and your arms. | 3=Land softly on the balls of your feet. | 4=Keep your steps short and your rhythm steady.
+1=Debout, un pied devant, l'autre derrière, bras opposé levé. | 2=Sautez en inversant les pieds et les bras. | 3=Atterrissez en souplesse sur l'avant des pieds. | 4=Gardez de petits écarts et un rythme régulier.
+@step-jack|jumping-jack|goals=conditioning,warmup,recovery ca=comfort +common <|Pas chassé avec levée des bras, sans saut|Low-Impact Jumping Jack, Half Jack, Side Step Jack, No-Jump Jack|Jumping jack sans saut
+2=Step one foot out to the side and raise your arms overhead. | 3=Step back to the middle and lower your arms. | 4=Change sides and keep a steady rhythm.
+2=Faites un pas sur le côté et levez les bras au-dessus de la tête. | 3=Revenez au milieu et baissez les bras. | 4=Changez de côté, à un rythme régulier.
+@dumbbell-press-jack|jumping-jack|L=i goals=conditioning,endurance eq=dumbbell br=rhythm ca=impact,overhead -common >|Saut avec écart et poussée d'haltères|Press Jack, Dumbbell Jumping Jack Press, Weighted Jumping Jack|Press jack
+1=Stand with your feet together and hold a light dumbbell in each hand at your shoulders. | 2=Jump your feet apart and push the weights overhead. | 3=Jump back and bring the weights to your shoulders.
+1=Debout, pieds joints, tenez un haltère léger dans chaque main à hauteur d'épaules. | 2=Sautez en écartant les pieds et poussez les charges au-dessus de la tête. | 3=Revenez en sautant et ramenez les charges aux épaules.
+@dumbbell-burpee|burpee|L=a goals=conditioning,strength eq=dumbbell -time -common >|Burpee avec haltères|DB Burpee, Weighted Burpee|Burpee haltères
+1=Stand with a dumbbell in each hand, then squat down and put them on the floor, wrists straight. | 2=Jump or step your feet back into a push-up position, hands on the handles, and do a push-up. | 3=Bring your feet back under you, back flat. | 4=Stand up with the weights at your sides.
+1=Debout, un haltère dans chaque main, descendez en squat et posez-les au sol, poignets droits. | 2=Sautez ou reculez les pieds en position de pompe, mains sur les poignées, et faites une pompe. | 3=Ramenez les pieds sous vous, dos plat. | 4=Relevez-vous, haltères le long du corps.
+@burpee-broad-jump|burpee|L=a goals=conditioning,power br=sharp -time -common >|Burpee avec saut en longueur|Broad Jump Burpee, Burpee Long Jump|
+4=Swing your arms and jump forward as far as you can land safely. | +4=Land softly with bent knees and go straight into the next one.
+4=Lancez les bras et sautez vers l'avant, aussi loin que vous pouvez atterrir proprement. | +4=Réceptionnez-vous en souplesse, genoux pliés, et enchaînez.
+@box-jump-burpee|burpee|L=a goals=conditioning,power eq=box br=sharp -time -common >|Burpee avec saut sur caisse|Burpee Box Jump|
+1=Stand in front of a firm box, squat down and put your hands on the floor. | 4=Swing your arms and jump onto the box, both feet whole on it. | +4=Stand up, then step down one foot at a time.
+1=Debout devant une caisse stable, descendez en squat et posez les mains au sol. | 4=Lancez les bras et sautez sur la caisse, les deux pieds entiers dessus. | +4=Redressez-vous, puis descendez un pied après l'autre.
+@step-back-burpee|burpee|L=b ca=wrist <|Burpee sans saut|Low-Impact Burpee, Walk-Out Burpee, Modified Burpee|Burpee en marchant
+1=Stand tall, then squat down and put your hands on the floor. | 2=Step one foot back, then the other, into a push-up position. | 3=Step your feet forward again, one after the other. | 4=Stand up tall and raise your arms.
+1=Debout, descendez en squat et posez les mains au sol. | 2=Reculez un pied, puis l'autre, jusqu'à la position de pompe. | 3=Ramenez les pieds l'un après l'autre. | 4=Relevez-vous et levez les bras.
+@burpee-tuck-jump|burpee|L=a goals=conditioning,power br=sharp ca=impact,wrist,hard -time -common >|Burpee avec saut groupé|Tuck Jump Burpee, Burpee to Tuck Jump|
+4=Jump up and pull your knees towards your chest. | +4=Land softly with bent knees, then start again.
+4=Sautez en ramenant les genoux vers la poitrine. | +4=Réceptionnez-vous en souplesse, genoux pliés, puis recommencez.
+@kneeling-medicine-ball-chest-throw|medicine-ball-throw|pos=kneeling eq=medicine_ball,wall,mat|Lancer de poitrine à genoux|Kneeling Chest Pass, Tall-Kneeling Med Ball Chest Throw, Kneeling Med Ball Throw|Passe de poitrine à genoux
+1=Kneel facing a wall, trunk upright, the ball at your chest. | 2=Tighten your belly and buttocks. | 3=Push the ball hard and straight against the wall until your arms are long.
+1=À genoux face à un mur, buste droit, ballon contre la poitrine. | 2=Serrez le ventre et les fessiers. | 3=Poussez fort le ballon, droit contre le mur, jusqu'à tendre les bras.
+@kneeling-medicine-ball-slam|medicine-ball-slam|pos=kneeling eq=medicine_ball,mat -common|Lancer de ballon au sol à genoux|Tall-Kneeling Slam, Kneeling Ball Slam|Slam à genoux
+2=Kneel with your trunk upright and raise the ball overhead. | 3=Throw it hard to the floor in front of you while you curl your trunk. | 4=Pick it up with a straight back and start again.
+2=À genoux, buste droit, levez le ballon au-dessus de la tête. | 3=Jetez-le fort au sol devant vous en enroulant le buste. | 4=Ramassez-le, dos droit, et recommencez.
+@half-kneeling-medicine-ball-rotational-throw|medicine-ball-rotational-throw|pos=kneeling eq=medicine_ball,wall,mat|Lancer en rotation en chevalier servant|Half-Kneeling Side Throw, Half-Kneeling Rotational Med Ball Throw|Lancer latéral en chevalier servant
+1=Kneel on one knee with your side to a solid wall, the foot nearest the wall flat in front. Hold the ball at the hip away from the wall. | 2=Turn your chest a little away from the wall. | 3=Turn your chest back quickly and throw the ball at the wall. | 4=Catch it with soft arms. Change sides after your set.
+1=Posez un genou au sol, de profil par rapport à un mur solide, le pied le plus proche du mur à plat devant. Tenez le ballon près de la hanche opposée au mur. | 2=Tournez légèrement la poitrine à l'opposé du mur. | 3=Ramenez vite la poitrine et lancez le ballon contre le mur. | 4=Rattrapez-le bras souples. Changez de côté après la série.
+@battle-rope-circles|battle-ropes||Cercles aux cordes ondulatoires|Battle Rope Outside Circles, Rope Circles|Cercles à la battle rope
+2=Draw circles with both hands at the same time, outwards, at waist to chest height. | 3=Keep the circles even and change direction halfway.
+2=Dessinez des cercles avec les deux mains en même temps, vers l'extérieur, entre la taille et la poitrine. | 3=Gardez des cercles réguliers et changez de sens à mi-parcours.
+@battle-rope-uppercut-waves|battle-ropes||Vagues en uppercut aux cordes|Uppercut Battle Ropes, Underhand Rope Waves, Reverse-Grip Battle Ropes|Uppercuts à la battle rope
+1=Stand with your feet apart, knees bent, one end of the rope in each hand, palms facing up. | 2=Punch one hand upwards, then the other, elbows bent.
+1=Pieds écartés, genoux pliés, un bout de corde dans chaque main, paumes vers le haut. | 2=Montez une main comme un uppercut, puis l'autre, coudes pliés.
+@kneeling-battle-ropes|battle-ropes|pos=kneeling eq=battle_ropes,mat|Cordes ondulatoires à genoux|Kneeling Rope Waves, Tall-Kneeling Battle Rope Waves|Battle rope à genoux
+1=Kneel with your trunk upright, one end of the rope in each hand. | 4=Tighten your belly and buttocks so that your trunk stays still.
+1=À genoux, buste droit, un bout de corde dans chaque main. | 4=Serrez le ventre et les fessiers pour garder le buste stable.
+@battle-rope-jumping-jack|jumping-jack|L=i goals=conditioning,endurance eq=battle_ropes br=rhythm ca=impact,cardio -common >|Jumping jack avec cordes ondulatoires|Battle Rope Jacks, Rope Jumping Jacks|Pantin à la battle rope
+1=Stand with your feet together, one end of the rope in each hand at your sides. | 2=Jump your feet apart and swing both rope ends up and out. | 3=Jump back and bring your hands down.
+1=Debout, pieds joints, un bout de corde dans chaque main, le long du corps. | 2=Sautez en écartant les pieds et montez les deux cordes vers le haut et l'extérieur. | 3=Revenez en sautant et redescendez les mains.

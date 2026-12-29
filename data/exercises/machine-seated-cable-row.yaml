@@ -1,0 +1,60 @@
+id: mv-0423
+slug: machine-seated-cable-row
+name: {en: Machine Seated Cable Row, fr: Tirage horizontal à la poulie}
+aliases:
+  en: [Cable Row, Seated Row, Close-Grip Seated Cable Row, V-Bar Seated Row, Close-Grip Cable Row]
+  fr: [Rowing assis, Tirage horizontal, Rowing assis poulie]
+pattern: horizontal_pull
+position: seated
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your feet on the supports and your knees slightly bent. Hold the narrow V handle.
+    - Start with straight arms.
+    - Pull the handle towards your belly and squeeze your shoulder blades together.
+    - Return slowly without rounding your back.
+  fr:
+    - Asseyez-vous droit, pieds sur les appuis, genoux légèrement pliés. Tenez la poignée étroite en V.
+    - Partez bras tendus.
+    - Tirez la poignée vers le ventre et serrez les omoplates.
+    - Revenez lentement sans arrondir le dos.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: leaning-far-back, form: swing}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: [cable-seated-single-arm-row]
+animation:
+  file: machine-seated-cable-row
+  seconds: 3.2
+  angles:
+    shoulder: [0, 75]
+    elbow: [15, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

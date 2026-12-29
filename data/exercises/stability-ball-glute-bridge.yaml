@@ -1,0 +1,57 @@
+id: mv-1787
+slug: stability-ball-glute-bridge
+name: {en: Stability Ball Glute Bridge, fr: "Pont fessier, jambes sur ballon"}
+aliases:
+  en: [Swiss Ball Glute Bridge, Physio Ball Bridge, Stability Ball Bridge]
+  fr: []
+pattern: hinge
+position: supine
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [ball, mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: core, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your heels and calves on a stability ball, legs almost straight, arms on the floor.
+    - Tuck your pelvis and tighten your belly.
+    - Press your legs into the ball and lift your hips until your body is straight from feet to shoulders.
+    - Lower slowly.
+  fr:
+    - Allongez-vous sur le dos, talons et mollets sur un ballon, jambes presque tendues, bras au sol.
+    - Rentrez légèrement le bassin et serrez le ventre.
+    - Appuyez les jambes sur le ballon et montez les hanches jusqu'à aligner pieds, hanches et épaules.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [glute-bridge]
+harder: []
+animation:
+  file: stability-ball-glute-bridge
+  seconds: 3.6
+  angles:
+    knee: [25, 40]
+    hip: [-5, 40]
+    shoulder: [30, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

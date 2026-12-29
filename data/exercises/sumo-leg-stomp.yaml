@@ -1,0 +1,60 @@
+id: mv-1650
+slug: sumo-leg-stomp
+name: {en: Sumo Leg Stomp, fr: Frappe de pied du sumo}
+aliases:
+  en: [Shiko, Sumo Stomp, Sumo Shiko]
+  fr: [Shiko]
+pattern: balance
+position: standing
+level: intermediate
+goals: [strength, balance, mobility]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: adductors, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet very wide and your toes out, hips low, hands on your knees.
+    - Move your weight onto one leg and lift the other out to the side, as high as you control it.
+    - Put the foot down firmly, toes first, and sink into the wide squat.
+    - Change sides at a slow, steady rhythm.
+  fr:
+    - Debout, pieds très écartés, orteils vers l'extérieur, hanches basses, mains sur les genoux.
+    - Passez votre poids sur une jambe et levez l'autre sur le côté, aussi haut que vous la contrôlez.
+    - Reposez le pied avec fermeté, orteils en premier, et descendez en squat large.
+    - Changez de côté, à un rythme lent et régulier.
+breathing: rhythm
+cautions: [balance, knee]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: leg-lifts-only-a-little, form: half}
+easier: [horse-stance]
+harder: []
+animation:
+  file: sumo-leg-stomp
+  seconds: 5.6
+  angles:
+    knee: [5, 95]
+    hip: [5, 80]
+    hip_side: [25, 55]
+    ankle: [-15, 30]
+    shoulder: [25, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

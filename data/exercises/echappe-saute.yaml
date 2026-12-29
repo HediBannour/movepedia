@@ -1,0 +1,60 @@
+id: mv-1361
+slug: echappe-saute
+name: {en: Échappé Sauté, fr: Échappé sauté}
+aliases:
+  en: [Échappé, Ballet Échappé Jump]
+  fr: [Échappé]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, coordination, conditioning]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your heels together and your feet turned out.
+    - Bend your knees and jump.
+    - Open your legs in the air and land with your feet wide apart, knees bent.
+    - Jump again and bring your heels back together.
+  fr:
+    - Debout, talons joints, pieds ouverts.
+    - Pliez les genoux et sautez.
+    - Ouvrez les jambes en l'air et retombez pieds écartés, genoux pliés.
+    - Sautez de nouveau et ramenez les talons ensemble.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: heels-do-not-come-down, form: heels}
+easier: []
+harder: []
+animation:
+  file: echappe-saute
+  seconds: 3
+  angles:
+    knee: [5, 65]
+    hip: [0, 15]
+    hip_side: [10, 40]
+    ankle: [-70, 35]
+    shoulder: [20, 70]
+    elbow: [25, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

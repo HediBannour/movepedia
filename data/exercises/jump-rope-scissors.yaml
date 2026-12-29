@@ -1,0 +1,58 @@
+id: mv-1545
+slug: jump-rope-scissors
+name: {en: Jump Rope Scissors, fr: Corde à sauter en ciseaux}
+aliases:
+  en: [Scissor Jump Rope, Split-Step Jump Rope]
+  fr: [Ciseaux à la corde]
+pattern: jump
+position: standing
+level: beginner
+goals: [conditioning, coordination]
+practices: []
+equipment: [jump_rope]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall with your feet hip-width apart. Turn the rope with your wrists, elbows close to your sides.
+    - Land with one foot in front and the other behind, and swap them at each turn.
+    - Spend as little time as possible on the floor.
+    - Keep your trunk tall and relaxed.
+  fr:
+    - Debout, pieds à largeur de hanches. Faites tourner la corde avec les poignets, coudes près du corps.
+    - Retombez un pied devant, l'autre derrière, et inversez-les à chaque tour.
+    - Restez le moins longtemps possible au sol.
+    - Gardez le buste droit et relâché.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: torso-leans-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: jump-rope-scissors
+  seconds: 1.2
+  angles:
+    knee: [5, 35]
+    hip: [-5, 25]
+    ankle: [-25, 10]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

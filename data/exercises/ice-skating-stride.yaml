@@ -1,0 +1,62 @@
+id: mv-1692
+slug: ice-skating-stride
+name: {en: Ice Skating Stride, fr: Foulée du patinage sur glace}
+aliases:
+  en: [Ice Skating, Skating Stride, Speed Skating Stride]
+  fr: [Patinage sur glace]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, balance]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: abductors, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Wear gloves and a helmet, and keep to a clear part of the ice.
+    - Bend your knees and lean forward from the hips, back long.
+    - Push one skate out to the side, on its inner edge, and glide on the other.
+    - Bring your foot back under you and change sides. Your arms swing across the rhythm.
+  fr:
+    - Portez des gants et un casque, et restez sur une partie dégagée de la glace.
+    - Pliez les genoux et penchez-vous depuis les hanches, dos long.
+    - Poussez un patin vers le côté, sur la carre intérieure, et glissez sur l'autre.
+    - Ramenez le pied sous vous et changez de côté. Les bras accompagnent le rythme.
+breathing: rhythm
+cautions: [helmet, balance]
+mistakes:
+  - {id: standing-too-tall, form: tall}
+  - {id: pushing-straight-back, form: narrow}
+  - {id: back-rounds, form: back}
+easier: []
+harder: []
+animation:
+  file: ice-skating-stride
+  seconds: 2
+  angles:
+    knee: [75, 110]
+    hip: [75, 110]
+    hip_side: [0, 35]
+    ankle: [30, 55]
+    shoulder: [10, 105]
+    elbow: [20, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

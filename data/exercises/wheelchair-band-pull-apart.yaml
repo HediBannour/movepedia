@@ -1,0 +1,53 @@
+id: mv-0832
+slug: wheelchair-band-pull-apart
+name: {en: Wheelchair Band Pull-Apart, fr: Écartement de l'élastique en fauteuil}
+aliases:
+  en: [Seated Band Pull Apart]
+  fr: [Ouverture élastique en fauteuil]
+pattern: rear_delt
+position: seated
+level: beginner
+goals: [posture, strength]
+practices: []
+equipment: [wheelchair, band]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a light band in front of you with straight arms at shoulder height.
+    - Open your arms and stretch the band to your chest.
+    - Draw your shoulder blades together.
+    - Close slowly.
+  fr:
+    - Tenez un élastique léger devant vous, bras tendus à hauteur d'épaules.
+    - Ouvrez les bras et étirez l'élastique jusqu'à la poitrine.
+    - Rapprochez les omoplates.
+    - Refermez lentement.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: only-half-of-the-way-shoulders, form: half}
+  - {id: lower-back-arches, form: arch}
+easier: []
+harder: [wheelchair-band-row]
+animation:
+  file: wheelchair-band-pull-apart
+  seconds: 3
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: [sensitive]
+audience: [wheelchair]
+reviews: []
+translations: {fr: machine}

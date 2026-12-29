@@ -1,0 +1,68 @@
+id: mv-0420
+slug: inverted-row
+name: {en: Inverted Row, fr: Tirage horizontal sous la barre}
+aliases:
+  en: [Inverted Rows, Fixed-Bar Inverted Row, Bar Inverted Row]
+  fr: [Traction australienne, Inverted row]
+pattern: horizontal_pull
+position: hanging
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang under a fixed bar with straight arms, heels on the floor.
+    - Make one straight line from your heels to your head.
+    - Pull your chest to the bar and squeeze your shoulder blades.
+    - Lower slowly.
+  fr:
+    - Suspendez-vous sous une barre fixe, bras tendus, talons au sol.
+    - Formez une ligne droite des talons à la tête.
+    - Tirez la poitrine vers la barre et serrez les omoplates.
+    - Redescendez lentement.
+breathing: lift
+cautions: [anchor]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: chest-stays-far-from-the-bar, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: [suspension-row, smith-machine-inverted-row, bent-knee-inverted-row]
+harder: [suspension-inverted-row, feet-elevated-inverted-row]
+animation:
+  file: inverted-row
+  seconds: 3.2
+  angles:
+    elbow: [25, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1519/JSC.0b013e3181942019
+    authors: Fenwick et al.
+    title: "Comparison of different rowing exercises: trunk muscle activation and lumbar spine motion, load, and stiffness"
+    year: 2009
+    read: abstract
+    claim:
+      en: Among three rows compared, this one put the least load on the lower back.
+      fr: Parmi trois tirages comparés, celui-ci chargeait le moins le bas du dos.
+    passage: those wishing to spare the low back may choose the inverted row, given the lowest spine load exercise
+    level: observational
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

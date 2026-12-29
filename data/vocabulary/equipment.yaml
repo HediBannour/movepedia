@@ -1,0 +1,65 @@
+# `at`: where it is usually found. An exercise is possible at home when all its equipment is.
+- { id: none, name: { en: No equipment, fr: Sans matériel }, at: [home, outdoor, gym] }
+- { id: mat, name: { en: Mat, fr: Tapis }, at: [home, outdoor, gym], optional: true }
+- { id: chair, name: { en: Chair, fr: Chaise }, at: [home, gym] }
+- { id: desk, name: { en: Desk or table, fr: Bureau ou table }, at: [home] }
+- { id: wheelchair, name: { en: Wheelchair, fr: Fauteuil roulant }, at: [home, outdoor, gym] }
+- { id: wall, name: { en: Wall, fr: Mur }, at: [home, outdoor, gym] }
+- { id: support, name: { en: Stable support, fr: Appui stable }, at: [home, outdoor, gym] }
+- { id: step, name: { en: Step, fr: Marche (step) }, at: [home, outdoor, gym] }
+- { id: towel, name: { en: Towel, fr: Serviette }, at: [home, gym] }
+- { id: backpack, name: { en: Backpack, fr: Sac à dos }, at: [home, outdoor] }
+- { id: dowel, name: { en: Stick, fr: Bâton }, at: [home, gym] }
+- { id: band, name: { en: Resistance band, fr: Élastique }, at: [home, outdoor, gym] }
+- { id: dumbbell, name: { en: Dumbbell, fr: Haltère }, at: [home, gym] }
+- { id: kettlebell, name: { en: Kettlebell, fr: Kettlebell }, at: [home, gym] }
+- { id: barbell, name: { en: Barbell, fr: Barre }, at: [gym] }
+- { id: ez_bar, name: { en: EZ bar, fr: Barre EZ }, at: [gym] }
+- { id: trap_bar, name: { en: Trap bar, fr: Barre hexagonale }, at: [gym] }
+- { id: plate, name: { en: Weight plate, fr: Disque }, at: [gym] }
+- { id: rack, name: { en: Rack, fr: Supports de barre }, at: [gym] }
+- { id: landmine, name: { en: Landmine, fr: Barre fixée au sol }, at: [gym] }
+- { id: bench, name: { en: Flat bench, fr: Banc plat }, at: [gym] }
+- { id: incline_bench, name: { en: Incline bench, fr: Banc incliné }, at: [gym] }
+- { id: decline_bench, name: { en: Decline bench, fr: Banc décliné }, at: [gym] }
+- { id: preacher_bench, name: { en: Preacher bench, fr: Pupitre à biceps }, at: [gym] }
+- { id: hyper_bench, name: { en: Back extension bench, fr: Banc à lombaires }, at: [gym] }
+- { id: ab_wheel, name: { en: Ab wheel, fr: Roue abdominale }, at: [home, gym] }
+- { id: box, name: { en: Box, fr: Caisse }, at: [gym, home] }
+- { id: pullup_bar, name: { en: Pull-up bar, fr: Barre de traction }, at: [home, outdoor, gym] }
+- { id: dip_bars, name: { en: Parallel bars, fr: Barres parallèles }, at: [outdoor, gym] }
+- { id: straps, name: { en: Suspension straps, fr: Sangles de suspension }, at: [home, outdoor, gym] }
+- { id: ball, name: { en: Large ball, fr: Gros ballon }, at: [home, gym] }
+- { id: medicine_ball, name: { en: Medicine ball, fr: Médecine-ball }, at: [home, gym] }
+- { id: slider, name: { en: Sliders, fr: Patins de glisse }, at: [home, gym] }
+- { id: roller, name: { en: Foam roller, fr: Rouleau de massage }, at: [home, gym] }
+- { id: jump_rope, name: { en: Jump rope, fr: Corde à sauter }, at: [home, outdoor, gym] }
+- { id: wrist_roller, name: { en: Wrist roller, fr: Enrouleur de poignets }, at: [gym] }
+- { id: poles, name: { en: Walking poles, fr: Bâtons de marche }, at: [outdoor] }
+- { id: cable, name: { en: Cable machine, fr: Poulie }, at: [gym] }
+- { id: machine, name: { en: Machine, fr: Machine }, at: [gym] }
+- { id: smith_machine, name: { en: Smith machine, fr: Barre guidée }, at: [gym] }
+- { id: treadmill, name: { en: Treadmill, fr: Tapis roulant }, at: [gym] }
+- { id: bike, name: { en: Exercise bike, fr: Vélo d'intérieur }, at: [gym] }
+- { id: elliptical, name: { en: Elliptical trainer, fr: Vélo elliptique }, at: [gym] }
+- { id: stair_climber, name: { en: Stair climber, fr: Simulateur d'escalier }, at: [gym] }
+- { id: rower, name: { en: Rowing machine, fr: Rameur }, at: [gym] }
+- { id: ski_erg, name: { en: Ski machine, fr: Ergomètre de ski }, at: [gym] }
+- { id: battle_ropes, name: { en: Battle ropes, fr: Cordes ondulatoires }, at: [gym] }
+- { id: sled, name: { en: Sled, fr: Traîneau }, at: [gym] }
+- { id: pool, name: { en: Pool, fr: Piscine }, at: [pool] }
+- { id: rings, name: { en: Gymnastic rings, fr: Anneaux }, at: [home, outdoor, gym] }
+- { id: parallettes, name: { en: Low parallel bars, fr: Barres parallèles basses }, at: [home, outdoor, gym] }
+- { id: climbing_rope, name: { en: Climbing rope, fr: Corde à grimper }, at: [gym] }
+- { id: sandbag, name: { en: Sandbag, fr: Sac de sable }, at: [home, outdoor, gym] }
+- { id: strongman, name: { en: 'Strongman equipment (tyre, stone, log)', fr: 'Matériel de strongman (pneu, pierre, rondin)' }, at: [gym] }
+- { id: club, name: { en: Club or mace, fr: Massue }, at: [home, outdoor, gym] }
+- { id: cones, name: { en: Cones or markers, fr: Plots ou repères }, at: [home, outdoor, gym] }
+- { id: ladder, name: { en: Agility ladder, fr: Échelle de rythme }, at: [home, outdoor, gym] }
+- { id: hurdles, name: { en: Low hurdles, fr: Petites haies }, at: [outdoor, gym] }
+- { id: balance_pad, name: { en: 'Balance cushion, dome or board', fr: "Coussin, demi-ballon ou planche d'équilibre" }, at: [home, gym] }
+- { id: massage_ball, name: { en: Small massage ball, fr: Petite balle de massage }, at: [home, gym] }
+- { id: block, name: { en: Yoga block, fr: Brique de yoga }, at: [home, gym] }
+- { id: punching_bag, name: { en: Punching bag, fr: Sac de frappe }, at: [home, gym] }
+- { id: sports_gear, name: { en: 'Sports gear (ball, racket, bike, skates, board…)', fr: 'Matériel de sport (ballon, raquette, vélo, patins, planche…)' }, at: [home, outdoor, gym] }
+- { id: mini_trampoline, name: { en: Mini-trampoline, fr: Mini-trampoline }, at: [home, gym] }

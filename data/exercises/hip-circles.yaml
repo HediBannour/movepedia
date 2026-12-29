@@ -1,0 +1,58 @@
+id: mv-0170
+slug: hip-circles
+name: {en: Hip Circles, fr: Cercles de hanche}
+aliases:
+  en: [Hip Circle Warm-Up]
+  fr: []
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, warmup, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall on one leg, hands on your hips or on a support.
+    - Lift the other knee to hip height.
+    - "Draw a slow circle: forward, out to the side and back."
+    - Keep your pelvis still. Change direction, then legs.
+  fr:
+    - Tenez-vous droit sur une jambe, mains sur les hanches ou sur un appui.
+    - Levez l'autre genou à hauteur de hanche.
+    - "Tracez lentement un cercle : devant, sur le côté, derrière."
+    - Gardez le bassin immobile. Changez de sens, puis de jambe.
+breathing: calm
+cautions: [balance]
+mistakes:
+  - {id: body-leans-away, form: side}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: hip-circles
+  seconds: 3.4
+  angles:
+    hip: [0, 75]
+    hip_side: [0, 50]
+    shoulder: [65, 80]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

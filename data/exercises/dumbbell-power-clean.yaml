@@ -1,0 +1,65 @@
+id: mv-1526
+slug: dumbbell-power-clean
+name: {en: Dumbbell Power Clean, fr: Épaulé puissance avec haltères}
+aliases:
+  en: [DB Power Clean, Double Dumbbell Power Clean]
+  fr: [Power clean avec haltères]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start with two dumbbells on the floor beside your feet, back flat, arms straight.
+    - Stand up fast and keep the weights close to your legs.
+    - Straighten your hips and shrug, then bend your elbows and turn them forward.
+    - Catch the weights on your shoulders with soft knees and stand tall.
+  fr:
+    - Partez avec deux haltères au sol à côté des pieds, dos plat, bras tendus.
+    - Redressez-vous vite en gardant les charges près des jambes.
+    - Tendez les hanches et haussez les épaules, puis pliez les coudes et passez-les vers l'avant.
+    - Recevez les haltères sur les épaules, genoux souples, et redressez-vous.
+breathing: sharp
+cautions: [technique]
+mistakes:
+  - {id: arms-pull-too-early, form: arms}
+  - {id: back-rounds, form: back}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: []
+harder: []
+animation:
+  file: dumbbell-power-clean
+  seconds: 3.7
+  angles:
+    knee: [5, 120]
+    hip: [-5, 160]
+    hip_side: [5, 20]
+    ankle: [-15, 30]
+    shoulder: [20, 75]
+    elbow: [15, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

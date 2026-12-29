@@ -1,0 +1,53 @@
+id: mv-0802
+slug: chest-to-wall-handstand
+name: {en: Chest-to-Wall Handstand, fr: "Équilibre sur les mains, poitrine au mur"}
+aliases:
+  en: [Wall-Facing Handstand, Belly-to-Wall Handstand]
+  fr: [ATR face au mur]
+pattern: balance
+position: support
+level: intermediate
+goals: [strength, posture]
+practices: [calisthenics]
+equipment: [mat, wall]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Start in a plank with your feet against a wall.
+    - Walk your feet up and your hands towards the wall.
+    - Stop when your chest is close to the wall and your body is straight.
+    - Push the floor away and breathe. Walk back down.
+  fr:
+    - Partez en planche, pieds contre un mur.
+    - Montez les pieds et approchez les mains du mur.
+    - Arrêtez-vous quand la poitrine est près du mur et le corps droit.
+    - Repoussez le sol et respirez. Redescendez en marchant.
+breathing: hold
+cautions: [wrist]
+mistakes:
+  - {id: shoulders-sink, form: sink}
+  - {id: hips-move-away-from-the-wall, form: sag}
+easier: [wall-walk]
+harder: [handstand-with-heels-on-the-wall, handstand-shoulder-shrugs]
+animation:
+  file: chest-to-wall-handstand
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

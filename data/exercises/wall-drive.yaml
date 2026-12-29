@@ -1,0 +1,58 @@
+id: mv-1092
+slug: wall-drive
+name: {en: Wall Drive Drill, fr: Montées de genoux contre un mur}
+aliases:
+  en: [Wall Sprint Drill, Wall March]
+  fr: [Poussée au mur genou haut]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, power, warmup]
+practices: [running]
+equipment: [wall]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lean against a wall with straight arms, body in one line.
+    - Lift one knee, toes up.
+    - Change legs quickly and push the floor away.
+    - Hold each position for a moment.
+  fr:
+    - Penchez-vous contre un mur, bras tendus, corps aligné.
+    - Levez un genou, orteils relevés.
+    - Changez vite de jambe en repoussant le sol.
+    - Tenez un instant chaque position.
+breathing: sharp
+cautions: [comfort]
+mistakes:
+  - {id: body-bends-at-the-hips, form: pike}
+  - {id: knees-stay-too-low, form: low}
+  - {id: lower-back-arches, form: arch}
+easier: []
+harder: []
+animation:
+  file: wall-drive
+  seconds: 2.4
+  angles:
+    knee: [35, 95]
+    hip: [20, 125]
+    ankle: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

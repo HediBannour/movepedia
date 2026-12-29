@@ -1,0 +1,45 @@
+id: mv-1228
+slug: toe-yoga
+name: {en: Toe Yoga, fr: Orteils indépendants}
+aliases:
+  en: [Big Toe Lifts, Toe Splay Control]
+  fr: [Yoga des orteils]
+pattern: balance
+position: seated
+level: beginner
+goals: [coordination, mobility]
+practices: []
+equipment: [chair]
+muscles:
+  - {id: tibialis, role: primary}
+  - {id: calves, role: primary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Sit with your bare foot flat.
+    - Lift only your big toe and keep the others down.
+    - Put it down, then lift the four others.
+    - Help with your hand at first.
+  fr:
+    - Asseyez-vous, pied nu à plat.
+    - Levez seulement le gros orteil, les autres restent au sol.
+    - Reposez-le, puis levez les quatre autres.
+    - Aidez-vous de la main au début.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: rushing-the-reps}
+  - {id: foot-rolls-to-the-side}
+easier: []
+harder: []
+animation: null
+sources:
+  - id: movepedia
+    for: [text, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

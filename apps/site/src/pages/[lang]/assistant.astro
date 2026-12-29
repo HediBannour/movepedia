@@ -1,0 +1,24 @@
+---
+import type { Language } from '@movepedia/data'
+import InTwo from '@/components/InTwo.astro'
+import ServicePage from '@/components/ServicePage.astro'
+import { assistant } from '@/i18n/assistant'
+import Assistant from '@/islands/Assistant'
+import { addition, languages, library, plate, say } from '@/lib/library'
+import { GUIDES } from '@movepedia/coach/assistant'
+
+export const getStaticPaths = () => languages.map((lang) => ({ params: { lang } }))
+const language = Astro.params.lang as Language
+const t = assistant[language]
+// Only the guides that the assistant can name.
+const guides = Object.fromEntries(library.guides.filter((g) => GUIDES.includes(g.slug as (typeof GUIDES)[number])).map((g) => [g.slug, { title: say(g.title, language), short: say(g.short, language) }]))
+---
+
+<ServicePage language={language} title={t.title} lead={t.lead} path="/assistant/" section="assistant">
+  <p class="note" id="old" hidden>{t.old}</p>
+  <script is:inline>
+    // The rules that read a message use patterns that Safari knows since 16.4 only.
+    try { new RegExp('(?<=a)b') } catch { document.getElementById('old').hidden = false }
+  </script>
+  {addition(language) ? <InTwo language={language} path="/assistant/" /> : <Assistant client:load language={language} plate={plate(language)} guides={guides} />}
+</ServicePage>

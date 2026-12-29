@@ -1,0 +1,57 @@
+id: mv-0741
+slug: pilates-double-leg-stretch
+name: {en: Pilates Double-Leg Stretch, fr: Étirement des deux jambes (Pilates)}
+aliases:
+  en: [Double Leg Stretch]
+  fr: [Double leg stretch]
+pattern: trunk_stability
+position: supine
+level: intermediate
+goals: [strength, coordination]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back, head and shoulders up, holding your shins.
+    - Breathe in and stretch your arms back and your legs forward.
+    - Breathe out, circle your arms and pull your knees in again.
+    - Keep your lower back on the mat; raise your legs if it lifts.
+  fr:
+    - Sur le dos, tête et épaules décollées, mains sur les tibias.
+    - Inspirez et tendez les bras derrière et les jambes devant.
+    - Soufflez, ramenez les bras en cercle et les genoux vers vous.
+    - Gardez le bas du dos au sol ; montez les jambes s'il se décolle.
+breathing: lift
+cautions: [lowback]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: legs-drop, form: half}
+easier: [pilates-single-leg-stretch]
+harder: [pilates-lower-and-lift]
+animation:
+  file: pilates-double-leg-stretch
+  seconds: 3.8
+  angles:
+    knee: [5, 115]
+    hip: [45, 110]
+    shoulder: [65, 155]
+    elbow: [5, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

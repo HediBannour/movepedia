@@ -1,0 +1,60 @@
+id: mv-0409
+slug: dumbbell-row-unilateral
+name: {en: Dumbbell Row Unilateral, fr: "Tirage à un bras avec haltère, en fente"}
+aliases:
+  en: [Unilateral Bench Dumbbell Row]
+  fr: []
+pattern: horizontal_pull
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in a long stride, rest one hand on the front thigh and lean forward with a flat back.
+    - Let the other arm hang straight.
+    - Pull the weight towards your hip, elbow close to your side.
+    - Lower slowly without turning your trunk. Change sides.
+  fr:
+    - En grand pas, posez une main sur la cuisse avant et penchez-vous, dos plat.
+    - Laissez pendre l'autre bras tendu.
+    - Tirez la charge vers la hanche, coude près du corps.
+    - Redescendez lentement sans tourner le buste. Changez de côté.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: body-jerks-up, form: swing}
+  - {id: elbow-stops-too-early, form: half}
+easier: []
+harder: []
+animation:
+  file: dumbbell-row-unilateral
+  seconds: 3.2
+  angles:
+    shoulder: [20, 60]
+    elbow: [20, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

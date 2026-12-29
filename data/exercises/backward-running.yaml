@@ -1,0 +1,61 @@
+id: mv-1080
+slug: backward-running
+name: {en: Backward Running, fr: Course à reculons}
+aliases:
+  en: [Backpedal]
+  fr: [Course arrière]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, coordination]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Check that the way behind you is clear and flat.
+    - Lean slightly forward and stay on the front of your feet.
+    - Run backwards with short steps.
+    - Look over your shoulder from time to time.
+  fr:
+    - Vérifiez que la voie derrière vous est plate et dégagée.
+    - Penchez-vous légèrement vers l'avant, sur l'avant des pieds.
+    - Courez à reculons à petits pas.
+    - Regardez régulièrement par-dessus l'épaule.
+breathing: rhythm
+cautions: [space]
+mistakes:
+  - {id: torso-leans-back, form: back}
+  - {id: steps-are-too-long, form: long}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: rushing-the-steps}
+easier: []
+harder: []
+animation:
+  file: backward-running
+  seconds: 0.7
+  angles:
+    knee: [45, 115]
+    hip: [10, 85]
+    ankle: [-5, 50]
+    shoulder: [10, 55]
+    elbow: [80, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-1183
+slug: hip-cars
+name: {en: "Hip Circles, Controlled", fr: Grand cercle contrôlé de la hanche}
+aliases:
+  en: [Hip CARs, Controlled Hip Rotation]
+  fr: [Rotation articulaire contrôlée de la hanche]
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, warmup]
+practices: []
+equipment: [support]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold a support and stand tall on one leg.
+    - Lift the other knee in front of you.
+    - Open it out to the side, then turn it behind you.
+    - Bring the leg down and repeat the other way round.
+  fr:
+    - Tenez un appui, debout sur une jambe.
+    - Montez l'autre genou devant vous.
+    - Ouvrez-le sur le côté, puis passez-le derrière.
+    - Reposez la jambe et recommencez dans l'autre sens.
+breathing: calm
+cautions: [balance]
+mistakes:
+  - {id: body-leans-away, form: lean}
+  - {id: circles-are-too-small, form: small}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: hips-turn-with-the-leg}
+easier: []
+harder: []
+animation:
+  file: hip-cars
+  seconds: 6
+  angles:
+    knee: [35, 105]
+    hip: [-25, 100]
+    hip_side: [0, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

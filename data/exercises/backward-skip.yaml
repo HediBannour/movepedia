@@ -1,0 +1,60 @@
+id: mv-1664
+slug: backward-skip
+name: {en: Backward Skip, fr: Pas sautillés à reculons}
+aliases:
+  en: [Skipping Backward, Backwards Skip]
+  fr: [Sautiller à reculons]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [coordination, warmup]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Check that the way behind you is clear.
+    - Step back, then hop on the same foot while the other knee lifts.
+    - Step back onto the other foot and hop again.
+    - Keep your hops small and glance over your shoulder.
+  fr:
+    - Vérifiez que le passage est libre derrière vous.
+    - Reculez un pied, puis sautillez dessus pendant que l'autre genou monte.
+    - Reculez l'autre pied et sautillez de nouveau.
+    - Faites de petits sauts et jetez un œil par-dessus l'épaule.
+breathing: rhythm
+cautions: [impact, space]
+mistakes:
+  - {id: torso-leans-back, form: back}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: steps-are-too-long, form: long}
+easier: [skipping]
+harder: []
+animation:
+  file: backward-skip
+  seconds: 1.1
+  angles:
+    knee: [45, 95]
+    hip: [25, 75]
+    ankle: [0, 20]
+    shoulder: [10, 60]
+    elbow: [80, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

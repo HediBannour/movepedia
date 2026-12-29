@@ -1,0 +1,58 @@
+id: mv-1719
+slug: barbell-curtsy-lunge
+name: {en: Barbell Curtsy Lunge, fr: Fente croisée à la barre}
+aliases:
+  en: [BB Curtsy Lunge, Barbell Crossover Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart. Rest the barbell on your upper back, hands just outside your shoulders.
+    - Step back and across, behind your front leg.
+    - Lower until the back knee is near the floor, hips facing forward.
+    - Push through the front foot and return. Change sides.
+  fr:
+    - Debout, pieds à largeur de hanches. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules.
+    - Reculez une jambe en la croisant derrière l'autre.
+    - Descendez jusqu'à ce que le genou arrière approche du sol, bassin de face.
+    - Poussez sur le pied avant et revenez. Changez de côté.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [kettlebell-alternating-curtsy-lunge]
+harder: []
+animation:
+  file: barbell-curtsy-lunge
+  seconds: 5.6
+  angles:
+    knee: [10, 105]
+    hip: [5, 85]
+    hip_side: [0, 15]
+    ankle: [10, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

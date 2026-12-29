@@ -1,0 +1,58 @@
+id: mv-0865
+slug: front-rack-lunge
+name: {en: Front-Rack Lunge, fr: "Fente, barre devant"}
+aliases:
+  en: [Barbell Front Rack Lunge, Front Loaded Lunge]
+  fr: [Fente avant front rack]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rest the barbell on the front of your shoulders, elbows high.
+    - Step forward and lower until your back knee is close to the floor.
+    - Keep your chest up.
+    - Push back to standing and change legs.
+  fr:
+    - Posez la barre sur l'avant des épaules, coudes hauts.
+    - Avancez un pied et descendez jusqu'à approcher le genou arrière du sol.
+    - Gardez la poitrine haute.
+    - Repoussez pour revenir et changez de jambe.
+breathing: lower
+cautions: [heavy]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [forward-lunge]
+harder: [overhead-lunge]
+animation:
+  file: front-rack-lunge
+  seconds: 5.6
+  angles:
+    knee: [10, 110]
+    hip: [5, 85]
+    ankle: [-15, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

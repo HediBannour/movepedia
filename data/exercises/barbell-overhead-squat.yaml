@@ -1,0 +1,61 @@
+id: mv-0871
+slug: barbell-overhead-squat
+name: {en: Barbell Overhead Squat, fr: "Squat, barre au-dessus de la tête"}
+aliases:
+  en: [Overhead Squat, OHS]
+  fr: [Overhead squat, Squat d'arraché]
+pattern: squat
+position: standing
+level: advanced
+goals: [strength, mobility]
+practices: [weightlifting]
+equipment: [barbell, rack]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: adductors, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the bar above your head with a wide grip and straight arms.
+    - Push up against the bar and turn your toes out a little.
+    - Squat down with the bar above the middle of your feet.
+    - Stand up without letting your arms bend.
+  fr:
+    - Tenez la barre au-dessus de la tête, prise large, bras tendus.
+    - Poussez contre la barre, pointes des pieds un peu ouvertes.
+    - Descendez en gardant la barre au-dessus du milieu des pieds.
+    - Remontez sans plier les bras.
+breathing: lower
+cautions: [technique, overhead]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: fall}
+  - {id: heels-come-off-the-floor, form: heels}
+easier: [front-squat, dumbbell-overhead-squat, stick-overhead-squat, band-overhead-squat]
+harder: [barbell-snatch, sotts-press]
+animation:
+  file: barbell-overhead-squat
+  seconds: 5.5
+  angles:
+    knee: [5, 125]
+    hip: [-5, 95]
+    hip_side: [5, 20]
+    ankle: [10, 55]
+    shoulder: [130, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

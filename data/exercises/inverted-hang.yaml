@@ -1,0 +1,54 @@
+id: mv-2003
+slug: inverted-hang
+name: {en: Inverted Hang, fr: Suspension tête en bas}
+aliases:
+  en: [Upside-Down Hang, Inverted Dead Hang]
+  fr: []
+pattern: trunk_stability
+position: hanging
+level: intermediate
+goals: [strength, balance]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: core, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hang from a bar, bend your knees and roll back until your hips are above your head.
+    - Straighten your legs towards the ceiling, arms straight.
+    - Squeeze your legs together and look at a fixed point.
+    - Hold briefly, then bend your knees and come down slowly.
+  fr:
+    - Suspendez-vous à une barre, pliez les genoux et basculez en arrière jusqu'à amener les hanches au-dessus de la tête.
+    - Tendez les jambes vers le plafond, bras tendus.
+    - Serrez les jambes et fixez un point du regard.
+    - Tenez brièvement, puis pliez les genoux et redescendez lentement.
+breathing: hold
+cautions: [hang]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: elbows-bend, form: bent}
+easier: []
+harder: [back-lever]
+animation:
+  file: inverted-hang
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

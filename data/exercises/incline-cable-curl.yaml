@@ -1,0 +1,53 @@
+id: mv-1935
+slug: incline-cable-curl
+name: {en: Incline Cable Curl, fr: "Flexion des bras à la poulie, banc incliné"}
+aliases:
+  en: [Incline Bench Cable Curl, Seated Incline Cable Curl]
+  fr: [Curl incliné aux poulies]
+pattern: elbow_flexion
+position: seated
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [cable, incline_bench]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit back on an inclined bench in front of two low pulleys. Hold one handle in each hand, arms hanging behind your trunk, palms forward.
+    - Bend your elbows and lift the weight towards your shoulders.
+    - Keep your upper arms and trunk still.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Asseyez-vous contre un banc incliné, dos à deux poulies basses. Tenez une poignée dans chaque main, bras pendants derrière le buste, paumes vers l'avant.
+    - Pliez les coudes et montez la charge vers les épaules.
+    - Gardez le haut des bras et le buste immobiles.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: elbows-drift-forward, form: drift}
+  - {id: arms-do-not-straighten, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: incline-cable-curl
+  seconds: 3.2
+  angles:
+    elbow: [5, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

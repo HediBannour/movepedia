@@ -1,0 +1,60 @@
+id: mv-1337
+slug: white-crane-spreads-wings
+name: {en: White Crane Spreads Wings, fr: La grue blanche déploie ses ailes}
+aliases:
+  en: [Bai He Liang Chi, White Crane]
+  fr: [Bai he liang chi]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, posture, coordination]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your weight on the back leg, hands in front of you as if around a ball.
+    - Rest only the ball of the front foot on the floor.
+    - Raise one hand beside your head and lower the other beside your hip.
+    - Stay tall, breathe slowly, then change sides.
+  fr:
+    - Debout, poids sur la jambe arrière, mains devant vous comme autour d'un ballon.
+    - Posez seulement l'avant du pied de devant au sol.
+    - Montez une main près de la tête et descendez l'autre près de la hanche.
+    - Grandissez-vous, respirez lentement, puis changez de côté.
+breathing: calm
+cautions: [balance]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: too-much-weight-on-the-front-foot, form: front}
+  - {id: leaning-back, form: back}
+easier: []
+harder: []
+animation:
+  file: white-crane-spreads-wings
+  seconds: 6.4
+  angles:
+    knee: [50, 85]
+    hip: [25, 65]
+    ankle: [-30, 25]
+    shoulder: [25, 115]
+    elbow: [50, 75]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

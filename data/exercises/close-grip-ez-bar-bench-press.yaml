@@ -1,0 +1,54 @@
+id: mv-1950
+slug: close-grip-ez-bar-bench-press
+name: {en: Close-Grip EZ Bar Bench Press, fr: Développé couché serré à la barre EZ}
+aliases:
+  en: [EZ-Bar Close-Grip Bench Press, EZ Bar Close-Grip Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [ez_bar, bench]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench with your feet flat and your shoulder blades pulled together. Hold the EZ bar by its inner angled parts, elbows close to your sides.
+    - Bring it above your shoulders, arms straight.
+    - Lower it slowly to the middle of your chest, elbows at about 45 to 70 degrees from your sides.
+    - Push it back up until your arms are straight.
+  fr:
+    - Allongez-vous sur le banc, pieds à plat, omoplates serrées. Tenez la barre EZ par ses parties coudées intérieures, coudes près du corps.
+    - Amenez-la au-dessus des épaules, bras tendus.
+    - Descendez-la lentement au milieu de la poitrine, coudes écartés du corps d'environ 45 à 70 degrés.
+    - Repoussez-la jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: []
+harder: []
+animation:
+  file: close-grip-ez-bar-bench-press
+  seconds: 3.6
+  angles:
+    shoulder: [25, 90]
+    elbow: [25, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

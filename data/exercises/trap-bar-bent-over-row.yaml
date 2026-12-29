@@ -1,0 +1,58 @@
+id: mv-1963
+slug: trap-bar-bent-over-row
+name: {en: Trap Bar Bent-Over Row, fr: Tirage buste penché à la barre hexagonale}
+aliases:
+  en: [Trap Bar Row, Hex Bar Bent-Over Row]
+  fr: []
+pattern: horizontal_pull
+position: standing
+level: intermediate
+goals: [strength, muscle, posture]
+practices: []
+equipment: [trap_bar]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand inside the bar and hold it by its handles, palms facing in. Bend forward from the hips with a flat back and slightly bent knees.
+    - Let your arms hang straight.
+    - Pull the weight towards your belly and squeeze your shoulder blades together.
+    - Lower slowly. Your trunk stays still.
+  fr:
+    - Placez-vous au centre de la barre et saisissez les poignées, paumes vers l'intérieur. Penchez-vous à partir des hanches, dos plat, genoux légèrement pliés.
+    - Laissez pendre les bras tendus.
+    - Tirez la charge vers le ventre et serrez les omoplates.
+    - Redescendez lentement. Le buste ne bouge pas.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: body-jerks-up, form: swing}
+  - {id: elbows-stop-too-early, form: half}
+easier: []
+harder: []
+animation:
+  file: trap-bar-bent-over-row
+  seconds: 3.2
+  angles:
+    shoulder: [40, 55]
+    elbow: [20, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

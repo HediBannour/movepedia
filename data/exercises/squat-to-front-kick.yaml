@@ -1,0 +1,60 @@
+id: mv-1498
+slug: squat-to-front-kick
+name: {en: Squat to Front Kick, fr: Squat et coup de pied avant}
+aliases:
+  en: [Squat Kick, Front Kick Squat]
+  fr: []
+pattern: squat
+position: standing
+level: beginner
+goals: [conditioning, strength, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet about shoulder-width apart, hands closed in front of your chest.
+    - Bend your hips and knees together and sit down between your heels, chest up.
+    - Go as low as you can with a flat back and your heels down.
+    - Stand up and, in the same movement, lift one knee and kick forward.
+    - Put the foot down and change legs at each repetition.
+  fr:
+    - Debout, pieds à peu près à largeur d'épaules, poings fermés devant la poitrine.
+    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+    - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
+    - Relevez-vous et, dans le même mouvement, montez un genou et frappez vers l'avant.
+    - Reposez le pied et changez de jambe à chaque répétition.
+breathing: sharp
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: squat-to-front-kick
+  seconds: 7
+  angles:
+    knee: [5, 115]
+    hip: [0, 90]
+    hip_side: [0, 20]
+    ankle: [-5, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

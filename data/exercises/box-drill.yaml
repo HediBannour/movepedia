@@ -1,0 +1,62 @@
+id: mv-1669
+slug: box-drill
+name: {en: Box Drill, fr: Parcours en carré}
+aliases:
+  en: [Four-Cone Box Drill, Square Drill, Four Corners Drill]
+  fr: [Exercice du carré]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [coordination, conditioning]
+practices: [running]
+equipment: [cones]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
+  - {id: adductors, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Put four cones in a square, about five metres apart.
+    - Run forward to the first one, then shuffle sideways to the next.
+    - Run backwards to the third, then shuffle back to the start.
+    - Stay low, look ahead and change direction on each round.
+  fr:
+    - Placez quatre plots en carré, espacés d'environ cinq mètres.
+    - Courez vers l'avant jusqu'au premier, puis allez au suivant en pas chassés.
+    - Reculez en courant jusqu'au troisième, puis revenez au départ en pas chassés.
+    - Restez bas, regardez devant vous et changez de sens à chaque tour.
+breathing: rhythm
+cautions: [space]
+mistakes:
+  - {id: standing-too-tall, form: tall}
+  - {id: hips-turn-sideways, form: turn}
+  - {id: looking-at-the-feet, form: neck}
+easier: []
+harder: []
+animation:
+  file: box-drill
+  seconds: 5.4
+  angles:
+    knee: [35, 110]
+    hip: [5, 105]
+    hip_side: [0, 55]
+    ankle: [10, 60]
+    shoulder: [10, 55]
+    elbow: [80, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

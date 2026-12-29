@@ -1,0 +1,59 @@
+id: mv-1493
+slug: prisoner-squat
+name: {en: Prisoner Squat, fr: Squat mains derrière la tête}
+aliases:
+  en: [Hands-Behind-Head Squat]
+  fr: [Squat du prisonnier]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, posture, warmup]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet about shoulder-width apart, toes turned out a little. Put your fingertips behind your ears and open your elbows wide.
+    - Bend your hips and knees together and sit down between your heels, chest up.
+    - Go as low as you can with a flat back and your heels down.
+    - Push the floor away and stand up tall.
+  fr:
+    - Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. Placez le bout des doigts derrière les oreilles et ouvrez grand les coudes.
+    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+    - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
+    - Poussez dans le sol et redressez-vous complètement.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+easier: []
+harder: []
+animation:
+  file: prisoner-squat
+  seconds: 4
+  angles:
+    knee: [5, 115]
+    hip: [0, 115]
+    hip_side: [5, 20]
+    ankle: [5, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

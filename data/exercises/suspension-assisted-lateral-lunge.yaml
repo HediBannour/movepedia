@@ -1,0 +1,62 @@
+id: mv-0572
+slug: suspension-assisted-lateral-lunge
+name: {en: Suspension-Assisted Lateral Lunge, fr: Fente latérale aux sangles}
+aliases:
+  en: [Suspension Strap Lateral Lunge, Suspension Side Lunge, Suspended Assisted Lateral Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, balance]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold the handles in front of you with slightly bent arms. Take a wide step to the side.
+    - Bend that leg and sit back; use the straps only for balance. The other leg stays straight.
+    - Keep the heel of the bent leg down and the knee in line with your toes.
+    - Push through that foot to come back. Change sides.
+  fr:
+    - Tenez les poignées devant vous, bras légèrement pliés. Faites un grand pas de côté.
+    - Pliez cette jambe et reculez les hanches ; les sangles ne servent qu'à l'équilibre. L'autre jambe reste tendue.
+    - Gardez au sol le talon de la jambe pliée, genou dans l'axe des orteils.
+    - Poussez sur ce pied pour revenir. Changez de côté.
+breathing: lower
+cautions: [strap]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: back-rounds, form: back}
+easier: []
+harder: [bodyweight-alternating-lateral-lunge]
+animation:
+  file: suspension-assisted-lateral-lunge
+  seconds: 3.4
+  angles:
+    knee: [5, 100]
+    hip: [-10, 80]
+    hip_side: [0, 45]
+    ankle: [5, 45]
+    shoulder: [15, 70]
+    elbow: [80, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

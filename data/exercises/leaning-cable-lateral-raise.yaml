@@ -1,0 +1,56 @@
+id: mv-0293
+slug: leaning-cable-lateral-raise
+name: {en: Leaning Cable Lateral Raise, fr: Élévation latérale penchée à la poulie}
+aliases:
+  en: [Leaning Single-Arm Cable Lateral Raise, Cable Lean-Away Lateral Raise, Low Cable Leaning Lateral Raise]
+  fr: []
+pattern: shoulder_raise
+position: standing
+level: intermediate
+goals: [muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Set the pulley at its lowest point. Hold the machine with one hand, the handle in the other, and lean away from the machine.
+    - Bend your elbow slightly.
+    - Lift your arm out to the side to shoulder height.
+    - Lower slowly. Change arms.
+  fr:
+    - Réglez la poulie au plus bas. Tenez la machine d'une main, la poignée de l'autre, et penchez-vous à l'opposé de la machine.
+    - Pliez légèrement le coude.
+    - Levez le bras sur le côté jusqu'à hauteur d'épaule.
+    - Redescendez lentement. Changez de bras.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: arm-goes-too-high, form: high}
+  - {id: elbow-bends-too-much, form: bent}
+easier: []
+harder: []
+animation:
+  file: leaning-cable-lateral-raise
+  seconds: 3.2
+  angles:
+    shoulder: [20, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,61 @@
+id: mv-1536
+slug: kettlebell-hang-clean
+name: {en: Kettlebell Hang Clean, fr: Épaulé au kettlebell départ haut}
+aliases:
+  en: [KB Hang Clean, Standing Kettlebell Clean]
+  fr: [Hang clean avec kettlebell]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with a kettlebell in one hand in front of your thighs.
+    - Push your hips back and let it swing a little way between your legs.
+    - Drive your hips forward and keep your elbow close to your body.
+    - Turn your hand around the handle so that the bell settles softly on your forearm. Change arms after your set.
+  fr:
+    - Debout, un kettlebell dans une main devant les cuisses.
+    - Reculez les hanches et laissez-le partir un peu entre les jambes.
+    - Avancez vivement les hanches et gardez le coude près du corps.
+    - Tournez la main autour de la poignée pour qu'il se pose en douceur sur l'avant-bras. Changez de bras après la série.
+breathing: sharp
+cautions: [technique]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: load-drifts-away, form: far}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: kettlebell-hang-clean
+  seconds: 2.4
+  angles:
+    knee: [10, 40]
+    hip: [-5, 70]
+    shoulder: [20, 45]
+    elbow: [5, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

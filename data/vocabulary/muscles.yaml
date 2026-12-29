@@ -1,0 +1,168 @@
+# Muscle groups used by the exercises. `structures` are the parts coloured on the 3D body.
+- id: quads
+  name: { en: Quadriceps, fr: Quadriceps }
+  plain: { en: front of the thigh, fr: avant de la cuisse }
+  region: legs
+  structures: [rectus_femoris, vastus_lateralis, vastus_medialis, vastus_intermedius]
+  role:
+    en: Straightens the knee. One of its four parts also lifts the thigh.
+    fr: Tend le genou. L'une de ses quatre parties lève aussi la cuisse.
+  daily: { en: 'Standing up from a chair, climbing stairs.', fr: 'Se lever d''une chaise, monter un escalier.' }
+- id: glutes
+  name: { en: Glutes, fr: Fessiers }
+  plain: { en: buttocks, fr: fesses }
+  region: legs
+  structures: [gluteus_maximus]
+  role:
+    en: Moves the thigh backwards and turns it outwards. The gluteus maximus is one of the strongest muscles of the body.
+    fr: Amène la cuisse vers l'arrière et la tourne vers l'extérieur. Le grand fessier est l'un des muscles les plus puissants du corps.
+  daily: { en: 'Standing up, climbing, lifting something from the floor.', fr: 'Se relever, grimper, soulever un objet du sol.' }
+- id: adductors
+  name: { en: Adductors, fr: Adducteurs }
+  plain: { en: inner thigh, fr: intérieur de la cuisse }
+  region: legs
+  structures: [adductor_longus, adductor_brevis, adductor_magnus, gracilis, pectineus]
+  role: { en: Bring the thighs together and steady the pelvis., fr: Rapprochent les cuisses et stabilisent le bassin. }
+  daily: { en: 'Stepping sideways, changing direction, getting out of a car.', fr: 'Faire un pas de côté, changer de direction, sortir d''une voiture.' }
+- id: hamstrings
+  name: { en: Hamstrings, fr: Ischio-jambiers }
+  plain: { en: back of the thigh, fr: arrière de la cuisse }
+  region: legs
+  structures: [biceps_femoris_long, biceps_femoris_short, semitendinosus, semimembranosus]
+  role: { en: Bend the knee and move the thigh backwards., fr: Plient le genou et amènent la cuisse vers l'arrière. }
+  daily: { en: 'Walking, running, bending forward.', fr: 'Marcher, courir, se pencher en avant.' }
+- id: abductors
+  name: { en: Hip abductors, fr: Abducteurs de hanche }
+  plain: { en: side of the hip, fr: côté de la hanche }
+  region: legs
+  structures: [gluteus_medius, gluteus_minimus, tensor_fasciae_latae]
+  role: { en: Move the leg out to the side and keep the pelvis level on one leg., fr: Écartent la jambe et gardent le bassin à plat sur un seul pied. }
+  daily: { en: 'Every step you take, standing on one foot.', fr: 'Chaque pas, tenir sur un pied.' }
+- id: hip_flexors
+  name: { en: Hip flexors, fr: Fléchisseurs de hanche }
+  plain: { en: front of the hip, fr: avant de la hanche }
+  region: legs
+  structures: [iliacus, psoas_major, sartorius]
+  role: { en: Lift the thigh towards the trunk., fr: Lèvent la cuisse vers le buste. }
+  daily: { en: 'Lifting the knee, climbing a step, sitting up.', fr: 'Lever le genou, monter une marche, se redresser.' }
+- id: calves
+  name: { en: Calves, fr: Mollets }
+  plain: { en: back of the lower leg, fr: arrière de la jambe }
+  region: legs
+  structures: [gastrocnemius_medial, gastrocnemius_lateral, soleus]
+  role: { en: Point the foot and lift the heel., fr: Tendent le pied et soulèvent le talon. }
+  daily: { en: 'Walking, running, standing on tiptoe.', fr: 'Marcher, courir, se mettre sur la pointe des pieds.' }
+- id: tibialis
+  name: { en: Shins, fr: Tibial antérieur }
+  plain: { en: front of the lower leg, fr: avant de la jambe }
+  region: legs
+  structures: [tibialis_anterior, extensor_digitorum_longus, extensor_hallucis_longus]
+  role: { en: Lifts the front of the foot., fr: Relève l'avant du pied. }
+  daily: { en: 'Clearing the floor with your toes at every step.', fr: 'Éviter d''accrocher le sol avec les orteils à chaque pas.' }
+- id: chest
+  name: { en: Chest, fr: Pectoraux }
+  plain: { en: front of the chest, fr: avant de la poitrine }
+  region: torso
+  structures: [pectoralis_major_clavicular, pectoralis_major_sternocostal, pectoralis_major_abdominal, pectoralis_minor]
+  role: { en: Brings the arm forward and across the body., fr: Amène le bras vers l'avant et en travers du corps. }
+  daily: { en: 'Pushing a door, getting up from the floor.', fr: 'Pousser une porte, se relever du sol.' }
+- id: core
+  name: { en: Abdominals, fr: Abdominaux }
+  plain: { en: belly, fr: ventre }
+  region: torso
+  structures: [rectus_abdominis, transversus_abdominis]
+  role: { en: Curl the trunk and hold the spine steady., fr: Enroulent le buste et stabilisent la colonne. }
+  daily: { en: 'Getting out of bed, carrying a bag, coughing.', fr: 'Sortir du lit, porter un sac, tousser.' }
+- id: obliques
+  name: { en: Obliques, fr: Obliques }
+  plain: { en: sides of the belly, fr: côtés du ventre }
+  region: torso
+  structures: [external_oblique, internal_oblique]
+  role: { en: Turn and bend the trunk to the side., fr: Tournent le buste et le penchent sur le côté. }
+  daily: { en: 'Turning around, carrying weight on one side.', fr: 'Se retourner, porter une charge d''un seul côté.' }
+- id: lats
+  name: { en: Lats, fr: Grand dorsal }
+  plain: { en: sides of the back, fr: côtés du dos }
+  region: back
+  structures: [latissimus_dorsi]
+  role: { en: Pulls the arm down and back., fr: Tire le bras vers le bas et vers l'arrière. }
+  daily: { en: 'Pulling something towards you, climbing.', fr: 'Tirer un objet vers soi, grimper.' }
+- id: upper_back
+  name: { en: Upper back, fr: Haut du dos }
+  plain: { en: between the shoulder blades, fr: entre les omoplates }
+  region: back
+  structures: [rhomboids, teres_major, trapezius_middle]
+  role: { en: Draws the shoulder blades together., fr: Rapproche les omoplates. }
+  daily: { en: 'Pulling, keeping the shoulders back.', fr: 'Tirer, garder les épaules en arrière.' }
+- id: traps
+  name: { en: Trapezius, fr: Trapèzes }
+  plain: { en: from the neck to the middle of the back, fr: de la nuque au milieu du dos }
+  region: back
+  structures: [trapezius_upper, trapezius_middle, trapezius_lower]
+  role: { en: 'Lifts, draws back and turns the shoulder blades.', fr: 'Soulève, recule et fait tourner les omoplates.' }
+  daily: { en: 'Carrying bags, lifting the arms.', fr: 'Porter des sacs, lever les bras.' }
+- id: lower_back
+  name: { en: Lower back, fr: Bas du dos }
+  plain: { en: along the spine, fr: le long de la colonne }
+  region: back
+  structures: [erector_spinae, deep_spinal_muscles, quadratus_lumborum]
+  role: { en: Straightens the spine and holds it upright., fr: Redresse la colonne et la maintient droite. }
+  daily: { en: 'Standing upright, bending and coming back up.', fr: 'Se tenir droit, se pencher et se redresser.' }
+- id: front_delts
+  name: { en: Front shoulder, fr: Avant de l'épaule }
+  plain: { en: front of the shoulder, fr: avant de l'épaule }
+  region: shoulders
+  structures: [deltoid_anterior]
+  role: { en: Lifts the arm forward., fr: Lève le bras vers l'avant. }
+  daily: { en: 'Reaching for a shelf, pushing.', fr: 'Atteindre une étagère, pousser.' }
+- id: side_delts
+  name: { en: Side shoulder, fr: Côté de l'épaule }
+  plain: { en: outer shoulder, fr: extérieur de l'épaule }
+  region: shoulders
+  structures: [deltoid_lateral]
+  role: { en: Lifts the arm to the side., fr: Lève le bras sur le côté. }
+  daily: { en: 'Putting on a coat, carrying a bucket away from the body.', fr: 'Enfiler un manteau, porter un seau loin du corps.' }
+- id: rear_delts
+  name: { en: Rear shoulder, fr: Arrière de l'épaule }
+  plain: { en: back of the shoulder, fr: arrière de l'épaule }
+  region: shoulders
+  structures: [deltoid_posterior]
+  role: { en: Moves the arm backwards and outwards., fr: Amène le bras vers l'arrière et vers l'extérieur. }
+  daily: { en: 'Opening a curtain, pulling a drawer.', fr: 'Ouvrir un rideau, tirer un tiroir.' }
+- id: rotator_cuff
+  name: { en: Rotator cuff, fr: Coiffe des rotateurs }
+  plain: { en: deep shoulder, fr: épaule profonde }
+  region: shoulders
+  structures: [supraspinatus, infraspinatus, teres_minor, subscapularis]
+  role: { en: Turns the arm and keeps it centred in its socket., fr: Fait tourner le bras et le garde centré dans son articulation. }
+  daily: { en: 'Combing your hair, fastening a seat belt.', fr: 'Se coiffer, attacher sa ceinture.' }
+- id: biceps
+  name: { en: Biceps, fr: Biceps }
+  plain: { en: front of the arm, fr: avant du bras }
+  region: arms
+  structures: [biceps_brachii_long, biceps_brachii_short, brachialis]
+  role: { en: Bends the elbow and turns the palm up., fr: Plie le coude et tourne la paume vers le haut. }
+  daily: { en: 'Lifting a shopping bag, bringing a glass to your mouth.', fr: 'Soulever un sac de courses, porter un verre à sa bouche.' }
+- id: triceps
+  name: { en: Triceps, fr: Triceps }
+  plain: { en: back of the arm, fr: arrière du bras }
+  region: arms
+  structures: [triceps_long, triceps_lateral, triceps_medial, anconeus]
+  role: { en: Straightens the elbow., fr: Tend le coude. }
+  daily: { en: 'Pushing yourself out of an armchair, pushing a trolley.', fr: 'Se relever d''un fauteuil, pousser un chariot.' }
+- id: forearms
+  name: { en: Forearms, fr: Avant-bras }
+  plain: { en: between the elbow and the wrist, fr: entre le coude et le poignet }
+  region: arms
+  structures:
+    [brachioradialis, extensor_carpi_radialis_longus, extensor_carpi_radialis_brevis, extensor_digitorum, extensor_carpi_ulnaris, supinator, thumb_extensors,
+     pronator_teres, flexor_carpi_radialis, palmaris_longus, flexor_carpi_ulnaris, flexor_digitorum_superficialis, flexor_digitorum_profundus, flexor_pollicis_longus, pronator_quadratus]
+  role: { en: Move the wrist and fingers and close the hand., fr: Bougent le poignet et les doigts et ferment la main. }
+  daily: { en: 'Opening a jar, holding a handrail.', fr: 'Ouvrir un bocal, tenir une rampe.' }
+- id: neck
+  name: { en: Neck, fr: Cou }
+  plain: { en: neck, fr: cou et nuque }
+  region: back
+  structures: [sternocleidomastoid, scalenes, levator_scapulae, splenius, semispinalis_capitis, infrahyoid_muscles]
+  role: { en: Moves the head and holds it up., fr: Bouge la tête et la soutient. }
+  daily: { en: 'Looking around, holding your head up.', fr: 'Regarder autour de soi, tenir la tête droite.' }

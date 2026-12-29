@@ -1,0 +1,104 @@
+bodyweight-box-squat > bodyweight-squat > dumbbell-goblet-squat > dumbbell-front-squat > front-squat
+bodyweight-squat > kettlebell-goblet-squat > barbell-squat > pause-squat
+bodyweight-squat > jump-squats > tuck-jump
+barbell-box-squats > barbell-squat > barbell-banded-back-squat
+suspension-squat > bodyweight-squat > bodyweight-squat-to-stand
+band-squat > dumbbell-squat > barbell-squat
+smith-machine-squat > barbell-squat > zercher-squat
+kettlebell-thruster > dumbbell-thruster > barbell-thruster
+dumbbell-goblet-squat > dumbbell-overhead-squat
+suspension-assisted-reverse-lunge > bodyweight-reverse-lunge > dumbbell-goblet-reverse-lunge > dumbbell-reverse-lunge > barbell-reverse-lunge
+split-squat-isometric-hold > bodyweight-reverse-lunge > forward-lunge > dumbbell-goblet-forward-lunge > alternating-barbell-forward-lunges
+forward-lunge > walking-lunge > dumbbell-walking-lunges > barbell-walking-lunge
+split-squat-isometric-hold > dumbbell-goblet-split-squat > front-foot-elevated-split-squat > barbell-split-squat
+dumbbell-goblet-split-squat > bulgarian-split-squat > dumbbell-bulgarian-split-squat > barbell-bulgarian-split-squat
+bodyweight-step-up > dumbbell-step-up-low > dumbbell-step-up-high > barbell-step-up-knee-drive
+bodyweight-step-up > step-up-with-knee-drive > barbell-step-up-knee-drive
+single-leg-step-down > suspension-assisted-single-leg-squat > assisted-pistol-squat > pistol-squat
+suspension-assisted-lateral-lunge > bodyweight-alternating-lateral-lunge > dumbbell-lateral-lunge > cossack-squat > dumbbell-cossack-squat
+machine-horizontal-leg-press > machine-leg-press > machine-hack-squat
+machine-horizontal-leg-press > single-leg-press
+machine-leg-press > machine-45-degree-single-leg-press
+band-leg-curl > seated-leg-curl > lying-leg-curl > cable-single-leg-laying-leg-curl
+stability-ball-leg-curl > towel-slide-leg-curl > single-leg-slider-leg-curl
+eccentric-nordic-assisted > nordic-hamstring-curl
+hip-hinge-drill > bodyweight-deadlift > dumbbell-deadlift > trap-bar-deadlift > barbell-deadlift > deficit-deadlift
+kettlebell-sumo-deadlift > barbell-rack-pull > barbell-deadlift > snatch-grip-deadlift
+kettlebell-sumo-deadlift > sumo-deadlift
+bodyweight-deadlift > kettlebell-romanian-deadlift > dumbbell-stiff-leg-deadlift > barbell-romanian-deadlift > deficit-barbell-romanian-deadlift
+kettlebell-romanian-deadlift > kickstand-dumbbell-romanian-deadlift > single-leg-dumbbell-romanian-deadlift > single-leg-dumbbell-romanian-deadlift-deficit
+suspension-assisted-single-leg-hinge > single-legged-romanian-deadlifts > single-leg-dumbbell-romanian-deadlift
+bodyweight-spinal-jefferson-curl > dumbbell-spinal-jefferson-curl > barbell-spinal-jefferson-curl
+hip-hinge-drill > band-good-morning > dumbbell-good-morning > good-mornings
+kettlebell-sumo-deadlift > kettlebell-swing
+dumbbell-farmer-carry > trap-bar-carry
+glute-bridge > band-glute-bridge > dumbbell-feet-elevated-glute-bridge > barbell-glute-bridge > barbell-hip-thrust
+glute-bridge > single-leg-glute-bridge > single-leg-hip-thrust > dumbbell-single-leg-hip-thrust
+kettlebell-hip-thrust > barbell-hip-thrust > b-stance-hip-thrust
+machine-45-degree-back-extension > back-extension > dumbbell-back-extension
+machine-45-degree-back-extension > b-stance-back-extension
+bird-dog > supermans > dumbbell-superman
+banded-clamshell > bodyweight-hip-abduction > band-hip-abduction > banded-monster-walk
+fire-hydrants > quadruped-bent-knee-hip-extension > cable-kickback
+seated-calf-raise > eccentric-calf-lowers > single-leg-standing-calf-raise > dumbbell-single-leg-calf-raise
+tibialis-raise > dumbbell-tibialis-raise
+bodyweight-elevated-push-up > incline-push-up > bodyweight-knee-push-ups > push-up > decline-push-up > archer-push-up
+push-up > diamond-push-ups > dumbbell-close-grip-push-up
+push-up > wide-push-up
+push-up > plyometric-kettlebell-push-up > incline-push-up-depth-jump
+decline-push-up > pike-push-up > suspension-inverted-shoulder-press
+suspension-chest-press > suspension-feet-elevated-push-up > suspension-atomic-push-up
+machine-dips > bench-dips > parallel-bar-dips
+parallel-bar-support-hold > parallel-bar-dips
+machine-chest-press > floor-press > dumbbell-bench-press > barbell-bench-press > wide-grip-barbell-bench-press
+smith-machine-bench-press > barbell-bench-press > barbell-close-grip-bench-press > jm-press
+dumbbell-bench-press > dumbbell-single-arm-chest-press
+dumbbell-incline-bench-press > barbell-incline-bench-press > barbell-high-incline-bench-press
+machine-pec-fly > cable-pec-fly > dumbbell-chest-fly > dumbbell-incline-chest-fly
+band-overhead-press > dumbbell-seated-overhead-press > standing-dumbbell-overhead-press > barbell-overhead-press > z-press
+selectorized-overhead-press-machine > dumbbell-seated-overhead-press > arnold-press
+single-arm-landmine-press > single-arm-dumbbell-overhead-press > single-arm-kettlebell-military-press-to-side
+band-lateral-raise > dumbbell-lateral-raise > cable-low-single-arm-lateral-raise > leaning-single-arm-dumbbell-lateral-raise
+broomstick-pass-throughs > band-shoulder-dislocates
+band-external-rotation > cable-external-rotation > cuban-press
+band-curl > dumbbell-curl > barbell-curl > barbell-drag-curl
+dumbbell-curl > dumbbell-incline-curl > bayesian-curl
+dumbbell-hammer-curl > cross-body-hammer-curl > zottman-curl
+cable-rope-pushdown > cable-rope-overhead-tricep-extension > dumbbell-skullcrusher > barbell-skullcrusher
+band-row > dumbbell-single-arm-row > dumbbell-row-bilateral > barbell-bent-over-row > pendlay-row
+towel-doorframe-row > suspension-row > inverted-row > suspension-inverted-row
+chest-supported-dumbbell-row > dumbbell-row-bilateral
+machine-seated-cable-row > cable-seated-single-arm-row
+dead-hang > scapular-pull-up > foot-assisted-pull-up > band-assisted-pull-up > chin-ups > pull-ups > weighted-pull-ups > muscle-up
+machine-assisted-pull-up > neutral-grip-pull-up > pull-ups > wide-grip-pull-up > l-sit-pull-up
+band-kneeling-pulldown > lat-pulldown > band-assisted-pull-up
+dead-bug > dead-bug-weighted > hollow-body-hold > v-up
+crunches > bicycle-crunches > sit-up > dumbbell-situp > press-sit-up
+reverse-crunch > lying-straight-leg-raise > bench-dragon-flag
+captains-chair-knee-raise > hanging-knee-raises > hanging-leg-raise > toes-to-bar
+dip-bar-knee-raise > l-sit-hold-parallel-bars > weighted-parallel-bar-straight-leg-raise
+hand-plank > front-plank-on-elbows > rkc-plank > body-saw
+hand-plank > mountain-climber
+elbow-side-plank > dumbbell-side-plank > copenhagen-plank
+bodyweight-russian-twist > dumbbell-russian-twist
+pallof-press > cable-pallof-press
+snatch-pull > barbell-muscle-snatch > barbell-power-snatch > hang-snatch > barbell-snatch
+hang-power-clean > power-clean > hang-clean > barbell-clean-and-press > barbell-clean-and-jerk
+dumbbell-push-press > push-jerk > split-jerk
+squat-thrusts > burpee > devil-press
+snap-down-landing > vertical-jump > box-jump > broad-jump
+pogo-hops > jump-rope > single-leg-hop > single-leg-bound
+snap-down-landing > 2-to-1-landing > skater-bound
+suspension-knee-tuck > suspension-pike
+suspension-high-plank > suspension-mountain-climber > suspension-body-saw
+suspension-hip-press > suspension-hamstring-curl
+suspension-kneeling-triceps-extension > suspension-standing-triceps-extension
+suspension-chest-press > suspension-single-leg-chest-press > suspension-single-arm-chest-press
+suspension-row > suspension-single-arm-row > suspension-power-pull
+abdominals-stretch-variation-three > prone-press-up-spinal-extension > abdominals-stretch-variation-one
+single-leg-balance > single-leg-balance-reach > single-legged-romanian-deadlifts
+hiking > running-cooldown > long-run > tempo-run > running-intervals > hill-climb-repeats
+cycling-warmup > steady-state-ride > cycling-intervals > cycling-sprint
+steady-state-rowing-machine > rowing-intervals > rowing-sprint
+swim-kick-drill > swim-pull-drill > freestyle-swim > swim-sprint-intervals
+kettlebell-halo > kettlebell-windmill > kettlebell-turkish-get-up

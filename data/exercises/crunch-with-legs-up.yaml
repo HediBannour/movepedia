@@ -1,0 +1,54 @@
+id: mv-0857
+slug: crunch-with-legs-up
+name: {en: Crunch with Legs Up, fr: Crunch jambes levées}
+aliases:
+  en: [Vertical Leg Crunch, Toe Touch Crunch, Toe Touches]
+  fr: [Crunch mains vers les pieds]
+pattern: trunk_flexion
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your legs towards the ceiling.
+    - Stretch your arms towards your feet.
+    - Lift your shoulders and reach for your toes.
+    - Lower slowly and keep your legs still.
+  fr:
+    - Sur le dos, jambes vers le plafond.
+    - Tendez les bras vers les pieds.
+    - Décollez les épaules et allez vers les orteils.
+    - Redescendez lentement, jambes immobiles.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: legs-swing-to-help, form: swing}
+  - {id: rushing-the-reps, form: tempo}
+easier: [frog-crunch]
+harder: [v-up]
+animation:
+  file: crunch-with-legs-up
+  seconds: 2.8
+  angles:
+    spine: [0, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

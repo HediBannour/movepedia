@@ -1,0 +1,58 @@
+id: mv-1381
+slug: running-man
+name: {en: Running Man, fr: Running man (hip-hop)}
+aliases:
+  en: [Hip-Hop Running Man, Running Man Dance]
+  fr: [Running man]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, coordination]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lift one knee to hip height.
+    - Put that foot down in front while the other foot slides back.
+    - Slide both feet back to the centre as you lift the other knee.
+    - Find a steady beat and stay light on your feet.
+  fr:
+    - Montez un genou à hauteur de hanche.
+    - Posez ce pied devant pendant que l'autre glisse en arrière.
+    - Ramenez les deux pieds au centre en glissant et montez l'autre genou.
+    - Trouvez un rythme régulier et gardez des appuis légers.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: knees-stay-too-low, form: low}
+  - {id: looking-at-the-feet, form: neck}
+  - {id: knees-stay-locked, form: stiff}
+easier: []
+harder: []
+animation:
+  file: running-man
+  seconds: 1.6
+  angles:
+    knee: [25, 90]
+    hip: [0, 75]
+    ankle: [-10, 30]
+    shoulder: [15, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

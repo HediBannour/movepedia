@@ -1,0 +1,60 @@
+id: mv-0115
+slug: bodyweight-spinal-jefferson-curl
+name: {en: Bodyweight Spinal Jefferson Curl, fr: Enroulement du dos}
+aliases:
+  en: [Bodyweight Jefferson Curl, Unweighted Jefferson Curl]
+  fr: [Jefferson curl]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [box]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall, legs straight.
+    - Tuck your chin and roll down very slowly, one part of your spine after the other.
+    - Let your arms hang and stop where the stretch is comfortable.
+    - Roll back up in the reverse order. Use little or no weight.
+  fr:
+    - Debout, jambes tendues.
+    - Rentrez le menton et enroulez-vous très lentement, une partie du dos après l'autre.
+    - Laissez pendre les bras et arrêtez-vous là où l'étirement reste confortable.
+    - Déroulez dans l'ordre inverse. Peu ou pas de charge.
+breathing: calm
+cautions: [spine, hard]
+mistakes:
+  - {id: back-stays-straight, form: straight}
+  - {id: knees-bend, form: soft}
+  - {id: rolling-down-too-fast, form: tempo}
+easier: []
+harder: [dumbbell-spinal-jefferson-curl]
+animation:
+  file: bodyweight-spinal-jefferson-curl
+  seconds: 6.4
+  angles:
+    hip: [-5, 90]
+    ankle: [-10, 10]
+    shoulder: [10, 125]
+    spine: [0, 45]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-0779
+slug: sit-to-stand
+name: {en: Sit to Stand, fr: Se lever d'une chaise}
+aliases:
+  en: [Chair Stand, Chair Squat, Sit-to-Stand Exercise]
+  fr: [Assis-debout, Lever de chaise]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, daily]
+practices: [office]
+equipment: [chair]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit at the front of a stable chair with your feet under your knees.
+    - Lean forward until your nose is above your toes.
+    - Push through both feet and stand up tall.
+    - Sit down slowly without dropping onto the seat.
+  fr:
+    - Asseyez-vous au bord d'une chaise stable, pieds sous les genoux.
+    - Penchez-vous jusqu'à avoir le nez au-dessus des orteils.
+    - Poussez dans les deux pieds et levez-vous.
+    - Rasseyez-vous lentement, sans vous laisser tomber.
+breathing: lower
+cautions: [knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: dropping-down, form: drop}
+easier: [seated-leg-extension-on-a-chair]
+harder: [bodyweight-box-squat]
+animation:
+  file: sit-to-stand
+  seconds: 4
+  angles:
+    knee: [10, 105]
+    hip: [5, 115]
+    ankle: [10, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

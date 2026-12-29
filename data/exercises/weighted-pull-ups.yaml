@@ -1,0 +1,60 @@
+id: mv-0448
+slug: weighted-pull-ups
+name: {en: Weighted Pull-Up, fr: Traction lestée}
+aliases:
+  en: [Weighted Pull-Up, Dip Belt Pull-Up, Loaded Pull-Up]
+  fr: []
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength, muscle]
+practices: []
+equipment: [pullup_bar, plate]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Attach a plate to a belt made for it, then hang from the bar with straight arms.
+    - Pull your shoulders down, away from your ears.
+    - Pull your chest towards the bar until your chin is above it.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Accrochez un disque à une ceinture prévue pour cela, puis suspendez-vous à la barre, bras tendus.
+    - Abaissez les épaules, loin des oreilles.
+    - Tirez la poitrine vers la barre jusqu'à passer le menton.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: chin-stays-below-the-bar, form: half}
+  - {id: chin-reaches-for-the-bar, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [pull-ups]
+harder: [muscle-up]
+animation:
+  file: weighted-pull-ups
+  seconds: 3.4
+  angles:
+    shoulder: [60, 155]
+    elbow: [20, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

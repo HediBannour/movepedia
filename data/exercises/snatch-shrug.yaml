@@ -1,0 +1,59 @@
+id: mv-1515
+slug: snatch-shrug
+name: {en: Snatch Shrug, fr: "Haussement d'épaules, prise d'arraché"}
+aliases:
+  en: [Snatch-Grip Power Shrug, Wide-Grip Power Shrug]
+  fr: [Snatch shrug]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: traps, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with the bar against your hips, hands very wide.
+    - Dip a little by bending your knees and hips, back flat.
+    - Straighten your legs fast and shrug as high as you can, arms straight.
+    - Lower the bar gently back to your thighs.
+  fr:
+    - Debout, barre contre les hanches, mains très écartées.
+    - Fléchissez légèrement genoux et hanches, dos plat.
+    - Tendez vite les jambes et haussez les épaules le plus haut possible, bras tendus.
+    - Redescendez doucement la barre contre les cuisses.
+breathing: brace
+cautions: [technique]
+mistakes:
+  - {id: arms-pull-too-early, form: arms}
+  - {id: back-rounds, form: back}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: snatch-shrug
+  seconds: 2.8
+  angles:
+    knee: [5, 50]
+    hip: [-10, 60]
+    ankle: [-20, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

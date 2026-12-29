@@ -1,0 +1,60 @@
+id: mv-1766
+slug: dumbbell-sumo-deadlift
+name: {en: Dumbbell Sumo Deadlift, fr: Soulevé de terre sumo avec haltère}
+aliases:
+  en: [DB Sumo Deadlift, Wide-Stance Dumbbell Deadlift]
+  fr: []
+pattern: hinge
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: adductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet wide apart, toes turned out, holding one dumbbell between your legs with both hands.
+    - Bend your hips and knees and lower the weight between your feet, back flat.
+    - Press your knees out and push the floor away.
+    - Stand tall, buttocks tight, then go down again under control.
+  fr:
+    - Debout, pieds très écartés, pointes ouvertes, un haltère tenu à deux mains entre les jambes.
+    - Fléchissez hanches et genoux et descendez la charge entre les pieds, dos plat.
+    - Poussez les genoux vers l'extérieur et le sol vers le bas.
+    - Tenez-vous droit, fessiers serrés, puis redescendez en contrôlant.
+breathing: brace
+cautions: [heavy, back]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: dumbbell-sumo-deadlift
+  seconds: 3.8
+  angles:
+    knee: [5, 90]
+    hip: [0, 105]
+    hip_side: [15, 45]
+    ankle: [-5, 20]
+    shoulder: [25, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

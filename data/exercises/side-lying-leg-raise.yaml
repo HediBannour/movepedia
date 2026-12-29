@@ -1,0 +1,54 @@
+id: mv-0758
+slug: side-lying-leg-raise
+name: {en: Side-Lying Leg Raise, fr: Lever de jambe sur le côté}
+aliases:
+  en: [Side Leg Lift, Side Leg Raise, Lying Hip Abduction]
+  fr: [Abduction de hanche allongé]
+pattern: hip_abduction
+position: side
+level: beginner
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: obliques, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side in a straight line, with your head on your arm.
+    - Keep the upper leg straight, toes pointing forward.
+    - Raise it without rolling your hips back.
+    - Lower it slowly. Change sides.
+  fr:
+    - Allongez-vous sur le côté, corps bien aligné, tête posée sur le bras.
+    - Gardez la jambe du dessus tendue, orteils vers l'avant.
+    - Levez-la sans laisser le bassin rouler en arrière.
+    - Redescendez lentement. Changez de côté.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-roll-back, form: roll}
+  - {id: leg-lifts-only-a-little, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [banded-clamshell, seated-knee-openers]
+harder: [pilates-side-kick, pilates-side-lying-leg-circles, side-lying-double-leg-lift, band-side-lying-leg-raise]
+animation:
+  file: side-lying-leg-raise
+  seconds: 2.8
+  angles:
+    hip_side: [0, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

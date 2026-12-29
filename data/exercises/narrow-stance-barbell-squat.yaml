@@ -1,0 +1,58 @@
+id: mv-1468
+slug: narrow-stance-barbell-squat
+name: {en: Narrow-Stance Barbell Squat, fr: Squat serré à la barre}
+aliases:
+  en: [Close-Stance Squat, Narrow Squat]
+  fr: [Squat pieds serrés]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, muscle, daily]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet no wider than your hips, toes almost straight ahead. Rest the barbell on your upper back, hands just outside your shoulders.
+    - Bend your hips and knees together and sit down between your heels, chest up.
+    - Go as low as you can with a flat back and your heels down.
+    - Push the floor away and stand up tall.
+  fr:
+    - Debout, pieds pas plus larges que les hanches, pointes presque droit devant. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules.
+    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+    - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
+    - Poussez dans le sol et redressez-vous complètement.
+breathing: lower
+cautions: [squat, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: squat-is-too-shallow, form: half}
+easier: []
+harder: []
+animation:
+  file: narrow-stance-barbell-squat
+  seconds: 4
+  angles:
+    knee: [5, 115]
+    hip: [-5, 115]
+    ankle: [10, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,54 @@
+id: mv-0761
+slug: seated-cat-cow
+name: {en: Seated Cat-Cow, fr: "Dos rond, dos creux, sur une chaise"}
+aliases:
+  en: [Chair Cat-Cow]
+  fr: [Chat-vache assis]
+pattern: mobility
+position: seated
+level: beginner
+goals: [mobility, posture]
+practices: [office]
+equipment: [chair]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit at the front of a chair with your feet flat and your hands on your thighs.
+    - Breathe out and round your back, chin towards your chest.
+    - Breathe in, tip your pelvis forward and lift your chest.
+    - Move slowly from one to the other.
+  fr:
+    - Asseyez-vous au bord d'une chaise, pieds à plat, mains sur les cuisses.
+    - Soufflez et arrondissez le dos, menton vers la poitrine.
+    - Inspirez, basculez le bassin vers l'avant et levez la poitrine.
+    - Passez lentement de l'un à l'autre.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: back-moves-only-a-little, form: half}
+easier: []
+harder: [cat-camel]
+animation:
+  file: seated-cat-cow
+  seconds: 5
+  angles:
+    hip: [80, 100]
+    shoulder: [25, 50]
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

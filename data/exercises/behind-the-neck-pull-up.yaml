@@ -1,0 +1,57 @@
+id: mv-1990
+slug: behind-the-neck-pull-up
+name: {en: Behind-the-Neck Pull-Up, fr: Traction derrière la nuque}
+aliases:
+  en: [Behind-Neck Pull-Up, BTN Pull-Up, Rear Pull-Up]
+  fr: [Traction nuque]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength, muscle]
+practices: []
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms. Take a wide grip, palms facing away. Skip this variation if your shoulders do not move freely.
+    - Pull your shoulders down, away from your ears.
+    - Pull yourself up until the bar is behind your head, neck long, without pushing your head far forward.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Suspendez-vous à la barre, bras tendus. Prenez la barre large, paumes vers l'avant. Évitez cette variante si vos épaules manquent de mobilité.
+    - Abaissez les épaules, loin des oreilles.
+    - Tirez-vous vers le haut jusqu'à ce que la barre soit derrière la tête, nuque longue, sans projeter la tête vers l'avant.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [hang, shoulder]
+mistakes:
+  - {id: head-drops-forward, form: nod}
+  - {id: legs-kick-to-help, form: swing}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [wide-grip-pull-up]
+harder: []
+animation:
+  file: behind-the-neck-pull-up
+  seconds: 3.4
+  angles:
+    shoulder: [45, 145]
+    elbow: [5, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

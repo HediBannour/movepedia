@@ -1,0 +1,54 @@
+id: mv-2018
+slug: flat-bench-knee-tuck
+name: {en: Flat Bench Knee Tuck, fr: Genoux vers la poitrine sur banc plat}
+aliases:
+  en: [Bench Knee Tuck, Lying Bench Knee Raise, Flat Bench Leg Pull-In]
+  fr: []
+pattern: trunk_flexion
+position: supine
+level: beginner
+goals: [strength]
+practices: []
+equipment: [bench]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on a bench with your buttocks at its end, legs straight, and hold the bench beside or behind your head.
+    - Press your lower back into the bench.
+    - Bend your knees and pull them towards your chest, letting your pelvis curl up a little.
+    - Stretch your legs again slowly and stop before your back arches.
+  fr:
+    - Allongez-vous sur un banc, fesses au bord, jambes tendues, et tenez le banc de chaque côté de la tête ou derrière elle.
+    - Plaquez le bas du dos contre le banc.
+    - Pliez les genoux et ramenez-les vers la poitrine en laissant le bassin s'enrouler un peu.
+    - Tendez de nouveau les jambes lentement et arrêtez avant que le dos ne se cambre.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: lower-back-lifts-off-the-bench, form: arch}
+  - {id: only-half-of-the-way-hips, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [flat-bench-leg-raise]
+animation:
+  file: flat-bench-knee-tuck
+  seconds: 3
+  angles:
+    knee: [5, 125]
+    hip: [10, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

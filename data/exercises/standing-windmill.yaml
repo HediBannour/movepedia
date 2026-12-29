@@ -1,0 +1,57 @@
+id: mv-1631
+slug: standing-windmill
+name: {en: Standing Windmill, fr: "Moulin debout, main au pied opposé"}
+aliases:
+  en: [Windmills, Windmill Toe Touch, Alternating Standing Toe Touch]
+  fr: [Toucher de pied croisé]
+pattern: mobility
+position: standing
+level: beginner
+goals: [warmup, mobility, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet wide apart and your arms out to the sides.
+    - Bend forward from your hips and bring one hand to the opposite foot.
+    - Let the other arm point at the ceiling as your chest turns.
+    - Stand up tall and change sides. Bend your knees a little if you need to.
+  fr:
+    - Debout, pieds bien écartés, bras ouverts sur les côtés.
+    - Penchez-vous à partir des hanches et amenez une main vers le pied opposé.
+    - Laissez l'autre bras pointer vers le plafond pendant que la poitrine tourne.
+    - Redressez-vous et changez de côté. Pliez un peu les genoux si besoin.
+breathing: rhythm
+cautions: [spine]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: standing-windmill
+  seconds: 4.8
+  angles:
+    knee: [40, 55]
+    hip: [20, 135]
+    shoulder: [25, 125]
+    spine: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

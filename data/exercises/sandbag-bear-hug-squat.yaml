@@ -1,0 +1,59 @@
+id: mv-1047
+slug: sandbag-bear-hug-squat
+name: {en: Sandbag Bear Hug Squat, fr: Squat en serrant un sac}
+aliases:
+  en: [Bear Hug Squat]
+  fr: [Squat au sac de sable]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength]
+practices: [strongman]
+equipment: [sandbag]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hug a sandbag tightly against your chest.
+    - Set your feet a little wider than your hips.
+    - Squat down without letting the bag slide.
+    - Stand up and keep breathing.
+  fr:
+    - Serrez un sac de sable contre la poitrine.
+    - Placez les pieds un peu plus larges que les hanches.
+    - Descendez sans laisser glisser le sac.
+    - Remontez en continuant à respirer.
+breathing: lower
+cautions: [back]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+  - {id: load-drifts-away}
+easier: []
+harder: [sandbag-shouldering]
+animation:
+  file: sandbag-bear-hug-squat
+  seconds: 4
+  angles:
+    knee: [5, 110]
+    hip: [10, 110]
+    ankle: [-5, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

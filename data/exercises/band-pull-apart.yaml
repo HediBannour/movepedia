@@ -1,0 +1,53 @@
+id: mv-1463
+slug: band-pull-apart
+name: {en: Band Pull-Apart, fr: Écartement de l'élastique}
+aliases:
+  en: [Banded Pull-Apart, Resistance Band Pull-Apart, Band Reverse Fly]
+  fr: [Pull-apart]
+pattern: rear_delt
+position: standing
+level: beginner
+goals: [strength, posture, warmup]
+practices: []
+equipment: [band]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: traps, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall and hold a band in front of you at shoulder height, hands about shoulder-width apart.
+    - Keep your arms almost straight and your shoulders down.
+    - Pull the band apart until your arms are out to the sides, squeezing your shoulder blades together.
+    - Return slowly without letting the band go slack.
+  fr:
+    - Debout, tenez un élastique devant vous à hauteur d'épaules, mains à peu près à largeur d'épaules.
+    - Gardez les bras presque tendus et les épaules basses.
+    - Écartez l'élastique jusqu'à avoir les bras sur les côtés, en serrant les omoplates.
+    - Revenez lentement sans laisser l'élastique se détendre.
+breathing: lift
+cautions: [band, shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: lower-back-arches, form: arch}
+  - {id: hands-stop-too-early, form: half}
+easier: []
+harder: []
+animation:
+  file: band-pull-apart
+  seconds: 2.8
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

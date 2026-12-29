@@ -1,0 +1,54 @@
+id: mv-1453
+slug: isometric-chest-squeeze
+name: {en: Isometric Chest Squeeze, fr: Paumes pressées devant la poitrine}
+aliases:
+  en: [Palm Press, Isometric Palm Press, Prayer Squeeze]
+  fr: [Pression des paumes]
+pattern: chest_fly
+position: standing
+level: beginner
+goals: [strength, daily]
+practices: []
+equipment: [none]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand or sit tall and join your palms in front of your chest, elbows out to the sides.
+    - Press your hands together as if you wanted to flatten a ball.
+    - Keep your shoulders low and your elbows at chest height.
+    - Hold while you breathe calmly, then let go slowly.
+  fr:
+    - Debout ou sur une chaise, dos bien droit, joignez les paumes devant la poitrine, coudes écartés.
+    - Pressez les mains l'une contre l'autre comme pour aplatir une balle.
+    - Gardez les épaules basses et les coudes à hauteur de poitrine.
+    - Tenez en respirant calmement, puis relâchez lentement.
+breathing: hold
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-sink, form: low}
+  - {id: lower-back-arches, form: arch}
+easier: []
+harder: []
+animation:
+  file: isometric-chest-squeeze
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

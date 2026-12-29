@@ -1,0 +1,55 @@
+id: mv-1595
+slug: half-frog-pose
+name: {en: Half Frog Pose, fr: Posture de la demi-grenouille}
+aliases:
+  en: [Ardha Bhekasana, Prone Quad Pose, Half Frog]
+  fr: [Ardha Bhekasana]
+pattern: stretch
+position: prone
+level: beginner
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your stomach and rise onto your forearms.
+    - Bend one knee and take hold of that foot with the hand on the same side.
+    - Draw the heel gently towards the outside of your hip.
+    - Keep your hips on the floor and breathe. Release slowly and change sides.
+  fr:
+    - À plat ventre, redressez-vous sur les avant-bras.
+    - Pliez un genou et saisissez ce pied avec la main du même côté.
+    - Rapprochez doucement le talon de l'extérieur de la hanche.
+    - Gardez les hanches au sol et respirez. Relâchez lentement et changez de côté.
+breathing: calm
+cautions: [knee, spine]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: hip-lifts-off-the-floor, form: lift}
+easier: []
+harder: [bow-pose]
+animation:
+  file: half-frog-pose
+  seconds: 6.4
+  angles:
+    knee: [75, 150]
+    shoulder: [35, 50]
+    elbow: [10, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

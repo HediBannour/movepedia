@@ -1,0 +1,56 @@
+id: mv-0729
+slug: fish-pose
+name: {en: Fish Pose, fr: Posture du poisson}
+aliases:
+  en: [Matsyasana]
+  fr: [Matsyasana]
+pattern: trunk_extension
+position: supine
+level: intermediate
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: chest, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back with your forearms beside your body.
+    - Press your elbows down and lift your chest.
+    - Let the top of your head touch the mat lightly, with almost no weight on it.
+    - Breathe into your chest, then lower gently.
+  fr:
+    - Allongez-vous sur le dos, avant-bras le long du corps.
+    - Appuyez les coudes et montez la poitrine.
+    - Laissez le sommet du crâne toucher à peine le tapis, presque sans poids.
+    - Respirez dans la poitrine, puis redescendez doucement.
+breathing: calm
+cautions: [neckcare, spine]
+mistakes:
+  - {id: neck-folds-back, form: neck}
+  - {id: not-far-enough-torso, form: half}
+easier: []
+harder: []
+animation:
+  file: fish-pose
+  seconds: 6.4
+  angles:
+    hip: [5, 35]
+    shoulder: [15, 30]
+    elbow: [10, 35]
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,62 @@
+id: mv-1558
+slug: lateral-bound-and-stick
+name: {en: Lateral Bound and Stick, fr: Bond latéral avec arrêt}
+aliases:
+  en: [Lateral Bound with Stick, Lateral Hop and Hold, Skater Stick]
+  fr: [Skater jump avec arrêt]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, balance, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg, slightly bent.
+    - Push off sideways and land on the other leg.
+    - Bend your knee, stop and hold for two seconds without touching the floor with the other foot.
+    - Then push off to the other side.
+  fr:
+    - Debout sur une jambe, légèrement fléchie.
+    - Poussez sur le côté et réceptionnez-vous sur l'autre jambe.
+    - Pliez le genou, arrêtez-vous et tenez deux secondes sans poser l'autre pied.
+    - Repartez ensuite de l'autre côté.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: lateral-bound-and-stick
+  seconds: 3.8
+  angles:
+    knee: [45, 120]
+    hip: [40, 80]
+    hip_side: [0, 15]
+    ankle: [0, 55]
+    shoulder: [20, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

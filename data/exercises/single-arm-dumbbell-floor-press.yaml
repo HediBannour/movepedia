@@ -1,0 +1,55 @@
+id: mv-1840
+slug: single-arm-dumbbell-floor-press
+name: {en: Single-Arm Dumbbell Floor Press, fr: Développé au sol à un bras avec haltère}
+aliases:
+  en: [One-Arm Dumbbell Floor Press, Single-Arm Floor Press, DB Single-Arm Floor Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: beginner
+goals: [strength, balance]
+practices: []
+equipment: [dumbbell, mat]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on the floor with your knees bent. Hold one dumbbell above your shoulder.
+    - Tighten your trunk and lower the weight slowly until your upper arm rests on the floor.
+    - Stay still for a moment.
+    - Push the weight up until your arm is straight. Change arms after your set.
+  fr:
+    - Allongez-vous au sol, genoux pliés. Tenez un haltère au-dessus de l'épaule.
+    - Serrez le ventre et descendez lentement la charge jusqu'à poser l'arrière du bras au sol.
+    - Restez un instant immobile.
+    - Poussez la charge jusqu'à tendre le bras. Changez de bras après la série.
+breathing: lower
+cautions: [heavy]
+mistakes:
+  - {id: elbow-flares-out, form: flare}
+  - {id: arm-stops-above-the-floor, form: half}
+easier: []
+harder: []
+animation:
+  file: single-arm-dumbbell-floor-press
+  seconds: 3.4
+  angles:
+    shoulder: [50, 90]
+    elbow: [25, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

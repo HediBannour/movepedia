@@ -1,0 +1,21 @@
+---
+import type { Language } from '@movepedia/data'
+import Page from '@/layouts/Page.astro'
+import '@/styles/service.css'
+
+interface Props { language: Language; title: string; lead: string; path: string; section?: 'favorites' | 'assistant' | 'account'; index?: boolean }
+const { language, title, lead, path, section, index } = Astro.props
+---
+
+<Page language={language} title={title} description={lead} path={path} section={section} index={index}>
+  <div class="wrap page">
+    <h1>{title}</h1>
+    <p class="read lead no-print">{lead}</p>
+    <slot />
+  </div>
+</Page>
+<style>
+  .page { padding-block: var(--s5) var(--s6); }
+  h1 { margin-block-end: var(--s2); }
+  .lead { margin-bottom: var(--s6); font-size: 1.15rem; }
+</style>

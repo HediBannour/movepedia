@@ -1,0 +1,55 @@
+id: mv-0746
+slug: pilates-jackknife
+name: {en: Pilates Jackknife, fr: Le couteau pliant (Pilates)}
+aliases:
+  en: [Jackknife, Jack Knife]
+  fr: [Jackknife]
+pattern: trunk_flexion
+position: supine
+level: advanced
+goals: [strength, coordination]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your legs towards the ceiling.
+    - Roll your hips up, then send your legs straight up.
+    - Hold for a moment with the weight on your shoulders.
+    - Roll down slowly and with control.
+  fr:
+    - Sur le dos, jambes vers le plafond.
+    - Enroulez le bassin, puis envoyez les jambes à la verticale.
+    - Marquez un temps, poids sur les épaules.
+    - Déroulez lentement, en contrôlant.
+breathing: lift
+cautions: [neckload, hard]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: hips-stay-too-low, form: half}
+easier: [pilates-roll-over]
+harder: []
+animation:
+  file: pilates-jackknife
+  seconds: 5.4
+  angles:
+    hip: [25, 105]
+    shoulder: [15, 55]
+    spine: [0, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

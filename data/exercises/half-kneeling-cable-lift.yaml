@@ -1,0 +1,56 @@
+id: mv-2042
+slug: half-kneeling-cable-lift
+name: {en: Half-Kneeling Cable Lift, fr: Tirage diagonal vers le haut en chevalier servant}
+aliases:
+  en: [Half-Kneeling Low-to-High Chop, Kneeling Cable Lift, Half-Kneeling Lift]
+  fr: [Bûcheron inversé en chevalier servant]
+pattern: rotation
+position: kneeling
+level: intermediate
+goals: [strength, coordination, balance]
+practices: []
+equipment: [cable, mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel on one knee with your side to a low pulley, the other foot flat in front. Hold the handle beside your hip with both hands.
+    - Pull your hands up and across your body, above the opposite shoulder.
+    - Turn your chest with your hands and keep your hips still.
+    - Return slowly. Change sides after your set.
+  fr:
+    - Posez un genou au sol, de côté par rapport à une poulie basse, l'autre pied à plat devant. Tenez la poignée près de la hanche, à deux mains.
+    - Tirez les mains en diagonale vers le haut, jusqu'au-dessus de l'épaule opposée.
+    - Tournez la poitrine avec les mains et gardez les hanches immobiles.
+    - Revenez lentement. Changez de côté après la série.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: hips-turn-as-well, form: hips}
+  - {id: only-the-arms-move, form: arms}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: half-kneeling-cable-lift
+  seconds: 3.2
+  angles:
+    shoulder: [55, 120]
+    elbow: [35, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

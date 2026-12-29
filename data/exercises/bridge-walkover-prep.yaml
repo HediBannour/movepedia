@@ -1,0 +1,62 @@
+id: mv-1006
+slug: bridge-walkover-prep
+name: {en: Wall Walk-Down to Bridge, fr: Descente en pont contre un mur}
+aliases:
+  en: [Bridge Wall Walk]
+  fr: [Pont depuis le mur]
+pattern: trunk_extension
+position: standing
+level: advanced
+goals: [mobility, strength]
+practices: [calisthenics]
+equipment: [wall, mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your back to a wall, about one arm's length away.
+    - Reach up and back until your hands touch the wall.
+    - Walk your hands down as far as you can control.
+    - Walk them back up; go all the way to the floor only when it is easy.
+  fr:
+    - Debout dos à un mur, à environ un bras de distance.
+    - Levez les bras vers l'arrière jusqu'à toucher le mur.
+    - Descendez les mains le long du mur tant que vous contrôlez.
+    - Remontez-les ; n'allez au sol que lorsque c'est facile.
+breathing: hold
+cautions: [hard, spine]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: knees-bend, form: knees}
+  - {id: stages-run-together}
+easier: [bridge]
+harder: []
+animation:
+  file: bridge-walkover-prep
+  seconds: 9
+  angles:
+    knee: [20, 55]
+    hip: [-50, 0]
+    ankle: [10, 55]
+    shoulder: [130, 175]
+    elbow: [5, 105]
+    spine: [25, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

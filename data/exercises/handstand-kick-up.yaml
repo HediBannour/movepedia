@@ -1,0 +1,57 @@
+id: mv-0800
+slug: handstand-kick-up
+name: {en: Handstand Kick-Up, fr: Montée à l'équilibre sur les mains}
+aliases:
+  en: [Kick-Up to Handstand]
+  fr: [Montée en ATR]
+pattern: balance
+position: support
+level: intermediate
+goals: [coordination, balance]
+practices: [calisthenics]
+equipment: [mat, wall]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Take a long step forward and place your hands on the floor.
+    - Keep your arms straight and your shoulders above your hands.
+    - Swing one leg up and push off with the other one.
+    - Come down one leg at a time. Practise in front of a wall.
+  fr:
+    - Faites un grand pas en avant et posez les mains au sol.
+    - Gardez les bras tendus et les épaules au-dessus des mains.
+    - Lancez une jambe et poussez avec l'autre.
+    - Redescendez une jambe après l'autre. Entraînez-vous devant un mur.
+breathing: sharp
+cautions: [wrist]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: hips-stay-too-low, form: half}
+easier: []
+harder: [handstand-with-heels-on-the-wall]
+animation:
+  file: handstand-kick-up
+  seconds: 5
+  angles:
+    hip: [0, 115]
+    ankle: [-45, 5]
+    shoulder: [115, 165]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

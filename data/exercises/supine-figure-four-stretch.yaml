@@ -1,0 +1,57 @@
+id: mv-1155
+slug: supine-figure-four-stretch
+name: {en: Lying Figure-Four Stretch, fr: Étirement en quatre couché}
+aliases:
+  en: [Lying Glute Stretch, Reclined Pigeon, Supine Piriformis Stretch]
+  fr: [Étirement des fessiers couché]
+pattern: stretch
+position: supine
+level: beginner
+goals: [mobility, recovery]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your back with your knees bent.
+    - Place one ankle on the opposite thigh.
+    - Hold behind that thigh and bring it towards you.
+    - Keep your head and shoulders relaxed on the floor. Change legs.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés.
+    - Posez une cheville sur la cuisse opposée.
+    - Attrapez l'arrière de cette cuisse et ramenez-la vers vous.
+    - Gardez la tête et les épaules relâchées au sol. Changez de jambe.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: head-lifts-off-the-mat, form: neck}
+  - {id: crossed-knee-closes, form: knee}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: hips-lift-off-the-floor}
+  - {id: bouncing}
+easier: [seated-figure-four-stretch]
+harder: [pigeon-pose]
+animation:
+  file: supine-figure-four-stretch
+  seconds: 6.4
+  angles:
+    hip: [65, 115]
+    shoulder: [40, 60]
+    elbow: [15, 75]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

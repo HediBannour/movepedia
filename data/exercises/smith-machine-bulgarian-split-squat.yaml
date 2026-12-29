@@ -1,0 +1,60 @@
+id: mv-0057
+slug: smith-machine-bulgarian-split-squat
+name: {en: Smith Machine Bulgarian Split Squat, fr: Squat bulgare à la barre guidée}
+aliases:
+  en: [Smith Machine Rear-Foot-Elevated Split Squat, Smith Bulgarian Split Squat]
+  fr: [Fente bulgare Smith machine]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [smith_machine, bench]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand a long step in front of a bench and rest the top of your back foot on it. Set the guided bar on your upper back and unlock it.
+    - Lower your hips straight down until your front thigh is about level.
+    - Keep the front heel down and the knee in line with your toes.
+    - Push through the front foot to stand up. Change legs after your set.
+  fr:
+    - Placez-vous à un grand pas devant un banc et posez-y le dessus du pied arrière. Placez la barre guidée sur le haut du dos et déverrouillez-la.
+    - Descendez les hanches à la verticale jusqu'à ce que la cuisse avant soit à peu près horizontale.
+    - Gardez le talon avant au sol et le genou dans l'axe des orteils.
+    - Poussez sur le pied avant pour remonter. Changez de jambe après la série.
+breathing: lower
+cautions: [balance, machine]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: []
+harder: []
+animation:
+  file: smith-machine-bulgarian-split-squat
+  seconds: 3.8
+  angles:
+    knee: [40, 115]
+    hip: [35, 85]
+    ankle: [-10, 30]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

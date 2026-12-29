@@ -1,0 +1,56 @@
+id: mv-0506
+slug: captains-chair-knee-raise
+name: {en: Captain's Chair Knee Raise, fr: Levée de genoux à la chaise romaine}
+aliases:
+  en: [Chair Knee Raise, Vertical Knee Raise, VKR]
+  fr: []
+pattern: trunk_flexion
+position: support
+level: beginner
+goals: [strength]
+practices: []
+equipment: [dip_bars]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rest your forearms on the pads and your back on the backrest, shoulders down.
+    - Do not swing.
+    - Lift your knees and curl your pelvis up.
+    - Lower your legs slowly.
+  fr:
+    - Posez les avant-bras sur les coussins et le dos contre le dossier, épaules basses.
+    - Ne vous balancez pas.
+    - Montez les genoux et enroulez le bassin.
+    - Redescendez lentement les jambes.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: legs-lift-only-a-little, form: half}
+  - {id: back-leaves-the-pad, form: swing}
+easier: []
+harder: [hanging-knee-raises, captains-chair-leg-raise]
+animation:
+  file: captains-chair-knee-raise
+  seconds: 3
+  angles:
+    knee: [5, 110]
+    hip: [-5, 110]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

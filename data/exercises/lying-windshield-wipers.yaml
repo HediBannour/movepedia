@@ -1,0 +1,52 @@
+id: mv-0851
+slug: lying-windshield-wipers
+name: {en: Lying Windshield Wipers, fr: Essuie-glaces au sol}
+aliases:
+  en: [Floor Windshield Wipers, Lying Leg Twists]
+  fr: [Essuie-glaces jambes tendues]
+pattern: rotation
+position: supine
+level: advanced
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your arms out to the sides and your legs towards the ceiling.
+    - Lower both legs to one side with control.
+    - Stop before the opposite shoulder lifts.
+    - Bring them back up and go to the other side. Bend your knees to make it easier.
+  fr:
+    - Sur le dos, bras sur les côtés, jambes vers le plafond.
+    - Descendez les deux jambes d'un côté en contrôlant.
+    - Arrêtez-vous avant que l'épaule opposée ne se décolle.
+    - Remontez et allez de l'autre côté. Pliez les genoux pour simplifier.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: shoulder-lifts-off-the-floor, form: shoulders}
+  - {id: rushing-the-reps, form: tempo}
+easier: [bodyweight-russian-twist, lying-knee-drops]
+harder: [hanging-windshield-wipers]
+animation:
+  file: lying-windshield-wipers
+  seconds: 4.2
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

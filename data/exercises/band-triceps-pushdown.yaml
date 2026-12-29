@@ -1,0 +1,54 @@
+id: mv-1126
+slug: band-triceps-pushdown
+name: {en: Band Triceps Pushdown, fr: Extension des triceps à l'élastique vers le bas}
+aliases:
+  en: [Banded Pushdown]
+  fr: [Pushdown élastique]
+pattern: elbow_extension
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [band]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Fix the band above your head.
+    - Hold it with your elbows against your sides.
+    - Push your hands down until your arms are straight.
+    - Come back slowly to chest height.
+  fr:
+    - Fixez l'élastique au-dessus de la tête.
+    - Tenez-le, coudes contre le corps.
+    - Poussez les mains vers le bas jusqu'à tendre les bras.
+    - Remontez lentement à hauteur de poitrine.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: elbows-drift-forward, form: drift}
+  - {id: leaning-on-the-weight, form: lean}
+  - {id: arms-do-not-straighten, form: half}
+  - {id: rushing-the-reps}
+easier: []
+harder: [cable-bar-pushdown]
+animation:
+  file: band-triceps-pushdown
+  seconds: 3
+  angles:
+    elbow: [10, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

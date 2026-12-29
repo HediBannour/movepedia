@@ -1,0 +1,60 @@
+id: mv-0595
+slug: suspension-inverted-shoulder-press
+name: {en: Suspension Inverted Shoulder Press, fr: "Pompe en V, pieds dans les sangles"}
+aliases:
+  en: [Suspension Strap Pike Push-Up, Suspension Inverted Pike Press, Suspended Inverted Shoulder Press]
+  fr: []
+pattern: trunk_stability
+position: plank
+level: advanced
+goals: [strength]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Put your feet in the straps and take a push-up position. Lift your hips high above your shoulders.
+    - Keep your back long and your legs straight, with your body in an upside-down V.
+    - Tighten your belly and buttocks. Bend your elbows and lower your head towards the floor, then push up.
+    - Keep your hips high from start to finish.
+  fr:
+    - Pieds dans les sangles, prenez la position de pompe. Montez les hanches bien au-dessus des épaules.
+    - Gardez le dos long et les jambes tendues, le corps en V renversé.
+    - Serrez le ventre et les fessiers. Pliez les coudes et descendez la tête vers le sol, puis repoussez.
+    - Gardez les hanches hautes du début à la fin.
+breathing: hold
+cautions: [strap, wrist]
+mistakes:
+  - {id: hips-stay-too-low, form: sag}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: [pike-push-up]
+harder: []
+animation:
+  file: suspension-inverted-shoulder-press
+  seconds: 3.2
+  angles:
+    hip: [65, 85]
+    shoulder: [70, 135]
+    elbow: [5, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

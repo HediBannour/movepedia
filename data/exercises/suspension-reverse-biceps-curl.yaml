@@ -1,0 +1,57 @@
+id: mv-0556
+slug: suspension-reverse-biceps-curl
+name: {en: Suspension Reverse Biceps Curl, fr: Flexion des bras inversée aux sangles}
+aliases:
+  en: [Suspension Strap Reverse Curl, Suspension Pronated-Grip Curl, Suspended Reverse Biceps Curl]
+  fr: []
+pattern: elbow_flexion
+position: standing
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: biceps, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the handles, walk your feet forward and lean back with straight arms. Palms face away from you.
+    - Keep your elbows high and still.
+    - Bend your elbows and bring your hands to your forehead.
+    - Return slowly.
+  fr:
+    - Tenez les poignées, avancez les pieds et penchez-vous en arrière, bras tendus. Paumes vers l'avant.
+    - Gardez les coudes hauts et immobiles.
+    - Pliez les coudes et amenez les mains vers le front.
+    - Revenez lentement.
+breathing: lift
+cautions: [strap]
+mistakes:
+  - {id: elbows-drop, form: drop}
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-elbows, form: half}
+easier: []
+harder: []
+animation:
+  file: suspension-reverse-biceps-curl
+  seconds: 3.2
+  angles:
+    shoulder: [45, 85]
+    elbow: [25, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

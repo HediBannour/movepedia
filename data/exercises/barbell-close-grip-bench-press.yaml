@@ -1,0 +1,57 @@
+id: mv-0191
+slug: barbell-close-grip-bench-press
+name: {en: Barbell Close-Grip Bench Press, fr: "Développé couché, prise serrée"}
+aliases:
+  en: [Close-Grip Bench Press, CGBP, Narrow-Grip Barbell Bench Press, Close Grip Barbell Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, bench, rack]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench with your eyes under the bar, feet flat, shoulder blades pulled together. Hold the barbell with your hands closer than shoulder width. Keep your elbows close to your sides.
+    - Lift the bar out and bring it above your shoulders, arms straight.
+    - Lower it slowly to the middle of your chest, elbows at about 45 to 70 degrees from your sides.
+    - Push it back up until your arms are straight.
+  fr:
+    - Allongez-vous sur le banc, yeux sous la barre, pieds à plat, omoplates serrées. Tenez la barre mains plus serrées que les épaules. Gardez les coudes près du corps.
+    - Décrochez la barre et amenez-la au-dessus des épaules, bras tendus.
+    - Descendez-la lentement au milieu de la poitrine, coudes écartés du corps d'environ 45 à 70 degrés.
+    - Repoussez-la jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+  - {id: hips-come-off-the-bench, form: hips}
+easier: [barbell-bench-press]
+harder: [jm-press]
+animation:
+  file: barbell-close-grip-bench-press
+  seconds: 3.6
+  angles:
+    shoulder: [25, 85]
+    elbow: [25, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

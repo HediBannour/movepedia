@@ -1,0 +1,59 @@
+id: mv-0844
+slug: walkout-from-standing
+name: {en: Walkout from Standing, fr: Marche des mains depuis la position debout}
+aliases:
+  en: [Inchworm, Walkout, Hand Walkout]
+  fr: [La chenille, Inchworm]
+pattern: trunk_stability
+position: standing
+level: beginner
+goals: [warmup, strength, mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall, then bend forward and put your hands on the floor.
+    - Walk your hands forward to a plank.
+    - Pause with your body straight.
+    - Walk your hands back and stand up.
+  fr:
+    - Debout, penchez-vous et posez les mains au sol.
+    - Avancez les mains jusqu'à la planche.
+    - Marquez un temps, corps droit.
+    - Ramenez les mains et relevez-vous.
+breathing: rhythm
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: stages-run-together, form: tempo}
+easier: []
+harder: [plank-from-elbows-to-hands]
+animation:
+  file: walkout-from-standing
+  seconds: 7
+  angles:
+    knee: [5, 45]
+    hip: [-10, 150]
+    ankle: [0, 25]
+    shoulder: [15, 160]
+    elbow: [5, 45]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

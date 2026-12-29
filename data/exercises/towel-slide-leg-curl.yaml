@@ -1,0 +1,56 @@
+id: mv-0092
+slug: towel-slide-leg-curl
+name: {en: Towel Slide Leg Curl, fr: Flexion des jambes glissée sur serviette}
+aliases:
+  en: [Towel Hamstring Curl, Supine Towel Leg Curl, Heel Slide Leg Curl]
+  fr: []
+pattern: knee_flexion
+position: supine
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [towel, mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your heels on a towel or sliders, knees bent.
+    - Lift your hips into a straight line.
+    - Slide your heels away slowly, hips high.
+    - Pull your heels back under your knees.
+  fr:
+    - Allongez-vous sur le dos, talons sur une serviette ou des patins, genoux pliés.
+    - Montez les hanches pour former une ligne droite.
+    - Faites glisser lentement les talons vers l'avant, hanches hautes.
+    - Ramenez les talons sous les genoux.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: hips-drop, form: drop}
+  - {id: feet-stay-too-far-out, form: half}
+easier: [stability-ball-leg-curl]
+harder: [single-leg-slider-leg-curl]
+animation:
+  file: towel-slide-leg-curl
+  seconds: 4
+  angles:
+    knee: [40, 80]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

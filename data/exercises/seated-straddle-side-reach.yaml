@@ -1,0 +1,57 @@
+id: mv-1623
+slug: seated-straddle-side-reach
+name: {en: Seated Straddle Side Reach, fr: "Inclinaison sur le côté, assis jambes écartées"}
+aliases:
+  en: [Seated Straddle Side Bend, Straddle Side Stretch, Parivrtta Upavistha Konasana]
+  fr: [Parivrtta Upavistha Konasana]
+pattern: stretch
+position: seated
+level: beginner
+goals: [mobility]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: adductors, role: primary}
+  - {id: lats, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Sit with your legs wide apart and straight.
+    - Raise one arm and rest the other hand in front of the opposite leg.
+    - Bend your trunk to the side, over that leg, with your chest open.
+    - Keep both sitting bones on the floor and breathe. Change sides.
+  fr:
+    - Asseyez-vous, jambes tendues et très écartées.
+    - Levez un bras et posez l'autre main devant la jambe opposée.
+    - Inclinez le buste sur le côté, au-dessus de cette jambe, poitrine ouverte.
+    - Gardez les deux ischions au sol et respirez. Changez de côté.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: chest-rolls-forward, form: roll}
+  - {id: hips-come-off-the-seat, form: hips}
+  - {id: knees-bend, form: knees}
+easier: []
+harder: [pancake-stretch]
+animation:
+  file: seated-straddle-side-reach
+  seconds: 6.4
+  angles:
+    shoulder: [15, 70]
+    elbow: [10, 80]
+    spine: [5, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

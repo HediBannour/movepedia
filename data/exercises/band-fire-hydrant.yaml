@@ -1,0 +1,54 @@
+id: mv-1824
+slug: band-fire-hydrant
+name: {en: Band Fire Hydrant, fr: Ouverture de hanche à quatre pattes avec élastique}
+aliases:
+  en: [Banded Fire Hydrant, Mini-Band Fire Hydrant]
+  fr: [Fire hydrant avec élastique]
+pattern: hip_abduction
+position: quadruped
+level: beginner
+goals: [strength, warmup]
+practices: []
+equipment: [band, mat]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: glutes, role: primary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel on all fours with your hands under your shoulders and your knees under your hips. Place a small band around your thighs, just above the knees.
+    - Keep the knee bent and lift one leg out to the side.
+    - Keep your hips and shoulders level.
+    - Lower slowly. Change sides.
+  fr:
+    - À quatre pattes, mains sous les épaules, genoux sous les hanches. Placez un petit élastique autour des cuisses, juste au-dessus des genoux.
+    - Genou plié, levez une jambe sur le côté.
+    - Gardez le bassin et les épaules horizontaux.
+    - Redescendez lentement. Changez de côté.
+breathing: lift
+cautions: [comfort, band]
+mistakes:
+  - {id: hips-roll-open, form: turn}
+  - {id: leg-lifts-only-a-little, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [fire-hydrants]
+harder: []
+animation:
+  file: band-fire-hydrant
+  seconds: 2.8
+  angles:
+    hip_side: [0, 45]
+    elbow: [10, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

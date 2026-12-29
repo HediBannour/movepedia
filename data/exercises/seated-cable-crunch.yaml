@@ -1,0 +1,52 @@
+id: mv-2023
+slug: seated-cable-crunch
+name: {en: Seated Cable Crunch, fr: Enroulement assis à la poulie}
+aliases:
+  en: [Cable Seated Crunch, Seated Rope Crunch]
+  fr: [Crunch assis à la poulie]
+pattern: trunk_flexion
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable, bench]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on a bench with your back to the high pulley, feet flat, and hold the rope beside your head.
+    - Keep your hips still.
+    - Curl your trunk and bring your elbows towards your knees.
+    - Rise slowly.
+  fr:
+    - Asseyez-vous sur un banc, dos à la poulie haute, pieds à plat, et tenez la corde de chaque côté de la tête.
+    - Gardez les hanches immobiles.
+    - Enroulez le buste et amenez les coudes vers les genoux.
+    - Remontez lentement.
+breathing: lift
+cautions: [neck]
+mistakes:
+  - {id: hips-sit-back-to-pull, form: hips}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: seated-cable-crunch
+  seconds: 3
+  angles:
+    spine: [0, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

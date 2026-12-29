@@ -1,0 +1,57 @@
+id: mv-0295
+slug: lying-single-arm-lateral-raise
+name: {en: Lying Single-Arm Lateral Raise, fr: Élévation latérale allongé sur le côté}
+aliases:
+  en: [Side-Lying Lateral Raise, Side-Lying Dumbbell Raise, Floor Lying Lateral Raise]
+  fr: []
+pattern: shoulder_raise
+position: side
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side on the bench with a light dumbbell in the upper hand.
+    - Bend your elbow slightly.
+    - Lift your arm until it points up.
+    - Lower slowly. Change sides.
+  fr:
+    - Allongez-vous sur le côté sur le banc, un haltère léger dans la main du dessus.
+    - Pliez légèrement le coude.
+    - Levez le bras jusqu'à la verticale.
+    - Redescendez lentement. Changez de côté.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: arm-goes-past-the-vertical, form: high}
+  - {id: elbow-bends-too-much, form: bent}
+easier: []
+harder: []
+animation:
+  file: lying-single-arm-lateral-raise
+  seconds: 3.2
+  angles:
+    shoulder: [15, 75]
+    elbow: [20, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

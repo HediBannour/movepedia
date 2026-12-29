@@ -1,0 +1,56 @@
+id: mv-1961
+slug: incline-barbell-row
+name: {en: Incline Barbell Row, fr: "Tirage à la barre, poitrine sur banc incliné"}
+aliases:
+  en: [Incline Bench Barbell Row, Chest-Supported Incline Barbell Row]
+  fr: []
+pattern: horizontal_pull
+position: prone
+level: intermediate
+goals: [muscle, strength, posture]
+practices: []
+equipment: [barbell, incline_bench]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie with your chest on an inclined bench and let your arms hang with a barbell, palms facing you.
+    - Keep your chest on the pad.
+    - Pull the weight up and squeeze your shoulder blades together.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Allongez la poitrine sur un banc incliné et laissez pendre les bras avec une barre, paumes vers vous.
+    - Gardez la poitrine sur le coussin.
+    - Tirez la charge vers le haut et serrez les omoplates.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: chest-leaves-the-pad, form: up}
+  - {id: elbows-stop-too-early, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: incline-barbell-row
+  seconds: 3.2
+  angles:
+    elbow: [25, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,61 @@
+id: mv-1733
+slug: balance-dome-squat
+name: {en: Balance Dome Squat, fr: Squat sur demi-ballon d'équilibre}
+aliases:
+  en: [BOSU Ball Squat, BOSU Squat, Half-Ball Squat]
+  fr: [Squat sur BOSU]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [balance_pad]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+  - {id: tibialis, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place the dome near a wall, flat side down, and step onto it one foot at a time.
+    - Put your feet about hip-width apart, the same distance from the middle.
+    - Bend your hips and knees and go down slowly, arms forward for balance.
+    - Push evenly through both feet and stand up tall.
+  fr:
+    - Placez le demi-ballon près d'un mur, côté plat au sol, et montez dessus un pied après l'autre.
+    - Écartez les pieds d'une largeur de hanches environ, à égale distance du centre.
+    - Pliez hanches et genoux et descendez lentement, bras en avant pour l'équilibre.
+    - Poussez autant dans les deux pieds et redressez-vous.
+breathing: lower
+cautions: [balance, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: eyes-go-to-the-floor, form: neck}
+easier: [bodyweight-squat]
+harder: []
+animation:
+  file: balance-dome-squat
+  seconds: 4.2
+  angles:
+    knee: [20, 105]
+    hip: [10, 105]
+    ankle: [15, 35]
+    shoulder: [25, 100]
+    elbow: [40, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

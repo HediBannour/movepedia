@@ -1,0 +1,54 @@
+id: mv-1447
+slug: stability-ball-russian-twist
+name: {en: Stability Ball Russian Twist, fr: Rotation russe sur ballon}
+aliases:
+  en: [Swiss Ball Russian Twist, Exercise Ball Russian Twist, Stability Ball Torso Twist]
+  fr: [Russian twist sur ballon]
+pattern: rotation
+position: supine
+level: intermediate
+goals: [strength, coordination]
+practices: []
+equipment: [ball]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie with your upper back on the ball, feet flat on the floor, hips as high as your knees.
+    - Join your hands and straighten your arms above your chest.
+    - Turn your shoulders and arms to one side; the ball rolls a little under you.
+    - Come back to the middle and turn to the other side, hips always high.
+  fr:
+    - Allongez le haut du dos sur le ballon, pieds à plat au sol, hanches à hauteur des genoux.
+    - Joignez les mains et tendez les bras au-dessus de la poitrine.
+    - Tournez les épaules et les bras d'un côté ; le ballon roule un peu sous vous.
+    - Revenez au milieu et tournez de l'autre côté, hanches toujours hautes.
+breathing: rhythm
+cautions: [back]
+mistakes:
+  - {id: hips-drop, form: hips}
+  - {id: only-the-arms-move, form: arms}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: stability-ball-russian-twist
+  seconds: 5
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

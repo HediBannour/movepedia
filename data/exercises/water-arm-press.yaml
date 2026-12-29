@@ -1,0 +1,58 @@
+id: mv-1301
+slug: water-arm-press
+name: {en: Water Arm Sweep, fr: Balayage des bras dans l'eau}
+aliases:
+  en: [Aquatic Chest Fly, Pool Arm Sweeps]
+  fr: [Écarté dans l'eau]
+pattern: swim
+position: standing
+level: beginner
+goals: [strength, endurance, daily]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: chest, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with the water at shoulder height and one foot forward.
+    - Open your arms to the sides under the surface.
+    - Push the water forward until your palms meet.
+    - Turn your hands and push it back.
+  fr:
+    - Debout, l'eau à hauteur d'épaules, un pied devant.
+    - Ouvrez les bras sur les côtés sous la surface.
+    - Poussez l'eau vers l'avant jusqu'à joindre les paumes.
+    - Retournez les mains et repoussez l'eau vers l'arrière.
+breathing: rhythm
+cautions: [water, shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: leaning-on-the-weight, form: swing}
+  - {id: elbow-snaps-straight, form: straight}
+  - {id: body-swings-to-help}
+  - {id: rushing-the-reps}
+easier: []
+harder: []
+animation:
+  file: water-arm-press
+  seconds: 2.8
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

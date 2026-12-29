@@ -1,0 +1,26 @@
+slug: injury-prevention
+title: { en: Lowering the risk of injury, fr: Réduire le risque de blessure }
+short:
+  en: 'Strength and balance training go with clearly fewer sports injuries. Stretching alone does not. Nothing brings the risk to zero.'
+  fr: 'Le renforcement et le travail d''équilibre s''accompagnent de nettement moins de blessures sportives. S''étirer seulement, non. Rien ne supprime complètement le risque.'
+parts:
+  - title: { en: What works, fr: Ce qui marche }
+    text:
+      - en: 'A review of 25 trials with 26,610 people compared the methods. Strength training cut sports injuries to less than a third, balance training to about half. Stretching changed nothing.'
+        fr: 'Une revue de 25 essais avec 26 610 personnes a comparé les méthodes. Le renforcement ramenait les blessures sportives à moins d''un tiers, le travail d''équilibre à environ la moitié. Les étirements ne changeaient rien.'
+        by: [{ ref: lauersen-2014, passage: 'Stratified exposure analyses proved no beneficial effect for stretching (RR 0.963 (0.846-1.095)), whereas studies with multiple exposures (RR 0.655 (0.520-0.826)), proprioception training (RR 0.550 (0.347-0.869)), and strength training (RR 0.315 (0.207-0.480)) showed a tendency towards increasing effect.' }]
+      - { en: 'These trials followed people who play sport. Your own benefit may be smaller.', fr: 'Ces essais suivaient des personnes qui font du sport. Votre propre bénéfice peut être plus faible.' }
+      - en: 'Injuries from repeated strain were almost halved by exercise programmes.'
+        fr: 'Les blessures d''usure étaient presque divisées par deux par les programmes d''exercices.'
+        by: [{ ref: lauersen-2014, passage: 'Strength training reduced sports injuries to less than 1/3 and overuse injuries could be almost halved.' }]
+  - title: { en: In older people, fr: Chez les personnes âgées }
+    text:
+      - en: 'Exercise lowers the number of falls by 23% in people over 60 who live at home. The programmes that work train balance and everyday movements.'
+        fr: 'L''exercice réduit le nombre de chutes de 23 % chez les personnes de plus de 60 ans qui vivent chez elles. Les programmes qui marchent travaillent l''équilibre et les gestes du quotidien.'
+        by: [{ ref: sherrington-2019, passage: 'Exercise reduces the rate of falls by 23% (rate ratio (RaR) 0.77, 95% confidence interval (CI) 0.71 to 0.83; 12,981 participants, 59 studies; high-certainty evidence).' }, { ref: sherrington-2019, passage: 'Exercise programmes that reduce falls primarily involve balance and functional exercises' }]
+practice:
+  - { en: 'Increase one thing at a time, and give the body a few weeks to follow.', fr: 'Augmentez une seule chose à la fois, et laissez quelques semaines au corps pour suivre.' }
+  - { en: 'A pain that changes the way you move is a reason to stop, not to push through.', fr: 'Une douleur qui change votre façon de bouger est une raison d''arrêter, pas d''insister.' }
+  - { en: 'Set the safety bars, clear the floor, close the collars. Accidents with equipment are the easiest to avoid.', fr: 'Réglez les barres de sécurité, dégagez le sol, mettez les colliers. Les accidents de matériel sont les plus faciles à éviter.' }
+exercises: [single-leg-balance, bodyweight-reverse-lunge, copenhagen-plank, single-leg-standing-calf-raise, elbow-side-plank]
+reviews: []

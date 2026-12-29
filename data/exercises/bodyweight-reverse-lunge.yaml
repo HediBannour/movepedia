@@ -1,0 +1,60 @@
+id: mv-0036
+slug: bodyweight-reverse-lunge
+name: {en: Bodyweight Reverse Lunge, fr: Fente arrière}
+aliases:
+  en: [Bodyweight Rear Lunge, Step-Back Lunge, Single-Leg Reverse Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, muscle, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart.
+    - Take a long step back and lower that knee towards the floor.
+    - Keep your weight on the front foot and your trunk upright.
+    - Push through the front heel and bring the back foot forward again. Change legs after your set.
+  fr:
+    - Debout, pieds à largeur de hanches.
+    - Faites un grand pas en arrière et descendez ce genou vers le sol.
+    - Gardez le poids sur le pied avant et le buste droit.
+    - Poussez dans le talon avant et ramenez le pied arrière. Changez de jambe après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [suspension-assisted-reverse-lunge, split-squat-isometric-hold, slider-reverse-lunge]
+harder: [dumbbell-goblet-reverse-lunge, forward-lunge, bodyweight-curtsy-lunge, reverse-lunge-with-knee-drive, reverse-lunge-with-twist, reverse-lunge-with-overhead-reach]
+animation:
+  file: bodyweight-reverse-lunge
+  seconds: 3.6
+  angles:
+    knee: [10, 110]
+    hip: [5, 90]
+    ankle: [10, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

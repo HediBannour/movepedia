@@ -1,0 +1,59 @@
+id: mv-0907
+slug: barbell-lateral-lunge
+name: {en: Barbell Lateral Lunge, fr: Fente latérale à la barre}
+aliases:
+  en: [Barbell Side Lunge, Barbell Side Squat]
+  fr: [Fente de côté barre sur le dos]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: core, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with the bar on your upper back, feet together.
+    - Take a wide step to the side and sit back over that leg.
+    - Keep the other leg straight and both feet flat.
+    - Push off the bent leg to come back to the middle, then change sides.
+  fr:
+    - Debout, barre sur le haut du dos, pieds joints.
+    - Faites un grand pas de côté et asseyez-vous vers l'arrière sur cette jambe.
+    - Gardez l'autre jambe tendue et les deux pieds à plat.
+    - Poussez sur la jambe pliée pour revenir au centre, puis changez de côté.
+breathing: lower
+cautions: [heavy, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: not-deep-enough, form: half}
+easier: []
+harder: []
+animation:
+  file: barbell-lateral-lunge
+  seconds: 5.6
+  angles:
+    knee: [5, 95]
+    hip: [-5, 95]
+    hip_side: [0, 45]
+    ankle: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

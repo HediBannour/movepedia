@@ -1,0 +1,56 @@
+id: mv-2008
+slug: butterfly-sit-up
+name: {en: Butterfly Sit-Up, fr: "Redressement assis, jambes en papillon"}
+aliases:
+  en: [Butterfly Sit-Ups, CrossFit Sit-Up, Reclined Butterfly Sit-Up]
+  fr: [Sit-up papillon]
+pattern: trunk_flexion
+position: supine
+level: beginner
+goals: [strength, endurance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with the soles of your feet together, knees out to the sides and arms beyond your head.
+    - Swing your arms forward gently and curl up, first your head, then your back.
+    - Sit up tall and touch the floor in front of your feet.
+    - Roll back down slowly, one part after the other.
+  fr:
+    - Allongez-vous sur le dos, plantes de pieds jointes, genoux ouverts, bras au-delà de la tête.
+    - Ramenez doucement les bras vers l'avant et enroulez-vous, d'abord la tête, puis le dos.
+    - Redressez-vous et touchez le sol devant les pieds.
+    - Redescendez lentement en déroulant.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: knees-close-to-help, form: knees}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: butterfly-sit-up
+  seconds: 3.2
+  angles:
+    hip: [15, 105]
+    shoulder: [75, 175]
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

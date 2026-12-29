@@ -1,0 +1,168 @@
+# Tests of balance, strength and mobility. They follow a published protocol and never give a diagnosis.
+# change.least: a smaller change can come from chance alone.
+- id: one-leg-balance
+  name: { en: Balance on one leg, fr: Équilibre sur une jambe }
+  exercise: single-leg-balance
+  measures: { en: How long you can stand on one leg with your eyes open., fr: 'Combien de temps vous tenez sur une jambe, les yeux ouverts.' }
+  alone: true
+  need: { en: 'A clock with seconds, a clear floor, and a wall or a heavy table within reach.', fr: 'Une montre avec les secondes, un sol dégagé, et un mur ou une table lourde à portée de main.' }
+  steps:
+    en:
+      - Stand next to the wall, without holding it. Keep your eyes open.
+      - Lift one foot. The clock starts when the foot leaves the floor.
+      - Move your arms or your body as much as you need, but keep the standing foot still.
+      - Stop the clock when the lifted foot touches the floor or the other leg, when the standing foot moves, or when you hold the wall.
+      - Do three tries on each side and write down the best one. Stop at 60 seconds.
+    fr:
+      - Placez-vous à côté du mur, sans le tenir. Gardez les yeux ouverts.
+      - Levez un pied. Le temps commence quand le pied quitte le sol.
+      - Bougez les bras ou le corps autant qu'il le faut, mais gardez le pied d'appui immobile.
+      - 'Arrêtez le temps quand le pied levé touche le sol ou l''autre jambe, quand le pied d''appui bouge, ou quand vous tenez le mur.'
+      - Faites trois essais de chaque côté et notez le meilleur. Arrêtez à 60 secondes.
+  care: { en: 'If you have fallen in the last year, or if you feel unsteady, do not do this test alone: ask someone to stand next to you, and talk about it with a doctor.', fr: 'Si vous êtes tombé au cours de l''année, ou si vous vous sentez instable, ne faites pas ce test seul : demandez à quelqu''un de rester à côté de vous, et parlez-en à un médecin.' }
+  unit: seconds
+  sides: true
+  most: 60
+  change:
+    least: 23
+    en: In people over 50, two tests in the same week differed so much that only a change of about 23 seconds or more clearly goes beyond chance. Look at the trend over months, not at one result.
+    fr: 'Chez des personnes de plus de 50 ans, deux tests faits la même semaine différaient tellement que seul un changement d''environ 23 secondes ou plus dépasse clairement le hasard. Regardez la tendance sur plusieurs mois, pas un résultat isolé.'
+    by: [{ ref: beauchamp-2021, passage: 'The MDC90 [...] ranged from 22.8 to 26.2 seconds for the single-leg stance.' }]
+  protocol:
+    - { ref: springer-2007, passage: 'Inter-rater reliability for the best of 3 trials was determined to be excellent' }
+    - { ref: cdc-balance, passage: 'You can hold your arms out, or move your body to help keep your balance, but don’t move your feet.' }
+  note: { en: 'Times go down with age, in men and women alike. Stopping at 60 seconds is our choice, to keep the test short.', fr: 'Les durées baissent avec l''âge, chez les hommes comme chez les femmes. L''arrêt à 60 secondes est notre choix, pour garder un test court.' }
+- id: chair-stand
+  name: { en: Stand up from a chair in 30 seconds, fr: Se lever d'une chaise en 30 secondes }
+  exercise: sit-to-stand
+  measures: { en: The strength and endurance of your legs., fr: La force et l'endurance de vos jambes. }
+  alone: true
+  need: { en: 'A firm chair without armrests, about 43 cm high, with its back against a wall, and a timer.', fr: 'Une chaise solide sans accoudoirs, d''environ 43 cm de haut, le dossier contre un mur, et un minuteur.' }
+  steps:
+    en:
+      - Sit in the middle of the chair, feet flat on the floor.
+      - Cross your arms on your chest, hands on the opposite shoulders. Keep your back straight.
+      - Start a timer of 30 seconds.
+      - Stand up fully, then sit down again. Repeat as many times as you can without using your arms.
+      - Count the times that you stand up fully. If you are more than halfway up at the end, count that one too.
+    fr:
+      - Asseyez-vous au milieu de la chaise, pieds à plat au sol.
+      - Croisez les bras sur la poitrine, mains sur les épaules opposées. Gardez le dos droit.
+      - Lancez un minuteur de 30 secondes.
+      - Levez-vous complètement, puis asseyez-vous. Répétez autant de fois que possible sans vous aider des bras.
+      - Comptez les fois où vous êtes complètement debout. Si vous êtes à plus de la moitié de la montée à la fin, comptez-la aussi.
+  care: { en: 'Someone should stand next to you if you are over 65 or unsteady. If you cannot stand up without your arms, stop: it is useful information for your doctor.', fr: 'Quelqu''un doit rester à côté de vous si vous avez plus de 65 ans ou si vous êtes instable. Si vous ne pouvez pas vous lever sans les bras, arrêtez : c''est une information utile pour votre médecin.' }
+  unit: reps
+  most: 60
+  change:
+    least: 3
+    en: In 50 older adults with joint or muscle problems, a change of less than 2.4 could come from chance. Count on 3 or more.
+    fr: 'Chez 50 personnes âgées ayant des troubles articulaires ou musculaires, un écart de moins de 2,4 pouvait venir du hasard. Retenez 3 ou plus.'
+    by: [{ ref: dias-2024, passage: 'The minimal detectable change for the remote assessment of TUG (MDC <1.95) and 30CST (MDC <2.39) indicated adequate sensitivity.' }]
+  protocol:
+    - { ref: cdc-chair, passage: 'On “Go,” rise to a full standing position, then sit back down again. Repeat this for 30 seconds.' }
+    - { ref: jones-1999, passage: 'the 30-s chair stand provides a reasonably reliable and valid indicator of lower body strength in generally active, community-dwelling older adults' }
+- id: knee-to-wall
+  name: { en: Knee to the wall, fr: Genou contre le mur }
+  exercise: knee-to-wall-ankle-dorsiflexion-test
+  measures: { en: How far your ankle bends., fr: 'De combien votre cheville se plie.' }
+  alone: true
+  need: { en: 'A wall and a tape measure on the floor, starting at the wall.', fr: 'Un mur et un mètre ruban posé au sol, qui part du mur.' }
+  steps:
+    en:
+      - Stand barefoot facing the wall, one foot along the tape measure.
+      - Bend the knee and touch the wall with it. The heel stays on the floor and the knee follows the toes.
+      - Move the foot back little by little, as long as the knee touches and the heel stays down.
+      - Write down the largest distance between the big toe and the wall, in centimetres.
+      - Measure three times on each side and keep the average.
+    fr:
+      - Tenez-vous pieds nus face au mur, un pied le long du mètre ruban.
+      - Pliez le genou et touchez le mur avec. Le talon reste au sol et le genou suit la direction des orteils.
+      - Reculez le pied petit à petit, tant que le genou touche et que le talon reste au sol.
+      - Notez la plus grande distance entre le gros orteil et le mur, en centimètres.
+      - Mesurez trois fois de chaque côté et gardez la moyenne.
+  care: { en: 'Do not force. A pinch at the front of the ankle or pain: stop.', fr: 'Ne forcez pas. Un pincement à l''avant de la cheville ou une douleur : arrêtez.' }
+  unit: cm
+  sides: true
+  most: 30
+  change:
+    least: 2
+    en: Across 12 studies, a change of less than 1.9 cm measured by the same person could come from chance.
+    fr: 'Sur 12 études, un écart de moins de 1,9 cm mesuré par la même personne pouvait venir du hasard.'
+    by: [{ ref: powden-2015, passage: 'average MDC scores of 4.6° or 1.6 cm for inter-clinician and 4.7° or 1.9 cm for intra-clinician were found, indicating the minimal change in DROM needed to be outside the error of the WBLT' }]
+  protocol:
+    - { ref: konor-2012, passage: 'Ankle dorsiflexion ROM measures were obtained in a weight-bearing lunge position using a standard goniometer, digital inclinometer, and a tape measure using the distance-to-wall technique. All measures were obtained three times per side' }
+- id: reach-forward
+  name: { en: Reach forward on one leg, fr: Atteindre loin devant sur une jambe }
+  exercise: single-leg-balance-reach
+  measures: { en: Your balance while the leg bends., fr: Votre équilibre pendant que la jambe se plie. }
+  alone: true
+  need: { en: 'A tape measure on the floor in front of you, and a wall within reach.', fr: 'Un mètre ruban posé au sol devant vous, et un mur à portée de main.' }
+  steps:
+    en:
+      - Stand barefoot on one leg, big toe at the zero of the tape measure.
+      - Slide the other foot forward along the tape, as far as you can, almost without weight on it.
+      - Come back to the start without losing your balance. If you put weight on the foot or fall, the try does not count.
+      - Practise six times on each side first, because results get better with the first tries.
+      - Then do three tries on each side and write down the average, in centimetres.
+    fr:
+      - Tenez-vous pieds nus sur une jambe, gros orteil au zéro du mètre ruban.
+      - Faites glisser l'autre pied vers l'avant le long du ruban, le plus loin possible, presque sans appui.
+      - Revenez au départ sans perdre l'équilibre. Si vous prenez appui sur ce pied ou si vous tombez, l'essai ne compte pas.
+      - Entraînez-vous d'abord six fois de chaque côté, car les premiers essais font progresser le résultat.
+      - Faites ensuite trois essais de chaque côté et notez la moyenne, en centimètres.
+  care: { en: 'For people who are steady on one leg. Leave it out if a knee or an ankle hurts.', fr: 'Pour des personnes stables sur une jambe. Ne le faites pas si un genou ou une cheville vous fait mal.' }
+  unit: cm
+  sides: true
+  most: 150
+  change:
+    least: 6
+    en: In 64 soldiers, the average of three tries was off by 2 to 3.5 cm from one tester to the next. We therefore count a change from 6 cm.
+    fr: 'Chez 64 militaires, la moyenne de trois essais variait de 2 à 3,5 cm d''un examinateur à l''autre. Nous ne retenons donc un changement qu''à partir de 6 cm.'
+    by: [{ ref: shaffer-2013, passage: 'Interrater test-retest reliability of the average reach of 3 trails had an intraclass correlation coefficients (2,3) range of 0.85 to 0.93 with an associated standard error of measurement ranging from 2.0 to 3.5cm.' }]
+  protocol:
+    - { ref: shaffer-2013, passage: 'The YBT showed good interrater test-retest reliability with an acceptable level of measurement error among multiple raters' }
+    - { ref: kattilakoski-2023, passage: 'The test results plateaued after the sixth successful repetition.' }
+  note: { en: 'The studies use a measuring frame. With a tape on the floor, only compare with your own results.', fr: 'Les études utilisent un cadre de mesure. Avec un ruban au sol, comparez seulement avec vos propres résultats.' }
+- id: thomas-test
+  name: { en: Thomas test, fr: Test de Thomas }
+  exercise: thomas-test-hip-extension
+  measures: { en: How long the muscles at the front of the hip and thigh are., fr: La longueur des muscles à l'avant de la hanche et de la cuisse. }
+  alone: false
+  protocol: [{ ref: harvey-1998, passage: 'The modified Thomas test was used to determine the range of flexibility of 117 elite athletes in tennis, basketball, rowing, and running.' }]
+- id: side-hop
+  name: { en: Timed side hops, fr: Sauts latéraux chronométrés }
+  exercise: timed-side-hop-test
+  measures: { en: How one leg jumps sideways when it gets tired. Used after a knee injury., fr: 'Comment une jambe saute sur le côté quand elle fatigue. Utilisé après une blessure au genou.' }
+  alone: false
+  protocol: [{ ref: gustavsson-2006, passage: 'The three tests with the highest ability to discriminate hop performance were chosen for the test battery; they were the vertical jump, the hop for distance and the side hop.' }]
+- id: plyometric-push-up
+  name: { en: Jumping push-up, fr: Pompe sautée }
+  exercise: plyometric-push-up-test
+  measures: { en: 'How hard the arms push, on a plate that measures force.', fr: 'La force de poussée des bras, sur une plateforme qui mesure la force.' }
+  alone: false
+  protocol: [{ ref: roe-2016, passage: 'plyometric-push-up mean force (from 2 or 3 attempts) should be used for assessing lower- and upper-body neuromuscular function, respectively' }]
+- id: knee-range
+  name: { en: Range of the knee, fr: Amplitude du genou }
+  exercise: knee-flexion-extension-range-of-motion
+  measures: { en: 'How far the knee bends and straightens, with an instrument that reads angles.', fr: 'De combien le genou se plie et se tend, avec un instrument qui lit les angles.' }
+  alone: false
+  protocol: [{ ref: rwakabayiza-2017, passage: 'The standard goniometer (SG) is the most commonly used tool to assess range of motion (ROM) in patients with knee restrictions.' }]
+- id: hip-rotation
+  name: { en: Hip rotation while seated, fr: Rotation de hanche assis }
+  exercise: seated-hip-rotation-range-test
+  measures: { en: How far the thigh turns in the hip., fr: De combien la cuisse tourne dans la hanche. }
+  alone: false
+  protocol: []
+- id: shoulder-flexion
+  name: { en: 'Raise the arm, lying on the back', fr: 'Lever le bras, allongé sur le dos' }
+  exercise: supine-overhead-shoulder-flexion-test
+  measures: { en: How far the arm goes overhead without the back arching., fr: Jusqu'où le bras monte sans que le dos se creuse. }
+  alone: false
+  protocol: []
+- id: shoulder-rotation-endurance
+  name: { en: Endurance in shoulder rotation, fr: Endurance en rotation d'épaule }
+  exercise: band-internal-rotation-endurance-test
+  measures: { en: How long the shoulder can turn inward against a band., fr: Combien de temps l'épaule tourne vers l'intérieur contre un élastique. }
+  alone: false
+  protocol: []

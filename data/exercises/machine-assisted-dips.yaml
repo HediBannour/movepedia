@@ -1,0 +1,55 @@
+id: mv-1871
+slug: machine-assisted-dips
+name: {en: Machine-Assisted Dips, fr: Dips assistés à la machine}
+aliases:
+  en: [Assisted Dip Machine, Assisted Dips]
+  fr: []
+pattern: vertical_push
+position: support
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - "Choose how much help you want: the bigger the weight, the easier it is. Kneel on the pad and hold yourself up with straight arms, shoulders down."
+    - Lean forward a little and bend your elbows.
+    - Lower yourself until your upper arms are about level.
+    - Push up until your arms are straight.
+  fr:
+    - "Réglez l'aide : plus la charge est grande, plus c'est facile. À genoux sur le coussin, en appui bras tendus, épaules basses."
+    - Penchez-vous légèrement et pliez les coudes.
+    - Descendez jusqu'à ce que les bras soient à peu près horizontaux.
+    - Poussez jusqu'à tendre les bras.
+breathing: lower
+cautions: [shoulder, machine]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-flare-out, form: flare}
+easier: []
+harder: [parallel-bar-dips]
+animation:
+  file: machine-assisted-dips
+  seconds: 3.2
+  angles:
+    shoulder: [15, 65]
+    elbow: [25, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

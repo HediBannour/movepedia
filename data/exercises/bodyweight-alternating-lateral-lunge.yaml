@@ -1,0 +1,61 @@
+id: mv-0068
+slug: bodyweight-alternating-lateral-lunge
+name: {en: Bodyweight Alternating Lateral Lunge, fr: Fentes latérales alternées}
+aliases:
+  en: [Bodyweight Lateral Lunge, Alternating Side Lunge, Side-to-Side Lunge]
+  fr: [Fente sur le côté]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, mobility, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet together.
+    - Take a wide step to the side and sit back over that leg.
+    - Keep the other leg straight and both feet flat.
+    - Push off and return to the start. Change sides at each repetition.
+  fr:
+    - Debout, pieds joints.
+    - Faites un grand pas de côté et asseyez-vous sur cette jambe.
+    - Gardez l'autre jambe tendue et les deux pieds à plat.
+    - Poussez et revenez au départ. Changez de côté à chaque répétition.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: not-deep-enough, form: half}
+easier: [suspension-assisted-lateral-lunge]
+harder: [dumbbell-lateral-lunge]
+animation:
+  file: bodyweight-alternating-lateral-lunge
+  seconds: 5.6
+  angles:
+    knee: [10, 95]
+    hip: [0, 100]
+    hip_side: [0, 45]
+    ankle: [0, 30]
+    shoulder: [15, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

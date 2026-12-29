@@ -1,0 +1,58 @@
+id: mv-1642
+slug: hook-kick
+name: {en: Hook Kick, fr: Coup de pied crocheté}
+aliases:
+  en: [Hooking Kick, Ura Mawashi Geri]
+  fr: [Ura mawashi geri, Revers de talon]
+pattern: hip_abduction
+position: standing
+level: advanced
+goals: [power, balance, coordination]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand side-on to the target and lift your knee.
+    - Turn your standing foot away and stretch the leg out, a little in front of the target.
+    - Bend the knee sharply so that the heel hooks back through it.
+    - Bring the knee in again before you put the foot down. Practise with each leg.
+  fr:
+    - De profil par rapport à la cible, montez le genou.
+    - Tournez le pied d'appui à l'opposé et tendez la jambe, un peu devant la cible.
+    - Pliez le genou d'un coup sec pour que le talon revienne en crochet.
+    - Ramenez le genou avant de reposer le pied. Entraînez-vous avec chaque jambe.
+breathing: sharp
+cautions: [strike, balance]
+mistakes:
+  - {id: standing-foot-does-not-turn, form: pivot}
+  - {id: hands-drop-from-the-face, form: guard}
+  - {id: leg-stays-low, form: half}
+easier: [martial-arts-side-kick]
+harder: []
+animation:
+  file: hook-kick
+  seconds: 3
+  angles:
+    knee: [5, 120]
+    hip: [-5, 95]
+    hip_side: [10, 50]
+    ankle: [-25, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

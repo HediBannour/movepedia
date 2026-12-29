@@ -1,0 +1,57 @@
+id: mv-1254
+slug: reclined-hero-pose
+name: {en: Reclined Hero Pose, fr: Posture du héros couché}
+aliases:
+  en: [Supta Virasana]
+  fr: [Supta Virasana]
+pattern: stretch
+position: supine
+level: advanced
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: tibialis, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit between your heels in hero pose.
+    - Lean back onto your hands, then onto your forearms.
+    - Lie down on a bolster or a folded blanket.
+    - Stop at any stage if your knees or back complain.
+  fr:
+    - Asseyez-vous entre les talons en posture du héros.
+    - Inclinez-vous sur les mains, puis sur les avant-bras.
+    - Allongez-vous sur un traversin ou une couverture pliée.
+    - Arrêtez-vous à toute étape si les genoux ou le dos protestent.
+breathing: calm
+cautions: [knee, spine]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: knees-lift-off-the-floor, form: knees}
+  - {id: knees-spread-apart}
+  - {id: forcing-until-it-hurts}
+easier: [hero-pose]
+harder: []
+animation:
+  file: reclined-hero-pose
+  seconds: 6.4
+  angles:
+    hip: [-5, 45]
+    shoulder: [40, 105]
+    elbow: [30, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

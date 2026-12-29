@@ -1,0 +1,58 @@
+id: mv-1165
+slug: wall-biceps-stretch
+name: {en: Wall Biceps Stretch, fr: Étirement du biceps au mur}
+aliases:
+  en: [Arm-on-Wall Stretch]
+  fr: [Étirement de l'avant du bras]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [wall]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: chest, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand beside a wall and place your palm on it, arm straight behind you at shoulder height.
+    - Turn your chest slowly away from the wall.
+    - Stop when the front of the arm stretches.
+    - Change sides.
+  fr:
+    - De profil à un mur, posez la paume dessus, bras tendu derrière vous à hauteur d'épaule.
+    - Tournez lentement la poitrine à l'opposé.
+    - Arrêtez-vous quand l'avant du bras s'étire.
+    - Changez de côté.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: not-far-enough-torso, form: half}
+  - {id: going-in-too-fast, form: tempo}
+  - {id: elbow-bends}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: wall-biceps-stretch
+  seconds: 6
+  angles:
+    shoulder: [65, 85]
+    elbow: [5, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,148 @@
+# Rows, pulldowns, pull-ups and levers that differ from a page by the grip, the load, the support or the range.
+@alternating-dumbbell-row|dumbbell-row-bilateral|goals=strength,muscle,balance|Tirage buste penché alterné avec haltères|Alternating DB Row, Alternating Bent-Over Dumbbell Row|Rowing haltères alterné
+3=Pull one weight towards your belly while the other arm stays straight. | 4=Lower slowly, then change arms. Your trunk does not turn.
+3=Tirez une charge vers le ventre pendant que l'autre bras reste tendu. | 4=Redescendez lentement, puis changez de bras. Le buste ne tourne pas.
+@alternating-kettlebell-row|kettlebell-row|goals=strength,muscle,balance|Tirage buste penché alterné avec kettlebells|Alternating KB Row, Alternating Bent-Over Kettlebell Row|Rowing kettlebell alterné
+3=Pull one weight towards your belly while the other arm stays straight. | 4=Lower slowly, then change arms. Your trunk does not turn.
+3=Tirez une charge vers le ventre pendant que l'autre bras reste tendu. | 4=Redescendez lentement, puis changez de bras. Le buste ne tourne pas.
+@reverse-grip-dumbbell-row|dumbbell-row-bilateral||Tirage buste penché avec haltères, paumes vers l'avant|Underhand Dumbbell Row, Supinated-Grip Dumbbell Row, Reverse-Grip DB Row|Rowing haltères supination
+1>Hold a dumbbell in each hand with your palms facing forward. | 3+Keep your elbows close to your sides.
+1>Tenez un haltère dans chaque main, paumes vers l'avant. | 3+Gardez les coudes près du corps.
+@dumbbell-rear-delt-row|barbell-rear-delt-row|L=b eq=dumbbell|Tirage avec haltères, coudes ouverts|DB Rear Delt Row, Wide-Elbow Dumbbell Row, High Dumbbell Row|
+1>Hold a dumbbell in each hand, palms facing you. | 3=Pull your elbows out to the sides and up to shoulder height, squeezing your shoulder blades together.
+1>Tenez un haltère dans chaque main, paumes vers vous. | 3=Tirez les coudes vers l'extérieur et vers le haut, à hauteur d'épaules, en serrant les omoplates.
+@batwing-row|chest-supported-dumbbell-row|goals=muscle,posture|Tirage en haut d'amplitude, poitrine appuyée|Batwing, Bat Wing Row, Top-Half Dumbbell Row|Batwing row
+1=Lie with your chest on an inclined bench and pull a dumbbell up beside your ribs in each hand. | 3=Squeeze your shoulder blades together and pull the weights a little higher. | 4=Let them down only a few centimetres and start again.
+1=Allongez la poitrine sur un banc incliné et montez un haltère de chaque côté des côtes. | 3=Serrez les omoplates et montez encore un peu les charges. | 4=Ne redescendez que de quelques centimètres et recommencez.
+@incline-barbell-row|chest-supported-dumbbell-row|L=i eq=barbell,incline_bench|Tirage à la barre, poitrine sur banc incliné|Incline Bench Barbell Row, Chest-Supported Incline Barbell Row|
+1=Lie with your chest on an inclined bench and let your arms hang with a barbell, palms facing you.
+1=Allongez la poitrine sur un banc incliné et laissez pendre les bras avec une barre, paumes vers vous.
+@dumbbell-seal-row|seal-row|L=b eq=dumbbell,bench|Tirage à plat ventre sur banc avec haltères|DB Seal Row, Flat-Bench Dumbbell Row|Seal row avec haltères
+1=Lie face down along a flat bench that is high enough for your arms to hang freely, a dumbbell in each hand.
+1=À plat ventre sur un banc plat assez haut pour laisser pendre les bras, un haltère dans chaque main.
+@trap-bar-bent-over-row|dumbbell-row-bilateral|L=i eq=trap_bar|Tirage buste penché à la barre hexagonale|Trap Bar Row, Hex Bar Bent-Over Row|
+1=Stand inside the bar and hold it by its handles, palms facing in. Bend forward from the hips with a flat back and slightly bent knees.
+1=Placez-vous au centre de la barre et saisissez les poignées, paumes vers l'intérieur. Penchez-vous à partir des hanches, dos plat, genoux légèrement pliés.
+@seated-cable-rope-row|machine-seated-cable-row||Tirage horizontal à la poulie, corde|Rope Seated Row, Seated Rope Cable Row|Rowing assis à la corde
+1=Sit tall with your feet on the supports and your knees slightly bent. Hold one end of the rope in each hand. | 3=Pull the rope towards your belly, separate your hands at the end and squeeze your shoulder blades together.
+1=Asseyez-vous droit, pieds sur les supports, genoux légèrement pliés. Tenez un bout de la corde dans chaque main. | 3=Tirez la corde vers le ventre, écartez les mains à la fin et serrez les omoplates.
+@kneeling-high-pulley-row|machine-seated-cable-row|pos=kneeling eq=cable,mat|Tirage haut à la poulie, à genoux|Kneeling High Cable Row, Kneeling Rope High Row|
+1=Kneel facing a high pulley and hold one end of the rope in each hand. | 2=Lean back a little and start with straight arms. | 3=Pull the rope towards your upper belly, elbows down and back, and squeeze your shoulder blades together. | 4=Return slowly without letting your shoulders rise.
+1=À genoux face à une poulie haute, tenez un bout de la corde dans chaque main. | 2=Penchez-vous légèrement en arrière et partez bras tendus. | 3=Tirez la corde vers le haut du ventre, coudes vers le bas et l'arrière, et serrez les omoplates. | 4=Revenez lentement sans laisser monter les épaules.
+@kneeling-single-arm-high-pulley-row|kneeling-high-pulley-row|+uni|Tirage haut à la poulie à genoux, un bras|Single-Arm Kneeling High Cable Row, One-Arm High-Pulley Row|
+1=Kneel facing a high pulley and hold the handle in one hand. | 2=Start with a straight arm, your trunk tight. | 3=Pull your elbow down and back to your side without turning your trunk. | 4=Return slowly without letting your shoulder rise. Change arms after your set.
+1=À genoux face à une poulie haute, tenez la poignée dans une main. | 2=Partez bras tendu, ventre serré. | 3=Tirez le coude vers le bas et l'arrière, contre le côté, sans tourner le buste. | 4=Revenez lentement sans laisser monter l'épaule. Changez de bras après la série.
+@half-kneeling-single-arm-cable-row|cable-seated-single-arm-row|pos=kneeling goals=strength,muscle,balance eq=cable,mat|Tirage à la poulie en chevalier servant, un bras|Half-Kneeling Cable Row, Half-Kneeling One-Arm Row|
+1=Kneel on one knee facing the pulley, the other foot flat in front. Hold the handle in one hand. | 2=Start with a straight arm, trunk upright.
+1=Posez un genou au sol face à la poulie, l'autre pied à plat devant. Tenez la poignée dans une main. | 2=Partez bras tendu, buste droit.
+@single-arm-band-row|cable-single-arm-neutral-grip-row|eq=band ca=band|Tirage debout avec élastique, un bras|One-Arm Band Row, Single-Arm Resistance Band Row, Standing Single-Arm Band Row|
+1=Fix a band in front of you at about waist height. Stand with one foot in front of the other and hold its end in one hand, palm facing in. | 3=Pull your hand to your side and squeeze your shoulder blade back, without turning your trunk. | 4=Return slowly. Change arms after your set.
+1=Fixez un élastique devant vous, à peu près à hauteur de taille. Debout, un pied devant l'autre, tenez-le dans une main, paume vers l'intérieur. | 3=Tirez la main jusqu'à votre côté en serrant l'omoplate, sans tourner le buste. | 4=Revenez lentement. Changez de bras après la série.
+@band-seated-row|machine-seated-cable-row|eq=band,mat ca=band +common|Tirage assis au sol avec élastique|Seated Band Row, Seated Resistance Band Row, Long-Sitting Band Row|Rowing assis avec élastique
+1=Sit tall on the floor with your legs almost straight. Loop a band around your feet and hold one end in each hand. | 3=Pull your hands towards your belly and squeeze your shoulder blades together.
+1=Assis au sol, buste droit, jambes presque tendues. Passez un élastique autour des pieds et tenez une extrémité dans chaque main. | 3=Tirez les mains vers le ventre en serrant les omoplates.
+@machine-low-row|machine-underhand-row||Tirage bas à la machine|Low Row Machine, Plate-Loaded Low Row, Iso-Lateral Low Row|Low row
+1=Set the seat so that your chest rests on the pad, and hold the low handles in front of you. | 3=Pull the handles back and up beside your belly and squeeze your shoulder blades together.
+1=Réglez le siège pour que la poitrine repose sur le coussin et saisissez les poignées basses devant vous. | 3=Tirez les poignées vers l'arrière et le haut, de chaque côté du ventre, en serrant les omoplates.
+@underhand-inverted-row|inverted-row||Tirage horizontal sous la barre, paumes vers soi|Reverse-Grip Inverted Row, Supinated Inverted Row|Traction australienne supination
+1+Palms face you, hands shoulder-width apart.
+1+Paumes vers vous, mains à largeur d'épaules.
+@wide-grip-inverted-row|inverted-row||Tirage horizontal sous la barre, prise large|Wide Inverted Row|Traction australienne prise large
+1+Hands clearly wider than your shoulders. | 3+Your elbows point out to the sides.
+1+Mains nettement plus écartées que les épaules. | 3+Les coudes s'ouvrent sur les côtés.
+@feet-elevated-inverted-row|inverted-row|L=i eq=barbell,rack,box >|Tirage horizontal sous la barre, pieds surélevés|Elevated Inverted Row, Decline Inverted Row|Traction australienne pieds surélevés
+1=Hang under a fixed bar with straight arms, heels on a box, body almost level.
+1=Suspendez-vous sous une barre fixe, bras tendus, talons sur une caisse, corps presque à l'horizontale.
+@bent-knee-inverted-row|inverted-row|<|Tirage horizontal sous la barre, genoux pliés|Bent-Leg Inverted Row, Tabletop Inverted Row|Traction australienne genoux pliés
+1=Hang under a fixed bar with straight arms, knees bent and feet flat on the floor. | 2=Make one straight line from your knees to your head.
+1=Suspendez-vous sous une barre fixe, bras tendus, genoux pliés, pieds à plat. | 2=Alignez les genoux, les hanches et la tête.
+@table-row|bent-knee-inverted-row|goals=strength,muscle,daily eq=none ca=anchor|Tirage sous une table|Under-Table Row, Table Inverted Row, Desk Row|Traction australienne sous une table
+1=Lie under a heavy, stable table and hold its edge with straight arms, knees bent and feet flat. Test the table before you hang on it. | 3=Pull your chest to the edge of the table and squeeze your shoulder blades.
+1=Allongez-vous sous une table lourde et stable et saisissez le bord, bras tendus, genoux pliés, pieds à plat. Testez la table avant de vous y suspendre. | 3=Tirez la poitrine vers le bord de la table en serrant les omoplates.
+@reverse-grip-lat-pulldown|lat-pulldown||Tirage vertical, paumes vers soi|Underhand Lat Pulldown, Supinated Lat Pulldown, Close-Grip Underhand Pulldown|Tirage vertical supination
+1=Sit with your thighs under the pads and take hold with straight arms, palms facing you, hands shoulder-width apart.
+1=Asseyez-vous, cuisses calées, et saisissez la barre bras tendus, paumes vers vous, mains à largeur d'épaules.
+@behind-the-neck-lat-pulldown|lat-pulldown|L=i ca=shoulder|Tirage vertical derrière la nuque|Behind-Neck Lat Pulldown, BTN Pulldown|Tirage nuque
+1+Skip this variation if your shoulders do not move freely. | 2=Lean forward a little from the hips and keep your neck long. | 3=Pull down behind your head, only as far as is comfortable, elbows towards your sides.
+1+Évitez cette variante si vos épaules manquent de mobilité. | 2=Penchez-vous légèrement vers l'avant à partir des hanches, nuque longue. | 3=Tirez derrière la tête, seulement jusqu'où c'est confortable, coudes vers les côtés.
+@rope-lat-pulldown|neutral-grip-lat-pulldown||Tirage vertical à la corde|Rope Pulldown for Lats, Lat Pulldown with Rope|
+1=Sit with your thighs under the pads and hold one end of the rope in each hand, arms straight. | 3=Pull down to the top of your chest and separate your hands at the end, elbows towards your sides.
+1=Asseyez-vous, cuisses calées, et tenez un bout de la corde dans chaque main, bras tendus. | 3=Tirez vers le haut de la poitrine et écartez les mains à la fin, coudes vers les côtés.
+@kneeling-lat-pulldown|lat-pulldown|pos=kneeling eq=cable,mat|Tirage vertical à la poulie, à genoux|Kneeling Cable Pulldown, Tall-Kneeling Lat Pulldown|
+1=Kneel under a high pulley with your trunk upright and hold the bar with straight arms, hands a little wider than your shoulders. | 2=Tighten your belly and buttocks.
+1=À genoux sous une poulie haute, buste droit, tenez la barre bras tendus, mains un peu plus écartées que les épaules. | 2=Serrez le ventre et les fessiers.
+@half-kneeling-single-arm-lat-pulldown|single-arm-lat-pulldown|pos=kneeling goals=strength,muscle,balance eq=cable,mat|Tirage vertical en chevalier servant, un bras|Half-Kneeling One-Arm Pulldown, Half-Kneeling Cable Pulldown|
+1=Kneel on one knee in front of a high pulley, the other foot flat. Hold the handle with a straight arm. | 2=Keep your trunk upright and do not lean sideways. | 3=Pull your elbow down to your side. | 4=Let your arm rise slowly until it is straight. Change arms after your set.
+1=Posez un genou au sol devant une poulie haute, l'autre pied à plat. Tenez la poignée bras tendu. | 2=Gardez le buste droit, sans pencher sur le côté. | 3=Tirez le coude vers le bas, contre le côté. | 4=Laissez remonter lentement le bras jusqu'à le tendre. Changez de bras après la série.
+@band-straight-arm-pulldown|straight-arm-lat-pulldown|eq=band ca=band|Tirage bras tendus avec élastique|Straight-Arm Band Pulldown, Banded Straight-Arm Pulldown, Band Lat Pushdown|
+1=Fix a band high in front of you. Stand a step away, leaning slightly forward, one end in each hand. | 3=Pull your hands down in an arc to your thighs.
+1=Fixez un élastique en hauteur devant vous. Reculez d'un pas, légèrement penché vers l'avant, une extrémité dans chaque main. | 3=Tirez les mains vers les cuisses en arc de cercle.
+@single-arm-straight-arm-pulldown|straight-arm-lat-pulldown|+uni|Tirage bras tendu à la poulie, un bras|One-Arm Straight-Arm Pulldown, Single-Arm Lat Pushdown|
+1=Stand facing the high pulley, a step away, leaning slightly forward. Hold the handle in one hand. | 2=Keep your arm almost straight. | 3=Pull the handle down in an arc to your thigh without turning your trunk. | 4=Let it rise slowly. Change arms after your set.
+1=Debout face à la poulie haute, à un pas, légèrement penché vers l'avant. Tenez la poignée dans une main. | 2=Gardez le bras presque tendu. | 3=Tirez la poignée vers la cuisse en arc de cercle, sans tourner le buste. | 4=Laissez-la remonter lentement. Changez de bras après la série.
+@kettlebell-pullover|dumbbell-pullover|eq=kettlebell,bench|Pullover avec kettlebell|KB Pullover, Bench Kettlebell Pullover|
+1=Lie on your back on a bench and hold a kettlebell by the sides of its handle above your chest, arms almost straight.
+1=Allongez-vous sur un banc et tenez un kettlebell par les côtés de la poignée au-dessus de la poitrine, bras presque tendus.
+@lying-cable-pullover|dumbbell-pullover|L=b eq=cable,bench|Pullover allongé à la poulie|Cable Pullover on Bench, Supine Cable Pullover|
+1=Lie on a bench with your head towards a low pulley. Hold the bar above your chest, arms almost straight.
+1=Allongez-vous sur un banc, tête vers une poulie basse. Tenez la barre au-dessus de la poitrine, bras presque tendus.
+@close-grip-pull-up|pull-ups||Traction, prise serrée|Narrow-Grip Pull-Up, Close-Grip Overhand Pull-Up|Pull-up prise serrée
+1>Palms face away from you, hands closer than your shoulders.
+1>Paumes vers l'avant, mains plus rapprochées que les épaules.
+@close-grip-chin-up|chin-ups||Traction serrée, paumes vers soi|Narrow-Grip Chin-Up, Close Underhand Pull-Up|Chin-up prise serrée
+1>Palms face you, hands almost touching.
+1>Paumes vers vous, mains presque en contact.
+@mixed-grip-pull-up|pull-ups||Traction, prise mixte|Alternated-Grip Pull-Up, Over-Under Pull-Up|Pull-up prise mixte
+1>One palm faces you and the other faces away, hands shoulder-width apart. | 3+Do not let your body turn. | 4+Swap your hands at the next set.
+1>Une paume vers vous, l'autre vers l'avant, mains à largeur d'épaules. | 3+Ne laissez pas le corps tourner. | 4+Inversez les mains à la série suivante.
+@weighted-chin-up|chin-ups|L=a eq=pullup_bar,plate >|Traction lestée, paumes vers soi|Weighted Chin-Ups, Dip Belt Chin-Up, Loaded Chin-Up|Chin-up lesté
+1+Hang a plate from a dip belt.
+1+Accrochez un disque à une ceinture de lest.
+@band-assisted-chin-up|chin-ups|L=b eq=pullup_bar,band ca=hang,band <|Traction paumes vers soi, assistée par élastique|Banded Chin-Up, Assisted Chin-Up with Band|Chin-up assisté
+1+Loop a band over the bar and put one foot in it.
+1+Passez un élastique sur la barre et posez un pied dedans.
+@behind-the-neck-pull-up|wide-grip-pull-up|L=a ca=hang,shoulder >|Traction derrière la nuque|Behind-Neck Pull-Up, BTN Pull-Up, Rear Pull-Up|Traction nuque
+1+Skip this variation if your shoulders do not move freely. | 3=Pull yourself up until the bar is behind your head, neck long, without pushing your head far forward.
+1+Évitez cette variante si vos épaules manquent de mobilité. | 3=Tirez-vous vers le haut jusqu'à ce que la barre soit derrière la tête, nuque longue, sans projeter la tête vers l'avant.
+@sternum-pull-up|pull-ups|L=a ca=hard,hang >|Traction au sternum|Sternum Chin-Up, Gironda Pull-Up, Lean-Back Pull-Up|Traction Gironda
+3=Lean back as you pull and bring the bottom of your chest to the bar, back arched. | 4=Lower slowly until your arms are straight and your body hangs straight again.
+3=Penchez-vous en arrière en tirant et amenez le bas de la poitrine à la barre, dos cambré. | 4=Redescendez lentement jusqu'à tendre les bras, corps de nouveau à la verticale.
+@chest-to-bar-pull-up|pull-ups|L=a >|Traction poitrine à la barre|Chest-to-Bar, C2B Pull-Up, Strict Chest-to-Bar Pull-Up|Chest to bar
+3=Pull until your upper chest touches the bar, elbows close behind you.
+3=Tirez jusqu'à toucher la barre avec le haut de la poitrine, coudes serrés vers l'arrière.
+@ring-pull-up|pull-ups|eq=rings >|Traction aux anneaux|Ring Pull-Ups, Gymnastic Ring Pull-Up|
+1=Hang from the rings with straight arms, palms facing away or towards each other. | 3=Pull your chest up towards the rings and let your hands turn freely, until your chin is above them.
+1=Suspendez-vous aux anneaux, bras tendus, paumes vers l'avant ou face à face. | 3=Tirez la poitrine vers les anneaux en laissant tourner les mains librement, jusqu'à passer le menton au-dessus.
+@towel-pull-up|pull-ups|L=a goals=strength,endurance eq=pullup_bar,towel >|Traction à la serviette|Towel Grip Pull-Up, Two-Towel Pull-Up|
+1=Loop two strong towels over the bar, take one in each hand and hang with straight arms. | 3=Squeeze the towels hard and pull your chest up until your chin is level with your hands. | 4=Lower slowly. Stop before your grip gives way.
+1=Passez deux serviettes solides sur la barre, prenez-en une dans chaque main et suspendez-vous bras tendus. | 3=Serrez fort les serviettes et tirez-vous vers le haut jusqu'à amener le menton à hauteur des mains. | 4=Redescendez lentement. Arrêtez avant que la prise ne lâche.
+@kipping-pull-up|pull-ups|L=a goals=power,conditioning br=rhythm ca=hard,hang,shoulder|Traction avec élan|Kip Pull-Up, Gymnastic Kipping Pull-Up|Kipping pull-up
+2=Swing between an arch and a hollow shape, arms straight, legs together. | 3=From the hollow, drive your hips up and pull at the same moment until your chin is above the bar. | 4=Push yourself away from the bar and go back into the arch. Learn strict pull-ups first.
+2=Balancez-vous entre une forme cambrée et une forme creuse, bras tendus, jambes serrées. | 3=Depuis la forme creuse, montez les hanches et tirez au même moment jusqu'à passer le menton au-dessus de la barre. | 4=Repoussez-vous de la barre et revenez en forme cambrée. Maîtrisez d'abord les tractions strictes.
+@jumping-pull-up|pull-ups|L=b goals=strength,conditioning eq=pullup_bar,box <|Traction sautée|Jump Pull-Up, Assisted Jumping Pull-Up|Jumping pull-up
+1=Stand on a box under the bar and hold it with bent knees and straight arms. | 2=Jump up a little and pull at the same time. | 3=Use your legs only as much as you need to bring your chin above the bar. | 4=Lower yourself slowly back onto the box.
+1=Debout sur une caisse sous la barre, tenez-la genoux pliés, bras tendus. | 2=Sautez légèrement et tirez en même temps. | 3=N'aidez avec les jambes que le nécessaire pour passer le menton au-dessus de la barre. | 4=Redescendez lentement jusqu'à la caisse.
+@one-arm-chin-up|chin-ups|L=a goals=strength ca=hard,hang,elbow +uni >|Traction à un bras|One-Arm Pull-Up, Single-Arm Chin-Up, OAC|One arm chin-up
+1=Hang from one hand with your palm facing you, the other arm free. | 3=Pull your chest towards your hand until your chin is above the bar. Your body may turn a little. | 4=Lower slowly until your arm is straight. Change arms.
+1=Suspendez-vous à une main, paume vers vous, l'autre bras libre. | 3=Tirez la poitrine vers la main jusqu'à passer le menton au-dessus de la barre. Le corps peut tourner un peu. | 4=Redescendez lentement jusqu'à tendre le bras. Changez de bras.
+@advanced-tuck-front-lever|tuck-front-lever|>|Planche dorsale groupée, dos plat|Advanced Tucked Front Lever, Flat-Back Tuck Front Lever, Open Tuck Front Lever|Front lever groupé avancé
+2=Bring your knees up, lean back, then move your thighs away from your chest until your hips make a right angle.
+2=Montez les genoux, penchez-vous en arrière, puis éloignez les cuisses de la poitrine jusqu'à former un angle droit aux hanches.
+@straddle-front-lever|front-lever|+time <|Planche avant, jambes écartées|Straddled Front Lever|Front lever écart
+3=Spread your straight legs wide and keep your body in one line.
+3=Écartez largement les jambes tendues et gardez le corps aligné.
+@one-leg-front-lever|front-lever|+time <|Planche avant, une jambe pliée|Single-Leg Front Lever, Half-Tuck Front Lever|Front lever une jambe
+3=Stretch one leg out in line with your body and keep the other knee bent towards your chest. | 4=Hold for a few seconds, then change legs or lower slowly.
+3=Tendez une jambe dans l'axe du corps et gardez l'autre genou plié vers la poitrine. | 4=Tenez quelques secondes, puis changez de jambe ou redescendez lentement.
+@front-lever-raise|front-lever|goals=strength br=lift -time|Relevé en planche avant|Front Lever Pull, Front Lever Raises|Front lever raise
+2=Keep your arms straight and pull the bar down towards your hips, body in one line. | 3=Rise until your body is level, face to the ceiling. | 4=Lower slowly until you hang again, without bending your elbows or hips.
+2=Gardez les bras tendus et tirez la barre vers les hanches, corps aligné. | 3=Montez jusqu'à être à l'horizontale, visage vers le plafond. | 4=Redescendez lentement jusqu'à la suspension, sans plier les coudes ni les hanches.
+@tuck-front-lever-row|tuck-front-lever|goals=strength,muscle pat=horizontal_pull br=lift -time >|Tirage en planche dorsale groupée|Tuck Front Lever Pull-Up, Tucked Front Lever Row|Front lever row groupé
+4=Bend your elbows and pull your body up towards the bar, back level. | +4=Lower slowly until your arms are straight, without letting your hips drop.
+4=Pliez les coudes et tirez le corps vers la barre, dos à l'horizontale. | +4=Redescendez lentement jusqu'à tendre les bras, sans laisser tomber les hanches.
+@inverted-hang|back-lever|L=i goals=strength,balance ca=hang,head <|Suspension tête en bas|Upside-Down Hang, Inverted Dead Hang|
+1=Hang from a bar, bend your knees and roll back until your hips are above your head. | 2=Straighten your legs towards the ceiling, arms straight. | 3=Squeeze your legs together and look at a fixed point. | 4=Hold briefly, then bend your knees and come down slowly.
+1=Suspendez-vous à une barre, pliez les genoux et basculez en arrière jusqu'à amener les hanches au-dessus de la tête. | 2=Tendez les jambes vers le plafond, bras tendus. | 3=Serrez les jambes et fixez un point du regard. | 4=Tenez brièvement, puis pliez les genoux et redescendez lentement.
+@german-hang|back-lever|goals=mobility,strength <|Suspension allemande|Skin the Cat Hold, German Hang Stretch|German hang
+1=Hang from a low bar and pass your bent legs between your arms. | 2=Let your feet go down behind you until your shoulders stretch, arms straight. | 3=Keep one foot close to the floor or a box so that you can take weight off at any time. | 4=Hold briefly, then come back the way you went.
+1=Suspendez-vous à une barre basse et passez les jambes pliées entre les bras. | 2=Laissez descendre les pieds derrière vous jusqu'à étirer les épaules, bras tendus. | 3=Gardez un pied près du sol ou d'une caisse pour pouvoir vous alléger à tout moment. | 4=Tenez brièvement, puis revenez par le même chemin.

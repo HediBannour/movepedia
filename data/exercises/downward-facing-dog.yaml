@@ -1,0 +1,57 @@
+id: mv-0705
+slug: downward-facing-dog
+name: {en: Downward-Facing Dog, fr: Chien tête en bas}
+aliases:
+  en: [Downward Dog, Adho Mukha Svanasana, Down Dog]
+  fr: [Adho Mukha Svanasana]
+pattern: stretch
+position: support
+level: beginner
+goals: [mobility, strength]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: lats, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: front_delts, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Start on your hands and knees with your toes tucked under.
+    - Push the floor away and lift your hips up and back.
+    - Lengthen your back first; bend your knees if you need to.
+    - Let your heels sink towards the floor and breathe.
+  fr:
+    - À quatre pattes, orteils retournés.
+    - Repoussez le sol et montez les hanches vers le haut et l'arrière.
+    - Allongez d'abord le dos ; pliez les genoux si besoin.
+    - Laissez descendre les talons vers le sol et respirez.
+breathing: calm
+cautions: [wrist]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: elbows-bend-too-much, form: bent}
+  - {id: hips-stay-too-low, form: knees}
+easier: [extended-puppy-pose, standing-shoulder-stretch-at-a-desk, wall-downward-dog]
+harder: [three-legged-dog, dolphin-pose, revolved-downward-dog]
+animation:
+  file: downward-facing-dog
+  seconds: 6.4
+  angles:
+    knee: [10, 55]
+    shoulder: [135, 150]
+    elbow: [5, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

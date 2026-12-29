@@ -1,0 +1,57 @@
+id: mv-1364
+slug: chasse
+name: {en: Chassé, fr: Chassé (danse)}
+aliases:
+  en: [Ballet Chassé, Dance Chassé, Side Chassé]
+  fr: [Pas chassé de danse]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, conditioning, power]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet wide apart and your knees bent.
+    - Push off to one side and bring your legs together in the air.
+    - Land with your knees bent and open the leading leg again.
+    - Do two in a row, then go back the other way.
+  fr:
+    - Debout, pieds écartés, genoux pliés.
+    - Poussez d'un côté et rassemblez les jambes en l'air.
+    - Retombez genoux pliés et rouvrez la jambe de devant.
+    - Enchaînez-en deux, puis repartez dans l'autre sens.
+breathing: rhythm
+cautions: [impact, space]
+mistakes:
+  - {id: knees-stay-locked, form: stiff}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: looking-at-the-feet, form: neck}
+easier: []
+harder: []
+animation:
+  file: chasse
+  seconds: 3.6
+  angles:
+    knee: [50, 70]
+    hip_side: [20, 35]
+    ankle: [-5, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

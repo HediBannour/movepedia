@@ -1,0 +1,54 @@
+id: mv-0598
+slug: suspension-hamstring-stretch
+name: {en: Suspension Hamstring Stretch, fr: Étirement de l'arrière des cuisses à la sangle}
+aliases:
+  en: [Suspension Strap Hamstring Stretch, Suspended Hamstring Stretch]
+  fr: []
+pattern: stretch
+position: supine
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [straps, mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your back with one heel in the strap, the other leg on the floor.
+    - Let the strap lift your straight leg until the back of the thigh stretches gently.
+    - Keep your hips on the floor.
+    - Hold and breathe slowly. Change sides.
+  fr:
+    - Allongez-vous sur le dos, un talon dans la sangle, l'autre jambe au sol.
+    - Laissez la sangle lever la jambe tendue jusqu'à un étirement doux.
+    - Gardez le bassin au sol.
+    - Tenez et respirez lentement. Changez de côté.
+breathing: calm
+cautions: [strap]
+mistakes:
+  - {id: head-lifts-off-the-mat, form: neck}
+  - {id: not-far-enough-hips, form: half}
+easier: []
+harder: []
+animation:
+  file: suspension-hamstring-stretch
+  seconds: 5
+  angles:
+    hip: [55, 70]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

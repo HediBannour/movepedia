@@ -1,0 +1,73 @@
+id: mv-1101
+slug: brisk-walking
+name: {en: Brisk Walking, fr: Marche rapide}
+aliases:
+  en: [Walking, Fast Walking, Power Walking]
+  fr: [Marche, Marche soutenue]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, daily, endurance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: tibialis, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall and look far ahead.
+    - Walk faster than usual, so that you can talk but not sing.
+    - Let your arms swing, elbows bent.
+    - Slow down for the last few minutes.
+  fr:
+    - Tenez-vous droit et regardez loin devant.
+    - Marchez plus vite que d'habitude, en pouvant parler mais pas chanter.
+    - Laissez balancer les bras, coudes pliés.
+    - Ralentissez pendant les dernières minutes.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: steps-are-too-long, form: long}
+  - {id: torso-leans-forward, form: forward}
+  - {id: arms-hang-still, form: arms}
+  - {id: head-pushes-forward}
+  - {id: shoulders-creep-up-to-the-ears}
+easier: []
+harder: [run-walk-intervals, nordic-walking]
+animation:
+  file: brisk-walking
+  seconds: 1
+  angles:
+    knee: [5, 65]
+    hip: [-25, 45]
+    ankle: [-10, 25]
+    shoulder: [10, 50]
+    elbow: [75, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence:
+  - doi: 10.1136/bjsports-2017-098558
+    authors: Oja et al.
+    title: "Effects of frequency, intensity, duration and volume of walking interventions on CVD risk factors: a systematic review and meta-regression analysis of randomised controlled trials among inactive healthy adults"
+    year: 2018
+    read: abstract
+    claim:
+      en: In 37 trials with healthy inactive adults, walking programmes improved blood pressure, body mass and endurance.
+      fr: Dans 37 essais avec des adultes inactifs en bonne santé, les programmes de marche ont amélioré la tension, le poids et l'endurance.
+    passage: Pooled meta-analysis showed favourable effects (P≤0.05) of walking intervention for seven CVD risk factors (body mass, body mass index, body fat, systolic and diastolic blood pressure, fasting glucose and VO2max).
+    level: meta-analysis
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,62 @@
+id: mv-1674
+slug: army-crawl
+name: {en: Army Crawl, fr: Ramper sur les avant-bras}
+aliases:
+  en: [Military Crawl, Low Crawl, Commando Crawl]
+  fr: [Ramper façon commando]
+pattern: locomotion
+position: prone
+level: beginner
+goals: [conditioning, strength, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: core, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: lats, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your stomach, resting on your forearms.
+    - Move one forearm and the opposite knee forward.
+    - Pull with the arm and push with the leg to slide forward.
+    - Stay close to the floor, hips low, and change sides with each step.
+  fr:
+    - À plat ventre, en appui sur les avant-bras.
+    - Avancez un avant-bras et le genou opposé.
+    - Tirez avec le bras et poussez avec la jambe pour glisser vers l'avant.
+    - Restez près du sol, hanches basses, et changez de côté à chaque pas.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: hips-rise-above-the-shoulders, form: high}
+  - {id: head-drops-forward, form: head}
+  - {id: legs-do-not-push, form: arms}
+easier: []
+harder: [bear-crawl]
+animation:
+  file: army-crawl
+  seconds: 2
+  angles:
+    knee: [5, 65]
+    hip: [-20, 0]
+    hip_side: [5, 60]
+    ankle: [-55, -20]
+    shoulder: [45, 110]
+    elbow: [75, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

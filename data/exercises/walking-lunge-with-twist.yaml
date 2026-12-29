@@ -1,0 +1,62 @@
+id: mv-0047
+slug: walking-lunge-with-twist
+name: {en: Walking Lunge with Twist, fr: Fentes marchées avec rotation}
+aliases:
+  en: [Walking Lunge Twist, Twisting Walking Lunge, Rotational Walking Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, conditioning, balance]
+practices: []
+equipment: [medicine_ball]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: core, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with free space in front of you, a ball against your chest.
+    - Take a long step and lower your back knee towards the floor.
+    - At the bottom, turn your trunk towards the front leg, then face forward again.
+    - Push through the front foot and step straight into the next lunge with the other leg.
+  fr:
+    - Debout, avec de l'espace devant vous, un ballon contre la poitrine.
+    - Faites un grand pas et descendez le genou arrière vers le sol.
+    - En bas, tournez le buste vers la jambe avant, puis revenez de face.
+    - Poussez sur le pied avant et enchaînez directement avec l'autre jambe.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: upper-back-slouches, form: slouch}
+easier: []
+harder: []
+animation:
+  file: walking-lunge-with-twist
+  seconds: 5.2
+  angles:
+    knee: [20, 110]
+    hip: [5, 85]
+    ankle: [5, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

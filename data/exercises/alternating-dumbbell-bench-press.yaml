@@ -1,0 +1,55 @@
+id: mv-1838
+slug: alternating-dumbbell-bench-press
+name: {en: Alternating Dumbbell Bench Press, fr: Développé couché alterné avec haltères}
+aliases:
+  en: [Alternating DB Bench Press, Alternating Dumbbell Chest Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: beginner
+goals: [strength, muscle, balance]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench with your feet flat and your shoulder blades pulled together. Hold a dumbbell in each hand above your shoulders, palms facing your feet.
+    - Keep one arm straight and lower the other weight slowly beside your chest.
+    - Keep your wrists straight above your elbows.
+    - Push it back up, then change arms. Do not let your trunk roll.
+  fr:
+    - Allongez-vous sur le banc, pieds à plat, omoplates serrées. Tenez un haltère dans chaque main au-dessus des épaules, paumes vers les pieds.
+    - Gardez un bras tendu et descendez lentement l'autre haltère à côté de la poitrine.
+    - Gardez les poignets droits, au-dessus des coudes.
+    - Repoussez-le, puis changez de bras. Ne laissez pas le buste rouler.
+breathing: lower
+cautions: [bench]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: [dumbbell-bench-press]
+harder: []
+animation:
+  file: alternating-dumbbell-bench-press
+  seconds: 5.6
+  angles:
+    shoulder: [55, 90]
+    elbow: [25, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

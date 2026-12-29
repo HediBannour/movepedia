@@ -1,0 +1,60 @@
+id: mv-1632
+slug: fighting-stance
+name: {en: Fighting Stance, fr: Position de garde}
+aliases:
+  en: [Boxing Stance, Guard Position, Guard Stance, On Guard]
+  fr: [Garde de boxe]
+pattern: balance
+position: standing
+level: beginner
+goals: [coordination, posture, balance]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: calves, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet shoulder-width apart, then take a step back with one foot, the right one if you are right-handed.
+    - Turn both feet slightly to that side and lift the back heel.
+    - Bend your knees a little and share your weight between both feet.
+    - Raise your fists to your cheeks, elbows close to your ribs, chin tucked.
+  fr:
+    - Debout, pieds à largeur d'épaules, reculez un pied d'un pas, le droit si votre main forte est la droite.
+    - Tournez légèrement les deux pieds de ce côté et décollez le talon arrière.
+    - Pliez un peu les genoux et répartissez le poids sur les deux pieds.
+    - Montez les poings aux joues, coudes près des côtes, menton rentré.
+breathing: hold
+cautions: [comfort]
+mistakes:
+  - {id: hands-drop-from-the-face, form: guard}
+  - {id: feet-on-one-line, form: narrow}
+  - {id: knees-stay-locked, form: straight}
+easier: []
+harder: []
+animation:
+  file: fighting-stance
+  seconds: 5
+  angles:
+    knee: [5, 60]
+    hip: [0, 30]
+    hip_side: [5, 20]
+    ankle: [5, 25]
+    shoulder: [15, 55]
+    elbow: [30, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

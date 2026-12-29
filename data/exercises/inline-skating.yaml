@@ -1,0 +1,64 @@
+id: mv-1106
+slug: inline-skating
+name: {en: Inline Skating, fr: Roller en ligne}
+aliases:
+  en: [Rollerblading]
+  fr: [Patin à roues alignées]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, balance]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: abductors, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Wear a helmet and wrist, elbow and knee guards.
+    - Bend your knees and lean slightly forward.
+    - Push one skate out to the side and glide on the other.
+    - Bring your feet back together and change sides.
+  fr:
+    - Portez un casque et des protections aux poignets, coudes et genoux.
+    - Pliez les genoux et penchez-vous légèrement vers l'avant.
+    - Poussez un patin sur le côté et glissez sur l'autre.
+    - Ramenez les pieds et changez de côté.
+breathing: rhythm
+cautions: [helmet]
+mistakes:
+  - {id: standing-too-tall, form: tall}
+  - {id: pushing-straight-back, form: narrow}
+  - {id: back-rounds, form: back}
+  - {id: eyes-go-to-the-floor}
+easier: []
+harder: []
+animation:
+  file: inline-skating
+  seconds: 1.9
+  angles:
+    knee: [60, 90]
+    hip: [45, 75]
+    hip_side: [0, 25]
+    ankle: [25, 40]
+    shoulder: [15, 70]
+    elbow: [30, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,44 @@
+id: mv-1214
+slug: belly-breathing
+name: {en: Belly Breathing, fr: Respiration par le ventre}
+aliases:
+  en: [Diaphragmatic Breathing, Abdominal Breathing]
+  fr: [Respiration abdominale]
+pattern: mobility
+position: supine
+level: beginner
+goals: [recovery, daily]
+practices: [breathing]
+equipment: [mat]
+muscles: []
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back with one hand on your belly and one on your chest.
+    - Breathe in through your nose and let your belly rise.
+    - Breathe out slowly and let it fall.
+    - Keep the upper hand almost still.
+  fr:
+    - Allongez-vous sur le dos, une main sur le ventre, l'autre sur la poitrine.
+    - Inspirez par le nez et laissez le ventre se gonfler.
+    - Expirez lentement et laissez-le redescendre.
+    - La main du haut reste presque immobile.
+breathing: calm
+cautions: [breath]
+mistakes:
+  - {id: chest-lifts-with-the-breath}
+  - {id: forcing-the-breath}
+  - {id: shoulders-creep-up-to-the-ears}
+easier: []
+harder: [long-exhale-breathing]
+animation: null
+sources:
+  - id: movepedia
+    for: [text, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

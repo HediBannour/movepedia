@@ -1,0 +1,57 @@
+id: mv-0992
+slug: wall-push-up
+name: {en: Wall Push-Up, fr: Pompe contre un mur}
+aliases:
+  en: [Standing Push-Up, Wall Press]
+  fr: [Pompe debout au mur]
+pattern: horizontal_push
+position: standing
+level: beginner
+goals: [strength, daily]
+practices: []
+equipment: [wall]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand one step away from a wall and place your hands on it at chest height.
+    - Keep your body straight from head to heels.
+    - Bend your elbows and bring your chest near the wall.
+    - Push back until your arms are straight.
+  fr:
+    - Debout à un pas d'un mur, posez les mains à hauteur de poitrine.
+    - Gardez le corps droit de la tête aux talons.
+    - Pliez les coudes et approchez la poitrine du mur.
+    - Repoussez jusqu'à tendre les bras.
+breathing: lower
+cautions: [comfort]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: head-drops-forward}
+easier: []
+harder: [desk-push-up]
+animation:
+  file: wall-push-up
+  seconds: 3.2
+  angles:
+    shoulder: [50, 80]
+    elbow: [5, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

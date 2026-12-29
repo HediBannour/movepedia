@@ -1,0 +1,64 @@
+id: mv-0533
+slug: devil-press
+name: {en: Devil Press, fr: Burpee et arraché avec haltères}
+aliases:
+  en: [Double Dumbbell Devil Press, Dumbbell Burpee Snatch]
+  fr: [Devil press]
+pattern: locomotion
+position: standing
+level: advanced
+goals: [conditioning, power]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: glutes, role: primary}
+  - {id: chest, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Put your hands on two dumbbells and jump your feet back.
+    - Do one push-up on the dumbbells.
+    - Jump your feet forward outside the weights, back flat.
+    - Swing the dumbbells up overhead in one move, then put them down.
+  fr:
+    - Mains sur deux haltères, sautez les pieds en arrière.
+    - Faites une pompe sur les haltères.
+    - Ramenez les pieds de chaque côté des charges, dos plat.
+    - Montez les haltères au-dessus de la tête en un seul élan, puis reposez-les.
+breathing: rhythm
+cautions: [hard, overhead]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: head-drops-forward, form: neck}
+  - {id: speed-without-control, form: tempo}
+easier: [burpee]
+harder: []
+animation:
+  file: devil-press
+  seconds: 5.6
+  angles:
+    knee: [5, 150]
+    hip: [-5, 175]
+    ankle: [-20, 60]
+    shoulder: [25, 170]
+    elbow: [5, 140]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

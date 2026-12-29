@@ -1,0 +1,57 @@
+id: mv-1018
+slug: stir-the-pot
+name: {en: Stir the Pot, fr: Planche sur ballon avec cercles}
+aliases:
+  en: [Stability Ball Stir the Pot]
+  fr: [Remuer la marmite]
+pattern: trunk_stability
+position: plank
+level: advanced
+goals: [strength, posture]
+practices: []
+equipment: [ball]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Take a plank with your forearms on a large ball and your feet wide.
+    - Draw small circles with your elbows.
+    - Keep your hips and back still.
+    - Change direction after a few circles.
+  fr:
+    - En planche, avant-bras sur un gros ballon, pieds écartés.
+    - Dessinez de petits cercles avec les coudes.
+    - Gardez les hanches et le dos immobiles.
+    - Changez de sens après quelques cercles.
+breathing: hold
+cautions: [lowback]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: shoulders-sink-to-the-ears}
+  - {id: rushing-the-reps}
+easier: [front-plank-on-elbows]
+harder: []
+animation:
+  file: stir-the-pot
+  seconds: 2.8
+  angles:
+    shoulder: [45, 85]
+    elbow: [70, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

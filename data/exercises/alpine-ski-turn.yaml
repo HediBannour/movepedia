@@ -1,0 +1,62 @@
+id: mv-1394
+slug: alpine-ski-turn
+name: {en: Alpine Ski Turn, fr: Virage en ski alpin}
+aliases:
+  en: [Downhill Ski Turn, Parallel Ski Turn, Carving Turn]
+  fr: [Virage parallèle, Virage coupé]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, balance, coordination]
+practices: [sports]
+equipment: [sports_gear, poles]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Wear a helmet and choose a slope that suits your level.
+    - Bend your ankles and knees, shins against the front of the boots, hands in front of you.
+    - Tilt both skis onto their edges and put more weight on the outer ski.
+    - Keep your chest over the skis, rise a little between two turns and change sides.
+  fr:
+    - Portez un casque et choisissez une pente adaptée à votre niveau.
+    - Pliez chevilles et genoux, tibias contre l'avant des chaussures, mains devant vous.
+    - Inclinez les deux skis sur leurs carres et mettez plus de poids sur le ski extérieur.
+    - Gardez le buste au-dessus des skis, redressez-vous un peu entre deux virages et changez de côté.
+breathing: rhythm
+cautions: [helmet, knee]
+mistakes:
+  - {id: weight-on-the-heels, form: back}
+  - {id: standing-too-tall, form: tall}
+  - {id: whole-body-leans-into-the-turn, form: lean}
+easier: []
+harder: []
+animation:
+  file: alpine-ski-turn
+  seconds: 3
+  angles:
+    knee: [45, 95]
+    hip: [40, 75]
+    hip_side: [0, 15]
+    ankle: [30, 50]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

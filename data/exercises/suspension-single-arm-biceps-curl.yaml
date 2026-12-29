@@ -1,0 +1,57 @@
+id: mv-0564
+slug: suspension-single-arm-biceps-curl
+name: {en: Suspension Single-Arm Biceps Curl, fr: Flexion d'un bras aux sangles}
+aliases:
+  en: [Suspension Strap Single-Arm Curl, Suspension One-Arm Biceps Curl, Suspended Single-Arm Biceps Curl]
+  fr: []
+pattern: elbow_flexion
+position: standing
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold the handle with one hand, walk your feet forward and lean back with your arm straight.
+    - Keep your elbow high and still.
+    - Bend your elbow and bring your hand to your forehead.
+    - Return slowly. Change arms after your set.
+  fr:
+    - Tenez la poignée d'une main, avancez les pieds et penchez-vous en arrière, bras tendu.
+    - Gardez le coude haut et immobile.
+    - Pliez le coude et amenez la main vers le front.
+    - Revenez lentement. Changez de bras après la série.
+breathing: lift
+cautions: [strap]
+mistakes:
+  - {id: elbow-drops-below-the-shoulder, form: drop}
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-elbows, form: half}
+easier: []
+harder: []
+animation:
+  file: suspension-single-arm-biceps-curl
+  seconds: 3.2
+  angles:
+    shoulder: [35, 85]
+    elbow: [15, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

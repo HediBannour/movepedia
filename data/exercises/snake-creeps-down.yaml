@@ -1,0 +1,59 @@
+id: mv-1339
+slug: snake-creeps-down
+name: {en: Snake Creeps Down, fr: Le serpent descend}
+aliases:
+  en: [Xia Shi, Low Single Whip, Snake Creeps Through the Grass]
+  fr: [Xia shi, Le serpent qui rampe]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [mobility, strength, balance]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: adductors, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your feet wide apart and your arms open.
+    - Sit slowly over one leg while the other stays long, both feet flat.
+    - Slide your front hand down along the long leg, towards the foot.
+    - Come up by moving your weight forward. Go only as low as your knee allows. Change sides.
+  fr:
+    - Debout, pieds très écartés, bras ouverts.
+    - Asseyez-vous lentement sur une jambe pendant que l'autre reste longue, pieds à plat.
+    - Glissez la main avant le long de la jambe allongée, vers le pied.
+    - Remontez en avançant votre poids. Ne descendez que là où le genou le permet. Changez de côté.
+breathing: calm
+cautions: [knee, balance]
+mistakes:
+  - {id: heels-come-off-the-floor, form: heel}
+  - {id: back-rounds, form: back}
+  - {id: knee-caves-in, form: knees}
+easier: []
+harder: []
+animation:
+  file: snake-creeps-down
+  seconds: 6.6
+  angles:
+    knee: [5, 75]
+    hip: [5, 115]
+    hip_side: [40, 55]
+    ankle: [10, 40]
+    shoulder: [70, 95]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

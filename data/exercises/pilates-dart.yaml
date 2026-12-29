@@ -1,0 +1,55 @@
+id: mv-1614
+slug: pilates-dart
+name: {en: Pilates Dart, fr: "Pilates : la flèche"}
+aliases:
+  en: [Dart, Prone Dart, Pilates Arrow]
+  fr: [Dart]
+pattern: trunk_extension
+position: prone
+level: beginner
+goals: [strength, posture]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your stomach with your arms along your body, palms facing your thighs.
+    - Tighten your belly and draw your shoulders away from your ears.
+    - Lift your chest a little and reach your fingers towards your feet; your legs stay on the floor.
+    - Look at the floor, hold for one breath and lower yourself slowly.
+  fr:
+    - À plat ventre, bras le long du corps, paumes vers les cuisses.
+    - Serrez le ventre et éloignez les épaules des oreilles.
+    - Levez un peu la poitrine et étirez les doigts vers les pieds ; les jambes restent au sol.
+    - Regardez le sol, tenez le temps d'une respiration et redescendez lentement.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: head-is-thrown-back, form: neck}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: feet-lift-off-the-floor, form: legs}
+easier: []
+harder: [locust-pose]
+animation:
+  file: pilates-dart
+  seconds: 4
+  angles:
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

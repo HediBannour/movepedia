@@ -1,0 +1,60 @@
+id: mv-0010
+slug: belt-squat
+name: {en: Belt Squat, fr: Squat à la ceinture}
+aliases:
+  en: [Hip Belt Squat, Belt Squat Machine]
+  fr: []
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Clip the belt around your hips and stand on the platform, feet shoulder-width apart.
+    - Release the safety and bend your hips and knees together.
+    - Go down until your thighs are about level, then push the platform away to stand up.
+  fr:
+    - Attachez la ceinture autour des hanches et placez-vous sur la plateforme, pieds à largeur d'épaules.
+    - Libérez la sécurité et fléchissez hanches et genoux ensemble.
+    - Descendez jusqu'à ce que les cuisses soient à peu près horizontales, puis poussez pour vous relever.
+breathing: lower
+cautions: [squat, machine]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+easier: []
+harder: []
+animation:
+  file: belt-squat
+  seconds: 4
+  angles:
+    knee: [5, 120]
+    hip: [0, 95]
+    hip_side: [5, 20]
+    ankle: [5, 45]
+    shoulder: [30, 75]
+    elbow: [60, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1638
+slug: boxing-step-and-slide
+name: {en: Boxing Step and Slide, fr: Déplacements de boxe}
+aliases:
+  en: [Boxing Footwork, Step-Drag, Boxing Shuffle]
+  fr: [Pas glissés de boxe]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, coordination]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Start in your guard, weight on both feet.
+    - To go forward, step with the front foot, then let the back foot follow by the same distance.
+    - To go back, start with the back foot.
+    - Never cross your feet or bring them together. Keep your hands up.
+  fr:
+    - En garde, poids sur les deux pieds.
+    - Pour avancer, faites un pas du pied avant, puis laissez le pied arrière suivre de la même distance.
+    - Pour reculer, commencez par le pied arrière.
+    - Ne croisez jamais les pieds et ne les joignez pas. Gardez les mains hautes.
+breathing: sharp
+cautions: [comfort]
+mistakes:
+  - {id: feet-come-together, form: cross}
+  - {id: standing-too-tall, form: bounce}
+  - {id: hands-drop-from-the-face, form: guard}
+easier: []
+harder: []
+animation:
+  file: boxing-step-and-slide
+  seconds: 2.6
+  angles:
+    knee: [35, 55]
+    hip: [5, 20]
+    ankle: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

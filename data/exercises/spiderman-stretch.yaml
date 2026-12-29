@@ -1,0 +1,54 @@
+id: mv-0628
+slug: spiderman-stretch
+name: {en: Spiderman Stretch, fr: Étirement en grande fente au sol}
+aliases:
+  en: [Spider-Man Stretch, Spiderman Lunge, Lunge Hip Opener Stretch]
+  fr: [Spiderman]
+pattern: stretch
+position: plank
+level: intermediate
+goals: [mobility, warmup]
+practices: []
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: adductors, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en: [Start in a push-up position., Step one foot forward next to your hand., Let your hips sink., Step back and change sides.]
+  fr: [Partez en position de pompe., Avancez un pied à côté de la main., Laissez descendre les hanches., Revenez et changez de côté.]
+breathing: calm
+cautions: [wrist]
+mistakes:
+  - {id: chest-sinks-to-the-floor, form: slouch}
+  - {id: not-far-enough-torso, form: half}
+  - {id: going-in-too-fast, form: tempo}
+easier: []
+harder: []
+animation:
+  file: spiderman-stretch
+  seconds: 8.4
+  angles:
+    knee: [5, 150]
+    hip: [0, 155]
+    hip_side: [5, 60]
+    ankle: [-10, 45]
+    shoulder: [35, 75]
+    elbow: [5, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,61 @@
+id: mv-0121
+slug: band-romanian-deadlift
+name: {en: Band Romanian Deadlift, fr: Soulevé de terre roumain avec élastique}
+aliases:
+  en: [Band RDL, Banded RDL, Banded Romanian Deadlift, Resistance Band RDL]
+  fr: []
+pattern: hinge
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [band]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart and your knees slightly bent. Stand on the band and hold its ends.
+    - Push your hips back and let your hands slide down along your legs, back flat.
+    - Stop when you feel the back of your thighs stretch.
+    - Push your hips forward to stand up.
+  fr:
+    - Debout, pieds à largeur de hanches, genoux légèrement pliés. Placez-vous debout sur l'élastique et tenez ses extrémités.
+    - Reculez les hanches et laissez les mains glisser le long des jambes, dos plat.
+    - Arrêtez-vous quand l'arrière des cuisses s'étire.
+    - Poussez les hanches vers l'avant pour vous redresser.
+breathing: brace
+cautions: [back, band]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: []
+animation:
+  file: band-romanian-deadlift
+  seconds: 4
+  angles:
+    knee: [5, 45]
+    hip: [-5, 100]
+    shoulder: [15, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

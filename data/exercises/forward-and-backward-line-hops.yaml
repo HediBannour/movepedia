@@ -1,0 +1,57 @@
+id: mv-1552
+slug: forward-and-backward-line-hops
+name: {en: Forward and Backward Line Hops, fr: Petits sauts d'avant en arrière au-dessus d'une ligne}
+aliases:
+  en: [Front-to-Back Line Hops, Forward Line Jumps]
+  fr: [Sauts avant-arrière sur une ligne]
+pattern: jump
+position: standing
+level: beginner
+goals: [conditioning, coordination, warmup]
+practices: []
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: tibialis, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand behind a line on the floor, feet together.
+    - Hop over it forwards with both feet, just high enough.
+    - Hop back as soon as you land.
+    - Stay on the balls of your feet and keep your hips above the line.
+  fr:
+    - Debout derrière une ligne tracée au sol, pieds joints.
+    - Sautez par-dessus vers l'avant à deux pieds, juste assez haut.
+    - Revenez en arrière dès la réception.
+    - Restez sur l'avant des pieds et gardez les hanches au-dessus de la ligne.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: torso-leans-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: forward-and-backward-line-hops
+  seconds: 0.9
+  angles:
+    knee: [5, 40]
+    hip: [-5, 30]
+    ankle: [-25, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

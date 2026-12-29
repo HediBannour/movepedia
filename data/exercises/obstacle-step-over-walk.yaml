@@ -1,0 +1,60 @@
+id: mv-1655
+slug: obstacle-step-over-walk
+name: {en: Obstacle Step-Over Walk, fr: Marche avec obstacles}
+aliases:
+  en: [Obstacle Walk, Stepping Over Obstacles, Step-Over Walk]
+  fr: [Enjamber des obstacles]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, daily, coordination]
+practices: []
+equipment: [hurdles]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - "Line up a few low objects along a wall: small hurdles, boxes or rolled towels."
+    - Lift your knee high to step over the first one.
+    - Put your heel down on the other side, then bring the other leg over.
+    - Look ahead, take your time and use the wall if you need it.
+  fr:
+    - "Alignez quelques objets bas le long d'un mur : petites haies, boîtes ou serviettes roulées."
+    - Montez haut le genou pour enjamber le premier.
+    - Posez le talon de l'autre côté, puis passez l'autre jambe.
+    - Regardez devant vous, prenez votre temps et aidez-vous du mur si besoin.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: foot-does-not-clear-the-bar, form: trip}
+  - {id: leg-swings-round-the-side, form: swing}
+  - {id: torso-leans-back, form: back}
+easier: []
+harder: []
+animation:
+  file: obstacle-step-over-walk
+  seconds: 2
+  angles:
+    knee: [5, 95]
+    hip: [-10, 80]
+    ankle: [5, 25]
+    elbow: [10, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-1319
+slug: adductor-rock-back
+name: {en: Adductor Rock-Back, fr: "Bascule des hanches, une jambe tendue de côté"}
+aliases:
+  en: [Quadruped Adductor Rock, Kneeling Adductor Rock Back]
+  fr: [Mobilité des adducteurs à quatre pattes]
+pattern: mobility
+position: quadruped
+level: beginner
+goals: [mobility, warmup]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Start on all fours and stretch one leg straight out to the side, foot on the floor.
+    - Keep your back flat and push your hips back towards your heel.
+    - Stop when your inner thigh stretches, then come forward again.
+    - Move slowly and change sides.
+  fr:
+    - À quatre pattes, tendez une jambe sur le côté, pied au sol.
+    - Gardez le dos plat et reculez les hanches vers le talon.
+    - Arrêtez-vous quand l'intérieur de la cuisse s'étire, puis revenez vers l'avant.
+    - Bougez lentement et changez de côté.
+breathing: rhythm
+cautions: [knee]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: not-far-enough-hips, form: half}
+easier: []
+harder: []
+animation:
+  file: adductor-rock-back
+  seconds: 3.8
+  angles:
+    knee: [85, 135]
+    hip: [80, 125]
+    shoulder: [70, 90]
+    elbow: [5, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

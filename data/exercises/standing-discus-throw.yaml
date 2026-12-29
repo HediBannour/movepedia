@@ -1,0 +1,63 @@
+id: mv-1407
+slug: standing-discus-throw
+name: {en: Standing Discus Throw, fr: Lancer du disque sans élan}
+aliases:
+  en: [Discus Throw, Discus Power Throw]
+  fr: [Lancer du disque]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: side_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand side-on with your feet wide, the discus flat under your hand, your fingertips over its edge.
+    - Swing it back at shoulder height, turn your chest with it and bend the back knee.
+    - Push with the back leg and turn your hips, then your chest, to the front.
+    - Let your long arm follow and let go at shoulder height; the discus leaves from your first finger.
+  fr:
+    - De profil, pieds écartés, disque à plat sous la main, bout des doigts sur le bord.
+    - Amenez-le vers l'arrière à hauteur d'épaule, tournez le buste avec lui et pliez le genou arrière.
+    - Poussez avec la jambe arrière et tournez les hanches, puis le buste, vers l'avant.
+    - Laissez suivre le bras allongé et lâchez à hauteur d'épaule ; le disque quitte la main par l'index.
+breathing: sharp
+cautions: [gesture, space]
+mistakes:
+  - {id: only-the-arm-works, form: arm}
+  - {id: legs-stay-too-straight, form: stiff}
+  - {id: arm-drops-below-the-shoulder, form: drop}
+easier: []
+harder: []
+animation:
+  file: standing-discus-throw
+  seconds: 3.6
+  angles:
+    knee: [5, 80]
+    hip: [-70, 45]
+    hip_side: [0, 65]
+    ankle: [-30, 20]
+    shoulder: [60, 115]
+    elbow: [55, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

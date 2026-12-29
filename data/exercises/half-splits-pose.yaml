@@ -1,0 +1,59 @@
+id: mv-1245
+slug: half-splits-pose
+name: {en: Half Splits, fr: Demi-grand écart}
+aliases:
+  en: [Ardha Hanumanasana, Runner's Stretch]
+  fr: [Ardha Hanumanasana]
+pattern: stretch
+position: kneeling
+level: beginner
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Start in a low lunge with the back knee down.
+    - Move your hips back above that knee.
+    - Straighten the front leg, toes up.
+    - Lean forward with a long back and keep your hands on the floor or on blocks. Change legs.
+  fr:
+    - Départ en fente basse, genou arrière au sol.
+    - Reculez les hanches au-dessus de ce genou.
+    - Tendez la jambe avant, orteils relevés.
+    - Penchez-vous, dos long, mains au sol ou sur des briques. Changez de jambe.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: stretched-leg-stays-bent, form: knees}
+  - {id: hips-roll-open}
+  - {id: bouncing}
+easier: [standing-hamstring-stretch]
+harder: [front-split]
+animation:
+  file: half-splits-pose
+  seconds: 6.4
+  angles:
+    knee: [30, 100]
+    hip: [-5, 70]
+    ankle: [-5, 20]
+    shoulder: [40, 60]
+    elbow: [10, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

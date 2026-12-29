@@ -1,0 +1,127 @@
+# Deadlifts, bridges, back extensions and carries that differ from a page by the bar, the grip or the support.
+@barbell-deadlift-with-bands|barbell-deadlift|goals=strength,power eq=barbell,band ca=heavy,back,band|Soulevé de terre à la barre avec élastiques|Banded Deadlift, Deadlift Against Bands|Deadlift avec élastiques
+1+Bands run from the floor over both ends of the bar and pull harder as you rise.
+1+Des élastiques relient le sol aux deux bouts de la barre et tirent plus fort en montant.
+@deadlift-with-chains|barbell-deadlift|goals=strength,power|Soulevé de terre avec chaînes|Chain Deadlift, Barbell Deadlift with Chains|Deadlift avec chaînes
+1+Chains hang over both ends of the bar: they leave the floor as you rise, so the weight grows on the way up.
+1+Des chaînes pendent aux deux bouts de la barre : elles quittent le sol en montant et la charge augmente vers le haut.
+@reverse-band-deadlift|barbell-deadlift|goals=strength eq=barbell,rack,band ca=heavy,back,band|Soulevé de terre allégé par des élastiques|Lightened Deadlift, Band-Assisted Deadlift|Deadlift élastiques inversés
+1+Bands hung from the top of a rack hold part of the weight, mostly near the floor.
+1+Des élastiques fixés en haut d'un rack portent une partie de la charge, surtout près du sol.
+@axle-deadlift|barbell-deadlift|goals=strength eq=strongman strongman >|Soulevé de terre à la barre épaisse|Axle Bar Deadlift, Thick-Bar Deadlift, Fat-Bar Deadlift|Deadlift axle
+2+The bar is thick: squeeze it hard, both palms facing you.
+2+La barre est épaisse : serrez-la fort, les deux paumes vers vous.
+@block-pull|barbell-deadlift|goals=strength,muscle eq=barbell,box|Soulevé de terre sur blocs|Elevated Deadlift, Deadlift from Blocks|Tirage sur blocs
+1=Set the plates on two firm blocks, so that the bar starts a little below your knees. Stand with the middle of your feet under the bar. | 4=Stand tall, then lower the bar back onto the blocks under control.
+1=Posez les disques sur deux blocs stables : la barre part un peu sous les genoux. Placez le milieu des pieds sous la barre. | 4=Tenez-vous droit, puis reposez la barre sur les blocs en contrôlant.
+@smith-machine-deadlift|barbell-deadlift|L=b goals=strength,muscle eq=smith_machine ca=back,machine <|Soulevé de terre à la barre guidée|Smith Deadlift, Smith Machine Conventional Deadlift|Deadlift à la Smith machine
+1+The bar only goes straight up and down, so set your feet with care before you pull. | 4=Stand tall, lower the bar the same way and turn it to lock it.
+1+La barre ne se déplace qu'à la verticale : placez bien vos pieds avant de tirer. | 4=Tenez-vous droit, redescendez la barre de la même façon et tournez-la pour la verrouiller.
+@kettlebell-deadlift|kettlebell-sumo-deadlift|goals=strength,muscle,daily ca=back +common|Soulevé de terre avec kettlebell|KB Deadlift, Single Kettlebell Deadlift|Deadlift kettlebell
+1=Stand with your feet hip-width apart, the kettlebell on the floor between your feet. | 2=Push your hips back, bend your knees and grip the handle with both hands, back flat. | 3=Tighten your trunk and push the floor away, arms straight. | 4=Stand tall, then push your hips back to lower the weight under control.
+1=Debout, pieds à largeur de hanches, le kettlebell au sol entre les pieds. | 2=Reculez les hanches, pliez les genoux et saisissez la poignée à deux mains, dos plat. | 3=Serrez le ventre et repoussez le sol, bras tendus. | 4=Tenez-vous droit, puis reculez les hanches pour redescendre la charge en contrôlant.
+@double-kettlebell-deadlift|kettlebell-deadlift|L=i >|Soulevé de terre avec deux kettlebells|Double KB Deadlift, Two-Kettlebell Deadlift|
+1=Stand with your feet hip-width apart, a kettlebell on the floor beside each foot. | 2=Push your hips back, bend your knees and grip one handle in each hand, back flat.
+1=Debout, pieds à largeur de hanches, un kettlebell au sol à côté de chaque pied. | 2=Reculez les hanches, pliez les genoux et saisissez une poignée dans chaque main, dos plat.
+@dumbbell-sumo-deadlift|kettlebell-sumo-deadlift|eq=dumbbell|Soulevé de terre sumo avec haltère|DB Sumo Deadlift, Wide-Stance Dumbbell Deadlift|
+1=Stand with your feet wide apart, toes turned out, holding one dumbbell between your legs with both hands. | 2=Bend your hips and knees and lower the weight between your feet, back flat. | 4=Stand tall, buttocks tight, then go down again under control.
+1=Debout, pieds très écartés, pointes ouvertes, un haltère tenu à deux mains entre les jambes. | 2=Fléchissez hanches et genoux et descendez la charge entre les pieds, dos plat. | 4=Tenez-vous droit, fessiers serrés, puis redescendez en contrôlant.
+@paused-romanian-deadlift|barbell-romanian-deadlift|>|Soulevé de terre roumain avec pause|Paused RDL, Barbell Paused Romanian Deadlift|RDL avec pause
+3=Stop when you feel the back of your thighs stretch and stay there for two seconds, back flat.
+3=Arrêtez-vous quand l'arrière des cuisses s'étire et restez-y deux secondes, dos plat.
+@snatch-grip-romanian-deadlift|barbell-romanian-deadlift|>|Soulevé de terre roumain, prise large|Snatch-Grip RDL, Wide-Grip Romanian Deadlift|RDL prise d'arraché
+1>Hold the barbell with a very wide grip, palms facing you, shoulder blades drawn back.
+1>Tenez la barre en prise très large, paumes vers vous, omoplates serrées.
+@barbell-b-stance-romanian-deadlift|kickstand-dumbbell-romanian-deadlift|eq=barbell|Soulevé de terre roumain à la barre, appui décalé|Barbell Kickstand Romanian Deadlift, Barbell B-Stance RDL, Staggered-Stance Barbell RDL|
+1=Stand with your weight on one leg and the toes of the other foot resting just behind you, like a kickstand. Hold the barbell in front of your thighs, palms facing you.
+1=Debout, le poids sur une jambe, la pointe de l'autre pied posée juste derrière, comme une béquille. Tenez la barre devant les cuisses, paumes vers vous.
+@smith-machine-romanian-deadlift|barbell-romanian-deadlift|L=b eq=smith_machine ca=back,machine <|Soulevé de terre roumain à la barre guidée|Smith Machine RDL, Smith RDL|RDL à la Smith machine
+2=Push your hips back and lower the bar straight down along your legs, back flat.
+2=Reculez les hanches et descendez la barre à la verticale, le long des jambes, dos plat.
+@trap-bar-romanian-deadlift|barbell-romanian-deadlift|eq=trap_bar|Soulevé de terre roumain à la barre hexagonale|Trap Bar RDL, Hex Bar Romanian Deadlift|
+1=Stand tall inside the bar and hold it by its handles, palms facing in, feet hip-width apart and knees slightly bent. | 2=Push your hips back and lower the bar straight down, back flat.
+1=Tenez-vous droit au centre de la barre et saisissez les poignées, paumes vers l'intérieur, pieds à largeur de hanches, genoux légèrement pliés. | 2=Reculez les hanches et descendez la barre à la verticale, dos plat.
+@dumbbell-romanian-deadlift|barbell-romanian-deadlift|L=b eq=dumbbell +common <|Soulevé de terre roumain avec haltères|Dumbbell RDL, DB Romanian Deadlift, DB RDL|RDL avec haltères
+1>Hold a dumbbell in each hand in front of your thighs, palms facing you.
+1>Tenez un haltère dans chaque main devant les cuisses, paumes vers vous.
+@barbell-single-leg-romanian-deadlift|single-leg-dumbbell-romanian-deadlift|eq=barbell >|Soulevé de terre sur une jambe à la barre|Single-Leg Barbell RDL, One-Leg Barbell Romanian Deadlift|
+1>Hold the barbell in front of your thighs, palms facing you.
+1>Tenez la barre devant les cuisses, paumes vers vous.
+@kettlebell-single-leg-romanian-deadlift|single-leg-dumbbell-romanian-deadlift|L=i eq=kettlebell|Soulevé de terre sur une jambe avec kettlebell|Single-Leg Kettlebell RDL, KB Single-Leg Romanian Deadlift, One-Leg Kettlebell Deadlift|
+1>Hold a kettlebell in the hand on the side of the free leg.
+1>Tenez un kettlebell dans la main du côté de la jambe libre.
+@cable-single-leg-romanian-deadlift|single-leg-dumbbell-romanian-deadlift|L=i eq=cable|Soulevé de terre sur une jambe à la poulie|Single-Leg Cable RDL, One-Leg Cable Deadlift|
+1=Face a low pulley and stand on one leg with the knee slightly bent. Hold the handle in the hand on the side of the free leg.
+1=Face à une poulie basse, debout sur une jambe, genou légèrement plié. Tenez la poignée dans la main du côté de la jambe libre.
+@zercher-good-morning|good-mornings|L=a goals=strength eq=barbell ca=back,elbow|Flexion du buste, barre dans les coudes|Barbell Zercher Good Morning|Good morning Zercher
+1>$ZER
+1>$ZER
+@wide-stance-good-morning|good-mornings|goals=strength,muscle|Flexion du buste, pieds écartés|Sumo Good Morning, Wide-Stance Barbell Good Morning|Good morning sumo
+1=Stand with your feet wide apart, toes turned out a little, knees slightly bent. $BACK
+1=Debout, pieds très écartés, pointes un peu ouvertes, genoux légèrement pliés. $BACK
+@bodyweight-good-morning|good-mornings|L=b goals=mobility,warmup,posture eq=none <|Flexion du buste sans charge|Unloaded Good Morning, Hands-Behind-Head Good Morning, Bodyweight Good Mornings|Good morning sans charge
+1>Put your fingertips behind your head, elbows open.
+1>Placez le bout des doigts derrière la tête, coudes ouverts.
+@double-kettlebell-swing|kettlebell-swing|L=a goals=power,strength,conditioning >|Balancé avec deux kettlebells|Double KB Swing, Two-Kettlebell Swing|Swing à deux kettlebells
+1=Stand with your feet wide enough for two kettlebells to pass, the bells side by side in front of you. | 2=Push your hips back and swing both bells back between your legs, back flat. | 3=Snap your hips forward; the bells float up to chest height together, on their own. | 4=Let them fall back and go straight into the next swing.
+1=Debout, pieds assez écartés pour laisser passer deux kettlebells, posés côte à côte devant vous. | 2=Reculez les hanches et envoyez les deux kettlebells entre les jambes, dos plat. | 3=Projetez les hanches vers l'avant ; les kettlebells montent ensemble, d'eux-mêmes, à hauteur de poitrine. | 4=Laissez-les redescendre et enchaînez.
+@dumbbell-glute-bridge|glute-bridge|eq=dumbbell,mat >|Pont fessier avec haltère|DB Glute Bridge, Weighted Glute Bridge|
+1+Hold a dumbbell across the fold of your hips with both hands.
+1+Tenez un haltère à deux mains dans le pli des hanches.
+@kettlebell-glute-bridge|glute-bridge|eq=kettlebell,mat >|Pont fessier avec kettlebell|KB Glute Bridge|
+1+Hold a kettlebell on the fold of your hips with both hands.
+1+Tenez un kettlebell à deux mains dans le pli des hanches.
+@glute-bridge-hold|glute-bridge|goals=strength,endurance br=hold ca=comfort,hold +time|Pont fessier tenu|Isometric Glute Bridge, Static Glute Bridge|Pont fessier isométrique
+4=Hold still, buttocks tight, and keep breathing. Then lower slowly.
+4=Tenez sans bouger, fessiers serrés, en respirant. Puis redescendez lentement.
+@glute-bridge-with-ball-squeeze|glute-bridge|eq=ball,mat|Pont fessier avec ballon entre les genoux|Ball-Squeeze Glute Bridge, Glute Bridge with Adductor Squeeze|
+1+Hold a small ball between your knees. | 3+Keep squeezing the ball all the way up and down.
+1+Tenez un petit ballon entre les genoux. | 3+Serrez le ballon pendant toute la montée et la descente.
+@glute-bridge-with-band-abduction|glute-bridge|eq=band,mat ca=comfort,band >|Pont fessier, genoux écartés contre un élastique|Banded Glute Bridge Abduction, Glute Bridge Abduction|
+1+Place a small band around your thighs, just above the knees. | +3=At the top, press your knees apart against the band, then bring them back slowly.
+1+Placez un petit élastique autour des cuisses, juste au-dessus des genoux. | +3=En haut, écartez les genoux contre l'élastique, puis ramenez-les lentement.
+@feet-elevated-glute-bridge|glute-bridge|eq=box,mat >|Pont fessier, pieds surélevés|Elevated Glute Bridge, Glute Bridge with Feet on a Box|
+1=Lie on your back with your heels on a low box, knees bent and arms on the floor. | 3=Push through your heels and lift your hips as high as you can without arching your lower back.
+1=Allongez-vous sur le dos, talons sur une caisse basse, genoux pliés, bras au sol. | 3=Poussez dans les talons et montez les hanches aussi haut que possible sans cambrer le bas du dos.
+@glute-bridge-march|glute-bridge|L=i goals=strength,balance >|Pont fessier avec marche|Marching Glute Bridge, Bridge March|
++3=Stay up and lift one foot, then the other, without letting your hips drop or turn.
++3=Restez en haut et levez un pied, puis l'autre, sans laisser le bassin descendre ni tourner.
+@stability-ball-glute-bridge|glute-bridge|L=i goals=strength,balance eq=ball,mat >|Pont fessier, jambes sur ballon|Swiss Ball Glute Bridge, Physio Ball Bridge, Stability Ball Bridge|
+1=Lie on your back with your heels and calves on a stability ball, legs almost straight, arms on the floor. | 3=Press your legs into the ball and lift your hips until your body is straight from feet to shoulders.
+1=Allongez-vous sur le dos, talons et mollets sur un ballon, jambes presque tendues, bras au sol. | 3=Appuyez les jambes sur le ballon et montez les hanches jusqu'à aligner pieds, hanches et épaules.
+@bodyweight-hip-thrust|barbell-hip-thrust|L=b eq=bench +common <|Poussée de hanches sans charge|Unweighted Hip Thrust, Bench Hip Thrust|Hip thrust sans charge
+1>Spread your arms along the bench.
+1>Étendez les bras sur le banc.
+@dumbbell-hip-thrust|barbell-hip-thrust|L=b eq=dumbbell,bench <|Poussée de hanches avec haltère|DB Hip Thrust, Weighted Hip Thrust|Hip thrust avec haltère
+1>Hold a dumbbell across the fold of your hips with both hands.
+1>Tenez un haltère à deux mains dans le pli des hanches.
+@hip-thrust-with-band-abduction|barbell-hip-thrust|eq=barbell,bench,band ca=comfort,band >|Poussée de hanches, genoux écartés contre un élastique|Banded Hip Thrust Abduction, Barbell Hip Thrust with Abduction|
+1+A small band goes around your thighs, just above the knees. | 4=At the top, press your knees apart against the band, bring them back and lower slowly.
+1+Un petit élastique entoure les cuisses, juste au-dessus des genoux. | 4=En haut, écartez les genoux contre l'élastique, ramenez-les et redescendez lentement.
+@hip-thrust-hold|barbell-hip-thrust|goals=strength,endurance br=hold ca=comfort,hold +time|Poussée de hanches tenue|Isometric Hip Thrust, Barbell Hip Thrust Hold|Hip thrust isométrique
+4=Hold still, chin tucked and buttocks tight, and keep breathing. Then lower slowly.
+4=Tenez sans bouger, menton rentré et fessiers serrés, en respirant. Puis redescendez lentement.
+@band-hip-thrust|barbell-hip-thrust|L=b eq=band,bench ca=band,comfort|Poussée de hanches avec élastique|Banded Hip Thrust, Resistance Band Hip Thrust|Hip thrust avec élastique
+1>Lay a strong band across the fold of your hips, fixed near the floor on both sides.
+1>Passez un élastique solide dans le pli des hanches, fixé près du sol des deux côtés.
+@roman-chair-hold|back-extension|goals=strength,endurance,posture br=hold ca=back,hold +time|Extension du dos tenue|Back Extension Hold, Isometric Back Extension, Horizontal Back Hold|Test de Sorensen
+2=Rest your fingertips at your temples and tighten your buttocks. | 4=Hold still and keep breathing. Come down before your back gets tired.
+2=Placez le bout des doigts aux tempes et serrez les fessiers. | 4=Tenez sans bouger, en respirant. Redescendez avant que le dos ne fatigue.
+@barbell-back-extension|machine-45-degree-back-extension|L=a eq=barbell,hyper_bench >|Extension du dos à 45 degrés à la barre|Barbell Hyperextension, Weighted Barbell Back Extension|
+1+Rest a light barbell on your upper back, hands just outside your shoulders.
+1+Posez une barre légère sur le haut du dos, mains juste à l'extérieur des épaules.
+@reverse-hyperextension-on-a-bench|reverse-hyperextension|L=b eq=bench <|Extension inversée des hanches sur banc plat|Flat-Bench Reverse Hyperextension, Bench Reverse Hyper|
+1=Lie face down along a flat bench with your hips at the edge, and hold on to its sides. | 2=Start with your feet just above the floor, then lift both legs together with your buttocks.
+1=Allongez-vous sur le ventre sur un banc plat, hanches au bord, et tenez les côtés du banc. | 2=Partez les pieds juste au-dessus du sol, puis levez les deux jambes ensemble avec les fessiers.
+@goblet-carry|front-rack-carry|L=b <|Marche, charge contre la poitrine|Goblet Walk, Kettlebell Goblet Carry|
+1=Hold a kettlebell by its sides against your chest, elbows close to your ribs.
+1=Tenez un kettlebell par les côtés contre la poitrine, coudes près des côtes.
+@single-arm-overhead-carry|overhead-carry|goals=strength,posture,balance eq=kettlebell +uni >|Marche, un bras au-dessus de la tête|Single-Arm Waiter Carry, One-Arm Overhead Carry, Kettlebell Waiter Walk|
+1=Press one kettlebell overhead and lock your arm. | 2=Bring your ribs down and do not lean towards the free arm. | 4=Lower the weight to your shoulder before you put it down, then change hands.
+1=Montez un kettlebell au-dessus de la tête, bras verrouillé. | 2=Baissez les côtes et ne penchez pas du côté du bras libre. | 4=Ramenez la charge à l'épaule avant de la poser, puis changez de main.
+@single-arm-front-rack-carry|front-rack-carry|goals=strength,posture,balance +uni >|Marche, une charge à l'épaule|Single-Arm Rack Carry, One-Arm Kettlebell Rack Walk|
+1=Bring one kettlebell to your shoulder, elbow close to your ribs. | 2=Stand tall: do not lean towards the free side. | 4=Put the weight down and change sides.
+1=Amenez un kettlebell à l'épaule, coude près des côtes. | 2=Tenez-vous droit : ne penchez pas du côté libre. | 4=Reposez la charge et changez de côté.
+@cross-body-carry|overhead-carry|L=a goals=strength,posture,balance ca=overhead,balance +uni >|Marche, une charge en haut et une en bas|Overhead and Suitcase Carry, Waiter and Farmer Carry, Contralateral Carry|
+1=Press one dumbbell overhead and hold another at your side. | 2=Bring your ribs down and keep your shoulders and hips level. | 4=Lower the upper weight to your shoulder first, put both down and change sides.
+1=Montez un haltère au-dessus de la tête et tenez-en un autre le long du corps. | 2=Baissez les côtes et gardez épaules et bassin horizontaux. | 4=Ramenez d'abord la charge haute à l'épaule, reposez les deux et changez de côté.

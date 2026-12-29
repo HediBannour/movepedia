@@ -1,0 +1,55 @@
+id: mv-0713
+slug: extended-puppy-pose
+name: {en: Extended Puppy Pose, fr: Posture du chiot étiré}
+aliases:
+  en: [Uttana Shishosana, Melting Heart Pose]
+  fr: [Uttana Shishosana]
+pattern: stretch
+position: quadruped
+level: beginner
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Start on your hands and knees.
+    - Walk your hands forward while your hips stay above your knees.
+    - Let your chest sink towards the floor.
+    - Keep your arms long and breathe.
+  fr:
+    - Partez à quatre pattes.
+    - Avancez les mains, hanches toujours au-dessus des genoux.
+    - Laissez descendre la poitrine vers le sol.
+    - Gardez les bras longs et respirez.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: hips-leave-the-knees, form: half}
+easier: [childs-pose]
+harder: [downward-facing-dog]
+animation:
+  file: extended-puppy-pose
+  seconds: 6.4
+  angles:
+    hip: [100, 120]
+    shoulder: [130, 165]
+    elbow: [5, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

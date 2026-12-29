@@ -1,0 +1,60 @@
+id: mv-1321
+slug: reverse-punch
+name: {en: Reverse Punch, fr: Coup de poing du bras arrière (karaté)}
+aliases:
+  en: [Gyaku-Zuki, Karate Reverse Punch]
+  fr: [Gyaku-zuki]
+pattern: rotation
+position: standing
+level: beginner
+goals: [power, coordination]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: obliques, role: primary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Take a long stance, front knee bent and back leg straight.
+    - Stretch the front arm forward and keep the other fist at your hip, palm up.
+    - Turn your hips and send the back fist forward while the front hand returns to your hip.
+    - Turn the palm down at the end and keep your shoulders low.
+  fr:
+    - Prenez une position longue, genou avant plié et jambe arrière tendue.
+    - Tendez le bras avant et gardez l'autre poing à la hanche, paume vers le haut.
+    - Tournez le bassin et envoyez le poing arrière pendant que la main avant revient à la hanche.
+    - Tournez la paume vers le bas à la fin, épaules basses.
+breathing: sharp
+cautions: [strike]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: body-falls-forward, form: lean}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: reverse-punch
+  seconds: 2.8
+  angles:
+    hip: [-45, -25]
+    hip_side: [0, 35]
+    shoulder: [30, 75]
+    elbow: [20, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1848
+slug: decline-diamond-push-up
+name: {en: Decline Diamond Push-Up, fr: Pompe diamant pieds surélevés}
+aliases:
+  en: [Feet-Elevated Diamond Push-Up, Decline Close-Grip Push-Up]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: advanced
+goals: [strength, muscle, endurance]
+practices: []
+equipment: [bench]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands together on the floor under your chest, thumbs and index fingers touching, and your feet on a bench.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor. Keep your elbows close to your sides.
+    - Push the floor away until your arms are straight.
+  fr:
+    - Posez les mains l'une contre l'autre au sol sous la poitrine, pouces et index en contact, et les pieds sur un banc.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol. Gardez les coudes près du corps.
+    - Repoussez le sol jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [decline-push-up]
+harder: []
+animation:
+  file: decline-diamond-push-up
+  seconds: 3
+  angles:
+    ankle: [35, 50]
+    shoulder: [75, 95]
+    elbow: [5, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

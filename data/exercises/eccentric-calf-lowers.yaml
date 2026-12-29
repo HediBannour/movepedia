@@ -1,0 +1,56 @@
+id: mv-0178
+slug: eccentric-calf-lowers
+name: {en: Eccentric Calf Lowers, fr: Descente lente des talons}
+aliases:
+  en: [Eccentric Calf Raise, Negative Calf Raise, Slow Eccentric Calf Raise]
+  fr: [Mollets excentrique]
+pattern: ankle
+position: standing
+level: beginner
+goals: [strength]
+practices: []
+equipment: [step]
+muscles:
+  - {id: calves, role: primary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with the balls of both feet on a step and hold on to a support.
+    - Rise with both legs.
+    - Take one foot away and lower the other heel very slowly below the step.
+    - Put both feet back and rise again. Change legs after your set.
+  fr:
+    - Debout, avant des deux pieds sur une marche, en vous tenant à un appui.
+    - Montez avec les deux jambes.
+    - Retirez un pied et descendez l'autre talon très lentement sous la marche.
+    - Reposez les deux pieds et remontez. Changez de jambe après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: heels-sink-only-half-of-the-way, form: half}
+  - {id: body-rocks-forward, form: soft}
+  - {id: lowering-too-fast, form: tempo}
+easier: [seated-calf-raise]
+harder: [single-leg-standing-calf-raise]
+animation:
+  file: eccentric-calf-lowers
+  seconds: 4.8
+  angles:
+    ankle: [-30, 30]
+    shoulder: [10, 30]
+    elbow: [35, 90]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

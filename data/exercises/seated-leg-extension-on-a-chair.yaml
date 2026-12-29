@@ -1,0 +1,53 @@
+id: mv-0775
+slug: seated-leg-extension-on-a-chair
+name: {en: Seated Leg Extension on a Chair, fr: Extension de la jambe sur une chaise}
+aliases:
+  en: [Chair Leg Extension, Seated Knee Extension, Long Arc Quad]
+  fr: [Extension du genou assis]
+pattern: knee_extension
+position: seated
+level: beginner
+goals: [strength, daily]
+practices: [office]
+equipment: [chair]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your thighs on the seat.
+    - Straighten one knee until the leg is level.
+    - Tighten your thigh for a moment.
+    - Lower slowly and change legs.
+  fr:
+    - Asseyez-vous bien droit, cuisses posées sur l'assise.
+    - Tendez un genou jusqu'à avoir la jambe à l'horizontale.
+    - Serrez la cuisse un instant.
+    - Redescendez lentement et changez de jambe.
+breathing: lift
+cautions: [knee]
+mistakes:
+  - {id: torso-leans-back, form: lean}
+  - {id: knees-do-not-straighten, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [sit-to-stand, band-leg-extension, cable-single-leg-extension]
+animation:
+  file: seated-leg-extension-on-a-chair
+  seconds: 3.4
+  angles:
+    knee: [5, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

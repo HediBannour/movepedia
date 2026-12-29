@@ -1,0 +1,63 @@
+id: mv-0974
+slug: deck-squat
+name: {en: Deck Squat, fr: Squat avec roulade arrière}
+aliases:
+  en: [Squat to Backward Roll, Rolling Squat]
+  fr: [Deck squat]
+pattern: squat
+position: standing
+level: advanced
+goals: [coordination, power]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand on a mat, arms in front of you.
+    - Squat down, sit on the floor and roll back onto your upper back.
+    - Roll forward and bring your heels close to your hips.
+    - Use the momentum to stand up without your hands.
+  fr:
+    - Debout sur un tapis, bras devant vous.
+    - Descendez, asseyez-vous et roulez en arrière jusqu'au haut du dos.
+    - Revenez en avant en ramenant les talons près des fesses.
+    - Profitez de l'élan pour vous relever sans les mains.
+breathing: rhythm
+cautions: [knee, comfort]
+mistakes:
+  - {id: dropping-onto-the-floor, form: drop}
+  - {id: knees-cave-in, form: knees}
+  - {id: speed-without-control, form: tempo}
+  - {id: head-falls-back}
+  - {id: heels-come-off-the-floor}
+easier: []
+harder: []
+animation:
+  file: deck-squat
+  seconds: 5.6
+  angles:
+    knee: [20, 140]
+    hip: [10, 145]
+    ankle: [-15, 25]
+    shoulder: [25, 90]
+    elbow: [5, 40]
+    spine: [0, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

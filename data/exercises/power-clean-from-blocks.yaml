@@ -1,0 +1,63 @@
+id: mv-1510
+slug: power-clean-from-blocks
+name: {en: Power Clean from Blocks, fr: Épaulé puissance depuis des plots}
+aliases:
+  en: [Block Power Clean]
+  fr: [Épaulé puissance sur plots]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell, box]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place the bar on blocks near knee height. Take hold just outside your legs, back flat, shoulders over the bar.
+    - Stand up fast by straightening your hips, knees and ankles.
+    - Pull yourself under the bar and turn your elbows forward.
+    - Catch it on the front of your shoulders with soft knees, then stand tall.
+  fr:
+    - Posez la barre sur des plots à hauteur de genoux. Saisissez-la juste à l'extérieur des jambes, dos plat, épaules au-dessus de la barre.
+    - Redressez-vous vite en tendant hanches, genoux et chevilles.
+    - Glissez sous la barre et passez les coudes vers l'avant.
+    - Réceptionnez-la sur l'avant des épaules, genoux souples, puis redressez-vous.
+breathing: brace
+cautions: [heavy, technique]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: []
+harder: []
+animation:
+  file: power-clean-from-blocks
+  seconds: 4.8
+  angles:
+    knee: [5, 65]
+    hip: [-5, 100]
+    ankle: [-15, 30]
+    shoulder: [30, 95]
+    elbow: [15, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

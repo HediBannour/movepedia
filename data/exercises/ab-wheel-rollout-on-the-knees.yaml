@@ -1,0 +1,58 @@
+id: mv-0834
+slug: ab-wheel-rollout-on-the-knees
+name: {en: Ab Wheel Rollout on the Knees, fr: Roue abdominale à genoux}
+aliases:
+  en: [Ab Rollout, Kneeling Ab Wheel, Ab Roller]
+  fr: [Ab wheel, Rouleau abdominal]
+pattern: trunk_stability
+position: kneeling
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [ab_wheel, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: lats, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel and hold the wheel under your shoulders with straight arms.
+    - Tighten your belly and buttocks.
+    - Roll forward and let your hips follow, without arching your back.
+    - Stop before your back gives way, then pull the wheel back.
+  fr:
+    - À genoux, tenez la roue sous les épaules, bras tendus.
+    - Serrez le ventre et les fessiers.
+    - Roulez vers l'avant en laissant suivre les hanches, sans creuser le dos.
+    - Arrêtez-vous avant que le dos ne cède, puis ramenez la roue.
+breathing: lift
+cautions: [lowback]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: hips-stay-behind, form: hips}
+  - {id: rushing-the-reps, form: tempo}
+easier: [suspension-kneeling-rollout, front-plank-on-elbows, stability-ball-rollout]
+harder: [standing-ab-wheel-rollout, barbell-rollout]
+animation:
+  file: ab-wheel-rollout-on-the-knees
+  seconds: 3.8
+  angles:
+    knee: [35, 80]
+    hip: [30, 55]
+    shoulder: [65, 145]
+    elbow: [15, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

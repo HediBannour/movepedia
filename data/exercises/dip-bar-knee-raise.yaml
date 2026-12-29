@@ -1,0 +1,57 @@
+id: mv-0503
+slug: dip-bar-knee-raise
+name: {en: Dip Bar Knee Raise, fr: Levée de genoux aux barres parallèles}
+aliases:
+  en: [Parallel Bar Knee Raise, Parallel Dip Bar Knee Raise]
+  fr: []
+pattern: trunk_flexion
+position: support
+level: beginner
+goals: [strength]
+practices: []
+equipment: [dip_bars]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Support yourself on the bars with straight arms, shoulders down.
+    - Do not swing.
+    - Lift your knees and curl your pelvis up.
+    - Lower your legs slowly.
+  fr:
+    - Tenez-vous en appui sur les barres, bras tendus, épaules basses.
+    - Ne vous balancez pas.
+    - Montez les genoux et enroulez le bassin.
+    - Redescendez lentement les jambes.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: legs-lift-only-a-little, form: half}
+  - {id: body-swings, form: swing}
+easier: []
+harder: [l-sit-hold-parallel-bars]
+animation:
+  file: dip-bar-knee-raise
+  seconds: 3
+  angles:
+    knee: [10, 110]
+    hip: [0, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

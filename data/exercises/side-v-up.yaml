@@ -1,0 +1,56 @@
+id: mv-2011
+slug: side-v-up
+name: {en: Side V-Up, fr: Fermeture en V sur le côté}
+aliases:
+  en: [Side V-Ups, Side Jackknife, Oblique V-Up]
+  fr: [V-up latéral]
+pattern: lateral_trunk
+position: side
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side with your legs straight and stacked, the lower forearm on the floor and the upper hand beside your head.
+    - Lift both legs and your trunk sideways at the same time.
+    - Bring your ribs towards your hip without rolling forward.
+    - Lower slowly. Change sides after your set.
+  fr:
+    - Allongez-vous sur le côté, jambes tendues l'une sur l'autre, avant-bras du dessous au sol, main du dessus près de la tête.
+    - Montez en même temps les deux jambes et le buste sur le côté.
+    - Rapprochez les côtes de la hanche sans basculer vers l'avant.
+    - Redescendez lentement. Changez de côté après la série.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: chest-rolls-forward, form: roll}
+  - {id: leg-lifts-only-a-little, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: side-v-up
+  seconds: 2.8
+  angles:
+    hip_side: [0, 30]
+    spine: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

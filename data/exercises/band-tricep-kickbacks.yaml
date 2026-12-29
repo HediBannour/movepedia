@@ -1,0 +1,55 @@
+id: mv-0384
+slug: band-tricep-kickbacks
+name: {en: Band Tricep Kickbacks, fr: "Extension des bras vers l'arrière, élastique"}
+aliases:
+  en: [Banded Tricep Kickback, Band Triceps Kickbacks, Resistance Band Triceps Kickback]
+  fr: []
+pattern: elbow_extension
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [band]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Bend forward from the hips with a flat back. Stand on the band and hold its ends.
+    - Lift your upper arms level with your trunk and keep them there.
+    - Straighten your elbows backwards.
+    - Bend them again slowly.
+  fr:
+    - Penchez-vous à partir des hanches, dos plat. Placez-vous debout sur l'élastique et tenez ses extrémités.
+    - Placez le haut des bras le long du buste et gardez-les là.
+    - Tendez les coudes vers l'arrière.
+    - Pliez-les de nouveau lentement.
+breathing: lift
+cautions: [back, band]
+mistakes:
+  - {id: upper-arms-drop, form: drop}
+  - {id: body-jerks-up, form: swing}
+  - {id: arms-do-not-straighten, form: half}
+easier: []
+harder: []
+animation:
+  file: band-tricep-kickbacks
+  seconds: 3
+  angles:
+    elbow: [5, 100]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

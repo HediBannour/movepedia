@@ -1,0 +1,58 @@
+id: mv-0268
+slug: behind-the-neck-press
+name: {en: Behind-the-Neck Press, fr: Développé derrière la nuque}
+aliases:
+  en: [BTN Press, Barbell Behind-the-Neck Press, Behind-Neck Overhead Press]
+  fr: []
+pattern: vertical_push
+position: standing
+level: advanced
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart, the bar on your upper back, hands wider than your shoulders. Skip this variation if your shoulders do not move freely.
+    - Tighten your belly and buttocks.
+    - Push the bar straight up until your arms are straight above your head.
+    - Lower it slowly behind your head, only as far as is comfortable.
+  fr:
+    - Debout, pieds à largeur de hanches, la barre sur le haut du dos, mains plus écartées que les épaules. Évitez cette variante si vos épaules manquent de mobilité.
+    - Serrez le ventre et les fessiers.
+    - Poussez la barre à la verticale jusqu'à tendre les bras au-dessus de la tête.
+    - Redescendez-la lentement derrière la tête, seulement jusqu'où c'est confortable.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: weight-drifts-forward, form: front}
+easier: []
+harder: []
+animation:
+  file: behind-the-neck-press
+  seconds: 3.4
+  angles:
+    shoulder: [30, 145]
+    elbow: [15, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

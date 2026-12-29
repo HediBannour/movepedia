@@ -1,0 +1,60 @@
+id: mv-1024
+slug: stability-ball-wall-squat
+name: {en: Stability Ball Wall Squat, fr: Squat au mur avec ballon}
+aliases:
+  en: [Wall Ball Squat Slide]
+  fr: [Squat dos au ballon]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, daily]
+practices: []
+equipment: [ball, wall]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place a large ball between your lower back and a wall.
+    - Walk your feet a little forward.
+    - Bend your knees and let the ball roll up your back.
+    - Push through your heels to stand up.
+  fr:
+    - Placez un gros ballon entre le bas du dos et un mur.
+    - Avancez un peu les pieds.
+    - Pliez les genoux et laissez le ballon rouler dans le dos.
+    - Poussez dans les talons pour remonter.
+breathing: lower
+cautions: [knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: squat-is-too-shallow, form: half}
+  - {id: rushing-the-reps}
+easier: []
+harder: [bodyweight-squat]
+animation:
+  file: stability-ball-wall-squat
+  seconds: 4.2
+  angles:
+    knee: [5, 105]
+    hip: [15, 85]
+    hip_side: [5, 20]
+    ankle: [-15, 20]
+    elbow: [100, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

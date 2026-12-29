@@ -1,0 +1,57 @@
+id: mv-1458
+slug: hamstring-walkout
+name: {en: Hamstring Walkout, fr: Marche des talons en pont}
+aliases:
+  en: [Glute Bridge Walkout, Bridge Walkout, Hamstring Walk-Out]
+  fr: [Pont fessier à petits pas]
+pattern: knee_flexion
+position: supine
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: core, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back with your knees bent and your feet flat, and lift your hips into a bridge.
+    - Walk your heels away from you in small steps, one after the other, hips high.
+    - Stop before your hips drop.
+    - Walk your heels back in the same way, then lower your hips.
+  fr:
+    - Allongez-vous sur le dos, genoux pliés, pieds à plat, et montez les hanches en pont.
+    - Éloignez les talons à petits pas, l'un après l'autre, hanches hautes.
+    - Arrêtez-vous avant que les hanches ne descendent.
+    - Ramenez les talons de la même façon, puis reposez les hanches.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: lower-back-arches, form: arch}
+  - {id: steps-too-quick, form: tempo}
+easier: []
+harder: []
+animation:
+  file: hamstring-walkout
+  seconds: 6
+  angles:
+    knee: [20, 90]
+    hip: [-25, 0]
+    ankle: [-45, -25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

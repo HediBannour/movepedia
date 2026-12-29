@@ -1,0 +1,59 @@
+id: mv-1711
+slug: deficit-bulgarian-split-squat
+name: {en: Deficit Bulgarian Split Squat, fr: "Squat bulgare, pied avant surélevé"}
+aliases:
+  en: [Bulgarian Split Squat with Elevated Front Foot, Double-Elevated Split Squat]
+  fr: []
+pattern: lunge
+position: standing
+level: advanced
+goals: [strength, muscle, balance]
+practices: []
+equipment: [dumbbell, bench, plate]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand a long step in front of a bench with your front foot on a low plate, and rest the top of your back foot on the bench. Hold a dumbbell in each hand at your sides.
+    - Lower your hips straight down, a little deeper than you could from the floor.
+    - Keep the front heel down and the knee in line with your toes.
+    - Push through the front foot to stand up. Change legs after your set.
+  fr:
+    - Placez-vous à un grand pas devant un banc, pied avant sur un disque posé à plat, et posez le dessus du pied arrière sur le banc. Tenez un haltère dans chaque main, le long du corps.
+    - Descendez les hanches à la verticale, un peu plus bas que depuis le sol.
+    - Gardez le talon avant au sol et le genou dans l'axe des orteils.
+    - Poussez sur le pied avant pour remonter. Changez de jambe après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [bulgarian-split-squat]
+harder: []
+animation:
+  file: deficit-bulgarian-split-squat
+  seconds: 3.8
+  angles:
+    knee: [50, 115]
+    hip: [55, 110]
+    ankle: [-5, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

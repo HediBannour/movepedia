@@ -1,0 +1,61 @@
+id: mv-1081
+slug: straight-leg-run
+name: {en: Straight-Leg Run, fr: Course jambes tendues}
+aliases:
+  en: [Straight-Leg Bound, Prancing Drill]
+  fr: [Talons-sol jambes tendues]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [coordination, warmup]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Run forward with your legs almost straight, toes up.
+    - Pull each foot down and back under you.
+    - Stay tall and light.
+    - Cover a short distance, then walk back.
+  fr:
+    - Courez vers l'avant, jambes presque tendues, orteils relevés.
+    - Ramenez chaque pied vers le bas et l'arrière, sous vous.
+    - Grandissez-vous et gardez des appuis légers.
+    - Parcourez une courte distance, puis revenez en marchant.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: knees-bend, form: bent}
+  - {id: torso-leans-back, form: back}
+  - {id: landing-on-the-whole-foot, form: heavy}
+  - {id: rushing-the-steps}
+easier: []
+harder: []
+animation:
+  file: straight-leg-run
+  seconds: 0.7
+  angles:
+    knee: [5, 25]
+    hip: [-20, 50]
+    ankle: [5, 20]
+    shoulder: [10, 55]
+    elbow: [75, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

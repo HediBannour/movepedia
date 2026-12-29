@@ -1,0 +1,56 @@
+id: mv-2030
+slug: plank-with-arm-reach
+name: {en: Plank with Arm Reach, fr: "Planche, un bras tendu devant"}
+aliases:
+  en: [Plank Arm Reach, Plank with Arm Lift, Alternating Plank Reach]
+  fr: [Planche avec bras levé]
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Rest on your forearms and toes, elbows under your shoulders.
+    - Make one straight line from your head to your heels.
+    - Stretch one arm forward beside your ear. Your hips do not turn.
+    - Put it down gently, then change arms. Feet apart make it easier.
+  fr:
+    - En appui sur les avant-bras et les orteils, coudes sous les épaules.
+    - Formez une ligne droite de la tête aux talons.
+    - Tendez un bras devant vous, près de l'oreille. Les hanches ne tournent pas.
+    - Reposez-le doucement, puis changez de bras. Écarter les pieds facilite l'exercice.
+breathing: hold
+cautions: [hold]
+mistakes:
+  - {id: hips-rotate, form: rotate}
+  - {id: hips-drop, form: sag}
+  - {id: rushing-the-reps, form: tempo}
+easier: [front-plank-on-elbows]
+harder: []
+animation:
+  file: plank-with-arm-reach
+  seconds: 5
+  angles:
+    shoulder: [85, 175]
+    elbow: [5, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

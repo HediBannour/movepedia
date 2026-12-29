@@ -1,0 +1,54 @@
+id: mv-2004
+slug: german-hang
+name: {en: German Hang, fr: Suspension allemande}
+aliases:
+  en: [Skin the Cat Hold, German Hang Stretch]
+  fr: [German hang]
+pattern: trunk_stability
+position: hanging
+level: advanced
+goals: [mobility, strength]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: chest, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hang from a low bar and pass your bent legs between your arms.
+    - Let your feet go down behind you until your shoulders stretch, arms straight.
+    - Keep one foot close to the floor or a box so that you can take weight off at any time.
+    - Hold briefly, then come back the way you went.
+  fr:
+    - Suspendez-vous à une barre basse et passez les jambes pliées entre les bras.
+    - Laissez descendre les pieds derrière vous jusqu'à étirer les épaules, bras tendus.
+    - Gardez un pied près du sol ou d'une caisse pour pouvoir vous alléger à tout moment.
+    - Tenez brièvement, puis revenez par le même chemin.
+breathing: hold
+cautions: [hard, hang, shoulder]
+mistakes:
+  - {id: elbows-bend, form: bent}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: [back-lever]
+animation:
+  file: german-hang
+  seconds: 4.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-0272
+slug: standing-neutral-grip-dumbbell-overhead-press
+name: {en: Standing Neutral-Grip Dumbbell Overhead Press, fr: "Développé debout avec haltères, prise neutre"}
+aliases:
+  en: [Neutral-Grip Standing Dumbbell Press, Palms-In Overhead Press, Hammer-Grip Dumbbell Shoulder Press, DB Neutral-Grip Shoulder Press]
+  fr: []
+pattern: vertical_push
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart and hold a dumbbell in each hand at shoulder height, palms facing each other.
+    - Tighten your belly and buttocks.
+    - Push the weight straight up until your arms are straight above your head.
+    - Lower it slowly to your shoulders.
+  fr:
+    - Debout, pieds à largeur de hanches, tenez un haltère dans chaque main à hauteur d'épaules, paumes face à face.
+    - Serrez le ventre et les fessiers.
+    - Poussez la charge à la verticale jusqu'à tendre les bras au-dessus de la tête.
+    - Redescendez-la lentement aux épaules.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: weight-drifts-forward, form: front}
+easier: []
+harder: []
+animation:
+  file: standing-neutral-grip-dumbbell-overhead-press
+  seconds: 3.2
+  angles:
+    shoulder: [20, 170]
+    elbow: [20, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

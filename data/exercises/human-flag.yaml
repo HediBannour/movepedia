@@ -1,0 +1,65 @@
+id: mv-0983
+slug: human-flag
+name: {en: Human Flag, fr: Drapeau humain}
+aliases:
+  en: [Side Lever, Flag Hold]
+  fr: [Drapeau à la barre]
+pattern: lateral_trunk
+position: hanging
+level: advanced
+goals: [strength]
+practices: [calisthenics]
+equipment: [support]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: lats, role: primary}
+  - {id: core, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: forearms, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Grip a fixed vertical pole, one hand high and one hand low.
+    - Push with the lower arm and pull with the upper arm.
+    - Lift your legs to the side until your body is flat.
+    - Hold for a moment, then come down slowly. Change sides.
+  fr:
+    - Saisissez un poteau fixe, une main en haut et une main en bas.
+    - Poussez avec le bras du bas et tirez avec celui du haut.
+    - Montez les jambes sur le côté jusqu'à l'horizontale.
+    - Tenez un instant, puis redescendez lentement. Changez de côté.
+breathing: hold
+cautions: [hard, anchor, shoulder]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: elbows-bend, form: elbow}
+  - {id: going-in-too-fast, form: tempo}
+easier: [elbow-side-plank]
+harder: []
+animation:
+  file: human-flag
+  seconds: 7
+  angles:
+    knee: [5, 65]
+    hip: [-5, 35]
+    hip_side: [0, 25]
+    ankle: [-20, 35]
+    shoulder: [55, 140]
+    elbow: [5, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

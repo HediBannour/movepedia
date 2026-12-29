@@ -1,0 +1,58 @@
+id: mv-0064
+slug: pistol-squat
+name: {en: Pistol Squat, fr: Squat sur une jambe}
+aliases:
+  en: [Single-Leg Squat, Full Pistol Squat, Pistols]
+  fr: [Pistol squat]
+pattern: squat
+position: standing
+level: advanced
+goals: [strength, balance, mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg with the other leg stretched out in front of you.
+    - Sit down slowly, arms forward for balance, heel on the floor.
+    - Go as low as you control, then push through the whole foot to stand up.
+  fr:
+    - Debout sur une jambe, l'autre tendue devant vous.
+    - Descendez lentement, bras devant pour l'équilibre, talon au sol.
+    - Descendez aussi bas que vous contrôlez, puis poussez avec tout le pied pour remonter.
+breathing: lower
+cautions: [hard, balance]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: not-deep-enough, form: half}
+easier: [assisted-pistol-squat, skater-squat]
+harder: [kettlebell-pistol-squat]
+animation:
+  file: pistol-squat
+  seconds: 4.4
+  angles:
+    knee: [10, 115]
+    hip: [5, 130]
+    ankle: [10, 35]
+    shoulder: [15, 135]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

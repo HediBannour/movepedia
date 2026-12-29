@@ -1,0 +1,57 @@
+id: mv-1687
+slug: back-sculling
+name: {en: Back Sculling, fr: Godille sur le dos}
+aliases:
+  en: [Sculling on the Back, Supine Sculling, Back Scull]
+  fr: [Propulsion des mains sur le dos]
+pattern: swim
+position: supine
+level: intermediate
+goals: [coordination, endurance, recovery]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back in the water, body long, eyes on the ceiling or sky.
+    - Keep your belly near the surface and your legs long and quiet.
+    - With your hands near your hips, sweep them out and in without stopping, palms slightly tilted.
+    - "Keep the movements small: the hands push the water, the shoulders stay relaxed."
+  fr:
+    - Allongez-vous sur le dos dans l'eau, corps long, regard vers le haut.
+    - Gardez le ventre près de la surface, jambes allongées et calmes.
+    - Mains près des hanches, balayez l'eau vers l'extérieur puis vers l'intérieur sans arrêt, paumes légèrement inclinées.
+    - "Gardez de petits mouvements : les mains poussent l'eau, les épaules restent relâchées."
+breathing: swim
+cautions: [water]
+mistakes:
+  - {id: hips-drop-as-if-sitting, form: sit}
+  - {id: arms-press-instead-of-sweeping, form: big}
+easier: []
+harder: []
+animation:
+  file: back-sculling
+  seconds: 1.1
+  angles:
+    shoulder: [10, 25]
+    elbow: [15, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

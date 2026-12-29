@@ -1,0 +1,55 @@
+id: mv-0617
+slug: abdominals-stretch-variation-three
+name: {en: Sphinx Pose, fr: Posture du sphinx}
+aliases:
+  en: [Forearm Abdominal Stretch, Salamba Bhujangasana, Forearm Cobra]
+  fr: [Étirement du ventre sur les avant-bras, Sphinx, Salamba Bhujangasana]
+pattern: mobility
+position: prone
+level: beginner
+goals: [mobility, posture]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your stomach and rest on your forearms, elbows under your shoulders.
+    - Press gently and lift your chest; your hips stay down.
+    - Keep your shoulders away from your ears.
+    - Stay as long as it is comfortable and lower slowly.
+  fr:
+    - Allongez-vous sur le ventre, en appui sur les avant-bras, coudes sous les épaules.
+    - Appuyez doucement et relevez la poitrine ; le bassin reste au sol.
+    - Gardez les épaules loin des oreilles.
+    - Restez tant que c'est confortable et redescendez lentement.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: shoulders-sink-to-the-ears, form: shrug}
+  - {id: head-is-thrown-back, form: neck}
+easier: []
+harder: [prone-press-up-spinal-extension]
+animation:
+  file: abdominals-stretch-variation-three
+  seconds: 6
+  angles:
+    shoulder: [70, 95]
+    elbow: [65, 80]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

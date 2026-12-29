@@ -1,0 +1,54 @@
+id: mv-1117
+slug: cable-internal-rotation
+name: {en: Cable Internal Rotation, fr: Rotation interne à la poulie}
+aliases:
+  en: [Standing Cable Internal Rotation]
+  fr: [Rotation interne de l'épaule]
+pattern: shoulder_rotation
+position: standing
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: rotator_cuff, role: primary}
+  - {id: chest, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand sideways to a pulley at elbow height, elbow bent against your side.
+    - Start with your forearm turned out towards the machine.
+    - Pull the handle across your belly.
+    - Go back slowly; a towel under the elbow helps. Change arms after your set.
+  fr:
+    - De profil à une poulie réglée à hauteur du coude, coude plié contre le corps.
+    - Partez avant-bras ouvert vers la machine.
+    - Tirez la poignée devant le ventre.
+    - Revenez lentement ; une serviette sous le coude aide. Changez de bras après la série.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: elbow-leaves-the-side, form: elbow}
+  - {id: torso-turns-as-well, form: turn}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: cable-internal-rotation
+  seconds: 3
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-1640
+slug: alternating-dumbbell-punch
+name: {en: Alternating Dumbbell Punch, fr: Coups de poing alternés avec haltères légers}
+aliases:
+  en: [Dumbbell Punches, Weighted Punches, Dumbbell Shadow Boxing]
+  fr: [Punchs avec haltères]
+pattern: horizontal_push
+position: standing
+level: beginner
+goals: [endurance, conditioning, coordination]
+practices: [martial_arts]
+equipment: [dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your knees soft and hold a light dumbbell in each hand at chin height.
+    - Push one hand forward and turn your palm down.
+    - Bring it back under control as the other hand goes out.
+    - Stop before your elbows lock, and choose a weight that never pulls you forward.
+  fr:
+    - Debout, genoux souples, tenez un haltère léger dans chaque main à hauteur de menton.
+    - Poussez une main vers l'avant en tournant la paume vers le bas.
+    - Ramenez-la en la contrôlant pendant que l'autre part.
+    - Arrêtez-vous avant de verrouiller les coudes, et prenez une charge qui ne vous tire jamais vers l'avant.
+breathing: sharp
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbow-snaps-straight, form: lock}
+  - {id: lower-back-arches, form: back}
+easier: []
+harder: []
+animation:
+  file: alternating-dumbbell-punch
+  seconds: 2.4
+  angles:
+    shoulder: [40, 90]
+    elbow: [20, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-1358
+slug: port-de-bras
+name: {en: Port de Bras, fr: Port de bras}
+aliases:
+  en: [Ballet Arms, Carriage of the Arms]
+  fr: [Ports de bras]
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [posture, coordination, mobility]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your arms low and rounded in front of you.
+    - Lift them to chest height, as if you were holding a large ball.
+    - Raise them above your head, a little in front of your face.
+    - Open them to the sides and lower them slowly, shoulders low.
+  fr:
+    - Debout, bien droit, bras bas et arrondis devant vous.
+    - Montez-les à hauteur de poitrine, comme pour tenir un grand ballon.
+    - Levez-les au-dessus de la tête, un peu en avant du visage.
+    - Ouvrez-les sur les côtés et redescendez lentement, épaules basses.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: lower-back-arches, form: arch}
+  - {id: elbows-sink, form: elbows}
+easier: []
+harder: []
+animation:
+  file: port-de-bras
+  seconds: 7
+  angles:
+    shoulder: [20, 145]
+    elbow: [25, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1397
+slug: hula-hoop
+name: {en: Hula Hoop, fr: Cerceau à la taille}
+aliases:
+  en: [Hula Hooping, Waist Hooping, Hoop Workout]
+  fr: [Hula-hoop]
+pattern: rotation
+position: standing
+level: beginner
+goals: [conditioning, coordination, warmup]
+practices: []
+equipment: [sports_gear]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: abductors, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet about shoulder-width apart, or one slightly in front, the hoop held flat against your lower back.
+    - Give the hoop a flat push to one side and let go.
+    - Move your waist in small, quick pushes to keep it turning.
+    - Keep your arms up, chest tall, and try the other direction too.
+  fr:
+    - Debout, pieds à peu près à largeur d'épaules ou l'un un peu devant, tenez le cerceau à plat contre le bas du dos.
+    - Lancez-le à plat d'un côté et lâchez-le.
+    - Poussez avec la taille par petits mouvements rapides pour l'entretenir.
+    - Gardez les bras levés et le buste droit, et essayez aussi l'autre sens.
+breathing: rhythm
+cautions: [space]
+mistakes:
+  - {id: circles-are-too-big, form: big}
+  - {id: arms-sink, form: arms}
+  - {id: eyes-go-to-the-floor, form: neck}
+easier: []
+harder: []
+animation:
+  file: hula-hoop
+  seconds: 0.9
+  angles:
+    knee: [15, 35]
+    hip: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

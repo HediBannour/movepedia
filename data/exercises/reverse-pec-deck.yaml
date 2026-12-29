@@ -1,0 +1,55 @@
+id: mv-0257
+slug: reverse-pec-deck
+name: {en: Reverse Pec Deck, fr: Écarté inversé à la machine}
+aliases:
+  en: [Rear Delt Fly Machine, Reverse Fly Machine, Rear Delt Machine, Pec Deck Rear Delt Fly]
+  fr: [Oiseau machine, Pec deck inversé]
+pattern: rear_delt
+position: seated
+level: beginner
+goals: [muscle, posture]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit facing the pad with the handles at shoulder height.
+    - Keep your chest on the pad and your elbows slightly bent.
+    - Open your arms out to the sides until they are in line with your shoulders.
+    - Return slowly.
+  fr:
+    - Asseyez-vous face au coussin, poignées à hauteur d'épaules.
+    - Gardez la poitrine sur le coussin et les coudes légèrement pliés.
+    - Ouvrez les bras sur les côtés jusqu'à l'alignement des épaules.
+    - Revenez lentement.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: elbows-bend-into-a-row, form: bent}
+  - {id: arms-go-too-far-back, form: far}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: reverse-pec-deck
+  seconds: 3.4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

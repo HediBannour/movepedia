@@ -1,0 +1,58 @@
+id: mv-1504
+slug: smith-machine-box-squat
+name: {en: Smith Machine Box Squat, fr: Squat sur caisse à la barre guidée}
+aliases:
+  en: [Smith Box Squat]
+  fr: []
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, daily]
+practices: []
+equipment: [smith_machine, box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand in front of a box or a bench, feet shoulder-width apart. Set the guided bar on your upper back and unlock it.
+    - Push your hips back and sit down slowly until you touch the box.
+    - Stay tight for a moment; do not drop or bounce.
+    - Push through your heels and stand up.
+  fr:
+    - Debout devant une caisse ou un banc, pieds à largeur d'épaules. Placez la barre guidée sur le haut du dos et déverrouillez-la.
+    - Reculez les hanches et asseyez-vous lentement jusqu'à toucher la caisse.
+    - Gardez le corps gainé un instant, sans vous laisser tomber ni rebondir.
+    - Poussez dans les talons et relevez-vous.
+breathing: lower
+cautions: [squat, machine]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: stopping-above-the-box, form: half}
+easier: []
+harder: []
+animation:
+  file: smith-machine-box-squat
+  seconds: 4.5
+  angles:
+    knee: [10, 110]
+    hip: [5, 95]
+    hip_side: [5, 20]
+    ankle: [5, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

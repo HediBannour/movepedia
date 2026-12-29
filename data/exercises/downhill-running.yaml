@@ -1,0 +1,61 @@
+id: mv-1671
+slug: downhill-running
+name: {en: Downhill Running, fr: Course en descente}
+aliases:
+  en: [Downhill Run, Downhill Repeats]
+  fr: [Descente en courant]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: tibialis, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Choose a gentle, even slope to begin with.
+    - Take short, quick steps and land under your hips.
+    - Lean slightly with the slope and open your arms for balance.
+    - "Slow down before you lose control. Start with a few minutes: descents make thighs sore."
+  fr:
+    - Choisissez d'abord une pente douce et régulière.
+    - Faites de petits pas rapides et posez le pied sous les hanches.
+    - Penchez-vous légèrement avec la pente et ouvrez les bras pour l'équilibre.
+    - "Ralentissez avant de perdre le contrôle. Commencez par quelques minutes : les descentes courbaturent les cuisses."
+breathing: rhythm
+cautions: [knee, impact]
+mistakes:
+  - {id: torso-leans-back, form: back}
+  - {id: steps-are-too-long, form: long}
+  - {id: landing-on-stiff-legs, form: stiff}
+easier: [trail-run]
+harder: []
+animation:
+  file: downhill-running
+  seconds: 0.7
+  angles:
+    knee: [10, 130]
+    hip: [15, 70]
+    ankle: [-20, 30]
+    shoulder: [10, 45]
+    elbow: [85, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

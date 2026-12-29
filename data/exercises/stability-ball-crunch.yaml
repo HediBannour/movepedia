@@ -1,0 +1,53 @@
+id: mv-1019
+slug: stability-ball-crunch
+name: {en: Stability Ball Crunch, fr: Crunch sur ballon}
+aliases:
+  en: [Swiss Ball Crunch, Exercise Ball Crunch]
+  fr: [Enroulement sur gros ballon]
+pattern: trunk_flexion
+position: supine
+level: beginner
+goals: [strength]
+practices: []
+equipment: [ball]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on the ball and walk your feet forward until your lower back rests on it.
+    - Place your fingertips by your ears.
+    - Curl your ribs towards your hips.
+    - Lower slowly over the ball.
+  fr:
+    - Asseyez-vous sur le ballon et avancez les pieds jusqu'à y poser le bas du dos.
+    - Placez le bout des doigts près des oreilles.
+    - Enroulez les côtes vers les hanches.
+    - Redescendez lentement sur le ballon.
+breathing: lift
+cautions: [neck]
+mistakes:
+  - {id: pulling-on-the-neck, form: pull}
+  - {id: hips-drop, form: hips}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [stability-ball-knee-tuck]
+animation:
+  file: stability-ball-crunch
+  seconds: 3.2
+  angles:
+    spine: [0, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

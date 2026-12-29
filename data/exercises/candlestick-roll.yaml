@@ -1,0 +1,59 @@
+id: mv-0809
+slug: candlestick-roll
+name: {en: Candlestick Roll, fr: Roulade en chandelle}
+aliases:
+  en: [Candlestick to Squat, Candlestick Roll-Up]
+  fr: [Chandelle puis squat]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [strength, coordination]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Squat down and roll back with a round back.
+    - Send your legs up, weight on your shoulders and not on your neck.
+    - Roll forward and place your feet close to your hips.
+    - Stand up without using your hands if you can.
+  fr:
+    - Accroupissez-vous et roulez en arrière, dos rond.
+    - Montez les jambes, poids sur les épaules et non sur la nuque.
+    - Roulez vers l'avant et posez les pieds près des fesses.
+    - Levez-vous sans les mains si vous le pouvez.
+breathing: rhythm
+cautions: [neckload]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: hips-stay-too-low, form: half}
+easier: [pilates-rolling-like-a-ball]
+harder: [forward-and-backward-roll]
+animation:
+  file: candlestick-roll
+  seconds: 6
+  angles:
+    knee: [5, 135]
+    hip: [10, 145]
+    ankle: [-30, 25]
+    shoulder: [15, 175]
+    elbow: [5, 45]
+    spine: [0, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

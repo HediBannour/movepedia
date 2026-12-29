@@ -1,0 +1,55 @@
+id: mv-0474
+slug: hollow-body-hold
+name: {en: Hollow Body Hold, fr: Gainage en coque}
+aliases:
+  en: [Hollow Hold, Gymnastics Hollow Body Hold]
+  fr: [Hollow hold]
+pattern: trunk_stability
+position: supine
+level: intermediate
+goals: [strength, endurance]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: obliques, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back and press your lower back into the floor.
+    - Lift your shoulders and your straight legs a little off the floor, arms behind your head.
+    - Keep your lower back down.
+    - Hold. Bend your knees if your back lifts.
+  fr:
+    - Allongez-vous sur le dos et plaquez le bas du dos au sol.
+    - Décollez légèrement les épaules et les jambes tendues, bras derrière la tête.
+    - Gardez le bas du dos au sol.
+    - Tenez. Pliez les genoux si le dos décolle.
+breathing: hold
+cautions: [lowback, hold]
+mistakes:
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+  - {id: chin-is-pulled-to-the-chest, form: neck}
+  - {id: going-in-too-fast, form: tempo}
+easier: [dead-bug-weighted, pilates-hundred, tuck-hollow-hold]
+harder: [v-up, hollow-rocks]
+animation:
+  file: hollow-body-hold
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

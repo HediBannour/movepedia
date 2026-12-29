@@ -1,0 +1,59 @@
+id: mv-1334
+slug: tai-chi-opening
+name: {en: Tai Chi Opening, fr: Ouverture du taï-chi}
+aliases:
+  en: [Commencing Form, Qi Shi, Tai Chi Commencement]
+  fr: [Qi shi]
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [posture, coordination, recovery]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: quads, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet shoulder-width apart and your arms relaxed.
+    - Breathe in and let your arms float up to shoulder height, wrists loose.
+    - Breathe out, bend your knees slightly and lower your palms to your hips.
+    - Keep your shoulders low and your trunk tall.
+  fr:
+    - Debout, pieds à largeur d'épaules, bras relâchés.
+    - Inspirez et laissez monter les bras jusqu'à hauteur d'épaules, poignets souples.
+    - Expirez, pliez légèrement les genoux et descendez les paumes vers les hanches.
+    - Gardez les épaules basses et le buste droit.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: leaning-back, form: lean}
+  - {id: knees-stay-locked, form: tall}
+easier: []
+harder: []
+animation:
+  file: tai-chi-opening
+  seconds: 7
+  angles:
+    knee: [5, 55]
+    hip: [0, 25]
+    ankle: [5, 30]
+    shoulder: [10, 65]
+    elbow: [15, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

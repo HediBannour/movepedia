@@ -1,0 +1,58 @@
+id: mv-0276
+slug: two-arm-kettlebell-military-press
+name: {en: Two Arm Kettlebell Military Press, fr: Développé debout avec deux kettlebells}
+aliases:
+  en: [Double Kettlebell Military Press, Double Kettlebell Press, Two Kettlebell Overhead Press, Bilateral Kettlebell Strict Press]
+  fr: []
+pattern: vertical_push
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart and hold a kettlebell in each hand at shoulder height, resting on your forearms.
+    - Tighten your belly and buttocks.
+    - Push the weight straight up until your arms are straight above your head.
+    - Lower it slowly to your shoulders.
+  fr:
+    - Debout, pieds à largeur de hanches, tenez un kettlebell dans chaque main à hauteur d'épaules, posé sur l'avant-bras.
+    - Serrez le ventre et les fessiers.
+    - Poussez la charge à la verticale jusqu'à tendre les bras au-dessus de la tête.
+    - Redescendez-la lentement aux épaules.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: weight-drifts-forward, form: front}
+easier: []
+harder: [kettlebell-seesaw-press]
+animation:
+  file: two-arm-kettlebell-military-press
+  seconds: 3.2
+  angles:
+    shoulder: [10, 170]
+    elbow: [20, 150]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

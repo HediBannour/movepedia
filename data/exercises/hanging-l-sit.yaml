@@ -1,0 +1,55 @@
+id: mv-2045
+slug: hanging-l-sit
+name: {en: Hanging L-Sit, fr: Équerre suspendue}
+aliases:
+  en: [L-Hang, Hanging L Hold, L-Sit Hang]
+  fr: [L-sit suspendu]
+pattern: trunk_flexion
+position: hanging
+level: intermediate
+goals: [strength, endurance]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hang from the bar with straight arms, shoulders down.
+    - Keep your legs together and almost straight.
+    - Lift them until they are level with the floor.
+    - Hold and keep breathing, then lower them slowly.
+  fr:
+    - Suspendez-vous à la barre, bras tendus, épaules basses.
+    - Gardez les jambes jointes et presque tendues.
+    - Montez-les jusqu'à l'horizontale.
+    - Tenez sans bloquer la respiration, puis redescendez lentement.
+breathing: hold
+cautions: [hang, hold]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: legs-drop, form: drop}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: []
+animation:
+  file: hanging-l-sit
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

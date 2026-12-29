@@ -1,0 +1,59 @@
+id: mv-1776
+slug: zercher-good-morning
+name: {en: Zercher Good Morning, fr: "Flexion du buste, barre dans les coudes"}
+aliases:
+  en: [Barbell Zercher Good Morning]
+  fr: [Good morning Zercher]
+pattern: hinge
+position: standing
+level: advanced
+goals: [strength]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart and your knees slightly bent. Hold the barbell in the bend of your elbows, close to your body.
+    - Push your hips back and lean your trunk forward with a flat back.
+    - Stop before your back rounds.
+    - Push your hips forward to stand up.
+  fr:
+    - Debout, pieds à largeur de hanches, genoux légèrement pliés. Tenez la barre au creux des coudes, près du corps.
+    - Reculez les hanches et penchez le buste vers l'avant, dos plat.
+    - Arrêtez-vous avant que le dos ne s'arrondisse.
+    - Poussez les hanches vers l'avant pour vous redresser.
+breathing: brace
+cautions: [back, elbow]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: head-is-thrown-back, form: neck}
+easier: []
+harder: []
+animation:
+  file: zercher-good-morning
+  seconds: 4
+  angles:
+    knee: [10, 25]
+    hip: [5, 90]
+    ankle: [-10, 5]
+    shoulder: [35, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

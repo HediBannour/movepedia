@@ -1,0 +1,59 @@
+id: mv-1001
+slug: straight-bar-dip
+name: {en: Straight-Bar Dip, fr: Dips à la barre fixe}
+aliases:
+  en: [Bar Dip, Single-Bar Dip]
+  fr: [Dips barre droite]
+pattern: vertical_push
+position: support
+level: intermediate
+goals: [strength]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold yourself above a bar with straight arms, the bar against your hips.
+    - Lean forward and bend your elbows.
+    - Lower your chest to the bar.
+    - Push up until your arms are straight.
+  fr:
+    - Tenez-vous au-dessus d'une barre, bras tendus, barre contre les hanches.
+    - Penchez-vous vers l'avant et pliez les coudes.
+    - Descendez la poitrine vers la barre.
+    - Repoussez jusqu'à tendre les bras.
+breathing: lower
+cautions: [shoulder, anchor]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-flare-out, form: flare}
+  - {id: body-swings-to-help}
+easier: [parallel-bar-dips]
+harder: [korean-dip]
+animation:
+  file: straight-bar-dip
+  seconds: 3.4
+  angles:
+    knee: [15, 30]
+    hip: [0, 25]
+    shoulder: [15, 65]
+    elbow: [25, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

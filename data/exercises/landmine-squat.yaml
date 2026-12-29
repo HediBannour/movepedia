@@ -1,0 +1,61 @@
+id: mv-0931
+slug: landmine-squat
+name: {en: Landmine Squat, fr: Squat à la barre fixée au sol}
+aliases:
+  en: [Landmine Goblet Squat]
+  fr: [Squat landmine]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [landmine]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the end of the bar with both hands against your chest.
+    - Lean into it slightly, feet a little wider than your hips.
+    - Squat down between your knees.
+    - Push through your heels to stand up.
+  fr:
+    - Tenez l'extrémité de la barre à deux mains contre la poitrine.
+    - Appuyez-vous légèrement dessus, pieds un peu plus larges que les hanches.
+    - Descendez entre vos genoux.
+    - Poussez dans les talons pour remonter.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: back-rounds, form: back}
+  - {id: squat-is-too-shallow}
+easier: []
+harder: []
+animation:
+  file: landmine-squat
+  seconds: 4
+  angles:
+    knee: [20, 120]
+    hip: [20, 90]
+    hip_side: [10, 25]
+    ankle: [10, 45]
+    shoulder: [25, 40]
+    elbow: [95, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

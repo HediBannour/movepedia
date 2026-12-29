@@ -1,0 +1,56 @@
+id: mv-1980
+slug: half-kneeling-single-arm-lat-pulldown
+name: {en: Half-Kneeling Single-Arm Lat Pulldown, fr: "Tirage vertical en chevalier servant, un bras"}
+aliases:
+  en: [Half-Kneeling One-Arm Pulldown, Half-Kneeling Cable Pulldown]
+  fr: []
+pattern: vertical_pull
+position: kneeling
+level: beginner
+goals: [strength, muscle, balance]
+practices: []
+equipment: [cable, mat]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel on one knee in front of a high pulley, the other foot flat. Hold the handle with a straight arm.
+    - Keep your trunk upright and do not lean sideways.
+    - Pull your elbow down to your side.
+    - Let your arm rise slowly until it is straight. Change arms after your set.
+  fr:
+    - Posez un genou au sol devant une poulie haute, l'autre pied à plat. Tenez la poignée bras tendu.
+    - Gardez le buste droit, sans pencher sur le côté.
+    - Tirez le coude vers le bas, contre le côté.
+    - Laissez remonter lentement le bras jusqu'à le tendre. Changez de bras après la série.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: body-leans-to-the-side, form: side}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: half-kneeling-single-arm-lat-pulldown
+  seconds: 3.2
+  angles:
+    shoulder: [25, 160]
+    elbow: [20, 155]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

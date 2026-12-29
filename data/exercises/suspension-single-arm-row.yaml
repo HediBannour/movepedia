@@ -1,0 +1,61 @@
+id: mv-0563
+slug: suspension-single-arm-row
+name: {en: Suspension Single-Arm Row, fr: Tirage à un bras aux sangles}
+aliases:
+  en: [Suspension Strap Single-Arm Row, Suspension One-Arm Row, Suspended Single-Arm Row]
+  fr: []
+pattern: horizontal_pull
+position: standing
+level: intermediate
+goals: [strength, muscle, posture]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold the handle with one hand, walk your feet forward and lean back with your arm straight. Do not turn your trunk.
+    - Keep one straight line from your heels to your head.
+    - Pull your chest to your hand and squeeze your shoulder blade.
+    - Return slowly. The further you walk forward, the harder it gets. Change arms after your set.
+  fr:
+    - Tenez la poignée d'une main, avancez les pieds et penchez-vous en arrière, bras tendu, sans tourner le buste.
+    - Gardez une ligne droite des talons à la tête.
+    - Tirez la poitrine vers la main et serrez l'omoplate.
+    - Revenez lentement. Plus vous avancez les pieds, plus c'est difficile. Changez de bras après la série.
+breathing: lift
+cautions: [strap]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: elbow-stops-too-early, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: [suspension-row]
+harder: [suspension-power-pull]
+animation:
+  file: suspension-single-arm-row
+  seconds: 3.2
+  angles:
+    ankle: [-15, 0]
+    shoulder: [25, 95]
+    elbow: [20, 135]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

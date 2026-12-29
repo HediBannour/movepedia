@@ -1,0 +1,59 @@
+id: mv-1438
+slug: balance-dome-reverse-lunge
+name: {en: Balance Dome Reverse Lunge, fr: Fente arrière depuis le demi-ballon}
+aliases:
+  en: [BOSU Reverse Lunge, BOSU Lunge, Reverse Lunge off a Balance Dome]
+  fr: [Fente arrière sur BOSU]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [balance_pad]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on the dome, flat side down, with both feet close to the middle.
+    - Step one foot back to the floor and bend both knees, chest tall.
+    - Keep your front foot flat and your front knee in line with your toes.
+    - Push through the front foot to come back up. Do all your repetitions, then change legs.
+  fr:
+    - Debout sur le demi-ballon, côté plat au sol, les deux pieds près du centre.
+    - Reculez un pied jusqu'au sol et pliez les deux genoux, buste droit.
+    - Gardez le pied avant à plat et le genou avant dans l'axe des orteils.
+    - Poussez dans le pied avant pour remonter. Faites toutes vos répétitions, puis changez de jambe.
+breathing: lower
+cautions: [balance, knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: step-back-is-too-short, form: long}
+easier: []
+harder: []
+animation:
+  file: balance-dome-reverse-lunge
+  seconds: 3.8
+  angles:
+    knee: [20, 130]
+    hip: [10, 105]
+    ankle: [15, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-0784
+slug: standing-back-extension
+name: {en: Standing Back Extension, fr: Extension du dos debout}
+aliases:
+  en: [Standing Back Bend, Standing Lumbar Extension]
+  fr: [Inclinaison arrière debout]
+pattern: trunk_extension
+position: standing
+level: beginner
+goals: [mobility, posture]
+practices: [office]
+equipment: [none]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: core, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart and your hands on your lower back.
+    - Lift your chest.
+    - Lean back gently over your hands.
+    - Return after a breath. Keep your knees straight and your neck long.
+  fr:
+    - Debout, pieds à largeur de hanches, mains dans le bas du dos.
+    - Levez la poitrine.
+    - Penchez-vous doucement en arrière au-dessus des mains.
+    - Revenez après une respiration. Gardez les genoux tendus et la nuque longue.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: neck-folds-back, form: neck}
+  - {id: knees-bend, form: knees}
+easier: []
+harder: []
+animation:
+  file: standing-back-extension
+  seconds: 4.6
+  angles:
+    hip: [-25, -5]
+    shoulder: [65, 85]
+    elbow: [110, 125]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

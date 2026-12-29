@@ -1,0 +1,55 @@
+id: mv-0710
+slug: locust-pose
+name: {en: Locust Pose, fr: Posture de la sauterelle}
+aliases:
+  en: [Salabhasana]
+  fr: [Salabhasana]
+pattern: trunk_extension
+position: prone
+level: beginner
+goals: [strength, posture]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your stomach with your arms along your body.
+    - Lift your chest, arms and legs off the floor together.
+    - Reach back through your toes and look at the floor.
+    - Hold and breathe, then lower gently.
+  fr:
+    - Allongez-vous sur le ventre, bras le long du corps.
+    - Décollez ensemble la poitrine, les bras et les jambes.
+    - Étirez-vous jusqu'aux orteils et regardez le sol.
+    - Tenez en respirant, puis reposez doucement.
+breathing: hold
+cautions: [spine]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: head-is-thrown-back, form: neck}
+easier: [half-locust-pose, pilates-dart]
+harder: [bow-pose]
+animation:
+  file: locust-pose
+  seconds: 6.4
+  angles:
+    hip: [-5, 15]
+    spine: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

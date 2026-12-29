@@ -1,0 +1,53 @@
+id: mv-1134
+slug: band-ankle-inversion
+name: {en: Band Ankle Turn-In, fr: Inversion de la cheville à l'élastique}
+aliases:
+  en: [Banded Ankle Inversion]
+  fr: [Cheville vers l'intérieur]
+pattern: ankle
+position: seated
+level: beginner
+goals: [strength, balance]
+practices: []
+equipment: [band]
+muscles:
+  - {id: tibialis, role: primary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Sit with your legs crossed at the ankles and a band around the lower foot, fixed to the side.
+    - Keep your knee pointing up.
+    - Turn the sole of the foot inwards.
+    - Come back slowly. Change feet after your set.
+  fr:
+    - Asseyez-vous, jambes croisées aux chevilles ; un élastique fixé sur le côté passe autour du pied du dessous.
+    - Gardez le genou vers le haut.
+    - Tournez la plante du pied vers l'intérieur.
+    - Revenez lentement. Changez de pied après la série.
+breathing: rhythm
+cautions: [band]
+mistakes:
+  - {id: whole-leg-turns, form: knees}
+  - {id: foot-turns-only-a-little, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: band-ankle-inversion
+  seconds: 3.2
+  angles:
+    knee: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

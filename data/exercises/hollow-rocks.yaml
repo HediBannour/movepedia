@@ -1,0 +1,51 @@
+id: mv-0789
+slug: hollow-rocks
+name: {en: Hollow Rocks, fr: Balancement en gainage creux}
+aliases:
+  en: [Hollow Body Rocks, Hollow Rock]
+  fr: [Bascule en hollow]
+pattern: trunk_stability
+position: supine
+level: intermediate
+goals: [strength, coordination]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back, arms and legs stretched, lower back pressed into the mat.
+    - Lift your shoulders and legs into a shallow curve.
+    - Rock forward and back without changing the shape.
+    - Stop when your lower back begins to lift.
+  fr:
+    - Sur le dos, bras et jambes tendus, bas du dos plaqué au tapis.
+    - Décollez les épaules et les jambes pour former une légère courbe.
+    - Basculez d'avant en arrière sans changer de forme.
+    - Arrêtez-vous quand le bas du dos commence à se décoller.
+breathing: rhythm
+cautions: [lowback]
+mistakes:
+  - {id: shape-is-lost, form: hips}
+  - {id: lower-back-lifts-off-the-floor, form: arch}
+easier: [hollow-body-hold]
+harder: []
+animation:
+  file: hollow-rocks
+  seconds: 1.5
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

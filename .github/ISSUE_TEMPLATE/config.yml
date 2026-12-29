@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a danger
+    url: https://movepedia.sillageresearch.com/en/feedback/
+    about: Something on a page could hurt somebody. A warning appears on the page at once.

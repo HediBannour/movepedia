@@ -1,0 +1,57 @@
+id: mv-0167
+slug: glute-kickback-machine
+name: {en: Glute Kickback Machine, fr: Extension de hanche à la machine}
+aliases:
+  en: [Kneeling Machine Glute Kickback, Machine Glute Kickback, Kneeling Glute Kickback Machine, Glute Kickback Station]
+  fr: []
+pattern: hinge
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand facing the machine and hold on, trunk leaning slightly forward. Place one foot on the plate and your chest on the pad.
+    - Push one leg straight back from the hip.
+    - Stop before your lower back arches.
+    - Return slowly. Change sides.
+  fr:
+    - Debout face à la machine, tenez-vous, buste légèrement incliné. Posez un pied sur le plateau et la poitrine sur le coussin.
+    - Poussez une jambe vers l'arrière à partir de la hanche.
+    - Arrêtez-vous avant que le bas du dos ne se creuse.
+    - Revenez lentement. Changez de côté.
+breathing: lift
+cautions: [machine]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: hips-roll-open, form: open}
+  - {id: leg-stops-halfway, form: half}
+easier: []
+harder: []
+animation:
+  file: glute-kickback-machine
+  seconds: 3
+  angles:
+    knee: [5, 105]
+    hip: [20, 130]
+    ankle: [-10, 5]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

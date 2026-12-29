@@ -1,0 +1,59 @@
+id: mv-1121
+slug: cable-push-pull
+name: {en: Cable Push-Pull, fr: Poussée-tirage à la poulie}
+aliases:
+  en: [Alternating Cable Push-Pull]
+  fr: [Pousser-tirer à deux poulies]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [strength, coordination]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: chest, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: obliques, role: primary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand between two pulleys, one handle in each hand, one foot forward.
+    - Push one handle forward while you pull the other one back.
+    - Let your chest turn, not your hips.
+    - Return slowly; change sides at the next set.
+  fr:
+    - Entre deux poulies, une poignée dans chaque main, un pied devant.
+    - Poussez une poignée pendant que vous tirez l'autre.
+    - Laissez tourner la poitrine, pas le bassin.
+    - Revenez lentement ; changez de côté à la série suivante.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: hips-turn-as-well, form: hips}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: shoulders-round-forward}
+easier: []
+harder: []
+animation:
+  file: cable-push-pull
+  seconds: 3.4
+  angles:
+    shoulder: [35, 75]
+    elbow: [25, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

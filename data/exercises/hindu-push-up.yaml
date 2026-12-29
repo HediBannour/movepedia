@@ -1,0 +1,63 @@
+id: mv-0986
+slug: hindu-push-up
+name: {en: Hindu Push-Up, fr: Pompe hindoue}
+aliases:
+  en: [Dand, Judo Push-Up]
+  fr: [Pompe plongée]
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [endurance, mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: lats, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start with your hips high, hands and feet on the floor.
+    - Bend your elbows and glide your chest forward, close to the floor.
+    - Straighten your arms with your chest up and your hips low.
+    - Push your hips back up to the start.
+  fr:
+    - Commencez hanches hautes, mains et pieds au sol.
+    - Pliez les coudes et faites glisser la poitrine vers l'avant, près du sol.
+    - Tendez les bras, poitrine haute et hanches basses.
+    - Repoussez les hanches vers le haut pour revenir.
+breathing: rhythm
+cautions: [shoulder, spine]
+mistakes:
+  - {id: back-moves-in-one-piece, form: back}
+  - {id: elbows-flare-out, form: flare}
+  - {id: rushing-the-reps, form: tempo}
+easier: [push-up]
+harder: [dive-bomber-push-up]
+animation:
+  file: hindu-push-up
+  seconds: 5
+  angles:
+    knee: [5, 60]
+    hip: [-35, 105]
+    hip_side: [5, 25]
+    ankle: [20, 55]
+    shoulder: [15, 150]
+    elbow: [5, 130]
+    spine: [5, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

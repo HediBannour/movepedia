@@ -1,0 +1,57 @@
+id: mv-1851
+slug: single-leg-push-up
+name: {en: Single-Leg Push-Up, fr: Pompe sur une jambe}
+aliases:
+  en: [One-Leg Push-Up, Push-Up with One Leg Raised]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, balance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands on the floor under your shoulders or a little wider, and walk your feet back. Lift one foot off the floor.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor.
+    - Push the floor away until your arms are straight. Change legs after your set.
+  fr:
+    - Mains au sol sous les épaules ou un peu plus larges, pieds reculés. Décollez un pied du sol.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol.
+    - Repoussez le sol jusqu'à tendre les bras. Changez de jambe après la série.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [push-up]
+harder: []
+animation:
+  file: single-leg-push-up
+  seconds: 3
+  angles:
+    shoulder: [55, 80]
+    elbow: [5, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

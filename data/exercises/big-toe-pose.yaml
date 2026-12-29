@@ -1,0 +1,54 @@
+id: mv-1579
+slug: big-toe-pose
+name: {en: Big Toe Pose, fr: "Flexion avant, mains aux gros orteils"}
+aliases:
+  en: [Padangusthasana, Big Toe Hold Forward Fold]
+  fr: [Padangusthasana]
+pattern: stretch
+position: standing
+level: intermediate
+goals: [mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet hip-width apart.
+    - Bend forward from your hips, with your knees slightly bent if you need to.
+    - Take hold of your big toes and lengthen your back once.
+    - Bend your elbows out to the sides and draw your trunk towards your legs. Breathe, then come up slowly.
+  fr:
+    - Debout, pieds à largeur de hanches.
+    - Penchez-vous à partir des hanches, genoux un peu pliés si besoin.
+    - Attrapez les gros orteils et allongez une fois le dos.
+    - Pliez les coudes vers l'extérieur et rapprochez le buste des jambes. Respirez, puis remontez lentement.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: neck-stays-tense, form: neck}
+easier: [standing-forward-fold]
+harder: []
+animation:
+  file: big-toe-pose
+  seconds: 6.4
+  angles:
+    elbow: [35, 55]
+    spine: [25, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

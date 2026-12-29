@@ -1,0 +1,57 @@
+id: mv-1741
+slug: safety-bar-good-morning
+name: {en: Safety Bar Good Morning, fr: Good morning à la barre à poignées}
+aliases:
+  en: [SSB Good Morning, Safety Squat Bar Good Morning, Yoke Bar Good Morning]
+  fr: [Good morning à la barre de sécurité]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rest the pads of the safety bar on your shoulders and hold its handles in front of you. Stand with your feet hip-width apart, knees slightly bent.
+    - Push your hips back and lean your trunk forward with a flat back.
+    - "Keep your elbows close and your upper back firm: this bar pulls you forward. Stop before your back rounds."
+    - Push your hips forward to stand up.
+  fr:
+    - Posez les coussins de la barre à poignées sur les épaules et tenez les poignées devant vous. Pieds à largeur de hanches, genoux à peine pliés.
+    - Reculez les hanches et penchez le buste vers l'avant, dos plat.
+    - "Gardez les coudes près du corps et le haut du dos ferme : cette barre tire vers l'avant. Arrêtez-vous avant que le dos s'arrondisse."
+    - Poussez les hanches vers l'avant pour vous redresser.
+breathing: brace
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: []
+harder: []
+animation:
+  file: safety-bar-good-morning
+  seconds: 4
+  angles:
+    hip: [5, 95]
+    ankle: [-20, 0]
+    shoulder: [20, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

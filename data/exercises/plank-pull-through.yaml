@@ -1,0 +1,58 @@
+id: mv-0954
+slug: plank-pull-through
+name: {en: Plank Pull-Through, fr: Planche avec passage de charge}
+aliases:
+  en: [Dumbbell Plank Drag, Plank Drag]
+  fr: [Planche et glissé d'haltère]
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength, posture]
+practices: []
+equipment: [dumbbell, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: obliques, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Get into a high plank, feet wide, a weight on the floor beside one hand.
+    - Reach under your body with the opposite hand.
+    - Drag the weight across to the other side.
+    - Put the hand down, then do the same with the other arm.
+  fr:
+    - En planche bras tendus, pieds écartés, une charge au sol à côté d'une main.
+    - Passez la main opposée sous le corps.
+    - Tirez la charge de l'autre côté.
+    - Reposez la main, puis recommencez avec l'autre bras.
+breathing: hold
+cautions: [wrist]
+mistakes:
+  - {id: hips-rotate, form: rotate}
+  - {id: hips-drop, form: sag}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: plank-pull-through
+  seconds: 6.4
+  angles:
+    shoulder: [30, 85]
+    elbow: [5, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

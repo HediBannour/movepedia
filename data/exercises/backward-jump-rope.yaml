@@ -1,0 +1,56 @@
+id: mv-1546
+slug: backward-jump-rope
+name: {en: Backward Jump Rope, fr: Corde à sauter en arrière}
+aliases:
+  en: [Reverse Jump Rope, Backwards Skipping]
+  fr: [Corde à sauter à l'envers]
+pattern: jump
+position: standing
+level: intermediate
+goals: [coordination, conditioning]
+practices: []
+equipment: [jump_rope]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall with the rope in front of your feet. Turn it backwards over your head with your wrists, elbows close to your sides.
+    - Jump as it comes down behind your heels.
+    - Spend as little time as possible on the floor.
+    - Keep your trunk tall and relaxed.
+  fr:
+    - Debout, corde devant les pieds. Faites-la tourner vers l'arrière au-dessus de la tête avec les poignets, coudes près du corps.
+    - Sautez quand elle arrive derrière les talons.
+    - Restez le moins longtemps possible au sol.
+    - Gardez le buste droit et relâché.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: torso-leans-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: backward-jump-rope
+  seconds: 0.6
+  angles:
+    ankle: [-10, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

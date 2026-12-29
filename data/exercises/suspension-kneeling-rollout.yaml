@@ -1,0 +1,59 @@
+id: mv-0585
+slug: suspension-kneeling-rollout
+name: {en: Suspension Kneeling Rollout, fr: Déroulé à genoux aux sangles}
+aliases:
+  en: [Suspension Strap Kneeling Ab Rollout, Suspension Kneeling Fallout, Suspended Kneeling Rollout]
+  fr: []
+pattern: trunk_stability
+position: kneeling
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [straps, mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: lats, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel with your back to the anchor and your hands in the handles in front of you.
+    - Tighten your belly and buttocks.
+    - Let your arms move forward and your body lean out.
+    - Pull back before your lower back arches.
+  fr:
+    - À genoux dos à l'attache, mains dans les poignées devant vous.
+    - Serrez le ventre et les fessiers.
+    - Laissez avancer les bras et le corps s'incliner.
+    - Revenez avant que le bas du dos ne se creuse.
+breathing: lower
+cautions: [strap, lowback]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-shoulders, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: [ab-wheel-rollout-on-the-knees, suspension-standing-rollout]
+animation:
+  file: suspension-kneeling-rollout
+  seconds: 3.8
+  angles:
+    knee: [40, 80]
+    shoulder: [55, 155]
+    elbow: [25, 100]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

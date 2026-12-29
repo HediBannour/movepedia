@@ -1,0 +1,56 @@
+id: mv-1982
+slug: single-arm-straight-arm-pulldown
+name: {en: Single-Arm Straight-Arm Pulldown, fr: "Tirage bras tendu à la poulie, un bras"}
+aliases:
+  en: [One-Arm Straight-Arm Pulldown, Single-Arm Lat Pushdown]
+  fr: []
+pattern: vertical_pull
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: lats, role: primary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand facing the high pulley, a step away, leaning slightly forward. Hold the handle in one hand.
+    - Keep your arm almost straight.
+    - Pull the handle down in an arc to your thigh without turning your trunk.
+    - Let it rise slowly. Change arms after your set.
+  fr:
+    - Debout face à la poulie haute, à un pas, buste légèrement penché vers l'avant. Tenez la poignée dans une main.
+    - Gardez le bras presque tendu.
+    - Tirez la poignée vers la cuisse en arc de cercle, sans tourner le buste.
+    - Laissez-la remonter lentement. Changez de bras après la série.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: elbow-bends-too-much, form: bent}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: body-swings-to-help, form: swing}
+easier: []
+harder: []
+animation:
+  file: single-arm-straight-arm-pulldown
+  seconds: 3.2
+  angles:
+    shoulder: [30, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

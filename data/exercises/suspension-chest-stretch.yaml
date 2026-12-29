@@ -1,0 +1,55 @@
+id: mv-0587
+slug: suspension-chest-stretch
+name: {en: Suspension Chest Stretch, fr: Étirement de la poitrine aux sangles}
+aliases:
+  en: [Suspension Strap Chest Stretch, Suspension Pec Opener Stretch, Suspended Chest Stretch]
+  fr: []
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hold the handles and turn your back to the anchor, arms out to the sides.
+    - Step forward slowly until your chest stretches gently.
+    - Keep your ribs down.
+    - Hold and breathe slowly.
+  fr:
+    - Tenez les poignées, dos à l'attache, bras sur les côtés.
+    - Avancez lentement jusqu'à un étirement doux de la poitrine.
+    - Gardez les côtes basses.
+    - Tenez et respirez lentement.
+breathing: calm
+cautions: [strap]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: going-in-too-fast, form: tempo}
+easier: []
+harder: []
+animation:
+  file: suspension-chest-stretch
+  seconds: 5
+  angles:
+    knee: [25, 45]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

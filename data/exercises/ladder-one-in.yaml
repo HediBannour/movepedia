@@ -1,0 +1,60 @@
+id: mv-1094
+slug: ladder-one-in
+name: {en: Ladder One Foot In, fr: "Échelle, un pied par case"}
+aliases:
+  en: [Agility Ladder Single Step]
+  fr: [Échelle de rythme simple]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, warmup]
+practices: [running]
+equipment: [ladder]
+muscles:
+  - {id: calves, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand at one end of the ladder.
+    - Run through it with one foot in each square.
+    - Stay on the front of your feet and lift your knees a little.
+    - Walk back and start with the other foot.
+  fr:
+    - Placez-vous à un bout de l'échelle.
+    - Traversez-la en posant un pied par case.
+    - Restez sur l'avant des pieds et levez un peu les genoux.
+    - Revenez en marchant et repartez de l'autre pied.
+breathing: rhythm
+cautions: [space]
+mistakes:
+  - {id: looking-at-the-feet, form: neck}
+  - {id: landing-on-the-whole-foot, form: heavy}
+  - {id: torso-leans-back, form: back}
+  - {id: rushing-the-steps}
+  - {id: steps-are-too-long}
+easier: []
+harder: [ladder-two-in]
+animation:
+  file: ladder-one-in
+  seconds: 0.6
+  angles:
+    knee: [35, 100]
+    hip: [40, 75]
+    ankle: [-20, 20]
+    shoulder: [10, 40]
+    elbow: [80, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

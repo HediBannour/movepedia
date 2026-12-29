@@ -1,0 +1,61 @@
+id: mv-1576
+slug: battle-rope-jumping-jack
+name: {en: Battle Rope Jumping Jack, fr: Jumping jack avec cordes ondulatoires}
+aliases:
+  en: [Battle Rope Jacks, Rope Jumping Jacks]
+  fr: [Pantin à la battle rope]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, endurance]
+practices: []
+equipment: [battle_ropes]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: calves, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet together, one end of the rope in each hand at your sides.
+    - Jump your feet apart and swing both rope ends up and out.
+    - Jump back and bring your hands down.
+    - Land softly and keep a steady rhythm.
+  fr:
+    - Debout, pieds joints, un bout de corde dans chaque main, le long du corps.
+    - Sautez en écartant les pieds et montez les deux cordes vers le haut et l'extérieur.
+    - Revenez en sautant et redescendez les mains.
+    - Atterrissez en souplesse, à un rythme régulier.
+breathing: rhythm
+cautions: [impact, cardio]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: arms-stop-too-early, form: half}
+  - {id: torso-leans-forward, form: lean}
+easier: [jumping-jack]
+harder: []
+animation:
+  file: battle-rope-jumping-jack
+  seconds: 1.3
+  angles:
+    knee: [20, 50]
+    hip: [10, 25]
+    hip_side: [5, 20]
+    ankle: [-5, 15]
+    shoulder: [45, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

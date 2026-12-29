@@ -1,0 +1,56 @@
+id: mv-1343
+slug: wise-owl-gazes-backward
+name: {en: Wise Owl Gazes Backward, fr: La chouette regarde derrière elle}
+aliases:
+  en: [Baduanjin Fourth Piece, Looking Backward, Wu Lao Qi Shang]
+  fr: [Baduanjin 4]
+pattern: neck
+position: standing
+level: beginner
+goals: [mobility, posture, recovery]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: neck, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your arms relaxed.
+    - Turn your palms outwards and open your chest.
+    - Turn your head slowly to one side, as if to look behind you; your hips stay still.
+    - Come back to the centre, let your arms rest and change sides.
+  fr:
+    - Debout, bien droit, bras relâchés.
+    - Tournez les paumes vers l'extérieur et ouvrez la poitrine.
+    - Tournez lentement la tête d'un côté, comme pour regarder derrière vous ; le bassin ne bouge pas.
+    - Revenez au centre, relâchez les bras et changez de côté.
+breathing: calm
+cautions: [neckcare]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: torso-turns-as-well, form: turn}
+  - {id: head-tilts-as-it-turns, form: neck}
+easier: []
+harder: []
+animation:
+  file: wise-owl-gazes-backward
+  seconds: 6.6
+  angles:
+    knee: [5, 30]
+    ankle: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

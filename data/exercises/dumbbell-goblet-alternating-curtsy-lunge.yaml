@@ -1,0 +1,60 @@
+id: mv-0041
+slug: dumbbell-goblet-alternating-curtsy-lunge
+name: {en: Dumbbell Goblet Alternating Curtsy Lunge, fr: "Fentes croisées alternées, haltère contre la poitrine"}
+aliases:
+  en: [Alternating Curtsy Lunge with Dumbbell, DB Goblet Curtsy Lunge, Dumbbell Goblet Curtsy Lunge]
+  fr: [Fente révérence, Curtsy lunge]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with your feet hip-width apart. Hold one dumbbell upright against your chest, both hands under the top end.
+    - Step back and across, behind your front leg.
+    - Lower until the back knee is near the floor, hips facing forward.
+    - Push through the front foot and return. Change sides.
+  fr:
+    - Debout, pieds à largeur de hanches. Tenez un haltère à la verticale contre la poitrine, les deux mains sous la partie haute.
+    - Reculez une jambe en la croisant derrière l'autre.
+    - Descendez jusqu'à ce que le genou arrière approche du sol, bassin de face.
+    - Poussez sur le pied avant et revenez. Changez de côté.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: [bodyweight-curtsy-lunge]
+harder: []
+animation:
+  file: dumbbell-goblet-alternating-curtsy-lunge
+  seconds: 5.6
+  angles:
+    knee: [10, 105]
+    hip: [5, 85]
+    hip_side: [0, 15]
+    ankle: [10, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

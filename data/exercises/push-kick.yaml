@@ -1,0 +1,58 @@
+id: mv-1646
+slug: push-kick
+name: {en: Push Kick, fr: Coup de pied poussé}
+aliases:
+  en: [Teep, Foot Jab, Teep Kick]
+  fr: [Teep]
+pattern: balance
+position: standing
+level: beginner
+goals: [power, coordination, balance]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: quads, role: primary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in your guard.
+    - Lift the front knee high in front of you.
+    - "Move your hips forward and straighten the leg: the whole sole pushes the target away."
+    - Bend the knee again and put the foot down. Practise with each leg.
+  fr:
+    - En garde.
+    - Montez haut le genou avant devant vous.
+    - "Avancez les hanches et tendez la jambe : toute la plante du pied repousse la cible."
+    - Repliez le genou et reposez le pied. Entraînez-vous avec chaque jambe.
+breathing: sharp
+cautions: [strike, balance]
+mistakes:
+  - {id: hands-drop-from-the-face, form: guard}
+  - {id: body-falls-back, form: back}
+  - {id: knee-does-not-lift-first, form: low}
+easier: []
+harder: []
+animation:
+  file: push-kick
+  seconds: 2.6
+  angles:
+    knee: [5, 120]
+    hip: [25, 95]
+    hip_side: [10, 25]
+    ankle: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

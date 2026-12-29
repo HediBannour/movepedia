@@ -1,0 +1,62 @@
+id: mv-1665
+slug: lateral-skip
+name: {en: Lateral Skip, fr: Pas sautillés de côté}
+aliases:
+  en: [Side Skip, Lateral A-Skip, Sideways Skip]
+  fr: [Sautiller de côté]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, warmup]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: calves, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand side-on to your direction.
+    - Skip to the side and lift one knee, then the other.
+    - Bring your feet close without crossing them.
+    - Stay on the front of your feet and change direction halfway.
+  fr:
+    - De profil par rapport à la direction.
+    - Sautillez de côté en levant un genou, puis l'autre.
+    - Rapprochez les pieds sans les croiser.
+    - Restez sur l'avant des pieds et changez de sens à mi-parcours.
+breathing: rhythm
+cautions: [impact, space]
+mistakes:
+  - {id: hips-turn-sideways, form: turn}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: knees-stay-too-low, form: low}
+easier: [skipping]
+harder: []
+animation:
+  file: lateral-skip
+  seconds: 1.2
+  angles:
+    knee: [40, 100]
+    hip: [20, 85]
+    hip_side: [0, 15]
+    ankle: [-5, 25]
+    shoulder: [10, 60]
+    elbow: [80, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

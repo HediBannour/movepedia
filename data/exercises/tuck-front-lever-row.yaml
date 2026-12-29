@@ -1,0 +1,58 @@
+id: mv-2002
+slug: tuck-front-lever-row
+name: {en: Tuck Front Lever Row, fr: Tirage en planche dorsale groupée}
+aliases:
+  en: [Tuck Front Lever Pull-Up, Tucked Front Lever Row]
+  fr: [Front lever row groupé]
+pattern: horizontal_pull
+position: hanging
+level: advanced
+goals: [strength, muscle]
+practices: [calisthenics]
+equipment: [pullup_bar]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: core, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms.
+    - Bring your knees to your chest and lean back.
+    - Pull the bar towards your hips until your back is horizontal.
+    - Bend your elbows and pull your body up towards the bar, back level.
+    - Lower slowly until your arms are straight, without letting your hips drop.
+  fr:
+    - Suspendez-vous à la barre, bras tendus.
+    - Ramenez les genoux vers la poitrine et basculez en arrière.
+    - Tirez la barre vers les hanches jusqu'à avoir le dos horizontal.
+    - Pliez les coudes et tirez le corps vers la barre, dos à l'horizontale.
+    - Redescendez lentement jusqu'à tendre les bras, sans laisser tomber les hanches.
+breathing: lift
+cautions: [hang, hard]
+mistakes:
+  - {id: elbows-stop-too-early, form: half}
+  - {id: hips-drop, form: low}
+easier: [tuck-front-lever]
+harder: []
+animation:
+  file: tuck-front-lever-row
+  seconds: 3.4
+  angles:
+    elbow: [25, 65]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

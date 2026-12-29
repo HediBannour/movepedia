@@ -1,0 +1,60 @@
+id: mv-0963
+slug: kettlebell-figure-eight
+name: {en: Kettlebell Figure Eight, fr: Huit au kettlebell}
+aliases:
+  en: [Figure-8 Pass]
+  fr: [Passage en huit]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [coordination, conditioning]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: core, role: primary}
+  - {id: quads, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet wide, hips back and back straight.
+    - Pass the kettlebell between your legs from one hand to the other.
+    - Bring it around the outside of the leg and pass it again.
+    - Draw a slow eight, then change direction.
+  fr:
+    - Pieds écartés, hanches en arrière, dos droit.
+    - Passez le kettlebell entre les jambes, d'une main à l'autre.
+    - Faites-le tourner à l'extérieur de la jambe et repassez-le.
+    - Dessinez un huit lent, puis changez de sens.
+breathing: rhythm
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: legs-stay-too-straight, form: stand}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: kettlebell-figure-eight
+  seconds: 3.6
+  angles:
+    shoulder: [45, 100]
+    elbow: [5, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

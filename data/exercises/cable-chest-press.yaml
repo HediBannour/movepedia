@@ -1,0 +1,57 @@
+id: mv-0262
+slug: cable-chest-press
+name: {en: Cable Chest Press, fr: Développé debout à la poulie}
+aliases:
+  en: [Standing Cable Chest Press, Standing Cable Press, Upright Cable Press]
+  fr: []
+pattern: horizontal_push
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your back to two pulleys set at chest height, feet hip-width apart, a handle in each hand beside your chest.
+    - Lean forward a little and tighten your trunk.
+    - Push both hands forward until your arms are straight.
+    - Return slowly.
+  fr:
+    - Debout, dos à deux poulies réglées à hauteur de poitrine, pieds à largeur de hanches, une poignée dans chaque main près de la poitrine.
+    - Penchez-vous légèrement vers l'avant et gainez le buste.
+    - Poussez les deux mains vers l'avant jusqu'à tendre les bras.
+    - Revenez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-flare-out, form: flare}
+easier: []
+harder: []
+animation:
+  file: cable-chest-press
+  seconds: 3.2
+  angles:
+    shoulder: [55, 90]
+    elbow: [25, 140]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

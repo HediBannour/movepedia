@@ -1,0 +1,59 @@
+id: mv-0692
+slug: eagle-pose
+name: {en: Eagle Pose, fr: Posture de l'aigle}
+aliases:
+  en: [Garudasana]
+  fr: [Garudasana]
+pattern: balance
+position: standing
+level: intermediate
+goals: [balance, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Bend your knees slightly and cross one thigh over the other.
+    - Cross your arms in front of you, elbows bent, and bring your palms closer.
+    - Sit back a little and lengthen your back.
+    - Hold, breathe, then change sides.
+  fr:
+    - Pliez un peu les genoux et croisez une cuisse sur l'autre.
+    - Croisez les bras devant vous, coudes pliés, et rapprochez les paumes.
+    - Reculez un peu les fesses et allongez le dos.
+    - Tenez, respirez, puis changez de côté.
+breathing: hold
+cautions: [balance, knee]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: hip-drops-to-the-side, form: side}
+easier: [tree-pose]
+harder: [warrior-iii]
+animation:
+  file: eagle-pose
+  seconds: 6.4
+  angles:
+    knee: [35, 110]
+    hip: [10, 60]
+    hip_side: [0, 40]
+    ankle: [20, 35]
+    shoulder: [85, 145]
+    elbow: [5, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

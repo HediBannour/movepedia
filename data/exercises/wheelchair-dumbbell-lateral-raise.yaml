@@ -1,0 +1,52 @@
+id: mv-0825
+slug: wheelchair-dumbbell-lateral-raise
+name: {en: Wheelchair Dumbbell Lateral Raise, fr: "Élévation latérale en fauteuil, haltères"}
+aliases:
+  en: [Seated Lateral Raise]
+  fr: [Élévations latérales en fauteuil]
+pattern: shoulder_raise
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [wheelchair, dumbbell]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock the brakes and hold a light dumbbell in each hand beside the wheels.
+    - Raise your arms out to the sides, elbows slightly bent.
+    - Stop at shoulder height.
+    - Lower slowly without touching the wheels.
+  fr:
+    - Bloquez les freins, un haltère léger dans chaque main à côté des roues.
+    - Levez les bras sur les côtés, coudes à peine pliés.
+    - Arrêtez-vous à hauteur d'épaules.
+    - Redescendez lentement sans toucher les roues.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: body-swings-to-help, form: swing}
+easier: []
+harder: []
+animation:
+  file: wheelchair-dumbbell-lateral-raise
+  seconds: 3.2
+  angles:
+    shoulder: [25, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: [sensitive]
+audience: [wheelchair]
+reviews: []
+translations: {fr: machine}

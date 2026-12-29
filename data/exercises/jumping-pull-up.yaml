@@ -1,0 +1,61 @@
+id: mv-1996
+slug: jumping-pull-up
+name: {en: Jumping Pull-Up, fr: Traction sautée}
+aliases:
+  en: [Jump Pull-Up, Assisted Jumping Pull-Up]
+  fr: [Jumping pull-up]
+pattern: vertical_pull
+position: hanging
+level: beginner
+goals: [strength, conditioning]
+practices: []
+equipment: [pullup_bar, box]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand on a box under the bar and hold it with bent knees and straight arms.
+    - Jump up a little and pull at the same time.
+    - Use your legs only as much as you need to bring your chin above the bar.
+    - Lower yourself slowly back onto the box.
+  fr:
+    - Debout sur une caisse sous la barre, tenez-la genoux pliés, bras tendus.
+    - Sautez légèrement et tirez en même temps.
+    - N'aidez avec les jambes que le nécessaire pour passer le menton au-dessus de la barre.
+    - Redescendez lentement jusqu'à la caisse.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: lowering-too-fast, form: tempo}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: [pull-ups]
+animation:
+  file: jumping-pull-up
+  seconds: 2.6
+  angles:
+    knee: [45, 90]
+    hip: [5, 45]
+    shoulder: [60, 155]
+    elbow: [20, 145]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

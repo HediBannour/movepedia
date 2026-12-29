@@ -1,0 +1,52 @@
+id: mv-1125
+slug: band-overhead-triceps-extension
+name: {en: Band Overhead Triceps Extension, fr: Extension des triceps à l'élastique au-dessus de la tête}
+aliases:
+  en: [Banded French Press]
+  fr: [Extension nuque à l'élastique]
+pattern: elbow_extension
+position: standing
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [band]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand on one end of the band and hold the other behind your head.
+    - Point your elbows up.
+    - Straighten your arms towards the ceiling.
+    - Bend them again slowly.
+  fr:
+    - Debout sur une extrémité de l'élastique, tenez l'autre derrière la tête.
+    - Pointez les coudes vers le haut.
+    - Tendez les bras vers le plafond.
+    - Repliez-les lentement.
+breathing: lift
+cautions: [band, elbow]
+mistakes:
+  - {id: elbows-spread-apart, form: flare}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: band-overhead-triceps-extension
+  seconds: 3.2
+  angles:
+    elbow: [10, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

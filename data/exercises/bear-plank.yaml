@@ -1,0 +1,54 @@
+id: mv-1016
+slug: bear-plank
+name: {en: Bear Plank, fr: Planche ours}
+aliases:
+  en: [Hovering Tabletop, Beast Hold]
+  fr: [Quatre pattes genoux décollés]
+pattern: trunk_stability
+position: quadruped
+level: beginner
+goals: [strength, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: quads, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - On all fours, hands under your shoulders, knees under your hips.
+    - Tuck your toes and lift your knees just off the floor.
+    - Keep your back flat like a table.
+    - Hold and breathe.
+  fr:
+    - À quatre pattes, mains sous les épaules, genoux sous les hanches.
+    - Accrochez les orteils et décollez à peine les genoux.
+    - Gardez le dos plat comme une table.
+    - Tenez en respirant.
+breathing: hold
+cautions: [wrist]
+mistakes:
+  - {id: hips-rise-above-the-shoulders, form: high}
+  - {id: back-rounds, form: back}
+  - {id: holding-the-breath}
+easier: []
+harder: [bear-plank-shoulder-tap]
+animation:
+  file: bear-plank
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

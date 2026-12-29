@@ -1,0 +1,61 @@
+id: mv-0406
+slug: kettlebell-gorilla-row
+name: {en: Kettlebell Gorilla Row, fr: Tirage du gorille}
+aliases:
+  en: [KB Gorilla Row, Alternating Kettlebell Row Wide Stance, Double Kettlebell Gorilla Row, Gorilla Row]
+  fr: [Gorilla row]
+pattern: horizontal_pull
+position: standing
+level: intermediate
+goals: [strength, conditioning]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand wide with two kettlebells between your feet and bend forward, back flat.
+    - Hold both handles.
+    - Pull one bell to your hip while you push the other into the floor.
+    - Put it down and change sides.
+  fr:
+    - Jambes écartées, deux kettlebells entre les pieds, penchez-vous dos plat.
+    - Tenez les deux poignées.
+    - Tirez une charge vers la hanche en appuyant l'autre dans le sol.
+    - Reposez-la et changez de côté.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: body-jerks-up, form: swing}
+  - {id: elbows-stop-too-early, form: half}
+easier: []
+harder: []
+animation:
+  file: kettlebell-gorilla-row
+  seconds: 4.6
+  angles:
+    shoulder: [50, 70]
+    elbow: [20, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

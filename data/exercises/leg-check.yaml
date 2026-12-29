@@ -1,0 +1,57 @@
+id: mv-1647
+slug: leg-check
+name: {en: Leg Check, fr: Blocage avec le tibia}
+aliases:
+  en: [Shin Block, Shin Check, Muay Thai Leg Check]
+  fr: [Check de tibia]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, coordination]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in your guard.
+    - Lift the front knee towards your elbow, shin turned slightly outwards.
+    - Pull your toes up, keep your hands high and stay tall on the standing leg.
+    - Put the foot down quickly and be ready to move. Practise with each leg.
+  fr:
+    - En garde.
+    - Montez le genou avant vers le coude, tibia légèrement tourné vers l'extérieur.
+    - Relevez les orteils, gardez les mains hautes et grandissez-vous sur la jambe d'appui.
+    - Reposez vite le pied, prêt à bouger. Entraînez-vous avec chaque jambe.
+breathing: sharp
+cautions: [balance]
+mistakes:
+  - {id: hands-drop-from-the-face, form: guard}
+  - {id: knees-stay-too-low, form: low}
+  - {id: body-falls-back, form: back}
+easier: []
+harder: [front-kick]
+animation:
+  file: leg-check
+  seconds: 2.4
+  angles:
+    knee: [35, 100]
+    hip: [25, 80]
+    hip_side: [20, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

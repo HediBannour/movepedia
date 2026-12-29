@@ -1,0 +1,53 @@
+id: mv-1933
+slug: cable-preacher-curl
+name: {en: Cable Preacher Curl, fr: Flexion au pupitre à la poulie}
+aliases:
+  en: [Cable Preacher Bench Curl, Low-Pulley Preacher Curl]
+  fr: [Curl pupitre à la poulie]
+pattern: elbow_flexion
+position: seated
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [cable, preacher_bench]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place the preacher bench in front of a low pulley. Rest the backs of your upper arms on the pad and hold the bar with your palms up.
+    - Bend your elbows and lift the weight.
+    - Keep your upper arms on the pad.
+    - Lower slowly and stop just before your arms are fully straight.
+  fr:
+    - Placez le pupitre devant une poulie basse. Posez l'arrière des bras sur le coussin et tenez la barre paumes vers le haut.
+    - Pliez les coudes et montez la charge.
+    - Gardez les bras posés sur le pupitre.
+    - Redescendez lentement et arrêtez-vous juste avant l'extension complète.
+breathing: lift
+cautions: [elbow]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: wrists-bend-back, form: wrists}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: cable-preacher-curl
+  seconds: 3.2
+  angles:
+    elbow: [15, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

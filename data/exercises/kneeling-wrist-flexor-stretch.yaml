@@ -1,0 +1,55 @@
+id: mv-1629
+slug: kneeling-wrist-flexor-stretch
+name: {en: Kneeling Wrist Flexor Stretch, fr: Étirement des avant-bras à quatre pattes}
+aliases:
+  en: [Quadruped Wrist Flexor Stretch, Fingers-Back Wrist Stretch, Reverse Wrist Stretch]
+  fr: [Étirement des poignets doigts vers les genoux]
+pattern: stretch
+position: quadruped
+level: beginner
+goals: [mobility, warmup, recovery]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Kneel on all fours and turn your hands so that your fingers point to your knees, palms flat.
+    - Straighten your elbows without locking them.
+    - Move your hips slowly back until your forearms stretch.
+    - Keep your palms on the floor, breathe, and stop before any pain.
+  fr:
+    - À quatre pattes, tournez les mains pour que les doigts pointent vers les genoux, paumes à plat.
+    - Tendez les coudes sans les verrouiller.
+    - Reculez lentement les hanches jusqu'à étirer les avant-bras.
+    - Gardez les paumes au sol, respirez, et arrêtez avant toute douleur.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: palms-come-off-the-floor, form: "off"}
+  - {id: elbows-bend, form: bent}
+easier: [seated-wrist-flexor-stretch]
+harder: []
+animation:
+  file: kneeling-wrist-flexor-stretch
+  seconds: 5.4
+  angles:
+    knee: [65, 85]
+    hip: [50, 75]
+    shoulder: [65, 80]
+    elbow: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-0277
+slug: kettlebell-seated-overhead-press
+name: {en: Kettlebell Seated Overhead Press, fr: Développé assis avec kettlebells}
+aliases:
+  en: [Seated KB Press, KB Seated Shoulder Press, Seated Kettlebell Shoulder Press, Seated Double Kettlebell Press]
+  fr: []
+pattern: vertical_push
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [kettlebell, bench]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall with your feet flat and hold a kettlebell in each hand at shoulder height, resting on your forearms.
+    - Tighten your belly and keep your back in place.
+    - Push the weight straight up until your arms are straight.
+    - Lower it slowly to your shoulders.
+  fr:
+    - Asseyez-vous droit, pieds à plat, un kettlebell dans chaque main à hauteur d'épaules, posé sur l'avant-bras.
+    - Serrez le ventre et gardez le dos en place.
+    - Poussez la charge à la verticale jusqu'à tendre les bras.
+    - Redescendez-la lentement aux épaules.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: weight-drifts-forward, form: front}
+easier: []
+harder: []
+animation:
+  file: kettlebell-seated-overhead-press
+  seconds: 3.2
+  angles:
+    shoulder: [10, 165]
+    elbow: [20, 150]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

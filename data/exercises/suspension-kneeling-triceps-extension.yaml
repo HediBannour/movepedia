@@ -1,0 +1,58 @@
+id: mv-0584
+slug: suspension-kneeling-triceps-extension
+name: {en: Suspension Kneeling Triceps Extension, fr: Extension des bras à genoux aux sangles}
+aliases:
+  en: [Suspension Strap Kneeling Triceps Press, Suspension Kneeling Skullcrusher, Suspended Kneeling Triceps Extension]
+  fr: []
+pattern: elbow_extension
+position: kneeling
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [straps, mat]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: core, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel on a mat with your back to the anchor and hold the handles in front of you. Lean forward on straight arms.
+    - Keep your elbows pointing forward.
+    - Bend only your elbows until your hands are beside your head.
+    - Straighten your arms again.
+  fr:
+    - À genoux sur un tapis, dos au point d'attache, tenez les poignées devant vous. Penchez-vous, bras tendus.
+    - Gardez les coudes vers l'avant.
+    - Pliez seulement les coudes jusqu'à avoir les mains près de la tête.
+    - Tendez de nouveau les bras.
+breathing: lower
+cautions: [strap, elbow]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: [suspension-standing-triceps-extension]
+animation:
+  file: suspension-kneeling-triceps-extension
+  seconds: 3.2
+  angles:
+    knee: [45, 60]
+    shoulder: [70, 95]
+    elbow: [25, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

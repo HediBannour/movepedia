@@ -1,0 +1,59 @@
+id: mv-0249
+slug: bench-dips
+name: {en: Bench Dips, fr: Dips sur banc}
+aliases:
+  en: [Bench Dip, Tricep Bench Dips]
+  fr: []
+pattern: vertical_push
+position: support
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [bench]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: chest, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on the edge of a bench, hands next to your hips, and slide your hips off the front.
+    - Bend your elbows, pointing back, and lower your hips close to the bench.
+    - Stop when your upper arms are about level.
+    - Push up until your arms are straight.
+  fr:
+    - Asseyez-vous au bord d'un banc, mains à côté des hanches, et avancez le bassin hors du banc.
+    - Pliez les coudes vers l'arrière et descendez le bassin près du banc.
+    - Arrêtez-vous quand les bras sont à peu près horizontaux.
+    - Poussez jusqu'à tendre les bras.
+breathing: lower
+cautions: [shoulder]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: elbows-flare-out, form: flare}
+easier: [machine-dips, floor-dips]
+harder: [parallel-bar-dips, feet-elevated-bench-dips]
+animation:
+  file: bench-dips
+  seconds: 3.2
+  angles:
+    knee: [10, 60]
+    hip: [60, 105]
+    shoulder: [25, 75]
+    elbow: [5, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

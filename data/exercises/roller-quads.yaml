@@ -1,0 +1,67 @@
+id: mv-1200
+slug: roller-quads
+name: {en: Quad Foam Rolling, fr: Automassage des cuisses au rouleau}
+aliases:
+  en: [Foam Rolling the Thighs]
+  fr: [Rouleau sur les quadriceps]
+pattern: mobility
+position: prone
+level: beginner
+goals: [recovery, mobility]
+practices: [massage]
+equipment: [roller]
+muscles:
+  - {id: quads, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your stomach with a roller under one thigh.
+    - Lean on your forearms and the other leg.
+    - Roll slowly from the hip to just above the knee.
+    - Pause where it feels tight and breathe. Change legs.
+  fr:
+    - À plat ventre, un rouleau sous une cuisse.
+    - Appuyez-vous sur les avant-bras et l'autre jambe.
+    - Roulez lentement de la hanche jusqu'au-dessus du genou.
+    - Arrêtez-vous là où ça tire et respirez. Changez de jambe.
+breathing: calm
+cautions: [massage]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: head-drops-forward, form: neck}
+  - {id: rolling-too-fast, form: tempo}
+  - {id: rolling-over-a-joint}
+  - {id: holding-the-breath}
+easier: []
+harder: []
+animation:
+  file: roller-quads
+  seconds: 5.6
+  angles:
+    hip: [5, 20]
+    shoulder: [65, 110]
+    elbow: [65, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence:
+  - doi: 10.1007/s40279-022-01699-8
+    authors: Konrad et al.
+    title: "Foam Rolling Training Effects on Range of Motion: A Systematic Review and Meta-Analysis"
+    year: 2022
+    read: abstract
+    claim:
+      en: Over several weeks, rolling this part of the thigh gave the joint more movement.
+      fr: Sur plusieurs semaines, rouler cette partie de la cuisse a donné plus d'amplitude à l'articulation.
+    passage: Foam rolling increased joint ROM when applied to hamstrings and quadriceps
+    level: meta-analysis
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

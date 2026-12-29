@@ -1,0 +1,54 @@
+id: mv-0225
+slug: ez-bar-skullcrusher
+name: {en: EZ Bar Skullcrusher, fr: Extension des bras allongé à la barre EZ}
+aliases:
+  en: [Skull Crusher, EZ-Bar Lying Triceps Extension, EZ Curl Bar Skullcrusher, Skull Crusher EZ Bar]
+  fr: [Barre au front, Skullcrusher]
+pattern: elbow_extension
+position: supine
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [ez_bar, bench]
+muscles:
+  - {id: triceps, role: primary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench and hold the EZ bar by its angled parts above your shoulders, arms straight, wrists straight.
+    - Keep your upper arms still and bend only your elbows.
+    - Lower the weight slowly towards the top of your head.
+    - Straighten your arms again.
+  fr:
+    - Allongez-vous sur le banc, la barre EZ au-dessus des épaules, tenue par ses parties inclinées, bras tendus, poignets droits.
+    - Gardez le haut des bras immobile et pliez seulement les coudes.
+    - Descendez lentement la charge vers le haut de la tête.
+    - Tendez de nouveau les bras.
+breathing: lower
+cautions: [elbow]
+mistakes:
+  - {id: elbows-spread-apart, form: wide}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: hips-come-off-the-bench, form: hips}
+easier: []
+harder: []
+animation:
+  file: ez-bar-skullcrusher
+  seconds: 3.4
+  angles:
+    elbow: [10, 95]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

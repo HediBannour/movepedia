@@ -1,0 +1,59 @@
+id: mv-1742
+slug: safety-bar-split-squat
+name: {en: Safety Bar Split Squat, fr: Squat en fente à la barre à poignées}
+aliases:
+  en: [SSB Split Squat, Safety Squat Bar Split Squat, Yoke Bar Split Squat]
+  fr: [Squat en fente à la barre de sécurité]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Rest the pads of the safety bar on your shoulders and hold its handles in front of you. Stand in a long stride, the back heel lifted.
+    - Lower straight down until the back knee is just above the floor.
+    - Keep your front heel down and your knee in line with your toes.
+    - Push through the front foot to rise. Your feet stay in place. Change legs after your set.
+  fr:
+    - Posez les coussins de la barre à poignées sur les épaules et tenez les poignées devant vous. Placez-vous en grande fente, talon arrière décollé.
+    - Descendez à la verticale jusqu'à ce que le genou arrière soit juste au-dessus du sol.
+    - Gardez le talon avant au sol et le genou dans l'axe des orteils.
+    - Poussez sur le pied avant pour remonter. Les pieds ne bougent pas. Changez de jambe après la série.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: []
+harder: []
+animation:
+  file: safety-bar-split-squat
+  seconds: 3.8
+  angles:
+    knee: [25, 105]
+    hip: [35, 85]
+    ankle: [0, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

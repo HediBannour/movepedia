@@ -1,0 +1,60 @@
+id: mv-0836
+slug: standing-ab-wheel-rollout
+name: {en: Standing Ab Wheel Rollout, fr: Roue abdominale debout}
+aliases:
+  en: [Standing Ab Rollout]
+  fr: [Ab wheel debout]
+pattern: trunk_stability
+position: standing
+level: advanced
+goals: [strength]
+practices: []
+equipment: [ab_wheel]
+muscles:
+  - {id: core, role: primary}
+  - {id: lats, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand and place the wheel on the floor in front of your feet.
+    - Tighten your belly and buttocks.
+    - Roll forward slowly until your body is long and low.
+    - Pull the wheel back towards your feet. Use a wall to limit the distance at first.
+  fr:
+    - Debout, posez la roue au sol devant les pieds.
+    - Serrez le ventre et les fessiers.
+    - Roulez lentement vers l'avant jusqu'à être allongé près du sol.
+    - Ramenez la roue vers les pieds. Au début, limitez la distance avec un mur.
+breathing: lift
+cautions: [lowback, hard]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: hips-drop, form: sag}
+  - {id: rushing-the-reps, form: tempo}
+easier: [ab-wheel-rollout-on-the-knees]
+harder: []
+animation:
+  file: standing-ab-wheel-rollout
+  seconds: 4.6
+  angles:
+    knee: [5, 65]
+    hip: [5, 140]
+    ankle: [15, 35]
+    shoulder: [105, 140]
+    elbow: [15, 70]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

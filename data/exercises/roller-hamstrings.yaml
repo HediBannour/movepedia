@@ -1,0 +1,64 @@
+id: mv-1201
+slug: roller-hamstrings
+name: {en: Hamstring Foam Rolling, fr: Automassage des ischios au rouleau}
+aliases:
+  en: [Foam Rolling the Back of the Thighs]
+  fr: [Rouleau sur l'arrière des cuisses]
+pattern: mobility
+position: seated
+level: beginner
+goals: [recovery, mobility]
+practices: [massage]
+equipment: [roller]
+muscles:
+  - {id: hamstrings, role: primary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit with a roller under your thighs, hands behind you.
+    - Lift your hips a little.
+    - Roll slowly from the buttocks to just above the knees.
+    - Cross your ankles to press a little more.
+  fr:
+    - Asseyez-vous, un rouleau sous les cuisses, mains derrière vous.
+    - Décollez légèrement les hanches.
+    - Roulez lentement des fesses jusqu'au-dessus des genoux.
+    - Croisez les chevilles pour appuyer un peu plus.
+breathing: calm
+cautions: [massage]
+mistakes:
+  - {id: shoulders-sink-to-the-ears, form: sink}
+  - {id: knees-bend, form: knees}
+  - {id: rolling-too-fast, form: tempo}
+  - {id: rolling-over-a-joint}
+easier: []
+harder: []
+animation:
+  file: roller-hamstrings
+  seconds: 5.6
+  angles:
+    shoulder: [25, 55]
+    elbow: [5, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence:
+  - doi: 10.1007/s40279-022-01699-8
+    authors: Konrad et al.
+    title: "Foam Rolling Training Effects on Range of Motion: A Systematic Review and Meta-Analysis"
+    year: 2022
+    read: abstract
+    claim:
+      en: Over several weeks, rolling this part of the thigh gave the joint more movement.
+      fr: Sur plusieurs semaines, rouler cette partie de la cuisse a donné plus d'amplitude à l'articulation.
+    passage: Foam rolling increased joint ROM when applied to hamstrings and quadriceps
+    level: meta-analysis
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

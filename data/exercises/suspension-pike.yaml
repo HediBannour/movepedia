@@ -1,0 +1,57 @@
+id: mv-0591
+slug: suspension-pike
+name: {en: Suspension Pike, fr: "Montée des hanches, pieds dans les sangles"}
+aliases:
+  en: [Suspension Strap Pike, Suspended Plank Pike, Suspended Pike]
+  fr: []
+pattern: trunk_stability
+position: plank
+level: advanced
+goals: [strength]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Put your feet in the straps and take a push-up position.
+    - Make one straight line from your head to your heels.
+    - Tighten your belly and buttocks. Lift your hips high with straight legs and return slowly.
+    - Your hips never sink.
+  fr:
+    - Pieds dans les sangles, prenez la position de pompe.
+    - Formez une ligne droite de la tête aux talons.
+    - Serrez le ventre et les fessiers. Montez les hanches, jambes tendues, et revenez lentement.
+    - Le bassin ne s'affaisse jamais.
+breathing: hold
+cautions: [strap, wrist]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: only-half-of-the-way-hips, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: [suspension-knee-tuck]
+harder: []
+animation:
+  file: suspension-pike
+  seconds: 3.6
+  angles:
+    hip: [0, 85]
+    shoulder: [75, 125]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

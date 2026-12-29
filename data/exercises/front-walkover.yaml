@@ -1,0 +1,63 @@
+id: mv-1420
+slug: front-walkover
+name: {en: Front Walkover, fr: Souplesse avant}
+aliases:
+  en: [Forward Walkover, Gymnastics Front Walkover]
+  fr: [Souplesse avant en gymnastique]
+pattern: balance
+position: standing
+level: advanced
+goals: [mobility, coordination, balance]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with one foot in front, arms up beside your ears.
+    - Step forward, put both hands on the floor and swing your back leg up.
+    - Let the first foot come down on the other side while your legs stay wide apart and your back arches.
+    - Push through your hands, bring your hips over that foot and stand up, arms still beside your ears.
+  fr:
+    - Debout, bien droit, un pied devant, bras levés près des oreilles.
+    - Avancez, posez les deux mains au sol et lancez la jambe arrière vers le haut.
+    - Laissez le premier pied se poser de l'autre côté, jambes bien écartées et dos en arc.
+    - Repoussez le sol avec les mains, amenez les hanches au-dessus de ce pied et relevez-vous, bras toujours près des oreilles.
+breathing: rhythm
+cautions: [acrobatic, spine]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: hips-stay-behind-the-hands, form: low}
+  - {id: legs-stay-together, form: split}
+easier: []
+harder: []
+animation:
+  file: front-walkover
+  seconds: 4.6
+  angles:
+    knee: [5, 75]
+    hip: [-100, 65]
+    ankle: [-35, 40]
+    shoulder: [110, 175]
+    elbow: [5, 75]
+    spine: [0, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,43 @@
+id: mv-1199
+slug: progressive-muscle-relaxation
+name: {en: Progressive Muscle Relaxation, fr: Relaxation musculaire progressive}
+aliases:
+  en: [Tense-and-Release Relaxation, Jacobson Relaxation]
+  fr: [Relaxation de Jacobson]
+pattern: mobility
+position: supine
+level: beginner
+goals: [recovery, daily]
+practices: [breathing]
+equipment: [mat]
+muscles: []
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie down or sit in a quiet place.
+    - Tighten your feet and calves for a few seconds, then let go completely.
+    - Move up through your legs, belly, hands, arms and face.
+    - Finish with a few quiet breaths.
+  fr:
+    - Allongez-vous ou asseyez-vous au calme.
+    - Contractez les pieds et les mollets quelques secondes, puis relâchez complètement.
+    - Remontez par les jambes, le ventre, les mains, les bras et le visage.
+    - Terminez par quelques respirations calmes.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: holding-the-breath}
+  - {id: forcing-until-it-hurts}
+easier: []
+harder: []
+animation: null
+sources:
+  - id: movepedia
+    for: [text, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

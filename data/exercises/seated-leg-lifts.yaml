@@ -1,0 +1,54 @@
+id: mv-0794
+slug: seated-leg-lifts
+name: {en: Seated Leg Lifts, fr: "Lever des jambes tendues, assis"}
+aliases:
+  en: [Pike Leg Lifts, Seated Pike Compressions]
+  fr: [Compressions jambes tendues]
+pattern: trunk_flexion
+position: seated
+level: intermediate
+goals: [strength, mobility]
+practices: [calisthenics]
+equipment: [mat]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your legs straight and place your hands on the floor beside your thighs.
+    - Sit tall and tighten your thighs.
+    - Lift both legs without leaning back.
+    - Lower them slowly.
+  fr:
+    - Asseyez-vous, jambes tendues, mains au sol à côté des cuisses.
+    - Redressez-vous et serrez les cuisses.
+    - Levez les deux jambes sans partir en arrière.
+    - Redescendez lentement.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: knees-bend, form: knees}
+  - {id: torso-leans-back, form: swing}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [l-sit-on-the-floor]
+animation:
+  file: seated-leg-lifts
+  seconds: 2.2
+  angles:
+    hip: [105, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

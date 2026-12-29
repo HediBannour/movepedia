@@ -1,0 +1,54 @@
+id: mv-0370
+slug: towel-isometric-curls
+name: {en: Towel Isometric Curls, fr: Flexion des bras tenue avec serviette}
+aliases:
+  en: [Isometric Towel Curl, Towel Bicep Curl]
+  fr: []
+pattern: elbow_flexion
+position: standing
+level: beginner
+goals: [strength]
+practices: []
+equipment: [towel]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand on the middle of a towel and hold both ends, elbows at a right angle.
+    - Pull up steadily as if you wanted to do a curl; the towel does not move.
+    - Build up the effort over a few seconds.
+    - Hold, then release slowly.
+  fr:
+    - Debout au milieu d'une serviette, tenez les deux bouts, coudes à angle droit.
+    - Tirez vers le haut de façon continue ; la serviette ne bouge pas.
+    - Augmentez l'effort en quelques secondes.
+    - Tenez, puis relâchez doucement.
+breathing: hold
+cautions: [hold]
+mistakes:
+  - {id: elbows-drift-forward, form: drift}
+  - {id: wrists-bend-back, form: wrists}
+  - {id: upper-back-slouches, form: slouch}
+easier: []
+harder: []
+animation:
+  file: towel-isometric-curls
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

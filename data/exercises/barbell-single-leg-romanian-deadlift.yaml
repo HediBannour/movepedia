@@ -1,0 +1,60 @@
+id: mv-1773
+slug: barbell-single-leg-romanian-deadlift
+name: {en: Barbell Single-Leg Romanian Deadlift, fr: Soulevé de terre sur une jambe à la barre}
+aliases:
+  en: [Single-Leg Barbell RDL, One-Leg Barbell Romanian Deadlift]
+  fr: []
+pattern: hinge
+position: standing
+level: advanced
+goals: [strength, balance]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg with the knee slightly bent. Hold the barbell in front of your thighs, palms facing you.
+    - Tip forward from the hip and let the free leg rise behind you.
+    - Keep your hips level and your back flat until you feel the thigh stretch.
+    - Push the hip forward and return to standing. Change sides.
+  fr:
+    - Debout sur une jambe, genou légèrement plié. Tenez la barre devant les cuisses, paumes vers vous.
+    - Basculez vers l'avant à partir de la hanche et laissez la jambe libre monter derrière vous.
+    - Gardez le bassin horizontal et le dos plat jusqu'à l'étirement de la cuisse.
+    - Poussez la hanche vers l'avant et redressez-vous. Changez de côté.
+breathing: brace
+cautions: [back, balance]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: head-is-thrown-back, form: neck}
+easier: [single-leg-dumbbell-romanian-deadlift]
+harder: []
+animation:
+  file: barbell-single-leg-romanian-deadlift
+  seconds: 4.4
+  angles:
+    knee: [5, 45]
+    hip: [0, 110]
+    shoulder: [15, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

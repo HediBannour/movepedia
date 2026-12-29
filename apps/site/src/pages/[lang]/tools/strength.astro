@@ -1,0 +1,14 @@
+---
+import type { Language } from '@movepedia/data'
+import ToolPage from '@/components/ToolPage.astro'
+import { tools } from '@/i18n/tools'
+import Strength from '@/islands/Strength'
+import { languages } from '@/lib/library'
+
+export const getStaticPaths = () => languages.map((lang) => ({ params: { lang } }))
+const language = Astro.params.lang as Language
+---
+
+<ToolPage language={language} id="strength" how={tools[language].strength.how} links={[{ title: "Brzycki, Journal of Physical Education, Recreation & Dance, 1993", href: "https://doi.org/10.1080/07303084.1993.10606684" }, { title: "LeSuer, Journal of Strength and Conditioning Research, 1997", href: "https://doi.org/10.1519/00124278-199711000-00001" }]}>
+  <Strength client:load language={language} />
+</ToolPage>

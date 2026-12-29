@@ -1,0 +1,58 @@
+id: mv-1234
+slug: stair-climbing
+name: {en: Stair Climbing, fr: Monter des escaliers}
+aliases:
+  en: [Walking Up Stairs, Taking the Stairs]
+  fr: [Montée d'escaliers]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [daily, conditioning, strength]
+practices: []
+equipment: [step]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Keep one hand near the handrail.
+    - Place your whole foot on the step.
+    - Push through your heel and stand tall.
+    - Come down slowly, one foot after the other.
+  fr:
+    - Gardez une main près de la rampe.
+    - Posez tout le pied sur la marche.
+    - Poussez dans le talon et grandissez-vous.
+    - Redescendez lentement, un pied après l'autre.
+breathing: rhythm
+cautions: [cardio, balance]
+mistakes:
+  - {id: torso-leans-too-far-forward, form: forward}
+  - {id: heel-hangs-off-the-step, form: toes}
+  - {id: knees-cave-in, form: knees}
+easier: []
+harder: [stair-run]
+animation:
+  file: stair-climbing
+  seconds: 1.4
+  angles:
+    knee: [25, 95]
+    hip: [10, 60]
+    ankle: [-5, 25]
+    shoulder: [15, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

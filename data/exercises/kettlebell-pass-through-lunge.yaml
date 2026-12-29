@@ -1,0 +1,61 @@
+id: mv-0970
+slug: kettlebell-pass-through-lunge
+name: {en: Kettlebell Pass-Through Lunge, fr: Fente avec passage sous la jambe}
+aliases:
+  en: [Tactical Lunge]
+  fr: [Fente tactique]
+pattern: lunge
+position: standing
+level: intermediate
+goals: [coordination, strength]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with a kettlebell in one hand.
+    - Step back into a lunge with the leg on that side.
+    - Pass the bell under the front thigh to the other hand.
+    - Stand up and do the same on the other side.
+  fr:
+    - Debout, un kettlebell dans une main.
+    - Reculez en fente avec la jambe de ce côté.
+    - Passez-le sous la cuisse avant, dans l'autre main.
+    - Relevez-vous et faites de même de l'autre côté.
+breathing: rhythm
+cautions: [knee, balance]
+mistakes:
+  - {id: knee-caves-in, form: knee}
+  - {id: back-rounds, form: back}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: kettlebell-pass-through-lunge
+  seconds: 7.6
+  angles:
+    knee: [15, 105]
+    hip: [5, 145]
+    ankle: [10, 50]
+    shoulder: [15, 55]
+    elbow: [5, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

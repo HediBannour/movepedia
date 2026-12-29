@@ -1,0 +1,55 @@
+id: mv-1839
+slug: alternating-kettlebell-floor-press
+name: {en: Alternating Kettlebell Floor Press, fr: Développé au sol alterné avec kettlebells}
+aliases:
+  en: [Alternating KB Floor Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: intermediate
+goals: [strength, muscle, balance]
+practices: []
+equipment: [kettlebell, mat]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the floor with your knees bent. Hold a kettlebell in each hand above your shoulders.
+    - Keep one arm straight and lower the other weight slowly until your upper arm rests on the floor.
+    - Stay still for a moment.
+    - Push the weight back up, then change arms.
+  fr:
+    - Allongez-vous au sol, genoux pliés. Tenez un kettlebell dans chaque main au-dessus des épaules.
+    - Gardez un bras tendu et descendez lentement l'autre charge jusqu'à poser l'arrière du bras au sol.
+    - Restez un instant immobile.
+    - Repoussez la charge, puis changez de bras.
+breathing: lower
+cautions: [heavy]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: arms-stop-above-the-floor, form: half}
+easier: []
+harder: []
+animation:
+  file: alternating-kettlebell-floor-press
+  seconds: 5.6
+  angles:
+    shoulder: [50, 90]
+    elbow: [20, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,60 @@
+id: mv-1634
+slug: overhand-punch
+name: {en: Overhand Punch, fr: Coup de poing plongeant}
+aliases:
+  en: [Overhand Right, Looping Punch]
+  fr: [Overhand]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [coordination, power, conditioning]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: obliques, role: primary}
+  - {id: chest, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Start in your guard, weight balanced.
+    - Bend your knees slightly and let your head move off the centre line.
+    - Turn your hips and throw the back hand over, in an arc that comes down.
+    - Bring it straight back to your cheek, chin tucked.
+  fr:
+    - En garde, poids réparti.
+    - Pliez légèrement les genoux et sortez la tête de l'axe.
+    - Tournez le bassin et lancez la main arrière par-dessus, en arc descendant.
+    - Ramenez-la directement à la joue, menton rentré.
+breathing: sharp
+cautions: [strike, shoulder]
+mistakes:
+  - {id: guard-hand-drops, form: guard}
+  - {id: head-pushes-forward, form: neck}
+  - {id: hips-do-not-turn, form: hips}
+easier: [cross-punch]
+harder: []
+animation:
+  file: overhand-punch
+  seconds: 2.3
+  angles:
+    knee: [45, 65]
+    hip: [30, 50]
+    hip_side: [5, 25]
+    shoulder: [50, 105]
+    elbow: [60, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

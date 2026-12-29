@@ -1,0 +1,52 @@
+id: mv-0681
+slug: mountain-pose
+name: {en: Mountain Pose, fr: Posture de la montagne}
+aliases:
+  en: [Tadasana]
+  fr: [Tadasana]
+pattern: balance
+position: standing
+level: beginner
+goals: [posture, balance]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: quads, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet hip-width apart and your weight spread over both feet.
+    - Straighten your legs without locking your knees.
+    - Grow tall through the top of your head, shoulders low.
+    - Let your arms hang and breathe slowly.
+  fr:
+    - Debout, pieds écartés à largeur de hanches, poids réparti sur les deux pieds.
+    - Tendez les jambes sans verrouiller les genoux.
+    - Grandissez-vous par le sommet du crâne, épaules basses.
+    - Laissez pendre les bras et respirez lentement.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: lower-back-arches, form: arch}
+easier: []
+harder: [tree-pose]
+animation:
+  file: mountain-pose
+  seconds: 6.4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

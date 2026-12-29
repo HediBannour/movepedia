@@ -1,0 +1,55 @@
+id: mv-2015
+slug: decline-russian-twist
+name: {en: Decline Russian Twist, fr: Rotation russe sur banc décliné}
+aliases:
+  en: [Decline Bench Russian Twist, Weighted Decline Twist]
+  fr: [Russian twist décliné]
+pattern: rotation
+position: seated
+level: intermediate
+goals: [strength, endurance]
+practices: []
+equipment: [dumbbell, decline_bench]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock your feet on a declined bench, lean back with a straight back and hold a dumbbell in both hands.
+    - Tighten your belly and keep the weight in front of your chest.
+    - Turn your shoulders to one side, then to the other.
+    - Turn your trunk, not only your arms. Sit up before your back gives way.
+  fr:
+    - Calez les pieds sur un banc décliné, penchez-vous en arrière, dos droit, un haltère tenu à deux mains.
+    - Serrez le ventre et gardez la charge devant la poitrine.
+    - Tournez les épaules d'un côté, puis de l'autre.
+    - Tournez le buste, pas seulement les bras. Redressez-vous avant que le dos ne lâche.
+breathing: rhythm
+cautions: [back]
+mistakes:
+  - {id: only-the-arms-move, form: arms}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [bodyweight-russian-twist]
+harder: []
+animation:
+  file: decline-russian-twist
+  seconds: 3.2
+  angles:
+    shoulder: [30, 45]
+    elbow: [65, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

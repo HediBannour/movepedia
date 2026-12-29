@@ -1,0 +1,64 @@
+id: mv-1509
+slug: clean-from-blocks
+name: {en: Clean from Blocks, fr: Épaulé depuis des plots}
+aliases:
+  en: [Block Clean, Squat Clean from Blocks]
+  fr: [Épaulé sur plots]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell, box]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: quads, role: primary}
+  - {id: traps, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place the bar on blocks near knee height. Take hold just outside your legs, back flat, shoulders over the bar.
+    - Stand up fast by straightening your hips, knees and ankles.
+    - Pull yourself under the bar and drop into a full front squat, elbows forward.
+    - Catch it on the front of your shoulders at the bottom, then stand tall.
+  fr:
+    - Posez la barre sur des plots à hauteur de genoux. Saisissez-la juste à l'extérieur des jambes, dos plat, épaules au-dessus de la barre.
+    - Redressez-vous vite en tendant hanches, genoux et chevilles.
+    - Tirez-vous sous la barre et descendez en squat avant complet, coudes vers l'avant.
+    - Recevez-la sur l'avant des épaules en bas, puis redressez-vous.
+breathing: brace
+cautions: [heavy, technique]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: []
+harder: []
+animation:
+  file: clean-from-blocks
+  seconds: 5.3
+  angles:
+    knee: [5, 135]
+    hip: [-5, 110]
+    hip_side: [5, 20]
+    ankle: [-20, 45]
+    shoulder: [25, 95]
+    elbow: [20, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

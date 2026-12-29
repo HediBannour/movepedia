@@ -1,0 +1,46 @@
+id: mv-1100
+slug: reaction-ball-drop
+name: {en: Partner Ball Drop, fr: Départ réflexe sur balle}
+aliases:
+  en: [Ball Drop Reaction Drill]
+  fr: [Rattraper la balle]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, power]
+practices: []
+equipment: [sports_gear]
+muscles:
+  - {id: quads, role: primary}
+  - {id: calves, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - A partner holds a small ball at shoulder height a few metres away.
+    - Wait in a ready position, knees bent.
+    - When the ball falls, sprint to catch it before the second bounce.
+    - Swap roles, or change the distance.
+  fr:
+    - Un partenaire tient une petite balle à hauteur d'épaule, à quelques mètres.
+    - Attendez en position de départ, genoux pliés.
+    - Quand elle tombe, sprintez pour la rattraper avant le deuxième rebond.
+    - Échangez les rôles ou changez la distance.
+breathing: sharp
+cautions: [space]
+mistakes:
+  - {id: standing-too-tall}
+easier: []
+harder: []
+animation: null
+sources:
+  - id: movepedia
+    for: [text, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

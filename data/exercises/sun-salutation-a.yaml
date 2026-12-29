@@ -1,0 +1,65 @@
+id: mv-1253
+slug: sun-salutation-a
+name: {en: Sun Salutation, fr: Salutation au soleil}
+aliases:
+  en: [Surya Namaskar A, Sun Salutation A]
+  fr: [Surya Namaskar]
+pattern: mobility
+position: standing
+level: beginner
+goals: [warmup, mobility, endurance]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: chest, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall, raise your arms, then fold forward.
+    - Step or jump back to a plank and lower yourself.
+    - Lift your chest, then push back into downward dog for a few breaths.
+    - Step forward, fold, and stand up with your arms raised.
+  fr:
+    - Debout, levez les bras, puis penchez-vous en avant.
+    - Reculez en planche et descendez.
+    - Levez la poitrine, puis repoussez-vous en chien tête en bas pour quelques respirations.
+    - Avancez les pieds, penchez-vous, puis redressez-vous bras levés.
+breathing: rhythm
+cautions: [spine, wrist]
+mistakes:
+  - {id: back-rounds-or-sags, form: back}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: moving-ahead-of-the-breath, form: tempo}
+  - {id: hips-sag}
+  - {id: holding-the-breath}
+easier: []
+harder: [sun-salutation-b]
+animation:
+  file: sun-salutation-a
+  seconds: 16
+  angles:
+    knee: [5, 125]
+    hip: [-5, 165]
+    hip_side: [0, 15]
+    ankle: [-80, 55]
+    shoulder: [15, 175]
+    elbow: [5, 155]
+    spine: [0, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

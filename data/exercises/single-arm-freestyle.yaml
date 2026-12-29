@@ -1,0 +1,61 @@
+id: mv-1682
+slug: single-arm-freestyle
+name: {en: Single-Arm Freestyle, fr: Crawl à un bras}
+aliases:
+  en: [One-Arm Freestyle, One-Arm Crawl, Single-Arm Crawl Drill]
+  fr: [Crawl avec un seul bras]
+pattern: swim
+position: prone
+level: intermediate
+goals: [coordination, endurance]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: lats, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie flat in the water with one arm stretched out in front of you. It stays there.
+    - "Swim with the other arm only: reach, pull back to your hip, bring it forward again."
+    - Turn your body with each stroke and breathe on the side of the arm that moves.
+    - Keep kicking steadily. Change arms at the end of the length.
+  fr:
+    - Allongez-vous à plat dans l'eau, un bras tendu devant vous. Il y reste.
+    - "Nagez avec l'autre bras seulement : allongez, tirez jusqu'à la hanche, ramenez-le devant."
+    - Tournez le corps à chaque mouvement et respirez du côté du bras qui bouge.
+    - Gardez des battements réguliers. Changez de bras à la fin de la longueur.
+breathing: swim
+cautions: [water]
+mistakes:
+  - {id: head-lifts-out-of-the-water, form: head}
+  - {id: legs-sink, form: sink}
+  - {id: body-does-not-roll, form: flat}
+easier: []
+harder: []
+animation:
+  file: single-arm-freestyle
+  seconds: 2.1
+  angles:
+    knee: [5, 25]
+    hip: [-10, 10]
+    shoulder: [15, 175]
+    elbow: [10, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1246
+slug: revolved-triangle-pose
+name: {en: Revolved Triangle Pose, fr: Posture du triangle en torsion}
+aliases:
+  en: [Parivrtta Trikonasana]
+  fr: [Triangle inversé, Parivrtta Trikonasana]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [mobility, balance]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand with one foot a step in front of the other, both legs straight.
+    - Turn your hips towards the front foot and lean forward.
+    - Place the opposite hand on the floor, a block or your shin.
+    - Turn your chest and raise the other arm. Change sides.
+  fr:
+    - Debout, un pied à un pas devant l'autre, jambes tendues.
+    - Tournez le bassin vers le pied avant et penchez-vous.
+    - Posez la main opposée au sol, sur une brique ou sur le tibia.
+    - Tournez la poitrine et levez l'autre bras. Changez de côté.
+breathing: hold
+cautions: [balance, spine]
+mistakes:
+  - {id: back-loses-its-length, form: back}
+  - {id: knees-bend, form: knees}
+  - {id: not-far-enough-torso, form: half}
+easier: [triangle-pose]
+harder: []
+animation:
+  file: revolved-triangle-pose
+  seconds: 6.4
+  angles:
+    hip: [20, 65]
+    shoulder: [50, 105]
+    elbow: [5, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

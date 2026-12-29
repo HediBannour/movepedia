@@ -1,0 +1,60 @@
+id: mv-0978
+slug: bear-hug-carry
+name: {en: Bear Hug Carry, fr: Marche en serrant une charge}
+aliases:
+  en: [Bear Hug Walk, Sandbag Carry]
+  fr: [Port en étreinte]
+pattern: carry
+position: standing
+level: intermediate
+goals: [strength, conditioning]
+practices: []
+equipment: [sandbag]
+muscles:
+  - {id: core, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Squat down and wrap your arms around a sandbag.
+    - Stand up with the bag tight against your chest.
+    - Walk with short steps, breathing freely.
+    - Squat down to put it back.
+  fr:
+    - Accroupissez-vous et entourez un sac de sable des deux bras.
+    - Levez-vous, sac serré contre la poitrine.
+    - Marchez à petits pas en respirant librement.
+    - Accroupissez-vous pour le reposer.
+breathing: hold
+cautions: [back]
+mistakes:
+  - {id: body-tips-to-one-side, form: side}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: leaning-back}
+  - {id: load-drifts-away}
+easier: []
+harder: [yoke-walk]
+animation:
+  file: bear-hug-carry
+  seconds: 2.8
+  angles:
+    knee: [15, 80]
+    hip: [5, 40]
+    ankle: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

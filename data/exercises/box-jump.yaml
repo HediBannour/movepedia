@@ -1,0 +1,71 @@
+id: mv-0548
+slug: box-jump
+name: {en: Box Jump, fr: Saut sur caisse}
+aliases:
+  en: [Box Jumps, Jump to Box, Box Jump-Up]
+  fr: [Box jump]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power]
+practices: []
+equipment: [box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand a short step in front of a firm box.
+    - Bend your knees and swing your arms back.
+    - Jump and land softly with both feet whole on the box.
+    - Stand up, then step down one foot at a time.
+  fr:
+    - Debout à un petit pas d'une caisse stable.
+    - Pliez les genoux et lancez les bras en arrière.
+    - Sautez et posez-vous en douceur, les deux pieds entiers sur la caisse.
+    - Redressez-vous, puis descendez un pied après l'autre.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [vertical-jump]
+harder: [broad-jump, lateral-box-jump, seated-box-jump, single-leg-box-jump]
+animation:
+  file: box-jump
+  seconds: 4.4
+  angles:
+    knee: [5, 145]
+    hip: [-5, 125]
+    ankle: [-30, 50]
+    shoulder: [10, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence:
+  - doi: 10.1136/bjsm.2007.035113
+    authors: Markovic
+    title: Does plyometric training improve vertical jump height? A meta-analytical review
+    year: 2007
+    read: abstract
+    claim:
+      en: In healthy people, training with jumps improves the height of the jump. The studies tested programmes, not one jump alone.
+      fr: Chez des personnes en bonne santé, s'entraîner avec des sauts améliore la hauteur de saut. Les études portaient sur des programmes, pas sur un seul saut.
+    passage: PT provides a statistically significant and practically relevant improvement in vertical jump height
+    level: meta-analysis
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

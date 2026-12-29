@@ -1,0 +1,55 @@
+id: mv-1613
+slug: pilates-wall-roll-down
+name: {en: Pilates Wall Roll-Down, fr: "Pilates : déroulé du dos au mur"}
+aliases:
+  en: [Wall Roll-Down, Roll-Down Against a Wall]
+  fr: [Déroulé au mur]
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, warmup, posture]
+practices: [pilates]
+equipment: [wall]
+muscles:
+  - {id: core, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your back against a wall and your feet a small step in front of it, knees soft.
+    - Nod your chin and peel your back off the wall, one part at a time.
+    - Keep your hips on the wall and let your arms hang.
+    - Roll back up and press each part of your back into the wall again.
+  fr:
+    - Dos contre un mur, pieds un petit pas devant, genoux souples.
+    - Rentrez le menton et décollez le dos du mur, une partie après l'autre.
+    - Gardez les hanches contre le mur et laissez pendre les bras.
+    - Remontez en reposant chaque partie du dos contre le mur.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: hips-leave-the-wall, form: hips}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [pilates-standing-roll-down]
+animation:
+  file: pilates-wall-roll-down
+  seconds: 6.4
+  angles:
+    shoulder: [10, 65]
+    spine: [0, 60]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

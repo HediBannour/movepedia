@@ -1,0 +1,58 @@
+id: mv-0869
+slug: pistol-squat-to-a-box
+name: {en: Pistol Squat to a Box, fr: Squat sur une jambe vers une caisse}
+aliases:
+  en: [Box Pistol Squat, Single-Leg Box Squat, Single-Leg Sit to Stand]
+  fr: [Pistol squat sur caisse]
+pattern: squat
+position: standing
+level: intermediate
+goals: [strength, balance]
+practices: [calisthenics]
+equipment: [box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: true
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg in front of a box or a bench.
+    - Stretch the other leg and both arms forward.
+    - Sit back slowly until you touch the box.
+    - Stand up through your whole foot. Change legs.
+  fr:
+    - Debout sur une jambe devant une caisse ou un banc.
+    - Tendez l'autre jambe et les deux bras devant.
+    - Reculez les fesses lentement jusqu'à toucher la caisse.
+    - Remontez en poussant sur tout le pied. Changez de jambe.
+breathing: lower
+cautions: [knee, balance]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: dropping-onto-the-box, form: drop}
+  - {id: back-rounds, form: back}
+easier: [bodyweight-box-squat]
+harder: [skater-squat]
+animation:
+  file: pistol-squat-to-a-box
+  seconds: 4.4
+  angles:
+    knee: [10, 100]
+    hip: [5, 115]
+    ankle: [10, 30]
+    shoulder: [15, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

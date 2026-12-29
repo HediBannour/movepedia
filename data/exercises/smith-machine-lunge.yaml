@@ -1,0 +1,58 @@
+id: mv-1140
+slug: smith-machine-lunge
+name: {en: Smith Machine Split Squat, fr: Fente fixe à la barre guidée}
+aliases:
+  en: [Smith Machine Lunge, Smith Machine Static Lunge]
+  fr: [Fente à la barre guidée]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [smith_machine]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with the bar on your upper back, one foot forward and one back.
+    - Unlock the bar.
+    - Lower the back knee towards the floor.
+    - Push through the front foot to come up. Change legs after your set.
+  fr:
+    - Debout, barre sur le haut du dos, un pied devant et un pied derrière.
+    - Déverrouillez la barre.
+    - Descendez le genou arrière vers le sol.
+    - Poussez dans le pied avant pour remonter. Changez de jambe après la série.
+breathing: lower
+cautions: [knee]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-knee-stays-too-high, form: half}
+easier: []
+harder: []
+animation:
+  file: smith-machine-lunge
+  seconds: 3.8
+  angles:
+    knee: [5, 80]
+    hip: [30, 70]
+    ankle: [-10, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-1330
+slug: side-breakfall
+name: {en: Side Breakfall, fr: Chute sur le côté (judo)}
+aliases:
+  en: [Yoko Ukemi, Side Fall]
+  fr: [Yoko ukemi]
+pattern: trunk_flexion
+position: supine
+level: intermediate
+goals: [coordination, daily]
+practices: [martial_arts]
+equipment: [mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: neck, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your back on a mat, legs up and chin on your chest.
+    - Bring one arm across your body.
+    - Roll to that arm's side and slap the mat with the whole arm, palm down, as your legs come down.
+    - Keep your head off the floor and your legs uncrossed. Change sides.
+  fr:
+    - Allongez-vous sur le dos sur un tapis, jambes levées, menton sur la poitrine.
+    - Passez un bras devant vous.
+    - Roulez du côté de ce bras et frappez le tapis de tout le bras, paume vers le bas, pendant que les jambes descendent.
+    - Gardez la tête décollée et les jambes décroisées. Changez de côté.
+breathing: sharp
+cautions: [fall]
+mistakes:
+  - {id: head-falls-back, form: head}
+  - {id: arm-lands-behind-the-shoulder, form: arm}
+easier: []
+harder: []
+animation:
+  file: side-breakfall
+  seconds: 4.4
+  angles:
+    knee: [20, 85]
+    hip: [25, 40]
+    hip_side: [0, 30]
+    shoulder: [40, 80]
+    elbow: [5, 75]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

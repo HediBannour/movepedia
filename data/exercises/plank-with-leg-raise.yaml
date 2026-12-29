@@ -1,0 +1,54 @@
+id: mv-0839
+slug: plank-with-leg-raise
+name: {en: Plank with Leg Raise, fr: Planche avec jambe levée}
+aliases:
+  en: [Plank Leg Lifts, Three-Point Plank]
+  fr: [Planche sur trois appuis]
+pattern: trunk_stability
+position: plank
+level: intermediate
+goals: [strength, posture]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: core, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start in a plank on your forearms.
+    - Lift one straight leg to hip height.
+    - Hold for a moment without turning your hips.
+    - Lower it and change legs.
+  fr:
+    - Partez en planche sur les avant-bras.
+    - Levez une jambe tendue à hauteur de hanche.
+    - Tenez un instant sans tourner le bassin.
+    - Reposez-la et changez de jambe.
+breathing: lift
+cautions: [hold]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: hips-rotate, form: rotate}
+easier: [front-plank-on-elbows]
+harder: [long-lever-plank]
+animation:
+  file: plank-with-leg-raise
+  seconds: 4.4
+  angles:
+    hip: [-15, 0]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

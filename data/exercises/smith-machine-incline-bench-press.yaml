@@ -1,0 +1,56 @@
+id: mv-0198
+slug: smith-machine-incline-bench-press
+name: {en: Smith Machine Incline Bench Press, fr: Développé incliné à la barre guidée}
+aliases:
+  en: [Smith Incline Bench Press, Smith Machine Incline Press, Guided Incline Bench Press]
+  fr: []
+pattern: horizontal_push
+position: supine
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [smith_machine, incline_bench]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the bench at about 30 degrees and lie back with your feet flat and your shoulder blades pulled together. Grip the guided bar and unlock it.
+    - Lift the bar out and bring it above your shoulders, arms straight.
+    - Lower it slowly to the middle of your chest, elbows at about 45 to 70 degrees from your sides.
+    - Push it back up until your arms are straight.
+  fr:
+    - Réglez le banc à 30 degrés environ et installez-vous, pieds à plat, omoplates serrées. Saisissez la barre guidée et déverrouillez-la.
+    - Décrochez la barre et amenez-la au-dessus des épaules, bras tendus.
+    - Descendez-la lentement au milieu de la poitrine, coudes écartés du corps d'environ 45 à 70 degrés.
+    - Repoussez-la jusqu'à tendre les bras.
+breathing: lower
+cautions: [bench, machine]
+mistakes:
+  - {id: elbows-flare-out, form: flare}
+  - {id: only-half-of-the-way-down-chest, form: half}
+easier: []
+harder: []
+animation:
+  file: smith-machine-incline-bench-press
+  seconds: 3.6
+  angles:
+    shoulder: [55, 100]
+    elbow: [20, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

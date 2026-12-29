@@ -1,0 +1,63 @@
+id: mv-0552
+slug: skater-bound
+name: {en: Skater Bound, fr: Saut du patineur}
+aliases:
+  en: [Skater Hops, Skater Jumps, Lateral Bound]
+  fr: [Skater jump]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, balance, conditioning]
+practices: []
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg, slightly bent.
+    - Push off sideways and land on the other leg.
+    - Let the free leg swing behind you.
+    - Steady yourself, then jump back.
+  fr:
+    - Debout sur une jambe, légèrement fléchie.
+    - Poussez sur le côté et réceptionnez-vous sur l'autre jambe.
+    - Laissez la jambe libre passer derrière.
+    - Stabilisez-vous, puis repartez de l'autre côté.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [2-to-1-landing]
+harder: []
+animation:
+  file: skater-bound
+  seconds: 2
+  angles:
+    knee: [50, 95]
+    hip: [40, 70]
+    hip_side: [0, 15]
+    ankle: [5, 45]
+    shoulder: [20, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

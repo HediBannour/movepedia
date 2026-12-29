@@ -1,0 +1,63 @@
+id: mv-1048
+slug: sandbag-over-shoulder-throw
+name: {en: Sandbag Over-Shoulder Throw, fr: Lancer de sac par-dessus l'épaule}
+aliases:
+  en: [Sandbag Toss]
+  fr: [Jeter de sac par-dessus l'épaule]
+pattern: hinge
+position: standing
+level: advanced
+goals: [power, conditioning]
+practices: [strongman]
+equipment: [sandbag]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Check that nobody is behind you.
+    - Pull the bag onto your thighs.
+    - Stand up hard and throw it over one shoulder.
+    - Turn around and throw it over the other one.
+  fr:
+    - Vérifiez que personne ne se trouve derrière vous.
+    - Tirez le sac sur les cuisses.
+    - Redressez-vous avec force et jetez-le par-dessus une épaule.
+    - Faites demi-tour et jetez-le par-dessus l'autre.
+breathing: sharp
+cautions: [back, space]
+mistakes:
+  - {id: back-rounds, form: round}
+  - {id: speed-without-control, form: tempo}
+  - {id: throwing-with-the-arms-only}
+easier: [sandbag-shouldering]
+harder: []
+animation:
+  file: sandbag-over-shoulder-throw
+  seconds: 9.6
+  angles:
+    knee: [5, 130]
+    hip: [-10, 160]
+    hip_side: [0, 25]
+    ankle: [-5, 35]
+    shoulder: [20, 95]
+    elbow: [5, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

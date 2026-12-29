@@ -1,0 +1,56 @@
+id: mv-0787
+slug: standing-hip-circles
+name: {en: Standing Hip Circles, fr: Cercles du bassin debout}
+aliases:
+  en: [Hula Circles, Pelvic Circles]
+  fr: [Rotation du bassin]
+pattern: mobility
+position: standing
+level: beginner
+goals: [warmup, mobility]
+practices: [office]
+equipment: [none]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart and your hands on your hips.
+    - Draw a slow circle with your hips.
+    - Keep your shoulders almost still and your knees soft.
+    - Change direction after a few circles.
+  fr:
+    - Debout, pieds à largeur de hanches, mains sur les hanches.
+    - Tracez un cercle lent avec le bassin.
+    - Gardez les épaules presque immobiles et les genoux souples.
+    - Changez de sens après quelques cercles.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: shoulders-swing-instead, form: shoulders}
+easier: []
+harder: []
+animation:
+  file: standing-hip-circles
+  seconds: 3.6
+  angles:
+    knee: [5, 30]
+    hip: [-5, 20]
+    ankle: [5, 20]
+    shoulder: [65, 80]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,60 @@
+id: mv-0451
+slug: machine-assisted-pull-up
+name: {en: Machine-Assisted Pull-Up, fr: Traction assistée à la machine}
+aliases:
+  en: [Assisted Pull-Up Machine, Gravitron, Counterweight Pull-Up]
+  fr: []
+pattern: vertical_pull
+position: hanging
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [machine]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: biceps, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - "Take the bar, then kneel on the pad: more weight means more help. Start with straight arms."
+    - Pull your shoulders down, away from your ears.
+    - Pull your chest towards the bar until your chin is above it.
+    - Lower slowly until your arms are straight.
+  fr:
+    - "Saisissez la barre, puis posez les genoux sur le coussin : plus il y a de poids, plus il aide. Partez bras tendus."
+    - Abaissez les épaules, loin des oreilles.
+    - Tirez la poitrine vers la barre jusqu'à passer le menton.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [hang, machine]
+mistakes:
+  - {id: chin-stays-below-the-bar, form: half}
+  - {id: chin-reaches-for-the-bar, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [neutral-grip-pull-up]
+animation:
+  file: machine-assisted-pull-up
+  seconds: 3.4
+  angles:
+    shoulder: [60, 155]
+    elbow: [20, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

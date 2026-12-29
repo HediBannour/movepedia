@@ -1,0 +1,59 @@
+id: mv-1380
+slug: charleston-step
+name: {en: Charleston Step, fr: Pas de charleston}
+aliases:
+  en: [Charleston, 1920s Charleston, Solo Charleston]
+  fr: [Charleston]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, conditioning]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Step forward with your left foot.
+    - Kick your right leg forward, low.
+    - Step back with your right foot.
+    - Touch the floor behind you with your left toes. Let your arms swing against your legs.
+  fr:
+    - Avancez le pied gauche.
+    - Lancez la jambe droite vers l'avant, en bas.
+    - Reculez le pied droit.
+    - Touchez le sol derrière vous avec les orteils gauches. Balancez les bras à l'opposé des jambes.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: knees-stay-locked, form: stiff}
+  - {id: looking-at-the-feet, form: neck}
+  - {id: leaning-back, form: back}
+easier: []
+harder: []
+animation:
+  file: charleston-step
+  seconds: 2.2
+  angles:
+    knee: [15, 75]
+    hip: [-20, 65]
+    hip_side: [0, 15]
+    ankle: [-25, 35]
+    shoulder: [20, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

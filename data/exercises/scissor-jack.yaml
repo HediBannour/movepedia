@@ -1,0 +1,58 @@
+id: mv-1562
+slug: scissor-jack
+name: {en: Scissor Jack, fr: Saut en ciseaux}
+aliases:
+  en: [Scissor Jacks, Scissor Hops, Split Jack]
+  fr: [Ciseaux sautés]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [conditioning, warmup, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with one foot in front and the other behind, the opposite arm raised.
+    - Jump and swap your feet and your arms.
+    - Land softly on the balls of your feet.
+    - Keep your steps short and your rhythm steady.
+  fr:
+    - Debout, un pied devant, l'autre derrière, bras opposé levé.
+    - Sautez en inversant les pieds et les bras.
+    - Atterrissez en souplesse sur l'avant des pieds.
+    - Gardez de petits écarts et un rythme régulier.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: arms-stop-too-early, form: half}
+  - {id: torso-leans-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: scissor-jack
+  seconds: 1.2
+  angles:
+    hip: [0, 20]
+    ankle: [-10, 15]
+    shoulder: [10, 170]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

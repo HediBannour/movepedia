@@ -1,0 +1,58 @@
+id: mv-1615
+slug: pilates-breaststroke
+name: {en: Pilates Breaststroke, fr: "Pilates : la brasse"}
+aliases:
+  en: [Pilates Breaststroke Prep, Breaststroke Preps]
+  fr: [Brasse Pilates]
+pattern: trunk_extension
+position: prone
+level: beginner
+goals: [strength, coordination]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: lats, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your stomach with your arms stretched forward, just above the floor.
+    - Lift your chest a little as you sweep your arms out and back to your hips.
+    - Bend your elbows and bring your hands to your shoulders.
+    - Stretch your arms forward again as you lower your chest. Keep looking at the floor.
+  fr:
+    - À plat ventre, bras tendus vers l'avant, juste au-dessus du sol.
+    - Levez un peu la poitrine en balayant les bras vers l'extérieur, jusqu'aux hanches.
+    - Pliez les coudes et ramenez les mains aux épaules.
+    - Tendez de nouveau les bras vers l'avant en baissant la poitrine. Regardez toujours le sol.
+breathing: rhythm
+cautions: [spine]
+mistakes:
+  - {id: head-is-thrown-back, form: neck}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: pilates-breaststroke
+  seconds: 4.4
+  angles:
+    shoulder: [15, 175]
+    elbow: [5, 120]
+    spine: [5, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

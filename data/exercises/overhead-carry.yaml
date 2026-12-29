@@ -1,0 +1,60 @@
+id: mv-0975
+slug: overhead-carry
+name: {en: Overhead Carry, fr: Marche charge au-dessus de la tête}
+aliases:
+  en: [Waiter Walk, Waiter Carry, Overhead Walk]
+  fr: [Port au-dessus de la tête]
+pattern: carry
+position: standing
+level: intermediate
+goals: [strength, posture]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: traps, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Press one or two weights overhead and lock your arms.
+    - Bring your ribs down and look ahead.
+    - Walk with short, even steps.
+    - Lower the weights to your shoulders before you put them down.
+  fr:
+    - Montez une ou deux charges au-dessus de la tête, bras verrouillés.
+    - Baissez les côtes et regardez devant vous.
+    - Marchez à petits pas réguliers.
+    - Ramenez les charges aux épaules avant de les poser.
+breathing: hold
+cautions: [overhead]
+mistakes:
+  - {id: body-tips-to-one-side, form: side}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: lower-back-arches}
+  - {id: elbows-bend}
+easier: [front-rack-carry]
+harder: [single-arm-overhead-carry, cross-body-carry]
+animation:
+  file: overhead-carry
+  seconds: 2.8
+  angles:
+    knee: [15, 80]
+    hip: [5, 40]
+    ankle: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

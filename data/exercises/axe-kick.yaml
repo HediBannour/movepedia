@@ -1,0 +1,58 @@
+id: mv-1644
+slug: axe-kick
+name: {en: Axe Kick, fr: Coup de pied retombant}
+aliases:
+  en: [Drop Kick with the Heel, Kakato Otoshi, Naeryeo Chagi]
+  fr: [Coup de pied marteau, Kakato otoshi]
+pattern: balance
+position: standing
+level: intermediate
+goals: [power, mobility, balance]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand in your guard.
+    - Swing the back leg up in front of you, almost straight.
+    - Once it is above the target, pull the heel straight down.
+    - Put the foot down under control and come back to your guard. Practise with each leg.
+  fr:
+    - En garde.
+    - Lancez la jambe arrière vers le haut devant vous, presque tendue.
+    - Une fois au-dessus de la cible, tirez le talon droit vers le bas.
+    - Reposez le pied en contrôlant et revenez en garde. Entraînez-vous avec chaque jambe.
+breathing: sharp
+cautions: [strike, balance]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hands-drop-from-the-face, form: guard}
+  - {id: leg-stays-low, form: half}
+easier: [front-kick]
+harder: []
+animation:
+  file: axe-kick
+  seconds: 2.9
+  angles:
+    knee: [5, 55]
+    hip: [15, 120]
+    hip_side: [0, 20]
+    ankle: [-15, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

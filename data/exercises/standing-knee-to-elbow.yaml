@@ -1,0 +1,57 @@
+id: mv-0849
+slug: standing-knee-to-elbow
+name: {en: Standing Knee to Elbow, fr: "Genou au coude, debout"}
+aliases:
+  en: [Standing Bicycle Crunch, Standing Cross-Body Crunch]
+  fr: [Crunch debout]
+pattern: lateral_trunk
+position: standing
+level: beginner
+goals: [conditioning, balance, warmup]
+practices: []
+equipment: [none]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: hip_flexors, role: primary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your hands beside your head.
+    - Lift one knee and bring the opposite elbow towards it.
+    - Return to standing tall.
+    - Change sides without pulling on your head.
+  fr:
+    - Debout, mains de chaque côté de la tête.
+    - Levez un genou et approchez le coude opposé.
+    - Redressez-vous complètement.
+    - Changez de côté sans tirer sur la tête.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: pulling-on-the-neck, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [seated-marching]
+harder: [bicycle-crunches]
+animation:
+  file: standing-knee-to-elbow
+  seconds: 3.4
+  angles:
+    knee: [5, 110]
+    hip: [0, 115]
+    ankle: [-15, 5]
+    spine: [0, 45]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

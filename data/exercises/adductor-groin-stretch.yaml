@@ -1,0 +1,58 @@
+id: mv-0622
+slug: adductor-groin-stretch
+name: {en: Adductor Groin Stretch, fr: Étirement de l'intérieur des cuisses}
+aliases:
+  en: [Wide-Leg Straddle Stretch]
+  fr: [Étirement des adducteurs]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: hamstrings, role: secondary}
+common: true
+one_sided: true
+measure: time
+steps:
+  en:
+    - Stand with your feet very wide apart.
+    - Bend one knee and move your weight over it.
+    - Keep the other leg straight until its inside stretches gently.
+    - Breathe slowly. Change sides.
+  fr:
+    - Debout, pieds très écartés.
+    - Pliez un genou et portez-y votre poids.
+    - Gardez l'autre jambe tendue jusqu'à un étirement doux à l'intérieur.
+    - Respirez lentement. Changez de côté.
+breathing: calm
+cautions: [comfort]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: not-far-enough-hips, form: half}
+  - {id: going-in-too-fast, form: tempo}
+easier: []
+harder: []
+animation:
+  file: adductor-groin-stretch
+  seconds: 6
+  angles:
+    knee: [40, 95]
+    hip: [30, 70]
+    hip_side: [35, 50]
+    ankle: [15, 45]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

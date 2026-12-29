@@ -1,0 +1,43 @@
+# Outside material used in Movepedia. Every exercise names the ones it uses.
+- id: movepedia
+  title: Movepedia
+  url: https://movepedia.sillageresearch.com
+  licence: CC-BY-4.0
+  version: 1.0.0
+  credit: Movepedia contributors
+  used_for: { en: 'Instructions, translations, classification and new movements', fr: 'Consignes, traductions, classement et nouveaux mouvements' }
+- id: talktofit
+  title: TalktoFit 3D exercises
+  url: https://github.com/cihataykas/talktofit-3d-exercises
+  licence: MIT
+  version: 2.0.0
+  credit: Copyright (c) 2026 Mustafa Cihat Aykaş
+  used_for: { en: 'Movements, common mistakes and estimated muscle roles', fr: 'Mouvements, erreurs fréquentes et rôle estimé des muscles' }
+- id: movekit
+  title: MoveKit catalogue
+  url: https://github.com/movekit-dev/exercise-database
+  licence: CC-BY-4.0
+  version: '2026-12-24'
+  credit: MoveKit (movekit.com), CC BY 4.0
+  used_for: { en: 'English names, other names and difficulty', fr: 'Noms anglais, synonymes et difficulté' }
+- id: gym3d
+  title: gym3d
+  url: https://github.com/devteamdrew/gym3d
+  licence: MIT
+  version: 6d4d3183
+  credit: Copyright (c) 2026 devteamdrew
+  used_for: { en: 'Gym machines and benches in 3D', fr: 'Machines et bancs en 3D' }
+- id: muscle-rig
+  title: human-muscle-rig
+  url: https://github.com/robin38n/human-muscle-rig
+  licence: CC-BY-4.0
+  version: 1.1.1
+  credit: '© 2026 Robin Neubauer, CC BY 4.0. Adapted from BodyParts3D, © The Database Center for Life Science, CC BY 4.0. Proportions modified for Movepedia.'
+  used_for: { en: 'Anatomical bodies in 3D', fr: 'Corps anatomiques en 3D' }
+- id: anny
+  title: Anny
+  url: https://github.com/naver/anny
+  licence: Apache-2.0
+  version: 0.6.2
+  credit: 'Copyright (C) 2025 NAVER Corporation. Shapes from MakeHuman (MPFB2), CC0.'
+  used_for: { en: 'Larger and older bodies in 3D', fr: 'Corps plus ronds et plus âgés en 3D' }

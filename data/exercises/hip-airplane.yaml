@@ -1,0 +1,58 @@
+id: mv-1456
+slug: hip-airplane
+name: {en: Hip Airplane, fr: L'avion de hanche}
+aliases:
+  en: [Hip Airplanes, Single-Leg Hip Rotation, Airplane Drill]
+  fr: [Avion de hanche]
+pattern: balance
+position: standing
+level: advanced
+goals: [balance, strength, mobility]
+practices: []
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand on one leg with the knee slightly bent. Tip forward until your trunk and free leg are almost level, arms out to the sides.
+    - Turn your pelvis and chest together towards the standing leg.
+    - Then open them the other way, as far as you can without losing your balance.
+    - Keep the standing foot flat and its knee still. Change sides after your set.
+  fr:
+    - Debout sur une jambe, genou légèrement plié. Penchez-vous jusqu'à ce que le buste et la jambe libre soient presque à l'horizontale, bras écartés.
+    - Tournez ensemble le bassin et la poitrine vers la jambe d'appui.
+    - Ouvrez-les ensuite de l'autre côté, aussi loin que l'équilibre le permet.
+    - Gardez le pied d'appui à plat et son genou immobile. Changez de côté après la série.
+breathing: hold
+cautions: [balance]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: only-the-chest-turns, form: small}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: hip-airplane
+  seconds: 5.2
+  angles:
+    knee: [15, 55]
+    hip: [85, 100]
+    hip_side: [0, 35]
+    ankle: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

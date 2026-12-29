@@ -1,0 +1,52 @@
+id: mv-1941
+slug: kneeling-cable-triceps-extension
+name: {en: Kneeling Cable Triceps Extension, fr: "Extension des bras à la poulie, à genoux"}
+aliases:
+  en: [Kneeling Cable Overhead Triceps Extension, Kneeling Overhead Cable Extension]
+  fr: []
+pattern: elbow_extension
+position: kneeling
+level: intermediate
+goals: [muscle, strength]
+practices: []
+equipment: [cable, mat]
+muscles:
+  - {id: triceps, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel with your back to the pulley and lean forward with a flat back. Hold the bar behind your head, elbows pointing forward.
+    - Keep your upper arms still.
+    - Straighten your arms forward and up.
+    - Bend your elbows again slowly, without arching your back.
+  fr:
+    - À genoux, dos à la poulie, penchez-vous vers l'avant, dos plat. Tenez la barre derrière la tête, coudes vers l'avant.
+    - Gardez le haut des bras immobile.
+    - Tendez les bras vers l'avant et le haut.
+    - Pliez de nouveau lentement les coudes, sans cambrer.
+breathing: lift
+cautions: [elbow, overhead]
+mistakes:
+  - {id: elbows-spread-apart, form: flare}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: kneeling-cable-triceps-extension
+  seconds: 3.2
+  angles:
+    elbow: [10, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

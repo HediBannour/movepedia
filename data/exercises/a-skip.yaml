@@ -1,0 +1,62 @@
+id: mv-1077
+slug: a-skip
+name: {en: A-Skip, fr: Montées de genoux sautillées}
+aliases:
+  en: []
+  fr: [A-skip]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, warmup]
+practices: [running]
+equipment: [none]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: calves, role: primary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Walk forward and lift one knee to hip height, toes up.
+    - Add a small hop on the other foot.
+    - Bring the foot down under your hips.
+    - Move your arms in rhythm with your legs.
+  fr:
+    - Avancez en levant un genou à hauteur de hanche, orteils relevés.
+    - Ajoutez un petit saut sur l'autre pied.
+    - Reposez le pied sous les hanches.
+    - Balancez les bras au rythme des jambes.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: knees-stay-too-low, form: low}
+  - {id: torso-leans-back, form: back}
+  - {id: toes-hang-down, form: toes}
+  - {id: steps-are-too-long}
+  - {id: rushing-the-steps}
+easier: [a-march, skipping, ankling]
+harder: [b-skip, c-skip]
+animation:
+  file: a-skip
+  seconds: 1.1
+  angles:
+    knee: [40, 100]
+    hip: [25, 95]
+    ankle: [0, 20]
+    shoulder: [10, 65]
+    elbow: [85, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

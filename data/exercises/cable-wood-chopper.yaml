@@ -1,0 +1,61 @@
+id: mv-0507
+slug: cable-wood-chopper
+name: {en: Cable Wood Chopper, fr: Rotation du bûcheron à la poulie}
+aliases:
+  en: [Standing Cable Wood Chopper, Chest-Height Cable Wood Chopper]
+  fr: [Wood chop]
+pattern: rotation
+position: standing
+level: beginner
+goals: [strength, power]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: lats, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Set the pulley at chest height. Stand sideways to it with your feet wide apart and hold the handle with both hands.
+    - Keep your arms almost straight.
+    - Turn your hips and trunk together and move the handle across your body, level with your chest.
+    - Return slowly. Change sides.
+  fr:
+    - Réglez la poulie à hauteur de poitrine. Placez-vous de côté, pieds écartés, et tenez la poignée à deux mains.
+    - Gardez les bras presque tendus.
+    - Tournez ensemble les hanches et le buste et faites passer la poignée devant vous, à hauteur de poitrine.
+    - Revenez lentement. Changez de côté.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: only-the-arms-move, form: arms}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: cable-wood-chopper
+  seconds: 3.2
+  angles:
+    knee: [30, 65]
+    hip: [10, 35]
+    ankle: [15, 30]
+    shoulder: [55, 75]
+    elbow: [40, 85]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

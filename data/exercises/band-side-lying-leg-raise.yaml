@@ -1,0 +1,53 @@
+id: mv-1826
+slug: band-side-lying-leg-raise
+name: {en: Band Side-Lying Leg Raise, fr: Lever de jambe sur le côté avec élastique}
+aliases:
+  en: [Banded Side-Lying Leg Raise, Band Side-Lying Hip Abduction]
+  fr: []
+pattern: hip_abduction
+position: side
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [band, mat]
+muscles:
+  - {id: abductors, role: primary}
+  - {id: glutes, role: primary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your side in a straight line, with your head on your arm. Place a small band around both legs, just above the ankles.
+    - Keep the upper leg straight, toes pointing forward.
+    - Raise it without rolling your hips back.
+    - Lower it slowly. Change sides.
+  fr:
+    - Allongez-vous sur le côté, corps bien aligné, tête posée sur le bras. Placez un petit élastique autour des deux jambes, juste au-dessus des chevilles.
+    - Gardez la jambe du dessus tendue, orteils vers l'avant.
+    - Levez-la sans laisser le bassin rouler en arrière.
+    - Redescendez lentement. Changez de côté.
+breathing: lift
+cautions: [comfort, band]
+mistakes:
+  - {id: hips-roll-back, form: roll}
+  - {id: leg-lifts-only-a-little, form: half}
+  - {id: rushing-the-reps, form: tempo}
+easier: [side-lying-leg-raise]
+harder: []
+animation:
+  file: band-side-lying-leg-raise
+  seconds: 3
+  angles:
+    hip_side: [0, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

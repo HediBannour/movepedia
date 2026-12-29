@@ -1,0 +1,60 @@
+id: mv-1112
+slug: cable-squat
+name: {en: Cable Goblet Squat, fr: Squat à la poulie basse}
+aliases:
+  en: [Low Pulley Squat]
+  fr: [Squat poulie]
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: biceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand facing the low pulley and hold the handle against your chest.
+    - Step back until the cable pulls you slightly forward.
+    - Squat down and resist the pull with your chest up.
+    - Push the floor away to stand.
+  fr:
+    - Face à la poulie basse, tenez la poignée contre la poitrine.
+    - Reculez jusqu'à ce que le câble vous tire légèrement vers l'avant.
+    - Descendez en résistant, poitrine haute.
+    - Poussez dans le sol pour remonter.
+breathing: lower
+cautions: [squat]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: chest-falls-forward, form: lean}
+  - {id: back-rounds, form: back}
+  - {id: heels-come-off-the-floor}
+  - {id: squat-is-too-shallow}
+easier: []
+harder: []
+animation:
+  file: cable-squat
+  seconds: 4
+  angles:
+    knee: [15, 120]
+    hip: [0, 90]
+    ankle: [10, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

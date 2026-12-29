@@ -1,0 +1,64 @@
+id: mv-1521
+slug: split-snatch
+name: {en: Split Snatch, fr: Arraché en fente}
+aliases:
+  en: [Split-Style Snatch]
+  fr: [Split snatch]
+pattern: olympic
+position: standing
+level: advanced
+goals: [power, coordination]
+practices: [weightlifting]
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: traps, role: primary}
+  - {id: quads, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start with a wide grip, the bar close to your legs, back flat.
+    - Stand up fast by straightening your hips, knees and ankles.
+    - Keep the bar close and drop under it with one foot in front and one behind.
+    - Catch it overhead with straight arms, stand up and bring your feet back side by side. Change the front leg from time to time.
+  fr:
+    - Prise large, barre près des jambes, dos plat.
+    - Redressez-vous vite en tendant hanches, genoux et chevilles.
+    - Gardez la barre près du corps et passez dessous, un pied devant, un pied derrière.
+    - Recevez-la au-dessus de la tête, bras tendus, relevez-vous et ramenez les pieds côte à côte. Changez parfois de jambe avant.
+breathing: brace
+cautions: [heavy, technique, overhead]
+mistakes:
+  - {id: back-rounds-in-the-pull, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: []
+harder: []
+animation:
+  file: split-snatch
+  seconds: 6.5
+  angles:
+    knee: [5, 105]
+    hip: [-5, 150]
+    ankle: [-15, 35]
+    shoulder: [40, 145]
+    elbow: [5, 110]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

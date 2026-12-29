@@ -1,0 +1,57 @@
+id: mv-1132
+slug: band-knee-drive
+name: {en: Band Knee Drive, fr: Montée de genoux à l'élastique}
+aliases:
+  en: [Banded Psoas March, Banded March]
+  fr: [Marche des fléchisseurs à l'élastique]
+pattern: trunk_flexion
+position: standing
+level: beginner
+goals: [strength]
+practices: []
+equipment: [band]
+muscles:
+  - {id: hip_flexors, role: primary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Loop a short band around both feet.
+    - Stand tall, one hand on a support.
+    - Lift one knee to hip height against the band.
+    - Lower it slowly and change legs.
+  fr:
+    - Passez un petit élastique autour des deux pieds.
+    - Tenez-vous droit, une main sur un appui.
+    - Montez un genou à hauteur de hanche contre la résistance.
+    - Redescendez lentement et changez de jambe.
+breathing: lift
+cautions: [band, balance]
+mistakes:
+  - {id: leaning-back-to-help, form: lean}
+  - {id: knees-stay-too-low, form: half}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: hips-turn-with-the-leg}
+easier: []
+harder: []
+animation:
+  file: band-knee-drive
+  seconds: 3
+  angles:
+    knee: [25, 90]
+    hip: [10, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,61 @@
+id: mv-1056
+slug: medicine-ball-side-slam
+name: {en: Medicine Ball Side Slam, fr: "Lancer de ballon au sol, côté"}
+aliases:
+  en: [Rainbow Slam]
+  fr: [Slam latéral]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [power, conditioning]
+practices: []
+equipment: [medicine_ball]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: lats, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold a ball that does not bounce in front of you.
+    - Swing it over your head in an arc.
+    - Turn your hips and slam it beside one foot.
+    - Pick it up and slam it on the other side.
+  fr:
+    - Tenez devant vous un ballon qui ne rebondit pas.
+    - Faites-le passer au-dessus de la tête en arc de cercle.
+    - Tournez le bassin et jetez-le à côté d'un pied.
+    - Ramassez-le et recommencez de l'autre côté.
+breathing: sharp
+cautions: [back, space]
+mistakes:
+  - {id: back-rounds, form: round}
+  - {id: speed-without-control, form: tempo}
+  - {id: hips-do-not-turn}
+  - {id: throwing-with-the-arms-only}
+easier: [medicine-ball-slam]
+harder: [medicine-ball-rotational-throw]
+animation:
+  file: medicine-ball-side-slam
+  seconds: 4.6
+  angles:
+    knee: [5, 105]
+    hip: [-10, 130]
+    ankle: [-5, 25]
+    shoulder: [50, 135]
+    elbow: [5, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

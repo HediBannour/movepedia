@@ -1,0 +1,60 @@
+id: mv-0413
+slug: landmine-t-bar-rows
+name: {en: Landmine T-Bar Row, fr: Tirage en T à la barre fixée au sol}
+aliases:
+  en: [Landmine T-Bar Row, T-Bar Row Landmine, Barbell Landmine T-Bar Row]
+  fr: [T-bar row]
+pattern: horizontal_pull
+position: standing
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [barbell, landmine]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Bend forward from the hips with a flat back and slightly bent knees. Stand over the bar and hold the V handle under it.
+    - Let your arms hang straight.
+    - Pull the weight towards your belly and squeeze your shoulder blades together.
+    - Lower slowly. Your trunk stays still.
+  fr:
+    - Penchez-vous à partir des hanches, dos plat, genoux légèrement pliés. Placez-vous au-dessus de la barre et tenez la poignée en V.
+    - Laissez pendre les bras tendus.
+    - Tirez la charge vers le ventre et serrez les omoplates.
+    - Redescendez lentement. Le buste ne bouge pas.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: body-jerks-up, form: swing}
+  - {id: elbows-stop-too-early, form: half}
+easier: []
+harder: []
+animation:
+  file: landmine-t-bar-rows
+  seconds: 3.2
+  angles:
+    shoulder: [25, 45]
+    elbow: [20, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

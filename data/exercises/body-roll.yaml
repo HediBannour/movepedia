@@ -1,0 +1,60 @@
+id: mv-1382
+slug: body-roll
+name: {en: Body Roll, fr: Ondulation du corps}
+aliases:
+  en: [Body Wave, Dance Body Roll]
+  fr: [Body roll, Vague du corps]
+pattern: mobility
+position: standing
+level: beginner
+goals: [mobility, coordination, warmup]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: core, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: hip_flexors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart and your knees soft.
+    - Push your chest forward, then your belly, then your hips.
+    - Let the wave go down to your knees, which bend.
+    - Come up slowly, then link the movements.
+  fr:
+    - Debout, pieds à largeur de hanches, genoux souples.
+    - Avancez la poitrine, puis le ventre, puis le bassin.
+    - Laissez descendre la vague jusqu'aux genoux, qui se plient.
+    - Remontez lentement, puis enchaînez les mouvements.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: back-moves-in-one-piece, form: block}
+  - {id: knees-stay-locked, form: knees}
+  - {id: head-is-thrown-back, form: neck}
+easier: []
+harder: []
+animation:
+  file: body-roll
+  seconds: 3
+  angles:
+    knee: [30, 55]
+    hip: [5, 35]
+    ankle: [15, 35]
+    shoulder: [15, 35]
+    elbow: [15, 35]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

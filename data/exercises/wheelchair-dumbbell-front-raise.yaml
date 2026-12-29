@@ -1,0 +1,53 @@
+id: mv-0826
+slug: wheelchair-dumbbell-front-raise
+name: {en: Wheelchair Dumbbell Front Raise, fr: "Élévation avant en fauteuil, haltères"}
+aliases:
+  en: [Seated Front Raise]
+  fr: [Élévations frontales en fauteuil]
+pattern: shoulder_raise
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [wheelchair, dumbbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: chest, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock the brakes and hold a light dumbbell in each hand above your thighs.
+    - Raise your arms in front of you.
+    - Stop at shoulder height.
+    - Lower slowly and keep your trunk still.
+  fr:
+    - Bloquez les freins, un haltère léger dans chaque main au-dessus des cuisses.
+    - Levez les bras devant vous.
+    - Arrêtez-vous à hauteur d'épaules.
+    - Redescendez lentement, buste immobile.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: body-swings-to-help, form: swing}
+easier: []
+harder: [wheelchair-dumbbell-overhead-press]
+animation:
+  file: wheelchair-dumbbell-front-raise
+  seconds: 3.2
+  angles:
+    shoulder: [40, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: [sensitive]
+audience: [wheelchair]
+reviews: []
+translations: {fr: machine}

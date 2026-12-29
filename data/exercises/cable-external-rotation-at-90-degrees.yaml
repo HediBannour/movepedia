@@ -1,0 +1,53 @@
+id: mv-0899
+slug: cable-external-rotation-at-90-degrees
+name: {en: Cable External Rotation at 90 Degrees, fr: Rotation externe à 90° à la poulie}
+aliases:
+  en: [90/90 Cable External Rotation]
+  fr: [Rotation externe bras levé à la poulie]
+pattern: shoulder_rotation
+position: standing
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: rotator_cuff, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Face the pulley and raise one elbow to shoulder height, forearm pointing forward.
+    - Turn the forearm up until your hand is above the elbow.
+    - Keep the elbow still.
+    - Return slowly. Change arms.
+  fr:
+    - Face à la poulie, montez un coude à hauteur d'épaule, avant-bras vers l'avant.
+    - Tournez l'avant-bras vers le haut jusqu'à avoir la main au-dessus du coude.
+    - Gardez le coude immobile.
+    - Revenez lentement. Changez de bras.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: elbow-drops-below-the-shoulder, form: drop}
+  - {id: lower-back-arches, form: arch}
+  - {id: rushing-the-reps, form: tempo}
+easier: [cable-external-rotation]
+harder: []
+animation:
+  file: cable-external-rotation-at-90-degrees
+  seconds: 3.2
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

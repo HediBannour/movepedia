@@ -1,0 +1,54 @@
+id: mv-0455
+slug: towel-hang
+name: {en: Towel Hang, fr: Suspension à la serviette}
+aliases:
+  en: [Double Towel Dead Hang, Two-Towel Pull-Up Bar Hang]
+  fr: []
+pattern: vertical_pull
+position: hanging
+level: intermediate
+goals: [endurance, mobility, strength]
+practices: []
+equipment: [pullup_bar, towel]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: lats, role: secondary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Loop two towels over the bar and take one in each hand. Hang with straight arms.
+    - Pull your shoulders slightly down, away from your ears.
+    - Keep your body still and breathe.
+    - Step down before your grip gives way.
+  fr:
+    - Passez deux serviettes par-dessus la barre et prenez-en une dans chaque main. Suspendez-vous, bras tendus.
+    - Abaissez légèrement les épaules, loin des oreilles.
+    - Gardez le corps immobile et respirez.
+    - Descendez avant que la prise ne lâche.
+breathing: hold
+cautions: [hang]
+mistakes:
+  - {id: head-pokes-forward, form: neck}
+  - {id: knees-pull-up, form: knees}
+easier: []
+harder: []
+animation:
+  file: towel-hang
+  seconds: 4
+  angles: {}
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

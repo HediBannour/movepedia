@@ -1,0 +1,57 @@
+id: mv-1988
+slug: weighted-chin-up
+name: {en: Weighted Chin-Up, fr: "Traction lestée, paumes vers soi"}
+aliases:
+  en: [Weighted Chin-Ups, Dip Belt Chin-Up, Loaded Chin-Up]
+  fr: [Chin-up lesté]
+pattern: vertical_pull
+position: hanging
+level: advanced
+goals: [strength, muscle]
+practices: []
+equipment: [pullup_bar, plate]
+muscles:
+  - {id: lats, role: primary}
+  - {id: biceps, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang from the bar with straight arms. Palms face you, hands shoulder-width apart. Hang a plate from a dip belt.
+    - Pull your shoulders down, away from your ears.
+    - Pull your chest towards the bar until your chin is above it.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Suspendez-vous à la barre, bras tendus. Paumes vers vous, mains à largeur d'épaules. Accrochez un disque à une ceinture de lest.
+    - Abaissez les épaules, loin des oreilles.
+    - Tirez la poitrine vers la barre jusqu'à passer le menton.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [hang]
+mistakes:
+  - {id: chin-stays-below-the-bar, form: half}
+  - {id: legs-kick-to-help, form: kick}
+  - {id: chin-reaches-for-the-bar, form: neck}
+easier: [chin-ups]
+harder: []
+animation:
+  file: weighted-chin-up
+  seconds: 3.4
+  angles:
+    shoulder: [10, 165]
+    elbow: [20, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

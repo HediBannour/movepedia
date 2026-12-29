@@ -1,0 +1,58 @@
+id: mv-0120
+slug: band-good-morning
+name: {en: Band Good Morning, fr: Flexion du buste avec élastique}
+aliases:
+  en: [Banded Good Morning, Band Good Mornings, Resistance Band Good Morning]
+  fr: [Good morning]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [strength, warmup]
+practices: []
+equipment: [band]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: glutes, role: primary}
+  - {id: lower_back, role: primary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart and your knees slightly bent. Stand on the band and pass it behind your neck, on your upper back.
+    - Push your hips back and lean your trunk forward with a flat back.
+    - Stop before your back rounds.
+    - Push your hips forward to stand up.
+  fr:
+    - Debout, pieds à largeur de hanches, genoux légèrement pliés. Placez-vous sur l'élastique et passez-le derrière la nuque, sur le haut du dos.
+    - Reculez les hanches et penchez le buste vers l'avant, dos plat.
+    - Arrêtez-vous avant que le dos ne s'arrondisse.
+    - Poussez les hanches vers l'avant pour vous redresser.
+breathing: brace
+cautions: [back, band]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [hip-hinge-drill]
+harder: [dumbbell-good-morning]
+animation:
+  file: band-good-morning
+  seconds: 4
+  angles:
+    knee: [5, 40]
+    hip: [-5, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

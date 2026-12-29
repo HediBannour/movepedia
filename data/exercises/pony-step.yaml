@@ -1,0 +1,58 @@
+id: mv-1373
+slug: pony-step
+name: {en: Pony Step, fr: Pas du poney}
+aliases:
+  en: [Pony, Pony Dance Step, Aerobics Pony]
+  fr: [Pony]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, conditioning]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: quads, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hop lightly to one side onto one foot.
+    - Touch the floor beside it with the ball of the other foot.
+    - "Step again on the first foot: three quick steps in all."
+    - Do the same to the other side, knees soft.
+  fr:
+    - Sautez légèrement de côté sur un pied.
+    - Touchez le sol à côté avec l'avant de l'autre pied.
+    - "Reposez le premier pied : trois pas rapides en tout."
+    - Faites la même chose de l'autre côté, genoux souples.
+breathing: rhythm
+cautions: [impact]
+mistakes:
+  - {id: knees-stay-locked, form: stiff}
+  - {id: looking-at-the-feet, form: neck}
+  - {id: steps-are-too-long, form: long}
+easier: []
+harder: []
+animation:
+  file: pony-step
+  seconds: 1.8
+  angles:
+    knee: [15, 80]
+    hip: [5, 35]
+    hip_side: [0, 30]
+    ankle: [-10, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

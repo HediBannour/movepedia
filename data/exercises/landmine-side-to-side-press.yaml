@@ -1,0 +1,59 @@
+id: mv-0936
+slug: landmine-side-to-side-press
+name: {en: Landmine Side-to-Side Press, fr: Poussée alternée à la barre fixée au sol}
+aliases:
+  en: [Alternating Landmine Press, Landmine Shoulder-to-Shoulder Press]
+  fr: [Passage d'épaule landmine]
+pattern: rotation
+position: standing
+level: intermediate
+goals: [strength, power]
+practices: []
+equipment: [landmine]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: core, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hold the end of the bar in one hand at your shoulder.
+    - Push it up and forward until your arm is straight.
+    - Catch it with the other hand at the top.
+    - Lower it to the other shoulder, and turn your hips with it.
+  fr:
+    - Tenez l'extrémité de la barre dans une main, à l'épaule.
+    - Poussez-la vers le haut et l'avant jusqu'à tendre le bras.
+    - Reprenez-la de l'autre main en haut.
+    - Descendez-la vers l'autre épaule en tournant le bassin avec elle.
+breathing: sharp
+cautions: [back, shoulder]
+mistakes:
+  - {id: only-the-arms-move, form: arms}
+  - {id: lower-back-arches, form: arch}
+  - {id: speed-without-control, form: tempo}
+  - {id: hips-do-not-turn}
+  - {id: back-rounds}
+easier: []
+harder: []
+animation:
+  file: landmine-side-to-side-press
+  seconds: 4
+  angles:
+    shoulder: [30, 115]
+    elbow: [15, 115]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

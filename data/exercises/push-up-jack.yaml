@@ -1,0 +1,58 @@
+id: mv-1854
+slug: push-up-jack
+name: {en: Push-Up Jack, fr: Pompe avec écart de jambes}
+aliases:
+  en: [Jack Push-Up, Jumping Jack Push-Up]
+  fr: [Pompe jack]
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [endurance, conditioning, strength]
+practices: []
+equipment: [none]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands on the floor under your shoulders or a little wider, and walk your feet back.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Jump your feet apart as you bend your elbows and lower your chest close to the floor.
+    - Push the floor away and jump your feet back together.
+  fr:
+    - Mains au sol sous les épaules ou un peu plus larges, pieds reculés.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Écartez les pieds d'un petit saut en pliant les coudes et descendez la poitrine près du sol.
+    - Repoussez le sol en ramenant les pieds d'un petit saut.
+breathing: lower
+cautions: [wrist, cardio]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: hips-are-too-high, form: pike}
+  - {id: only-half-of-the-way-down-elbows, form: half}
+easier: [push-up]
+harder: []
+animation:
+  file: push-up-jack
+  seconds: 2.2
+  angles:
+    hip_side: [0, 20]
+    shoulder: [65, 80]
+    elbow: [5, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

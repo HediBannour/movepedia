@@ -1,0 +1,54 @@
+id: mv-1894
+slug: kettlebell-lateral-raise
+name: {en: Kettlebell Lateral Raise, fr: Élévation latérale avec kettlebells}
+aliases:
+  en: [KB Lateral Raise, Kettlebell Side Raise]
+  fr: []
+pattern: shoulder_raise
+position: standing
+level: beginner
+goals: [muscle]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with a kettlebell in each hand at your sides.
+    - Bend your elbows slightly.
+    - Lift your arms out to the sides to shoulder height, elbows leading.
+    - Lower slowly without swinging.
+  fr:
+    - Debout, bien droit, un kettlebell dans chaque main le long du corps.
+    - Pliez légèrement les coudes.
+    - Levez les bras sur les côtés jusqu'à hauteur d'épaules, coudes en premier.
+    - Redescendez lentement, sans élan.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: body-swings-to-help, form: swing}
+  - {id: arms-go-too-high, form: high}
+  - {id: elbows-bend-too-much, form: bent}
+easier: [dumbbell-lateral-raise]
+harder: []
+animation:
+  file: kettlebell-lateral-raise
+  seconds: 3.2
+  angles:
+    shoulder: [10, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

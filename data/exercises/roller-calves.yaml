@@ -1,0 +1,65 @@
+id: mv-1202
+slug: roller-calves
+name: {en: Calf Foam Rolling, fr: Automassage des mollets au rouleau}
+aliases:
+  en: [Foam Rolling the Calves]
+  fr: [Rouleau sur les mollets]
+pattern: mobility
+position: seated
+level: beginner
+goals: [recovery, mobility]
+practices: [massage]
+equipment: [roller]
+muscles:
+  - {id: calves, role: primary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit with a roller under your calves, hands behind you.
+    - Lift your hips or leave them on the floor for less pressure.
+    - Roll slowly from above the ankle to below the knee.
+    - Turn your feet in and out to reach the sides.
+  fr:
+    - Asseyez-vous, un rouleau sous les mollets, mains derrière vous.
+    - Décollez les hanches, ou laissez-les au sol pour moins de pression.
+    - Roulez lentement du dessus de la cheville au-dessous du genou.
+    - Tournez les pieds pour atteindre les côtés.
+breathing: calm
+cautions: [massage]
+mistakes:
+  - {id: shoulders-sink-to-the-ears, form: sink}
+  - {id: knees-bend, form: knees}
+  - {id: rolling-too-fast, form: tempo}
+  - {id: rolling-over-a-joint}
+  - {id: pressing-too-hard}
+easier: []
+harder: []
+animation:
+  file: roller-calves
+  seconds: 5.6
+  angles:
+    shoulder: [30, 55]
+    elbow: [5, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence:
+  - doi: 10.1007/s40279-022-01699-8
+    authors: Konrad et al.
+    title: "Foam Rolling Training Effects on Range of Motion: A Systematic Review and Meta-Analysis"
+    year: 2022
+    read: abstract
+    claim:
+      en: Over several weeks, rolling the calves did not give the ankle more movement.
+      fr: Sur plusieurs semaines, rouler les mollets n'a pas donné plus d'amplitude à la cheville.
+    passage: no improvement in ankle dorsiflexion was observed when foam rolling was applied to triceps surae
+    level: meta-analysis
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

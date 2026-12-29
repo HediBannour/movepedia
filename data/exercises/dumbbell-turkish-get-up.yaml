@@ -1,0 +1,65 @@
+id: mv-0535
+slug: dumbbell-turkish-get-up
+name: {en: Dumbbell Turkish Get-Up, fr: Relevé turc avec haltère}
+aliases:
+  en: [DB Turkish Get-Up, TGU with Dumbbell, Dumbbell TGU]
+  fr: [Turkish get-up]
+pattern: trunk_stability
+position: supine
+level: intermediate
+goals: [strength, balance, coordination]
+practices: []
+equipment: [dumbbell, mat]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: core, role: primary}
+  - {id: glutes, role: primary}
+  - {id: quads, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Lie on your back and hold the weight above your shoulder with a straight arm; bend the leg on the same side.
+    - Roll up onto your other elbow, then onto your hand. Keep your eyes on the weight.
+    - Lift your hips, slide the straight leg under you and kneel.
+    - Stand up, then go back through the same steps. Change sides after your set.
+  fr:
+    - Allongez-vous sur le dos, charge au-dessus de l'épaule, bras tendu ; pliez la jambe du même côté.
+    - Roulez sur l'autre coude, puis sur la main. Gardez les yeux sur la charge.
+    - Levez le bassin, glissez la jambe tendue sous vous et mettez-vous à genou.
+    - Relevez-vous, puis refaites le chemin inverse. Changez de côté après la série.
+breathing: rhythm
+cautions: [technique, overhead]
+mistakes:
+  - {id: eyes-leave-the-weight, form: look}
+  - {id: stages-run-together, form: tempo}
+easier: [floor-to-stand]
+harder: []
+animation:
+  file: dumbbell-turkish-get-up
+  seconds: 14
+  angles:
+    knee: [20, 155]
+    hip: [5, 120]
+    hip_side: [5, 75]
+    ankle: [-25, 25]
+    shoulder: [15, 125]
+    elbow: [20, 95]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

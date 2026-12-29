@@ -1,0 +1,60 @@
+id: mv-0463
+slug: band-kneeling-pulldown
+name: {en: Band Kneeling Pulldown, fr: Tirage vertical à genoux avec élastique}
+aliases:
+  en: [Kneeling Band Pulldown, Band Kneeling Lat Pulldown, Tall-Kneeling Band Pulldown]
+  fr: []
+pattern: vertical_pull
+position: kneeling
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [band, mat]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: rear_delts, role: secondary}
+  - {id: forearms, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Kneel on a mat with an upright trunk and hold the band above you with straight arms.
+    - Pull your shoulders down.
+    - Pull your elbows down to your sides.
+    - Let your arms rise slowly.
+  fr:
+    - À genoux sur un tapis, buste droit, tenez l'élastique au-dessus de vous, bras tendus.
+    - Abaissez les épaules.
+    - Tirez les coudes vers les côtes.
+    - Laissez remonter lentement les bras.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: leaning-far-back, form: swing}
+  - {id: hands-stop-too-high, form: half}
+  - {id: chest-caves-in, form: hunch}
+easier: []
+harder: [lat-pulldown]
+animation:
+  file: band-kneeling-pulldown
+  seconds: 3.2
+  angles:
+    shoulder: [30, 165]
+    elbow: [20, 145]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

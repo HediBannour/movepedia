@@ -1,0 +1,63 @@
+id: mv-0960
+slug: alternating-kettlebell-swing
+name: {en: Hand-to-Hand Kettlebell Swing, fr: Swing alterné main à main}
+aliases:
+  en: [Alternating Kettlebell Swing]
+  fr: [Swing avec changement de main]
+pattern: hinge
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Swing the kettlebell with one hand.
+    - When it floats at chest height, release it and catch it with the other hand.
+    - Let it swing back between your legs.
+    - Change hands at every swing, with nobody in front of you.
+  fr:
+    - Balancez le kettlebell d'une main.
+    - Quand il flotte à hauteur de poitrine, lâchez-le et rattrapez-le de l'autre main.
+    - Laissez-le repartir entre les jambes.
+    - Changez de main à chaque fois, sans personne devant vous.
+breathing: sharp
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: squatting-instead-of-hinging, form: squat}
+  - {id: lower-back-arches, form: arch}
+  - {id: swinging-the-weight-with-the-arms}
+easier: [one-arm-kettlebell-swing]
+harder: []
+animation:
+  file: alternating-kettlebell-swing
+  seconds: 4
+  angles:
+    knee: [5, 55]
+    hip: [0, 105]
+    ankle: [-5, 10]
+    shoulder: [25, 80]
+    elbow: [15, 85]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,59 @@
+id: mv-1862
+slug: push-up-with-shoulder-tap
+name: {en: Push-Up with Shoulder Tap, fr: Pompe et main à l'épaule}
+aliases:
+  en: [Shoulder Tap Push-Up, Push-Up Shoulder Taps]
+  fr: []
+pattern: horizontal_push
+position: plank
+level: intermediate
+goals: [strength, balance, endurance]
+practices: []
+equipment: [none]
+muscles:
+  - {id: chest, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: obliques, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Place your hands on the floor under your shoulders or a little wider, and walk your feet back.
+    - Make one straight line from your head to your heels and tighten your belly.
+    - Bend your elbows and lower your chest close to the floor.
+    - Push the floor away until your arms are straight.
+    - At the top, touch one shoulder with the opposite hand, then the other, without letting your hips turn.
+  fr:
+    - Mains au sol sous les épaules ou un peu plus larges, pieds reculés.
+    - Formez une ligne droite de la tête aux talons et serrez le ventre.
+    - Pliez les coudes et descendez la poitrine près du sol.
+    - Repoussez le sol jusqu'à tendre les bras.
+    - En haut, touchez une épaule avec la main opposée, puis l'autre, sans laisser tourner le bassin.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-rotate, form: rotate}
+  - {id: hips-sag, form: sag}
+  - {id: rushing-the-reps, form: tempo}
+easier: [push-up]
+harder: []
+animation:
+  file: push-up-with-shoulder-tap
+  seconds: 6
+  angles:
+    shoulder: [45, 100]
+    elbow: [5, 130]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

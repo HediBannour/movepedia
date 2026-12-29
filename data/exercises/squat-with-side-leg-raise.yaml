@@ -1,0 +1,60 @@
+id: mv-1497
+slug: squat-with-side-leg-raise
+name: {en: Squat with Side Leg Raise, fr: Squat et jambe levée sur le côté}
+aliases:
+  en: [Squat to Side Kick, Squat with Side Kick]
+  fr: []
+pattern: squat
+position: standing
+level: beginner
+goals: [strength, balance, warmup]
+practices: []
+equipment: [none]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet about shoulder-width apart, toes turned out a little. Hold your hands in front of your chest for balance.
+    - Bend your hips and knees together and sit down between your heels, chest up.
+    - Go as low as you can with a flat back and your heels down.
+    - Stand up and lift one leg out to the side, trunk tall.
+    - Put the foot down and change sides at each repetition.
+  fr:
+    - Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. Gardez les mains devant la poitrine pour l'équilibre.
+    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+    - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
+    - Relevez-vous et levez une jambe sur le côté, buste droit.
+    - Reposez le pied et changez de côté à chaque répétition.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: heels-come-off-the-floor, form: heels}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: squat-with-side-leg-raise
+  seconds: 7
+  angles:
+    knee: [5, 115]
+    hip: [0, 90]
+    hip_side: [0, 50]
+    ankle: [-5, 55]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

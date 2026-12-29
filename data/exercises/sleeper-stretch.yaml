@@ -1,0 +1,57 @@
+id: mv-1170
+slug: sleeper-stretch
+name: {en: Sleeper Stretch, fr: Étirement du dormeur}
+aliases:
+  en: [Side-Lying Internal Rotation Stretch]
+  fr: [Étirement de l'arrière de l'épaule couché]
+pattern: stretch
+position: side
+level: intermediate
+goals: [mobility]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: rotator_cuff, role: primary}
+  - {id: rear_delts, role: primary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Lie on your side with the lower arm in front of you, elbow bent, fingers up.
+    - With the other hand, guide the forearm gently towards the floor.
+    - Stop at a light stretch behind the shoulder.
+    - Never force this one.
+  fr:
+    - Allongez-vous sur le côté, bras du dessous devant vous, coude plié, doigts vers le haut.
+    - De l'autre main, guidez doucement l'avant-bras vers le sol.
+    - Arrêtez-vous à un léger étirement derrière l'épaule.
+    - Ne forcez jamais.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: hips-roll-back, form: roll}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: forearm-is-forced-down, form: force}
+  - {id: forcing-until-it-hurts}
+  - {id: shoulders-round-forward}
+  - {id: bouncing}
+easier: []
+harder: []
+animation:
+  file: sleeper-stretch
+  seconds: 6.4
+  angles:
+    shoulder: [55, 70]
+    elbow: [80, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

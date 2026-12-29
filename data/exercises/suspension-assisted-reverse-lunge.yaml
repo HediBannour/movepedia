@@ -1,0 +1,61 @@
+id: mv-0573
+slug: suspension-assisted-reverse-lunge
+name: {en: Suspension-Assisted Reverse Lunge, fr: Fente arrière aux sangles}
+aliases:
+  en: [Suspension Strap Reverse Lunge, Suspension Supported Step-Back Lunge, Suspended Assisted Reverse Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, balance]
+practices: []
+equipment: [straps]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold the handles in front of you with slightly bent arms. Step back with one foot.
+    - Lower yourself slowly; use the straps only for balance.
+    - Keep your front heel down and your trunk upright.
+    - Push through the front foot to stand up. Change sides.
+  fr:
+    - Tenez les poignées devant vous, bras légèrement pliés. Reculez un pied.
+    - Descendez lentement ; les sangles ne servent qu'à l'équilibre.
+    - Gardez le talon avant au sol et le buste droit.
+    - Poussez sur le pied avant pour vous relever. Changez de côté.
+breathing: lower
+cautions: [strap]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: back-rounds, form: back}
+easier: []
+harder: [bodyweight-reverse-lunge]
+animation:
+  file: suspension-assisted-reverse-lunge
+  seconds: 3.4
+  angles:
+    knee: [5, 115]
+    hip: [-10, 80]
+    hip_side: [0, 15]
+    ankle: [-5, 45]
+    shoulder: [15, 90]
+    elbow: [20, 80]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

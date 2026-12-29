@@ -1,0 +1,68 @@
+id: mv-1292
+slug: tai-chi-weight-shift
+name: {en: Slow Weight Shift, fr: Transfert de poids lent}
+aliases:
+  en: [Tai Chi Weight Shift, Bow Stance Shift]
+  fr: [Transfert de poids du tai-chi]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, coordination, daily]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: tibialis, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with one foot a step in front of the other.
+    - Bend the front knee and move your weight slowly forward.
+    - Move it back onto the other leg and lift the front toes.
+    - Keep your trunk upright and breathe with the movement. Change the front foot from time to time.
+  fr:
+    - Debout, un pied à un pas devant l'autre.
+    - Pliez le genou avant et avancez lentement le poids.
+    - Ramenez-le sur l'autre jambe et levez les orteils avant.
+    - Gardez le buste droit et respirez avec le mouvement. Changez parfois de pied avant.
+breathing: calm
+cautions: [balance]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: tai-chi-weight-shift
+  seconds: 6.4
+  angles:
+    knee: [5, 65]
+    hip: [-30, 20]
+    ankle: [-5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence:
+  - doi: 10.3389/fpubh.2025.1638006
+    authors: Dong et al.
+    title: "Effects of Tai Chi on balance and fall prevention in healthy older adults: a randomized controlled meta-analysis"
+    year: 2025
+    read: abstract
+    claim:
+      en: In 21 trials with healthy older adults, tai chi improved balance. The trials tested tai chi as a whole, not this movement alone.
+      fr: Dans 21 essais avec des personnes âgées en bonne santé, le tai-chi a amélioré l'équilibre. Ces essais portaient sur le tai-chi entier, pas sur ce mouvement seul.
+    passage: Tai Chi significantly improved balance and reduced fall risk among older adults
+    level: meta-analysis
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

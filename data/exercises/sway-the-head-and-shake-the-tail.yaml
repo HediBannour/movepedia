@@ -1,0 +1,59 @@
+id: mv-1344
+slug: sway-the-head-and-shake-the-tail
+name: {en: Sway the Head and Shake the Tail, fr: Balancer la tête et remuer la queue}
+aliases:
+  en: [Baduanjin Fifth Piece, Yao Tou Bai Wei]
+  fr: [Baduanjin 5]
+pattern: lateral_trunk
+position: standing
+level: intermediate
+goals: [mobility, strength, recovery]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: obliques, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: lower_back, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand in a wide squat with your hands on your thighs.
+    - Bend your trunk over one leg, back long.
+    - Draw a slow half-circle with your head and trunk, low, from one side to the other.
+    - Come up to the centre and start again from the other side.
+  fr:
+    - En squat large, mains sur les cuisses.
+    - Penchez le buste au-dessus d'une jambe, dos long.
+    - Dessinez lentement un demi-cercle avec la tête et le buste, en bas, d'un côté à l'autre.
+    - Remontez au centre et recommencez de l'autre côté.
+breathing: calm
+cautions: [spine, knee]
+mistakes:
+  - {id: knee-caves-in, form: knees}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: standing-too-tall, form: high}
+easier: []
+harder: []
+animation:
+  file: sway-the-head-and-shake-the-tail
+  seconds: 6.4
+  angles:
+    hip: [85, 105]
+    shoulder: [35, 105]
+    elbow: [15, 135]
+    spine: [0, 25]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

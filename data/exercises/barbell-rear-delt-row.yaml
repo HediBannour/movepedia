@@ -1,0 +1,59 @@
+id: mv-0399
+slug: barbell-rear-delt-row
+name: {en: Barbell Rear Delt Row, fr: "Tirage à la barre, coudes ouverts"}
+aliases:
+  en: [Wide-Grip Rear Delt Row, High Rear Delt Barbell Row, Rear Delt Barbell Row]
+  fr: []
+pattern: horizontal_pull
+position: standing
+level: intermediate
+goals: [strength, muscle, posture]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: traps, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Bend forward from the hips with a flat back and slightly bent knees, the barbell in your hands, wider than your shoulders.
+    - Let your arms hang straight.
+    - Point your elbows outwards and pull the bar towards your upper chest.
+    - Lower slowly. Your trunk stays still.
+  fr:
+    - Penchez-vous à partir des hanches, dos plat, genoux légèrement pliés, la barre tenue mains plus écartées que les épaules.
+    - Laissez pendre les bras tendus.
+    - Ouvrez les coudes sur les côtés et tirez la barre vers le haut de la poitrine.
+    - Redescendez lentement. Le buste ne bouge pas.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: body-jerks-up, form: swing}
+  - {id: elbows-stop-too-early, form: half}
+easier: []
+harder: []
+animation:
+  file: barbell-rear-delt-row
+  seconds: 3.2
+  angles:
+    shoulder: [70, 85]
+    elbow: [15, 115]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

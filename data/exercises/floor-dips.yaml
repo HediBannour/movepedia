@@ -1,0 +1,57 @@
+id: mv-0897
+slug: floor-dips
+name: {en: Floor Dips, fr: Dips assis au sol}
+aliases:
+  en: [Floor Triceps Dip, Crab Dip]
+  fr: [Dips au sol]
+pattern: elbow_extension
+position: support
+level: beginner
+goals: [strength]
+practices: []
+equipment: [mat]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit with your knees bent and your hands behind you, fingers towards your feet.
+    - Lift your hips.
+    - Bend your elbows straight back and lower your hips.
+    - Push up until your arms are straight.
+  fr:
+    - Asseyez-vous, genoux pliés, mains derrière vous, doigts vers les pieds.
+    - Décollez les hanches.
+    - Pliez les coudes vers l'arrière et descendez les hanches.
+    - Poussez jusqu'à tendre les bras.
+breathing: lower
+cautions: [wrist, shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: only-the-hips-move, form: hips}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: [crab-walk, bench-dips]
+animation:
+  file: floor-dips
+  seconds: 3
+  angles:
+    hip: [55, 75]
+    ankle: [-15, 0]
+    shoulder: [65, 110]
+    elbow: [5, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

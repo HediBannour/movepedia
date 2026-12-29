@@ -1,0 +1,58 @@
+id: mv-1377
+slug: merengue-step
+name: {en: Merengue Step, fr: Pas du merengue}
+aliases:
+  en: [Merengue Basic, Merengue March]
+  fr: [Merengue]
+pattern: locomotion
+position: standing
+level: beginner
+goals: [coordination, warmup]
+practices: [dance]
+equipment: [none]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: calves, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet close together and your knees soft.
+    - Step on the spot, one foot on each beat.
+    - Let your hip move out over the leg that carries you.
+    - Keep your shoulders quiet and your steps small.
+  fr:
+    - Debout, pieds rapprochés, genoux souples.
+    - Marchez sur place, un pied à chaque temps.
+    - Laissez la hanche sortir au-dessus de la jambe qui porte.
+    - Gardez les épaules calmes et les pas petits.
+breathing: rhythm
+cautions: [comfort]
+mistakes:
+  - {id: hips-stay-stiff, form: hips}
+  - {id: steps-are-too-long, form: long}
+  - {id: looking-at-the-feet, form: neck}
+easier: []
+harder: []
+animation:
+  file: merengue-step
+  seconds: 2
+  angles:
+    knee: [30, 55]
+    hip: [10, 25]
+    hip_side: [0, 20]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

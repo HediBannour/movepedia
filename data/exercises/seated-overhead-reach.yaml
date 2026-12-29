@@ -1,0 +1,55 @@
+id: mv-0766
+slug: seated-overhead-reach
+name: {en: Seated Overhead Reach, fr: "Étirement vers le haut, assis"}
+aliases:
+  en: [Seated Overhead Stretch]
+  fr: [Grandissement assis]
+pattern: stretch
+position: seated
+level: beginner
+goals: [mobility, posture]
+practices: [office]
+equipment: [chair]
+muscles:
+  - {id: lats, role: primary}
+  - {id: upper_back, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Sit tall with your feet flat on the floor.
+    - Clasp your hands and turn your palms up.
+    - Push them towards the ceiling.
+    - Keep your ribs down and your shoulders low, and breathe.
+  fr:
+    - Asseyez-vous bien droit, pieds à plat au sol.
+    - Joignez les mains et tournez les paumes vers le haut.
+    - Poussez-les vers le plafond.
+    - Gardez les côtes et les épaules basses, et respirez.
+breathing: calm
+cautions: [shoulder]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: [upward-salute]
+animation:
+  file: seated-overhead-reach
+  seconds: 5
+  angles:
+    shoulder: [150, 180]
+    elbow: [5, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

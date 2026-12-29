@@ -1,0 +1,62 @@
+id: mv-1533
+slug: single-arm-kettlebell-jerk
+name: {en: Single-Arm Kettlebell Jerk, fr: Jeté à un bras avec kettlebell}
+aliases:
+  en: [One-Arm Kettlebell Jerk, KB Jerk, Kettlebell Push Jerk]
+  fr: [Jerk avec kettlebell]
+pattern: olympic
+position: standing
+level: intermediate
+goals: [power, strength, conditioning]
+practices: [weightlifting]
+equipment: [kettlebell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: quads, role: primary}
+  - {id: triceps, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: side_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: obliques, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Hold a kettlebell in one hand at your shoulder, resting against your forearm, elbow close to your body.
+    - Dip a little by bending your knees.
+    - Straighten your legs fast and drive the bell up.
+    - Bend your knees again as you lock your arm, stand tall, then lower the bell to your shoulder. Change arms after your set.
+  fr:
+    - Tenez un kettlebell dans une main à l'épaule, posé contre l'avant-bras, coude près du corps.
+    - Fléchissez légèrement les genoux.
+    - Tendez vite les jambes et poussez la charge vers le haut.
+    - Pliez de nouveau les genoux en verrouillant le bras, redressez-vous, puis ramenez la charge à l'épaule. Changez de bras après la série.
+breathing: brace
+cautions: [technique, overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: catching-with-stiff-legs, form: stiff}
+easier: []
+harder: []
+animation:
+  file: single-arm-kettlebell-jerk
+  seconds: 2.9
+  angles:
+    knee: [5, 55]
+    hip: [-5, 30]
+    ankle: [-15, 25]
+    shoulder: [20, 170]
+    elbow: [20, 140]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

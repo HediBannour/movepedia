@@ -1,0 +1,218 @@
+machine-chest-press ; Développé assis à la machine ; pressmachine ; none ; machine plate ; a=Presse pectorale, Chest press
+incline-machine-chest-press ; Développé incliné à la machine ; pressmachine ; none ; machine plate ; x=The handles travel up and forward. ~ Les poignées montent vers l'avant.
+decline-machine-chest-press ; Développé décliné à la machine ; pressmachine ; none ; machine plate ; x=The handles travel down and forward. ~ Les poignées descendent vers l'avant.
+lever-incline-single-arm-chest-press ; Développé incliné à la machine, un bras ; pressmachine ; none ; machine plate ; x=Push with one arm and do not turn your trunk. ~ Poussez d'un bras sans tourner le buste.
+lever-lying-chest-press-plate-loaded ; Développé couché à la machine à disques ; benchdb ; none ; machine plate ; x=Hold the handles of the machine. ~ Tenez les poignées de la machine.
+machine-pec-fly ; Écarté à la machine ; pecmachine ; none ; machine ; a=Pec deck, Butterfly
+reverse-pec-deck ; Écarté inversé à la machine ; reardelt ; none ; machine ; a=Oiseau machine, Pec deck inversé
+cable-pec-fly ; Écarté debout aux poulies ; cablefly ; none ; cable ; x=Set the pulleys at chest height. ~ Réglez les poulies à hauteur de poitrine. ; a=Vis-à-vis poulie
+cable-high-to-low-fly ; Écarté aux poulies, de haut en bas ; cablefly ; none ; cable ; x=Set the pulleys high and finish with your hands in front of your hips. ~ Réglez les poulies en haut et finissez mains devant les hanches. ; a=Vis-à-vis poulie haute
+cable-low-to-high-fly ; Écarté aux poulies, de bas en haut ; cablefly ; none ; cable ; x=Set the pulleys low and finish with your hands at face height. ~ Réglez les poulies en bas et finissez mains à hauteur du visage. ; a=Vis-à-vis poulie basse
+single-arm-cable-fly ; Écarté à la poulie, un bras ; cablefly ; none ; cable ; x=Work with one arm and rest the other hand on your hip. ~ Travaillez un bras, l'autre main sur la hanche.
+cable-chest-press ; Développé debout à la poulie ; cablepress ; none ; cable
+cable-standing-single-arm-chest-press ; Développé debout à la poulie, un bras ; cablepress ; none ; cable ; x=Do not let the pull turn your trunk. ~ Ne laissez pas la traction tourner le buste.
+barbell-overhead-press ; Développé militaire à la barre ; ohp ; none ; bb rack ; x=Move your head back a little to let the bar pass. ~ Reculez un peu la tête pour laisser passer la barre. ; a=Développé épaules, Overhead press
+seated-barbell-military-press ; Développé militaire assis à la barre ; ohpseat ; none ; bb bench rack ; a=Développé épaules assis
+z-press ; Développé assis au sol à la barre ; ohpseat ; none ; bb mat ; x=Sit on the floor with your legs straight and no back support. ~ Asseyez-vous au sol, jambes tendues, sans dossier. ; a=Z press
+smith-machine-seated-overhead-press ; Développé assis à la barre guidée ; ohpseat ; smith ; bench
+behind-the-neck-press ; Développé derrière la nuque ; ohp ; none ; bb rack ; x=The bar starts on your upper back. Skip this variation if your shoulders do not move freely. ~ La barre part du haut du dos. Évitez cette variante si vos épaules manquent de mobilité.
+bradford-press ; Développé Bradford ; ohp ; none ; bb rack ; x=Pass the bar just over your head, from front to back and back again. ~ Passez la barre juste au-dessus de la tête, de l'avant vers l'arrière puis retour.
+standing-dumbbell-overhead-press ; Développé debout avec haltères ; ohp ; db-shoulders ; ; a=Développé épaules
+dumbbell-seated-overhead-press ; Développé assis avec haltères ; ohpseat ; db-shoulders ; bench ; a=Développé épaules
+standing-neutral-grip-dumbbell-overhead-press ; Développé debout avec haltères, prise neutre ; ohp ; db-neutral ;
+single-arm-dumbbell-overhead-press ; Développé debout avec haltère, un bras ; ohp1 ; none ; db
+dumbbell-single-arm-neutral-overhead-press ; Développé debout, un bras, prise neutre ; ohp1 ; none ; db ; x=Your palm faces your head. ~ La paume regarde la tête.
+standing-alternating-dumbbell-overhead-press ; Développé debout alterné avec haltères ; ohp ; db-shoulders ; ; x=Push one arm at a time and keep the other weight at your shoulder. ~ Poussez un bras à la fois, l'autre charge reste à l'épaule.
+two-arm-kettlebell-military-press ; Développé debout avec deux kettlebells ; ohp ; kb-rack ;
+kettlebell-seated-overhead-press ; Développé assis avec kettlebells ; ohpseat ; kb-rack ; bench
+single-arm-kettlebell-military-press-to-side ; Développé debout avec kettlebell, un bras ; ohp1 ; kb-rack-one ;
+arnold-press ; Développé Arnold ; ohpseat ; none ; db bench ; x=Start with your palms facing you and turn them forward as you push. ~ Partez paumes vers vous et tournez-les vers l'avant en poussant. ; a=Arnold press
+dumbbell-push-press ; Développé avec élan des jambes, haltères ; pushpress ; db-shoulders ; ; a=Push press
+kettlebell-push-press ; Développé avec élan des jambes, kettlebells ; pushpress ; kb-rack ; ; a=Push press ; L=i
+selectorized-overhead-press-machine ; Développé des épaules à la machine ; ohpseat ; none ; machine ; x=Hold the handles of the machine. ~ Tenez les poignées de la machine. ; a=Shoulder press
+machine-plate-loaded-front-military-press ; Développé des épaules à la machine à disques ; ohpseat ; none ; machine plate ; L=b ; x=Hold the handles of the machine. ~ Tenez les poignées de la machine.
+cable-overhead-press ; Développé debout aux poulies ; ohp ; none ; cable ; x=Hold the low handles of both pulleys. ~ Tenez les poignées basses des deux poulies.
+band-overhead-press ; Développé debout avec élastique ; ohp ; band-feet ;
+dumbbell-lateral-raise ; Élévation latérale avec haltères ; latraise ; db-sides ; ; a=Élévations latérales
+dumbbell-seated-lateral-raises ; Élévation latérale assis avec haltères ; latraiseseat ; db-sides ; bench ; x=Stop at shoulder height. ~ Arrêtez-vous à hauteur d'épaules.
+dumbbell-seated-full-lateral-raise ; Élévation latérale complète assis ; latraiseseat ; db-sides ; bench ; x=Continue until the weights are above your head. ~ Continuez jusqu'à avoir les charges au-dessus de la tête.
+band-lateral-raise ; Élévation latérale avec élastique ; latraise ; band-feet ;
+band-single-arm-lateral-raise ; Élévation latérale avec élastique, un bras ; latraise1 ; none ; band ; x=Stand on the end of the band. ~ Placez-vous sur le bout de l'élastique.
+cable-low-single-arm-lateral-raise ; Élévation latérale à la poulie basse, un bras ; latraise1 ; cable-low ;
+leaning-single-arm-dumbbell-lateral-raise ; Élévation latérale penchée avec haltère ; latraise1 ; none ; db pole ; x=Hold a post with the other hand and lean away from it. ~ Tenez un montant de l'autre main et penchez-vous à l'opposé.
+leaning-cable-lateral-raise ; Élévation latérale penchée à la poulie ; latraise1 ; cable-low ; ; x=Hold the machine with the other hand and lean away from it. ~ Tenez la machine de l'autre main et penchez-vous à l'opposé.
+machine-lateral-raise ; Élévation latérale à la machine ; latraiseseat ; none ; machine ; x=Place your forearms against the pads. ~ Placez les avant-bras contre les coussins.
+lying-single-arm-lateral-raise ; Élévation latérale allongé sur le côté ; lieraise ; none ; db bench
+dumbbell-lying-single-arm-rear-lateral-raise ; Élévation arrière allongé sur le côté ; lieraise ; none ; db bench ; x=Start with your arm in front of your chest. ~ Partez bras devant la poitrine.
+single-arm-incline-lateral-raise ; Élévation latérale sur banc incliné, un bras ; lieraise ; none ; db incline ; x=Lean your side on an inclined bench. ~ Appuyez le flanc sur un banc incliné.
+dumbbell-front-raise ; Élévation avant avec haltères ; frontraise ; db-front ;
+barbell-front-raise ; Élévation avant à la barre ; frontraise ; bb-over ;
+kettlebell-front-raise ; Élévation avant avec kettlebell ; frontraise ; kb-hands ;
+plate-front-raise ; Élévation avant avec disque ; frontraise ; plate-front ;
+lateral-raise-to-front-raise ; Élévation latérale puis avant ; latraise ; db-sides ; ; x=At shoulder height, bring your arms together in front, then lower. ~ À hauteur d'épaules, ramenez les bras devant, puis redescendez.
+cable-front-raise ; Élévation avant à la poulie ; frontraise ; cable-low ; ; x=Stand with your back to the pulley. ~ Placez-vous dos à la poulie.
+dumbbell-incline-front-raise ; Élévation avant, poitrine sur banc incliné ; reverseflybench ; none ; db incline ; steps=inclinefront
+dumbbell-laying-reverse-fly ; Oiseau, poitrine sur banc incliné ; reverseflybench ; none ; db incline ; x=Hold a light dumbbell in each hand. ~ Tenez un haltère léger dans chaque main. ; a=Écarté inversé
+dumbbell-rear-delt-fly ; Oiseau debout avec haltères ; reversefly ; none ; db ; x=Hold a light dumbbell in each hand. ~ Tenez un haltère léger dans chaque main. ; a=Écarté inversé, Arrière d'épaules
+dumbbell-seated-rear-delt-fly ; Oiseau assis avec haltères ; reversefly ; none ; db bench ; x=Sit on the edge of a bench and lean over your thighs. ~ Asseyez-vous au bord d'un banc et penchez-vous sur les cuisses. ; a=Écarté inversé
+cable-crossover-rear-delt-fly ; Écarté inversé aux poulies ; cablefly ; none ; cable ; steps=rearcable
+prone-y-t-raises ; Élévations en Y et en T sur banc ; ytraise ; none ; incline
+anti-gravity-press ; Développé à plat ventre sur banc incliné ; antigravity ; none ; bb incline
+barbell-upright-row ; Tirage menton à la barre ; upright ; bb-over ; ; a=Rowing menton, Tirage vertical debout
+ez-bar-upright-row ; Tirage menton à la barre EZ ; upright ; ez-over ; ; a=Rowing menton, Tirage vertical debout
+dumbbell-upright-row ; Tirage menton avec haltères ; upright ; db-front ; ; a=Rowing menton, Tirage vertical debout
+dumbbell-single-arm-upright-row ; Tirage menton avec haltère, un bras ; upright ; db-one ;
+cable-upright-row ; Tirage menton à la poulie ; upright ; cable-low ; ; x=Hold the bar with your palms facing you. ~ Tenez la barre paumes vers vous.
+cable-rope-upright-row ; Tirage menton à la poulie, corde ; upright ; cable-low ; ; x=Hold the rope with both hands. ~ Tenez la corde à deux mains.
+cuban-press ; Développé cubain ; cuban ; none ; bb
+barbell-shrug ; Haussement d'épaules à la barre ; shrug ; bb-over ; ; a=Shrug, Trapèzes
+dumbbell-shrug ; Haussement d'épaules avec haltères ; shrug ; db-sides ; ; a=Shrug, Trapèzes
+kettlebell-shrug ; Haussement d'épaules avec kettlebells ; shrug ; kb-sides ; ; a=Shrug
+trap-bar-shrug ; Haussement d'épaules à la barre hexagonale ; shrug ; trap ; ; a=Shrug
+smith-machine-standing-shrugs ; Haussement d'épaules à la barre guidée ; shrug ; smith ; ; a=Shrug
+dumbbell-seated-shrug ; Haussement d'épaules assis avec haltères ; shrug ; db-sides ; bench ; x=Sit tall on a bench. ~ Asseyez-vous droit sur un banc.
+band-shrug ; Haussement d'épaules avec élastique ; shrug ; band-feet ;
+barbell-behind-the-back-30-degree-shrug ; Haussement d'épaules, barre derrière ; shrug ; bb-behind ; ; x=Lean your trunk slightly forward. ~ Penchez légèrement le buste vers l'avant.
+cable-30-degree-shrug ; Haussement d'épaules aux poulies, buste penché ; shrug ; cable-low ; ; x=Hold one handle in each hand and lean slightly forward. ~ Tenez une poignée dans chaque main et penchez-vous légèrement.
+band-external-rotation ; Rotation externe avec élastique ; rotation ; none ; band ; x=Hold the band in both hands and pull your hands apart. ~ Tenez l'élastique à deux mains et écartez les mains. ; a=Coiffe des rotateurs
+cable-external-rotation ; Rotation externe à la poulie ; rotation ; none ; cable ; x=Set the pulley at elbow height, on the other side of your body. ~ Réglez la poulie à hauteur de coude, du côté opposé. ; a=Coiffe des rotateurs
+band-internal-rotation-endurance-test ; Test d'endurance en rotation interne ; test ; none ; band
+dumbbell-halo ; Cercle autour de la tête avec haltère ; halo ; db-both ; ; a=Halo
+kettlebell-halo ; Cercle autour de la tête avec kettlebell ; halo ; none ; kb ; x=Hold the kettlebell by its sides, handle down. ~ Tenez le kettlebell par les côtés, poignée vers le bas. ; a=Halo
+landmine-press ; Développé à la barre fixée au sol ; landpress ; none ; bb landmine ; x=Use both hands. ~ Tenez à deux mains. ; a=Landmine press
+single-arm-landmine-press ; Développé à la barre fixée au sol, un bras ; landpress ; none ; bb landmine ; x=Use one hand; the opposite foot is in front. ~ Tenez d'une main ; le pied opposé est devant. ; L=b
+overhead-hold-with-load ; Charge tenue au-dessus de la tête ; ohhold ; none ; bb rack
+smith-machine-single-arm-shoulder-press-seated-side-on ; Développé un bras, assis de côté à la barre guidée ; ohpseat ; smith ; bench ; x=Sit sideways and push with one arm. ~ Asseyez-vous de côté et poussez d'un bras.
+broomstick-pass-throughs ; Passage du bâton au-dessus de la tête ; passthrough ; none ; dowel ; a=Dislocation d'épaules, Mobilité au bâton
+band-shoulder-dislocates ; Passage de l'élastique au-dessus de la tête ; passthrough ; none ; band ; a=Mobilité d'épaules
+arm-circles-front-back ; Cercles de bras ; armcircle ; none ;
+plate-pinch ; Pincement de disques ; pinch ; none ; plate ; a=Force de pince
+barbell-curl ; Flexion des bras à la barre ; curl ; bb-under ; ; L=b ; a=Curl barre
+close-grip-barbell-curl ; Flexion des bras à la barre, prise serrée ; curl ; bb-under ; ; x=Bring your hands closer than your shoulders. ~ Rapprochez les mains, plus serré que les épaules.
+wide-grip-barbell-curl ; Flexion des bras à la barre, prise large ; curl ; bb-under ; ; x=Take the bar wider than your shoulders. ~ Prenez la barre plus large que les épaules.
+reverse-grip-barbell-curl ; Flexion des bras, prise inversée ; curl ; bb-over ; ; a=Curl inversé
+barbell-drag-curl ; Flexion des bras, barre contre le corps ; curl ; bb-under ; ; x=Pull your elbows back so that the bar slides up along your body. ~ Reculez les coudes : la barre glisse le long du corps. ; a=Drag curl
+dumbbell-hammer-curl ; Flexion des bras en prise marteau ; curl ; db-sides ; ; x=Your palms face each other all the way. ~ Les paumes restent face à face. ; a=Curl marteau
+seated-dumbbell-curl ; Flexion des bras assis avec haltères ; curlseat ; none ; db bench ; x=Hold a dumbbell in each hand, palms facing forward. ~ Tenez un haltère dans chaque main, paumes vers l'avant.
+alternating-hammer-curl ; Flexion alternée en prise marteau ; curl ; db-sides ; ; x=Lift one arm at a time, palms facing in. ~ Montez un bras à la fois, paumes vers l'intérieur. ; a=Curl marteau alterné
+cross-body-hammer-curl ; Flexion croisée en prise marteau ; curl ; db-sides ; ; x=Lift each weight towards the opposite shoulder. ~ Montez chaque charge vers l'épaule opposée.
+dumbbell-standing-single-arm-curl ; Flexion d'un bras avec haltère ; curl1 ; db-one ;
+dumbbell-standing-single-arm-hammer-curl ; Flexion d'un bras en prise marteau ; curl1 ; db-one ; ; x=Your palm faces your body. ~ La paume regarde le corps.
+zottman-curl ; Flexion Zottman ; curl ; db-sides ; ; x=Lift with palms up, turn them down at the top, then lower slowly. ~ Montez paumes vers le haut, tournez-les en haut, puis redescendez lentement. ; a=Zottman curl
+kettlebell-curl ; Flexion des bras avec kettlebells ; curl ; kb-sides ;
+kettlebell-goblet-curl ; Flexion des bras, un kettlebell à deux mains ; curl ; none ; kb ; x=Hold one kettlebell by its sides with both hands. ~ Tenez un kettlebell par les côtés à deux mains.
+backpack-curls ; Flexion des bras avec sac à dos ; curl ; backpack ;
+band-curl ; Flexion des bras avec élastique ; curl ; band-feet ;
+cable-bar-curl ; Flexion des bras à la poulie basse ; curl ; cable-low ; ; x=Hold the bar with your palms up. ~ Tenez la barre paumes vers le haut.
+cable-bar-reverse-grip-curl ; Flexion des bras inversée à la poulie ; curl ; cable-low ; ; x=Hold the bar with your palms down. ~ Tenez la barre paumes vers le bas.
+cable-rope-hammer-curl ; Flexion des bras à la corde ; curl ; cable-low ; ; x=Hold the rope with your palms facing each other. ~ Tenez la corde paumes face à face.
+bayesian-curl ; Flexion du bras derrière le corps, à la poulie ; curl1 ; cable-low ; ; x=Stand with your back to the pulley, your arm a little behind you. ~ Placez-vous dos à la poulie, le bras légèrement en arrière. ; a=Curl bayésien
+dumbbell-incline-curl ; Flexion des bras sur banc incliné ; curlseat ; none ; db incline ; x=Lean back on the inclined bench, palms facing forward. ~ Appuyez-vous sur le banc incliné, paumes vers l'avant.
+dumbbell-incline-hammer-curl ; Flexion marteau sur banc incliné ; curlseat ; none ; db incline ; x=Lean back on the inclined bench, palms facing each other. ~ Appuyez-vous sur le banc incliné, paumes face à face.
+spider-curl ; Flexion des bras, poitrine sur banc incliné ; preacher ; none ; bb incline ; steps=spider ; a=Spider curl
+dumbbell-concentration-curl ; Flexion concentrée ; curl1 ; none ; db bench ; x=Sit down and rest the back of your arm against the inside of your thigh. ~ Asseyez-vous et calez l'arrière du bras contre l'intérieur de la cuisse. ; a=Curl concentré
+ez-bar-preacher-curl ; Flexion au pupitre à la barre EZ ; preacher ; ez ; preacher ; a=Curl pupitre
+ez-bar-reverse-preacher-curl ; Flexion inversée au pupitre à la barre EZ ; preacher ; ez-over ; preacher
+dumbbell-preacher-curl ; Flexion au pupitre avec haltères ; preacher ; none ; db preacher ; x=Hold the dumbbells with your palms up. ~ Tenez les haltères paumes vers le haut.
+dumbbell-hammer-preacher-curl ; Flexion marteau au pupitre ; preacher ; none ; db preacher ; x=Your palms face each other. ~ Les paumes sont face à face.
+machine-preacher-curl ; Flexion au pupitre à la machine ; preacher ; none ; machine ; x=Hold the handles of the machine. ~ Tenez les poignées de la machine.
+dumbbell-single-arm-incline-bench-preacher-curl ; Flexion d'un bras sur le dossier d'un banc ; preacher ; none ; db incline ; x=Stand behind an inclined bench and rest one arm on its back. ~ Debout derrière un banc incliné, posez un bras sur le dossier.
+towel-isometric-curls ; Flexion des bras tenue avec serviette ; isocurl ; none ; towel
+cable-bar-pushdown ; Extension des bras à la poulie haute ; pushdown ; none ; cable ; x=Hold the bar with your palms down. ~ Tenez la barre paumes vers le bas. ; a=Pushdown triceps
+reverse-grip-tricep-pushdown ; Extension des bras à la poulie, prise inversée ; pushdown ; none ; cable ; x=Hold the bar with your palms up. ~ Tenez la barre paumes vers le haut.
+cable-rope-pushdown ; Extension des bras à la corde ; pushdown ; none ; cable ; x=Hold the rope and spread its ends at the bottom. ~ Tenez la corde et écartez les bouts en bas. ; a=Pushdown corde
+machine-cable-v-bar-push-downs ; Extension des bras à la poulie, barre en V ; pushdown ; none ; cable ; x=Hold the V-shaped bar. ~ Tenez la barre en V.
+cable-single-arm-rope-pushdown ; Extension d'un bras à la corde ; pushdown ; none ; cable ; x=Work with one arm. ~ Travaillez un bras à la fois.
+cross-body-cable-tricep-extension ; Extension des bras croisée aux poulies ; pushdown ; none ; cable ; x=Stand between two high pulleys and hold the left cable in your right hand and the right one in your left. ~ Entre deux poulies hautes, tenez le câble gauche de la main droite et le droit de la main gauche.
+cable-rope-overhead-tricep-extension ; Extension des bras au-dessus de la tête, corde ; triohead ; none ; cable ; x=Turn your back to the pulley, one foot in front. ~ Dos à la poulie, un pied devant.
+cable-overhead-straight-bar-extensions ; Extension des bras au-dessus de la tête, barre ; triohead ; none ; cable ; x=Turn your back to the pulley, one foot in front. ~ Dos à la poulie, un pied devant.
+cable-overhead-tricep-press ; Extension des bras au-dessus de la tête, poulie basse ; triohead ; none ; cable ; x=Turn your back to the low pulley, one foot in front. ~ Dos à la poulie basse, un pied devant.
+single-arm-overhead-cable-extension ; Extension d'un bras au-dessus de la tête, poulie ; triohead ; none ; cable ; x=Work with one arm, your back to the pulley. ~ Travaillez un bras, dos à la poulie.
+single-arm-tricep-extension ; Extension d'un bras au-dessus de la tête, haltère ; triohead ; none ; db ; x=Hold one dumbbell in one hand. ~ Tenez un haltère d'une main.
+dumbbell-seated-overhead-tricep-extension ; Extension des bras assis, haltère à deux mains ; triohead ; none ; db bench ; x=Sit tall and hold one dumbbell with both hands. ~ Assis bien droit, tenez un haltère à deux mains.
+dumbbell-tricep-kickback ; Extension des bras vers l'arrière, haltères ; kickback ; none ; db ; x=Hold a dumbbell in each hand. ~ Tenez un haltère dans chaque main. ; a=Kickback triceps
+band-tricep-kickbacks ; Extension des bras vers l'arrière, élastique ; kickback ; band-feet ;
+cable-tricep-kickback ; Extension du bras vers l'arrière, poulie ; kickback ; cable-low ; ; x=Work with one arm. ~ Travaillez un bras.
+machine-tricep-extension ; Extension des bras à la machine ; trimachine ; none ; machine
+barbell-wrist-curl ; Flexion des poignets à la barre ; wristcurl ; none ; bb bench
+dumbbell-wrist-curl ; Flexion des poignets avec haltères ; wristcurl ; none ; db bench
+dumbbell-wrist-extension ; Extension des poignets avec haltères ; wristext ; none ; db bench
+loaded-wrist-flexor-eccentric ; Flexion des poignets, descente lente ; wristcurl ; none ; db bench ; x=Take about four seconds to lower. ~ Descendez en quatre secondes environ.
+loaded-wrist-extensor-eccentric ; Extension des poignets, descente lente ; wristext ; none ; db bench ; x=Take about four seconds to lower. ~ Descendez en quatre secondes environ.
+cable-wrist-curl ; Flexion des poignets à la poulie ; wristcurl ; cable-low ; bench
+controlled-forearm-pronation-supination ; Rotation contrôlée de l'avant-bras ; pronation ; none ; db bench
+wrist-roller ; Enrouleur de poignets ; wristroller ; none ; wristroller plate
+barbell-bent-over-row ; Tirage buste penché à la barre ; row ; bb-hands ; ; a=Rowing barre
+barbell-bent-over-row-overhand ; Tirage buste penché, paumes vers soi ; row ; bb-over ; ; a=Rowing barre pronation
+underhand-barbell-row ; Tirage buste penché, paumes vers l'avant ; row ; bb-under ; ; a=Rowing barre supination
+yates-row ; Tirage Yates ; row ; bb-under ; ; x=Keep your trunk more upright than in a classic row. ~ Gardez le buste plus redressé que dans un tirage classique. ; a=Rowing Yates
+barbell-rear-delt-row ; Tirage à la barre, coudes ouverts ; row ; bb-wide ; ; x=Point your elbows outwards and pull towards your upper chest. ~ Ouvrez les coudes et tirez vers le haut de la poitrine.
+smith-machine-bent-over-row ; Tirage buste penché à la barre guidée ; row ; smith ;
+pendlay-row ; Tirage Pendlay ; pendlay ; none ; bb ; a=Rowing Pendlay
+dumbbell-row-bilateral ; Tirage buste penché avec haltères ; row ; db-sides ; ; a=Rowing haltères
+kettlebell-row ; Tirage buste penché avec kettlebells ; row ; kb-sides ; ; a=Rowing kettlebell
+backpack-row ; Tirage buste penché avec sac à dos ; row ; backpack ;
+band-row ; Tirage buste penché avec élastique ; row ; band-feet ;
+kettlebell-gorilla-row ; Tirage du gorille ; gorilla ; none ; kb ; a=Gorilla row
+dumbbell-single-arm-row ; Tirage à un bras avec haltère, sur banc ; row1 ; none ; db bench ; x=Place one knee and one hand on the bench. ~ Posez un genou et une main sur le banc. ; a=Rowing un bras, Rowing bûcheron
+kettlebell-single-arm-row ; Tirage à un bras avec kettlebell, sur banc ; row1 ; none ; kb bench ; x=Place one knee and one hand on the bench. ~ Posez un genou et une main sur le banc.
+dumbbell-row-unilateral ; Tirage à un bras avec haltère, en fente ; row1 ; none ; db ; x=Stand in a long stride and rest one hand on the front thigh. ~ En fente, posez une main sur la cuisse avant.
+kettlebell-row-single ; Tirage à un bras avec kettlebell, en fente ; row1 ; none ; kb ; x=Stand in a long stride and rest one hand on the front thigh. ~ En fente, posez une main sur la cuisse avant.
+single-arm-landmine-row ; Tirage à un bras à la barre fixée au sol ; row1 ; none ; bb landmine ; x=Hold the end of the bar next to the plate. ~ Tenez la barre près du disque.
+meadows-row ; Tirage Meadows ; row1 ; none ; bb landmine ; x=Stand at a right angle to the bar and hold its thick end from above. ~ Placez-vous perpendiculairement à la barre et tenez son extrémité par-dessus. ; a=Meadows row
+landmine-t-bar-rows ; Tirage en T à la barre fixée au sol ; row ; none ; bb landmine ; x=Stand over the bar and hold the V handle under it. ~ Placez-vous au-dessus de la barre et tenez la poignée en V. ; a=T-bar row
+chest-supported-dumbbell-row ; Tirage avec haltères, poitrine appuyée ; rowsupport ; none ; db incline ; x=Hold a dumbbell in each hand. ~ Tenez un haltère dans chaque main.
+dumbbell-incline-row-elbows-in ; Tirage avec haltères, coudes serrés, poitrine appuyée ; rowsupport ; none ; db incline ; L=b ; x=Keep your elbows close to your sides. ~ Gardez les coudes près du corps.
+chest-supported-t-bar-row ; Tirage en T, poitrine appuyée ; rowsupport ; none ; machine plate ; x=Hold the handles of the machine. ~ Tenez les poignées de la machine.
+machine-plate-loaded-t-bar-row ; Tirage en T à la machine ; row ; none ; machine plate ; x=Stand on the platform and hold the handles. ~ Placez-vous sur la plateforme et tenez les poignées.
+seal-row ; Tirage à plat ventre sur banc ; rowsupport ; none ; bb bench ; x=The bench is flat and high enough for your arms to hang freely. ~ Le banc est plat et assez haut pour laisser pendre les bras. ; a=Seal row
+lying-cambered-barbell-row ; Tirage à plat ventre, barre coudée ; rowsupport ; none ; bb bench ; x=The bent bar lets you pull a little higher. ~ La barre coudée permet de tirer un peu plus haut.
+inverted-row ; Tirage horizontal sous la barre ; invrow ; none ; bb rack ; a=Traction australienne, Inverted row
+towel-doorframe-row ; Tirage à la serviette autour d'une porte ; doorrow ; none ; towel wall
+kettlebell-renegade-rows ; Tirage en planche sur kettlebells ; renegade ; none ; kb ; a=Renegade row
+machine-seated-cable-row ; Tirage horizontal à la poulie ; seatedrow ; none ; cable ; x=Hold the narrow V handle. ~ Tenez la poignée étroite en V. ; a=Rowing assis poulie
+wide-grip-seated-cable-row ; Tirage horizontal à la poulie, prise large ; seatedrow ; none ; cable ; x=Hold a long bar with a wide grip. ~ Tenez une barre longue, prise large.
+straight-bar-bench-mid-row ; Tirage horizontal à la poulie, barre droite ; seatedrow ; none ; cable ; L=b ; x=Hold a straight bar with your palms down. ~ Tenez une barre droite, paumes vers le bas.
+cable-supinating-row ; Tirage horizontal avec rotation des mains ; seatedrow ; none ; cable ; x=Start palms down and finish palms up. ~ Partez paumes vers le bas et finissez paumes vers le haut.
+cable-seated-single-arm-row ; Tirage horizontal à la poulie, un bras ; seatedrow1 ; none ; cable
+cable-single-arm-underhand-grip-row ; Tirage horizontal à un bras, paume vers le haut ; seatedrow1 ; none ; cable ; x=Your palm faces up. ~ La paume est vers le haut.
+cable-row-bar-standing-row ; Tirage debout à la poulie ; standrow ; none ; cable ; x=Hold a straight bar and pull it to your belly. ~ Tenez une barre droite et tirez-la vers le ventre.
+cable-single-arm-neutral-grip-row ; Tirage debout à la poulie, un bras ; standrow ; none ; cable ; x=Work with one arm, palm facing in. ~ Travaillez un bras, paume vers l'intérieur.
+cable-single-arm-rear-delt-row ; Tirage debout à un bras, coude ouvert ; standrow ; none ; cable ; x=Work with one arm and keep the elbow at shoulder height. ~ Travaillez un bras, coude à hauteur d'épaule.
+cable-single-arm-high-row-bench-supported ; Tirage haut à un bras, poitrine appuyée ; rowmachine ; none ; cable incline ; x=Rest your chest on a bench and pull the high handle with one arm. ~ Poitrine appuyée sur un banc, tirez la poignée haute d'un bras.
+plate-loaded-high-row ; Tirage haut à la machine ; rowmachine ; none ; machine plate ; x=The handles start above your head. ~ Les poignées partent au-dessus de la tête.
+plate-loaded-single-arm-high-row ; Tirage haut à la machine, un bras ; rowmachine ; none ; machine plate ; x=The handle starts above your head; work with one arm. ~ La poignée part au-dessus de la tête ; travaillez un bras.
+plate-loaded-iso-lateral-row ; Tirage horizontal à la machine ; rowmachine ; none ; machine plate
+plate-loaded-single-arm-iso-lateral-row ; Tirage horizontal à la machine, un bras ; rowmachine ; none ; machine plate ; x=Work with one arm and do not turn. ~ Travaillez un bras sans tourner.
+machine-neutral-row ; Tirage à la machine, prise neutre ; rowmachine ; none ; machine ; x=Your palms face each other. ~ Les paumes sont face à face.
+machine-underhand-row ; Tirage à la machine, paumes vers le haut ; rowmachine ; none ; machine ; x=Your palms face up. ~ Les paumes sont vers le haut.
+cable-rope-face-pulls ; Tirage vers le visage à la corde ; facepull ; none ; cable ; L=b ; a=Face pull
+cable-bar-face-pull ; Tirage vers le visage à la barre ; facepull ; none ; cable ; a=Face pull
+cable-rope-kneeling-face-pull ; Tirage vers le visage à genoux ; facepull ; none ; cable mat ; x=Kneel on a mat. ~ Mettez-vous à genoux sur un tapis. ; a=Face pull
+cable-seated-rope-face-pull ; Tirage vers le visage assis ; facepull ; none ; cable bench ; x=Sit tall on a bench. ~ Asseyez-vous droit sur un banc. ; a=Face pull
+band-high-face-pull ; Tirage vers le visage avec élastique ; facepull ; none ; band ; a=Face pull élastique
+pull-ups ; Traction, paumes vers l'avant ; pullup ; none ; pullup ; x=Palms face away from you, hands a little wider than your shoulders. ~ Paumes vers l'avant, mains un peu plus larges que les épaules. ; a=Tractions, Pull-up
+wide-grip-pull-up ; Traction, prise large ; pullup ; none ; pullup ; x=Take a wide grip, palms facing away. ~ Prenez la barre large, paumes vers l'avant.
+chin-ups ; Traction, paumes vers soi ; pullup ; none ; pullup ; x=Palms face you, hands shoulder-width apart. ~ Paumes vers vous, mains à largeur d'épaules. ; a=Chin-up, Traction supination
+neutral-grip-pull-up ; Traction, prise neutre ; pullup ; none ; pullup ; x=Your palms face each other. ~ Les paumes sont face à face.
+weighted-pull-ups ; Traction lestée ; pullup ; none ; pullup plate ; x=Hang a plate from a belt. ~ Accrochez un disque à une ceinture.
+band-assisted-pull-up ; Traction assistée par élastique ; pullup ; none ; pullup band ; x=Loop a band over the bar and put your feet or knees in it. ~ Passez un élastique sur la barre et placez-y les pieds ou les genoux.
+foot-assisted-pull-up ; Traction avec aide des pieds ; pullup ; none ; pullup box ; x=Keep your feet on a box and help as little as you need. ~ Gardez les pieds sur une caisse et aidez-vous juste ce qu'il faut.
+machine-assisted-pull-up ; Traction assistée à la machine ; pullup ; none ; machine ; x=Kneel on the pad: more weight means more help. ~ Placez les genoux sur le coussin : plus la charge est lourde, plus elle aide.
+l-sit-pull-up ; Traction jambes à l'équerre ; pullup ; none ; pullup ; x=Hold your straight legs level in front of you all the time. ~ Gardez les jambes tendues à l'horizontale devant vous.
+dead-hang ; Suspension bras tendus ; hang ; none ; pullup ; a=Dead hang
+scapular-pull-up ; Traction des omoplates ; scappull ; none ; pullup ; L=b
+towel-hang ; Suspension à la serviette ; hang ; none ; pullup towel ; x=Hang two towels over the bar and hold them. ~ Passez deux serviettes sur la barre et tenez-les.
+muscle-up ; Traction avec passage au-dessus de la barre ; muscleup ; none ; pullup ; a=Muscle-up
+lat-pulldown ; Tirage vertical à la poulie ; pulldown ; none ; cable ; x=Hold the bar a little wider than your shoulders. ~ Tenez la barre un peu plus large que les épaules. ; a=Lat pulldown, Tirage poitrine
+wide-grip-lat-pulldown ; Tirage vertical, prise large ; pulldown ; none ; cable ; x=Hold the ends of the bar. ~ Tenez les extrémités de la barre.
+narrow-pulldown ; Tirage vertical, prise serrée ; pulldown ; none ; cable ; x=Hold the bar with your hands close together. ~ Tenez la barre mains rapprochées.
+neutral-grip-lat-pulldown ; Tirage vertical, prise neutre ; pulldown ; none ; cable ; x=Your palms face each other. ~ Les paumes sont face à face.
+single-arm-lat-pulldown ; Tirage vertical, un bras ; pulldown ; none ; cable ; x=Work with one arm and do not lean sideways. ~ Travaillez un bras sans vous pencher sur le côté.
+band-seated-pulldown ; Tirage vertical assis avec élastique ; bandpulldown ; none ; band bench ; x=Sit on a bench. ~ Asseyez-vous sur un banc.
+band-kneeling-pulldown ; Tirage vertical à genoux avec élastique ; bandpulldown ; none ; band mat ; x=Kneel on a mat. ~ Mettez-vous à genoux sur un tapis.
+machine-pulldown ; Tirage vertical à la machine ; pulldown ; none ; machine plate ; x=Hold the handles of the machine. ~ Tenez les poignées de la machine.
+lever-lateral-wide-pulldown ; Tirage vertical large à la machine ; pulldown ; none ; machine plate ; x=Hold the wide handles of the machine. ~ Tenez les poignées larges de la machine.
+machine-lat-pullover ; Pullover à la machine ; pulldown ; none ; machine ; steps=pullovermachine
+straight-arm-lat-pulldown ; Tirage bras tendus à la poulie ; straightarm ; none ; cable ; x=Hold a straight bar. ~ Tenez une barre droite. ; a=Pullover poulie
+cable-rope-pullover ; Tirage bras tendus à la corde ; straightarm ; none ; cable ; x=Hold the rope. ~ Tenez la corde. ; a=Pullover poulie

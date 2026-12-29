@@ -1,0 +1,54 @@
+id: mv-1806
+slug: band-standing-leg-curl
+name: {en: Band Standing Leg Curl, fr: "Flexion d'une jambe avec élastique, debout"}
+aliases:
+  en: [Banded Standing Leg Curl, Standing Band Hamstring Curl]
+  fr: [Leg curl debout avec élastique]
+pattern: knee_flexion
+position: standing
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [band, support]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Fix a band near the floor in front of you, loop it around one ankle and hold on to a support.
+    - Bring that heel towards your buttock.
+    - Keep your knees side by side.
+    - Lower slowly against the pull of the band. Change legs.
+  fr:
+    - Fixez un élastique près du sol devant vous, passez-le autour d'une cheville et tenez un appui.
+    - Amenez ce talon vers la fesse.
+    - Gardez les genoux côte à côte.
+    - Redescendez lentement en retenant l'élastique. Changez de jambe.
+breathing: lift
+cautions: [balance, band]
+mistakes:
+  - {id: knee-swings-forward, form: knee}
+  - {id: only-half-of-the-way-knees, form: half}
+  - {id: torso-leans-forward, form: swing}
+easier: [standing-leg-curl]
+harder: []
+animation:
+  file: band-standing-leg-curl
+  seconds: 3.2
+  angles:
+    knee: [20, 100]
+    ankle: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

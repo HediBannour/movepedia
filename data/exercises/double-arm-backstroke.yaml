@@ -1,0 +1,60 @@
+id: mv-1683
+slug: double-arm-backstroke
+name: {en: Double-Arm Backstroke, fr: Dos à deux bras}
+aliases:
+  en: [Double-Arm Back Drill, Two-Arm Backstroke, Simultaneous Backstroke]
+  fr: [Dos bras simultanés]
+pattern: swim
+position: supine
+level: intermediate
+goals: [coordination, endurance, mobility]
+practices: [water]
+equipment: [pool]
+muscles:
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Lie on your back in the water, body long, eyes on the ceiling or sky.
+    - Kick from the hips and keep your belly near the surface.
+    - Bring both arms over your head together, then pull them back beside you.
+    - Glide for a moment with your arms along your body. Watch the flags or lane line so you know where the wall is.
+  fr:
+    - Allongez-vous sur le dos dans l'eau, corps long, regard vers le haut.
+    - Battez des jambes à partir des hanches et gardez le ventre près de la surface.
+    - Passez les deux bras ensemble au-dessus de la tête, puis ramenez-les le long du corps.
+    - Glissez un instant, bras le long du corps. Repérez les fanions ou la ligne d'eau pour savoir où est le mur.
+breathing: swim
+cautions: [water]
+mistakes:
+  - {id: hips-drop-as-if-sitting, form: sit}
+  - {id: kicking-from-the-knees, form: knees}
+  - {id: head-lifts-on-the-back, form: head}
+easier: []
+harder: []
+animation:
+  file: double-arm-backstroke
+  seconds: 2.3
+  angles:
+    knee: [5, 25]
+    hip: [-5, 15]
+    shoulder: [10, 175]
+    elbow: [5, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

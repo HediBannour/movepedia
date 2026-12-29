@@ -1,0 +1,65 @@
+id: mv-1569
+slug: burpee-tuck-jump
+name: {en: Burpee Tuck Jump, fr: Burpee avec saut groupé}
+aliases:
+  en: [Tuck Jump Burpee, Burpee to Tuck Jump]
+  fr: []
+pattern: locomotion
+position: standing
+level: advanced
+goals: [conditioning, power]
+practices: []
+equipment: [none]
+muscles:
+  - {id: quads, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall, then squat down and put your hands on the floor. Add a push-up at the bottom if you wish.
+    - Jump or step your feet back into a push-up position.
+    - Bring your feet back under you.
+    - Jump up and pull your knees towards your chest.
+    - Land softly with bent knees, then start again.
+  fr:
+    - Debout, descendez en squat et posez les mains au sol. Ajoutez une pompe en bas si vous le souhaitez.
+    - Sautez ou reculez les pieds en position de pompe.
+    - Ramenez les pieds sous vous.
+    - Sautez en ramenant les genoux vers la poitrine.
+    - Réceptionnez-vous en souplesse, genoux pliés, puis recommencez.
+breathing: sharp
+cautions: [impact, wrist, hard]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: head-drops-forward, form: neck}
+  - {id: speed-without-control, form: tempo}
+easier: [burpee]
+harder: []
+animation:
+  file: burpee-tuck-jump
+  seconds: 4.6
+  angles:
+    knee: [5, 150]
+    hip: [0, 175]
+    ankle: [-20, 60]
+    shoulder: [15, 90]
+    elbow: [5, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

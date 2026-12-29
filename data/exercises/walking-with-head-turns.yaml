@@ -1,0 +1,59 @@
+id: mv-1654
+slug: walking-with-head-turns
+name: {en: Walking with Head Turns, fr: Marche en tournant la tête}
+aliases:
+  en: [Head-Turn Walking, Walking Head Turns]
+  fr: [Marcher en regardant à droite et à gauche]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, coordination, daily]
+practices: []
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: neck, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: core, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Walk at an easy pace on a clear path, close to a wall.
+    - Turn your head slowly to one side for two or three steps.
+    - Look ahead again, then turn it to the other side.
+    - Keep walking straight. Stop and hold the wall if you feel dizzy.
+  fr:
+    - Marchez tranquillement sur un passage dégagé, près d'un mur.
+    - Tournez lentement la tête d'un côté pendant deux ou trois pas.
+    - Regardez de nouveau devant vous, puis tournez-la de l'autre côté.
+    - Continuez à marcher droit. Arrêtez-vous et tenez le mur si la tête tourne.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: torso-turns-as-well, form: trunk}
+  - {id: steps-get-shorter, form: slow}
+  - {id: head-tilts-as-it-turns, form: nod}
+easier: []
+harder: []
+animation:
+  file: walking-with-head-turns
+  seconds: 4.8
+  angles:
+    knee: [15, 65]
+    hip: [5, 35]
+    ankle: [5, 25]
+    elbow: [10, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

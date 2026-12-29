@@ -1,0 +1,62 @@
+id: mv-1262
+slug: pilates-push-up
+name: {en: Pilates Push-Up, fr: "Pilates : pompe avec déroulé"}
+aliases:
+  en: [Pilates Roll-Down Push-Up]
+  fr: [Pompe Pilates]
+pattern: horizontal_push
+position: standing
+level: intermediate
+goals: [strength, mobility]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: chest, role: primary}
+  - {id: core, role: primary}
+  - {id: triceps, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall and roll down until your hands touch the floor.
+    - Walk your hands out to a plank.
+    - Do one to three push-ups with your elbows close to your ribs.
+    - Walk back and roll up to standing.
+  fr:
+    - Debout, déroulez le dos jusqu'à poser les mains au sol.
+    - Avancez les mains jusqu'à la planche.
+    - Faites une à trois pompes, coudes près des côtes.
+    - Revenez avec les mains et redressez-vous en déroulant.
+breathing: lower
+cautions: [wrist]
+mistakes:
+  - {id: hips-drop, form: sag}
+  - {id: rushing-the-reps, form: tempo}
+  - {id: elbows-flare-out}
+easier: []
+harder: []
+animation:
+  file: pilates-push-up
+  seconds: 11
+  angles:
+    knee: [10, 45]
+    hip: [-5, 150]
+    hip_side: [5, 20]
+    ankle: [0, 25]
+    shoulder: [15, 160]
+    elbow: [5, 125]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

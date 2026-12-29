@@ -1,0 +1,47 @@
+.tool { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s6); }
+.tool h2 { margin-bottom: var(--s4); font-size: 1.5rem; }
+.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: var(--s4); max-width: 44rem; }
+.answer { margin-top: var(--s4); }
+.answer .big { font-size: clamp(2.6rem, 2rem + 3vw, 4.25rem); line-height: 1.05; font-weight: 780; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.tool .scroll { margin-top: var(--s5); }
+.gate { display: grid; gap: var(--s3); justify-items: start; max-width: 20rem; }
+.days { margin-top: var(--s4); }
+.energy { display: grid; gap: 0 var(--s5); grid-template-columns: max-content minmax(0, 1fr); }
+.energy dt { font-weight: 650; padding-block: var(--s3); border-top: 2px solid var(--ink); }
+.energy dd { padding-block: var(--s3); border-top: 2px solid var(--ink); }
+.energy dd.note { grid-column: 1 / -1; padding: var(--s3) var(--s4); border-top: 0; }
+.energy strong { display: block; font-size: 1.6rem; font-variant-numeric: tabular-nums; }
+@media (max-width: 34rem) { .energy { grid-template-columns: 1fr; } .energy dd { border: 0; padding-top: 0; } }
+.zones .light th { box-shadow: inset 6px 0 0 var(--rule); }
+.zones .moderate th { box-shadow: inset 6px 0 0 var(--tape); }
+.zones .vigorous th { box-shadow: inset 6px 0 0 var(--ink); }
+.zones tbody th { padding-inline-start: var(--s4); }
+
+.barbell { display: flex; align-items: center; height: 11rem; margin-block: var(--s3); background: var(--stage); padding-inline: 0 var(--s5); width: max-content; max-width: 100%; overflow: hidden; }
+.barbell .sleeve { width: clamp(3rem, 12vw, 8rem); height: 0.8rem; background: var(--soft); }
+.barbell .end { width: 3rem; height: 1.2rem; background: var(--soft); }
+.barbell span { width: 2.6rem; height: calc(var(--size) * 0.9); background: var(--ink); color: var(--paper); display: grid; place-items: center; border-inline-end: 3px solid var(--stage); border-radius: 3px; }
+.barbell b { writing-mode: vertical-rl; rotate: 180deg; font-size: 1rem; }
+.own { display: grid; grid-template-columns: repeat(auto-fill, minmax(4.6rem, 1fr)); gap: var(--s3); max-width: 44rem; margin-top: var(--s2); }
+.own label { display: grid; gap: var(--s1); }
+
+.timer .face { background: var(--stage); min-height: 24rem; display: grid; align-content: center; justify-items: center; text-align: center; position: relative; padding: var(--s5) var(--s4) var(--s7); }
+.timer .face.work.begun { background: var(--tape); color: #12352f; }
+.timer .face.rest.begun, .timer .face.pause.begun { background: #12352f; color: #e9f3ef; }
+.timer .kind { font-size: clamp(1.6rem, 1rem + 3vw, 2.75rem); font-weight: 740; }
+.timer .digits { font-size: min(15rem, 26vw); line-height: 0.95; font-weight: 780; letter-spacing: -0.045em; font-variant-numeric: tabular-nums; }
+.timer .round { display: grid; gap: var(--s1); min-height: 3.4rem; font-size: 1.2rem; }
+.timer .bar { position: absolute; inset-inline: 0; bottom: 0; height: 1.75rem; border-top: 3px solid currentColor; background: linear-gradient(90deg, currentColor var(--at), transparent 0) 0 0 / 100% 0.7rem no-repeat; }
+.timer .buttons { margin-block: var(--s4) var(--s5); }
+.timer .buttons .button { min-width: 9rem; min-height: 3.4rem; font-size: 1.15rem; }
+.timer .settings { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 7rem), 1fr)); gap: var(--s4); max-width: 52rem; align-items: end; }
+.timer .settings .wide { grid-column: 1 / -1; }
+.laps { font-size: 1.25rem; font-variant-numeric: tabular-nums; padding-inline-start: 2.5rem; list-style: decimal; margin-bottom: var(--s5); }
+.measure { background: var(--stage-low); padding: var(--s5) var(--s4); display: grid; gap: var(--s4); grid-template-columns: minmax(0, 1fr); }
+.measure .clock { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); }
+.measure output { font-size: min(3.5rem, 17vw); line-height: 1; font-weight: 780; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; min-width: 4.2ch; }
+.measure .fields { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); align-items: end; }
+.measure .fields .button { grid-column: 1 / -1; justify-self: start; }
+.measure h4 { margin: 0 0 var(--s3); font-size: 1.15rem; }
+.measure section { display: grid; gap: var(--s3); justify-items: start; }
+.measure .chart { width: 100%; }

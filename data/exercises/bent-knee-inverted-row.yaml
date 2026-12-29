@@ -1,0 +1,58 @@
+id: mv-1974
+slug: bent-knee-inverted-row
+name: {en: Bent-Knee Inverted Row, fr: "Tirage horizontal sous la barre, genoux pliés"}
+aliases:
+  en: [Bent-Leg Inverted Row, Tabletop Inverted Row]
+  fr: [Traction australienne genoux pliés]
+pattern: horizontal_pull
+position: hanging
+level: beginner
+goals: [strength, muscle, posture]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Hang under a fixed bar with straight arms, knees bent and feet flat on the floor.
+    - Make one straight line from your knees to your head.
+    - Pull your chest to the bar and squeeze your shoulder blades.
+    - Lower slowly.
+  fr:
+    - Suspendez-vous sous une barre fixe, bras tendus, genoux pliés, pieds à plat.
+    - Alignez les genoux, les hanches et la tête.
+    - Tirez la poitrine vers la barre et serrez les omoplates.
+    - Redescendez lentement.
+breathing: lift
+cautions: [anchor]
+mistakes:
+  - {id: hips-sag, form: sag}
+  - {id: chest-stays-far-from-the-bar, form: half}
+  - {id: head-drops-forward, form: neck}
+easier: []
+harder: [inverted-row]
+animation:
+  file: bent-knee-inverted-row
+  seconds: 3.2
+  angles:
+    knee: [65, 85]
+    elbow: [25, 125]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

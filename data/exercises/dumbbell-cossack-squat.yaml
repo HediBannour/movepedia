@@ -1,0 +1,60 @@
+id: mv-0071
+slug: dumbbell-cossack-squat
+name: {en: Dumbbell Cossack Squat, fr: Squat cosaque avec haltère}
+aliases:
+  en: [Loaded Cossack Squat, DB Cossack Squat, Weighted Cossack Squat, Double-Dumbbell Cossack Squat]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [mobility, strength, balance]
+practices: []
+equipment: [dumbbell]
+muscles:
+  - {id: adductors, role: primary}
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand with your feet very wide apart. Hold one dumbbell upright against your chest, both hands under the top end.
+    - Shift your weight to one side and sit down deep over that leg.
+    - Keep the other leg straight, toes pointing up.
+    - Rise and go down on the other side.
+  fr:
+    - Debout, pieds très écartés. Tenez un haltère à la verticale contre la poitrine, les deux mains sous la partie haute.
+    - Portez le poids d'un côté et descendez profondément sur cette jambe.
+    - Gardez l'autre jambe tendue, orteils vers le haut.
+    - Remontez et descendez de l'autre côté.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: back-rounds, form: back}
+  - {id: not-deep-enough, form: half}
+easier: [cossack-squat]
+harder: []
+animation:
+  file: dumbbell-cossack-squat
+  seconds: 6.4
+  angles:
+    knee: [5, 125]
+    hip: [5, 100]
+    hip_side: [30, 65]
+    ankle: [-15, 50]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-0814
+slug: wheelchair-push-up
+name: {en: Wheelchair Push-Up, fr: "Soulèvement en appui sur les bras, en fauteuil"}
+aliases:
+  en: [Wheelchair Press-Up, Seated Lift]
+  fr: [Push-up en fauteuil]
+pattern: elbow_extension
+position: seated
+level: intermediate
+goals: [strength, daily]
+practices: []
+equipment: [wheelchair]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: secondary}
+  - {id: lats, role: secondary}
+  - {id: front_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lock the brakes and place your hands on the armrests or the wheels.
+    - Lean forward a little.
+    - Push down and straighten your arms to lift your hips.
+    - Lower yourself slowly onto the seat.
+  fr:
+    - Bloquez les freins et posez les mains sur les accoudoirs ou les roues.
+    - Penchez-vous un peu en avant.
+    - Appuyez et tendez les bras pour décoller les fesses.
+    - Redescendez lentement sur l'assise.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: arms-do-not-straighten, form: half}
+  - {id: dropping-down, form: drop}
+easier: [wheelchair-band-chest-press]
+harder: []
+animation:
+  file: wheelchair-push-up
+  seconds: 3.6
+  angles:
+    knee: [75, 100]
+    hip: [80, 95]
+    shoulder: [15, 35]
+    elbow: [25, 70]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: [sensitive]
+audience: [wheelchair]
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,57 @@
+id: mv-1651
+slug: tiptoe-walk
+name: {en: Tiptoe Walk, fr: Marche sur la pointe des pieds}
+aliases:
+  en: [Toe Walk, Walking on Tiptoes, Tiptoe Walking]
+  fr: [Marche sur demi-pointes]
+pattern: balance
+position: standing
+level: beginner
+goals: [balance, coordination, warmup, daily]
+practices: []
+equipment: [none]
+muscles:
+  - {id: calves, role: primary}
+  - {id: tibialis, role: secondary}
+  - {id: abductors, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand tall and rise onto the balls of your feet.
+    - Walk forward with small steps, heels high.
+    - Keep your ankles straight, without rolling outwards.
+    - Look ahead and stay near a wall if you need to.
+  fr:
+    - Debout, bien droit, montez sur l'avant des pieds.
+    - Avancez à petits pas, talons hauts.
+    - Gardez les chevilles droites, sans rouler vers l'extérieur.
+    - Regardez devant vous et restez près d'un mur si besoin.
+breathing: rhythm
+cautions: [balance]
+mistakes:
+  - {id: heels-sink, form: drop}
+  - {id: steps-are-too-long, form: long}
+  - {id: looking-at-the-feet, form: neck}
+easier: []
+harder: []
+animation:
+  file: tiptoe-walk
+  seconds: 1.3
+  angles:
+    knee: [5, 65]
+    hip: [-15, 40]
+    ankle: [-55, -5]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

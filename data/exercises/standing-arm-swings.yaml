@@ -1,0 +1,52 @@
+id: mv-0786
+slug: standing-arm-swings
+name: {en: Standing Arm Swings, fr: Balancement des bras debout}
+aliases:
+  en: [Arm Swings, Horizontal Arm Swings]
+  fr: [Ouverture et fermeture des bras]
+pattern: mobility
+position: standing
+level: beginner
+goals: [warmup, mobility]
+practices: [office]
+equipment: [none]
+muscles:
+  - {id: chest, role: primary}
+  - {id: rear_delts, role: primary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with your arms out to the sides.
+    - Swing them across your chest, one over the other.
+    - Swing them open again.
+    - Keep it easy and change the upper arm each time.
+  fr:
+    - Debout bien droit, bras sur les côtés.
+    - Croisez-les devant la poitrine, l'un au-dessus de l'autre.
+    - Rouvrez-les.
+    - Restez souple et changez le bras du dessus à chaque fois.
+breathing: rhythm
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: lower-back-arches, form: arch}
+easier: []
+harder: []
+animation:
+  file: standing-arm-swings
+  seconds: 1.8
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

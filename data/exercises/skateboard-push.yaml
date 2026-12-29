@@ -1,0 +1,61 @@
+id: mv-1395
+slug: skateboard-push
+name: {en: Skateboard Push, fr: Poussée en skateboard}
+aliases:
+  en: [Skateboarding Push, Skateboard Kick Push, Skateboard Ride]
+  fr: [Pousser en skate]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, balance, coordination]
+practices: [sports]
+equipment: [sports_gear]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+  - {id: core, role: secondary}
+  - {id: tibialis, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Wear a helmet and pads, and choose smooth ground without traffic.
+    - Put your front foot on the board, near the front bolts, toes pointing forward.
+    - Bend that knee and push the ground back with the other foot, one long step at a time.
+    - Put the pushing foot back on the board, across it, and glide with bent knees.
+  fr:
+    - Portez un casque et des protections, et choisissez un sol lisse sans circulation.
+    - Posez le pied avant sur la planche, près des vis avant, orteils vers l'avant.
+    - Pliez ce genou et poussez le sol vers l'arrière avec l'autre pied, par longues poussées.
+    - Reposez le pied qui pousse sur la planche, en travers, et glissez genoux pliés.
+breathing: rhythm
+cautions: [helmet]
+mistakes:
+  - {id: knees-stay-locked, form: stiff}
+  - {id: back-rounds, form: back}
+  - {id: eyes-go-to-the-floor, form: neck}
+easier: []
+harder: []
+animation:
+  file: skateboard-push
+  seconds: 1.3
+  angles:
+    knee: [35, 100]
+    hip: [5, 60]
+    ankle: [5, 40]
+    shoulder: [15, 50]
+    elbow: [20, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

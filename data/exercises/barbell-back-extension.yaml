@@ -1,0 +1,57 @@
+id: mv-1794
+slug: barbell-back-extension
+name: {en: Barbell Back Extension, fr: Extension du dos à 45 degrés à la barre}
+aliases:
+  en: [Barbell Hyperextension, Weighted Barbell Back Extension]
+  fr: []
+pattern: hinge
+position: prone
+level: advanced
+goals: [strength, muscle]
+practices: []
+equipment: [barbell, hyper_bench]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: upper_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Set the pad just below your hip bones and lock your feet. Rest a light barbell on your upper back, hands just outside your shoulders.
+    - Bend forward from the hips with a flat back.
+    - Lift your trunk until your body is straight.
+    - Stop there; do not lean back further.
+  fr:
+    - Réglez le coussin juste sous les os du bassin et calez les pieds. Posez une barre légère sur le haut du dos, mains juste à l'extérieur des épaules.
+    - Penchez-vous à partir des hanches, dos plat.
+    - Relevez le buste jusqu'à ce que le corps soit droit.
+    - Arrêtez-vous là, sans partir en arrière.
+breathing: lift
+cautions: [back]
+mistakes:
+  - {id: going-up-too-far, form: over}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [machine-45-degree-back-extension]
+harder: []
+animation:
+  file: barbell-back-extension
+  seconds: 3.8
+  angles:
+    hip: [0, 55]
+    shoulder: [25, 95]
+    spine: [0, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

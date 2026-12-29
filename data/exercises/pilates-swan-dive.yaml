@@ -1,0 +1,58 @@
+id: mv-1267
+slug: pilates-swan-dive
+name: {en: Pilates Swan, fr: "Pilates : le cygne"}
+aliases:
+  en: [Swan, Swan Prep]
+  fr: [Cygne]
+pattern: trunk_extension
+position: prone
+level: intermediate
+goals: [mobility, strength]
+practices: [pilates]
+equipment: [mat]
+muscles:
+  - {id: lower_back, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: glutes, role: secondary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on your stomach with your hands under your shoulders.
+    - Lengthen your neck and lift your chest little by little.
+    - Push lightly with your hands and keep your hips down.
+    - Lower yourself just as slowly.
+  fr:
+    - À plat ventre, mains sous les épaules.
+    - Allongez la nuque et levez la poitrine peu à peu.
+    - Poussez légèrement avec les mains, hanches au sol.
+    - Redescendez aussi lentement.
+breathing: lift
+cautions: [spine]
+mistakes:
+  - {id: head-is-thrown-back, form: neck}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: hips-lift-off-the-floor, form: lift}
+easier: [pilates-swimming]
+harder: []
+animation:
+  file: pilates-swan-dive
+  seconds: 5
+  angles:
+    hip: [-5, 10]
+    elbow: [80, 125]
+    spine: [5, 30]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

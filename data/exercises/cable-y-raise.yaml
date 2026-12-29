@@ -1,0 +1,55 @@
+id: mv-0898
+slug: cable-y-raise
+name: {en: Cable Y Raise, fr: Élévation en Y à la poulie}
+aliases:
+  en: [Low Cable Y Raise]
+  fr: [Y raise à la poulie]
+pattern: shoulder_raise
+position: standing
+level: intermediate
+goals: [strength, posture]
+practices: []
+equipment: [cable]
+muscles:
+  - {id: side_delts, role: primary}
+  - {id: traps, role: primary}
+  - {id: rear_delts, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand between two low pulleys and hold the opposite handles, arms crossed.
+    - Raise your arms up and out into a Y.
+    - Keep your shoulders away from your ears as long as you can.
+    - Lower slowly.
+  fr:
+    - Entre deux poulies basses, tenez les poignées opposées, bras croisés.
+    - Levez les bras vers le haut et l'extérieur, en Y.
+    - Gardez les épaules loin des oreilles le plus longtemps possible.
+    - Redescendez lentement.
+breathing: lift
+cautions: [shoulder]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: body-swings-to-help, form: swing}
+  - {id: arms-stop-too-early, form: half}
+easier: [suspension-y-raise]
+harder: []
+animation:
+  file: cable-y-raise
+  seconds: 3.4
+  angles:
+    shoulder: [40, 145]
+    elbow: [10, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

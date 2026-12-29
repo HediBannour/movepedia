@@ -1,0 +1,63 @@
+id: mv-1675
+slug: lizard-crawl
+name: {en: Lizard Crawl, fr: Marche du lézard}
+aliases:
+  en: [Lizard Walk, Low Lizard Crawl]
+  fr: [Lézard]
+pattern: locomotion
+position: quadruped
+level: advanced
+goals: [strength, mobility, coordination]
+practices: []
+equipment: [none]
+muscles:
+  - {id: core, role: primary}
+  - {id: chest, role: primary}
+  - {id: front_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: hip_flexors, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Start in the lower half of a push-up, chest just above the floor.
+    - Move one hand forward and bring the opposite foot up beside your hip, knee out.
+    - Push with that leg and change sides without lifting your chest.
+    - "Take short turns: a few metres are enough."
+  fr:
+    - Partez du bas d'une pompe, poitrine juste au-dessus du sol.
+    - Avancez une main et ramenez le pied opposé près de la hanche, genou vers l'extérieur.
+    - Poussez avec cette jambe et changez de côté sans relever la poitrine.
+    - "Faites des passages courts : quelques mètres suffisent."
+breathing: rhythm
+cautions: [wrist, shoulder, hard]
+mistakes:
+  - {id: hips-rise-above-the-shoulders, form: high}
+  - {id: lower-back-arches, form: sag}
+  - {id: head-drops-forward, form: head}
+easier: [bear-crawl]
+harder: []
+animation:
+  file: lizard-crawl
+  seconds: 3.4
+  angles:
+    knee: [5, 130]
+    hip: [5, 120]
+    hip_side: [5, 90]
+    ankle: [10, 45]
+    shoulder: [15, 120]
+    elbow: [5, 100]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

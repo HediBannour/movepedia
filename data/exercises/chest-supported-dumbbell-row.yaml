@@ -1,0 +1,59 @@
+id: mv-0414
+slug: chest-supported-dumbbell-row
+name: {en: Chest-Supported Dumbbell Row, fr: "Tirage avec haltères, poitrine appuyée"}
+aliases:
+  en: [Chest-Supported DB Row, Prone Incline Dumbbell Row, Prone Dumbbell Row]
+  fr: []
+pattern: horizontal_pull
+position: prone
+level: beginner
+goals: [muscle, strength, posture]
+practices: []
+equipment: [dumbbell, incline_bench]
+muscles:
+  - {id: upper_back, role: primary}
+  - {id: lats, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: biceps, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie with your chest on the bench and let your arms hang. Hold a dumbbell in each hand.
+    - Keep your chest on the pad.
+    - Pull the weight up and squeeze your shoulder blades together.
+    - Lower slowly until your arms are straight.
+  fr:
+    - Allongez-vous poitrine sur le banc, bras pendants. Tenez un haltère dans chaque main.
+    - Gardez la poitrine sur le coussin.
+    - Tirez la charge vers le haut et serrez les omoplates.
+    - Redescendez lentement jusqu'à tendre les bras.
+breathing: lift
+cautions: [comfort]
+mistakes:
+  - {id: elbows-stop-too-early, form: half}
+  - {id: head-is-thrown-back, form: neck}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+easier: []
+harder: [dumbbell-row-bilateral]
+animation:
+  file: chest-supported-dumbbell-row
+  seconds: 3.2
+  angles:
+    shoulder: [40, 90]
+    elbow: [20, 130]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

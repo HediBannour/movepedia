@@ -1,0 +1,59 @@
+id: mv-1305
+slug: side-to-side-box-shuffle
+name: {en: Side-to-Side Box Shuffle, fr: Pas latéraux par-dessus une caisse basse}
+aliases:
+  en: [Lateral Box Shuffle, Side-to-Side Step Shuffle, Box Lateral Shuffle]
+  fr: [Shuffle latéral sur caisse]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [conditioning, coordination, power]
+practices: []
+equipment: [box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: primary}
+  - {id: abductors, role: secondary}
+  - {id: adductors, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand beside a low, firm box with one foot on it, knees bent.
+    - Push off the foot on the box and move across to the other side.
+    - Land with the other foot on the box and the first one on the floor.
+    - Go straight back, trunk tall, with quick and quiet feet.
+  fr:
+    - Debout à côté d'une caisse basse et stable, un pied dessus, genoux pliés.
+    - Poussez sur le pied posé sur la caisse et passez de l'autre côté.
+    - Retombez avec l'autre pied sur la caisse et le premier au sol.
+    - Repartez aussitôt, buste droit, pieds rapides et silencieux.
+breathing: rhythm
+cautions: [impact, balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: []
+harder: []
+animation:
+  file: side-to-side-box-shuffle
+  seconds: 1.5
+  angles:
+    knee: [40, 105]
+    hip: [30, 70]
+    ankle: [0, 55]
+    shoulder: [15, 50]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

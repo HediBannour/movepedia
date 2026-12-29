@@ -1,0 +1,57 @@
+id: mv-0684
+slug: standing-forward-fold
+name: {en: Standing Forward Fold, fr: Flexion avant debout}
+aliases:
+  en: [Uttanasana, Forward Fold]
+  fr: [Uttanasana, Pince debout]
+pattern: stretch
+position: standing
+level: beginner
+goals: [mobility, recovery]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: hamstrings, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: calves, role: secondary}
+common: true
+one_sided: false
+measure: time
+steps:
+  en:
+    - Stand with your feet hip-width apart.
+    - Bend forward from your hips, with your knees slightly bent if you need to.
+    - Let your head and arms hang.
+    - Breathe slowly, then roll back up without hurrying.
+  fr:
+    - Debout, pieds à largeur de hanches.
+    - Penchez-vous à partir des hanches, genoux un peu pliés si besoin.
+    - Laissez pendre la tête et les bras.
+    - Respirez lentement, puis remontez sans vous presser.
+breathing: calm
+cautions: [spine]
+mistakes:
+  - {id: neck-stays-tense, form: neck}
+  - {id: not-far-enough-hips, form: half}
+easier: [halfway-lift, seated-forward-fold-on-a-chair]
+harder: [wide-legged-forward-fold, big-toe-pose]
+animation:
+  file: standing-forward-fold
+  seconds: 6.4
+  angles:
+    hip: [15, 135]
+    ankle: [-5, 15]
+    shoulder: [15, 165]
+    elbow: [10, 30]
+    spine: [0, 35]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

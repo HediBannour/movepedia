@@ -1,0 +1,56 @@
+id: mv-1886
+slug: kettlebell-z-press
+name: {en: Kettlebell Z Press, fr: Développé assis au sol avec kettlebells}
+aliases:
+  en: [KB Z Press, Kettlebell Floor-Seated Press]
+  fr: [Z press avec kettlebells]
+pattern: vertical_push
+position: seated
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [kettlebell, mat]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: core, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on the floor with your legs straight and no back support, a kettlebell in each hand at shoulder height, resting against your forearms.
+    - Tighten your belly and keep your back in place.
+    - Push the weight straight up until your arms are straight.
+    - Lower it slowly to your shoulders.
+  fr:
+    - Asseyez-vous au sol, jambes tendues, sans dossier, un kettlebell dans chaque main à hauteur d'épaules, posé contre l'avant-bras.
+    - Serrez le ventre et gardez le dos en place.
+    - Poussez la charge à la verticale jusqu'à tendre les bras.
+    - Redescendez-la lentement aux épaules.
+breathing: lift
+cautions: [overhead]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: arms-stop-short, form: half}
+easier: []
+harder: []
+animation:
+  file: kettlebell-z-press
+  seconds: 3.2
+  angles:
+    shoulder: [10, 170]
+    elbow: [20, 150]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

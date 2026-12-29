@@ -1,0 +1,77 @@
+.movement .stage { background: var(--stage); position: relative; }
+.movement .picture { position: relative; height: clamp(19rem, min(62vh, 120vw), 40rem); overflow: hidden; container-type: size; }
+.movement .poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; }
+/* Until the figure comes, its middle moment stands in the same place, at the same size. */
+.movement .poster.one { margin: auto; width: min(100cqw, 100cqh); height: auto; aspect-ratio: 1; object-fit: cover; }
+.movement .canvas { position: absolute; inset: 0; }
+.movement .canvas[hidden] { display: none; }
+.movement .start, .movement .status { position: absolute; inset-inline: 0; bottom: var(--s4); margin-inline: auto; width: max-content; max-width: calc(100% - 2rem); }
+.movement.early .start, .movement.early .mistakes .button { opacity: 1; cursor: progress; }
+.movement .status { top: var(--s4); bottom: auto; background: var(--paper); padding: var(--s2) var(--s4); }
+.movement .sides { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; pointer-events: none; }
+.movement .sides span { justify-self: center; align-self: start; margin: var(--s3); padding: var(--s1) var(--s3); background: var(--paper); font-weight: 650; text-align: center; line-height: 1.25; }
+.movement .sides span + span { background: var(--ink); color: var(--paper); }
+.movement .sides::after { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; border-left: 2px solid var(--ink); }
+.movement .picked { position: absolute; left: var(--s3); bottom: var(--s3); display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s3); background: var(--paper); padding: var(--s1) var(--s1) var(--s1) var(--s4); max-width: calc(100% - 1.5rem); }
+.movement .picked button { background: none; border: 0; min-width: var(--tap); min-height: var(--tap); cursor: pointer; display: grid; place-items: center; }
+
+/* The floor under the figure is the time line of the movement. */
+.movement .floor { appearance: none; display: block; width: 100%; height: 2.5rem; min-height: 0; margin: 0; background: linear-gradient(var(--ink), var(--ink)) 0 0 / 100% 3px no-repeat, linear-gradient(90deg, var(--tape) var(--at, 0%), transparent 0) 0 3px / 100% 0.9rem no-repeat, linear-gradient(var(--veil), var(--veil)) 0 3px / 100% 0.9rem no-repeat; cursor: ew-resize; touch-action: none; }
+.movement .floor::-webkit-slider-runnable-track { height: 2.5rem; background: none; }
+.movement .floor::-webkit-slider-thumb { appearance: none; width: 1.1rem; height: 1.75rem; margin-top: 0; background: var(--ink); border: 3px solid var(--tape); border-radius: 0 0 6px 6px; }
+.movement .floor::-moz-range-thumb { width: 0.8rem; height: 1.5rem; background: var(--ink); border: 3px solid var(--tape); border-radius: 0 0 6px 6px; transform: translateY(-0.35rem); }
+.movement .floor:disabled { cursor: default; }
+.movement .floor:disabled::-webkit-slider-thumb { opacity: 0; }
+
+.movement .controls { display: flex; flex-wrap: wrap; gap: var(--s2); padding-block: var(--s3) var(--s2); }
+.movement .square { padding-inline: 0; width: var(--tap); }
+.movement .zoom { display: inline-flex; gap: var(--s2); }
+.movement .pick { max-width: 100%; }
+.movement .pick .input { width: auto; max-width: 100%; padding-inline: 0.5rem; }
+@media (max-width: 40rem) { .movement .pick { flex: 1 1 40%; } .movement .pick .input { width: 100%; } }
+.movement .menu { position: relative; }
+.movement .menu summary { list-style: none; }
+.movement .menu summary::-webkit-details-marker { display: none; }
+.movement .savefile { position: absolute; z-index: 5; right: 0; bottom: calc(100% + 0.5rem); width: min(24rem, calc(100vw - 2 * var(--edge))); max-height: min(80vh, 44rem); overflow-y: auto; background: var(--paper); border: 2px solid var(--ink); padding: var(--s4); display: grid; gap: var(--s3); }
+.savefile .pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s3); align-items: end; }
+.savefile .grounds { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s4); }
+.savefile .grounds legend { margin-bottom: var(--s1); }
+.savefile .grounds label { display: inline-flex; gap: var(--s2); align-items: center; min-height: 2.25rem; cursor: pointer; }
+.savefile .grounds i { width: 1.3rem; height: 1.3rem; border: 1px solid var(--soft); }
+.savefile .grounds i.clear { background: conic-gradient(var(--rule) 25%, transparent 0 50%, var(--rule) 0 75%, transparent 0) 0 0 / 0.65rem 0.65rem; }
+.savefile input[type='color'] { width: 3.5rem; height: 2.25rem; padding: 0; border: 2px solid var(--soft); border-radius: 4px; background: none; cursor: pointer; }
+.savefile .making { display: grid; gap: var(--s1); font-variant-numeric: tabular-nums; }
+.savefile progress { width: 100%; height: 1.2rem; accent-color: var(--action); }
+.savefile .credit { background: var(--stage-low); padding: var(--s2) var(--s3); margin-block: var(--s2); }
+@media (max-width: 48rem) { .movement .savefile { position: static; width: 100%; max-height: none; margin-top: var(--s2); } .movement .menu[open] { width: 100%; } }
+
+.reuse { margin-top: var(--s4); }
+.reuse [role='tablist'] { display: flex; flex-wrap: wrap; border-bottom: 2px solid var(--ink); }
+.reuse [role='tab'] { min-height: var(--tap); padding-inline: var(--s4); background: none; border: 0; font-weight: 650; cursor: pointer; }
+.reuse [role='tab'][aria-selected='true'] { background: var(--ink); color: var(--paper); }
+.reuse [role='tabpanel'] { padding-block: var(--s4); display: grid; gap: var(--s3); justify-items: start; }
+.reuse pre { margin: 0; width: 100%; overflow-x: auto; background: var(--stage-low); padding: var(--s4); font: 0.9rem/1.5 ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+@media (hover: none) { .movement .keys { display: none; } }
+/* Without scripts nothing can move: the three moments stay side by side, without buttons. */
+@media (scripting: none) {
+  .movement .poster.one { inset: 0; margin: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: contain; }
+  .movement .start, .movement .floor, .movement .controls, .movement .help { display: none; }
+}
+
+.movement .mistakes { padding-top: var(--s6); }
+.movement .mistakes ul { margin-top: var(--s4); display: grid; gap: var(--s3); }
+.movement .mistakes li { display: grid; grid-template-columns: minmax(14rem, 20rem) 1fr; gap: var(--s2) var(--s4); align-items: center; }
+.movement .mistakes .button { justify-content: flex-start; text-align: start; }
+@media (max-width: 40rem) { .movement .mistakes li { grid-template-columns: 1fr; } }
+.movement.small .picture { height: clamp(18rem, 56vh, 34rem); }
+
+/* On paper: the three moments of the movement, and no button. */
+.movement .poster.paper { display: none; }
+@media print {
+  .movement .poster, .movement .poster.paper, .movement .poster.one { display: block; position: static; width: 100%; height: auto; aspect-ratio: auto; }
+  .movement .picture { height: auto; container-type: normal; }
+  .movement .mistakes { padding-top: 1rem; }
+  .movement .mistakes ul { gap: 0.3rem; margin-top: 0.3rem; }
+  .movement .mistakes .button { border: 0; padding: 0; min-height: 0; color: inherit; background: none; }
+  .movement .mistakes .button svg { display: none; }
+}

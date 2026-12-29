@@ -1,0 +1,59 @@
+id: mv-1637
+slug: boxing-slip
+name: {en: Boxing Slip, fr: Esquive latérale de boxe}
+aliases:
+  en: [Slip, Slipping Punches, Head Slip]
+  fr: [Esquive de boxe]
+pattern: lateral_trunk
+position: standing
+level: beginner
+goals: [coordination, conditioning]
+practices: [martial_arts]
+equipment: [none]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: quads, role: secondary}
+  - {id: calves, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Start in your guard.
+    - Bend your knees slightly and turn your shoulders to one side, so that your head leaves the centre line.
+    - Keep your eyes in front of you and your hands at your cheeks.
+    - Come back to the centre, then slip to the other side.
+  fr:
+    - En garde.
+    - Pliez légèrement les genoux et tournez les épaules d'un côté pour sortir la tête de l'axe.
+    - Gardez les yeux devant vous et les mains aux joues.
+    - Revenez au centre, puis esquivez de l'autre côté.
+breathing: sharp
+cautions: [spine]
+mistakes:
+  - {id: bending-at-the-waist-only, form: bend}
+  - {id: hands-drop-from-the-face, form: guard}
+  - {id: eyes-go-to-the-floor, form: neck}
+easier: []
+harder: []
+animation:
+  file: boxing-slip
+  seconds: 2.8
+  angles:
+    knee: [40, 65]
+    hip: [30, 55]
+    hip_side: [15, 35]
+    ankle: [10, 25]
+    spine: [0, 15]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

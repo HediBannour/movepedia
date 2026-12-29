@@ -1,0 +1,56 @@
+id: mv-1572
+slug: half-kneeling-medicine-ball-rotational-throw
+name: {en: Half-Kneeling Medicine Ball Rotational Throw, fr: Lancer en rotation en chevalier servant}
+aliases:
+  en: [Half-Kneeling Side Throw, Half-Kneeling Rotational Med Ball Throw]
+  fr: [Lancer latéral en chevalier servant]
+pattern: rotation
+position: kneeling
+level: intermediate
+goals: [power, coordination]
+practices: []
+equipment: [medicine_ball, wall, mat]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: chest, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel on one knee with your side to a solid wall, the foot nearest the wall flat in front. Hold the ball at the hip away from the wall.
+    - Turn your chest a little away from the wall.
+    - Turn your chest back quickly and throw the ball at the wall.
+    - Catch it with soft arms. Change sides after your set.
+  fr:
+    - Posez un genou au sol, de profil par rapport à un mur solide, le pied le plus proche du mur à plat devant. Tenez le ballon près de la hanche opposée au mur.
+    - Tournez légèrement la poitrine à l'opposé du mur.
+    - Ramenez vite la poitrine et lancez le ballon contre le mur.
+    - Rattrapez-le bras souples. Changez de côté après la série.
+breathing: sharp
+cautions: [space]
+mistakes:
+  - {id: hips-turn-as-well, form: rotate}
+  - {id: speed-without-control, form: tempo}
+easier: []
+harder: []
+animation:
+  file: half-kneeling-medicine-ball-rotational-throw
+  seconds: 2.4
+  angles:
+    shoulder: [10, 45]
+    elbow: [25, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

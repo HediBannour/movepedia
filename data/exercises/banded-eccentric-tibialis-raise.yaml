@@ -1,0 +1,53 @@
+id: mv-0188
+slug: banded-eccentric-tibialis-raise
+name: {en: Banded Eccentric Tibialis Raise, fr: Relevé de l'avant du pied avec élastique}
+aliases:
+  en: [Band Eccentric Tibialis Raise, Eccentric Tibialis Raise with Band, Banded Eccentric Tib Raise]
+  fr: []
+pattern: ankle
+position: seated
+level: beginner
+goals: [strength]
+practices: []
+equipment: [band, mat]
+muscles:
+  - {id: tibialis, role: primary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit on the floor with your legs straight and a band, fixed in front of you, around the top of your feet.
+    - Pull your toes towards your shins.
+    - Hold for a moment.
+    - Let your feet go back slowly, taking about three seconds.
+  fr:
+    - Asseyez-vous au sol, jambes tendues, et passez sur le dessus des pieds un élastique fixé devant vous.
+    - Ramenez les orteils vers les tibias.
+    - Marquez un temps.
+    - Laissez repartir les pieds lentement, en trois secondes environ.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: feet-move-only-half-of-the-way, form: half}
+  - {id: lowering-too-fast, form: tempo}
+easier: []
+harder: []
+animation:
+  file: banded-eccentric-tibialis-raise
+  seconds: 4.4
+  angles:
+    ankle: [-35, 15]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,62 @@
+id: mv-0096
+slug: snatch-grip-deadlift
+name: {en: Snatch-Grip Deadlift, fr: "Soulevé de terre, prise large"}
+aliases:
+  en: [SGDL, Snatch Deadlift, Wide-Grip Deadlift]
+  fr: []
+pattern: hinge
+position: standing
+level: advanced
+goals: [strength, muscle, daily]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: primary}
+  - {id: upper_back, role: primary}
+  - {id: lower_back, role: secondary}
+  - {id: traps, role: secondary}
+  - {id: quads, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with the middle of your feet under the bar, feet hip-width apart. Take a very wide grip.
+    - Bend your hips and knees and grip the bar with straight arms, back flat.
+    - Tighten your trunk and push the floor away; the bar stays close to your legs.
+    - Stand tall, then lower the bar the same way.
+  fr:
+    - Placez le milieu des pieds sous la barre, pieds à largeur de hanches. Prenez la barre très large.
+    - Fléchissez hanches et genoux et saisissez la barre bras tendus, dos plat.
+    - Gainez-vous et poussez dans le sol ; la barre reste près des jambes.
+    - Tenez-vous droit, puis reposez la barre de la même façon.
+breathing: brace
+cautions: [heavy, back]
+mistakes:
+  - {id: back-rounds, form: back}
+  - {id: hips-start-too-low, form: squat}
+  - {id: leaning-back-at-the-top, form: over}
+easier: [barbell-deadlift]
+harder: []
+animation:
+  file: snatch-grip-deadlift
+  seconds: 4.2
+  angles:
+    knee: [5, 95]
+    hip: [5, 150]
+    ankle: [-5, 20]
+    shoulder: [35, 65]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

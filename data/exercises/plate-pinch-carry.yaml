@@ -1,0 +1,57 @@
+id: mv-0979
+slug: plate-pinch-carry
+name: {en: Plate Pinch Carry, fr: Marche en pincette}
+aliases:
+  en: [Pinch-Grip Carry]
+  fr: [Port de disques en pince]
+pattern: carry
+position: standing
+level: intermediate
+goals: [strength]
+practices: []
+equipment: [plate]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: traps, role: secondary}
+  - {id: core, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Hold a weight plate in each hand between your thumb and your fingers.
+    - Stand tall, shoulders down.
+    - Walk with even steps.
+    - Put the plates down before they slip, away from your feet.
+  fr:
+    - Tenez un disque dans chaque main, entre le pouce et les doigts.
+    - Tenez-vous droit, épaules basses.
+    - Marchez d'un pas régulier.
+    - Posez les disques avant qu'ils ne glissent, loin des pieds.
+breathing: hold
+cautions: [comfort]
+mistakes:
+  - {id: body-tips-to-one-side, form: side}
+  - {id: upper-back-slouches, form: slouch}
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: grip-gives-up-first}
+easier: []
+harder: []
+animation:
+  file: plate-pinch-carry
+  seconds: 2.8
+  angles:
+    knee: [15, 80]
+    hip: [5, 40]
+    ankle: [5, 20]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

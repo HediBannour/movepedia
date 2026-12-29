@@ -1,0 +1,54 @@
+id: mv-1954
+slug: barbell-hold
+name: {en: Barbell Hold, fr: "Tenir la barre, bras tendus"}
+aliases:
+  en: [Static Barbell Hold, Barbell Grip Hold, Heavy Barbell Hold]
+  fr: [Tenue de barre]
+pattern: wrist
+position: standing
+level: intermediate
+goals: [strength, endurance]
+practices: []
+equipment: [barbell, rack]
+muscles:
+  - {id: forearms, role: primary}
+  - {id: traps, role: secondary}
+  - {id: upper_back, role: secondary}
+  - {id: core, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: false
+measure: time
+steps:
+  en:
+    - Take the barbell from a rack set at mid-thigh height and stand tall, palms facing you.
+    - Keep your arms straight and your shoulders low.
+    - Hold as long as your grip is safe.
+    - Put the bar back before it slips.
+  fr:
+    - Prenez la barre sur un rack réglé à mi-cuisse et tenez-vous droit, paumes vers vous.
+    - Gardez les bras tendus et les épaules basses.
+    - Tenez tant que la prise est sûre.
+    - Reposez la barre avant qu'elle ne glisse.
+breathing: hold
+cautions: [back]
+mistakes:
+  - {id: shoulders-round-forward, form: round}
+  - {id: elbows-bend, form: bent}
+easier: []
+harder: []
+animation:
+  file: barbell-hold
+  seconds: 4
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

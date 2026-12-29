@@ -1,0 +1,55 @@
+id: mv-0831
+slug: wheelchair-band-chest-press
+name: {en: Wheelchair Band Chest Press, fr: "Poussée vers l'avant en fauteuil, élastique"}
+aliases:
+  en: [Seated Band Chest Press]
+  fr: [Développé poitrine élastique en fauteuil]
+pattern: horizontal_push
+position: seated
+level: beginner
+goals: [strength, muscle]
+practices: []
+equipment: [wheelchair, band]
+muscles:
+  - {id: chest, role: primary}
+  - {id: front_delts, role: secondary}
+  - {id: triceps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Pass the band behind the backrest, lock the brakes and hold both ends at chest height.
+    - Push your hands forward until your arms are straight.
+    - Keep your back against the backrest.
+    - Return slowly.
+  fr:
+    - Passez l'élastique derrière le dossier, bloquez les freins et tenez les deux bouts à hauteur de poitrine.
+    - Poussez les mains devant jusqu'à tendre les bras.
+    - Gardez le dos contre le dossier.
+    - Revenez lentement.
+breathing: lift
+cautions: [band]
+mistakes:
+  - {id: shoulders-creep-up-to-the-ears, form: shrug}
+  - {id: arms-do-not-straighten, form: half}
+  - {id: torso-leans-back, form: lean}
+easier: []
+harder: [wheelchair-push-up]
+animation:
+  file: wheelchair-band-chest-press
+  seconds: 3.2
+  angles:
+    shoulder: [55, 75]
+    elbow: [25, 135]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: [sensitive]
+audience: [wheelchair]
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,53 @@
+id: mv-1465
+slug: seated-barbell-twist
+name: {en: Seated Barbell Twist, fr: Rotation du buste assis avec une barre}
+aliases:
+  en: [Barbell Seated Twist, Seated Bar Twist, Seated Barbell Torso Rotation]
+  fr: []
+pattern: rotation
+position: seated
+level: intermediate
+goals: [strength, mobility]
+practices: []
+equipment: [barbell, bench]
+muscles:
+  - {id: obliques, role: primary}
+  - {id: core, role: secondary}
+  - {id: lower_back, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Sit tall on a bench with your feet wide and an empty bar across your upper back.
+    - Tighten your belly and keep your hips still.
+    - Turn your chest slowly to one side, only as far as is comfortable.
+    - Come back through the middle and turn to the other side. Never swing the bar.
+  fr:
+    - Asseyez-vous droit sur un banc, pieds écartés, une barre à vide sur le haut du dos.
+    - Serrez le ventre et gardez les hanches immobiles.
+    - Tournez lentement la poitrine d'un côté, seulement jusqu'où c'est confortable.
+    - Repassez par le milieu et tournez de l'autre côté. Ne lancez jamais la barre.
+breathing: rhythm
+cautions: [spine]
+mistakes:
+  - {id: upper-back-slouches, form: slouch}
+  - {id: turning-too-far, form: far}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: seated-barbell-twist
+  seconds: 3.6
+  angles: {}
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

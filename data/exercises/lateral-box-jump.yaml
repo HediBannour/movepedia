@@ -1,0 +1,60 @@
+id: mv-0874
+slug: lateral-box-jump
+name: {en: Lateral Box Jump, fr: Saut latéral sur caisse}
+aliases:
+  en: [Side Box Jump, Lateral Box Jumps]
+  fr: [Box jump latéral]
+pattern: jump
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: []
+equipment: [box]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: calves, role: secondary}
+  - {id: abductors, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand beside a stable box.
+    - Bend your knees and swing your arms back.
+    - Jump sideways onto the box and land softly on both feet.
+    - Stand tall, then step down one foot at a time.
+  fr:
+    - Debout à côté d'une caisse stable.
+    - Pliez les genoux et ramenez les bras en arrière.
+    - Sautez de côté sur la caisse et atterrissez en douceur sur les deux pieds.
+    - Redressez-vous, puis redescendez un pied après l'autre.
+breathing: sharp
+cautions: [impact]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: landing-on-stiff-legs, form: stiff}
+  - {id: chest-falls-forward, form: lean}
+easier: [box-jump]
+harder: []
+animation:
+  file: lateral-box-jump
+  seconds: 4.2
+  angles:
+    knee: [5, 100]
+    hip: [0, 75]
+    hip_side: [0, 45]
+    ankle: [-15, 50]
+    shoulder: [10, 100]
+    elbow: [15, 40]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

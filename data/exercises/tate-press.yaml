@@ -1,0 +1,55 @@
+id: mv-0228
+slug: tate-press
+name: {en: Tate Press, fr: Tate press}
+aliases:
+  en: [Dumbbell Tate Press, Elbows-Out Tricep Press, Tate Presses, DB Tate Press]
+  fr: []
+pattern: elbow_extension
+position: supine
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [dumbbell, bench]
+muscles:
+  - {id: triceps, role: primary}
+  - {id: chest, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Lie on the bench and hold a dumbbell in each hand above your shoulders, arms straight, palms facing your feet.
+    - Point your elbows outwards and keep your upper arms still.
+    - Bend your elbows and lower the dumbbells slowly to the middle of your chest.
+    - Straighten your arms again.
+  fr:
+    - Allongez-vous sur le banc, un haltère dans chaque main au-dessus des épaules, bras tendus, paumes vers les pieds.
+    - Orientez les coudes vers l'extérieur et gardez le haut des bras immobile.
+    - Pliez les coudes et descendez lentement les haltères vers le milieu de la poitrine.
+    - Tendez de nouveau les bras.
+breathing: lower
+cautions: [elbow]
+mistakes:
+  - {id: upper-arms-move, form: drift}
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: hips-come-off-the-bench, form: hips}
+easier: []
+harder: []
+animation:
+  file: tate-press
+  seconds: 3.4
+  angles:
+    elbow: [10, 105]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,56 @@
+id: mv-0620
+slug: banded-ankle-dorsiflexion-mobilization
+name: {en: Banded Ankle Dorsiflexion Mobilization, fr: Mobilité de cheville avec élastique}
+aliases:
+  en: [Band Ankle Dorsiflexion Mobilization, Banded Ankle Mobilization, Ankle Dorsiflexion Band Stretch]
+  fr: []
+pattern: mobility
+position: kneeling
+level: beginner
+goals: [mobility, warmup]
+practices: []
+equipment: [band, mat]
+muscles:
+  - {id: calves, role: primary}
+  - {id: tibialis, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Kneel on one knee with the front foot flat. Place a band, fixed behind you, across the front of the ankle.
+    - Keep the front heel down.
+    - Push your knee slowly forward over your toes.
+    - Return and repeat. Change sides.
+  fr:
+    - Un genou au sol, pied avant à plat. Placez un élastique, fixé derrière vous, sur l'avant de la cheville.
+    - Gardez le talon avant au sol.
+    - Avancez lentement le genou au-dessus des orteils.
+    - Revenez et recommencez. Changez de côté.
+breathing: calm
+cautions: [band]
+mistakes:
+  - {id: heel-comes-off-the-floor, form: heels}
+  - {id: knee-caves-in, form: knees}
+easier: []
+harder: []
+animation:
+  file: banded-ankle-dorsiflexion-mobilization
+  seconds: 3.2
+  angles:
+    knee: [90, 115]
+    hip: [-15, 5]
+    ankle: [10, 35]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

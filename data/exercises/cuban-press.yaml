@@ -1,0 +1,60 @@
+id: mv-0317
+slug: cuban-press
+name: {en: Cuban Press, fr: Développé cubain}
+aliases:
+  en: [Cuban Rotation Press]
+  fr: []
+pattern: shoulder_rotation
+position: standing
+level: intermediate
+goals: [strength, muscle]
+practices: []
+equipment: [barbell]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: rear_delts, role: secondary}
+  - {id: triceps, role: secondary}
+  - {id: rotator_cuff, role: secondary}
+  - {id: traps, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand tall with a light bar in front of you.
+    - Pull it up until your elbows are at shoulder height.
+    - Turn your forearms up, elbows still.
+    - Press overhead, then return through the same steps.
+  fr:
+    - Debout, une barre légère devant vous.
+    - Tirez-la jusqu'à avoir les coudes à hauteur d'épaules.
+    - Tournez les avant-bras vers le haut, coudes immobiles.
+    - Poussez au-dessus de la tête, puis revenez par les mêmes étapes.
+breathing: lift
+cautions: [shoulder, overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: head-drops-forward, form: neck}
+  - {id: rushing-the-reps, form: tempo}
+easier: [cable-external-rotation]
+harder: []
+animation:
+  file: cuban-press
+  seconds: 6.4
+  angles:
+    shoulder: [20, 175]
+    elbow: [10, 95]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

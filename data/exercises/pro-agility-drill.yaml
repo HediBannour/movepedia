@@ -1,0 +1,62 @@
+id: mv-1086
+slug: pro-agility-drill
+name: {en: 5-10-5 Drill, fr: Navette 5-10-5}
+aliases:
+  en: [Pro Agility Shuttle, 20-Yard Shuttle]
+  fr: [Test d'agilité 5-10-5]
+pattern: locomotion
+position: standing
+level: intermediate
+goals: [power, coordination]
+practices: [running]
+equipment: [cones]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: hamstrings, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Line up three cones, five metres between each, and stand at the middle one.
+    - Sprint to one side and touch the line.
+    - Sprint to the far cone and touch the line.
+    - Sprint back through the middle.
+  fr:
+    - Alignez trois plots espacés de cinq mètres et placez-vous au milieu.
+    - Sprintez d'un côté et touchez la ligne.
+    - Sprintez jusqu'au plot opposé et touchez la ligne.
+    - Revenez en sprintant jusqu'au milieu.
+breathing: rhythm
+cautions: [space, impact]
+mistakes:
+  - {id: standing-too-tall, form: tall}
+  - {id: back-rounds, form: back}
+  - {id: knees-cave-in, form: knees}
+  - {id: feet-cross}
+easier: [shuttle-run]
+harder: [t-drill]
+animation:
+  file: pro-agility-drill
+  seconds: 3.7
+  angles:
+    knee: [35, 125]
+    hip: [20, 155]
+    hip_side: [0, 40]
+    ankle: [-10, 60]
+    shoulder: [10, 90]
+    elbow: [5, 105]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

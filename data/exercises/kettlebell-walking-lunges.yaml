@@ -1,0 +1,61 @@
+id: mv-0046
+slug: kettlebell-walking-lunges
+name: {en: Kettlebell Walking Lunges, fr: Fentes marchées avec kettlebells}
+aliases:
+  en: [KB Walking Lunges, Kettlebell Walking Lunge, Double Kettlebell Walking Lunge]
+  fr: []
+pattern: lunge
+position: standing
+level: intermediate
+goals: [strength, conditioning, balance]
+practices: []
+equipment: [kettlebell]
+muscles:
+  - {id: quads, role: primary}
+  - {id: glutes, role: primary}
+  - {id: hamstrings, role: secondary}
+  - {id: adductors, role: secondary}
+  - {id: calves, role: secondary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: true
+measure: reps
+steps:
+  en:
+    - Stand tall with free space in front of you. Hold a kettlebell in each hand at your sides.
+    - Take a long step and lower your back knee towards the floor.
+    - Push through the front foot and step straight into the next lunge with the other leg.
+    - Keep your trunk upright from step to step.
+  fr:
+    - Debout, avec de l'espace devant vous. Tenez un kettlebell dans chaque main, le long du corps.
+    - Faites un grand pas et descendez le genou arrière vers le sol.
+    - Poussez sur le pied avant et enchaînez directement avec l'autre jambe.
+    - Gardez le buste droit d'un pas à l'autre.
+breathing: lower
+cautions: [balance]
+mistakes:
+  - {id: knees-cave-in, form: knees}
+  - {id: torso-tips-over-the-front-leg, form: lean}
+  - {id: upper-back-slouches, form: slouch}
+easier: []
+harder: []
+animation:
+  file: kettlebell-walking-lunges
+  seconds: 5.2
+  angles:
+    knee: [20, 110]
+    hip: [5, 85]
+    ankle: [5, 40]
+  source: talktofit
+sources:
+  - id: movepedia
+    for: [text]
+  - id: talktofit
+    for: [motion, metadata]
+  - id: movekit
+    for: [name, metadata]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

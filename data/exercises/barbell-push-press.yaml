@@ -1,0 +1,60 @@
+id: mv-1875
+slug: barbell-push-press
+name: {en: Barbell Push Press, fr: "Développé avec élan des jambes, barre"}
+aliases:
+  en: [Push Press, BB Push Press]
+  fr: [Push press à la barre]
+pattern: vertical_push
+position: standing
+level: intermediate
+goals: [power, strength]
+practices: [weightlifting]
+equipment: [barbell, rack]
+muscles:
+  - {id: front_delts, role: primary}
+  - {id: side_delts, role: primary}
+  - {id: triceps, role: primary}
+  - {id: quads, role: secondary}
+  - {id: glutes, role: secondary}
+common: true
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Stand with your feet hip-width apart, the barbell on the front of your shoulders, hands just outside them.
+    - Dip a little by bending your knees, trunk upright.
+    - Straighten your legs fast and push the weight overhead with that speed.
+    - Lower the bar to your shoulders and soften your knees.
+  fr:
+    - Debout, pieds à largeur de hanches, la barre sur l'avant des épaules, mains juste à l'extérieur.
+    - Fléchissez légèrement les genoux, buste droit.
+    - Tendez vite les jambes et poussez la charge au-dessus de la tête avec cet élan.
+    - Ramenez la barre aux épaules en pliant légèrement les genoux.
+breathing: sharp
+cautions: [overhead]
+mistakes:
+  - {id: lower-back-arches, form: arch}
+  - {id: arms-stop-short, form: half}
+  - {id: weight-drifts-forward, form: front}
+easier: []
+harder: []
+animation:
+  file: barbell-push-press
+  seconds: 3.4
+  angles:
+    knee: [5, 65]
+    hip: [0, 35]
+    ankle: [5, 30]
+    shoulder: [20, 155]
+    elbow: [25, 150]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

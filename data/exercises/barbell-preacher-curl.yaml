@@ -1,0 +1,53 @@
+id: mv-1929
+slug: barbell-preacher-curl
+name: {en: Barbell Preacher Curl, fr: Flexion au pupitre à la barre}
+aliases:
+  en: [Straight-Bar Preacher Curl, BB Preacher Curl]
+  fr: [Curl pupitre barre droite]
+pattern: elbow_flexion
+position: seated
+level: beginner
+goals: [muscle, strength]
+practices: []
+equipment: [barbell, preacher_bench]
+muscles:
+  - {id: biceps, role: primary}
+  - {id: forearms, role: secondary}
+common: false
+one_sided: false
+measure: reps
+steps:
+  en:
+    - Rest the backs of your upper arms on the sloping pad. Hold the straight bar with your palms up, hands shoulder-width apart.
+    - Bend your elbows and lift the weight.
+    - Keep your upper arms on the pad.
+    - Lower slowly and stop just before your arms are fully straight.
+  fr:
+    - Posez l'arrière des bras sur le pupitre incliné. Tenez la barre droite paumes vers le haut, mains à largeur d'épaules.
+    - Pliez les coudes et montez la charge.
+    - Gardez les bras posés sur le pupitre.
+    - Redescendez lentement et arrêtez-vous juste avant l'extension complète.
+breathing: lift
+cautions: [elbow]
+mistakes:
+  - {id: only-half-of-the-way-elbows, form: half}
+  - {id: wrists-bend-back, form: wrists}
+  - {id: rushing-the-reps, form: tempo}
+easier: []
+harder: []
+animation:
+  file: barbell-preacher-curl
+  seconds: 3.2
+  angles:
+    elbow: [15, 120]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}

@@ -1,0 +1,58 @@
+id: mv-0699
+slug: extended-side-angle
+name: {en: Extended Side Angle, fr: Angle latéral étiré}
+aliases:
+  en: [Utthita Parsvakonasana]
+  fr: [Utthita Parsvakonasana]
+pattern: lunge
+position: standing
+level: beginner
+goals: [strength, mobility]
+practices: [yoga]
+equipment: [mat]
+muscles:
+  - {id: quads, role: primary}
+  - {id: obliques, role: primary}
+  - {id: adductors, role: secondary}
+  - {id: glutes, role: secondary}
+common: false
+one_sided: true
+measure: time
+steps:
+  en:
+    - Start with your feet far apart and the front knee bent.
+    - Rest the front forearm on your thigh, or your hand on the floor.
+    - Stretch the upper arm over your ear, in line with the back leg.
+    - Turn your chest open and breathe. Change sides.
+  fr:
+    - Pieds très écartés, genou avant plié.
+    - Posez l'avant-bras avant sur la cuisse, ou la main au sol.
+    - Tendez l'autre bras au-dessus de l'oreille, dans l'axe de la jambe arrière.
+    - Ouvrez la poitrine et respirez. Changez de côté.
+breathing: calm
+cautions: [knee]
+mistakes:
+  - {id: chest-rolls-forward, form: roll}
+  - {id: knee-caves-in, form: knees}
+easier: [warrior-ii]
+harder: [revolved-side-angle-pose]
+animation:
+  file: extended-side-angle
+  seconds: 6.4
+  angles:
+    knee: [10, 25]
+    hip: [110, 130]
+    hip_side: [10, 55]
+    shoulder: [90, 175]
+    elbow: [5, 90]
+  source: movepedia
+sources:
+  - id: movepedia
+    for: [text, motion, metadata]
+  - id: talktofit
+    for: [motion]
+evidence: []
+flags: []
+audience: []
+reviews: []
+translations: {fr: machine}
