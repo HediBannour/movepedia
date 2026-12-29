@@ -3954,11 +3954,12 @@ msgctxt "texts/noContact"
 msgid "The address of the person responsible for the site and for your data will be published here before the site opens. Until then, use the feedback page."
 msgstr "La dirección de la persona responsable del sitio y de sus datos se publicará aquí antes de que el sitio abra. Hasta entonces, use la página de opiniones."
 
-#. French: Movepedia est publié par une personne qui n'en tire aucun revenu. Comme la loi le permet, elle reste anonyme ici : notre hébergeur connaît son nom et son adresse.
+#. French: Movepedia est publié par une personne qui n'en tire aucun revenu. Comme la loi le permet, elle reste anonyme ici : notre hébergeur connaît son nom.
 #, fuzzy
+#| msgid "Movepedia is published by a person who earns nothing from it. As French law allows, they stay anonymous here: our host knows their name and address."
 msgctxt "texts/anonymous"
-msgid "Movepedia is published by a person who earns nothing from it. As French law allows, they stay anonymous here: our host knows their name and address."
-msgstr "Movepedia lo publica una persona que no gana nada con ello. Como permite la ley francesa, aquí permanece anónima: nuestro proveedor conoce su nombre y su dirección."
+msgid "Movepedia is published by a person who earns nothing from it. As French law allows, they stay anonymous here: our host knows their name."
+msgstr "Movepedia lo publica una persona que no gana nada con ello. Como permite la ley francesa, aquí permanece anónima: nuestro proveedor conoce su nombre."
 
 #. French: Tout le projet est public :
 #, fuzzy
