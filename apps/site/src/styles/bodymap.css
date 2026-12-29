@@ -4,7 +4,7 @@
 .bodymap .canvas { position: absolute; inset: 0; }
 .bodymap .canvas[hidden] { display: none; }
 .bodymap .canvas canvas { cursor: pointer; }
-.bodymap .status { position: absolute; inset-inline: 0; bottom: var(--s4); margin-inline: auto; width: max-content; background: var(--paper); padding: var(--s2) var(--s4); }
+.bodymap .status { position: absolute; inset-inline: 0; bottom: var(--s4); margin-inline: auto; width: max-content; max-width: calc(100% - 2rem); background: var(--paper); padding: var(--s2) var(--s4); }
 .bodymap .stills { display: grid; grid-template-columns: 1fr 1fr; height: 100%; }
 .bodymap .stills img { width: 100%; height: 100%; object-fit: contain; object-position: bottom; }
 .bodymap .turn { margin-top: var(--s3); gap: var(--s2); }

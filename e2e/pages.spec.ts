@@ -24,6 +24,16 @@ for (const path of PATHS) {
     expect(troubles).toEqual([])
   })
 }
+test('the words that stand in for a figure still on its way fit too', async ({ page }) => {
+  await page.route('**/m/**', () => {})
+  await page.setViewportSize({ width: 360, height: 740 })
+  for (const path of ['/fr/muscles/', '/en/muscles/', '/fr/exercises/barbell-deadlift/']) {
+    await page.goto(path, { waitUntil: 'domcontentloaded' })
+    await page.addStyleTag({ content: ':root{font-size:200%!important}' })
+    await expect(page.locator('p.status[role=status]')).toBeVisible()
+    expect(await page.evaluate(wide), path).toEqual([])
+  }
+})
 test.describe('rules', () => {
   test.skip(({ browserName }) => browserName !== 'chromium', 'The rules read the page, not the engine')
   const phone = { width: 390, height: 844 }
