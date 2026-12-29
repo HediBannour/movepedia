@@ -7,6 +7,7 @@ import { count } from './count'
 import { Refusal, type App, type Bindings } from './env'
 import { feedback } from './feedback'
 import { ownPages, perMinute } from './limits'
+import { lost } from './lost'
 import { mcp } from './mcp'
 import { sync } from './sync'
 
@@ -25,7 +26,7 @@ app.onError((e, c) => {
   console.error(JSON.stringify({ event: 'error', path: c.req.path.replace(/\/feedback\/.+/, '/feedback/…'), name: e.name, stack: e.stack?.split('\n').slice(1, 4).join(' ') }))
   return c.json({ error: 'server' }, 500)
 })
-app.notFound((c) => c.json({ error: 'unknown' }, 404))
+app.notFound(lost)
 
 app.use('/api/*', perMinute, ownPages)
 app.get('/api/health', async (c) => {

@@ -66,7 +66,7 @@ The daily limits belong to the **Cloudflare account**, not to Movepedia. Another
 
 | Limit | Shared by | When it is reached |
 |---|---|---|
-| 100,000 requests to Workers a day | Every Worker of the account. Pages, films and data are files: they do not count | Accounts, votes, feedback, assistant and MCP refuse until midnight UTC; the pages stay open |
+| 100,000 requests to Workers a day | Every Worker of the account. Pages, films and data are files: they do not count. An address that does not exist does | Accounts, votes, feedback, assistant and MCP refuse until midnight UTC; the pages stay open |
 | 5 million rows read and 100,000 rows written a day in D1 | Every database of the account | [Every query fails until midnight UTC](https://developers.cloudflare.com/changelog/post/2026-09-01-d1-free-tier-limit-enforcement/), also those of the other programs |
 | 500 MB in one D1 database | – | Nothing new can be saved. Look with `pnpm admin today`; the nightly cleaning removes what is old |
 | 10,000 units of Workers AI a day | Every program of the account | The assistant answers with its rules |

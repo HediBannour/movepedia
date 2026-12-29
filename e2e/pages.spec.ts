@@ -56,5 +56,12 @@ test('an unknown address says so in the right language', async ({ page }) => {
     const answer = await page.goto(address)
     expect(answer!.status()).toBe(404)
     await expect(page.getByRole('heading', { name: words })).toBeVisible()
+    expect(answer!.headers()['content-security-policy']).toContain("frame-ancestors 'none'")
+  }
+})
+test('the answer that a file is missing is kept by nobody', async ({ page }) => {
+  for (const address of ['/_astro/nope.js', '/m/nope/nope.mvm', '/data/v1/nope.json', '/player/v1/nope.js']) {
+    const answer = await page.request.get(address)
+    expect([answer.status(), answer.headers()['cache-control']], address).toEqual([404, 'no-store'])
   }
 })
