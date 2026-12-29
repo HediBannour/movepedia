@@ -5,7 +5,7 @@ let planned: OscillatorNode[] = []
 /** Must be called from a click: browsers keep sound off until then. */
 export function wake() {
   audio ??= new AudioContext()
-  if (audio.state === 'suspended') void audio.resume()
+  if (audio.state === 'suspended') audio.resume().catch(() => {}) // a page that closes takes its sound away
 }
 export function beep(delay: number, high: boolean, length = 0.12) {
   if (!audio) return
