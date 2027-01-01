@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.HediBannour/movepedia",
+  "title": "Movepedia",
+  "description": "Search 2,000 exercises with steps, muscles and 3D movements. Find alternatives, build programmes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://movepedia.sillageresearch.com/en/open/",
+  "repository": {
+    "url": "https://github.com/HediBannour/movepedia",
+    "source": "github",
+    "id": "1516350518",
+    "subfolder": "apps/api"
+  },
+  "icons": [{ "src": "https://movepedia.sillageresearch.com/icon-192.png", "mimeType": "image/png", "sizes": ["192x192"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://movepedia.sillageresearch.com/mcp" }]
+}

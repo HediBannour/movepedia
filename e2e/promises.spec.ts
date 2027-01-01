@@ -176,6 +176,17 @@ test.describe('the count of visits', () => {
   })
 })
 
+test('the top bar stays on one line when comfort makes the text larger', async ({ page }) => {
+  for (const at of ['/en/', '/fr/']) {
+    await page.goto(at)
+    await page.evaluate(() => { document.documentElement.dataset.comfort = '' })
+    for (const width of [1000, 1089, 1200, 1330, 1361, 1600]) {
+      await page.setViewportSize({ width, height: 800 })
+      expect((await page.locator('header .bar').first().boundingBox())!.height, `${at} ${width} px`).toBeLessThan(100)
+    }
+  }
+})
+
 test('comfort and theme follow the reader from page to page', async ({ page }) => {
   await page.goto('/fr/')
   const size = () => page.evaluate(() => parseFloat(getComputedStyle(document.body).fontSize))
@@ -384,4 +395,9 @@ test('it can be installed, shared, and read by programs', async ({ page, request
   for (const file of ['/llms.txt', '/robots.txt', '/sitemap.xml']) expect((await request.get(file)).status(), file).toBe(200)
   // Nobody has reviewed this page, so it asks search engines to stay away.
   if (await page.getByText('Pas encore relue').count()) await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', /noindex/)
+  await page.goto('/fr/open/')
+  const set = JSON.parse((await page.locator('script[type="application/ld+json"]').textContent())!) as { '@type': string; description: string; distribution: { contentUrl: string }[] }
+  expect(set['@type']).toBe('Dataset')
+  expect(set.description).toMatch(/^2\s\d{3} exercices .{100}/)
+  for (const { contentUrl } of set.distribution) expect((await request.head(new URL(contentUrl).pathname)).status(), contentUrl).toBe(200)
 })

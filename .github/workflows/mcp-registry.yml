@@ -1,0 +1,34 @@
+# Tells the official list of MCP servers (registry.modelcontextprotocol.io) where ours answers. Runs when server.json changes: a new text needs a new version.
+name: MCP registry
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [server.json, .github/workflows/mcp-registry.yml]
+permissions: {}
+jobs:
+  publish:
+    if: github.repository == 'HediBannour/movepedia'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write # the list recognises this repository by itself: there is no key to keep
+    env:
+      VERSION: v1.8.59
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+      - name: Take their program and check who signed it
+        run: |
+          set -euo pipefail
+          from="https://github.com/modelcontextprotocol/registry"
+          file="mcp-publisher_linux_amd64.tar.gz"
+          curl --fail --location --silent --show-error --remote-name "$from/releases/download/$VERSION/$file" --remote-name "$from/releases/download/$VERSION/$file.sigstore.json"
+          cosign verify-blob --bundle "$file.sigstore.json" --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+            --certificate-identity "$from/.github/workflows/release.yml@refs/tags/$VERSION" "$file"
+          tar xzf "$file" -C "$RUNNER_TEMP" mcp-publisher
+      - run: '"$RUNNER_TEMP/mcp-publisher" validate server.json'
+      - run: '"$RUNNER_TEMP/mcp-publisher" login github-oidc'
+      - run: '"$RUNNER_TEMP/mcp-publisher" publish --skip-existing server.json'

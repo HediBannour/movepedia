@@ -1,6 +1,6 @@
 # Movepedia
 
-**2,000 exercises in 3D, free to use in your app.** JSON, CSV and SQLite, a 3D player in two lines of HTML, and an MCP server for AI agents. [Lire en français](README.fr.md)
+**2,000 exercises in 3D, free to use in your app.** JSON, CSV and SQLite, a 3D player in two lines of HTML, and an MCP server for AI agents. [Lire en français](README.fr.md) · [中文](README.zh-CN.md)
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/still.en.webp">
@@ -24,6 +24,8 @@ Each exercise has its steps, the muscles that work, the usual mistakes, easier a
 <script type="module" src="https://movepedia.sillageresearch.com/player/v1/movepedia.js"></script>
 <movepedia-exercise name="push-up" style="width:360px;height:420px"></movepedia-exercise>
 ```
+
+For an agent in your editor, one click: [<img src="https://cursor.com/deeplink/mcp-install-dark.svg" alt="Add to Cursor" height="28">](https://cursor.com/install-mcp?name=movepedia&config=eyJ1cmwiOiJodHRwczovL21vdmVwZWRpYS5zaWxsYWdlcmVzZWFyY2guY29tL21jcCJ9) [<img src="https://img.shields.io/badge/VS_Code-Install_Server-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Install in VS Code" height="28">](https://vscode.dev/redirect/mcp/install?name=movepedia&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmovepedia.sillageresearch.com%2Fmcp%22%7D)
 
 Everything is free, also in a product that you sell. Credit "Movepedia, CC BY 4.0" and the authors named in [`data/LICENSE.md`](data/LICENSE.md). The page ["Open data"](https://movepedia.sillageresearch.com/en/open/) lists every address and every setting.
 
@@ -67,7 +69,7 @@ pnpm test
 
 ## Help
 
-You do not need to know how to code: correct a sentence, translate, report a mistake, propose an exercise on the site, or review pages if you are a professional. Start with [`CONTRIBUTING.md`](CONTRIBUTING.md).
+You do not need to know how to code: correct a sentence, translate, report a mistake, propose an exercise on the site, or review pages if you are a professional. Start with [`CONTRIBUTING.md`](CONTRIBUTING.md), or take a [good first issue](https://github.com/HediBannour/movepedia/labels/good%20first%20issue). The first change from outside came from [@lowlevelbtw](https://github.com/lowlevelbtw): thank you.
 
 - [Movepedia in your language](docs/TRANSLATING.md): Spanish is drafted and waits for readers
 - [How decisions are made](GOVERNANCE.md)
@@ -78,6 +80,7 @@ You do not need to know how to code: correct a sentence, translate, report a mis
 
 - [Sillage Research](https://github.com/HediBannour/sillage-research): free React components, WebGL effects and 100 SaaS sites to copy.
 - [CloneLab](https://github.com/HediBannour/clonelab): one HAR file in; an OpenAPI spec, a typed client and a mock server out.
+- News and films on X: [@BannourHedi](https://x.com/BannourHedi).
 
 ## Licences
 

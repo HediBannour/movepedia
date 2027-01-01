@@ -41,10 +41,20 @@ const framed = html
   .replace(/<\/table>/g, '</table></div>')
 const title = typeset(text.frontmatter.title, language)
 const lead = typeset(text.frontmatter.lead, language)
+/** What the data are, for the search engines of data. The same work in every language: sameAs says so. https://developers.google.com/search/docs/appearance/structured-data/dataset */
+const full = (to: string) => new URL(`${import.meta.env.BASE_URL.replace(/\/$/, '')}${to}`, Astro.site).href
+const data = page !== 'open' ? null : {
+  '@context': 'https://schema.org', '@type': 'Dataset', name: fill(t.dataset, counts(language)), description: fill(t.datasetText, counts(language)),
+  url: full(`/${language}/open/`), sameAs: full('/en/open/'), inLanguage: ['en', 'fr'], license: 'https://creativecommons.org/licenses/by/4.0/', isAccessibleForFree: true,
+  creator: { '@type': 'Organization', name: 'Movepedia contributors', url: full('/') },
+  keywords: ['exercise dataset', 'fitness', 'workout', 'strength training', 'yoga', 'stretching', 'muscles', '3D animation'],
+  isBasedOn: library.sources.filter((s) => s.id !== 'movepedia').map((s) => s.url),
+  distribution: [['exercises.json', 'application/json'], ['exercises.csv', 'text/csv'], ['movepedia.sqlite', 'application/vnd.sqlite3']].map(([name, encodingFormat]) => ({ '@type': 'DataDownload', encodingFormat, contentUrl: full(`/data/v1/${name}`) })),
+}
 const packages: { name: string; version: string; license: string; author: string; url: string }[] = page === 'licences' ? JSON.parse(fs.readFileSync(path.resolve(process.cwd(), '../../data/packages.json'), 'utf8')) : []
 ---
 
-<Page language={language} title={title} description={lead} path={`/${page}/`}>
+<Page language={language} title={title} description={lead} path={`/${page}/`} data={data}>
   <article class="wrap page">
     <h1>{title}</h1>
     <p class="read lead">{lead}</p>

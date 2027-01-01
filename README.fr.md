@@ -1,6 +1,6 @@
 # Movepedia
 
-**2 000 exercices en 3D, à mettre librement dans votre application.** JSON, CSV et SQLite, un lecteur 3D en deux lignes de HTML, et un serveur MCP pour les agents IA. [Read in English](README.md)
+**2 000 exercices en 3D, à mettre librement dans votre application.** JSON, CSV et SQLite, un lecteur 3D en deux lignes de HTML, et un serveur MCP pour les agents IA. [Read in English](README.md) · [中文](README.zh-CN.md)
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/still.fr.webp">
@@ -24,6 +24,8 @@ Chaque exercice donne ses étapes, les muscles qui travaillent, les erreurs fré
 <script type="module" src="https://movepedia.sillageresearch.com/player/v1/movepedia.js"></script>
 <movepedia-exercise name="push-up" lang="fr" style="width:360px;height:420px"></movepedia-exercise>
 ```
+
+Pour un agent dans votre éditeur, un clic suffit : [<img src="https://cursor.com/deeplink/mcp-install-dark.svg" alt="Ajouter à Cursor" height="28">](https://cursor.com/install-mcp?name=movepedia&config=eyJ1cmwiOiJodHRwczovL21vdmVwZWRpYS5zaWxsYWdlcmVzZWFyY2guY29tL21jcCJ9) [<img src="https://img.shields.io/badge/VS_Code-Install_Server-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Installer dans VS Code" height="28">](https://vscode.dev/redirect/mcp/install?name=movepedia&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmovepedia.sillageresearch.com%2Fmcp%22%7D)
 
 Tout est gratuit, même dans un produit que vous vendez. Citez « Movepedia, CC BY 4.0 » et les auteurs nommés dans [`data/LICENSE.md`](data/LICENSE.md). La page [« Données ouvertes »](https://movepedia.sillageresearch.com/fr/open/) donne chaque adresse et chaque réglage.
 
@@ -56,7 +58,7 @@ pnpm test
 
 ## Aider
 
-Il n'est pas nécessaire de savoir programmer : corrigez une phrase, traduisez, signalez une erreur, proposez un exercice depuis le site, ou relisez des fiches si vous êtes un professionnel. Commencez par [`CONTRIBUTING.md`](CONTRIBUTING.md) (en anglais ; vous pouvez nous écrire en français).
+Il n'est pas nécessaire de savoir programmer : corrigez une phrase, traduisez, signalez une erreur, proposez un exercice depuis le site, ou relisez des fiches si vous êtes un professionnel. Commencez par [`CONTRIBUTING.md`](CONTRIBUTING.md) (en anglais ; vous pouvez nous écrire en français), ou par un [ticket pour débuter](https://github.com/HediBannour/movepedia/labels/good%20first%20issue). Le premier changement venu de l'extérieur est celui de [@lowlevelbtw](https://github.com/lowlevelbtw) : merci.
 
 - [Movepedia dans votre langue](docs/TRANSLATING.md) (en anglais) : l'espagnol est au brouillon et attend des relecteurs
 - [Comment les programmes sont construits](docs/PROGRAMMES.md) (en anglais)
@@ -65,6 +67,7 @@ Il n'est pas nécessaire de savoir programmer : corrigez une phrase, traduisez, 
 
 - [Sillage Research](https://github.com/HediBannour/sillage-research) : des composants React, des effets WebGL et 100 sites SaaS à copier librement.
 - [CloneLab](https://github.com/HediBannour/clonelab) : un fichier HAR en entrée ; une spécification OpenAPI, un client typé et un serveur d'essai en sortie.
+- Des nouvelles et des films sur X : [@BannourHedi](https://x.com/BannourHedi).
 
 ## Licences
 

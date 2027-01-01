@@ -4015,6 +4015,18 @@ msgctxt "texts/quiet"
 msgid "On this browser, do not count my visits and do not send errors."
 msgstr "En este navegador, no contar mis visitas ni enviar errores."
 
+#. French: Movepedia : {n} exercices avec leurs étapes, leurs muscles et leurs mouvements en 3D
+#, fuzzy
+msgctxt "texts/dataset"
+msgid "Movepedia: {n} exercises with their steps, muscles and 3D movements"
+msgstr "Movepedia: {n} ejercicios con sus pasos, músculos y movimientos en 3D"
+
+#. French: {n} exercices et tests en français et en anglais, dont {seen} en 3D : noms, étapes, muscles, matériel, niveau, respiration, erreurs fréquentes, versions plus faciles et plus difficiles. Un fichier JSON, un tableau CSV, une base SQLite, ou une adresse JSON pour chaque exercice, sans clé. Le rôle des muscles est estimé d'après le mouvement, et le champ review.status dit quelles fiches un professionnel a relues.
+#, fuzzy
+msgctxt "texts/datasetText"
+msgid "{n} exercises and tests in English and French, {seen} of them in 3D: names, steps, muscles, equipment, level, breathing, common mistakes, easier and harder versions. One JSON file, a CSV table, a SQLite database, or one JSON address for each exercise, without a key. The muscle roles are estimates made from the movement, and the field review.status says which pages a professional has read."
+msgstr "{n} ejercicios y pruebas en inglés y francés, {seen} de ellos en 3D: nombres, pasos, músculos, material, nivel, respiración, errores frecuentes, versiones más fáciles y más difíciles. Un archivo JSON, una tabla CSV, una base de datos SQLite, o una dirección JSON para cada ejercicio, sin clave. El papel de los músculos se estima a partir del movimiento, y el campo review.status indica qué páginas ha leído un profesional."
+
 #. French: Cette page n'existe pas
 #, fuzzy
 msgctxt "texts/lost"
