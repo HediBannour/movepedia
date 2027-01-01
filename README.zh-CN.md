@@ -17,6 +17,7 @@
 | 在代码中读取单个动作 | [`/data/v1/exercises/push-up.json`](https://movepedia.sillageresearch.com/data/v1/exercises/push-up.json)：无需密钥，任何网页都可以读取 |
 | 在网页中加入 3D 播放器 | 下面的两行代码 |
 | 视频、GIF 或 3D 文件 | 每个动作页面上的 “Save as a file” 按钮 |
+| 为使用 free-exercise-db 的应用配上动画 | [`free-exercise-db-animations`](https://github.com/HediBannour/free-exercise-db-animations)：897 个动作中的 658 个，沿用原有名称，提供 WebP、GIF 和 MP4（英文） |
 | 让 AI 智能体检索动作库 | MCP 服务器：`claude mcp add --transport http movepedia https://movepedia.sillageresearch.com/mcp` |
 | 3D 文件本身 | [`docs/FORMATS.md`](docs/FORMATS.md)（英文） |
 

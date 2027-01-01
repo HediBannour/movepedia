@@ -17,6 +17,7 @@ Each exercise has its steps, the muscles that work, the usual mistakes, easier a
 | One exercise, from your code | [`/data/v1/exercises/push-up.json`](https://movepedia.sillageresearch.com/data/v1/exercises/push-up.json): no key, and any web page may read it |
 | The 3D player in your page | The two lines below |
 | A film, a GIF or a 3D file | The button "Save as a file" on the page of each exercise |
+| Moving pictures for an app that uses free-exercise-db | [`free-exercise-db-animations`](https://github.com/HediBannour/free-exercise-db-animations): 658 of its 897 exercises as WebP, GIF and MP4, under the same names |
 | An AI agent that searches the library | The MCP server: `claude mcp add --transport http movepedia https://movepedia.sillageresearch.com/mcp` |
 | The 3D files themselves | [`docs/FORMATS.md`](docs/FORMATS.md) |
 
