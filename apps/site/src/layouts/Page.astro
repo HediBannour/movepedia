@@ -203,6 +203,12 @@ const pageTitle = title === t.site.name ? `${t.site.name} – ${t.site.tagline}`
     .narrow { display: block; }
     .bar { gap: 0 var(--s2); }
   }
+  /* Comfort enlarges the root font by 25%, but media-query rem units use the initial font size. */
+  @media (68rem < width <= 85rem) {
+    :root[data-comfort] .wide { display: none; }
+    :root[data-comfort] .narrow { display: block; }
+    :root[data-comfort] .bar { gap: 0 var(--s2); }
+  }
   @media (max-width: 36rem) {
     .looks button span:not(.hidden), .looks .language { font-size: 0.95rem; }
     .looks button[data-look='comfort'] span { display: none; }
