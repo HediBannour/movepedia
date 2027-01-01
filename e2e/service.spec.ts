@@ -35,6 +35,11 @@ test('a reported danger shows on the page at once, and its code gives the answer
 })
 
 test('an exercise is proposed without an account, survives a reload, and can be followed', async ({ page, troubles }) => {
+  // A phone that takes its time to open its storage: the link that leaves the page must wait for the code to be kept.
+  await page.addInitScript(() => {
+    const { set } = Object.getOwnPropertyDescriptor(IDBRequest.prototype, 'onsuccess')!
+    Object.defineProperty(IDBOpenDBRequest.prototype, 'onsuccess', { set(this: IDBOpenDBRequest, answer: (e: Event) => void) { set!.call(this, (e: Event) => setTimeout(() => answer.call(this, e), 500)) } })
+  })
   await page.goto('/fr/roadmap/')
   await page.getByRole('link', { name: "Écrire la fiche d’un exercice" }).click()
   await page.getByLabel("Nom de l’exercice").fill('Pompe')

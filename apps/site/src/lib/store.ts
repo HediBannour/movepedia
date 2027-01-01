@@ -125,6 +125,14 @@ export async function clear() {
 
 export const meta = <T>(key: string) => run<T | undefined>('meta', 'readonly', (s) => s.get(key))
 export const setMeta = (key: string, value: unknown) => run('meta', 'readwrite', (s) => s.put(value, key))
+/**
+ * Keeps the code of something just sent, the newest first. To wait for before a link that leaves the page shows: what is still being written is lost with the page.
+ * It was sent in any case: a storage that refuses, or never answers, does not hold the page.
+ */
+export const keepCode = (id: string): Promise<unknown> => Promise.race([
+  meta<string[]>('sent').then((ids) => setMeta('sent', [id, ...(ids ?? [])].slice(0, 20))).catch(() => {}),
+  new Promise((done) => setTimeout(done, 2000)),
+])
 
 /** Asks the browser not to clear this site when space runs low. */
 let asked = false

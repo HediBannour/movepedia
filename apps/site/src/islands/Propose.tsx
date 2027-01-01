@@ -10,7 +10,7 @@ import { api, codeOf } from '@/lib/api'
 import { link } from '@/lib/base'
 import { catalogue, type Catalogue } from '@/lib/client'
 import { land } from '@/lib/land'
-import { meta, setMeta } from '@/lib/store'
+import { keepCode } from '@/lib/store'
 
 /** What is being written: some answers are still empty. */
 interface Form extends Omit<Proposal, 'language' | 'own' | 'aliases' | 'level' | 'measure'> { aliases: string; level: Proposal['level'] | ''; measure: Proposal['measure']; own: boolean }
@@ -67,7 +67,7 @@ export default function Propose({ language }: { language: Language }) {
     try {
       const aliases = form.aliases.split(',').map((x) => x.trim()).filter((x) => x.length > 1).slice(0, 5)
       const { id } = await api<{ id: string }>('POST', '/proposals', { ...form, aliases, steps, language, website: trap })
-      void meta<string[]>('sent').then((ids) => setMeta('sent', [id, ...(ids ?? [])].slice(0, 20))).catch(() => {})
+      await keepCode(id)
       try { sessionStorage.removeItem(KEPT) } catch { /* Nothing was kept. */ }
       setForm(EMPTY)
       setState({ id })

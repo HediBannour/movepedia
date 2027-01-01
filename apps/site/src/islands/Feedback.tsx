@@ -9,7 +9,7 @@ import { catalogue, type Catalogue } from '@/lib/client'
 import { link } from '@/lib/base'
 import { land } from '@/lib/land'
 import { project } from '@/lib/project'
-import { meta, setMeta } from '@/lib/store'
+import { keepCode, meta } from '@/lib/store'
 import { dateText } from '@/lib/units'
 
 const KINDS = ['danger', 'error', 'missing', 'idea', 'other'] as const
@@ -55,9 +55,8 @@ export default function Feedback({ language, names }: { language: Language; name
     setState('sending')
     try {
       const { id } = await api<{ id: string }>('POST', '/feedback', { kind, about: kind === 'missing' || kind === 'idea' ? '' : about, text, language, website: trap })
-      const ids = [id, ...mine].slice(0, 20)
-      setMine(ids)
-      void setMeta('sent', ids).catch(() => {})
+      await keepCode(id)
+      setMine([id, ...mine].slice(0, 20))
       setState({ id })
       setText('')
       land()

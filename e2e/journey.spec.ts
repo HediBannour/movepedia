@@ -150,6 +150,25 @@ test('what is typed slowly during a session stays, with a comma or a point', asy
   expect(troubles).toEqual([])
 })
 
+/** A quick person, or a slow computer: a field of the new view is reached before the title of this view has taken the keyboard. */
+test('who already writes in the new view keeps the keyboard', async ({ page, troubles }) => {
+  await page.goto('/fr/log/')
+  await expect(page.getByRole('button', { name: 'Commencer une séance' })).toBeEnabled()
+  const kept = await page.evaluate(() => new Promise<boolean>((done) => {
+    const content = document.getElementById('content')!
+    new MutationObserver((_, watcher) => {
+      const field = content.querySelector<HTMLInputElement>('.more input')
+      if (!field) return
+      watcher.disconnect()
+      field.focus()
+      setTimeout(() => done(document.activeElement === field), 500)
+    }).observe(content, { childList: true, subtree: true })
+    ;[...content.querySelectorAll('button')].find((b) => b.textContent === 'Commencer une séance')!.click()
+  }))
+  expect(kept).toBe(true)
+  expect(troubles).toEqual([])
+})
+
 test('the past of another application comes in, once, and shows its progress', async ({ page, troubles }) => {
   await page.goto('/fr/log/')
   const file = { name: 'strong.csv', mimeType: 'text/csv', buffer: Buffer.from(STRONG) }
