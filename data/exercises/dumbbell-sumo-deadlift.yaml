@@ -31,7 +31,7 @@ steps:
     - Poussez les genoux vers l'extérieur et le sol vers le bas.
     - Tenez-vous droit, fessiers serrés, puis redescendez en contrôlant.
 breathing: brace
-cautions: [heavy, back]
+cautions: [back]
 mistakes:
   - {id: knees-cave-in, form: knees}
   - {id: back-rounds, form: back}

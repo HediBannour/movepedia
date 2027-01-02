@@ -33,7 +33,7 @@ steps:
     - Quand la barre passe les genoux, avancez les hanches et redressez-vous. Sans vitesse ni haussement d'épaules.
     - Redescendez par le même chemin, barre près des jambes.
 breathing: brace
-cautions: [heavy, back]
+cautions: [technique, back]
 mistakes:
   - {id: back-rounds, form: back}
   - {id: hips-rise-first, form: hips}

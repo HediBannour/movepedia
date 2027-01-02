@@ -51,7 +51,7 @@ Everything that the site says it does has a check that runs. This page says whic
 
 ## What nobody has tried yet
 
-- **No health professional and no reader has reviewed a page.** Programs check that a page is complete, not that it is right.
+- **No health professional and no reader has reviewed a page.** Programs check that a page is complete, not that it is right. An AI has checked the fifty exercises that most people look for, compared them with their pictures and corrected what was wrong: those pages say so, and that no person has reviewed them.
 - **No disabled person has used the site.** A screen reader was driven by a program, which is not the same as being used by somebody who depends on it.
 - **No real phone.** Phones are imitated by a browser on a computer: the 30 pictures per second that we aim for on a cheap phone are not proven. `pnpm demo --phone` measures yours.
 - **No passkey of Apple.** Chromium and Firefox were tried with their own passkeys, the engine of Safari with one made by the test.

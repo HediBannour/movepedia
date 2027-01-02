@@ -29,7 +29,7 @@ steps:
     - Reculez les hanches et penchez le buste vers l'avant, dos plat.
     - "Gardez les coudes près du corps et le haut du dos ferme : cette barre tire vers l'avant. Arrêtez-vous avant que le dos s'arrondisse."
     - Poussez les hanches vers l'avant pour vous redresser.
-breathing: brace
+breathing: lower
 cautions: [back]
 mistakes:
   - {id: back-rounds, form: back}

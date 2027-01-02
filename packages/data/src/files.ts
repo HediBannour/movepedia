@@ -5,7 +5,7 @@ import { Document, isCollection, isMap, parse, visit } from 'yaml'
 import { z } from './z'
 import { TO_TRANSLATE } from './proposal'
 import { doubts, film, fingerprint, fingerprintGuide } from './review'
-import { Assessment, BODIES, Equipment, Exercise, Guidance, Guide, LANGUAGES, Mistake, Muscle, Reference, reviewIn, Roadmap, Source, Vocabulary, Wanted, type BodyName, type Cite } from './schema'
+import { Assessment, BODIES, Checks, Equipment, Exercise, Guidance, Guide, LANGUAGES, Mistake, Muscle, Reference, reviewIn, Roadmap, Source, Vocabulary, Wanted, type BodyName, type Check, type Cite } from './schema'
 
 export interface Library {
   exercises: Exercise[]
@@ -23,7 +23,9 @@ export interface Library {
   wanted: Wanted[]
   /** For each body of another shape, the movements that it cannot show: an arm would go through it (measured by packages/player/check/shapes.ts). */
   shapes: Record<string, { not: string[] }>
-  /** For the pages that somebody has reviewed: a fingerprint of the movement that they saw. */
+  /** Pages that an AI says it has checked. Those that have changed since no longer count: see `standing`. */
+  checks: Record<string, Check>
+  /** For the pages that somebody has reviewed or an AI has checked: a fingerprint of the movement that they saw. */
   films: Map<string, string | null>
 }
 
@@ -65,9 +67,13 @@ export function load(root: string): Library {
       return e
     })
     .sort((a, b) => a.id.localeCompare(b.id))
+  // A copy of the library may live without this file, or with nothing but its first lines.
+  const file = path.join(root, 'data/checks.yaml')
+  const checks = (fs.existsSync(file) && read(file, Checks.nullable())) || {}
   return {
     exercises,
-    films: new Map(exercises.filter((e) => e.reviews.length).map((e) => [e.slug, film(root, e)])),
+    checks,
+    films: new Map(exercises.filter((e) => e.reviews.length || e.slug in checks).map((e) => [e.slug, film(root, e)])),
     muscles: read(at('muscles.yaml'), z.array(Muscle)),
     equipment: read(at('equipment.yaml'), z.array(Equipment)),
     terms: read(at('terms.yaml'), Vocabulary),
@@ -87,6 +93,12 @@ export function load(root: string): Library {
     shapes: read(path.join(root, 'data/bodies/shapes.json'), z.record(z.string(), z.strictObject({ not: z.array(z.string()) }))),
   }
 }
+
+/** The checks by an AI that still stand: every word and the movement are those that it read. A page that has changed since is as if nobody had looked at it. Give it the library as `load` returns it: `published` curls the apostrophes, and no page is then the one that was read. */
+export const standing = (library: Library): Map<string, Check> => new Map(library.exercises.flatMap((e) => {
+  const check = library.checks[e.slug], seen = library.films.get(e.slug)
+  return check && seen != null && check.of === fingerprint(e, library, LANGUAGES, seen) ? [[e.slug, check] as const] : []
+}))
 
 /** The bodies that a reader may choose. The body of a child and the body of a pregnant woman wait for pages reviewed by a professional. */
 export const bodiesOf = (e: Exercise, library: Library): BodyName[] =>
@@ -210,6 +222,12 @@ export function check(library: Library): string[] {
         if (/[{}~|]| {2}/.test(s)) say(e.slug, `leftover sign in a ${language} step: "${s}"`)
       }
     }
+  }
+
+  for (const slug of Object.keys(library.checks)) {
+    const e = bySlug.get(slug)
+    if (!e) say('checks.yaml', `unknown exercise "${slug}"`)
+    else if (e.audience.length || e.flags.includes('sensitive')) say(slug, 'made for people who may be at risk: only a professional can open it, never the check of an AI')
   }
 
   // Guides and tests: a number needs a publication, and a publication needs its words.

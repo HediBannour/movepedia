@@ -11,9 +11,9 @@ goals: [balance, coordination, daily]
 practices: []
 equipment: [none]
 muscles:
-  - {id: glutes, role: primary}
+  - {id: abductors, role: primary}
   - {id: calves, role: primary}
-  - {id: abductors, role: secondary}
+  - {id: glutes, role: secondary}
   - {id: core, role: secondary}
 common: true
 one_sided: true

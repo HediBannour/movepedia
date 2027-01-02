@@ -1,6 +1,6 @@
 # Have a page read by a person
 
-Every page says who has read it, or that nobody has. The texts were written with the help of an AI: until a person has read a page completely, it says "Not reviewed yet", search engines are asked to leave it aside, and pages made for people who may be at risk are not published at all.
+Every page says who has read it, or that nobody has. The texts were written with the help of an AI: until a person has read a page completely, it says "Not reviewed yet", and pages made for people who may be at risk are not published at all. Search engines are asked to leave a page aside until a person has read it, or until [an AI has checked it](#what-an-ai-can-do), which the page then says.
 
 A signature covers the words, the movement and the language that were read, and nothing else. A fingerprint of them is kept with it. If one word or the movement changes afterwards, `pnpm data` refuses the page until the same person has read it again or their signature is taken away.
 
@@ -14,6 +14,20 @@ A signature covers the words, the movement and the language that were read, and 
 A page marked `sensitive` (wheelchair, pregnancy, frailty, children) needs a professional **in every language** before it appears anywhere: on the site, in the data, in the offline copy.
 
 An AI is never a reader. Somebody who wrote a page is not its reader either.
+
+## What an AI can do
+
+An AI can read a page again in every language, compare it with the movement and with each mistake in pictures, measure the angles that the words speak of, and correct what is wrong. Then it says so:
+
+```sh
+pnpm review check launch-1 diamond-push-ups --by "Claude Opus 5.6"     # groups of pages, or pages by their name
+```
+
+This is not a review, and the page never says that it is one. It still reads "Not reviewed yet", followed by "checked by an AI", with the name of the AI and the date. What changes is that search engines may show the page. The lines are in `data/checks.yaml`, apart from the reviews, with the same fingerprint: as soon as a word or the movement changes, the page is closed to search engines again and waits for a new check.
+
+- Check what you have really read and looked at, page by page. A program that only counts words has checked nothing.
+- A page marked `sensitive`, or made for an audience, is refused: only a professional can open it.
+- A person who reads the page afterwards replaces the check: their name appears instead.
 
 ## For the maintainer
 

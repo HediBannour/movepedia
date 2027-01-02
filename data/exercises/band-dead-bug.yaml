@@ -28,7 +28,7 @@ steps:
     - Montez les genoux au-dessus des hanches.
     - Tendez une jambe juste au-dessus du sol.
     - Ramenez-la et changez de côté, dos plaqué.
-breathing: lower
+breathing: lift
 cautions: [band, lowback]
 mistakes:
   - {id: lower-back-lifts-off-the-floor, form: arch}

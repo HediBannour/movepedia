@@ -32,7 +32,7 @@ steps:
     - Reculez les hanches, dos plat.
     - Descendez la charge le long de la jambe avant jusqu'à l'étirement.
     - Poussez sur le pied avant et redressez-vous. Changez de côté.
-breathing: brace
+breathing: lower
 cautions: [back]
 mistakes:
   - {id: back-rounds, form: back}

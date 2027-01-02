@@ -3,7 +3,7 @@ slug: pull-ups
 name: {en: Pull-Up, fr: "Traction, paumes vers l'avant"}
 aliases:
   en: [Pull Up, Pullups, Strict Pull-Up, Overhand Pull-Up]
-  fr: [Tractions, Pull-up]
+  fr: [Pull-up, Tractions]
 pattern: vertical_pull
 position: hanging
 level: intermediate

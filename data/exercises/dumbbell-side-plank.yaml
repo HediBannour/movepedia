@@ -12,8 +12,8 @@ practices: []
 equipment: [dumbbell, mat]
 muscles:
   - {id: obliques, role: primary}
-  - {id: core, role: primary}
-  - {id: abductors, role: secondary}
+  - {id: abductors, role: primary}
+  - {id: core, role: secondary}
   - {id: side_delts, role: secondary}
   - {id: glutes, role: secondary}
 common: false

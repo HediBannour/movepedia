@@ -50,5 +50,9 @@ ideas:
       en: This needs signers and reviewers in each country.
       fr: Il faut pour cela des personnes qui signent et qui relisent dans chaque pays.
 changes:
+  - date: '2027-01-02'
+    text:
+      en: An AI has checked the fifty exercises that most people look for, compared them with their pictures and corrected what was wrong. Their pages say so, and search engines may now show them. No person has reviewed them yet.
+      fr: Une IA a vérifié les cinquante exercices les plus recherchés, les a comparés à leurs images et a corrigé ce qui était faux. Leurs fiches le disent, et les moteurs de recherche peuvent maintenant les afficher. Aucune personne ne les a encore relues.
   - date: '2026-12-29'
     text: { en: Movepedia opens., fr: Movepedia ouvre. }

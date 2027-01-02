@@ -2,7 +2,7 @@ id: mv-0202
 slug: dumbbell-bench-press
 name: {en: Dumbbell Bench Press, fr: Développé couché avec haltères}
 aliases:
-  en: [DB Bench Press, Flat Dumbbell Bench Press, Flat DB Press, Dumbbell Flat Bench Press]
+  en: [Flat Dumbbell Bench Press, DB Bench Press, Flat DB Press, Dumbbell Flat Bench Press]
   fr: [Développé haltères, Couché haltères]
 pattern: horizontal_push
 position: supine

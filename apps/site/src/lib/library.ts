@@ -2,13 +2,15 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { alternatives, entry, speaks, type Entry, type Exercise, type Language } from '@movepedia/data'
-import { load, published } from '@movepedia/data/files'
+import { load, published, standing } from '@movepedia/data/files'
 import { addLanguages } from '@movepedia/data/translations'
 import { typeset, ui } from '@/i18n/ui'
 
 // The build runs from apps/site, also when the files are bundled.
 const root = path.resolve(process.cwd(), '../..')
 const raw = load(root)
+/** The pages that an AI has checked, in English and in French, and that have not changed since. */
+export const checked = standing(raw)
 /** English, French, and the languages that translators add to this build. */
 export const languages: readonly Language[] = addLanguages(raw, root)
 /** Without the hidden pages. */

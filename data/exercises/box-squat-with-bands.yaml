@@ -31,7 +31,7 @@ steps:
     - Gardez le corps gainé un instant, sans vous laisser tomber ni rebondir.
     - Poussez dans les talons et relevez-vous.
 breathing: lower
-cautions: [squat, band]
+cautions: [heavy, squat, band]
 mistakes:
   - {id: knees-cave-in, form: knees}
   - {id: chest-falls-forward, form: lean}

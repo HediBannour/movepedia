@@ -28,7 +28,7 @@ steps:
     - Appuyez doucement le bas du dos au sol.
     - Descendez lentement un bras et la jambe opposée vers le sol.
     - Revenez et changez de côté. Le dos ne bouge pas.
-breathing: lower
+breathing: lift
 cautions: [comfort]
 mistakes:
   - {id: lower-back-lifts-off-the-floor, form: arch}

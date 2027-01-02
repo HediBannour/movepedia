@@ -29,7 +29,7 @@ steps:
     - Reculez les hanches et penchez le buste vers l'avant, dos plat.
     - Arrêtez-vous avant que le dos ne s'arrondisse.
     - Poussez les hanches vers l'avant pour vous redresser.
-breathing: brace
+breathing: lower
 cautions: [back, band]
 mistakes:
   - {id: back-rounds, form: back}

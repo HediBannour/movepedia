@@ -35,6 +35,15 @@ function once(names: string[], taken: string) {
   return names.filter((n) => !seen.has(plain(n)) && !!seen.add(plain(n)))
 }
 
+/** The other name that most people say, unless the name already says it: "Enroulement du buste" is a crunch, "Développé couché à la barre" needs no help. */
+export function knownAs(name: string, aliases: readonly string[]): string | undefined {
+  const words = (n: string) => n.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean).map((w) => w.replace(/s$/, ''))
+  const [first] = aliases
+  if (!first) return undefined
+  const has = words(name), more = words(first)
+  return more.every((w) => has.includes(w)) || has.join('').includes(more.join('')) || more.join('').includes(has.join('')) ? undefined : first
+}
+
 /** English and French have every exercise; another language has those whose words are all translated. */
 export const speaks = (e: Exercise, language: Language) => language in e.name
 

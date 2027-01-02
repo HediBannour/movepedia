@@ -3,7 +3,7 @@ slug: wall-push-up
 name: {en: Wall Push-Up, fr: Pompe contre un mur}
 aliases:
   en: [Standing Push-Up, Wall Press]
-  fr: [Pompe debout au mur]
+  fr: [Pompes au mur, Pompe debout au mur]
 pattern: horizontal_push
 position: standing
 level: beginner
@@ -29,10 +29,10 @@ steps:
     - Gardez le corps droit de la tête aux talons.
     - Pliez les coudes et approchez la poitrine du mur.
     - Repoussez jusqu'à tendre les bras.
-breathing: lower
+breathing: lift
 cautions: [comfort]
 mistakes:
-  - {id: hips-drop, form: sag}
+  - {id: hips-sag, form: sag}
   - {id: elbows-flare-out, form: flare}
   - {id: only-half-of-the-way-elbows, form: half}
   - {id: head-drops-forward}

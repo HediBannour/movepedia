@@ -33,7 +33,7 @@ steps:
     - Sans perdre la position, terminez le mouvement.
     - Reposez la barre d'un seul geste contrôlé.
 breathing: brace
-cautions: [back, heavy]
+cautions: [back, technique]
 mistakes:
   - {id: back-rounds, form: back}
   - {id: hips-rise-first, form: knees}

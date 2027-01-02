@@ -46,16 +46,19 @@ msgid "One person started Movepedia, with the help of artificial intelligence to
 msgstr "Movepedia lo empezó una sola persona, con la ayuda de herramientas de inteligencia artificial. Una IA escribió los textos a partir de reglas y de fuentes identificadas, y después unos programas los comprobaron. **Ningún profesional de la salud o del deporte ha revisado todavía las páginas.** Cada página dice en qué punto está:"
 
 #. French: - **Pas encore relue** : personne ne l'a vérifiée. Les moteurs de recherche ne l'affichent pas.
+#. - **Pas encore relue, vérifiée par une IA** : une IA a comparé le texte, les muscles et les erreurs au mouvement, et les a corrigés au besoin. Aucune personne ne l'a encore relue. Les moteurs de recherche peuvent l'afficher.
 #. - **Relue** : une personne nommée a comparé le texte, l'animation et les muscles.
 #. - **Validée par un professionnel** : un kinésithérapeute, un médecin ou un entraîneur diplômé a signé la fiche de son nom.
 #, fuzzy
 msgctxt "pages/about/4"
 msgid ""
 "- **Not reviewed yet**: nobody has checked it. Search engines do not show it.\n"
+"- **Not reviewed yet, checked by an AI**: an AI has compared the words, the muscles and the mistakes with the movement, and corrected them where needed. No person has reviewed it. Search engines may show it.\n"
 "- **Reviewed**: a named person has compared the text, the animation and the muscles.\n"
 "- **Approved by a professional**: a physiotherapist, a doctor or a qualified coach has signed the page with their name."
 msgstr ""
 "- **Aún sin revisar**: nadie la ha comprobado. Los buscadores no la muestran.\n"
+"- **Aún sin revisar, comprobada por una IA**: una IA ha comparado el texto, los músculos y los errores con el movimiento, y los ha corregido cuando hacía falta. Ninguna persona la ha revisado todavía. Los buscadores pueden mostrarla.\n"
 "- **Revisada**: una persona con nombre ha comparado el texto, la animación y los músculos.\n"
 "- **Aprobada por un profesional**: un fisioterapeuta, un médico o un entrenador titulado ha firmado la página con su nombre."
 

@@ -45,6 +45,13 @@ export const reviewIn = (reviews: readonly Review[], language: Language): Review
 }
 export type Status = 'unreviewed' | Review['status']
 
+/**
+ * Pages that an AI has read again, compared with the movement and corrected: data/checks.yaml, one line for each page.
+ * Kept apart from the exercises and their reviews, because an AI can never review: a page that has only this still says that nobody has reviewed it.
+ */
+export const Checks = z.record(slug, z.strictObject({ by: line, on: signed.on, of: signed.of }))
+export type Check = z.infer<typeof Checks>[string]
+
 /** How strong a kind of study is, strongest first. */
 export const LEVELS = ['meta-analysis', 'systematic-review', 'trial', 'observational', 'consensus', 'review', 'expert'] as const
 

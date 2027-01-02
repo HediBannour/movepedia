@@ -28,7 +28,7 @@ steps:
     - Appuyez doucement le bas du dos au sol.
     - Appuyez sur le ballon avec une main et le genou opposé, et descendez lentement l'autre bras et l'autre jambe vers le sol.
     - Revenez et changez de côté. Le dos ne bouge pas.
-breathing: lower
+breathing: lift
 cautions: [comfort]
 mistakes:
   - {id: lower-back-lifts-off-the-floor, form: arch}

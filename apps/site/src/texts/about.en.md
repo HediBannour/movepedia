@@ -11,6 +11,7 @@ To learn a movement, you need to see it. Good animations often cost money, belon
 One person started Movepedia, with the help of artificial intelligence tools. An AI wrote the texts from rules and named sources, then programs checked them. **No health or sports professional has reviewed the pages yet.** Each page says where it stands:
 
 - **Not reviewed yet**: nobody has checked it. Search engines do not show it.
+- **Not reviewed yet, checked by an AI**: an AI has compared the words, the muscles and the mistakes with the movement, and corrected them where needed. No person has reviewed it. Search engines may show it.
 - **Reviewed**: a named person has compared the text, the animation and the muscles.
 - **Approved by a professional**: a physiotherapist, a doctor or a qualified coach has signed the page with their name.
 

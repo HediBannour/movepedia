@@ -2,8 +2,8 @@ id: mv-0373
 slug: cable-rope-pushdown
 name: {en: Cable Rope Pushdown, fr: Extension des bras à la corde}
 aliases:
-  en: [Cable Rope Tricep Pushdown, Rope Pushdown, Rope Tricep Pushdown, Tricep Rope Pushdown, Cable Rope Triceps Pushdown]
-  fr: [Pushdown corde]
+  en: [Tricep Rope Pushdown, Rope Pushdown, Rope Tricep Pushdown, Cable Rope Tricep Pushdown, Cable Rope Triceps Pushdown]
+  fr: [Triceps à la corde, Pushdown corde]
 pattern: elbow_extension
 position: standing
 level: beginner
@@ -18,14 +18,14 @@ one_sided: false
 measure: reps
 steps:
   en:
-    - Stand facing the high pulley with your elbows close to your sides. Hold the rope and spread its ends at the bottom.
+    - Stand facing the high pulley, one end of the rope in each hand and your elbows close to your sides.
     - Keep your upper arms still.
-    - Push the handle down until your arms are straight.
+    - Push the rope down and spread its ends until your arms are straight.
     - Let it rise slowly to chest height.
   fr:
-    - Debout face à la poulie haute, coudes près du corps. Tenez la corde et écartez les bouts en bas.
+    - Debout face à la poulie haute, un bout de la corde dans chaque main, coudes près du corps.
     - Gardez le haut des bras immobile.
-    - Poussez la poignée vers le bas jusqu'à tendre les bras.
+    - Poussez la corde vers le bas et écartez les bouts jusqu'à tendre les bras.
     - Laissez-la remonter lentement à hauteur de poitrine.
 breathing: lift
 cautions: [comfort]

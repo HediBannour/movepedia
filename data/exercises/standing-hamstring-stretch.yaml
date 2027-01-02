@@ -19,12 +19,12 @@ one_sided: true
 measure: time
 steps:
   en:
-    - Place one heel on a low step, knee almost straight.
+    - Place one heel on a low step, knee almost straight. Bend the other knee a little.
     - Put your hands on the other thigh.
     - Lean forward from your hips with a long back.
     - Stop when the back of the thigh stretches. Change legs.
   fr:
-    - Posez un talon sur une marche basse, genou presque tendu.
+    - Posez un talon sur une marche basse, genou presque tendu. Pliez un peu l'autre genou.
     - Mettez les mains sur l'autre cuisse.
     - Penchez-vous à partir des hanches, dos long.
     - Arrêtez-vous quand l'arrière de la cuisse s'étire. Changez de jambe.

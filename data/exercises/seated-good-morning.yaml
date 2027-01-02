@@ -29,7 +29,7 @@ steps:
     - Penchez-vous à partir des hanches, dos long.
     - Arrêtez-vous avant que le dos ne s'arrondisse.
     - Redressez-vous en contractant le dos et les fessiers.
-breathing: brace
+breathing: lower
 cautions: [back, heavy]
 mistakes:
   - {id: back-rounds, form: back}

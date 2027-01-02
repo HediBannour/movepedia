@@ -3,7 +3,7 @@ slug: crunches
 name: {en: Crunches, fr: Enroulement du buste}
 aliases:
   en: [Crunch, Flat Floor Crunch, Regular Crunch, Abdominal Crunch, Floor Crunch]
-  fr: [Abdos, Crunch, Abdominaux]
+  fr: [Crunch, Abdos, Abdominaux]
 pattern: trunk_flexion
 position: supine
 level: beginner
@@ -19,12 +19,12 @@ measure: reps
 steps:
   en:
     - Lie on your back with your knees bent and your feet flat.
-    - Keep a fist of space between your chin and chest.
+    - Rest your fingertips lightly behind your head and keep a fist of space between your chin and chest.
     - Curl your head and shoulders off the floor and bring your ribs towards your pelvis.
     - Lower slowly.
   fr:
     - Allongez-vous sur le dos, genoux pliés, pieds à plat.
-    - Gardez l'espace d'un poing entre le menton et la poitrine.
+    - Posez le bout des doigts derrière la tête, sans appuyer, et gardez l'espace d'un poing entre le menton et la poitrine.
     - Enroulez la tête et les épaules et rapprochez les côtes du bassin.
     - Redescendez lentement.
 breathing: lift

@@ -4,16 +4,18 @@
  *   pnpm review pack push-up bird-dog …                    the same with the pages you name. Without --flat, it also shows them in 3D
  *   pnpm review read answers.json                          what the reader thinks, page by page. Changes nothing
  *   pnpm review read answers.json --write [--agreement "letter of 2027-01-12"]      signs the pages that they approve
+ *   pnpm review check launch-1 --by "Claude Opus 5.6"     an AI says that it has read these pages again in every language, compared them with the movement and corrected them. Not a review
  *   pnpm review list                                       who has read what, and what is waiting
  */
 import { randomBytes } from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 import { gunzipSync } from 'node:zlib'
+import { stringify } from 'yaml'
 import { resolve as written } from '../packages/data/src/build'
-import { load, print } from '../packages/data/src/files'
+import { load, print, standing } from '../packages/data/src/files'
 import { clear } from '../packages/data/src/proposal'
-import { add, Answers, content, doubts, film, fingerprint, refusal } from '../packages/data/src/review'
+import { add, Answers, content, doubts, film, fingerprint, machine, refusal } from '../packages/data/src/review'
 import { LANGUAGES, reviewIn, type Exercise, type Language } from '../packages/data/src/schema'
 import { SETS } from './review/sets'
 
@@ -27,13 +29,20 @@ const library = load(root)
 const bySlug = new Map(library.exercises.map((e) => [e.slug, e]))
 const sign = (e: Exercise, languages: readonly Language[]) => { const f = film(root, e); return f === null ? null : fingerprint(e, library, languages, f) }
 
-function pack(names: string[], language: Language, flat: boolean, out?: string) {
-  const name = names.length === 1 ? names[0]! : 'pages'
+/** Pages, groups of pages or an audience, by their names. */
+function slugsOf(names: string[]) {
   const audience = library.terms.audiences
   const slugs = names.flatMap((n) => SETS[n]?.split(' ') ?? (n in audience ? library.exercises.filter((e) => e.audience.includes(n)).map((e) => e.slug) : [n]))
   if (!slugs.length) stop(`Name pages, or one of: ${[...Object.keys(SETS), ...Object.keys(audience)].join(', ')}`)
   const unknown = slugs.filter((s) => !bySlug.has(s))
   if (unknown.length) stop(`No page is called ${unknown.join(', ')}`)
+  return slugs
+}
+
+function pack(names: string[], language: Language, flat: boolean, out?: string) {
+  const name = names.length === 1 ? names[0]! : 'pages'
+  const audience = library.terms.audiences
+  const slugs = slugsOf(names)
   const read = (file: string) => fs.readFileSync(path.join(root, file)).toString('base64')
   const files: Record<string, unknown> = {}
   const need = new Set<string>()
@@ -111,6 +120,23 @@ function readAnswers(file: string, write: boolean, agreement?: string) {
   console.log(`\n${signed} of ${pages.length} can be signed${write ? ', and now are. Run "pnpm data" and look at the difference. Keep the answers and the agreement out of the public repository.' : '. Nothing was changed: add --write to sign them.'}`)
 }
 
+const CHECKS = `# Pages that an AI has read again in every language, compared with the movement and corrected.
+# This is not a review: only a person can review a page (docs/REVIEW.md). Written by "pnpm review check".
+# "of" is the fingerprint of what was read: as soon as a word or the movement changes, the line no longer counts.
+`
+/** Says what an AI has done. It never touches the reviews, and never opens a page made for people who may be at risk. */
+function check(names: string[], by: string) {
+  if (!machine(by)) stop(`"${by}" does not look like a program. A person signs with "pnpm review read answers.json --write"`)
+  const slugs = slugsOf(names)
+  const barred = slugs.filter((s) => bySlug.get(s)!.audience.length || bySlug.get(s)!.flags.includes('sensitive'))
+  if (barred.length) stop(`Only a professional can open ${barred.join(', ')}`)
+  const on = new Date().toISOString().slice(0, 10)
+  const now = Object.fromEntries(slugs.map((s) => [s, { by, on, of: sign(bySlug.get(s)!, LANGUAGES) ?? stop(`${s}: its movement is missing`) }]))
+  const lines = Object.entries({ ...library.checks, ...now }).sort(([a], [b]) => a.localeCompare(b)).map(([s, c]) => `${s}: ${stringify(c, { collectionStyle: 'flow', lineWidth: 0 })}`)
+  fs.writeFileSync(path.join(root, 'data/checks.yaml'), CHECKS + lines.join(''))
+  console.log(`${slugs.length} pages checked by ${by}, ${lines.length} in data/checks.yaml`)
+}
+
 function list() {
   const all = library.exercises
   for (const language of LANGUAGES) {
@@ -118,6 +144,8 @@ function list() {
     console.log(`${language}: ${by('professional')} approved by a professional, ${by('peer')} read by a person, ${all.length - by('professional') - by('peer')} not reviewed`)
   }
   for (const e of all) for (const text of doubts(e.reviews, (l) => sign(e, l))) console.log(`${e.slug}: ${text}`)
+  const stand = standing(library), late = Object.keys(library.checks).filter((s) => !stand.has(s))
+  console.log(`${stand.size} checked by an AI${late.length ? `, ${late.length} have changed since and wait for a new check: ${late.join(', ')}` : ''}`)
   const hidden = all.filter((e) => e.flags.includes('sensitive'))
   console.log(`${hidden.length} pages stay hidden until a professional has approved them in ${LANGUAGES.join(' and ')}: ${hidden.map((e) => e.slug).join(', ')}`)
   for (const [name, slugs] of Object.entries(SETS)) console.log(`${name}: ${slugs.split(' ').filter((s) => LANGUAGES.every((l) => reviewIn(bySlug.get(s)!.reviews, l))).length} of ${slugs.split(' ').length} read in every language`)
@@ -127,10 +155,12 @@ const wanted = option('--lang') ?? 'fr'
 const language = LANGUAGES.find((l) => l === wanted) ?? stop(`No page is written in "${wanted}"`)
 const out = option('--to')
 const agreement = option('--agreement')
+const by = option('--by')
 const flat = flag('--flat')
 const write = flag('--write')
 const [command, ...rest] = args
 if (command === 'pack') pack(rest, language, flat, out)
 else if (command === 'read' && rest[0]) readAnswers(rest[0], write, agreement)
+else if (command === 'check' && by) check(rest, by)
 else if (command === 'list') list()
 else stop(fs.readFileSync(import.meta.filename, 'utf8').split('*/')[0]!.replace(/^[/ ]\*+ ?/gm, ''))

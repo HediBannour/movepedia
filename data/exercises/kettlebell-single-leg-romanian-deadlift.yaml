@@ -33,7 +33,7 @@ steps:
     - Basculez vers l'avant à partir de la hanche et laissez la jambe libre monter derrière vous.
     - Gardez le bassin horizontal et le dos plat jusqu'à l'étirement de la cuisse.
     - Poussez la hanche vers l'avant et redressez-vous. Changez de côté.
-breathing: brace
+breathing: lower
 cautions: [back, balance]
 mistakes:
   - {id: back-rounds, form: back}

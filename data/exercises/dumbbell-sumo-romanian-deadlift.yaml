@@ -30,7 +30,7 @@ steps:
     - Reculez les hanches et laissez descendre les haltères entre les jambes, dos plat.
     - Arrêtez-vous quand les fessiers et l'intérieur des cuisses s'étirent.
     - Poussez les hanches vers l'avant pour vous redresser.
-breathing: brace
+breathing: lower
 cautions: [back]
 mistakes:
   - {id: back-rounds, form: back}

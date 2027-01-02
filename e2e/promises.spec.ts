@@ -1,6 +1,8 @@
 /** What the pages promise to their readers, one test for each promise that no other file holds. */
 import { readFile } from 'node:fs/promises'
+import path from 'node:path'
 import type { Page } from '@playwright/test'
+import { load, published, standing } from '../packages/data/src/files'
 import { expect, test } from './help'
 
 // A computer without a graphics card draws the figure slowly.
@@ -380,6 +382,25 @@ test('the files that are saved are what they say', async ({ page, browserName })
   await expect.poll(() => at.inputValue(), { timeout: 30_000 }).not.toBe(before)
 })
 
+test('a page that nobody has checked asks search engines to stay away, and an AI never counts as a reader', async ({ page, request }) => {
+  const raw = load(path.resolve('.'))
+  const stand = standing(raw)
+  const unread = published(raw).exercises.filter((e, i) => !e.reviews.length && (e.slug === 'push-up' || i % 60 === 0)) // those of a quick build
+  const map = await (await request.get('/sitemap.xml')).text()
+  for (const e of [unread.find((e) => stand.has(e.slug)), unread.find((e) => !stand.has(e.slug))]) {
+    if (!e) continue
+    const checked = stand.has(e.slug)
+    for (const [language, badge, nobody] of [['fr', 'Pas encore relue', 'Aucune personne n’a encore relu cette fiche.'], ['en', 'Not reviewed yet', 'No person has reviewed this page yet.']] as const) {
+      const address = `/${language}/exercises/${e.slug}/`
+      await page.goto(address)
+      await expect(page.locator('a[href="#review"]')).toHaveText(checked ? `${badge}, ${language === 'fr' ? 'vérifiée par une IA' : 'checked by an AI'}` : badge)
+      await expect(page.locator('#review .note')).toContainText(nobody)
+      await expect(page.locator('meta[name=robots][content*=noindex]')).toHaveCount(checked ? 0 : 1)
+      expect(map.includes(`${address}</loc>`), address).toBe(checked)
+    }
+  }
+})
+
 test('it can be installed, shared, and read by programs', async ({ page, request }) => {
   const manifest = (await (await request.get('/fr.webmanifest')).json()) as { name: string; start_url: string; display: string; icons: { src: string; sizes: string }[] }
   expect(manifest.display).toBe('standalone')
@@ -393,8 +414,6 @@ test('it can be installed, shared, and read by programs', async ({ page, request
   const shared = await request.get(picture)
   expect([shared.status(), shared.headers()['content-type']]).toEqual([200, 'image/jpeg'])
   for (const file of ['/llms.txt', '/robots.txt', '/sitemap.xml']) expect((await request.get(file)).status(), file).toBe(200)
-  // Nobody has reviewed this page, so it asks search engines to stay away.
-  if (await page.getByText('Pas encore relue').count()) await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', /noindex/)
   await page.goto('/fr/open/')
   const set = JSON.parse((await page.locator('script[type="application/ld+json"]').textContent())!) as { '@type': string; description: string; distribution: { contentUrl: string }[] }
   expect(set['@type']).toBe('Dataset')

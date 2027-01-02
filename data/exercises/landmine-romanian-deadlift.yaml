@@ -31,7 +31,7 @@ steps:
     - Déverrouillez les genoux et reculez les hanches.
     - Descendez jusqu'à sentir l'arrière des cuisses s'étirer, dos plat et bras tendus.
     - Poussez les hanches vers l'avant pour vous redresser.
-breathing: brace
+breathing: lower
 cautions: [back]
 mistakes:
   - {id: back-rounds, form: back}

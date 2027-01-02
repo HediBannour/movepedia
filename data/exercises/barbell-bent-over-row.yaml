@@ -3,7 +3,7 @@ slug: barbell-bent-over-row
 name: {en: Barbell Bent-Over Row, fr: Tirage buste penché à la barre}
 aliases:
   en: [Bent-Over Row, Barbell Row, Row, Bent-Over Barbell Row, Standing Bent-Over Barbell Row]
-  fr: [Rowing buste penché, Rowing, Rowing barre]
+  fr: [Rowing barre, Rowing buste penché, Rowing]
 pattern: horizontal_pull
 position: standing
 level: intermediate

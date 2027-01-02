@@ -33,7 +33,7 @@ steps:
     - Gainez-vous et poussez dans le sol ; la barre reste près des jambes.
     - Tenez-vous droit, puis reposez la barre de la même façon.
 breathing: brace
-cautions: [heavy, back, band]
+cautions: [technique, back, band]
 mistakes:
   - {id: back-rounds, form: back}
   - {id: hips-start-too-low, form: squat}

@@ -11,6 +11,7 @@ Apprendre un geste demande de le voir. Les bonnes animations sont souvent payant
 Une seule personne a lancé Movepedia, avec l'aide d'outils d'intelligence artificielle. Les textes ont été écrits par une IA à partir de règles et de sources nommées, puis contrôlés par des programmes. **Aucun professionnel de santé ou du sport n'a encore relu les fiches.** Chaque fiche dit où elle en est :
 
 - **Pas encore relue** : personne ne l'a vérifiée. Les moteurs de recherche ne l'affichent pas.
+- **Pas encore relue, vérifiée par une IA** : une IA a comparé le texte, les muscles et les erreurs au mouvement, et les a corrigés au besoin. Aucune personne ne l'a encore relue. Les moteurs de recherche peuvent l'afficher.
 - **Relue** : une personne nommée a comparé le texte, l'animation et les muscles.
 - **Validée par un professionnel** : un kinésithérapeute, un médecin ou un entraîneur diplômé a signé la fiche de son nom.
 

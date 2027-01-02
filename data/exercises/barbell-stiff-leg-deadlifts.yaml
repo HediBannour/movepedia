@@ -31,7 +31,7 @@ steps:
     - Penchez-vous à partir des hanches et descendez la charge devant les jambes, dos plat.
     - Allez aussi loin que l'arrière des cuisses le permet.
     - Redressez le buste en poussant les hanches vers l'avant.
-breathing: brace
+breathing: lower
 cautions: [back]
 mistakes:
   - {id: back-rounds, form: back}

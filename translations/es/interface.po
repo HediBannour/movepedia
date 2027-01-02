@@ -5479,6 +5479,18 @@ msgctxt "ui/exercise/unreviewedText"
 msgid "Written with the help of an AI. No person has reviewed this page yet."
 msgstr "Escrita con ayuda de una IA. Ninguna persona ha revisado todavía esta página."
 
+#. French: Pas encore relue, vérifiée par une IA
+#, fuzzy
+msgctxt "ui/exercise/checked"
+msgid "Not reviewed yet, checked by an AI"
+msgstr "Aún sin revisar, comprobada por una IA"
+
+#. French: Écrite avec l'aide d'une IA, puis vérifiée par une IA ({by}) le {on} : le texte, les muscles et les erreurs ont été comparés au mouvement, et corrigés au besoin. Aucune personne n'a encore relu cette fiche.
+#, fuzzy
+msgctxt "ui/exercise/checkedText"
+msgid "Written with the help of an AI, then checked by an AI ({by}) on {on}: the words, the muscles and the mistakes were compared with the movement, and corrected where needed. No person has reviewed this page yet."
+msgstr "Escrita con la ayuda de una IA y después comprobada por una IA ({by}) el {on}: se compararon el texto, los músculos y los errores con el movimiento, y se corrigieron cuando hacía falta. Ninguna persona ha revisado todavía esta página."
+
 #. French: Relue par {by} le {on}
 #, fuzzy
 msgctxt "ui/exercise/peer"

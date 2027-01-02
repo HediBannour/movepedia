@@ -1,18 +1,18 @@
 ---
 import type { Language } from '@movepedia/data'
 import { entry } from '@movepedia/data'
-import { works } from '@movepedia/data/catalogue'
+import { knownAs, works } from '@movepedia/data/catalogue'
 import { bodiesOf } from '@movepedia/data/files'
-import { reviewIn } from '@movepedia/data/schema'
+import { LANGUAGES, reviewIn } from '@movepedia/data/schema'
 import { Plate } from '@/components/Plate'
 import Proof from '@/components/Proof.astro'
 import ExerciseActions from '@/islands/ExerciseActions'
 import Movement from '@/islands/Movement'
 import Reuse from '@/islands/Reuse'
 import { reuse } from '@/i18n/reuse'
-import { colon, fill, ui } from '@/i18n/ui'
+import { colon, fill, typeset, ui } from '@/i18n/ui'
 import Page from '@/layouts/Page.astro'
-import { bySlug, equipment, exercises, instead, languages, library, media, muscles, picture, plate, say, sources, spoken, structures } from '@/lib/library'
+import { bySlug, checked, equipment, exercises, instead, languages, library, media, muscles, picture, plate, say, sources, spoken, structures } from '@/lib/library'
 import '@/styles/movement.css'
 
 // QUICK=1 builds a dozen exercise pages only, to look at the rest of the site sooner. Never publish such a build.
@@ -47,6 +47,10 @@ const cautions = e.cautions.map((c) => say(library.guidance.cautions[c], languag
 const breathing = say(library.guidance.breathing[e.breathing], language)
 const angles = Object.entries(e.animation?.angles ?? {})
 const review = reviewIn(e.reviews, language)
+/** What an AI has checked stays "not reviewed", and says both. Search engines may show it, under the name that most people look for. */
+const check = !review && LANGUAGES.includes(language) ? checked.get(e.slug) : undefined
+const open = !!review || !!check
+const other = open && knownAs(name, e.aliases[language] ?? [])
 const lead = primary.map((m) => muscles.get(m)!.name[language].toLowerCase()).join(', ')
 const description = `${name}${colon(language)}${steps[0]} ${lead && `${main}${colon(language)}${lead}.`}`.trim().slice(0, 300)
 const data = {
@@ -63,13 +67,13 @@ const data = {
 }
 ---
 
-<Page language={language} title={name} description={description} path={`/exercises/${e.slug}/`} index={!!review} image={strip && `${base}${media.base}/pictures/share/${e.slug}.jpg`} data={data} section="exercises" only={spoken(e)}>
+<Page language={language} title={other ? `${name} (${typeset(other, language)})` : name} description={description} path={`/exercises/${e.slug}/`} index={open} image={strip && `${base}${media.base}/pictures/share/${e.slug}.jpg`} data={data} section="exercises" only={spoken(e)}>
   <article class="wrap page">
     <header class="head">
       <p><a href={at('/exercises/')}>{t.list.title}</a></p>
       <h1>{name}</h1>
       <p class="status">
-        <a href="#review" class:list={['badge', review && 'ok']}>{review ? fill(review.status === 'peer' ? x.peer : x.professional, { by: review.by, on: date(review.on), profession: review.status === 'professional' ? review.profession : '' }) : x.unreviewed}</a>
+        <a href="#review" class:list={['badge', review && 'ok']}>{review ? fill(review.status === 'peer' ? x.peer : x.professional, { by: review.by, on: date(review.on), profession: review.status === 'professional' ? review.profession : '' }) : check ? x.checked : x.unreviewed}</a>
         <span>{levels[e.level][language]}</span>
         <span>{e.equipment.map((q) => equipment.get(q)!.name[language]).join(', ')}</span>
         {e.one_sided && <span>{x.oneSided}</span>}
@@ -193,7 +197,7 @@ const data = {
     )}
     <section id="review">
       <h2>{x.sources}</h2>
-      {!review && <p class="note">{x.unreviewedText}</p>}
+      {!review && <p class="note">{check ? fill(x.checkedText, { by: check.by, on: date(check.on) }) : x.unreviewedText}</p>}
       <ul class="plainlist">
         {e.sources.map((s) => { const source = sources.get(s.id)!; return <li><a href={source.url}>{source.title}</a> ({source.licence}){colon(language)}{source.used_for[language]}</li> })}
       </ul>

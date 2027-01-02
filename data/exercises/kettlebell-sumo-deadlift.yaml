@@ -31,7 +31,7 @@ steps:
     - Poussez les genoux vers l'extérieur et le sol vers le bas.
     - Tenez-vous droit, puis reposez la charge en contrôlant.
 breathing: brace
-cautions: [heavy, back]
+cautions: [back]
 mistakes:
   - {id: back-rounds, form: back}
   - {id: hips-start-too-low, form: squat}

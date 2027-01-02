@@ -27,7 +27,7 @@ msgctxt "exercises/bodyweight-squat/steps/0"
 msgid "Stand with your feet about shoulder-width apart, toes turned out a little. Stretch your arms forward for balance."
 msgstr "Póngase de pie con los pies separados más o menos al ancho de los hombros y las puntas un poco hacia fuera. Estire los brazos hacia delante para equilibrarse."
 
-#. French: Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+#. French: Fléchissez hanches et genoux ensemble et descendez entre vos talons, poitrine haute.
 #, fuzzy
 msgctxt "exercises/bodyweight-squat/steps/1"
 msgid "Bend your hips and knees together and sit down between your heels, chest up."
@@ -165,6 +165,7 @@ msgctxt "exercises/bodyweight-knee-push-ups/name"
 msgid "Bodyweight Knee Push-Up"
 msgstr "Flexión con las rodillas en el suelo"
 
+#. French: Pompes sur les genoux; Pompes à genoux
 #, fuzzy
 msgctxt "exercises/bodyweight-knee-push-ups/aliases"
 msgid "Knee Push-Up; Knee Pushups; Modified Push-Up"
@@ -206,7 +207,7 @@ msgctxt "exercises/wall-push-up/name"
 msgid "Wall Push-Up"
 msgstr "Flexión contra la pared"
 
-#. French: Pompe debout au mur
+#. French: Pompes au mur; Pompe debout au mur
 #, fuzzy
 msgctxt "exercises/wall-push-up/aliases"
 msgid "Standing Push-Up; Wall Press"
@@ -235,18 +236,6 @@ msgstr "Doble los codos y acerque el pecho a la pared."
 msgctxt "exercises/wall-push-up/steps/3"
 msgid "Push back until your arms are straight."
 msgstr "Empuje hacia atrás hasta estirar los brazos."
-
-#. French: Hanches qui tombent
-#, fuzzy
-msgctxt "mistakes/hips-drop/label"
-msgid "Hips drop"
-msgstr "Las caderas caen"
-
-#. French: Remontez les hanches et gardez-les dans l'axe du corps.
-#, fuzzy
-msgctxt "mistakes/hips-drop/fix"
-msgid "Lift your hips and keep them in line with your body."
-msgstr "Suba las caderas y manténgalas en línea con el cuerpo."
 
 #. French: Coudes trop ouverts
 #, fuzzy
@@ -293,8 +282,8 @@ msgstr "Puente de glúteos"
 #. French: Relevé de bassin; Pont au sol
 #, fuzzy
 msgctxt "exercises/glute-bridge/aliases"
-msgid "Floor Hip Thrust; Hip Bridge; Glute Bridges"
-msgstr "Elevación de cadera en el suelo; Puente de cadera"
+msgid "Hip Bridge; Floor Hip Thrust; Glute Bridges"
+msgstr "Puente de cadera; Elevación de cadera en el suelo"
 
 #. French: Allongez-vous sur le dos, genoux pliés, pieds à plat près des hanches.
 #, fuzzy
@@ -437,7 +426,7 @@ msgstr "Perro de caza (bird dog)"
 #. French: Bird dog; Chien d'arrêt
 #, fuzzy
 msgctxt "exercises/bird-dog/aliases"
-msgid "Bird Dogs; Quadruped Bird Dog; Bird Dog Reach and Tuck"
+msgid "Bird Dogs; Quadruped Bird Dog"
 msgstr "Bird dog; Superman a cuatro patas; Extensión cruzada de brazo y pierna"
 
 #. French: À quatre pattes, mains sous les épaules, genoux sous les hanches.
@@ -463,6 +452,12 @@ msgstr "Estire un brazo hacia delante y la pierna contraria hacia atrás."
 msgctxt "exercises/bird-dog/steps/3"
 msgid "Hold for a moment, return and change sides."
 msgstr "Aguante un momento, vuelva y cambie de lado."
+
+#. French: Chez 30 adultes en bonne santé, ce mouvement a assez fait travailler les fessiers pour pouvoir aider à les renforcer.
+#, fuzzy
+msgctxt "exercises/bird-dog/evidence/0/claim"
+msgid "In 30 healthy adults, this movement worked the glutes enough that it may help to strengthen them."
+msgstr "En 30 adultos sanos, este movimiento hizo trabajar los glúteos lo suficiente como para poder ayudar a fortalecerlos."
 
 #. French: Bassin qui s'ouvre
 #, fuzzy
@@ -542,7 +537,7 @@ msgctxt "exercises/crunches/name"
 msgid "Crunches"
 msgstr "Encogimiento abdominal"
 
-#. French: Abdos; Crunch; Abdominaux
+#. French: Crunch; Abdos; Abdominaux
 #, fuzzy
 msgctxt "exercises/crunches/aliases"
 msgid "Crunch; Flat Floor Crunch; Regular Crunch; Abdominal Crunch; Floor Crunch"
@@ -554,11 +549,11 @@ msgctxt "exercises/crunches/steps/0"
 msgid "Lie on your back with your knees bent and your feet flat."
 msgstr "Túmbese boca arriba con las rodillas dobladas y los pies apoyados."
 
-#. French: Gardez l'espace d'un poing entre le menton et la poitrine.
+#. French: Posez le bout des doigts derrière la tête, sans appuyer, et gardez l'espace d'un poing entre le menton et la poitrine.
 #, fuzzy
 msgctxt "exercises/crunches/steps/1"
-msgid "Keep a fist of space between your chin and chest."
-msgstr "Deje el espacio de un puño entre la barbilla y el pecho."
+msgid "Rest your fingertips lightly behind your head and keep a fist of space between your chin and chest."
+msgstr "Apoye ligeramente la punta de los dedos detrás de la cabeza y deje el espacio de un puño entre la barbilla y el pecho."
 
 #. French: Enroulez la tête et les épaules et rapprochez les côtes du bassin.
 #, fuzzy
@@ -662,9 +657,10 @@ msgctxt "exercises/bodyweight-reverse-lunge/name"
 msgid "Bodyweight Reverse Lunge"
 msgstr "Zancada hacia atrás sin peso"
 
+#. French: Reverse lunge; Fentes arrière
 #, fuzzy
 msgctxt "exercises/bodyweight-reverse-lunge/aliases"
-msgid "Bodyweight Rear Lunge; Step-Back Lunge; Single-Leg Reverse Lunge"
+msgid "Step-Back Lunge; Bodyweight Rear Lunge; Single-Leg Reverse Lunge"
 msgstr "Estocada hacia atrás; Zancada inversa; Desplante hacia atrás"
 
 #. French: Debout, pieds à largeur de hanches.
@@ -697,7 +693,7 @@ msgctxt "exercises/bodyweight-split-squat/name"
 msgid "Bodyweight Split Squat"
 msgstr "Zancada fija sin peso"
 
-#. French: Fente statique; Split squat
+#. French: Split squat; Fente statique
 #, fuzzy
 msgctxt "exercises/bodyweight-split-squat/aliases"
 msgid "Split Squat; Static Lunge; Stationary Lunge"
@@ -733,7 +729,7 @@ msgctxt "exercises/bodyweight-step-up/name"
 msgid "Bodyweight Step-Up"
 msgstr "Subida al cajón sin peso"
 
-#. French: Montée sur banc; Montées sur banc; Step-up; Montée de marche
+#. French: Step-up; Montée sur banc; Montées sur banc; Montée de marche
 #, fuzzy
 msgctxt "exercises/bodyweight-step-up/aliases"
 msgid "Step-Up; BW Step-Up; Box Step-Up"
@@ -799,11 +795,11 @@ msgctxt "exercises/sit-to-stand/aliases"
 msgid "Chair Stand; Chair Squat; Sit-to-Stand Exercise"
 msgstr "Sentarse y levantarse; Sentadilla con silla"
 
-#. French: Asseyez-vous au bord d'une chaise stable, pieds sous les genoux.
+#. French: Asseyez-vous au bord d'une chaise stable, bras croisés sur la poitrine, pieds à plat, un peu en arrière des genoux.
 #, fuzzy
 msgctxt "exercises/sit-to-stand/steps/0"
-msgid "Sit at the front of a stable chair with your feet under your knees."
-msgstr "Siéntese en la parte delantera de una silla estable, con los pies bajo las rodillas."
+msgid "Sit at the front of a stable chair, arms crossed on your chest, feet flat and a little behind your knees."
+msgstr "Siéntese en la parte delantera de una silla estable, con los brazos cruzados sobre el pecho y los pies apoyados, un poco por detrás de las rodillas."
 
 #. French: Penchez-vous jusqu'à avoir le nez au-dessus des orteils.
 #, fuzzy
@@ -898,7 +894,7 @@ msgstr "Elevación de talones con apoyo"
 #. French: Mollets debout avec appui
 #, fuzzy
 msgctxt "exercises/supported-heel-raise/aliases"
-msgid "Standing Heel Raise with Support; Bodyweight Calf Raise"
+msgid "Bodyweight Calf Raise; Standing Heel Raise with Support"
 msgstr "Elevación de gemelos con apoyo; Elevación de pantorrillas de pie"
 
 #. French: Debout, posez le bout des doigts sur un appui stable.
@@ -985,6 +981,24 @@ msgctxt "exercises/elbow-side-plank/steps/3"
 msgid "Hold and breathe. Change sides."
 msgstr "Aguante y respire. Cambie de lado."
 
+#. French: Chez 30 adultes en bonne santé, cette planche a assez fait travailler le côté de la hanche et les obliques pour les renforcer.
+#, fuzzy
+msgctxt "exercises/elbow-side-plank/evidence/0/claim"
+msgid "In 30 healthy adults, this plank worked the side of the hip and the obliques enough to strengthen them."
+msgstr "En 30 adultos sanos, esta plancha hizo trabajar el lateral de la cadera y los oblicuos lo suficiente como para fortalecerlos."
+
+#. French: Hanches qui tombent
+#, fuzzy
+msgctxt "mistakes/hips-drop/label"
+msgid "Hips drop"
+msgstr "Las caderas caen"
+
+#. French: Remontez les hanches et gardez-les dans l'axe du corps.
+#, fuzzy
+msgctxt "mistakes/hips-drop/fix"
+msgid "Lift your hips and keep them in line with your body."
+msgstr "Suba las caderas y manténgalas en línea con el cuerpo."
+
 #. French: Poitrine qui bascule vers l'avant
 #, fuzzy
 msgctxt "mistakes/chest-rolls-forward/label"
@@ -1015,11 +1029,11 @@ msgctxt "exercises/supermans/steps/0"
 msgid "Lie on your stomach with your arms stretched out in front."
 msgstr "Túmbese boca abajo con los brazos estirados hacia delante."
 
-#. French: Décollez légèrement les bras, la poitrine et les jambes.
+#. French: Décollez du sol les bras, la poitrine et les jambes, sans dépasser une hauteur confortable pour le dos.
 #, fuzzy
 msgctxt "exercises/supermans/steps/1"
-msgid "Lift your arms, chest and legs a little off the floor."
-msgstr "Despegue un poco del suelo los brazos, el pecho y las piernas."
+msgid "Lift your arms, chest and legs off the floor, only as high as feels easy for your back."
+msgstr "Despegue del suelo los brazos, el pecho y las piernas, solo hasta una altura cómoda para la espalda."
 
 #. French: Regardez le sol pour garder la nuque longue.
 #, fuzzy
@@ -1039,11 +1053,11 @@ msgctxt "mistakes/lifting-too-high/label"
 msgid "Lifting too high"
 msgstr "Subir demasiado"
 
-#. French: Décollez à peine du sol et étirez-vous de tout votre long.
+#. French: Redescendez un peu et étirez-vous de tout votre long.
 #, fuzzy
 msgctxt "mistakes/lifting-too-high/fix"
-msgid "Lift just enough to clear the floor and stretch out long."
-msgstr "Despegue apenas el cuerpo del suelo y estírese a lo largo."
+msgid "Come down a little and stretch out long."
+msgstr "Baje un poco y estírese a lo largo."
 
 #. French: Tête rejetée en arrière
 #, fuzzy
@@ -1111,7 +1125,7 @@ msgctxt "exercises/barbell-squat/name"
 msgid "Barbell Squat"
 msgstr "Sentadilla con barra"
 
-#. French: Squat barre; Back squat; Squat arrière
+#. French: Back squat; Squat barre; Squat arrière
 #, fuzzy
 msgctxt "exercises/barbell-squat/aliases"
 msgid "Back Squat; BB Squat; Barbell Back Squat"
@@ -1123,7 +1137,7 @@ msgctxt "exercises/barbell-squat/steps/0"
 msgid "Stand with your feet about shoulder-width apart, toes turned out a little. Rest the barbell on your upper back, hands just outside your shoulders."
 msgstr "Póngase de pie con los pies separados más o menos al ancho de los hombros y las puntas un poco hacia fuera. Apoye la barra en la parte alta de la espalda, con las manos justo por fuera de los hombros."
 
-#. French: Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+#. French: Fléchissez hanches et genoux ensemble et descendez entre vos talons, poitrine haute.
 #, fuzzy
 msgctxt "exercises/barbell-squat/steps/1"
 msgid "Bend your hips and knees together and sit down between your heels, chest up."
@@ -1177,7 +1191,7 @@ msgctxt "exercises/barbell-deadlift/name"
 msgid "Barbell Deadlift"
 msgstr "Peso muerto con barra"
 
-#. French: SDT; Soulevé de terre; Deadlift
+#. French: Deadlift; SDT; Soulevé de terre
 #, fuzzy
 msgctxt "exercises/barbell-deadlift/aliases"
 msgid "Deadlift; Conventional Deadlift; BB Deadlift; Conventional Barbell Deadlift"
@@ -1249,11 +1263,11 @@ msgctxt "exercises/barbell-bench-press/aliases"
 msgid "Bench Press; BB Bench Press; Flat Barbell Bench Press; Flat Barbell Chest Press; Flat Bench Press"
 msgstr "Press de banca; Press de pecho con barra; Press plano con barra; Bench press"
 
-#. French: Allongez-vous sur le banc, yeux sous la barre, pieds à plat, omoplates serrées. Tenez la barre paumes tournées vers les pieds.
+#. French: Allongez-vous sur le banc, yeux sous la barre, pieds à plat, omoplates serrées. Tenez la barre un peu plus large que les épaules, pouces autour, paumes vers les pieds.
 #, fuzzy
 msgctxt "exercises/barbell-bench-press/steps/0"
-msgid "Lie on the bench with your eyes under the bar, feet flat, shoulder blades pulled together. Hold the barbell with your palms facing your feet."
-msgstr "Túmbese en el banco con los ojos bajo la barra, los pies apoyados y los omóplatos juntos. Agarre la barra con las palmas hacia los pies."
+msgid "Lie on the bench with your eyes under the bar, feet flat, shoulder blades pulled together. Hold the bar a little wider than your shoulders, thumbs around it, palms facing your feet."
+msgstr "Túmbese en el banco con los ojos bajo la barra, los pies apoyados y los omóplatos juntos. Agarre la barra un poco más ancha que los hombros, con los pulgares alrededor y las palmas hacia los pies."
 
 #. French: Décrochez la barre et amenez-la au-dessus des épaules, bras tendus.
 #, fuzzy
@@ -1306,14 +1320,14 @@ msgstr "Press por encima de la cabeza con barra"
 #. French: Développé militaire; Développé épaules; Overhead press
 #, fuzzy
 msgctxt "exercises/barbell-overhead-press/aliases"
-msgid "OHP; Overhead Press; Military Press; Standing Barbell Press"
+msgid "Military Press; Overhead Press; OHP; Standing Barbell Press"
 msgstr "Press militar; Press de hombros con barra; Press de pie con barra"
 
-#. French: Debout, pieds à largeur de hanches, la charge à hauteur d'épaules. Reculez un peu la tête pour laisser passer la barre.
+#. French: Debout, pieds à largeur de hanches, la barre devant les épaules. Tenez-la juste à l'extérieur des épaules, paumes vers l'avant.
 #, fuzzy
 msgctxt "exercises/barbell-overhead-press/steps/0"
-msgid "Stand with your feet hip-width apart, the weight at shoulder height. Move your head back a little to let the bar pass."
-msgstr "Póngase de pie con los pies al ancho de las caderas y el peso a la altura de los hombros. Eche la cabeza un poco hacia atrás para dejar pasar la barra."
+msgid "Stand with your feet hip-width apart, the bar in front of your shoulders. Hold it just outside your shoulders, palms facing forward."
+msgstr "Póngase de pie con los pies al ancho de las caderas y la barra delante de los hombros. Agárrela justo por fuera de los hombros, con las palmas hacia delante."
 
 #. French: Serrez le ventre et les fessiers.
 #, fuzzy
@@ -1321,11 +1335,11 @@ msgctxt "exercises/barbell-overhead-press/steps/1"
 msgid "Tighten your belly and buttocks."
 msgstr "Contraiga el vientre y los glúteos."
 
-#. French: Poussez la charge à la verticale jusqu'à tendre les bras au-dessus de la tête.
+#. French: Reculez un peu la tête pour laisser passer la barre et poussez-la à la verticale jusqu'à tendre les bras au-dessus de la tête.
 #, fuzzy
 msgctxt "exercises/barbell-overhead-press/steps/2"
-msgid "Push the weight straight up until your arms are straight above your head."
-msgstr "Empuje el peso recto hacia arriba hasta estirar los brazos por encima de la cabeza."
+msgid "Move your head back a little to let the bar pass and push it straight up until your arms are straight above your head."
+msgstr "Eche la cabeza un poco hacia atrás para dejar pasar la barra y empújela recta hacia arriba hasta estirar los brazos por encima de la cabeza."
 
 #. French: Redescendez-la lentement aux épaules.
 #, fuzzy
@@ -1363,7 +1377,7 @@ msgctxt "exercises/barbell-bent-over-row/name"
 msgid "Barbell Bent-Over Row"
 msgstr "Remo inclinado con barra"
 
-#. French: Rowing buste penché; Rowing; Rowing barre
+#. French: Rowing barre; Rowing buste penché; Rowing
 #, fuzzy
 msgctxt "exercises/barbell-bent-over-row/aliases"
 msgid "Bent-Over Row; Barbell Row; Row; Bent-Over Barbell Row; Standing Bent-Over Barbell Row"
@@ -1429,10 +1443,10 @@ msgctxt "exercises/barbell-romanian-deadlift/name"
 msgid "Barbell Romanian Deadlift"
 msgstr "Peso muerto rumano con barra"
 
-#. French: Soulevé de terre roumain; RDL; Romanian deadlift
+#. French: RDL; Soulevé de terre roumain; Romanian deadlift
 #, fuzzy
 msgctxt "exercises/barbell-romanian-deadlift/aliases"
-msgid "Romanian Deadlift; RDL; Barbell RDL; BB Romanian Deadlift"
+msgid "RDL; Romanian Deadlift; Barbell RDL; BB Romanian Deadlift"
 msgstr "Peso muerto rumano; RDL; Rumano con barra"
 
 #. French: Debout, pieds à largeur de hanches, genoux légèrement pliés. Tenez la barre devant les cuisses, paumes vers vous.
@@ -1525,7 +1539,7 @@ msgctxt "exercises/dumbbell-goblet-squat/name"
 msgid "Dumbbell Goblet Squat"
 msgstr "Sentadilla copa con mancuerna"
 
-#. French: Gobelet squat; Goblet squat
+#. French: Goblet squat; Gobelet squat
 #, fuzzy
 msgctxt "exercises/dumbbell-goblet-squat/aliases"
 msgid "Goblet Squat; DB Goblet Squat; Chest-Held Dumbbell Squat; Goblet Squat with Dumbbell"
@@ -1537,7 +1551,7 @@ msgctxt "exercises/dumbbell-goblet-squat/steps/0"
 msgid "Stand with your feet about shoulder-width apart, toes turned out a little. Hold one dumbbell upright against your chest, both hands under the top end."
 msgstr "Póngase de pie con los pies separados más o menos al ancho de los hombros y las puntas un poco hacia fuera. Sostenga una mancuerna vertical contra el pecho, con las dos manos bajo el extremo superior."
 
-#. French: Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+#. French: Fléchissez hanches et genoux ensemble et descendez entre vos talons, poitrine haute.
 #, fuzzy
 msgctxt "exercises/dumbbell-goblet-squat/steps/1"
 msgid "Bend your hips and knees together and sit down between your heels, chest up."
@@ -1564,7 +1578,7 @@ msgstr "Press de banca con mancuernas"
 #. French: Développé haltères; Couché haltères
 #, fuzzy
 msgctxt "exercises/dumbbell-bench-press/aliases"
-msgid "DB Bench Press; Flat Dumbbell Bench Press; Flat DB Press; Dumbbell Flat Bench Press"
+msgid "Flat Dumbbell Bench Press; DB Bench Press; Flat DB Press; Dumbbell Flat Bench Press"
 msgstr "Press de pecho con mancuernas; Press plano con mancuernas"
 
 #. French: Allongez-vous sur le banc, pieds à plat, omoplates serrées. Tenez un haltère dans chaque main au-dessus des épaules, paumes vers les pieds.
@@ -1603,11 +1617,11 @@ msgctxt "exercises/dumbbell-single-arm-row/aliases"
 msgid "Dumbbell Row; One-Arm Dumbbell Row; Single-Arm Dumbbell Row; One-Arm DB Row; DB Single-Arm Row"
 msgstr "Remo con mancuerna; Remo unilateral con mancuerna; Remo en banco con mancuerna"
 
-#. French: Posez un genou et une main sur le banc et penchez-vous, dos plat.
+#. French: Posez un genou et la main du même côté sur le banc et penchez-vous, dos plat.
 #, fuzzy
 msgctxt "exercises/dumbbell-single-arm-row/steps/0"
-msgid "Place one knee and one hand on the bench and lean forward with a flat back."
-msgstr "Apoye una rodilla y una mano en el banco e inclínese hacia delante con la espalda plana."
+msgid "Place one knee and the hand on the same side on the bench and lean forward with a flat back."
+msgstr "Apoye en el banco una rodilla y la mano del mismo lado e inclínese hacia delante con la espalda plana."
 
 #. French: Laissez pendre l'autre bras tendu.
 #, fuzzy
@@ -1645,7 +1659,7 @@ msgctxt "exercises/pull-ups/name"
 msgid "Pull-Up"
 msgstr "Dominada"
 
-#. French: Tractions; Pull-up
+#. French: Pull-up; Tractions
 #, fuzzy
 msgctxt "exercises/pull-ups/aliases"
 msgid "Pull Up; Pullups; Strict Pull-Up; Overhand Pull-Up"
@@ -1771,11 +1785,11 @@ msgctxt "exercises/lat-pulldown/aliases"
 msgid "Cable Lat Pulldown; Seated Lat Pulldown; Standard Lat Pulldown; Front Lat Pulldown"
 msgstr "Jalón en polea alta; Polea al pecho; Jalón dorsal"
 
-#. French: Asseyez-vous, cuisses sous les coussins, et saisissez la poignée bras tendus. Tenez la barre un peu plus large que les épaules.
+#. French: Asseyez-vous, cuisses sous les coussins. Saisissez la barre bras tendus, mains un peu plus écartées que les épaules.
 #, fuzzy
 msgctxt "exercises/lat-pulldown/steps/0"
-msgid "Sit with your thighs under the pads and take hold with straight arms. Hold the bar a little wider than your shoulders."
-msgstr "Siéntese con los muslos bajo las almohadillas y agarre con los brazos estirados. Tome la barra un poco más ancha que los hombros."
+msgid "Sit with your thighs under the pads. Take the bar with straight arms, hands a little wider than your shoulders."
+msgstr "Siéntese con los muslos bajo las almohadillas. Agarre la barra con los brazos estirados y las manos un poco más separadas que los hombros."
 
 #. French: Inclinez-vous à peine en arrière, poitrine haute.
 #, fuzzy
@@ -1789,10 +1803,10 @@ msgctxt "exercises/lat-pulldown/steps/2"
 msgid "Pull down to the top of your chest, elbows towards your sides."
 msgstr "Tire hacia abajo hasta la parte alta del pecho, llevando los codos hacia los costados."
 
-#. French: Laissez remonter lentement jusqu'à tendre les bras.
+#. French: Laissez remonter la barre lentement jusqu'à tendre les bras.
 #, fuzzy
 msgctxt "exercises/lat-pulldown/steps/3"
-msgid "Let the handle rise slowly until your arms are straight."
+msgid "Let the bar rise slowly until your arms are straight."
 msgstr "Deje subir la barra despacio hasta estirar los brazos."
 
 #. French: Chez 15 hommes, une prise étroite, moyenne ou large a fait travailler le dos à peu près autant sur le mouvement entier.
@@ -2101,17 +2115,17 @@ msgctxt "exercises/cable-rope-pushdown/name"
 msgid "Cable Rope Pushdown"
 msgstr "Extensión de tríceps en polea con cuerda"
 
-#. French: Pushdown corde
+#. French: Triceps à la corde; Pushdown corde
 #, fuzzy
 msgctxt "exercises/cable-rope-pushdown/aliases"
-msgid "Cable Rope Tricep Pushdown; Rope Pushdown; Rope Tricep Pushdown; Tricep Rope Pushdown; Cable Rope Triceps Pushdown"
+msgid "Tricep Rope Pushdown; Rope Pushdown; Rope Tricep Pushdown; Cable Rope Tricep Pushdown; Cable Rope Triceps Pushdown"
 msgstr "Jalón de tríceps con cuerda; Tríceps en polea con cuerda; Pushdown con cuerda"
 
-#. French: Debout face à la poulie haute, coudes près du corps. Tenez la corde et écartez les bouts en bas.
+#. French: Debout face à la poulie haute, un bout de la corde dans chaque main, coudes près du corps.
 #, fuzzy
 msgctxt "exercises/cable-rope-pushdown/steps/0"
-msgid "Stand facing the high pulley with your elbows close to your sides. Hold the rope and spread its ends at the bottom."
-msgstr "De pie, de cara a la polea alta, pegue los codos a los costados. Agarre la cuerda y separe sus extremos al llegar abajo."
+msgid "Stand facing the high pulley, one end of the rope in each hand and your elbows close to your sides."
+msgstr "De pie, de cara a la polea alta, agarre un extremo de la cuerda con cada mano y pegue los codos a los costados."
 
 #. French: Gardez le haut des bras immobile.
 #, fuzzy
@@ -2119,11 +2133,11 @@ msgctxt "exercises/cable-rope-pushdown/steps/1"
 msgid "Keep your upper arms still."
 msgstr "Mantenga quieta la parte alta de los brazos."
 
-#. French: Poussez la poignée vers le bas jusqu'à tendre les bras.
+#. French: Poussez la corde vers le bas et écartez les bouts jusqu'à tendre les bras.
 #, fuzzy
 msgctxt "exercises/cable-rope-pushdown/steps/2"
-msgid "Push the handle down until your arms are straight."
-msgstr "Empuje la cuerda hacia abajo hasta estirar los brazos."
+msgid "Push the rope down and spread its ends until your arms are straight."
+msgstr "Empuje la cuerda hacia abajo y separe sus extremos hasta estirar los brazos."
 
 #. French: Laissez-la remonter lentement à hauteur de poitrine.
 #, fuzzy
@@ -2161,17 +2175,17 @@ msgctxt "exercises/kettlebell-swing/name"
 msgid "Kettlebell Swing"
 msgstr "Balanceo con pesa rusa"
 
-#. French: Swing russe; Swing kettlebell
+#. French: Swing kettlebell; Swing russe
 #, fuzzy
 msgctxt "exercises/kettlebell-swing/aliases"
-msgid "KB Swing; Two-Hand Kettlebell Swing; Russian Kettlebell Swing"
+msgid "Russian Kettlebell Swing; Two-Hand Kettlebell Swing; KB Swing"
 msgstr "Kettlebell swing; Swing con pesa rusa; Swing ruso"
 
-#. French: Debout, pieds un peu plus écartés que les épaules, kettlebell devant vous.
+#. French: Debout, pieds un peu plus écartés que les épaules. Tenez la kettlebell à deux mains, bras tendus.
 #, fuzzy
 msgctxt "exercises/kettlebell-swing/steps/0"
-msgid "Stand with your feet a little wider than your shoulders, the kettlebell in front of you."
-msgstr "Póngase de pie con los pies un poco más separados que los hombros y la pesa rusa delante de usted."
+msgid "Stand with your feet a little wider than your shoulders. Hold the kettlebell with both hands, arms straight."
+msgstr "Póngase de pie con los pies un poco más separados que los hombros. Agarre la pesa rusa con las dos manos y los brazos estirados."
 
 #. French: Reculez les hanches et lancez la charge entre les jambes, dos plat.
 #, fuzzy
@@ -2365,11 +2379,11 @@ msgctxt "exercises/standing-hamstring-stretch/aliases"
 msgid "Hamstring Stretch; Heel-on-Step Hamstring Stretch"
 msgstr "Estiramiento de la parte trasera del muslo; Estiramiento con el talón en un escalón"
 
-#. French: Posez un talon sur une marche basse, genou presque tendu.
+#. French: Posez un talon sur une marche basse, genou presque tendu. Pliez un peu l'autre genou.
 #, fuzzy
 msgctxt "exercises/standing-hamstring-stretch/steps/0"
-msgid "Place one heel on a low step, knee almost straight."
-msgstr "Apoye un talón en un escalón bajo, con la rodilla casi estirada."
+msgid "Place one heel on a low step, knee almost straight. Bend the other knee a little."
+msgstr "Apoye un talón en un escalón bajo, con la rodilla casi estirada. Doble un poco la otra rodilla."
 
 #. French: Mettez les mains sur l'autre cuisse.
 #, fuzzy
@@ -2425,10 +2439,10 @@ msgctxt "exercises/standing-quad-stretch/name"
 msgid "Standing Quad Stretch"
 msgstr "Estiramiento de cuádriceps de pie"
 
-#. French: Étirement du quadriceps debout
+#. French: Étirement du quadriceps; Étirement du quadriceps debout
 #, fuzzy
 msgctxt "exercises/standing-quad-stretch/aliases"
-msgid "Standing Quadriceps Stretch"
+msgid "Quad Stretch; Standing Quadriceps Stretch"
 msgstr "Estiramiento del muslo de pie; Estiramiento de la parte delantera del muslo"
 
 #. French: Tenez-vous sur une jambe. Posez une main sur un mur ou une chaise si besoin.
@@ -2440,7 +2454,7 @@ msgstr "Póngase sobre una pierna. Apoye una mano en una pared o una silla si lo
 #. French: Attrapez l'autre cheville derrière vous.
 #, fuzzy
 msgctxt "exercises/standing-quad-stretch/steps/1"
-msgid "Take the other ankle behind you."
+msgid "Take hold of your other ankle behind you."
 msgstr "Agarre el otro tobillo por detrás."
 
 #. French: Ramenez le talon vers la fesse, genoux côte à côte.
@@ -2485,10 +2499,10 @@ msgctxt "exercises/standing-hip-flexor-stretch/name"
 msgid "Standing Hip Flexor Stretch"
 msgstr "Estiramiento de flexores de cadera de pie"
 
-#. French: Étirement du psoas debout
+#. French: Étirement du psoas; Étirement du psoas debout
 #, fuzzy
 msgctxt "exercises/standing-hip-flexor-stretch/aliases"
-msgid "Split-Stance Hip Flexor Stretch"
+msgid "Hip Flexor Stretch; Split-Stance Hip Flexor Stretch"
 msgstr "Estiramiento de psoas de pie; Estiramiento de la parte delantera de la cadera"
 
 #. French: Debout, un pied à un grand pas derrière l'autre.
@@ -2533,10 +2547,10 @@ msgctxt "exercises/doorway-chest-stretch/name"
 msgid "Doorway Chest Stretch"
 msgstr "Estiramiento de pecho en una puerta"
 
-#. French: Ouverture de poitrine dans un encadrement
+#. French: Étirement des pectoraux; Ouverture de poitrine dans un encadrement
 #, fuzzy
 msgctxt "exercises/doorway-chest-stretch/aliases"
-msgid "Door Frame Pec Stretch"
+msgid "Doorway Pec Stretch; Door Frame Pec Stretch"
 msgstr "Estiramiento de pectorales en el marco de la puerta"
 
 #. French: Debout dans l'encadrement d'une porte, posez les avant-bras sur les montants, coudes à hauteur d'épaules.

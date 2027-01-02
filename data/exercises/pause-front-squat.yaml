@@ -27,11 +27,11 @@ steps:
     - Push the floor away and stand up tall.
   fr:
     - Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. Posez la barre sur l'avant des épaules, coudes hauts.
-    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, poitrine haute.
     - Descendez aussi bas que possible en gardant le dos plat et les talons posés. Restez immobile deux secondes, coudes hauts.
     - Poussez dans le sol et redressez-vous complètement.
 breathing: lower
-cautions: [squat]
+cautions: [heavy, squat]
 mistakes:
   - {id: knees-cave-in, form: knees}
   - {id: chest-falls-forward, form: lean}

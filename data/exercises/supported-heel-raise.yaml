@@ -2,7 +2,7 @@ id: mv-0782
 slug: supported-heel-raise
 name: {en: Supported Heel Raise, fr: Montée sur la pointe des pieds avec appui}
 aliases:
-  en: [Standing Heel Raise with Support, Bodyweight Calf Raise]
+  en: [Bodyweight Calf Raise, Standing Heel Raise with Support]
   fr: [Mollets debout avec appui]
 pattern: ankle
 position: standing

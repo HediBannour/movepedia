@@ -12,8 +12,8 @@ practices: []
 equipment: [mat]
 muscles:
   - {id: obliques, role: primary}
-  - {id: core, role: primary}
-  - {id: abductors, role: secondary}
+  - {id: abductors, role: primary}
+  - {id: core, role: secondary}
   - {id: glutes, role: secondary}
 common: true
 one_sided: true
@@ -49,7 +49,17 @@ sources:
     for: [motion, metadata]
   - id: movekit
     for: [name, metadata]
-evidence: []
+evidence:
+  - doi: 10.2519/jospt.2007.2471
+    authors: Ekstrom et al.
+    title: Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises
+    year: 2007
+    read: abstract
+    claim:
+      en: In 30 healthy adults, this plank worked the side of the hip and the obliques enough to strengthen them.
+      fr: Chez 30 adultes en bonne santé, cette planche a assez fait travailler le côté de la hanche et les obliques pour les renforcer.
+    passage: The side-bridge exercise could be used for strengthening the gluteus medius and the external oblique abdominis muscles
+    level: observational
 flags: []
 audience: []
 reviews: []

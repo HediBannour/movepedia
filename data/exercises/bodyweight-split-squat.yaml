@@ -3,7 +3,7 @@ slug: bodyweight-split-squat
 name: {en: Bodyweight Split Squat, fr: Squat en fente}
 aliases:
   en: [Split Squat, Static Lunge, Stationary Lunge]
-  fr: [Fente statique, Split squat]
+  fr: [Split squat, Fente statique]
 pattern: lunge
 position: standing
 level: beginner

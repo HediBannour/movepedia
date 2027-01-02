@@ -27,7 +27,7 @@ steps:
     - Gardez le bas du dos immobile.
     - Descendez un pied pour effleurer le sol.
     - Remontez et changez de côté.
-breathing: lower
+breathing: lift
 cautions: [lowback]
 mistakes:
   - {id: lower-back-lifts-off-the-floor, form: arch}

@@ -2,8 +2,8 @@ id: mv-0125
 slug: kettlebell-swing
 name: {en: Kettlebell Swing, fr: Balancé de kettlebell}
 aliases:
-  en: [KB Swing, Two-Hand Kettlebell Swing, Russian Kettlebell Swing]
-  fr: [Swing russe, Swing kettlebell]
+  en: [Russian Kettlebell Swing, Two-Hand Kettlebell Swing, KB Swing]
+  fr: [Swing kettlebell, Swing russe]
 pattern: hinge
 position: standing
 level: intermediate
@@ -22,17 +22,17 @@ one_sided: false
 measure: reps
 steps:
   en:
-    - Stand with your feet a little wider than your shoulders, the kettlebell in front of you.
+    - Stand with your feet a little wider than your shoulders. Hold the kettlebell with both hands, arms straight.
     - Push your hips back and swing the bell back between your legs, back flat.
     - Snap your hips forward; the bell floats up to chest height on its own.
     - Let it fall back and go straight into the next swing.
   fr:
-    - Debout, pieds un peu plus écartés que les épaules, kettlebell devant vous.
+    - Debout, pieds un peu plus écartés que les épaules. Tenez la kettlebell à deux mains, bras tendus.
     - Reculez les hanches et lancez la charge entre les jambes, dos plat.
     - Poussez vivement les hanches vers l'avant ; la charge monte d'elle-même à hauteur de poitrine.
     - Laissez-la redescendre et enchaînez.
 breathing: sharp
-cautions: [back]
+cautions: [back, space]
 mistakes:
   - {id: back-rounds, form: back}
   - {id: squatting-instead-of-hinging, form: squat}

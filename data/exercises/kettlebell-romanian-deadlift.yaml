@@ -31,7 +31,7 @@ steps:
     - Reculez les hanches et laissez la charge glisser le long des jambes, dos plat.
     - Arrêtez-vous quand l'arrière des cuisses s'étire.
     - Poussez les hanches vers l'avant pour vous redresser.
-breathing: brace
+breathing: lower
 cautions: [back]
 mistakes:
   - {id: back-rounds, form: back}

@@ -2,8 +2,8 @@ id: mv-0785
 slug: standing-quad-stretch
 name: {en: Standing Quad Stretch, fr: Étirement de l'avant de la cuisse debout}
 aliases:
-  en: [Standing Quadriceps Stretch]
-  fr: [Étirement du quadriceps debout]
+  en: [Quad Stretch, Standing Quadriceps Stretch]
+  fr: [Étirement du quadriceps, Étirement du quadriceps debout]
 pattern: stretch
 position: standing
 level: beginner
@@ -19,7 +19,7 @@ measure: time
 steps:
   en:
     - Stand on one leg. Rest a hand on a wall or a chair if you need to.
-    - Take the other ankle behind you.
+    - Take hold of your other ankle behind you.
     - Bring your heel towards your buttock with your knees side by side.
     - Stand tall without arching your back. Change sides.
   fr:

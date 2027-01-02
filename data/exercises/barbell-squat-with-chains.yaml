@@ -27,11 +27,11 @@ steps:
     - Push the floor away and stand up tall.
   fr:
     - "Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules. Les chaînes quittent le sol en montant : la charge augmente vers le haut."
-    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, poitrine haute.
     - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
     - Poussez dans le sol et redressez-vous complètement.
 breathing: lower
-cautions: [squat]
+cautions: [heavy, squat]
 mistakes:
   - {id: knees-cave-in, form: knees}
   - {id: chest-falls-forward, form: lean}

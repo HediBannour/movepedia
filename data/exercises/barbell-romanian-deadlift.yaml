@@ -2,8 +2,8 @@ id: mv-0099
 slug: barbell-romanian-deadlift
 name: {en: Barbell Romanian Deadlift, fr: Soulevé de terre roumain à la barre}
 aliases:
-  en: [Romanian Deadlift, RDL, Barbell RDL, BB Romanian Deadlift]
-  fr: [Soulevé de terre roumain, RDL, Romanian deadlift]
+  en: [RDL, Romanian Deadlift, Barbell RDL, BB Romanian Deadlift]
+  fr: [RDL, Soulevé de terre roumain, Romanian deadlift]
 pattern: hinge
 position: standing
 level: intermediate
@@ -31,7 +31,7 @@ steps:
     - Reculez les hanches et laissez la charge glisser le long des jambes, dos plat.
     - Arrêtez-vous quand l'arrière des cuisses s'étire.
     - Poussez les hanches vers l'avant pour vous redresser.
-breathing: brace
+breathing: lower
 cautions: [back]
 mistakes:
   - {id: back-rounds, form: back}

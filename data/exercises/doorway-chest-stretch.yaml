@@ -2,8 +2,8 @@ id: mv-1163
 slug: doorway-chest-stretch
 name: {en: Doorway Chest Stretch, fr: Étirement des pectoraux dans une porte}
 aliases:
-  en: [Door Frame Pec Stretch]
-  fr: [Ouverture de poitrine dans un encadrement]
+  en: [Doorway Pec Stretch, Door Frame Pec Stretch]
+  fr: [Étirement des pectoraux, Ouverture de poitrine dans un encadrement]
 pattern: stretch
 position: standing
 level: beginner

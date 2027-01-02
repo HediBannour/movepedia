@@ -27,11 +27,11 @@ steps:
     - Push the floor away as fast as you can without letting the bar leave your back.
   fr:
     - Debout, pieds à peu près à largeur d'épaules, pointes légèrement ouvertes. Posez la barre sur le haut du dos, mains juste à l'extérieur des épaules. Choisissez une charge que vous pouvez déplacer vite.
-    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, buste droit.
+    - Fléchissez hanches et genoux ensemble et descendez entre vos talons, poitrine haute.
     - Descendez aussi bas que possible en gardant le dos plat et les talons posés.
     - Poussez dans le sol le plus vite possible, sans que la barre quitte le dos.
 breathing: sharp
-cautions: [squat]
+cautions: [heavy, squat]
 mistakes:
   - {id: knees-cave-in, form: knees}
   - {id: chest-falls-forward, form: lean}

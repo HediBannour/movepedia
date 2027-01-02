@@ -1305,8 +1305,14 @@ msgctxt "roadmap/ideas/sign-language/text"
 msgid "This needs signers and reviewers in each country."
 msgstr "Esto necesita personas que signen y que revisen en cada país."
 
-#. French: Movepedia ouvre.
+#. French: Une IA a vérifié les cinquante exercices les plus recherchés, les a comparés à leurs images et a corrigé ce qui était faux. Leurs fiches le disent, et les moteurs de recherche peuvent maintenant les afficher. Aucune personne ne les a encore relues.
 #, fuzzy
 msgctxt "roadmap/changes/0/text"
+msgid "An AI has checked the fifty exercises that most people look for, compared them with their pictures and corrected what was wrong. Their pages say so, and search engines may now show them. No person has reviewed them yet."
+msgstr "Una IA ha comprobado los cincuenta ejercicios más buscados, los ha comparado con sus imágenes y ha corregido lo que estaba mal. Sus páginas lo dicen, y los buscadores ya pueden mostrarlas. Ninguna persona las ha revisado todavía."
+
+#. French: Movepedia ouvre.
+#, fuzzy
+msgctxt "roadmap/changes/1/text"
 msgid "Movepedia opens."
 msgstr "Movepedia abre."

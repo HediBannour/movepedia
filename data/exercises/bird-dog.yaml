@@ -2,7 +2,7 @@ id: mv-0494
 slug: bird-dog
 name: {en: Bird Dog, fr: Bras et jambe opposés à quatre pattes}
 aliases:
-  en: [Bird Dogs, Quadruped Bird Dog, Bird Dog Reach and Tuck]
+  en: [Bird Dogs, Quadruped Bird Dog]
   fr: [Bird dog, Chien d'arrêt]
 pattern: trunk_stability
 position: quadruped
@@ -11,9 +11,10 @@ goals: [posture, balance, warmup]
 practices: []
 equipment: [mat]
 muscles:
-  - {id: core, role: primary}
   - {id: glutes, role: primary}
-  - {id: lower_back, role: secondary}
+  - {id: lower_back, role: primary}
+  - {id: core, role: secondary}
+  - {id: hamstrings, role: secondary}
   - {id: front_delts, role: secondary}
 common: true
 one_sided: true
@@ -54,7 +55,17 @@ sources:
     for: [motion, metadata]
   - id: movekit
     for: [name, metadata]
-evidence: []
+evidence:
+  - doi: 10.2519/jospt.2007.2471
+    authors: Ekstrom et al.
+    title: Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises
+    year: 2007
+    read: abstract
+    claim:
+      en: In 30 healthy adults, this movement worked the glutes enough that it may help to strengthen them.
+      fr: Chez 30 adultes en bonne santé, ce mouvement a assez fait travailler les fessiers pour pouvoir aider à les renforcer.
+    passage: the quadruped arm/lower extremity lift exercise may help strengthen the gluteus maximus muscle
+    level: observational
 flags: []
 audience: []
 reviews: []
