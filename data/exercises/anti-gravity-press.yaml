@@ -33,7 +33,7 @@ breathing: lift
 cautions: [shoulder]
 mistakes:
   - {id: lower-back-arches, form: arch}
-  - {id: arm-stops-short, form: half}
+  - {id: arms-stop-short, form: half}
   - {id: rushing-the-reps, form: tempo}
 easier: []
 harder: []

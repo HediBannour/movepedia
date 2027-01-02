@@ -15,7 +15,7 @@ muscles:
   - {id: hip_flexors, role: secondary}
 common: false
 one_sided: false
-measure: reps
+measure: time
 steps:
   en:
     - Lie on your stomach with your hands beside your shoulders.

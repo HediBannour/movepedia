@@ -2,6 +2,22 @@ import type { Ctx } from './env'
 
 /** What programs ask for, never a reader: a short answer is enough. */
 const FILES = /^\/(_astro|m|data|player|offline)\//
+/** A film or a picture. Its folder is named after all that the folder holds: one new picture gives all of them another address. */
+const MEDIA = /^(\/m\/[0-9a-f]{10})\/(.+)$/
+
+/**
+ * The same film or picture in this version, for an address of another one: that of a page that was open before the change, of a picture shared
+ * elsewhere, or of a place that has the next version already. Both folders together would be more files than the free plan takes.
+ */
+async function here(c: Ctx, pathname: string) {
+  const [, folder, file] = MEDIA.exec(pathname) ?? []
+  if (!file) return null
+  const index = await c.env.ASSETS.fetch(new URL('/data/v1/media.json', c.env.ORIGIN))
+  const { base } = index.ok ? await index.json<{ base: string }>() : { base: folder }
+  if (base === folder) return null
+  const found = await c.env.ASSETS.fetch(new URL(`${base}/${file}`, c.env.ORIGIN))
+  return found.ok ? new Response(found.body, { headers: { ...Object.fromEntries(found.headers), 'cache-control': 'public, max-age=300' } }) : null
+}
 
 /**
  * Everything that is not a file of this version comes here.
@@ -12,6 +28,8 @@ const FILES = /^\/(_astro|m|data|player|offline)\//
  */
 export async function lost(c: Ctx) {
   const { pathname } = new URL(c.req.url)
+  const file = await here(c, pathname)
+  if (file) return file
   if (FILES.test(pathname)) return c.text('There is no such file.', 404, { 'cache-control': 'no-store', 'access-control-allow-origin': '*' })
   if (!/^(GET|HEAD)$/.test(c.req.method) || /^\/(api|mcp)(\/|$)/.test(pathname)) return c.json({ error: 'unknown' }, 404)
   // The page that says so, in the language of the address.

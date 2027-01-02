@@ -32,7 +32,7 @@ steps:
     - Un saut qui touche une bande ne compte pas.
     - Un professionnel compare les deux jambes, souvent après une blessure au genou. Ne faites pas ce test seul.
 breathing: rhythm
-cautions: [comfort]
+cautions: [comfort, impact]
 mistakes:
   - {id: knee-caves-in, form: knees}
   - {id: landing-on-stiff-legs, form: stiff}

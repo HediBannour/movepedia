@@ -2,7 +2,7 @@ id: mv-0086
 slug: hamstring-curl
 name: {en: Hamstring Curl, fr: Flexion des jambes debout à la machine}
 aliases:
-  en: []
+  en: [Standing Leg Curl Machine]
   fr: [Leg curl debout]
 pattern: knee_flexion
 position: standing

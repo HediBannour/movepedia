@@ -311,9 +311,9 @@ def liz(s, o): return [LZ(s, o), {**LZ(s, o), 'h' + s: (.26, 0, .62), 'h' + o: (
 ex('Lizard Crawl', 'co ch.9 fd.8 tr.8 hf.7 ad.6 q.6', liz('R', 'L') + liz('L', 'R'), 3.4, None, dict(lean=88, fp=60, el=(1, .25, -.5), nod=-16, bend=-2), root='fix', arm='flat', rig='palm-flat', flow=True, lift=0, fast=95, camera=(1, .34, .7), gear=floor_goes((0, .72)), wrong=[M('high', 'Hips rise too high', 'hips', 'side', add(1, 1, hip=(0, .17, 0), lean=12)), SAGB, M('head', 'Head drops', 'neck', 'side', add(1, 1, nod=24))])
 def seal(p):
     q = {}
-    for s, ph in (('R', 0.), ('L', .5)): z, y = limb(p + ph, .11, .60, .05); q['h' + s] = (.20, y, .30 + z)
+    for s, ph in (('R', 0.), ('L', .5)): z, y = limb(p + ph, .11, .60, .05); q['h' + s] = (.20, y, .34 + z)
     q.update(side=-5 * cos(p - .05), twist=5 * cos(p)); return q
-cycle('Seal Crawl', 'tr co.9 fd.8 ch.6 la.5 lb.4', seal, 1.7, N=16, own=lambda S: dict(hip=(0, .172 - .42 * (1 - S), -.06)), base=dict(lean=62, bend=-26, nod=-8, el=(.6, .1, -.8), hf=-81.5, kb=3, ap=68, ha=3), root='fix', arm='flat', leg='fk', lf='w', rig='palm-flat', gear=floor_goes((0, .367)), camera=(1, .24, .6), wrong=[SHRUG, SAGB, M('legs', 'Knees bend and push', 'knees', 'side', add(1, 1, kb=40, ap=-30))])
+cycle('Seal Crawl', 'tr co.9 fd.8 ch.6 la.5 lb.4', seal, 1.7, N=16, own=lambda S: dict(hip=(0, .172 - .42 * (1 - S), -.06)), base=dict(lean=58.5, bend=-26, nod=-6, el=(.6, .1, -.8), hf=-85, kb=3, ap=68, ha=3), root='fix', arm='flat', leg='fk', lf='w', rig='palm-flat', gear=floor_goes((0, .367)), camera=(1, .24, .6), wrong=[SHRUG, SAGB, M('legs', 'Knees bend and push', 'knees', 'side', add(1, 1, kb=40, ap=-30))])
 # squat, hands down, feet over: D along x or z
 def leap(D, along, hx):
     """Key poses of a squat that moves on by hands and feet: seen from a point that goes on at a steady speed."""

@@ -9,7 +9,7 @@ position: standing
 level: beginner
 goals: [muscle]
 practices: []
-equipment: [landmine]
+equipment: [barbell, landmine]
 muscles:
   - {id: biceps, role: primary}
   - {id: forearms, role: secondary}

@@ -13,7 +13,7 @@ equipment: [cable]
 muscles:
   - {id: triceps, role: primary}
 common: false
-one_sided: true
+one_sided: false
 measure: reps
 steps:
   en:

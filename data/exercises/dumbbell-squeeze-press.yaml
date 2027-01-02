@@ -28,7 +28,7 @@ steps:
     - Serrez fort les haltères l'un contre l'autre.
     - Descendez-les vers la poitrine sans perdre le contact.
     - Remontez en serrant toujours.
-breathing: lift
+breathing: lower
 cautions: [bench]
 mistakes:
   - {id: elbows-flare-out, form: flare}

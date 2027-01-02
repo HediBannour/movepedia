@@ -9,7 +9,7 @@ position: standing
 level: intermediate
 goals: [mobility]
 practices: []
-equipment: [barbell, box]
+equipment: [barbell]
 muscles:
   - {id: lower_back, role: primary}
   - {id: hamstrings, role: primary}

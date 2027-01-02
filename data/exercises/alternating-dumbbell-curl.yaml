@@ -2,7 +2,7 @@ id: mv-1916
 slug: alternating-dumbbell-curl
 name: {en: Alternating Dumbbell Curl, fr: Flexion alternée avec haltères}
 aliases:
-  en: [Alternating DB Curl, Alternate Dumbbell Curl, Alternating Bicep Curl]
+  en: [Alternating Bicep Curl, Alternating DB Curl, Alternate Dumbbell Curl]
   fr: [Curl alterné]
 pattern: elbow_flexion
 position: standing

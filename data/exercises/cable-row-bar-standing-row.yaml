@@ -2,7 +2,7 @@ id: mv-0429
 slug: cable-row-bar-standing-row
 name: {en: Cable Row Bar Standing Row, fr: Tirage debout à la poulie}
 aliases:
-  en: [Standing Cable Row, Standing Neutral-Grip Cable Row, Standing Dual-Handle Cable Row, Two-Handle Standing Cable Row]
+  en: [Standing Cable Row, Standing Straight-Bar Cable Row]
   fr: []
 pattern: horizontal_pull
 position: standing

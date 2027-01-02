@@ -28,7 +28,7 @@ steps:
     - Formez une ligne droite de la tête aux talons.
     - Serrez le ventre et les fessiers. Montez les hanches, jambes tendues, et revenez lentement.
     - Le bassin ne s'affaisse jamais.
-breathing: hold
+breathing: lift
 cautions: [strap, wrist]
 mistakes:
   - {id: hips-sag, form: sag}

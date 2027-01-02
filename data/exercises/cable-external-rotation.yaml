@@ -15,19 +15,19 @@ muscles:
   - {id: rear_delts, role: secondary}
   - {id: upper_back, role: secondary}
 common: false
-one_sided: false
+one_sided: true
 measure: reps
 steps:
   en:
     - Stand tall with your elbow bent at a right angle, close to your side. Set the pulley at elbow height, on the other side of your body.
     - Keep the elbow in place.
     - Turn your forearm slowly outwards.
-    - Return slowly.
+    - Return slowly. Change arms after your set.
   fr:
     - Debout, coude plié à angle droit, près du corps. Réglez la poulie à hauteur de coude, du côté opposé.
     - Gardez le coude en place.
     - Tournez lentement l'avant-bras vers l'extérieur.
-    - Revenez lentement.
+    - Revenez lentement. Changez de bras après la série.
 breathing: lift
 cautions: [shoulder]
 mistakes:

@@ -30,7 +30,7 @@ steps:
     - Décrochez-la et placez les pieds à peu près à la largeur des hanches.
     - Descendez, poitrine haute, sans tirer sur les poignées.
     - Poussez dans le sol et redressez-vous complètement.
-breathing: brace
+breathing: lower
 cautions: [heavy, squat]
 mistakes:
   - {id: knees-cave-in, form: knees}

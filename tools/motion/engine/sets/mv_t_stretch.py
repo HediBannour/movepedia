@@ -3,7 +3,7 @@ from lib import *
 from flow import ONTO_SIDE, spread
 from extra import *
 from gear import PAD, WOOD
-from mistakes import M, TEMPO, add, each, half, num, slouch
+from mistakes import M, TEMPO, add, each, half, num, put, slouch
 from sets.m_core import matf
 from sets.i_raise import SEATB, bench_seat
 from sets.q_mobility import CROOK, HK, HKM, PRO, PRW, QB, QW, ROLL, SLOW
@@ -18,7 +18,7 @@ def barre(z, y=1.02): return lambda g: (g.tube([-.62, y, z], [.62, y, z], .02, W
 pose('Behind-Back Shoulder Stretch', 'rd tr.9 fd.6 la.4', dict(ebL=104, ebR=112), dict(ebL=133, ebR=80), {**STS, 'uL': (.15, 1, .05), 'elL': (.1, 1, .5), 'uR': (.22, -1, -.30), 'elR': (1, -.10, .45), 'twL': 60, 'twR': 40}, root='bal', rig='grip', gear=towel, camera=(.75, .2, -.9), wrong=[SHRUG, NECK(24, 'Head pokes forward'), ARCH(-18)])
 def door(g): z = np.mean([g.at('elbow' + k, g.n // 2)[2] for k in 'LR']) + .065; x = abs(g.at('elbowL', g.n // 2)[0]); [g.beam([s * x, 0, z], [s * x, 2.12, z], .08) for s in (-1, 1)]; g.beam([-x - .04, 2.10, z], [x + .04, 2.10, z], .08)
 pose('Doorway Chest Stretch', 'ch fd.8 bi.5', dict(hip=(0, .925, -.03), u=(1, 0, .06)), dict(hip=(0, .915, .10), lean=3, u=(1, 0, -.42)), {'fw': .06, 'fo': 4, 'fzR': .24, 'fzL': -.20, 'fpL': 8, 'el': (0, -1, 0), 'eb': 90, 'tw': 176}, camera=(-.7, .2, -1), gear=door, wrong=[ARCH(-22), SHRUG, M('drop', 'Elbows hang too low', 'elbows', 'back', add(1, .6, u=(0, -.45, 0)))])
-pose('Overhead Triceps Stretch', 'tr la.7', dict(uL=(.40, 1, .16), hR=(-.42, .30, .06)), dict(uL=(-.02, 1, -.08), side=-4, hR=(-.30, .32, -.02)), {**STS, 'elL': (.1, 1, .5), 'ebL': 136, 'twL': 60, 'thR': (-.3, 0, -1), 'elR': (1, .5, .2)}, root='bal', arm='fk', armR='ik', soft=True, camera=(.5, .2, 1), wrong=[NECK(26, 'Head is pushed forward'), ARCH(-18)])
+pose('Overhead Triceps Stretch', 'tr la.7', dict(uL=(.40, 1, .16), hR=(-.42, .30, .06)), dict(uL=(-.02, 1, -.08), side=-4, hR=(-.30, .32, -.02)), {**STS, 'elL': (.1, 1, .5), 'ebL': 136, 'twL': 60, 'thR': (-.3, 0, -1), 'elR': (1, .5, .2)}, root='bal', arm='fk', armR='ik', soft=True, camera=(.5, .2, 1), wrong=[NECK(26, 'Head is pushed forward'), M('arch', 'Lower back arches', 'back', 'side', add(1, .3, bend=-20, lean=6), put(1, 0, elR=(1, 1.6, .1)))])
 pose('Prayer Wrist Stretch', 'fa', dict(h=(-.158, -.09, .185), el=(1, -.8, -.1)), dict(h=(-.158, -.205, .178), el=(1, -.3, -.2)), STS, root='bal', stiff=True, camera=(.35, .16, 1), wrong=[SHRUG, half('Hands stay too high', 'wrists', .4, 'home')], **PALMS)
 vary('Standing Wall Shoulder Opening Stretch', 'Wall Biceps Stretch', 'bi fd.8 ch.7 fa.4', base=dict(hwL=(.36, 1.37, -.57)), top=dict(turn=10, twist=6), low=dict(turn=19, twist=12))
 pose('Clasped-Hands Chest Stretch', 'ch fd.9 bi.4', dict(h=(-.170, -.59, -.22), th=(0, -.40, .9)), dict(h=(-.170, -.50, -.44), th=(0, -.80, .6), bend=-8, nod=-4), {**STS, 'el': (1, 0, -.3)}, root='bal', arm='ik', round=.012, camera=(.8, .2, -.75), wrong=[M('lean', 'Bending forward as well', 'torso', 'side', add(1, 0, lean=22)), SHRUG, NECK(24, 'Head pokes forward')])

@@ -2,7 +2,7 @@ id: mv-0251
 slug: machine-chest-press
 name: {en: Machine Chest Press, fr: Développé assis à la machine}
 aliases:
-  en: [Chest Press Machine, Selectorized Chest Press, Flat Machine Press]
+  en: [Chest Press Machine, Flat Machine Press]
   fr: [Presse pectorale, Chest press]
 pattern: horizontal_push
 position: seated

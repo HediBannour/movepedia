@@ -28,7 +28,7 @@ steps:
     - Penchez-vous lentement sur le côté de la charge.
     - Remontez jusqu'à la verticale.
     - Ne vous penchez pas en avant. Changez de côté.
-breathing: lift
+breathing: lower
 cautions: [spine]
 mistakes:
   - {id: bending-forward-as-well, form: lean}

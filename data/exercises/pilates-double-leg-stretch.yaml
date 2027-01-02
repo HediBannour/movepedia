@@ -28,7 +28,7 @@ steps:
     - Inspirez et tendez les bras derrière et les jambes devant.
     - Soufflez, ramenez les bras en cercle et les genoux vers vous.
     - Gardez le bas du dos au sol ; montez les jambes s'il se décolle.
-breathing: lift
+breathing: lower
 cautions: [lowback]
 mistakes:
   - {id: lower-back-lifts-off-the-floor, form: arch}

@@ -2,7 +2,7 @@ id: mv-1043
 slug: atlas-stone-load
 name: {en: Atlas Stone Load, fr: Chargement de pierre}
 aliases:
-  en: [Atlas Stone Lift, Stone to Shoulder]
+  en: [Atlas Stone Lift]
   fr: [Lever de pierre d'Atlas]
 pattern: hinge
 position: standing
@@ -30,7 +30,7 @@ steps:
     - Stand up by driving your hips forward and place it on the platform.
   fr:
     - Placez-vous au-dessus de la pierre, pieds de part et d'autre, et entourez-la des bras.
-    - Tirez-la sur vos cuisses et asseyez-vous dessous.
+    - Amenez-la sur vos cuisses et asseyez-vous vers l'arrière en la gardant dessus.
     - Serrez-la haut contre la poitrine.
     - Redressez-vous en avançant les hanches et posez-la sur la plateforme.
 breathing: brace

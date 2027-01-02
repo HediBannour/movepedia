@@ -26,7 +26,7 @@ steps:
     - Gardez le haut du bras immobile.
     - Descendez lentement la charge derrière la tête.
     - Tendez de nouveau le bras sans creuser le dos. Changez de bras après la série.
-breathing: lift
+breathing: lower
 cautions: [elbow, overhead]
 mistakes:
   - {id: elbow-opens-to-the-side, form: wide}

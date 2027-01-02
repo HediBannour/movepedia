@@ -14,7 +14,7 @@ muscles:
   - {id: triceps, role: primary}
   - {id: rear_delts, role: secondary}
 common: true
-one_sided: true
+one_sided: false
 measure: reps
 steps:
   en:

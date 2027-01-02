@@ -2,7 +2,7 @@ id: mv-0006
 slug: barbell-box-squats
 name: {en: Barbell Box Squat, fr: Squat sur caisse à la barre}
 aliases:
-  en: [Barbell Box Squat, Box Squat, Back Squat to Box, BB Box Squat]
+  en: [Box Squat, Back Squat to Box, BB Box Squat]
   fr: [Box squat]
 pattern: squat
 position: standing

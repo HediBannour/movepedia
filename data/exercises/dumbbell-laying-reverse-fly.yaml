@@ -1,8 +1,8 @@
 id: mv-0305
 slug: dumbbell-laying-reverse-fly
-name: {en: Dumbbell Laying Reverse Fly, fr: "Oiseau, poitrine sur banc incliné"}
+name: {en: Dumbbell Lying Reverse Fly, fr: "Oiseau, poitrine sur banc incliné"}
 aliases:
-  en: [Chest-Supported DB Rear-Delt Row, Incline Dumbbell Rear-Delt Row, Prone Dumbbell Rear-Delt Row]
+  en: [Chest-Supported Reverse Fly, Incline Dumbbell Reverse Fly, Prone Dumbbell Rear Delt Fly]
   fr: [Écarté inversé]
 pattern: rear_delt
 position: prone

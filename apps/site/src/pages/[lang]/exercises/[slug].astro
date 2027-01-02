@@ -1,7 +1,7 @@
 ---
 import type { Language } from '@movepedia/data'
 import { entry } from '@movepedia/data'
-import { knownAs, works } from '@movepedia/data/catalogue'
+import { knownAs, titled, works } from '@movepedia/data/catalogue'
 import { bodiesOf } from '@movepedia/data/files'
 import { LANGUAGES, reviewIn } from '@movepedia/data/schema'
 import { Plate } from '@/components/Plate'
@@ -50,7 +50,7 @@ const review = reviewIn(e.reviews, language)
 /** What an AI has checked stays "not reviewed", and says both. Search engines may show it, under the name that most people look for. */
 const check = !review && LANGUAGES.includes(language) ? checked.get(e.slug) : undefined
 const open = !!review || !!check
-const other = open && knownAs(name, e.aliases[language] ?? [])
+const other = open ? knownAs(name, e.aliases[language] ?? []) : undefined
 const lead = primary.map((m) => muscles.get(m)!.name[language].toLowerCase()).join(', ')
 const description = `${name}${colon(language)}${steps[0]} ${lead && `${main}${colon(language)}${lead}.`}`.trim().slice(0, 300)
 const data = {
@@ -67,7 +67,7 @@ const data = {
 }
 ---
 
-<Page language={language} title={other ? `${name} (${typeset(other, language)})` : name} description={description} path={`/exercises/${e.slug}/`} index={open} image={strip && `${base}${media.base}/pictures/share/${e.slug}.jpg`} data={data} section="exercises" only={spoken(e)}>
+<Page language={language} title={titled(name, other && typeset(other, language))} description={description} path={`/exercises/${e.slug}/`} index={open} image={strip && `${base}${media.base}/pictures/share/${e.slug}.jpg`} data={data} section="exercises" only={spoken(e)}>
   <article class="wrap page">
     <header class="head">
       <p><a href={at('/exercises/')}>{t.list.title}</a></p>

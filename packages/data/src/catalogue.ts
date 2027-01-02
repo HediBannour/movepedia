@@ -35,14 +35,24 @@ function once(names: string[], taken: string) {
   return names.filter((n) => !seen.has(plain(n)) && !!seen.add(plain(n)))
 }
 
+/** Small words, which say nothing by themselves. */
+const SMALL = new Set('a an the of on in at to for and with un une le la les de des du au aux en et sur avec vers'.split(' '))
+/** One thing that is written in two ways. */
+const SAME: Record<string, string> = { db: 'dumbbell', bb: 'barbell', kb: 'kettlebell', one: 'single' }
+/** "Jump" and "jumping" are one word here, and so are "band" and "banded". */
+const root = (w: string) => (SAME[w] ?? w).replace(/s$/, '').replace(/^(\w{2,}?)(\w)\2?(?:ing|ed)$/, '$1$2').replace(/(\w)\1$/, '$1')
+
 /** The other name that most people say, unless the name already says it: "Enroulement du buste" is a crunch, "Développé couché à la barre" needs no help. */
 export function knownAs(name: string, aliases: readonly string[]): string | undefined {
-  const words = (n: string) => n.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean).map((w) => w.replace(/s$/, ''))
+  const words = (n: string) => n.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replace(/\b[dl]['’]|['’]s\b/g, ' ').split(/[^a-z0-9]+/).filter((w) => w && !SMALL.has(w)).map(root)
   const [first] = aliases
   if (!first) return undefined
   const has = words(name), more = words(first)
   return more.every((w) => has.includes(w)) || has.join('').includes(more.join('')) || more.join('').includes(has.join('')) ? undefined : first
 }
+
+/** A name with the other one next to it, in the brackets that it has already if there are any. */
+export const titled = (name: string, other: string | undefined) => (!other ? name : name.endsWith(')') ? `${name.slice(0, -1)}, ${other})` : `${name} (${other})`)
 
 /** English and French have every exercise; another language has those whose words are all translated. */
 export const speaks = (e: Exercise, language: Language) => language in e.name

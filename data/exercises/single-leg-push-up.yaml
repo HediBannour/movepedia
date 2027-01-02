@@ -17,7 +17,7 @@ muscles:
   - {id: core, role: secondary}
   - {id: glutes, role: secondary}
 common: false
-one_sided: false
+one_sided: true
 measure: reps
 steps:
   en:

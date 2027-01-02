@@ -30,7 +30,7 @@ steps:
     - Arrêtez-vous avant que le dos ne s'arrondisse.
     - Poussez les hanches vers l'avant pour vous redresser.
 breathing: lower
-cautions: [back]
+cautions: [heavy, back]
 mistakes:
   - {id: back-rounds, form: back}
   - {id: squatting-instead-of-hinging, form: squat}

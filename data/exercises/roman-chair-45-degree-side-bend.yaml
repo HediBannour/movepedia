@@ -28,7 +28,7 @@ steps:
     - Descendez le buste sur le côté, sans forcer.
     - Remontez jusqu'à ce que le corps soit droit.
     - Ne tournez pas la poitrine. Changez de côté.
-breathing: lift
+breathing: lower
 cautions: [spine]
 mistakes:
   - {id: trunk-twists, form: twist}

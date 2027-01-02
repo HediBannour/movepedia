@@ -11,10 +11,10 @@ goals: [conditioning, endurance]
 practices: []
 equipment: [machine]
 muscles:
-  - {id: side_delts, role: primary}
-  - {id: front_delts, role: secondary}
-  - {id: biceps, role: secondary}
-  - {id: triceps, role: secondary}
+  - {id: front_delts, role: primary}
+  - {id: biceps, role: primary}
+  - {id: triceps, role: primary}
+  - {id: side_delts, role: secondary}
   - {id: upper_back, role: secondary}
   - {id: lats, role: secondary}
   - {id: core, role: secondary}

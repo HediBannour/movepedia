@@ -30,7 +30,7 @@ steps:
     - Descendez jusqu'à ce que le genou arrière approche du sol, bassin de face.
     - Poussez sur le pied avant et revenez. Changez de côté.
 breathing: lower
-cautions: [balance]
+cautions: [heavy, balance]
 mistakes:
   - {id: knees-cave-in, form: knees}
   - {id: torso-tips-over-the-front-leg, form: lean}

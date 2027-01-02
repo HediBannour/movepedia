@@ -32,7 +32,7 @@ steps:
     - En montant, levez l'autre genou à hauteur de hanche et stabilisez-vous.
     - Redescendez lentement, en contrôlant. Changez de jambe après la série.
 breathing: lift
-cautions: [balance]
+cautions: [heavy, balance]
 mistakes:
   - {id: knees-cave-in, form: knees}
   - {id: leaning-over-to-push-off, form: lean}

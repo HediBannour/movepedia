@@ -29,7 +29,7 @@ steps:
     - Asseyez-vous en arrière, buste droit et tibias presque verticaux, l'élastique retenant les genoux.
     - Poussez avec tout le pied pour remonter.
 breathing: lower
-cautions: [knee, anchor]
+cautions: [knee, band, anchor]
 mistakes:
   - {id: chest-falls-forward, form: lean}
   - {id: knees-cave-in, form: knees}

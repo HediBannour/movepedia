@@ -28,7 +28,7 @@ steps:
     - Balancez l'autre jambe d'avant en arrière, sans raideur.
     - Commencez petit et augmentez peu à peu.
     - Gardez le buste droit. Changez de jambe.
-breathing: calm
+breathing: rhythm
 cautions: [balance]
 mistakes:
   - {id: upper-back-slouches, form: slouch}

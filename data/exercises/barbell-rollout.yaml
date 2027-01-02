@@ -29,7 +29,7 @@ steps:
     - Serrez le ventre et les fessiers.
     - Roulez la barre vers l'avant en laissant suivre les hanches, dos droit.
     - Ramenez la barre sous les épaules.
-breathing: lift
+breathing: lower
 cautions: [lowback]
 mistakes:
   - {id: lower-back-arches, form: arch}

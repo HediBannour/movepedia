@@ -32,7 +32,7 @@ steps:
     - Gardez le poids sur le pied avant et le buste droit.
     - Poussez dans le talon avant et ramenez le pied arrière. Changez de jambe à chaque répétition.
 breathing: lower
-cautions: [balance]
+cautions: [heavy, balance]
 mistakes:
   - {id: knees-cave-in, form: knees}
   - {id: torso-tips-over-the-front-leg, form: lean}

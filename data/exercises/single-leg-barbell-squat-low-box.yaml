@@ -30,7 +30,7 @@ steps:
     - Poussez avec tout le pied pour remonter, sans vous laisser tomber sur la caisse.
     - Changez de jambe après la série.
 breathing: lower
-cautions: [balance]
+cautions: [heavy, balance]
 mistakes:
   - {id: knee-caves-in, form: knees}
   - {id: back-rounds, form: back}

@@ -28,7 +28,7 @@ steps:
     - Décrochez la barre et descendez-la jusqu'aux planchettes.
     - Marquez une pause sans relâcher la barre.
     - Repoussez-la jusqu'à tendre les bras.
-breathing: brace
+breathing: lower
 cautions: [bench]
 mistakes:
   - {id: elbows-flare-out, form: flare}

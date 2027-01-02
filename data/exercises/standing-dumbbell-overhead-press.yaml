@@ -2,7 +2,7 @@ id: mv-0270
 slug: standing-dumbbell-overhead-press
 name: {en: Standing Dumbbell Overhead Press, fr: Développé debout avec haltères}
 aliases:
-  en: [Standing Bilateral Dumbbell Overhead Press, DB Military Press, Standing Dumbbell Shoulder Press, Two-Arm Standing Dumbbell Press]
+  en: [Standing Dumbbell Shoulder Press, Standing Bilateral Dumbbell Overhead Press, DB Military Press, Two-Arm Standing Dumbbell Press]
   fr: [Développé épaules]
 pattern: vertical_push
 position: standing

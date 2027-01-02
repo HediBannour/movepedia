@@ -11,11 +11,11 @@ goals: [strength, muscle]
 practices: []
 equipment: [barbell]
 muscles:
-  - {id: front_delts, role: primary}
+  - {id: rotator_cuff, role: primary}
   - {id: side_delts, role: primary}
+  - {id: front_delts, role: primary}
   - {id: rear_delts, role: secondary}
   - {id: triceps, role: secondary}
-  - {id: rotator_cuff, role: secondary}
   - {id: traps, role: secondary}
 common: false
 one_sided: false

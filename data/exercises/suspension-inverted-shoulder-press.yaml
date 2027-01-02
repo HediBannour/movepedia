@@ -30,7 +30,7 @@ steps:
     - Gardez le dos long et les jambes tendues, le corps en V renversé.
     - Serrez le ventre et les fessiers. Pliez les coudes et descendez la tête vers le sol, puis repoussez.
     - Gardez les hanches hautes du début à la fin.
-breathing: hold
+breathing: lower
 cautions: [strap, wrist]
 mistakes:
   - {id: hips-stay-too-low, form: sag}

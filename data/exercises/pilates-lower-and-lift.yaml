@@ -27,7 +27,7 @@ steps:
     - Descendez lentement les deux jambes, bas du dos au sol.
     - Arrêtez-vous avant que le dos ne se creuse.
     - Remontez les jambes en soufflant.
-breathing: lift
+breathing: lower
 cautions: [lowback]
 mistakes:
   - {id: lower-back-lifts-off-the-floor, form: arch}

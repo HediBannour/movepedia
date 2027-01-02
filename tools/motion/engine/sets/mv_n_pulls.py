@@ -70,14 +70,14 @@ def hang_low(a1, y0, C0, contact=.18, thick=.187, arm=.565):
     C = C0 - contact; a = np.radians(a1); z = C * np.cos(a) - thick * np.sin(a); h = y0 + C * np.sin(a) + thick * np.cos(a); b = a
     for _ in range(80): dy = np.sqrt(max(.01, arm ** 2 - (C0 * np.cos(b) - z) ** 2)); b = b + .5 * (np.arcsin(np.clip((h - dy - y0) / C0, -.99, .99)) - b)
     return h, z, np.degrees(b)
-def under(name, m, a1, y0=.075, knees=False, gw=.18, th=OV, el=(.6, -.1, -1), box=None, rackf=None, wrong=None, **base):
-    C0 = (.425 + TR) if knees else LEGS + TR; h, z, a0 = hang_low(a1, y0, C0, arm=.552 if knees else .545 if gw > .2 else .565)
+def under(name, m, a1, y0=.075, knees=False, gw=.18, th=OV, el=(.6, -.1, -1), box=None, rackf=None, wrong=None, reach=None, **base):
+    C0 = (.425 + TR) if knees else LEGS + TR; h, z, a0 = hang_low(a1, y0, C0, arm=reach or (.552 if knees else .545 if gw > .2 else .565))
     def g_(g):
         y = g.bars[0][1]; g.tube([-.72, y, 0], [.72, y, 0], .0155); [(g.beam([s * .70, 0, 0], [s * .70, y + .5, 0], .06), g.box([s * .70, .025, 0], [.07, .05, .9])) for s in (-1, 1)]; g.beam([-.70, y + .46, 0], [.70, y + .46, 0], .05)
         if box: q = g.sole('L', 0); f = (q + g.sole('R', 0)) / 2; low = min(g.skin(('footL', 'footR'))[:, 1]); g.box([0, low / 2, f[2] - .06], [.60, low, .36], WOOD, .015)
     k = lambda a, n: dict(lean=-90 + a, nod=n, **(dict(kb=90 - a) if knees else {})); ex(name, m, [k(a0, 4), k(a1, 10)], 3.2, REP, {'bar': (h, 0), 'gw': gw, 'th': th, 'el': el, 'pin': (0, y0, z), 'hf': 0, 'ha': 2.5, 'bend': -2, **(dict(ap=0) if knees else dict(kb=3, ap=-8)), **base}, arm='bar', barf='w', af='c', root='pin', at='knees' if knees else 'feet', leg='fk', rig='grip', gear=rackf or g_, camera=(1, .22, .5), wrong=wrong or faults('Inverted Row'))
 IR = 'ub la.8 rd.7 bi.6 co.4'
-under('Underhand Inverted Row', 'la ub.9 bi.8 rd.5 co.4', 31, gw=.145, th=UN, el=(.12, -.2, -1)); under('Wide-Grip Inverted Row', 'ub rd.9 la.6 bi.5 co.4 tp.5', 31, gw=.235, el=(1, -.05, -.8))
+under('Underhand Inverted Row', 'la ub.9 bi.8 rd.5 co.4', 31, gw=.145, th=UN, el=(.12, -.2, -1), reach=.595); under('Wide-Grip Inverted Row', 'ub rd.9 la.6 bi.5 co.4 tp.5', 31, gw=.235, el=(1, -.05, -.8))
 under('Feet-Elevated Inverted Row', IR + ' g.3', 9, y0=.47, box=True); under('Bent-Knee Inverted Row', IR + ' g.4', 24, y0=.535, knees=True)
 def table(g):
     """A sturdy table: the hands hold its edge, the body is under it."""

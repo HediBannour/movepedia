@@ -2,7 +2,7 @@ id: mv-0648
 slug: hill-climb-repeats
 name: {en: Hill Climb Repeats, fr: Répétitions en côte}
 aliases:
-  en: [Cycling Hill Repeats, Cycling Hill Climbs, Bike Hill Repeats]
+  en: [Hill Repeats, Uphill Running Repeats]
   fr: [Côtes]
 pattern: locomotion
 position: standing

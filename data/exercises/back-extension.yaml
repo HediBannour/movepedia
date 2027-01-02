@@ -2,7 +2,7 @@ id: mv-0152
 slug: back-extension
 name: {en: Back Extension, fr: Extension du dos à l'horizontale}
 aliases:
-  en: [Hyperextension, Bodyweight Back Extension, 45-Degree Back Extension, 45-Degree Hyperextension]
+  en: [Hyperextension, Bodyweight Back Extension]
   fr: [Hyperextension, Extension lombaire]
 pattern: hinge
 position: prone

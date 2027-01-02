@@ -2,7 +2,7 @@ id: mv-0508
 slug: standing-high-to-low-cable-chop
 name: {en: Standing High-to-Low Cable Chop, fr: "Rotation du bûcheron, de haut en bas"}
 aliases:
-  en: []
+  en: [High-to-Low Cable Woodchopper, High-to-Low Wood Chopper]
   fr: [Wood chop]
 pattern: rotation
 position: standing

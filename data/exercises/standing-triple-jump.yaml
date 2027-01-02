@@ -2,7 +2,7 @@ id: mv-1075
 slug: standing-triple-jump
 name: {en: Standing Triple Jump, fr: Triple saut sans élan}
 aliases:
-  en: [Hop, Step and Jump]
+  en: ["Hop, Step and Jump"]
   fr: [Triple saut départ arrêté]
 pattern: jump
 position: standing

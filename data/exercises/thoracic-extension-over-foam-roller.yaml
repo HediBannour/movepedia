@@ -11,9 +11,9 @@ goals: [mobility, posture]
 practices: []
 equipment: [roller, mat]
 muscles:
-  - {id: lower_back, role: primary}
-  - {id: upper_back, role: secondary}
+  - {id: upper_back, role: primary}
   - {id: chest, role: secondary}
+  - {id: lower_back, role: secondary}
 common: false
 one_sided: false
 measure: reps

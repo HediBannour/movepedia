@@ -29,7 +29,7 @@ steps:
     - Montez le bassin pour former une ligne droite.
     - Descendez lentement les hanches jusqu'à frôler le sol.
     - Remontez-les un peu plus haut que la ligne droite. Changez de côté après la série.
-breathing: lift
+breathing: lower
 cautions: [comfort]
 mistakes:
   - {id: hips-stop-too-low, form: sag}

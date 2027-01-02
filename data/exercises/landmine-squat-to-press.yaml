@@ -9,7 +9,7 @@ position: standing
 level: intermediate
 goals: [power, conditioning]
 practices: []
-equipment: [landmine]
+equipment: [barbell, landmine]
 muscles:
   - {id: quads, role: primary}
   - {id: glutes, role: primary}
@@ -30,7 +30,7 @@ steps:
     - Descendez en squat, talons au sol.
     - Remontez vite et poussez la barre vers le haut et l'avant.
     - Ramenez-la à la poitrine en redescendant.
-breathing: lift
+breathing: lower
 cautions: [overhead]
 mistakes:
   - {id: knees-cave-in, form: knees}

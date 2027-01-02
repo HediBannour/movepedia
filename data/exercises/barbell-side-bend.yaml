@@ -19,16 +19,16 @@ one_sided: false
 measure: reps
 steps:
   en:
-    - Stand with a light bar on your upper back, feet hip-width apart.
+    - Stand with a light bar on your upper back, feet shoulder-width apart.
     - Lean slowly to one side, without turning.
     - Come back up by tightening the opposite side.
     - Change sides, always with a light weight.
   fr:
-    - Debout, une barre légère sur le haut du dos, pieds à la largeur des hanches.
+    - Debout, une barre légère sur le haut du dos, pieds à la largeur des épaules.
     - Penchez-vous lentement d'un côté, sans tourner.
     - Remontez en contractant le côté opposé.
     - Changez de côté, toujours avec une charge légère.
-breathing: lift
+breathing: lower
 cautions: [spine]
 mistakes:
   - {id: bending-forward-as-well, form: lean}

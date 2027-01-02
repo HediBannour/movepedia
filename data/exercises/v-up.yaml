@@ -2,7 +2,7 @@ id: mv-0473
 slug: v-up
 name: {en: V-Up, fr: Fermeture en V}
 aliases:
-  en: [V-Ups, Jackknife Sit-Up, Bent-Knee V-Up]
+  en: [V-Ups, Jackknife Sit-Up]
   fr: [V-up, Portefeuille]
 pattern: trunk_flexion
 position: supine

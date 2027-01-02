@@ -29,7 +29,7 @@ steps:
 breathing: lower
 cautions: [elbow]
 mistakes:
-  - {id: upper-arms-move, form: drift}
+  - {id: upper-arm-moves, form: drift}
   - {id: arm-does-not-straighten, form: half}
   - {id: rushing-the-reps, form: tempo}
 easier: []

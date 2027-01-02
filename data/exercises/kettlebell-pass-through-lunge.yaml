@@ -18,7 +18,7 @@ muscles:
   - {id: adductors, role: secondary}
   - {id: forearms, role: secondary}
 common: false
-one_sided: false
+one_sided: true
 measure: reps
 steps:
   en:
@@ -29,7 +29,7 @@ steps:
   fr:
     - Debout, un kettlebell dans une main.
     - Reculez en fente avec la jambe de ce côté.
-    - Passez-le sous la cuisse avant, dans l'autre main.
+    - Passez le kettlebell sous la cuisse avant, dans l'autre main.
     - Relevez-vous et faites de même de l'autre côté.
 breathing: rhythm
 cautions: [knee, balance]

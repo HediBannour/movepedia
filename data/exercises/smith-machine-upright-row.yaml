@@ -30,7 +30,7 @@ steps:
     - Arrêtez-vous quand les coudes sont à hauteur d'épaules.
     - Redescendez lentement.
 breathing: lift
-cautions: [shoulder]
+cautions: [machine, shoulder]
 mistakes:
   - {id: elbows-go-too-high, form: high}
   - {id: body-swings-to-help, form: swing}

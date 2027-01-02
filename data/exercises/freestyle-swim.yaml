@@ -2,8 +2,8 @@ id: mv-0674
 slug: freestyle-swim
 name: {en: Freestyle Swim, fr: Crawl}
 aliases:
-  en: [Swimming, Lap Swimming, Freestyle, Front Crawl, Crawl Stroke]
-  fr: [Nage, Natation, Nage libre, Front crawl]
+  en: [Front Crawl, Swimming, Lap Swimming, Freestyle, Crawl Stroke]
+  fr: [Nage libre, Nage, Natation, Front crawl]
 pattern: swim
 position: prone
 level: intermediate

@@ -9,7 +9,7 @@ position: standing
 level: intermediate
 goals: [strength, balance]
 practices: []
-equipment: [landmine]
+equipment: [barbell, landmine]
 muscles:
   - {id: hamstrings, role: primary}
   - {id: glutes, role: primary}

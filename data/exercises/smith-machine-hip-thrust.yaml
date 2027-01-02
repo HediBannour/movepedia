@@ -30,7 +30,7 @@ steps:
     - Poussez les hanches jusqu'à l'horizontale.
     - Redescendez lentement, menton rentré.
 breathing: lift
-cautions: [lowback]
+cautions: [machine, lowback]
 mistakes:
   - {id: hips-stop-too-low, form: half}
   - {id: lower-back-arches, form: arch}

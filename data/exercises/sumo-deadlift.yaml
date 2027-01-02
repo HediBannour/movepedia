@@ -22,15 +22,15 @@ one_sided: false
 measure: reps
 steps:
   en:
-    - Stand with your feet wide apart, toes turned out, the weight between your feet.
-    - Bend your hips and knees and grip the weight inside your legs, back flat.
+    - Stand with your feet wide apart and your toes turned out, the bar over the middle of your feet.
+    - Bend your hips and knees and grip the bar inside your legs, arms straight, back flat.
     - Press your knees out and push the floor away.
-    - Stand tall, then lower the weight under control.
+    - Stand tall, then lower the bar under control.
   fr:
-    - Debout, pieds très écartés, pointes ouvertes, la charge entre les pieds.
-    - Fléchissez hanches et genoux et saisissez la charge entre les jambes, dos plat.
+    - Debout, pieds très écartés, pointes ouvertes, la barre au-dessus du milieu des pieds.
+    - Fléchissez hanches et genoux et saisissez la barre entre les jambes, bras tendus, dos plat.
     - Poussez les genoux vers l'extérieur et le sol vers le bas.
-    - Tenez-vous droit, puis reposez la charge en contrôlant.
+    - Tenez-vous droit, puis reposez la barre en contrôlant.
 breathing: brace
 cautions: [technique, back]
 mistakes:

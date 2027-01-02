@@ -2,7 +2,7 @@ id: mv-0295
 slug: lying-single-arm-lateral-raise
 name: {en: Lying Single-Arm Lateral Raise, fr: Élévation latérale allongé sur le côté}
 aliases:
-  en: [Side-Lying Lateral Raise, Side-Lying Dumbbell Raise, Floor Lying Lateral Raise]
+  en: [Side-Lying Lateral Raise, Side-Lying Dumbbell Raise]
   fr: []
 pattern: shoulder_raise
 position: side

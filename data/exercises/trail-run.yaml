@@ -2,7 +2,7 @@ id: mv-0649
 slug: trail-run
 name: {en: Trail Run, fr: Course en nature}
 aliases:
-  en: [Level Running, Level-Surface Run, Steady Run]
+  en: [Trail Running, Off-Road Running]
   fr: [Trail]
 pattern: locomotion
 position: standing

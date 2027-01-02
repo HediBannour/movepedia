@@ -2,7 +2,7 @@ id: mv-0654
 slug: lunge-sprint
 name: {en: Lunge Sprint, fr: Départ de sprint en fente}
 aliases:
-  en: [Sprinter Lunge, Sprinter Start Lunge, Sprinter Lunge with Knee Drive]
+  en: [Sprinter Lunge, Sprinter Start Lunge, Jumping Sprinter Lunge]
   fr: []
 pattern: lunge
 position: standing
@@ -31,10 +31,10 @@ steps:
     - Poussez fort, sautez et changez de jambe en l'air en balançant les bras.
     - Réceptionnez-vous en souplesse et enchaînez la fente suivante.
 breathing: lower
-cautions: [balance]
+cautions: [balance, impact]
 mistakes:
   - {id: upper-back-slouches, form: slouch}
-  - {id: knees-stay-too-low, form: low}
+  - {id: legs-stay-straight-in-the-air, form: low}
 easier: [jumping-lunges]
 harder: []
 animation:

@@ -15,7 +15,7 @@ muscles:
   - {id: side_delts, role: secondary}
   - {id: chest, role: secondary}
 common: false
-one_sided: false
+one_sided: true
 measure: reps
 steps:
   en:

@@ -26,9 +26,9 @@ steps:
     - Step to the side with your left foot and close; the steps draw a square.
   fr:
     - Avancez le pied gauche.
-    - Faites un pas de côté avec le pied droit, puis fermez.
+    - Faites un pas de côté avec le pied droit, puis ramenez l'autre pied.
     - Reculez le pied droit.
-    - Faites un pas de côté avec le pied gauche et fermez ; les pas dessinent un carré.
+    - Faites un pas de côté avec le pied gauche et ramenez l'autre pied ; les pas dessinent un carré.
 breathing: rhythm
 cautions: [space]
 mistakes:

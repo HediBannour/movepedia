@@ -9,7 +9,7 @@ position: standing
 level: beginner
 goals: [mobility]
 practices: []
-equipment: [box]
+equipment: [none]
 muscles:
   - {id: lower_back, role: primary}
   - {id: hamstrings, role: primary}

@@ -172,6 +172,24 @@ describe('requests from elsewhere', () => {
   it.each(['https://evil.example', 'null', ''])('refuses the origin "%s"', async (origin) => expect((await new Browser().send('POST', '/api/feedback', { kind: 'idea', text: 'hello', language: 'en' }, { origin })).status).toBe(403))
   it('refuses a form', async () => expect((await new Browser().send('POST', '/api/feedback', 'a=b', { 'content-type': 'text/plain' })).status).toBe(400))
   it('says nothing about an unknown address', async () => expect((await new Browser().send('GET', '/api/admin')).status).toBe(404))
+
+  it('gives a film or a picture of another version from this one: a page that is still open or a link on another site goes on working', async () => {
+    const files: Record<string, string> = { '/data/v1/media.json': '{"base":"/m/aaaaaaaaaa"}', '/m/aaaaaaaaaa/motions/m/push-up.mvm': 'the film' }
+    const ASSETS = { fetch: async (at: URL) => {
+      const body = files[at.pathname]
+      return body ? new Response(body, { headers: { 'cache-control': 'public, max-age=31536000, immutable', 'access-control-allow-origin': '*' } }) : new Response('no', { status: 404 })
+    } } as unknown as Fetcher
+    const ask = (at: string) => new Browser().send('GET', at, undefined, {}, { ASSETS })
+    const found = await ask('/m/0123456789/motions/m/push-up.mvm')
+    expect([found.status, await found.text()]).toEqual([200, 'the film'])
+    // It may change with the next version, while the address of a file of this version never does.
+    expect(found.headers.get('cache-control')).toBe('public, max-age=300')
+    expect(found.headers.get('access-control-allow-origin')).toBe('*')
+    for (const at of ['/m/aaaaaaaaaa/motions/m/nope.mvm', '/m/0123456789/motions/m/nope.mvm', '/m/0123456789/../../data/v1/media.json', '/m/0123456789/', '/m/nope/motions/m/push-up.mvm', '/_astro/old.js']) {
+      const none = await ask(at)
+      expect([at, none.status, none.headers.get('cache-control')]).toEqual([at, 404, 'no-store'])
+    }
+  })
 })
 
 describe('accounts', () => {

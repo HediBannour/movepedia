@@ -28,7 +28,7 @@ steps:
     - Tenez un haltère léger, avant-bras vertical.
     - Descendez lentement l'avant-bras vers l'intérieur, devant vous.
     - Remontez-le sans décoller le coude. Changez de bras après la série.
-breathing: lift
+breathing: lower
 cautions: [shoulder]
 mistakes:
   - {id: elbow-leaves-the-knee, form: elbow}

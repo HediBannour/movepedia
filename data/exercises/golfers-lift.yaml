@@ -30,7 +30,7 @@ steps:
     - Penchez-vous à partir des hanches et laissez la jambe opposée monter derrière vous.
     - Ramassez l'objet léger.
     - Redescendez la jambe pour vous redresser. Changez de côté après la série.
-breathing: lift
+breathing: lower
 cautions: [balance, back]
 mistakes:
   - {id: back-rounds, form: back}

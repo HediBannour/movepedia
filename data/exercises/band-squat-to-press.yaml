@@ -31,7 +31,7 @@ steps:
     - Descendez en squat, talons au sol.
     - Remontez et poussez les mains au-dessus de la tête.
     - Redescendez en contrôlant.
-breathing: lift
+breathing: lower
 cautions: [band, overhead]
 mistakes:
   - {id: knees-cave-in, form: knees}

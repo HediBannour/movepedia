@@ -2,7 +2,7 @@ id: mv-0106
 slug: kettlebell-romanian-deadlift
 name: {en: Kettlebell Romanian Deadlift, fr: Soulevé de terre roumain avec kettlebells}
 aliases:
-  en: [KB RDL, Kettlebell RDL, Single Kettlebell Romanian Deadlift, Double-Handed Kettlebell RDL]
+  en: [Kettlebell RDL, KB RDL, Double Kettlebell Romanian Deadlift]
   fr: []
 pattern: hinge
 position: standing

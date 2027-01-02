@@ -32,7 +32,7 @@ steps:
     - Passez les genoux entre les bras et tendez les jambes devant vous.
     - Montez les hanches et repassez les jambes vers l'arrière.
     - Terminez en position de pompe.
-breathing: hold
+breathing: rhythm
 cautions: [wrist]
 mistakes:
   - {id: legs-drop, form: drop}

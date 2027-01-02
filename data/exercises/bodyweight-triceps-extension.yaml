@@ -28,7 +28,7 @@ steps:
     - Pliez les coudes et approchez le front de la barre.
     - Gardez les coudes serrés.
     - Poussez jusqu'à tendre les bras. Montez la barre pour simplifier.
-breathing: lift
+breathing: lower
 cautions: [elbow]
 mistakes:
   - {id: hips-drop, form: sag}

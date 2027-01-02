@@ -29,7 +29,7 @@ steps:
     - Pliez le genou d'appui au-dessus des orteils et descendez l'autre talon vers le sol.
     - Effleurez le sol, sans pousser dessus.
     - Tendez lentement le genou d'appui. Faites toutes vos répétitions, puis changez de jambe.
-breathing: lift
+breathing: lower
 cautions: [knee, balance]
 mistakes:
   - {id: pushing-off-the-lower-foot, form: push}

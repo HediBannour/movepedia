@@ -11,9 +11,10 @@ goals: [mobility]
 practices: []
 equipment: [band]
 muscles:
-  - {id: front_delts, role: primary}
+  - {id: rotator_cuff, role: primary}
   - {id: chest, role: secondary}
   - {id: lats, role: secondary}
+  - {id: front_delts, role: secondary}
 common: false
 one_sided: false
 measure: reps

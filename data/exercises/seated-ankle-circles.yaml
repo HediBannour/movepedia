@@ -14,7 +14,7 @@ muscles:
   - {id: tibialis, role: primary}
   - {id: calves, role: primary}
 common: false
-one_sided: false
+one_sided: true
 measure: reps
 steps:
   en:

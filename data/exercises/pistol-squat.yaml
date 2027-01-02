@@ -22,11 +22,11 @@ steps:
   en:
     - Stand on one leg with the other leg stretched out in front of you.
     - Sit down slowly, arms forward for balance, heel on the floor.
-    - Go as low as you control, then push through the whole foot to stand up.
+    - Go as low as you control, then push through the whole foot to stand up. Change legs.
   fr:
     - Debout sur une jambe, l'autre tendue devant vous.
     - Descendez lentement, bras devant pour l'équilibre, talon au sol.
-    - Descendez aussi bas que vous contrôlez, puis poussez avec tout le pied pour remonter.
+    - Descendez aussi bas que vous contrôlez, puis poussez avec tout le pied pour remonter. Changez de jambe.
 breathing: lower
 cautions: [hard, balance]
 mistakes:

@@ -29,7 +29,7 @@ steps:
     - Décrochez la barre et gardez les omoplates serrées.
     - Descendez la barre à la poitrine sans que le corps balance.
     - Repoussez-la ; les jambes n'aident pas.
-breathing: brace
+breathing: lower
 cautions: [bench]
 mistakes:
   - {id: elbows-flare-out, form: flare}

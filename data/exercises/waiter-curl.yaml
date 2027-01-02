@@ -18,15 +18,15 @@ one_sided: false
 measure: reps
 steps:
   en:
-    - Hold one dumbbell upright, both palms flat under the top end.
+    - Hold one dumbbell upright, both hands under its top end.
     - Keep your elbows beside your body.
     - Bend them and lift the weight towards your chest.
-    - Lower slowly and keep your palms facing up.
+    - Lower slowly and keep the dumbbell upright.
   fr:
-    - Tenez un haltère à la verticale, les deux paumes à plat sous la partie haute.
+    - Tenez un haltère à la verticale, les deux mains sous la partie haute.
     - Gardez les coudes le long du corps.
     - Pliez-les et montez la charge vers la poitrine.
-    - Redescendez lentement, paumes vers le haut.
+    - Redescendez lentement en gardant l'haltère à la verticale.
 breathing: lift
 cautions: [comfort]
 mistakes:

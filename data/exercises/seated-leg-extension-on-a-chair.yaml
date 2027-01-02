@@ -14,7 +14,7 @@ muscles:
   - {id: quads, role: primary}
   - {id: hip_flexors, role: secondary}
 common: true
-one_sided: false
+one_sided: true
 measure: reps
 steps:
   en:

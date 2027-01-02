@@ -20,15 +20,15 @@ one_sided: false
 measure: reps
 steps:
   en:
-    - Hold a low bar with your palms facing forward and walk your feet back.
+    - Hold a low bar with an underhand grip, thumbs pointing out, and walk your feet back.
     - Make one straight line from your head to your heels and tighten your belly.
-    - Bend your elbows and lower your chest close to the floor.
-    - Push the floor away until your arms are straight.
+    - Bend your elbows and lower your chest close to the bar.
+    - Push the bar away until your arms are straight.
   fr:
-    - Tenez une barre basse, paumes vers l'avant, et reculez les pieds.
+    - Tenez une barre basse en prise inversée, pouces vers l'extérieur, et reculez les pieds.
     - Formez une ligne droite de la tête aux talons et serrez le ventre.
-    - Pliez les coudes et descendez la poitrine près du sol.
-    - Repoussez le sol jusqu'à tendre les bras.
+    - Pliez les coudes et descendez la poitrine près de la barre.
+    - Repoussez la barre jusqu'à tendre les bras.
 breathing: lower
 cautions: [wrist]
 mistakes:

@@ -17,7 +17,7 @@ muscles:
   - {id: front_delts, role: secondary}
   - {id: hamstrings, role: secondary}
 common: false
-one_sided: false
+one_sided: true
 measure: time
 steps:
   en:

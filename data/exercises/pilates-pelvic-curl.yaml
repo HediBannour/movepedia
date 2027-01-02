@@ -29,7 +29,7 @@ steps:
     - Expirez, basculez le bassin et plaquez le bas du dos sur le tapis.
     - Décollez le dos du sol, une partie après l'autre, jusqu'à reposer sur les omoplates.
     - Inspirez en haut, puis déroulez du haut du dos jusqu'au bassin.
-breathing: lift
+breathing: rhythm
 cautions: [spine]
 mistakes:
   - {id: back-lifts-in-one-block, form: flat}

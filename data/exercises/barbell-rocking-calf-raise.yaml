@@ -28,7 +28,7 @@ steps:
     - Basculez vers l'avant et montez sur la pointe des pieds.
     - "Gardez le corps droit : seules les chevilles bougent."
 breathing: lift
-cautions: [balance]
+cautions: [heavy, balance]
 mistakes:
   - {id: heels-rise-only-half-of-the-way, form: half}
   - {id: knees-bend, form: knees}

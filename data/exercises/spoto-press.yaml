@@ -28,7 +28,7 @@ steps:
     - Descendez-la juste au-dessus de la poitrine, sans la toucher.
     - Tenez-la immobile un instant.
     - Repoussez-la sans rebond.
-breathing: brace
+breathing: lower
 cautions: [bench]
 mistakes:
   - {id: elbows-flare-out, form: flare}

@@ -18,13 +18,13 @@ one_sided: false
 measure: reps
 steps:
   en:
-    - Stand tall with your elbows close to your sides. Hold a dumbbell in each hand in front of your thighs. Palms face forward.
-    - Bend your elbows and lift the weight towards your shoulders.
+    - Stand tall with your elbows close to your sides. Hold a dumbbell in each hand at your sides, palms facing in.
+    - Bend your elbows and lift the weights towards your shoulders, turning your palms up.
     - Keep your upper arms and trunk still.
     - Lower slowly until your arms are straight.
   fr:
-    - Debout, coudes près du corps. Tenez un haltère dans chaque main, devant les cuisses. Paumes vers l'avant.
-    - Pliez les coudes et montez la charge vers les épaules.
+    - Debout, coudes près du corps. Tenez un haltère dans chaque main, le long du corps, paumes vers l'intérieur.
+    - Pliez les coudes et montez les charges vers les épaules en tournant les paumes vers le haut.
     - Gardez le haut des bras et le buste immobiles.
     - Redescendez lentement jusqu'à tendre les bras.
 breathing: lift

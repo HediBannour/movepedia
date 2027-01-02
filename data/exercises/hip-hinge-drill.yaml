@@ -2,7 +2,7 @@ id: mv-0122
 slug: hip-hinge-drill
 name: {en: Hip Hinge Drill, fr: Apprentissage de la flexion de hanches}
 aliases:
-  en: [Standing Hip Hinge Drill, Hinge Pattern Drill]
+  en: [Hip Hinge, Standing Hip Hinge Drill, Hinge Pattern Drill]
   fr: [Hip hinge]
 pattern: hinge
 position: standing
@@ -28,7 +28,7 @@ steps:
     - Reculez les hanches, comme si vos doigts les poussaient, et penchez le buste vers l'avant, dos plat.
     - Arrêtez-vous avant que le dos ne s'arrondisse.
     - Poussez les hanches vers l'avant pour vous redresser.
-breathing: brace
+breathing: lower
 cautions: [back]
 mistakes:
   - {id: back-rounds, form: back}

@@ -26,7 +26,7 @@ steps:
   fr:
     - "Réglez l'aide : plus la charge est grande, plus c'est facile. À genoux sur le coussin, en appui bras tendus, épaules basses."
     - Penchez-vous légèrement et pliez les coudes.
-    - Descendez jusqu'à ce que les bras soient à peu près horizontaux.
+    - Descendez jusqu'à ce que le haut des bras soit à peu près horizontal.
     - Poussez jusqu'à tendre les bras.
 breathing: lower
 cautions: [shoulder, machine]

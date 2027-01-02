@@ -29,7 +29,7 @@ steps:
     - Serrez le ventre et les fessiers.
     - Roulez vers l'avant en laissant suivre les hanches, sans creuser le dos.
     - Arrêtez-vous avant que le dos ne cède, puis ramenez la roue.
-breathing: lift
+breathing: lower
 cautions: [lowback]
 mistakes:
   - {id: lower-back-arches, form: arch}

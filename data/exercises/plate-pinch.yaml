@@ -14,7 +14,7 @@ muscles:
   - {id: forearms, role: primary}
   - {id: traps, role: secondary}
 common: false
-one_sided: true
+one_sided: false
 measure: time
 steps:
   en:

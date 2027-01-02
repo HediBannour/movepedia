@@ -1305,11 +1305,12 @@ msgctxt "roadmap/ideas/sign-language/text"
 msgid "This needs signers and reviewers in each country."
 msgstr "Esto necesita personas que signen y que revisen en cada país."
 
-#. French: Une IA a vérifié les cinquante exercices les plus recherchés, les a comparés à leurs images et a corrigé ce qui était faux. Leurs fiches le disent, et les moteurs de recherche peuvent maintenant les afficher. Aucune personne ne les a encore relues.
+#. French: Une IA a vérifié 248 des exercices les plus connus, les a comparés à leurs images et a corrigé ce qui était faux. Leurs fiches le disent, et les moteurs de recherche peuvent maintenant les afficher. Elle a aussi lu le texte de tous les autres et corrigé les erreurs trouvées. Ces pages-là restent fermées aux moteurs de recherche. Aucune personne n'a encore relu aucune fiche.
 #, fuzzy
+#| msgid "An AI has checked the fifty exercises that most people look for, compared them with their pictures and corrected what was wrong. Their pages say so, and search engines may now show them. No person has reviewed them yet."
 msgctxt "roadmap/changes/0/text"
-msgid "An AI has checked the fifty exercises that most people look for, compared them with their pictures and corrected what was wrong. Their pages say so, and search engines may now show them. No person has reviewed them yet."
-msgstr "Una IA ha comprobado los cincuenta ejercicios más buscados, los ha comparado con sus imágenes y ha corregido lo que estaba mal. Sus páginas lo dicen, y los buscadores ya pueden mostrarlas. Ninguna persona las ha revisado todavía."
+msgid "An AI has checked 248 of the best-known exercises, compared them with their pictures and corrected what was wrong. Their pages say so, and search engines may now show them. It has also read the text of all the others and corrected the mistakes that it found. Those pages stay closed to search engines. No person has reviewed any of them yet."
+msgstr "Una IA ha comprobado 248 de los ejercicios más conocidos, los ha comparado con sus imágenes y ha corregido lo que estaba mal. Sus páginas lo dicen, y los buscadores ya pueden mostrarlas. También ha leído el texto de todos los demás y ha corregido los errores que encontró. Esas páginas siguen cerradas a los buscadores. Ninguna persona ha revisado todavía ninguna de ellas."
 
 #. French: Movepedia ouvre.
 #, fuzzy

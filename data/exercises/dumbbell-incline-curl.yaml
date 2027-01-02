@@ -18,13 +18,13 @@ one_sided: false
 measure: reps
 steps:
   en:
-    - Sit with your feet flat and your arms hanging down. Lean back on the inclined bench, palms facing forward.
-    - Bend your elbows and lift the weights towards your shoulders.
+    - Sit with your feet flat and lean back on the inclined bench, a dumbbell in each hand, arms hanging down.
+    - Bend your elbows and lift the weights towards your shoulders, turning your palms up.
     - Keep your upper arms still.
     - Lower slowly until your arms are straight.
   fr:
-    - Asseyez-vous, pieds à plat, bras pendants. Appuyez-vous sur le banc incliné, paumes vers l'avant.
-    - Pliez les coudes et montez les charges vers les épaules.
+    - Asseyez-vous, pieds à plat, et appuyez-vous sur le banc incliné, un haltère dans chaque main, bras pendants.
+    - Pliez les coudes et montez les charges vers les épaules en tournant les paumes vers le haut.
     - Gardez le haut des bras immobile.
     - Redescendez lentement jusqu'à tendre les bras.
 breathing: lift

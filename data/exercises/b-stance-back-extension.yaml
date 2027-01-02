@@ -15,7 +15,7 @@ muscles:
   - {id: hamstrings, role: primary}
   - {id: lower_back, role: secondary}
 common: false
-one_sided: false
+one_sided: true
 measure: reps
 steps:
   en:

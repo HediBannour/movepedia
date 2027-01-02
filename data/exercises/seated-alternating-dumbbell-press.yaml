@@ -16,7 +16,7 @@ muscles:
   - {id: triceps, role: secondary}
   - {id: traps, role: secondary}
 common: false
-one_sided: false
+one_sided: true
 measure: reps
 steps:
   en:

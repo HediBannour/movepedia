@@ -17,17 +17,17 @@ one_sided: false
 measure: reps
 steps:
   en:
-    - Stand tall with the balls of your feet on a step, near something you can hold. Set the guided bar on your upper back and unlock it.
+    - Stand tall with the balls of your feet on a step. Set the guided bar on your upper back and unlock it.
     - Let your heels sink below the step until you feel a stretch.
     - Rise as high as you can onto your toes.
     - Hold for a moment and lower slowly.
   fr:
-    - Debout, avant des pieds sur une marche, près d'un appui. Placez la barre guidée sur le haut du dos et déverrouillez-la.
+    - Debout, avant des pieds sur une marche. Placez la barre guidée sur le haut du dos et déverrouillez-la.
     - Laissez descendre les talons sous la marche jusqu'à l'étirement.
     - Montez le plus haut possible sur la pointe des pieds.
     - Marquez un temps et redescendez lentement.
 breathing: lift
-cautions: [balance, machine]
+cautions: [machine]
 mistakes:
   - {id: heels-rise-only-half-of-the-way, form: half}
   - {id: body-rocks-forward, form: soft}

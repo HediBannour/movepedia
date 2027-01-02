@@ -30,7 +30,7 @@ steps:
     - Poussez assez fort pour décoller du sol.
     - Réceptionnez-vous en douceur, genoux pliés, et enchaînez.
 breathing: lower
-cautions: [strap]
+cautions: [strap, impact]
 mistakes:
   - {id: knees-cave-in, form: knees}
   - {id: hanging-on-the-straps, form: lean}

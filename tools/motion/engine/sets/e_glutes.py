@@ -101,7 +101,7 @@ ONE1 = {'fwR': .03, 'hfL': 4, 'kbL': 62, 'apL': 20, 'uL': (.24, -1, .05), 'elL':
 calf('Single-Leg Standing Calf Raise', base={**ONE1, **POLE}, **{**ON1, 'root': 'high'}, rig='grip'); calf('Dumbbell Single Leg Calf Raise', base={**ONE1, **HANG, **POLE}, prop='dumbbell', held='L', **{**ON1, 'root': 'high'})
 calf('Eccentric Calf Lowers', base={**POLE, 'uL': LOOSE['u'], 'elL': LOOSE['el'], 'ebL': 14, 'twL': 72}, h=.16, keys=[dict(fp=36), dict(fp=-20)], sec=4.8, times=(.04, .70, .76, .94), armR='ik', hand='w', soft=True, rig='grip', gear=rail, root='high')
 def calf_machine(g, held=True):
-    for s, k in SIDES_: on = g.lay(lambda i, k=k: g.at('shoulder' + k, i) * V(.84, 1, 1) + V(0, .05, .01), Y, ('chest', 'head', 'upper' + k), .10, .05, axis=Z); g.move(1, .10, .085, PAD, lambda i, q=on: q(i) - Z * .11, lambda i, q=on: q(i) + Z * .11); g.move(1, .045, .045, FRAME, lambda i, k=k: g.at('shoulder' + k, i) * V(.80, 1, 1) + V(0, .13, .10), lambda i, k=k: V(g.at('shoulder' + k, 0)[0] * .80, 1.42 * g.S, .72))
+    for s, k in SIDES_: out = V(max(.84, .138 / abs(g.at('shoulder' + k, 0)[0])), 1, 1); on = g.lay(lambda i, k=k, out=out: g.at('shoulder' + k, i) * out + V(0, .05, .01), Y, ('chest', 'upper' + k), .10, .05, axis=Z); g.move(1, .10, .085, PAD, lambda i, q=on: q(i) - Z * .11, lambda i, q=on: q(i) + Z * .11); g.move(1, .045, .045, FRAME, lambda i, k=k: g.at('shoulder' + k, i) * V(.80, 1, 1) + V(0, .13, .10), lambda i, k=k: V(g.at('shoulder' + k, 0)[0] * .80, 1.42 * g.S, .72))
     g.tower(.70, .55, back=1, height=1.95)
     if not held: return
     y, z = g.mid(0)[1:]; [g.tube(g.grip(k, 0) - X * .06, g.grip(k, 0) + X * .06, .015, RUBBER) for k in 'LR']

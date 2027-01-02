@@ -2,7 +2,7 @@ id: mv-0903
 slug: butt-kicks
 name: {en: Butt Kicks, fr: Talons-fesses}
 aliases:
-  en: [Butt Kickers, Heel Flicks]
+  en: [Heel Flicks, Butt Kickers]
   fr: [Talons aux fesses]
 pattern: locomotion
 position: standing

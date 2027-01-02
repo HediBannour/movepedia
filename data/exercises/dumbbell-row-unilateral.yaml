@@ -2,7 +2,7 @@ id: mv-0409
 slug: dumbbell-row-unilateral
 name: {en: Dumbbell Row Unilateral, fr: "Tirage à un bras avec haltère, en fente"}
 aliases:
-  en: [Unilateral Bench Dumbbell Row]
+  en: [Split-Stance Single-Arm Dumbbell Row, Unilateral Dumbbell Row]
   fr: []
 pattern: horizontal_pull
 position: standing

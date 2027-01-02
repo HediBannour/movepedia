@@ -26,9 +26,9 @@ steps:
   fr:
     - Allongez-vous au sol, genoux pliés, haltères au-dessus de la poitrine, paumes face à face.
     - Ouvrez les bras, coudes à peine pliés.
-    - Arrêtez-vous quand les bras touchent le sol.
+    - Arrêtez-vous quand le haut des bras touche le sol.
     - Refermez comme autour d'un tonneau.
-breathing: lift
+breathing: lower
 cautions: [shoulder]
 mistakes:
   - {id: elbows-bend-into-a-press, form: bent}

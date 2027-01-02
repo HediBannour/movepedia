@@ -2,8 +2,8 @@ id: mv-0043
 slug: walking-lunge
 name: {en: Walking Lunge, fr: Fentes marchées}
 aliases:
-  en: []
-  fr: []
+  en: [Walking Lunges]
+  fr: [Fente marchée]
 pattern: lunge
 position: standing
 level: beginner

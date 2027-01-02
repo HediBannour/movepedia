@@ -26,7 +26,7 @@ steps:
     - Pliez les coudes et descendez la barre derrière la tête.
     - Gardez les coudes vers le haut et les côtes basses.
     - Tendez les bras.
-breathing: lift
+breathing: lower
 cautions: [head, elbow]
 mistakes:
   - {id: elbows-spread-apart, form: flare}

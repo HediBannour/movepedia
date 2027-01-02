@@ -30,7 +30,7 @@ steps:
     - Penchez-vous jusqu'à étirer l'arrière des cuisses.
     - Redressez-vous en avançant les hanches.
 breathing: lower
-cautions: [back]
+cautions: [machine, back]
 mistakes:
   - {id: back-rounds, form: back}
   - {id: squatting-instead-of-hinging, form: squat}

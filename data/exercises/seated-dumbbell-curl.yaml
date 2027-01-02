@@ -18,13 +18,13 @@ one_sided: false
 measure: reps
 steps:
   en:
-    - Sit with your feet flat and your arms hanging down. Hold a dumbbell in each hand, palms facing forward.
-    - Bend your elbows and lift the weights towards your shoulders.
+    - Sit with your feet flat and your arms hanging down. Hold a dumbbell in each hand, palms facing in.
+    - Bend your elbows and lift the weights towards your shoulders, turning your palms up.
     - Keep your upper arms still.
     - Lower slowly until your arms are straight.
   fr:
-    - Asseyez-vous, pieds à plat, bras pendants. Tenez un haltère dans chaque main, paumes vers l'avant.
-    - Pliez les coudes et montez les charges vers les épaules.
+    - Asseyez-vous, pieds à plat, bras pendants. Tenez un haltère dans chaque main, paumes vers l'intérieur.
+    - Pliez les coudes et montez les charges vers les épaules en tournant les paumes vers le haut.
     - Gardez le haut des bras immobile.
     - Redescendez lentement jusqu'à tendre les bras.
 breathing: lift

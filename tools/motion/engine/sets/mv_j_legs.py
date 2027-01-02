@@ -48,7 +48,7 @@ ex('Glute-Ham Raise', 'h g.8 lb.5 ca.4', [dict(lean=88, kb=3), dict(lean=8, kb=8
 # --- leg press and hack squat: where the feet stand
 def placed(name, m, off=.02, x=.12, fo=8, **kw):
     top, low = press(45, .44, .835, x, None); shift = V(0, .7071, -.7071) * (off - .02); keys = [{'ft': (x, *(V(0, *q['ft'][1:]) + shift)[1:])} for q in (top, low)]; legpress(name, m, keys=keys, x=x, **kw); lib.ALL[-1]['spec']['base']['fo'] = fo
-placed('High-Foot Leg Press', 'g h.8 q.75 ad.4', off=.13); placed('Low-Foot Leg Press', 'q g.55 ad.3', off=-.05); placed('Narrow-Stance Leg Press', 'q g.65 ad.3', x=.062, fo=3); placed('Wide-Stance Leg Press', 'g ad.95 q.85 h.4', off=.07, x=.205, fo=30); lib.ALL[-1]['spec']['base']['kn'] = (.85, 1, -.2)
+placed('High-Foot Leg Press', 'g h.8 q.75 ad.4', off=.13); placed('Low-Foot Leg Press', 'q g.55 ad.3', off=-.05); placed('Narrow-Stance Leg Press', 'q g.65 ad.3', x=.062, fo=3); placed('Wide-Stance Leg Press', 'g ad.95 q.85 h.4', off=.07, x=.25, fo=30); lib.ALL[-1]['spec']['base']['kn'] = (.85, 1, -.2)
 vary('Machine Hack Squat', 'Narrow-Stance Hack Squat', 'q g.65 ad.25', base=dict(fw=.048, fo=4, kn=(.08, .3, 1), fz=.38))
 # --- calves
 CALFW = [half('Not high enough', 'feet', .45, 'side'), MK('knees', 'Knees bend', 'knees', 'side', each(lambda k, x: k.update(drop=max(float(num(k['drop'])), 0) + .045 * (1 - x)))), TEMPO]

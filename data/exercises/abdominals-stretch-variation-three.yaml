@@ -15,7 +15,7 @@ muscles:
   - {id: hip_flexors, role: secondary}
 common: false
 one_sided: false
-measure: reps
+measure: time
 steps:
   en:
     - Lie on your stomach and rest on your forearms, elbows under your shoulders.

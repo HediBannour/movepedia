@@ -2025,17 +2025,19 @@ msgctxt "exercises/dumbbell-curl/aliases"
 msgid "Bicep Curl; Biceps Curl; DB Curl; Standing Dumbbell Curl; Bicep Curl with Dumbbells; Dumbbell Bicep Curl"
 msgstr "Curl de bíceps; Curl de bíceps con mancuernas; Flexión de codo con mancuernas"
 
-#. French: Debout, coudes près du corps. Tenez un haltère dans chaque main, devant les cuisses. Paumes vers l'avant.
+#. French: Debout, coudes près du corps. Tenez un haltère dans chaque main, le long du corps, paumes vers l'intérieur.
 #, fuzzy
+#| msgid "Stand tall with your elbows close to your sides. Hold a dumbbell in each hand in front of your thighs. Palms face forward."
 msgctxt "exercises/dumbbell-curl/steps/0"
-msgid "Stand tall with your elbows close to your sides. Hold a dumbbell in each hand in front of your thighs. Palms face forward."
-msgstr "De pie, bien erguido, pegue los codos a los costados. Sostenga una mancuerna en cada mano delante de los muslos. Las palmas miran hacia delante."
+msgid "Stand tall with your elbows close to your sides. Hold a dumbbell in each hand at your sides, palms facing in."
+msgstr "De pie, bien erguido, pegue los codos a los costados. Sostenga una mancuerna en cada mano a los lados, con las palmas hacia dentro."
 
-#. French: Pliez les coudes et montez la charge vers les épaules.
+#. French: Pliez les coudes et montez les charges vers les épaules en tournant les paumes vers le haut.
 #, fuzzy
+#| msgid "Bend your elbows and lift the weight towards your shoulders."
 msgctxt "exercises/dumbbell-curl/steps/1"
-msgid "Bend your elbows and lift the weight towards your shoulders."
-msgstr "Doble los codos y suba el peso hacia los hombros."
+msgid "Bend your elbows and lift the weights towards your shoulders, turning your palms up."
+msgstr "Doble los codos y suba las mancuernas hacia los hombros mientras gira las palmas hacia arriba."
 
 #. French: Gardez le haut des bras et le buste immobiles.
 #, fuzzy

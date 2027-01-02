@@ -28,7 +28,7 @@ steps:
     - Reculez les fesses vers les talons.
     - Poussez les hanches vers l'avant en serrant les fessiers.
     - Terminez bien droit, sans creuser le dos.
-breathing: lift
+breathing: lower
 cautions: [knee]
 mistakes:
   - {id: back-rounds, form: back}

@@ -30,7 +30,7 @@ steps:
     - Descendez les deux jambes d'un côté, avec contrôle.
     - Gardez les bras tendus et les épaules aussi immobiles que possible.
     - Ramenez les jambes au milieu et allez de l'autre côté.
-breathing: lift
+breathing: lower
 cautions: [hard, hang]
 mistakes:
   - {id: knees-bend, form: knees}

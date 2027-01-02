@@ -32,7 +32,7 @@ breathing: calm
 cautions: [comfort]
 mistakes:
   - {id: head-lifts-off-the-mat, form: neck}
-  - {id: hips-come-off-the-seat, form: sag}
+  - {id: hips-lift-off-the-floor, form: sag}
 easier: []
 harder: []
 animation:

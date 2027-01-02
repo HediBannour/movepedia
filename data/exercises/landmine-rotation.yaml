@@ -9,7 +9,7 @@ position: standing
 level: intermediate
 goals: [strength, power]
 practices: []
-equipment: [landmine]
+equipment: [barbell, landmine]
 muscles:
   - {id: obliques, role: primary}
   - {id: core, role: primary}

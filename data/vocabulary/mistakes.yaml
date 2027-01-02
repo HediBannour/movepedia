@@ -1015,6 +1015,14 @@ legs-stay-too-straight:
   fix:
     en: Bend your knees and lower your hips a little.
     fr: Pliez les genoux et baissez un peu les hanches.
+legs-stay-straight-in-the-air:
+  region: knees
+  label:
+    en: Legs stay straight in the air
+    fr: Jambes tendues en l'air
+  fix:
+    en: Pull your knees up as you change legs.
+    fr: Montez les genoux en changeant de jambe.
 sitting-too-high:
   region: hips
   label:
@@ -2279,6 +2287,14 @@ upper-arms-move:
   fix:
     en: Keep your upper arms pointing at the ceiling and move only your forearms.
     fr: Gardez les bras dirigés vers le plafond et ne bougez que les avant-bras.
+upper-arm-moves:
+  region: elbows
+  label:
+    en: Upper arm moves
+    fr: Bras qui bouge
+  fix:
+    en: Keep your upper arm pointing at the ceiling and move only your forearm.
+    fr: Gardez le bras dirigé vers le plafond et ne bougez que l'avant-bras.
 shoulders-leave-the-floor:
   region: shoulders
   label:

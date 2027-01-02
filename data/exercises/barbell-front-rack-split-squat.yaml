@@ -32,7 +32,7 @@ steps:
     - Gardez le talon avant au sol et le genou dans l'axe des orteils.
     - Poussez sur le pied avant pour remonter. Les pieds ne bougent pas. Changez de jambe après la série.
 breathing: lower
-cautions: [balance]
+cautions: [heavy, balance]
 mistakes:
   - {id: knees-cave-in, form: knees}
   - {id: torso-tips-over-the-front-leg, form: lean}

@@ -2,7 +2,7 @@ id: mv-0053
 slug: bulgarian-split-squat
 name: {en: Bulgarian Split Squat, fr: Squat bulgare}
 aliases:
-  en: [BSS, Rear-Foot-Elevated Split Squat, RFESS]
+  en: [Rear-Foot-Elevated Split Squat, BSS, RFESS]
   fr: [Fente bulgare, Fente pied arrière surélevé]
 pattern: lunge
 position: standing

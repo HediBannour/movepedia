@@ -17,7 +17,7 @@ muscles:
   - {id: abductors, role: secondary}
 common: false
 one_sided: true
-measure: time
+measure: reps
 steps:
   en:
     - Lie on your side and support yourself on one arm, the elbow or hand under your shoulder, a light dumbbell in the other hand on your hip.

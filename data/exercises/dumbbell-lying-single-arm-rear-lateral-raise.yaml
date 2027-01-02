@@ -2,9 +2,9 @@ id: mv-0296
 slug: dumbbell-lying-single-arm-rear-lateral-raise
 name: {en: Dumbbell Lying Single-Arm Rear Lateral Raise, fr: Élévation arrière allongé sur le côté}
 aliases:
-  en: [Lying Single-Arm Rear Lateral Raise, Chest-Supported Single-Arm Rear Delt Raise, One-Arm Lying Rear Lateral Raise]
+  en: [Lying Single-Arm Rear Lateral Raise, Side-Lying Rear Delt Raise, One-Arm Lying Rear Lateral Raise]
   fr: []
-pattern: shoulder_raise
+pattern: rear_delt
 position: side
 level: intermediate
 goals: [muscle]

@@ -29,7 +29,7 @@ steps:
     - Pour avancer, faites un pas du pied avant, puis laissez le pied arrière suivre de la même distance.
     - Pour reculer, commencez par le pied arrière.
     - Ne croisez jamais les pieds et ne les joignez pas. Gardez les mains hautes.
-breathing: sharp
+breathing: rhythm
 cautions: [comfort]
 mistakes:
   - {id: feet-come-together, form: cross}

@@ -2,7 +2,7 @@ id: mv-0413
 slug: landmine-t-bar-rows
 name: {en: Landmine T-Bar Row, fr: Tirage en T à la barre fixée au sol}
 aliases:
-  en: [Landmine T-Bar Row, T-Bar Row Landmine, Barbell Landmine T-Bar Row]
+  en: [T-Bar Row Landmine, Barbell Landmine T-Bar Row]
   fr: [T-bar row]
 pattern: horizontal_pull
 position: standing

@@ -28,7 +28,7 @@ steps:
     - Descendez les deux jambes d'un côté en contrôlant.
     - Arrêtez-vous avant que l'épaule opposée ne se décolle.
     - Remontez et allez de l'autre côté. Pliez les genoux pour simplifier.
-breathing: lift
+breathing: lower
 cautions: [spine]
 mistakes:
   - {id: shoulder-lifts-off-the-floor, form: shoulders}

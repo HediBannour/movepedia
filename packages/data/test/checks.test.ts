@@ -1,6 +1,6 @@
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { knownAs } from '../src/catalogue'
+import { knownAs, titled } from '../src/catalogue'
 import { check, load, published, standing, type Library } from '../src/files'
 import { fingerprint } from '../src/review'
 import { LANGUAGES, reviewIn, type Exercise } from '../src/schema'
@@ -53,4 +53,15 @@ it('gives a page the name that people look for, when its own name does not say i
   expect(knownAs('Push-up', ['Press-up'])).toBe('Press-up')
   for (const [name, other] of [['Push-up', 'Pushups'], ['Développé couché à la barre', 'Développé couché'], ['Squat', 'Squats'], ['Traction', 'Tractions pronation'], ['Développé couché avec haltères', 'Développé haltères']] as const) expect(knownAs(name, [other]), name).toBeUndefined()
   expect(knownAs('Plank', [])).toBeUndefined()
+})
+
+it('leaves out another name that only says the same words in another way', () => {
+  for (const [name, other] of [['Dumbbell Front Raise', 'DB Front Raise'], ['Band Pull-Apart', 'Banded Pull-Apart'], ['Jumping Lunges', 'Jump Lunges'], ['Jogging in Place', 'Jog in Place'], ['Single-Leg Glute Bridge', 'One-Leg Glute Bridge'], ["Farmer's Carry", 'Farmer Carry'], ['Genou vers la poitrine', 'Un genou à la poitrine'], ['Talons-fesses', 'Talons aux fesses'], ['Pompe à un bras', 'Pompe avec un bras']] as const) expect(knownAs(name, [other]), name).toBeUndefined()
+  for (const [name, other] of [['Cable Pec Fly', 'Cable Crossover'], ['Barbell Curl', 'Barbell Bicep Curl'], ['Jab-Cross Combination', 'One-Two Combo'], ['Coquillage', 'Clamshell']] as const) expect(knownAs(name, [other]), name).toBe(other)
+})
+
+it('keeps one pair of brackets in a title', () => {
+  expect(titled('Enroulement du dos (Pilates)', 'Roll-up')).toBe('Enroulement du dos (Pilates, Roll-up)')
+  expect(titled('Good Mornings', 'Hinge')).toBe('Good Mornings (Hinge)')
+  expect(titled('Plank', undefined)).toBe('Plank')
 })

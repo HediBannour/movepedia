@@ -9,7 +9,7 @@ position: standing
 level: beginner
 goals: [strength, muscle]
 practices: []
-equipment: [landmine]
+equipment: [barbell, landmine]
 muscles:
   - {id: quads, role: primary}
   - {id: glutes, role: primary}

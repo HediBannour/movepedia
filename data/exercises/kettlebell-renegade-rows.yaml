@@ -2,11 +2,11 @@ id: mv-0422
 slug: kettlebell-renegade-rows
 name: {en: Kettlebell Renegade Row, fr: Tirage en planche sur kettlebells}
 aliases:
-  en: [Kettlebell Renegade Row, KB Renegade Row, Plank Row with Kettlebells]
+  en: [KB Renegade Row, Plank Row with Kettlebells]
   fr: [Renegade row]
 pattern: horizontal_pull
 position: plank
-level: intermediate
+level: advanced
 goals: [strength, conditioning]
 practices: []
 equipment: [kettlebell]
@@ -32,7 +32,7 @@ steps:
     - Tirez une charge vers la hanche sans tourner le buste.
     - Reposez-la et changez de côté.
 breathing: lift
-cautions: [wrist]
+cautions: [wrist, back]
 mistakes:
   - {id: hips-sag, form: sag}
   - {id: hips-turn-with-the-row, form: twist}
